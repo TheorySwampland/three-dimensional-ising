@@ -105,3 +105,15 @@ topic:
 
 # 查重：同一位置出现在两条记录中，或两条陈述的相似度不低于 similarity 时提示。
 similarity: 0.82
+
+# 语义抽取：把单元中写出结果的各节切成小包，每包单独只读运行一次 codex exec，由 run 派发、ingest 入库。
+# home 为所用账号的 CODEX_HOME，相对 $HOME；每包至多 document 份原文、item 个输入项，worker 限 minute 分钟。
+# heading 为写出结果的标题，按正则匹配；一份原文没有这种标题时，以其首个标题为输入项。
+extraction:
+  home: Project/Home/CodexAccount/.codex2
+  model: gpt-6.2-sol
+  effort: medium
+  minute: 20
+  document: 3
+  item: 60
+  heading: '结论|结果|定理|命题|引理|推论|反例|勘误|更正|撤回|判据|障碍|排除|不可行|失效|Conclusion|Result|Theorem|Proposition|Lemma|Corollary|Counterexample|Erratum|Correction|Criterion|Obstruction|Withdraw'

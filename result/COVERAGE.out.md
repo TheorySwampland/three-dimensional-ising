@@ -6,7 +6,7 @@
 
 ## #13 的全部同题尝试，含 16 个现任单元
 
-`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：41 个单元，6497 份原文，33652 个可定位条目，136 条记录；33 个单元尚无记录。
+`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：41 个单元，6852 份原文，35617 个可定位条目，208 条记录；32 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -33,24 +33,24 @@
 | `20261209-native-block-gain` | 7 | 26 | 0 | 0 | 0 | 0 |
 | `20261209-outward-contact-weight` | 4 | 15 | 0 | 0 | 0 | 0 |
 | `20261209-relative-annulus-gain` | 7 | 33 | 0 | 0 | 0 | 0 |
-| `20261211-c4-01-dilation-order` | 291 | 1765 | 0 | 0 | 0 | 0 |
-| `20261211-c4-06-exterior-response` | 299 | 1763 | 0 | 0 | 0 | 0 |
-| `20261211-conformal-locality` | 436 | 2063 | 0 | 0 | 0 | 0 |
+| `20261211-c4-01-dilation-order` | 299 | 1812 | 0 | 0 | 0 | 0 |
+| `20261211-c4-06-exterior-response` | 323 | 1901 | 0 | 0 | 0 | 0 |
+| `20261211-conformal-locality` | 453 | 2143 | 72 | 18 | 0 | 0 |
 | `20261211-critical-magnetic-path` | 16 | 60 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-02-entropy` | 355 | 1943 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-03-even-channel` | 321 | 1780 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-05` | 574 | 2815 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-07-radial-comparison` | 510 | 2702 | 30 | 37 | 0 | 0 |
-| `20261211-ising-c4-08-even-spectrum` | 201 | 1096 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-09` | 337 | 1838 | 30 | 36 | 0 | 0 |
-| `20261211-ising-c4-10-replica-coupling` | 355 | 1814 | 2 | 1 | 0 | 0 |
-| `20261211-ising-kac-fold` | 268 | 1449 | 0 | 0 | 0 | 0 |
-| `20261211-scale-information` | 413 | 2202 | 34 | 40 | 0 | 0 |
-| `20261211-scale-rigidity` | 214 | 1140 | 0 | 0 | 0 | 0 |
-| `20261211-tangent-uniqueness` | 659 | 3345 | 0 | 0 | 0 | 0 |
-| `20261212-ising-11-scale-rigidity` | 20 | 107 | 0 | 0 | 0 | 0 |
-| `20261212-ising-12-scale-flow` | 29 | 155 | 0 | 0 | 0 | 0 |
-| `20261212-ising-trace-ward` | 2 | 3 | 1 | 1 | 0 | 0 |
+| `20261211-ising-c4-02-entropy` | 378 | 2066 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-03-even-channel` | 331 | 1836 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-05` | 604 | 2977 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-07-radial-comparison` | 552 | 2913 | 30 | 37 | 0 | 10 |
+| `20261211-ising-c4-08-even-spectrum` | 222 | 1224 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-09` | 360 | 1966 | 30 | 36 | 0 | 4 |
+| `20261211-ising-c4-10-replica-coupling` | 370 | 1908 | 2 | 1 | 0 | 2 |
+| `20261211-ising-kac-fold` | 280 | 1518 | 0 | 0 | 0 | 0 |
+| `20261211-scale-information` | 441 | 2334 | 34 | 40 | 0 | 2 |
+| `20261211-scale-rigidity` | 247 | 1315 | 0 | 0 | 0 | 0 |
+| `20261211-tangent-uniqueness` | 684 | 3469 | 0 | 0 | 0 | 0 |
+| `20261212-ising-11-scale-rigidity` | 24 | 155 | 0 | 0 | 0 | 0 |
+| `20261212-ising-12-scale-flow` | 58 | 325 | 0 | 0 | 0 | 0 |
+| `20261212-ising-trace-ward` | 13 | 83 | 1 | 1 | 0 | 1 |
 
 ## ising-model-cache 的研究单元（可复用的前序结果）
 

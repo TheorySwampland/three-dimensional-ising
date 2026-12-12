@@ -1,0 +1,172 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "disposition",
+  "result_list",
+  "unresolved"
+ ],
+ "properties": {
+  "disposition": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "item",
+     "action",
+     "id_list",
+     "reason"
+    ],
+    "properties": {
+     "item": {
+      "type": "string"
+     },
+     "action": {
+      "type": "string",
+      "enum": [
+       "record",
+       "skip",
+       "unresolved"
+      ]
+     },
+     "id_list": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "reason": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "result_list": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "kind",
+     "title",
+     "claim",
+     "condition",
+     "scope",
+     "status",
+     "record_location_list",
+     "topic_list",
+     "source_location_list",
+     "retraction_location",
+     "retraction_note",
+     "target_id",
+     "duplicate_id"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "conclusion",
+       "counterexample",
+       "route",
+       "erratum"
+      ]
+     },
+     "title": {
+      "type": "string"
+     },
+     "claim": {
+      "type": "string"
+     },
+     "condition": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "scope": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "candidate",
+       "partial_review",
+       "chain_review",
+       "formal_verification"
+      ]
+     },
+     "record_location_list": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "topic_list": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "screening",
+        "non_gaussian",
+        "full_law",
+        "stress",
+        "comparison",
+        "two_point",
+        "conformal",
+        "formalization",
+        "other"
+       ]
+      }
+     },
+     "source_location_list": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "retraction_location": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "retraction_note": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "target_id": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "duplicate_id": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  },
+  "unresolved": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

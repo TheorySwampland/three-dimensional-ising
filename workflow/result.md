@@ -66,6 +66,17 @@ result_list:
 4. 写完运行 `check`，再运行 `pin` 记下原文的版本。`check` 报原文已改的记录，复核后 `pin --refresh`。
 5. `build` 生成列表与覆盖，提交 `result/` 中的改动。
 
+## Packet
+
+批量的语义抽取按 ising-dag 任务的旧法切成小包，交给 `config/result.yaml` 的 `extraction` 所指账号与模型，不用 Claude 的子代理：
+
+1. `packet --unit <单元>`：从单元入口及其一级索引页链接的原文中，取写出结果的各节为输入项，每包至多 3 份原文、60 项，分母固定；已被记录引用或已入台账的原文不再切入。包写在 `result/packet/<单元>-<序号>.md`。
+2. `run <包>`：每包单独只读运行一次 `codex exec`，禁用子代理，不续派，按 `config/result-packet.schema.json` 输出 JSON；单路串行。
+3. `ingest`（`run` 结束时自动执行）：合并为 `result/record/<单元>.yaml` 的记录并去重 ID，把逐项处置与 token 用量记入 `result/packet/ledger.jsonl`。合并、去重与入库只由工程者做。
+4. 每批开始时记下账号的周余额度；共享账号的降幅不算作抽取实耗，实耗以台账中的 token 为准。批次的上限与停点由协调者给定，停下时保存台账与断点，不续派。
+
+复核惰性进行：只在具体疑点、冲突、关键依赖或交付时核必要部分；工程检查照常，标签不自动升级证据。
+
 ## Boundary
 
 * 只读原文，不改研究目录；研究端照常在各自目录写作。

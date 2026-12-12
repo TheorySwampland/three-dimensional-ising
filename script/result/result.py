@@ -33,10 +33,19 @@ Commands:
                       commits; result/COVERAGE.out.md, the coverage of each source and unit; and result/result.json.
                       --dry-run only prints what would change.
     status            Print the counts of the three layers and the time of the index.
+    packet --unit U   Cut the next packet of unit U for semantic extraction: the result sections of the documents its
+                      entry links to, at most the document and item limits of config/result.yaml, leaving out
+                      documents that records already cite or earlier packets covered. Writes result/packet/<name>.md.
+    run <packet>      Run one packet with codex exec, read-only and without subagents, in the account home, model and
+                      effort of config/result.yaml, then ingest its output. One packet at a time.
+    ingest <packet>   Turn the JSON output of a packet into records of result/record/<unit>.yaml, keeping IDs unique,
+                      and log the packet with its dispositions and token use in result/packet/ledger.jsonl.
 """
 
 import argparse
 import datetime
+import os
+import time
 import difflib
 import hashlib
 import json
@@ -650,6 +659,187 @@ def command_status(argument):
     return 0
 
 
+# Extraction
+
+
+PACKET = OUTPUT / "packet"
+LEDGER = PACKET / "ledger.jsonl"
+RUN = OUTPUT / ".cache" / "run"
+EXTRACTION = CONFIG["extraction"]
+RESULT_HEADING = re.compile(EXTRACTION["heading"], re.I)
+
+
+def ledger():
+    return [json.loads(line) for line in LEDGER.read_text().splitlines() if line.strip()] if LEDGER.exists() else []
+
+
+def unit_root(unit):
+    """(repository, path of the unit in it) from the index."""
+    db = connect()
+    row = db.execute("SELECT repository, path FROM document WHERE unit = ? ORDER BY length(path) LIMIT 1",
+                     (unit,)).fetchone()
+    if not row:
+        raise SystemExit(f"{unit}: no documents in the index; run index")
+    repository, path = row
+    parts = Path(path).parts
+    return repository, str(Path(*parts[:parts.index(unit) + 1]))
+
+
+def command_packet(argument):
+    repository, root = unit_root(argument.unit)
+    base = REPOSITORY[repository]
+    entry = next((base / root / n for n in ("ATTEMPT.md", "ENTRY.md", "README.md") if (base / root / n).is_file()), None)
+    if entry is None:
+        raise SystemExit(f"{argument.unit}: no entry document")
+    cited = {(parse(x) or {}).get("path") for _, _, r in load_records() for x in r.get("source_location_list") or []}
+    done = {item.split("#")[0] for row in ledger() for item in row.get("item", [])}
+    order = []
+
+    def follow(document, depth):
+        """Documents of the unit that a document links to; index pages are followed one level further."""
+        for target in re.findall(r"\]\(([^)#\s]+\.md)(?:#[^)]*)?\)", document.read_text(errors="replace")):
+            path = (document.parent / target).resolve()
+            try:
+                relative = path.relative_to((base / root).resolve())
+            except ValueError:
+                continue
+            key = f"{root}/{relative.as_posix()}"
+            if path.is_file() and key not in order:
+                order.append(key)
+                if depth and path.name in ("result.md", "INDEX.md", "REFERENCE.md", "README.md"):
+                    follow(path, depth - 1)
+
+    follow(entry, 1)
+    order.append(f"{root}/{entry.name}")
+    items, documents = [], []
+    for key in order:
+        if key in cited or f"{repository}/{key}" in done:
+            continue
+        file = base / key
+        heads = entries(file, file.read_text(errors="replace"))
+        chosen = [e for e in heads if RESULT_HEADING.search(e[1])]
+        if not chosen and file.name not in ("FORUM.md", "HANDOFF.md", "RECOVERY.md", "RESUME.md"):
+            chosen = heads[:1]  # a document without result headings is read whole; a discussion log only where it states results
+        if not chosen:
+            continue
+        if documents and (len(documents) >= EXTRACTION["document"] or len(items) + len(chosen) > EXTRACTION["item"]):
+            break
+        documents.append(key)
+        items += [f"{repository}/{key}#{e[0]}" for e in chosen[:EXTRACTION["item"]]]
+    if not items:
+        print(f"{argument.unit}: nothing left to pack")
+        return 0
+    number = 1 + sum(1 for row in ledger() if row["unit"] == argument.unit) + \
+        len(list(PACKET.glob(f"{argument.unit}-*.md"))) if PACKET.exists() else 1
+    name = f"{argument.unit}-{number:02d}"
+    while (PACKET / f"{name}.md").exists():
+        number += 1
+        name = f"{argument.unit}-{number:02d}"
+    text = (ROOT / "template" / "result-packet.md").read_text().format(
+        packet=name, unit=argument.unit, repository_path=Path(base).relative_to(RESEARCH).as_posix(),
+        count=len(items), items="\n".join(f"* `{x}`" for x in items))
+    PACKET.mkdir(parents=True, exist_ok=True)
+    (PACKET / f"{name}.md").write_text(text)
+    print(f"result/packet/{name}.md: {len(documents)} documents, {len(items)} items")
+    return 0
+
+
+def usage(events):
+    """The token use of a codex exec run, from its JSON event stream."""
+    total = {}
+    for line in events.read_text(errors="replace").splitlines() if events.exists() else []:
+        try:
+            event = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        found = event.get("usage") or (event.get("msg") or {}).get("info", {}).get("total_token_usage") \
+            if isinstance(event, dict) else None
+        if isinstance(found, dict):
+            total = found
+    return total
+
+
+def command_run(argument):
+    packet = PACKET / f"{argument.packet}.md"
+    if not packet.is_file():
+        raise SystemExit(f"no packet {packet}")
+    if any(row["packet"] == argument.packet for row in ledger()):
+        raise SystemExit(f"{argument.packet} is already in the ledger")
+    out = RUN / argument.packet
+    out.mkdir(parents=True, exist_ok=True)
+    command = ["codex", "exec", "-m", EXTRACTION["model"], "-c", f"model_reasoning_effort={EXTRACTION['effort']}",
+               "-s", "read-only", "--disable", "multi_agent_v2", "--disable", "multi_agent", "-C", str(ROOT),
+               "--output-schema", str(ROOT / "config" / "result-packet.schema.json"), "-o", str(out / "output.json"),
+               "--json", packet.read_text()]
+    env = dict(os.environ, CODEX_HOME=str(Path.home() / EXTRACTION["home"]))
+    started = time.time()
+    with open(out / "events.jsonl", "w") as events:
+        try:
+            subprocess.run(command, env=env, stdout=events, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                           timeout=60 * (EXTRACTION["minute"] + 5))
+        except subprocess.TimeoutExpired:
+            print(f"{argument.packet}: timed out")
+    (out / "time.json").write_text(json.dumps({"started": started, "finished": time.time()}))
+    if not (out / "output.json").is_file():
+        raise SystemExit(f"{argument.packet}: no output; see {out / 'events.jsonl'}")
+    argument.output = None
+    return command_ingest(argument)
+
+
+def command_ingest(argument):
+    out = RUN / argument.packet
+    output = Path(argument.output) if getattr(argument, "output", None) else out / "output.json"
+    data = json.loads(output.read_text())
+    unit = argument.packet.rsplit("-", 1)[0]
+    repository, root = unit_root(unit)
+    file = RECORD / f"{unit}.yaml"
+    head = yaml.load(file.read_text(), Loader=LOADER) if file.exists() else None
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec="seconds")
+    if not head:
+        head = {"unit": f"{repository}/{root}", "extraction": {"method": "semantic_extraction",
+                                                                 "model": EXTRACTION["model"], "extracted_at": now},
+                "result_list": []}
+    taken = {r["id"] for _, _, r in load_records()} | {r["id"] for r in head["result_list"]}
+    rename = {}
+    for item in data["result_list"]:
+        new = item["id"]
+        k = 2
+        while new in taken:
+            new = f"{item['id']}-{k}"
+            k += 1
+        rename[item["id"]] = new
+        taken.add(new)
+    for item in data["result_list"]:
+        record = {"id": rename[item["id"]], "kind": item["kind"], "title": item["title"], "claim": item["claim"]}
+        for key in ("condition", "scope"):
+            if item.get(key):
+                record[key] = item[key]
+        record["verification"] = {"status": item["status"], "record_location_list": item["record_location_list"]}
+        record["topic_list"] = item["topic_list"] or ["other"]
+        record["source_location_list"] = item["source_location_list"]
+        if item.get("retraction_location"):
+            record["retraction"] = {"location": item["retraction_location"], "note": item.get("retraction_note") or ""}
+        for key in ("target_id", "duplicate_id"):
+            if item.get(key):
+                record[key] = rename.get(item[key], item[key])
+        head["result_list"].append(record)
+    file.write_text(yaml.safe_dump(head, allow_unicode=True, sort_keys=False, width=1000))
+    clock = json.loads((out / "time.json").read_text()) if (out / "time.json").exists() else {}
+    action = Counter(d["action"] for d in data["disposition"])
+    row = {"packet": argument.packet, "unit": unit, "model": EXTRACTION["model"], "effort": EXTRACTION["effort"],
+           "item": [d["item"] for d in data["disposition"]], "record": action["record"], "skip": action["skip"],
+           "unresolved": action["unresolved"], "result": len(data["result_list"]), "usage": usage(out / "events.jsonl"),
+           "minute": round((clock.get("finished", 0) - clock.get("started", 0)) / 60, 1) if clock else None,
+           "ingested_at": now}
+    PACKET.mkdir(parents=True, exist_ok=True)
+    with open(LEDGER, "a") as handle:
+        handle.write(json.dumps(row, ensure_ascii=False) + "\n")
+    print(f"{argument.packet}: {len(data['result_list'])} records into result/record/{file.name}; "
+          f"{action['record']} items recorded, {action['skip']} skipped, {action['unresolved']} unresolved; "
+          f"usage {row['usage']}; {row['minute']} min")
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -672,11 +862,19 @@ def main():
                              help="limit to this record file of result/record/, such as a unit whose records are done "
                                   "while others are being written; repeatable")
     sub.add_parser("status")
+    packet = sub.add_parser("packet")
+    packet.add_argument("--unit", required=True)
+    run = sub.add_parser("run")
+    run.add_argument("packet")
+    ingest = sub.add_parser("ingest")
+    ingest.add_argument("packet")
+    ingest.add_argument("--output")
     argument = parser.parse_args()
     global ONLY
     ONLY = getattr(argument, "file", None)
     return {"query": command_query, "index": command_index, "check": command_check, "pin": command_pin,
-            "build": command_build, "status": command_status}[argument.command](argument)
+            "build": command_build, "status": command_status, "packet": command_packet, "run": command_run,
+            "ingest": command_ingest}[argument.command](argument)
 
 
 if __name__ == "__main__":

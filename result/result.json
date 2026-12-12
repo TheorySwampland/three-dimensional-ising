@@ -783,6 +783,1470 @@
    }
   },
   {
+   "claim": "在三维最近邻临界零场无限体积自由态中，取固定非负非零、支撑分离的光滑紧支窗 u₀,v₀。令 A_R(f)=R⁻³∑ᵢf(i/R)σᵢ，D(R)=E[A_R(u₀)A_R(v₀)]，F_f(t)=D(eᵗ)⁻ⁿᐟ²E∏ᵢA_{eᵗ}(fᵢ)。存在有限组窗表 P 及 q,ρ>0、t₀。以 tⱼ=j log 2，记 dⱼ=max_{h∈P,k∈{2,3}}|F_h(tⱼ+log k)−F_h(tⱼ)|，则 t≥t₀ 时 |F′_f(t)|≤C_f[e⁻ᑫᵗ+sup_{j:tⱼ≥t₀}e^{−ρ|t−tⱼ|}dⱼ]。dⱼ→0 足以使各实际切线分别尺度协变。∑ⱼdⱼ<∞ 足以得到完整 Comparator C，即在固定正探针方差单位下沿全部正实格距得到同一非零整场弱极限及全部混合矩，任一其他确定正单位下的非零弱切线仅差正常数。",
+   "condition": "采用原格幂精度导数上盖、迹窗、奇磁投影统一余量、远端偶混合、峰列构造与双向径向谱、两磁系数与逐环微分、整体变形单射性。恢复固定题面单位的全律另用原格探针论证与有号图样奇投影。共同候选输入包括全尺度平方泡、严格滑动幂界、接线臂、内点比较与错配屏蔽。速度估计不预设实际切线有尺度律。dⱼ→0 和绝对可和分别是附加充分条件，原文尚无可和估计。",
+   "id": "finite-moment-speed",
+   "kind": "conclusion",
+   "scope": "同一原格。有限表只在二幂尺度取样，比较倍率 2、3。上盖适用于每组固定、两两分离的光滑紧支磁窗和任意固定偶阶，奇阶恒零。有限表及其阶数尚未显式给出。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/variation/speed.md#有限个原格磁矩的两种倍率差控制全部阶的速度@1e774c657353",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#固定原格的比较@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量@0a47ab110d1e"
+   ],
+   "title": "有限磁矩的二倍与三倍差控制各阶速度",
+   "topic_list": [
+    "comparison",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对实际磁场切线 X，开线段内的逆质量迹缺陷有实解析密度，磁质量测度可以有奇异部分。若开段缺陷在非空开集上消失，则单磁波上的截锥长度平方压缩型等于真实磁质量导数能量型，即 ‖ΛJf‖²=∫|f′(M)|²dρ_X(M)，其中 Λ 为截锥内部长度算子，J 为单磁波嵌入，ρ_X 为真实磁质量。",
+   "condition": "真面移动截锥、磁质量支撑及线段缺陷分布的候选输入。型等式另需开段缺陷在非空开集上为零。",
+   "id": "single-tangent-segment",
+   "kind": "conclusion",
+   "scope": "任一条实际切线，开段内部，无需幂律或磁权平均。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/single.md#单条切线的线段公式与磁质量导数@a5fdb40859df"
+   ],
+   "title": "单条切线的线段缺陷反演",
+   "topic_list": [
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "单位距离二点归一的伸缩轨道，其短距端和长距端的每个二点聚点均为纯幂二点。",
+   "condition": "单条磁质量及如下未证的 Bernstein 上盖：对每条实际切线 X 及 Fourier 支撑在 [−R,R] 的偶 Schwartz 函数 f，有 ∫|f′|²dρ_X≤R²∫|f|²dρ_X。",
+   "id": "bernstein-power-endpoints",
+   "kind": "conclusion",
+   "scope": "二点轨道两端的聚点。结论限于二点函数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "偶频带上盖给出纯幂二点聚点",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "三维最近邻单位耦合临界零场无限体积自由态中，若每条单位轴距二点归一的实际切线的线段缺陷在所有开段内消失，则固定探针方差归一的整场沿全部正实格距收敛，全部混合矩收敛，其他正确定单位下的非零切线只差正常数。可将开段消失放宽为每条切线的截锥长度型 ‖Λ_XJ_Xf‖² 不小于真实磁质量导数能量 ∫|f′|²dρ_X。",
+   "condition": "上述两个充分条件均待证。采用单条线段公式、单磁谱支撑、对数条带、02 的端点回归、标量支撑和平衡，以及 07 的全体有尺度律时排慢漂移并选定整场的候选桥梁。",
+   "id": "segment-selects-law",
+   "kind": "conclusion",
+   "scope": "型不等式对每条实际切线及偶 Schwartz 测试。无需事先证明磁权概率的支撑覆盖全部切线，也无需预先知道各切线的磁维数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#本轮研究@0a47ab110d1e",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/selection.md#每条线段内部无缺陷足以选择整场@2774200c0ad9"
+   ],
+   "title": "逐切线开段无缺陷足以选择整场",
+   "topic_list": [
+    "full_law",
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若内读数 F 自旋翻号偶、关于过盒心的坐标镜为奇，外读数 H 远离该盒，则原格内外配对绝对值由 C(r/R)(q_R/q_r)E|F|E|H| 控制，其中 r、R 是内外尺度，q_s=Eσ₀σ_{⌊s⌋e₁}。",
+   "condition": "采用所引原格内外比较与镜面折叠输入。",
+   "id": "mirror-odd-mixing",
+   "kind": "conclusion",
+   "scope": "三维最近邻临界零场自由原格，外读数可为任意可积读数，内外尺度充分分离。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "镜像奇的偶读数多得一次距离比",
+   "topic_list": [
+    "screening",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "给定实际尺度协变磁切线 X，令 M_X 为自旋翻号偶、O(3) 标量、径向能量三的实空间。若 v∈M_X 的两磁系数为零，且对任意有限组支撑两两分离的光滑紧支磁窗，∫_{ℝ³}⟨O_v(z)∏ᵢX(fᵢ)⟩d³z=0，则 v=0。两磁系数非零的方向在约去相同单腿接触后可由二点倍率读出。",
+   "condition": "尺度律，径向量子化、维数三标量谱及两磁系数输入。零两磁系数分支采用互异点的两磁插入消失、磁点碰撞可积性及带噪报告远尾和局部化。非零分支采用两磁系数稿的二点倍率读数。",
+   "id": "integrated-marginal-injectivity",
+   "kind": "conclusion",
+   "scope": "只在给定的一条实际切线上。整体积分为全空间常权积分，磁窗两两分离。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/variation/injective.md#整体变形能检出所有维数三的偶标量@c9379b849a95"
+   ],
+   "title": "整体积分能检出两磁系数为零的边际标量",
+   "topic_list": [
+    "comparison",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若所有实际磁切线各有尺度律而固定探针方差归一的完整全律唯一性仍失败，则每条切线的翻号偶 O(3) 标量径向能量三空间 M_X 非零，而且至少一条切线有非零 v∈M_X 与所有两磁点态正交。",
+   "condition": "所有实际切线各有尺度律。采用原格幂精度、孤立判据及能带所列原格、共形、球面候选输入。",
+   "id": "drift-marginal-obstruction",
+   "kind": "route",
+   "scope": "M_X 非零的量词覆盖所有实际切线。不可见方向的量词是至少一条切线，且不可见性限于两磁态。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "全律漂移需要二点不可见的边际方向",
+   "topic_list": [
+    "full_law",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若所有实际磁切线各有尺度律，且一处没有能量三的翻号偶 O(3) 标量态，则磁场律唯一。存在 A>0、Δ∈(1/2,3/4)，对固定分离双窗的原格二点，纯幂 R⁻²Δ 归一后以正幂速度趋向 A∬u(x)v(y)|x−y|⁻²Δdxdy。每组固定分离磁窗的纯幂归一磁矩也有依窗组而定的正幂速度。",
+   "condition": "全部实际切线各有尺度律，至少一条 M_X=0。采用平移配对幂界、孤立判据及原格幂精度稿的输入。恢复母题所需纯幂单位时另用全尺度非高斯性、OS 与共形提升的工作稿。",
+   "id": "zero-marginal-power-rate",
+   "kind": "conclusion",
+   "scope": "原格渐近与各组固定分离窗。二点公式使用固定非负非零光滑紧支分离双窗。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "一条切线无边际标量时的纯幂速度",
+   "topic_list": [
+    "full_law",
+    "two_point",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对 Xᵢ,Yᵢ→Z 两列尺度协变的实际磁切线，令 G_X(z)=∑_{n≥1}z^{n−1}E_X[A₀Bₙ]，球壳按各自磁维数伸缩，径向步长 L=4，A、B 是分别取翻号偶及正交群平均的壳内分离磁窗乘积。以局部两律距离 dᵢ 归一的 (G_{Xᵢ}−G_{Yᵢ})/dᵢ 在 Z 的径向谱极点以外局部一致有界。若 Z 的径向能量三偶标量重数局部最小，子列极限在 e^{3L} 至多有一阶极点。",
+   "condition": "采用两律局部范数或加强范数、固定盒报告观测精度、有限域归一密度差紧性、球壳传递和三壳条件协方差残差。单极点结论另需重数局部最小。",
+   "id": "radial-secant-pole",
+   "kind": "conclusion",
+   "scope": "共同极限附近选定的两列实际切线及子列极限，壳内分离固定测试。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较@0a47ab110d1e"
+   ],
+   "title": "邻近尺度协变切线的球壳割线极点界",
+   "topic_list": [
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在能量三偶标量重数局部最小的共同极限 Z，邻近两条不同尺度协变实际切线的分离磁矩差商沿所选子列由同一个非零 v∈M_Z 的有限部分表示，且三点型 C_Z(w,v,w′)=0 对所有 w,w′∈M_Z 成立。若每条实际切线都具尺度律，只需一处 dim M_Z≤1，即得到固定探针方差归一的完整全律唯一性。",
+   "condition": "两条不同切线采用所选非零割线窗口、预解式极点界及三点有限部分。一维消漂另采用原格对切线的割线比较及一维消漂稿。全部实际切线的尺度律和所需重数界待证。",
+   "id": "secant-cubic-kernel",
+   "kind": "conclusion",
+   "scope": "三点核约束沿选出的两切线割线子列。一维判据同时使用两切线间与原格对切线的比较。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较@0a47ab110d1e"
+   ],
+   "title": "非零割线的三点约束与一维消漂判据",
+   "topic_list": [
+    "full_law",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设同一分离双窗归一的 Pᵢ,Qᵢ→X，Pᵢ 为原格或尺度协变切线，Qᵢ 有尺度律。令 dᵢ 为加强局部距离，v∈M_X 为归一割线态，wᵢ∈M_{Qᵢ} 趋于 w。以 A_Q(P)[w] 表 Q 下每单位体积的对数密度差与能量三标量 O_w(∞) 的配对，Pᵢ′ 为 Pᵢ 二倍伸缩后重新双窗定标的同一模型。则 [A_{Qᵢ}(Pᵢ′)[wᵢ]−A_{Qᵢ}(Pᵢ)[wᵢ]]/dᵢ²→2π log 2·C_X(w,v,v)，C_X 是 ∞、0、e₁ 三处的标量三点型。",
+   "condition": "Qᵢ 及共同极限 X 有尺度律。采用无穷远坐标、加强局部范数的共同窗口和场单位接近、选定割线与球面配对、逐格揭示、增益变动、条件对数恒等式及球面投影。原格分支 dᵢ≥tᵢ⁻³，tᵢ 为对数格宽分母，格胞相位在取条件对数差后平均。无穷远态对带尾读数的换序及二次比较的条件旧数据和取极限次序待重点复核。",
+   "id": "one-step-quadratic",
+   "kind": "conclusion",
+   "scope": "共同窗口内的选定子列及二倍重定标的一步变化。坐标按空间密度与带尾局部读数定义。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/beta/step.md#双窗定标原格的一步二次变化@fca806b76946"
+   ],
+   "title": "双窗重定标后二倍伸缩的一步二次式",
+   "topic_list": [
+    "comparison",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若全部实际切线各有尺度律，一处能量三偶标量空间 M_X 恰为二维且三点型 C_X 非零，就足以得到完整全律唯一性。更一般地，在重数局部不变时，若三点型第一槽核 K 一维，且 y∈K⊥ 中 C_X(y,y,·)=0 只可能 y=0，也得到完整全律唯一性。",
+   "condition": "全部实际切线各有尺度律。采用局部坐标与法向速度、一步二次式及二维定号或三次型单调函数的候选推导。高维核另需内部图条件。实际谱满足这些条件待证。",
+   "id": "cubic-form-selection",
+   "kind": "conclusion",
+   "scope": "判据以一处实际切线的局部谱和邻域为输入，结论针对原格完整 Comparator C。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化@0a47ab110d1e"
+   ],
+   "title": "三点型的二维及高维全律判据",
+   "topic_list": [
+    "full_law",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "令 M_X 为尺度协变实际磁切线 X 的能量三偶标量空间，K_X 为其三点型第一槽的核。当 dim M_X、dim K_X 均局部常数时，趋向 X 的任一非零割线方向 v 属于 K_X，并对 p,q∈K_X、u∈M_X 有 FP∫⟨O_v(z)O_p(x₁)O_q(x₂)O_u(x₃)⟩_X d³z=0。",
+   "condition": "相比较的实际切线均具尺度律，采用多球预解式、同时留数和四点有限部分的候选推导。两项重数均须局部常数。",
+   "id": "secant-four-point",
+   "kind": "conclusion",
+   "scope": "邻近尺度协变实际切线的割线方向。有限部分在三个互异固定外点各自作球挖孔。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验@0a47ab110d1e"
+   ],
+   "title": "边际割线的四点有限部分约束",
+   "topic_list": [
+    "comparison",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "取单位实态 v,p∈M_X，v 在三点型第一槽核内，令 V=O_v、P=O_p。对 F(x)=⟨P(∞)V(e₁)V(x)P(0)⟩，只把 e₁ 处的球挖孔换为 |log|x||>ε 的径向时间截断，所得积分有限部分比球挖孔有限部分多 9/(8πC_T)，C_T 是应力二点系数。该项进入对应的径向谱和式。",
+   "condition": "采用自旋二单纯性的候选结论，即能量三的翻号偶极张量只有一份应力。若不用该输入，按全部自旋二初级态相加。另用径向空间、低能谱及分离展开。",
+   "id": "stress-cutoff-correction",
+   "kind": "conclusion",
+   "scope": "尺度协变切线上的指定四点配对，三处外点为 0、e₁、∞。先处理零和无穷远处的积分，只改 e₁ 的截断。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/spectrum/slice.md#将四点有限部分换成径向时间截断时的应力项@cfe539492084"
+   ],
+   "title": "径向时间截断的应力修正项",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "以 F 为检出全部能量三偶标量的 m 枚磁读数，U 为扣除各长度纯增益后的中心单元读数。对系数有界且和为零的固定有限组合 D，有 ‖DU‖≤C(d²+|DF|)，d 为共同局部窗口内的模型比较距离。",
+   "condition": "共同窗口、同一边际重数、中心振幅稿规定的逐长度纯增益扣除及有限组仿射余量候选输入。",
+   "id": "affine-cell-remainder",
+   "kind": "conclusion",
+   "scope": "固定有限组合与共同局部窗口内的中心单元。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "有限仿射组合的中心单元余量",
+   "topic_list": [
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "以检出全部边际标量的固定磁读数 F 定坐标 v=T_Q⁻¹((P−Q)F)，其中 T_Q 是参考切线边际态到 F 的线性读出。原格 P 二倍伸缩并重作双窗定标得 P′。对参考切线 Q 的边际态 w，无穷远密度配对满足 A_Q(P′)[w]−A_Q(P)[w]=2π log 2·C_Q(w,v,v)+O(d³)，v 未除以两律距离 d。三阶量有以旧报告为条件、用小格对数差及其一次近似写成的局部公式。",
+   "condition": "参考切线边际重数不变。采用固定模型的一次 Taylor、虚拟一次变分、固定模型二次型、读出变化及三次余项的候选输入。",
+   "id": "one-step-cubic-remainder",
+   "kind": "conclusion",
+   "scope": "共同局部窗口中的二倍一步变化，使用参考切线自身的三点型和中心化报告。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化@0a47ab110d1e"
+   ],
+   "title": "参考切线坐标中的一步三次余项",
+   "topic_list": [
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在固定磁坐标中，归一二阶余项只依赖已实现方向的对称平方，故一步三次极限 B_X 是三次齐次多项式在可实现方向上的限制。若所有实际切线各具尺度律、完整全律唯一性失败，且 X 的边际空间为二维、四点有限部分非零，以 τ 为该四点型第一槽核的单位向量、n 为法向单位向量，则 B_X(xτ+yn)=by³τ。另在三点型 C_{Qᵢ}=C_X=0 且重定标一步后局部增量变化为 o(dᵢ²) 的列上，候选系数为 ⟨w,B_X(v)⟩=(2π log 2/3)D_X(w,v,v,v)，其中 D_X 是固定外点 ∞、0、e₁ 的球挖孔四点有限部分。",
+   "condition": "采用固定域和单格二阶识别、三次方向、三次速度上盖与法向定号。外圈系数另用逐格三次变化、近对配平及三次外圈。随机局部掩膜的二阶传递、两近点低谱相消、球截断下的余项换序及更换数据格的边界待复核。",
+   "id": "cubic-direction-identification",
+   "kind": "conclusion",
+   "scope": "多项式识别限于可实现方向。系数公式限于所列退化三点型和小局部增量的比较子列。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验@0a47ab110d1e"
+   ],
+   "title": "可实现方向上的三次速度与四点系数",
+   "topic_list": [
+    "comparison",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若所有实际磁切线各有尺度律，一条切线有二维能量三偶标量空间、三点型恒零而球有限部分四点型 D_X 非零，则完整全律唯一。因而在同一总前提下，若全律唯一性失败，任一二维边际切线的三点型和四点有限部分均为零。多维版本在边际重数局部不变、邻域三点型恒零、四点型第一槽核一维且去核后无非零临界方向时，同样给出完整全律唯一性。",
+   "condition": "所有实际切线各有尺度律。采用邻近切线割线、三次外圈及其候选输入，尤其单格二阶识别、逐格三次变化、低阶配平。多维版本要求邻域内重数不变及三点型恒零。高维核另需内部图条件。二维判据不需自旋二单纯性。",
+   "id": "quartic-form-selection",
+   "kind": "conclusion",
+   "scope": "四点型取球挖孔有限部分。判据仍容许三点型与四点型同时退化。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/beta/exclude.md#二维边际空间下的四点判据@c63a91b21548"
+   ],
+   "title": "退化三点型时的四点全律判据",
+   "topic_list": [
+    "full_law",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "给定尺度协变实际切线 Q，若其能量三偶标量三点型对每个非零 y 满足 C_Q(·,y,y)≠0，取 p=2。若 C_Q=0 且球有限部分四点型对每个非零 y 满足 D_Q(·,y,y,y)≠0，取 p=3。以固定盒加噪报告密度差和双窗倍率误差定义距离 b(t)。若 b(t)≥cδ，则在以 t 为中心、两边各长 Bδ^{1−p} 的整个对数区间内无法保持 b≤δ。停留区间内距端点 D 处，固定磁矩差由 C(1+D)^{−1/(p−1)} 控制。充分小邻域内的完整双向伸缩轨道只有 Q。原格若反复离开，产生两条单侧趋近轨道。",
+   "condition": "只给参考切线 Q 尺度律。采用固定模型 Taylor 与三次余项，p=3 时另用局部二阶识别与三次外圈。内部轮廓与返回分别用对应候选推导。两磁方向消去另需立方容量共同最大点。原格最终始终停留在该邻域尚未得到。",
+   "id": "local-residence",
+   "kind": "conclusion",
+   "scope": "给定单条参考切线的充分小邻域及选定停留区间。B 依赖 c、Q。原格另有起始时间下限，端点距离至多取对数时间的一半。反复外出返回与更快的单侧趋近仍开放。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#只固定一条有尺度律的切线@0a47ab110d1e"
+   ],
+   "title": "一条尺度协变切线附近的停留时间",
+   "topic_list": [
+    "comparison",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "临界最近邻零场自由半空间中，以底面点为心，1≤r<R 的贴壁接线臂满足 d(r,R)≤C(r/R)^{1+κ}，κ>0。双副本奇奇算子范数 m_H(r,R) 与 (r/R)³ 可比。",
+   "condition": "严格壁臂使用唯一性工作稿的表面一次幂候选输入及两组分开钉正的磁化轮廓。三次量级采用表面上盖及精确下盖，后者要求完整自由平底。",
+   "id": "free-wall-arms",
+   "kind": "conclusion",
+   "scope": "最近邻原格自由半空间。三次上盖允许厚度至多 r 的底层内部减键。下盖限完整自由平底。无需尺度律。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择@0a47ab110d1e"
+   ],
+   "title": "自由壁接线臂严格幂和偶通道三次量级",
+   "topic_list": [
+    "screening",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "令 g_R=(Eσ₀σ_{⌊R⌋e₁})¹ᐟ²，Y_{R,h}(f)=(R²g_R)⁻¹∑ₓf(x/R)σ_{(x,h)}。存在共同常数 c_∂>0，使 E_full exp(Y_{R,0}(f))−1=c_∂∑_{h,i}Cov_H(εᵢ,exp(Y_{R,h}(f)))+O_f(R⁻η)，其中 H 是自由半空间，εᵢ 是平移后的表面键读数。整层标定也适用于远离自由面的通常支撑，其形状余项含平方项。",
+   "condition": "采用自由壁偶通道三次量级、半环带正消息收缩、单键与整层位移标定和逐层恢复的候选输入。",
+   "id": "wall-layer-recovery",
+   "kind": "conclusion",
+   "scope": "固定最近邻临界原格，使用全格平面磁窗或有自由面缓冲的支撑。总响应的跨格宽选择仍待证。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择@0a47ab110d1e"
+   ],
+   "title": "自由壁逐层磁响应恢复全格平面矩",
+   "topic_list": [
+    "comparison",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在固定自由半空间内，以一条固定表面键 ε₀ 定 U_{n,R}(f)=∑_{h≥0,i∈ℤ²}Cov_H(ε₀,A_R^{i,h}(f)ⁿ)，A_R^{i,h}(f) 是平面窗的未归一自旋和，移到高度 h 并水平平移 −i。固定非负非零参考平面窗 ψ。完整全律唯一性等价于对每个固定偶阶 n≥2 和非负紧支平面窗 f，U_{n,R}(f)/U_{2,R}(ψ)^{n/2} 随正实 R→∞ 收敛。",
+   "condition": "采用逐层公式的复参数版、Wick 矩决定性、平面迹二阶逼近及整张单面的联合律重建整场的候选输入。响应比收敛待证。",
+   "id": "wall-response-selector",
+   "kind": "conclusion",
+   "scope": "同一张自由半空间原格和同一固定表面键。要求全部偶阶及全部正实观测宽度。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/selector.md#不用原格二点定标的一条表面键判据@fbe47182f254"
+   ],
+   "title": "固定表面键的总响应比等价于整场选择",
+   "topic_list": [
+    "full_law",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "令 ξ 为真实全格平面自旋，Kᵢⱼ 为给定 ξ 后上半空间第一层的条件协方差。尺度 s 面块内，将距离在 [s,2s) 的 ξᵢξⱼKᵢⱼ 乘绝对值至多一的任意确定权后求和，二阶矩为 O(s⁻ε)。面积版本允许先中心化再带一阶距离权。",
+   "condition": "采用折叠臂、符号和、两站交叉比及面积版的候选输入。",
+   "id": "folded-plane-signed-sum",
+   "kind": "conclusion",
+   "scope": "真实未形变平面、第一层、指定距离带和面块，结论在二阶矩意义下。形变后波泛函的同类上界尚缺。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "真实平面条件协方差的带符号二次界",
+   "topic_list": [
+    "screening",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "将三维临界零场原格一张整面的跨面键从 β_c 改为 β_c+u_R，−β_c≤u_R≤0。保持原磁单位，一枚正平面窗的方差趋零，当且仅当 |u_R|R²p_R→∞，p_R 为从单位尺度到 R 的全格热传递。",
+   "condition": "采用磁迹窗口及全格热传递的候选推导。弱接缝与有序图的远图样、有号磁窗比较分别采用对应输入。",
+   "id": "seam-trace-threshold",
+   "kind": "conclusion",
+   "scope": "整面同幅减键，原磁单位下的一枚正窗。两侧全部预测独立及固定降幅下体律分离尚开放。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#其它跨尺度比较@0a47ab110d1e"
+   ],
+   "title": "整面减键的磁迹消失窗口",
+   "topic_list": [
+    "comparison",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在观测尺度 s 的有限格盒 D 内，以 S_D 为全局格点平移的带噪局部分数，P 为低模投影，Y 为实际带噪观测。对低模测试 f(PY) 和独立于盒内白噪的原自旋读数 G，配对满足 |E[S_D(Y)f(PY)G]|≤Cs⁻κ‖f(PY)‖₈‖E[|G|∣σ_D]‖₈。足够远的 G 可用 C E|G| 控制末项。",
+   "condition": "采用有限格稿、候选有号次高斯估计与区域相对密度界。格盒在 s 单位中的半宽至多 s^ε，掩膜有界且统一分片复杂度。",
+   "id": "translation-score-power",
+   "kind": "conclusion",
+   "scope": "有限格盒内指定低模配对。未积分分数的无权范数仍使用早期稿的对数精度。无需尺度律。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量@0a47ab110d1e"
+   ],
+   "title": "原格平移分数的配对幂精度",
+   "topic_list": [
+    "comparison",
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在实际欧氏磁切线上，盒内光滑形变的一阶带噪对数似然响应对远端观测改动有任意幂小的误差，单元新增真实观测按顺序平均。应力局部点态对球外资料的条件上盖为 CR⁻³，短距空间 V_d 满足 dim V_d≤exp(C(1+d)^{2/3})。",
+   "condition": "采用切线与格点基本输入中除尺度协变以外的部分，包括欧氏不变性、分离正则性、严格双边幂界、矩紧性、Wick 上盖、碰撞估计、局部似然及错配屏蔽。远端比较保留半径和厚度可比的完整观测壳，并使用原文允许的共同信号、噪声及掩膜耦合。",
+   "id": "local-stress-response",
+   "kind": "conclusion",
+   "scope": "单条实际切线。局部响应界在任意固定有限 Lᵖ 中，点态界针对球外资料。无需尺度律。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力@0a47ab110d1e"
+   ],
+   "title": "局部形变响应的远端误差和点态界",
+   "topic_list": [
+    "stress",
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对任一实际欧氏磁切线，存在与任意固定阶磁窗配对的对称应力混合 Schwinger 分布。对紧支位移场 v，将应力与其对称梯度积分，得到磁窗的平移 Ward 响应，包含应力与磁腿的接触项，并允许磁窗重叠和重复。在给定磁矩子列上，可由一列物理支撑直径趋零、与磁阶和磁窗无关的单份原自旋张量实现这些混合极限。多处相异张量可分别去噪，有分离实解析核、反射正性和严格正的无迹反射读数。",
+   "condition": "采用基本格点输入、实际欧氏切线及其双边幂界、局部微分与单元响应、双重替换、列和、去噪、任意磁阶接触、原格实现及分离核等候选推导。平移归一化取局部单位参数 Δ₀=0。",
+   "id": "translation-ward-stress",
+   "kind": "conclusion",
+   "scope": "极限分布和同一磁子列上的实现。张量与磁腿有接触公式，多张量结论限张量支持相互分离。张量相互碰撞的全套接触分布尚未构造。这是带平移荷的极限应力及其平移 Ward 响应，不是逐格精确守恒的格点应力；ward、contact、lattice 各步不预设尺度律。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力@0a47ab110d1e",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/stress/lattice.md#同一磁场子列上的原自旋插入@fe9c753281c0"
+   ],
+   "title": "同一磁子列上的极限应力和平移 Ward 公式",
+   "topic_list": [
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "给定一条实际磁切线 X 的分离应力，设 Θ=tr T，b_X(t)=⟨Θ(0)Θ(te₁)⟩。b_X 非负、非增、实解析，由 Ct⁻⁶ 上盖。某个 t>0 处 b_X(t)=0，等价于全部分离迹磁插入消失，等价于 X 按同一磁维数尺度协变，也等价于各阶分离磁矩按该维数 Möbius 协变。",
+   "condition": "采用分离应力插入及反射正性、分离解析性、奇磁秩一比较和小环带伸缩荷的候选输入。一般实际切线的单位距离迹二点为零尚待证。",
+   "id": "trace-two-point-criterion",
+   "kind": "conclusion",
+   "scope": "任一给定实际切线，迹二点为分离插入。可选单位距离作判据。判据只判定这一条实际切线，不是全尺度或全律的结论。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/stress/trace.md#一个分离距离上的迹二点判据@f2a203cd5afe"
+   ],
+   "title": "一处迹二点消失等价于单条切线尺度协变",
+   "topic_list": [
+    "stress",
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对实际切线 X，迹二点 b_X(t)=⟨tr T(0) tr T(te₁)⟩ 的积分 ∫_h^R t⁵b_X(t)dt 等于跨面测试中单位面积反射范数的 12/π 倍加 O(1)。",
+   "condition": "采用分离应力、切线紧性及跨面测试候选输入。长区间上的严格改善待证。",
+   "id": "plane-trace-budget",
+   "kind": "conclusion",
+   "scope": "单条切线，单位面积的跨面反射范数与有限距离区间积分。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "跨面反射范数给出迹预算",
+   "topic_list": [
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "令 H>0 为弱齐次场，m(H) 为磁化，s=(Hm(H))⁻¹ᐟ³，e(H)=E_Hε−E₀ε，p_s 为单位到 s 的全格热传递，L 为 L(ε)=1 的热泛函。则 e(H)≍He′(H)≍p_s。对 1≤|x|≪s，正场二点 Q_H(x) 与零场二点 G(x) 的差及其场导数首项分别为 e(H)A(x) 和 e′(H)A(x)，有正幂相对误差，其中 A(x)=L(σ₀σ_x)。A 条件负定，xᵢ≥0、R=|x| 充分大时，ΔᵢA(x)≍(1+xᵢ)q_R/(R²p_R)，q_R 为轴向零场二点。",
+   "condition": "采用热首项、场导数、谱测度或中性场、严格斜率及格点增量的候选输入。移动频带和高阶量的跨格宽比较待证。",
+   "id": "weak-field-thermal",
+   "kind": "conclusion",
+   "scope": "弱正场及热尺度以内的二点首项。增量限指定正坐标方向和充分大的格点距离。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "弱齐次正场的热首项和原格增量",
+   "topic_list": [
+    "two_point",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在任一实际磁切线上，令 U=−κ₄ 为负的四点截断矩。固定非退化四面体的其余五边，第六边 r=|x−y| 满足 0<−∂_rU≤−S₂′(r)S₂(u,v)，其中 S₂ 是真实磁单位的二点函数，u,v 为另两点。",
+   "condition": "采用非退化四面体形状公式的候选推导，无需尺度律。",
+   "id": "tetrahedron-four-point",
+   "kind": "conclusion",
+   "scope": "单条实际切线、非退化构形及真实磁单位。方差归一的无量纲四点比值尚无此定号。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "非退化四面体的第六边四点单调性",
+   "topic_list": [
+    "non_gaussian",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "共面磁点在平面内运动且两两距离均非减时，每个偶阶磁矩及 (−1)^{m−1}κ_{2m} 非增。共面各阶逐边展开的非负项可加强为严格正，含共线分离构形。",
+   "condition": "采用逐边公式、单流删除与虚场，以及严格性所需的有序删图零值传播和避管候选输入。",
+   "id": "planar-moment-monotonicity",
+   "kind": "conclusion",
+   "scope": "共面分离构形，严格展开也覆盖共线分离构形。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "共面磁矩与交错截断矩的逐边单调性",
+   "topic_list": [
+    "comparison",
+    "non_gaussian"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "将压降除以强度平方所得的函数具有完全单调性。",
+   "condition": "采用正场与形状分支的压强稿候选推导。",
+   "id": "normalized-pressure",
+   "kind": "conclusion",
+   "scope": "原文所述压降及其强度参数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "按强度平方归一的压降完全单调",
+   "topic_list": [
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在大小 s 的面片内，同时加入半径 O(r)、相互 r 分离的有界偶扰动。距面片 L≫s 的有界测试 F 与各扰动的条件协方差之和，在二次范数中至多 C‖F‖∞(r/s)^κ(s/L)^{1+κ}。",
+   "condition": "采用真实面偶块候选输入。",
+   "id": "plane-even-block",
+   "kind": "conclusion",
+   "scope": "指定面片、分离块尺度和远端测试，结论在二次范数中。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "真实面上多块偶扰动的条件协方差界",
+   "topic_list": [
+    "screening",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若实际切线的迹二点 b_X(h)=⟨tr T(0) tr T(he₁)⟩ 满足 limsup_{h↓0}h⁶b_X(h)>0，则所有散度不恒为零的平面切向响应，其伴随域只有零。",
+   "condition": "上述短距迹条件，以及边界乘积误差和缩点判据的候选输入。",
+   "id": "tangential-adjoint-obstruction",
+   "kind": "route",
+   "scope": "单条切线和平面切向响应，通量须扣除真空。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "近距迹质量给出切向响应的伴随域障碍",
+   "topic_list": [
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在满足各比较所需键序与共同完整区条件的改键图中，一对宏观磁二点差 o(q_R)、一枚内键差 o(p_R) 与远离改键处整片自旋图样的概率比趋一相联系。q_R、p_R 分别是原格轴向二点和全格热传递。",
+   "condition": "采用有序删图整区图样、热接触、有序接缝的候选推导及各自规定的共同完整区与键序。",
+   "id": "ordered-deletion",
+   "kind": "conclusion",
+   "scope": "有序比较，测试整区与改键处保持分离。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "有序改键图的整区概率比",
+   "topic_list": [
+    "screening",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "整面接缝跨键取 β_c−a/(R²p_R) 时，保持有界且彼此正距的参数产生严格分离，其中 p_R 为单位尺度到 R 的全格热传递。",
+   "condition": "采用有限强度整缝候选比较，参数有界并保持正距。",
+   "id": "finite-seam-separation",
+   "kind": "conclusion",
+   "scope": "有限热强度整面接缝的参数比较。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "有限热强度整缝的严格分离",
+   "topic_list": [
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对每条实际磁切线和任一单位实对称平面无迹矩阵 S，令 T_S=∑_{a,b≤2}S_{ab}T_{ab}。分离时间 t>0 的平面积分 ∫_{ℝ²}⟨T_S(z,t)T_S(0)⟩d²z 与 t⁻⁴ 统一可比。",
+   "condition": "采用实际切线分离应力的候选构造与分离核界、反射正性和跨面零式。无需尺度律。",
+   "id": "zero-momentum-shear",
+   "kind": "conclusion",
+   "scope": "整平面平均的零切向动量，以及纯切向无迹方向。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "零切向动量无迹剪切的双侧界",
+   "topic_list": [
+    "stress",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在实际切线上，应力法向真空与旋转梯度切向真空的范数差化为 (π‖Δf‖₂²/48)∫_h¹s⁵b_X(s)ds+O_f(1)，b_X 是迹二点。去掉近面预测后，远面投影给出二次逆能量的极限。",
+   "condition": "采用两份质量谱及远面投影的候选推导。消去迹部分的上盖尚缺。",
+   "id": "inverse-energy-trace",
+   "kind": "conclusion",
+   "scope": "单条切线、所列两种真空读数及带下截断 h 的积分。远面极限使用已去掉近面预测的读数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "两种应力真空质量谱的迹差",
+   "topic_list": [
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在同一格距比较两张临界零场自由格图，接缝外相同，接缝键为 β_c−λ_Rw^a_{R,i}/R²，0≤w^a_{R,i}≤B，λ_R 为共同热单位且与 1/p_R 可比。以下三项等价：两权差局部弱趋零，开上半空间所有固定分离二点窗的归一读数差趋零，远离接缝的双侧紧集内全部原格图样的概率比一致趋一。",
+   "condition": "采用整面极限、局部首项、共同热单位、单样本识别的候选输入。",
+   "id": "same-mesh-seam-comparison",
+   "kind": "conclusion",
+   "scope": "两模型在同一格距使用同一磁单位及热单位。允许有界权任意振荡，两权无需有序。二点窗可限非负且支撑分离。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/magnetic/weak.md#同一格距上两份任意有界减键权的完整比较@685e5b42bddb"
+   ],
+   "title": "同一格距上两份有界减键权的三项等价",
+   "topic_list": [
+    "comparison",
+    "screening",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "单面矩母函数的比较无需先取迹下界。线性接缝迹把接缝权检验换成单面的共同移位与二幂倍率二点读数。接缝法向增量给出零强度处的一阶响应。",
+   "condition": "采用单面矩母函数、线性接缝迹及接缝法向增量各自的候选输入。",
+   "id": "plane-mgf-seam-response",
+   "kind": "conclusion",
+   "scope": "同一格宽或同一实际切线内部的比较。法向增量限零强度一阶。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486"
+   ],
+   "title": "单面矩母函数和零强度接缝检验",
+   "topic_list": [
+    "comparison",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在真实平面条件预测空间内，取有界正高度紧支读数的预测像为域，线性切向速度 z 的已减条件均值边界通量定义伸缩导数 D。给定切线有尺度律，等价于 D 在该域可闭，也等价于全部域内读数的 D 期望为零。若切线无尺度律，域内有 uₙ→0、Duₙ→1，均在平面律的 L² 中收敛。",
+   "condition": "采用原文平面边界通量及迹判据的候选假设。实际切线上 D 可闭待证。",
+   "id": "boundary-flux-closability",
+   "kind": "conclusion",
+   "scope": "单条切线、指定预测域及已减条件均值的边界极限。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖@88fbf1e57486",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/comparison/generator.md#非共形时伸缩导数有一列趋零的输入而输出趋常数@edcebd3b72a4"
+   ],
+   "title": "平面伸缩通量可闭性等价于尺度律",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "三维最近邻临界零场自由态的一条非零实际磁切线 X，若为欧氏不变并有磁维数 Δ 的尺度律，则满足特殊共形 Ward 恒等式。对特殊共形变换 g_b、其局部长度因子 Ω_b 和变换后场 X^b=Ω_b^Δ X∘g_b，任一实光滑紧支磁窗的特征泛函在 b=0 沿各坐标方向的一阶导数为零。由此得到该切线的共形协变。",
+   "condition": "该切线平移、旋转、反射不变且对每个 a>0 有 a^Δ X(a·) 与 X 同律。采用欧氏不变和分离正则、基本尺度比较、矩紧性和 Wick 上盖、全尺度平方泡与严格滑动上幂、全正臂、有号场端面比较、错配屏蔽、镜面折叠、碰撞估计、条件似然、分层变形、单元替换及求和的候选输入。",
+   "id": "scale-to-conformal",
+   "kind": "conclusion",
+   "scope": "只在一条已具尺度律的实际切线上，变换后的测试位于远离极点的开集。不需预先构造应力或选定原格收敛速度。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ward/sum.md#尺度协变的磁场切线满足特殊共形-ward-恒等式@671d2a1ceb6a"
+   ],
+   "title": "由尺度协变提升到共形协变",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在磁权直积分中，可从同一长度乘子读出 κJR₁ 及乘磁质量 M 后的全平方范数密度和磁投影。若磁投影有越过 −δ 的低质量负图，相关抛物线乘子在 i(1+δ) 还有一个零点。",
+   "condition": "采用真长度的全质量谱候选构造及 03 的抛物线乘子。低质量负图的排除和第二零点的排除待证。",
+   "id": "length-mass-spectrum",
+   "kind": "conclusion",
+   "scope": "磁权直积分的质量谱结论。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "真长度平方的全质量谱读出",
+   "topic_list": [
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在固定虚度比 s>1 时，实高通余项在整条缝外的联合投影为渐近实向量。另有固定角强紧性时，可以排除高角弥散。",
+   "condition": "采用 11 长带接合、07 竖条投影等候选前提。高角弥散的排除另用 06 两根零旋转及固定角强紧性。磁系数选择待证。",
+   "id": "exterior-slit-projection",
+   "kind": "conclusion",
+   "scope": "固定虚度比的实高通余项及整条缝外联合投影。高角结论要求所用归一列的强紧性。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "整条缝外高通投影的渐近实性",
+   "topic_list": [
+    "comparison",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "消真空且有快速局域逼近的算子，沿任意定宽带平方可和，输出不作截断。进一步采用倾棱和固定输出估计，可删去一般固定虚度比 d>1 的定宽远缝。",
+   "condition": "采用 07 方片谱隙、严格壁臂和有界传递候选输入。删缝另用 07 倾棱与唯一性工作稿的固定输出候选估计。",
+   "id": "fixed-strip-summability",
+   "kind": "conclusion",
+   "scope": "每个固定带宽，删缝适用于固定 d>1 的定宽远缝。本单元讨论页已更正：沿定宽带完整输出平方和的一般版本只覆盖一维增长的中心列，早先的整平面说法已撤回。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/FORUM.md#2026-12-12-0207-pst--定宽远缝@393ff42f5668"
+   ],
+   "title": "不截输出的定宽带平方和",
+   "topic_list": [
+    "comparison",
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "过零面时光向应力分量 T_{vv} 可与相反调制按能量图交换。普通空间动量转移可剔除锐时势的大高度部分。",
+   "condition": "采用光向应力薄层及锐时势的候选输入。另列的压缩算子下盖要求同号异点质量上盖。",
+   "id": "null-stress-slab",
+   "kind": "conclusion",
+   "scope": "光向薄层、零面及相反调制的指定能量图。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "零面薄层的光向应力交换",
+   "topic_list": [
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对已经具有整场尺度律、磁维数为 d 的实际切线，首阶光向系数 c₁ 满足 1−c₁=2δ/(3+2δ)，其中 δ=d−1/2。",
+   "condition": "采用固定点系数及红外检验的候选输入。推广到有固定点作短距聚点的一般轨道需要 06 的严格异点判据和待证测度上盖。非固定聚点集需待证的磁权短长度质量上盖。",
+   "id": "fixed-point-light-coefficient",
+   "kind": "conclusion",
+   "scope": "公式适用于具有整场尺度律的实际切线。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "尺度固定点的首阶光向系数",
+   "topic_list": [
+    "two_point",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "一次光向导数的全类空配对同时适用于余弦及正弦，阶数 j 的代价至多 C^j。结合顶点与余项估计可得每一固定阶的低能强标量化。",
+   "condition": "采用各阶极点与复参数区域的候选输入。固定阶强标量化另接顶点及 07 余项纪录，其常数未按阶数控制。",
+   "id": "all-order-light-poles",
+   "kind": "conclusion",
+   "scope": "光向全类空配对。强标量化限每一固定阶。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "各阶光向极点配对及固定阶标量化",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若实际切线有非零线段缺陷，删去精确的两处位置以后，其邻域仍须保有临界量级。若某阶极点系数与一保持正距，还得到双样本距离下界。",
+   "condition": "采用点数消去、穿孔管、团内探测及双样本估计的候选输入。系数离一为额外未证条件，反向上盖待证。",
+   "id": "punctured-cloud",
+   "kind": "route",
+   "scope": "给定切线的两处精确位置及其穿孔邻域。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "非零线段缺陷要求穿孔邻域保有临界量级",
+   "topic_list": [
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "横频等于虚质量时，固定一阶极点作两次光向导数后只剩五个角频率。真面梯度尾趋零，各轴光面二次位置矩经小修正后统一有界。双镜展开另给等虚度低能强标量化。",
+   "condition": "采用固定极点、全角与换轴位置的候选输入。等虚度强标量化另用 06 双镜展开。一般虚度比及系数仍待查。",
+   "id": "five-angular-modes",
+   "kind": "conclusion",
+   "scope": "固定一阶极点与等虚度设置。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "固定一阶极点的五个角频率",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "外片时钟给出外部真面梯度消失的局部弱识别。单块探测给出单列横线的块重抽误差。",
+   "condition": "采用外片时钟和单块探测的候选推导。",
+   "id": "outer-sheet-and-block",
+   "kind": "conclusion",
+   "scope": "外部识别为弱识别，强紧性尚缺。重抽误差限于一列横线。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "外部真面梯度弱识别和单列块重抽",
+   "topic_list": [
+    "comparison",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对一条实际切线，取调制尺度 K=cR。在高阶能量图上，两侧相反调制读数同任意固定类空磁场乘积的交换子有严格幂衰减。接实核小纵频判据后，纵窗可取 δ₀。",
+   "condition": "采用倾楔、负转移、磁场能量图的共同候选输入。两侧差需在 a≤R^{3/2}、b≤L 的压缩中有 C(1+L)^mR⁻γ 上盖，1≤L≤R^{1/4}。零阶纵窗版本使用待核的小纵频上盖。",
+   "id": "spacelike-commutator",
+   "kind": "conclusion",
+   "scope": "单条实际切线，固定磁场乘积与零面横支撑严格类空。结论为高阶能量图上的衰减，非零弱极限尚未得到。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "相反调制的全类空交换子严格幂衰减",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "保留切线的真实磁二点平方根 g_X(1/R) 后，法向调制误差为 O(R^ηg_X(1/R)/K)，K 为调制尺度。换回未调制二阶波时，分环结果给出 2/3 门槛。",
+   "condition": "采用法向间隙候选估计。未调制二阶波的门槛另用 07 分环结果。",
+   "id": "modulation-gap",
+   "kind": "conclusion",
+   "scope": "指定法向调制误差及其未调制二阶波版本。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "保留真实磁单位的法向调制误差",
+   "topic_list": [
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在使用相反横调制的两楔读数中，双侧单磁响应的非真空差为严格幂小量，可直接比较两楔读数。",
+   "condition": "采用实核候选输入，要求 K≥R^{(1+β)/2+η} 且纵窗消去固定个数的矩。",
+   "id": "opposite-transverse-modulation",
+   "kind": "conclusion",
+   "scope": "所选调制尺度和两楔读数，未取无界波极限。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "相反横调制的双侧单磁响应差",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在同一实际切线上，横动量 −q 的插入 Z_{−q} 的严格负转移由单磁压缩 J*μ(e^{iqy})J 的热波完全确定。零动量可用横 Fourier 差扣掉常数接触，将检验归于一个光向比例。",
+   "condition": "采用非零横动量两行反演、横动量差与剪切振幅的候选输入。横 Fourier 差为零尚未证明。",
+   "id": "negative-transfer-inversion",
+   "kind": "conclusion",
+   "scope": "同一实际切线，严格负转移。零动量结论使用已扣常数接触的差。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "横动量下严格负转移的热波反演",
+   "topic_list": [
+    "stress",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "给定一条实际切线，若负转移的质量波满足所列方程和初值，则全部磁质量配对由单磁长度平方压缩 J*Λ²J 确定。延拓覆盖整个正象限，无需预设磁幂。",
+   "condition": "采用单磁质量与真长度、单条线段公式。对距离 x>0、切口比例 0<w<1，波 F 满足 2wF_{wx}−(xF)_{xx}−xF_{tt}=0，F(w,x,0)=−wD(x,w)，F_t(w,x,0)=0，D 是按距离乘权的开段缺陷。F 在 t=0 附近为一阶连续可微的分布族。由负频插入与标量 Lorentz 变换得到该物理波及初值的衔接待核。",
+   "id": "wave-mass-inversion",
+   "kind": "conclusion",
+   "scope": "单条实际切线与所列负转移波的分布反演。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/wave.md#从余弦零点到整个磁质量轴的反演@7aa29f2e9c8f"
+   ],
+   "title": "由负转移波动方程反演磁质量",
+   "topic_list": [
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "面上切口取同频谐和输入时，可以保留两个真实剪切极化。",
+   "condition": "采用同频调和波、去高端、零旋转及一般光滑剖面的候选推导，须满足各稿的消矩与剖面条件。",
+   "id": "harmonic-shear-polarizations",
+   "kind": "conclusion",
+   "scope": "同频谐和面切口和满足条件的平滑剖面。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "面切口的同频谐和波保留两种剪切极化",
+   "topic_list": [
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "每条实际切线的正光向动量 b>0 部分，真实长度算子 Λ 的核为零。",
+   "condition": "采用窄窗压缩、切口两侧相等及所引近零质量紧性的候选输入。",
+   "id": "zero-length-kernel",
+   "kind": "conclusion",
+   "scope": "逐条实际切线，仅 b>0。正长度处的二点邻域问题仍开放。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "正光向动量上的零长度核平凡",
+   "topic_list": [
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对翻号偶、中心化的局域光滑输入，两枚横磁窗到 0<b≤ε、a≤D/ε 的输出投影范数为 O((1+D)^mε^ν)，ν>0。该界提供共同法向一阶局域性所需的低动量输入。",
+   "condition": "采用双磁软输出与严格降频候选推导。",
+   "id": "soft-magnetic-output",
+   "kind": "conclusion",
+   "scope": "限定的局域光滑输入和两维能量频带。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "双磁窗低光向输出的严格幂上界",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "任一负光向转移窗的低输出细带，以真实磁二点归一后平方可和，可读 r≍h⁻¹、w≍h² 的线段端点密度。",
+   "condition": "采用低光向输出和线段端点的候选输入。",
+   "id": "low-output-endpoint",
+   "kind": "conclusion",
+   "scope": "低输出细带及端点标度。线段中点符号仍待证。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "负转移窗的低输出平方和",
+   "topic_list": [
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "光面能量支撑在闭集的投影精确来自保真空条件期望。沿横轴有序的窗给出彼此对易的代数及其真空空间的等距张量嵌入。",
+   "condition": "采用横向支撑代数、真空积及有序窗的候选输入。",
+   "id": "transverse-support-algebra",
+   "kind": "conclusion",
+   "scope": "闭集上的精确支撑和有序横窗。张量嵌入的满射性及近似支撑的定量界尚未得到。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "横向能量支撑的保真空条件期望",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "当 b 的负转移与零保持正距，磁窗将有界 b 上的 E^{1/2} 输入送到 E^s，s<(1−β)/2。",
+   "condition": "采用负光向转移与外磁窗的候选推导及 07 探测器估计。",
+   "id": "negative-transfer-regularity",
+   "kind": "conclusion",
+   "scope": "有界 b 的输入和离零的负转移窗。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "严格负光向转移磁窗的能量正则性",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "短距有协变极限且点迹首项能量 d<2 时，有真面局部等价。若 d<3/2，还有体场局部等价及由有限个本征场生成的条件指数密度。",
+   "condition": "短距存在协变极限，点迹首项分别满足 d<2 或 d<3/2，首项限制尚未得到。采用短距端局部作用的候选输入。",
+   "id": "short-distance-local-action",
+   "kind": "conclusion",
+   "scope": "给定轨道的短距端及局部面场或体场。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "短距协变极限的局部等价与条件指数密度",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若每条实际磁切线的线段缺陷双原函数在单位长度的中点非正，或每条实际切线的一阶调和矩非正，则完整 Comparator C 成立。",
+   "condition": "采用单读数选择或一阶调和矩的候选推导及选定整场的上游桥梁。两种符号条件均待证。",
+   "id": "single-readout-selection",
+   "kind": "conclusion",
+   "scope": "符号必须逐条实际切线成立。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "逐切线中点或一阶调和矩的整场判据",
+   "topic_list": [
+    "full_law",
+    "stress",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "实际切线若有线段内段缺陷，则正长度上的接触波，在各个二点剖面区间的 ε 邻域内，谱质量至少为 cε^{4β−2}，其中 4β−2<1。",
+   "condition": "采用二点分布邻域的候选估计，前提为该切线有非零内段缺陷。",
+   "id": "two-point-neighborhood-mass",
+   "kind": "conclusion",
+   "scope": "逐条切线、正长度上的二点剖面区间及其 ε 邻域。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "非零内段缺陷迫使二点邻域质量下界",
+   "topic_list": [
+    "two_point",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "零面上的磁点按位移剖面逐点平移。法向一阶热正规化得到强二次 Taylor 式。",
+   "condition": "采用零面点共轭及严格幂增益的候选输入。二阶横权项的识别尚缺。",
+   "id": "null-plane-point-translation",
+   "kind": "conclusion",
+   "scope": "零面磁点与指定的法向一阶热正规化。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "零面磁点按剖面逐点平移",
+   "topic_list": [
+    "stress",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "取维数 d 的磁权概率 μ，即对单位轴距二点归一切线的伸缩流 σ 和二点 K_X，有 ∫K_X(r)f(σ_{log r}X)dμ=r⁻²ᵈ∫f dμ，其中 1/2<d<3/4。线段缺陷在内段的磁权平均是异侧磁点 Mellin 损失变换的负二阶导，具体为 ∫rΛ_{X,a}(r,rw)dμ=−r⁻²ᵈP″(w)。若 μ 的支撑含一条不按 d 协变的切线，则 P(1/2)>0 且 −P″(1/2)>0。磁权调和矩还可换成无逆质量的分离应力配对。",
+   "condition": "采用真面移动切口、线段公式、02 磁权概率、标量波及 Mellin 公式的候选输入。分离应力配对另用中点调和矩。反向中点符号及非支撑轨道的处理尚缺。",
+   "id": "magnetic-weight-midpoint",
+   "kind": "conclusion",
+   "scope": "磁权概率下的平均，仅线段内段，允许任意迹接触参数 a。严格正性前提针对该概率的支撑。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/magnet.md#异侧磁点与线段中点@63a97e292ffd"
+   ],
+   "title": "磁权平均的内段缺陷与中点严格正性",
+   "topic_list": [
+    "stress",
+    "two_point",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若完整全律唯一性失败，在 02 的平衡测度下，两次异侧抽样的加权对数距离比有非零解析密度。高自旋尾的质量极限由位置原子权确定，允许总质量无穷。",
+   "condition": "采用 02 平衡测度、光线两侧距离比与质量分辨的候选输入。距离比非零另需全律唯一性失败。",
+   "id": "distance-ratio-mass-tail",
+   "kind": "conclusion",
+   "scope": "距离比结论为平衡测度下的加权异侧抽样结论。质量尾结论允许无穷总质量。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "平衡测度的异侧距离比与高自旋质量尾",
+   "topic_list": [
+    "two_point",
+    "stress",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "若存在无尺度律的实际切线，逐次选择 ℓ 个同心格环，可使一项有界磁读数的二次法向位移响应至少为 c√ℓ。",
+   "condition": "存在无尺度律切线，并采用中心反号半差的候选推导。反向上盖尚缺。",
+   "id": "annular-phase-response",
+   "kind": "conclusion",
+   "scope": "同一原格上逐次选出的同心环及有界磁读数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "非尺度切线迫使选取格环的法向响应增长",
+   "topic_list": [
+    "comparison",
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在一条实际切线附近，若能量零与三之间的偶立方标量谱仅含热态，则可排除原文所考虑的过快反向趋近轨道。",
+   "condition": "零与三之间的偶立方标量谱仅含热态。采用反向轨道的候选推导，进一步的根约束另需所列非退化条件。",
+   "id": "fast-backward-approach",
+   "kind": "route",
+   "scope": "单条切线附近的反向轨道及指定的快趋近情形。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "单条切线附近过快反向趋近的排除",
+   "topic_list": [
+    "comparison",
+    "full_law"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "逐条实际切线可构造逆质量迹在远平面上的缺陷。两磁窗在线段内部有非零缺陷时，远面投影必须出现所述高频增长。",
+   "condition": "采用远面投影的候选构造。必要增长以两磁窗的内段缺陷非零为前提。",
+   "id": "remote-plane-length-defect",
+   "kind": "conclusion",
+   "scope": "单条实际切线、远平面逆质量迹和两磁窗的线段内部读数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变@0a47ab110d1e"
+   ],
+   "title": "远面逆质量迹缺陷的必要高频增长",
+   "topic_list": [
+    "stress",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
    "claim": "在三维最近邻临界原格（允许实外场、删点与钉值）上，把格分成边长 $L$ 的格胞 $C_z$，在完整格区施加报告场 $h_x=\\sqrt{\\lambda_x}(Z_x+u_x)$：$Z$ 为独立标准高斯，$c/\\chi_r\\le\\lambda_x\\le C/\\chi_r$，$\\chi_r=r^3q_r$（$r$ 为观测长度，$q_r$ 为轴向二点），信号 $u$ 在半宽 $10r$ 的小盒上对标准高斯有统一二阶密度界。对任意 $0<\\eta<1$ 存在只依赖 $Q_{3L}(o_z)$ 内报告的坏事件 $B_z$，$\\Pr(B_z)\\le C_{\\eta,j}(r/L)^j$（对每个 $j$），使在 $B_z$ 之外，无论把其它格胞整体钉成何种共同自旋图样、在网面细带内改场或钉值，比较 $Q_{4L}$ 外任意两种边界条件，$C_z$ 内自旋条件律的全变差至多 $\\eta$。若再有稀疏组乘积上界 $\\Pr(\\bigcap_{z\\in I}B_z)\\le(C_*p)^{|I|}$（$I$ 两两粗指标间距至少 20），则取 $L/r$ 为充分大的固定常数后，存在只读中心半宽 $R$ 内共同报告的随机量 $0\\le D_R\\le C$，$ED_R\\le C\\exp(-cR/r)$，使两种只在半宽 $R$ 外不同的远端条件下，中心格胞全部剩余自旋的任一事件概率比满足 $|\\log(\\Pr_1(A)/\\Pr_2(A))|\\le D_R$，并对一切共同整胞钉值、删点与面带改动同时有效。乘积上界对真报告、独立白噪声，以及信号胞小于物理 $L$、满足小盒条件的一类错配报告（另一格宽的临界态在相同物理比例给出信号）核对成立。",
    "condition": "以 20261211-tangent-uniqueness 的任意实场交叉比 (3)、接线比较 (2)、严格滑动幂 (2)（$a>1/2$）与错配屏蔽 (3) 为输入，原稿按其本机版本 53550e6 引用，均为候选稿。指数屏蔽另需稀疏组坏事件的乘积上界 (1)；对任意相关的错配信号，逐小盒密度界推不出这一上界。",
    "id": "pinned-cell-contraction-report-screening",
