@@ -1,0 +1,116 @@
+unit: ising-3d-scaling-limit-lean/research/positive-fourth-lean
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-12T17:17:00+08:00'
+result_list:
+- id: ising-selected-bubble-control
+  kind: conclusion
+  title: 非高斯子列上的二点平方和界
+  claim: 三维最近邻临界 Ising 的每个自由态可选严格递增的正整数半径列 $N_j$，使同一列同时给出非零 OS 极限、分离四阶见证和二点平方和上界。记 $G$ 为二点函数，$\chi(N)$ 为半径 $N$ 盒 $Q_N$ 中二点函数之和。存在 $C>0$ 使每个所选半径 $N$ 都满足 $\sum_{x\in Q_N}G(x)^2\le C\chi(N)^2/N^3$。
+  scope: 只对选出的半径列作此估计。常数先于测试窗选取。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/README.md#L13-L21@0cccf7563acc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc
+  topic_list:
+  - screening
+  - two_point
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Selection.lean#L24-L25@fdf8e8e5f1be
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Selection.lean#L14-L20@fdf8e8e5f1be
+- id: ising-small-window-deficit
+  kind: conclusion
+  title: 小窗二阶矩与四阶亏损的统一比较
+  claim: 在按固定探针归一化的三维临界 Ising 子列极限 $X$ 上，若该子列同时保留分离四阶见证和选列二点平方和界，则存在统一的 $M>0$。对任意非零、非负、至多为一的紧支撑实 Schwartz 窗 $p$，若非零集直径至多为一，记 $V=E[X(p)^2]$，则 $V>0$ 且 $V^4\le M(3V^2-E[X(p)^4])$。
+  condition: 沿同一半径列满足 FourthTangent 与 BubbleScales。
+  scope: 常数对这类窗统一，二阶矩可随窗变小。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/README.md#L13-L21@0cccf7563acc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc
+  topic_list:
+  - non_gaussian
+  - two_point
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Limit.lean#L20-L24@58722a267995
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Window.lean#L17-L20@037b8dab1634
+- id: ising-fourth-absolute-envelope
+  kind: conclusion
+  title: 四槽连通矩的逐点包络界
+  claim: 对三维临界 Ising 的探针归一化场，设全部混合矩沿正格距列收敛到场律 $\mu$ 的矩。若四组实 Schwartz 测试逐点满足 $|g_i|\le f_i$，则 $\lvert D_\mu(g_1,g_2,g_3,g_4)\rvert\le D_\mu(f_1,f_2,f_3,f_4)$，其中 $D$ 为三个二点配对的和减去四点矩。
+  condition: 输入是同一自由态、同一归一化探针及同一格距列的全部混合矩收敛。
+  scope: 只要求相应的矩收敛。此处给出非严格比较。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49
+  topic_list:
+  - non_gaussian
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Comparison.lean#L33-L36@551558f2f8d0
+- id: ising-strict-fourth-all-positive
+  kind: conclusion
+  title: 同一子列对每个非负非零窗严格非高斯
+  claim: 对三维最近邻临界 Ising 的每个自由态，可先选一列严格递增的正整数半径，再取倒数为格距。按指定探针归一化后，磁化场及全部混合矩沿同一列收敛到非零 OS 场 $X$。对每个非负非零实 Schwartz 测试 $f$ 都有 $E[X(f)^4]-3E[X(f)^2]^2<0$，该边缘不服从任何实高斯律。
+  scope: 先选子列再量化测试。没有对所有窗统一的正缺口要求，也没有证明全格距收敛。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49
+  topic_list:
+  - non_gaussian
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth.lean#L18-L32@8e013ae95fc9
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L78-L80@de1dc9f53020
+- id: ising-separated-positive-witness
+  kind: conclusion
+  title: 四个分离非负窗的严格负连通矩
+  claim: 三维最近邻临界 Ising 的每个自由态都有一条方差归一化收敛子列。在其非零 OS 极限场上，存在四个非负紧支撑实 Schwartz 窗，闭支撑两两不交，联合四阶连通矩严格为负。
+  scope: 存在一组这样的分离窗。任意四个不同正窗、任意子列极限上的严格性不在这一声明内。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49
+  topic_list:
+  - non_gaussian
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth.lean#L18-L32@8e013ae95fc9
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Separation.lean#L31-L32@0b3f393ab74f
+- id: ising-same-radii-all-probes
+  kind: conclusion
+  title: 同一组半径兼容所有正归一化探针
+  claim: 对于每个三维最近邻临界 Ising 自由态，存在一组严格递增的整数半径和一个按指定探针方差归一化的极限场。对任何非负非零实 Schwartz 探针，都可在同一组半径上按新探针归一化，极限为原场乘仅依赖探针的正常数。全部混合矩收敛、逐窗严格负四阶累积量和分离见证均保留。
+  scope: 不同探针共用这一选列。这没有比较两组不同半径列。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49
+  topic_list:
+  - non_gaussian
+  - full_law
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L103-L106@de1dc9f53020
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Unit.lean#L64-L67@cd24986bd4ec
+- id: ising-positive-deficit-tail
+  kind: conclusion
+  title: 原格选列尾部的固定测试正亏损
+  claim: 在已有逐正窗严格四阶极限的三维临界 Ising 选列上，固定一个非负非零实 Schwartz 测试 $f$，记格点归一化读数为 $X_j(f)$。存在 $d>0$，使所有充分大的 $j$ 满足 $3E[X_j(f)^2]^2-E[X_j(f)^4]>d$。
+  condition: 需同一选列、同一探针下的 PositiveFourthLimit。
+  scope: 下界和起始指标都可依赖测试函数。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49
+  topic_list:
+  - non_gaussian
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L89-L92@de1dc9f53020

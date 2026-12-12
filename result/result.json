@@ -1,3 +1,480 @@
 {
- "result_list": []
+ "result_list": [
+  {
+   "claim": "对三维最近邻临界 Ising 自由态，取 $f_\\star(x)=\\exp(-\\sum_{i=0}^2x_i^2)$ 和 $M_a(f)=a^3\\sum_{z\\in\\mathbb Z^3}\\sigma_z f(az)$。对每个实格距 $a>0$，有 $E[M_a(f_\\star)^2]\\ge a^6$。因此可用该二阶矩的正平方根归一化全部读数。",
+   "id": "ising-gaussian-probe-normalization",
+   "kind": "conclusion",
+   "scope": "归一化在每个正格距都有定义。沿全部格距的收敛仍是独立问题。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Gaussian.lean#L49-L50@d0d19289019b",
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Normalization.lean#L61-L62@5aed21997f8a",
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Normalization.lean#L78-L80@5aed21997f8a"
+   ],
+   "title": "高斯形探针给出全格距可用的方差单位",
+   "topic_list": [
+    "two_point",
+    "formalization"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/atlas-tangent-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt@11961d3c1f8c",
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/STATE.md#L13-L17@75d12a13830a"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对三维最近邻临界 Ising 的每个自由态，可在同一严格递增半径列 $N_j$ 上得到分离四阶见证、二点平方和界与远距离上界。记 $Z_a$ 为指定选列探针的格点磁化标准差。存在 $D>0$ 使对充分大的 $j$ 及格点半径 $r(z)\\ge N_j$，二点函数满足 $G(z)/Z_{1/N_j}^2\\le D N_j/r(z)$。",
+   "id": "ising-selected-inverse-distance",
+   "kind": "conclusion",
+   "scope": "上界使用选列探针的场单位和格点盒半径。未给出其他尺度上的唯一极限。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Selection.lean#L17-L19@27a55bc22f7a",
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/SelectionInfrared.lean#L21-L29@b85060ba09b0"
+   ],
+   "title": "保留远距二点估计的非高斯子列",
+   "topic_list": [
+    "screening",
+    "two_point"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/atlas-tangent-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt@11961d3c1f8c",
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/STATE.md#L18-L24@75d12a13830a"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对三维最近邻临界 Ising 的选列极限场，取两组有限个实 Schwartz 测试。第二组共同平移到无穷远时，两组磁化读数各自乘积的协方差趋于零，平移方向可以改变。",
+   "condition": "同一选列满足 FourthTangent 及 SelectedPointwiseDecay。",
+   "id": "ising-subsequence-polynomial-cluster",
+   "kind": "conclusion",
+   "scope": "不要求两组测试紧支撑。该结果适用于保留相应远距控制的子列。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Clustering.lean#L23-L25@da7ed5ec8888",
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Clustering.lean#L47-L48@da7ed5ec8888"
+   ],
+   "title": "任意方向远移下的多项式聚类",
+   "topic_list": [
+    "non_gaussian",
+    "formalization"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/atlas-tangent-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L169-L187@11961d3c1f8c",
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/comparator-89.json@3694f104b2e7"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对三维最近邻临界 Ising 的探针归一化场，若沿正格距列全部混合矩收敛到同一场律的矩，则该场律满足 Atlas 题面定义的多项式反射正性。各项次数可以不同。",
+   "condition": "要求每个格距严格为正且 ProbeMomentsConverge 对同一探针与场律成立。",
+   "id": "ising-polynomial-reflection-positive",
+   "kind": "conclusion",
+   "scope": "涉及正时间测试的有限多项式和相应反射形式的可积性及非负性。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Reflection.lean#L19-L22@7c8a45a46b36"
+   ],
+   "title": "从全部测试混合矩收敛取得多项式反射正性",
+   "topic_list": [
+    "formalization"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/atlas-tangent-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L169-L187@11961d3c1f8c",
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/comparator-89.json@3694f104b2e7"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "三维最近邻临界零场 Ising 存在一个自由态和一列严格递减到零的正格距。磁化场按固定探针方差归一化后，场律及全部混合矩收敛到同一非零居中标量 OS 场。极限满足欧氏不变性、增长界、多项式反射正性、任意方向的多项式聚类以及严格正的反射二点配对。",
+   "id": "ising-atlas-89-variance-qft",
+   "kind": "conclusion",
+   "scope": "第 89 题 Main 的原声明通过 Comparator 默认内核检查。该声明要求子列存在性，不包含全格距唯一性。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Main.lean#L15-L28@7535cb4d8b1f"
+   ],
+   "title": "Atlas 第 89 题的方差归一化 OS 子列",
+   "topic_list": [
+    "formalization",
+    "screening"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/atlas-tangent-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/comparator-89.json@3694f104b2e7",
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L41-L43@11961d3c1f8c"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "三维最近邻临界零场 Ising 有一列趋零正格距，方差归一化的磁化场沿这条子列得到满足题面要求的标量 OS 极限，并有一个实 Schwartz 测试的边缘分布不是高斯分布。",
+   "id": "ising-atlas-13-variance-nongaussian",
+   "kind": "conclusion",
+   "scope": "通过 Comparator 的是 VarianceNonGaussian 子声明，不包括共形协变或完整唯一性。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/VarianceNonGaussian.lean#L14-L17@398cb2f6c646"
+   ],
+   "title": "Atlas 第 13 题方差归一化的非高斯子列",
+   "topic_list": [
+    "formalization",
+    "non_gaussian"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/atlas-tangent-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/comparator-13.json@eed78b265d89",
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L49-L51@11961d3c1f8c"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "给定三维最近邻临界 Ising 的任一自由态，可取同一列正整数倒数作格距。按固定高斯形探针归一化所得的极限场同时满足 Atlas 的方差归一化极限要求和逐非负非零 Schwartz 窗的严格负四阶累积量结论。",
+   "id": "ising-atlas-common-positive-witness",
+   "kind": "conclusion",
+   "scope": "这种共同选择保留聚类和分离四阶见证。这里使用的是 Lean 工程的内部加强命题。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Common.lean#L36-L40@1fc45b6b8c24",
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L19-L28@de1dc9f53020"
+   ],
+   "title": "方差归一化与逐正窗四阶严格性的共同见证",
+   "topic_list": [
+    "non_gaussian",
+    "formalization"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/atlas-tangent-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L163-L168@11961d3c1f8c",
+     "ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/README.md#L17-L32@f16c6080ac52"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对同一逆温，若两份格点自旋概率律都满足题面指定的自由边界柱事件极限，它们作为格点自旋律相等。",
+   "id": "ising-free-state-unique",
+   "kind": "conclusion",
+   "scope": "只固定热力学极限中的自由态。不同格距趋零时的场律选择仍需另证。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/FreeState.lean#L126-L127@d479e406b176"
+   ],
+   "title": "同温度的自由边界极限唯一",
+   "topic_list": [
+    "screening",
+    "full_law"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/nonzero-qft",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/work/STATE.md#L15-L22@9b8f47923d41",
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/output/README.md#L26-L31@f50c40147cfc"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对三维最近邻临界 Ising 的每个无限体积自由态，以 $\\chi(r)$ 表示二点函数在半径 $r$ 的格点立方体上的和。存在常数 $C>0$，使所有正整数 $r$ 都满足 $r/6\\le\\chi(r)\\le Cr^2$。",
+   "id": "ising-critical-box-bounds",
+   "kind": "conclusion",
+   "scope": "这是原格盒和的界，未确定临界指数。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/BalancedLowerActual.lean#L20-L21@a10f4d7cd84a",
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/AtlasUpperCube.lean#L15-L16@0784843662f4"
+   ],
+   "title": "临界盒磁化率的线性下界与二次上界",
+   "topic_list": [
+    "two_point",
+    "screening"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/nonzero-qft",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/work/STATE.md#L15-L22@9b8f47923d41",
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/output/README.md#L18-L24@f50c40147cfc"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "三维最近邻临界 Ising 有一个无限体积自由态、一列趋零的正格距和确定的正场单位，使磁化场在 Schwartz 强对偶上依律收敛，任意有限组实 Schwartz 测试的混合矩沿同一列收敛。极限为非零居中标量场，满足题面的欧氏不变性、OS 公理与增长界。",
+   "id": "ising-os-nonzero-subsequence",
+   "kind": "conclusion",
+   "scope": "命题 A 只要求存在子列。严格正的反射二点配对给出非零性。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/Challenge.lean#L54-L55@435859e675ab"
+   ],
+   "title": "命题 A 的非零标量 OS 场子列",
+   "topic_list": [
+    "formalization",
+    "screening"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/nonzero-qft",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/work/STATE.md#L9-L13@9b8f47923d41"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对三维最近邻临界 Ising 的每个自由态，记 $\\chi(n)$ 为格点立方体半径 $n$ 内二点函数之和。存在 $0<\\delta<1$，使 $\\chi(n)^2/n^{3+\\delta}$ 在正整数半径上无界。",
+   "id": "ising-susceptibility-power-subsequence",
+   "kind": "conclusion",
+   "scope": "不要求每个充分大的半径都达到同一个幂下界。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Growth.lean#L19-L20@ccba723334b2",
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Lattice.lean#L13-L17@76ac5bf4afd4"
+   ],
+   "title": "平方盒磁化率超过体积幂的子列",
+   "topic_list": [
+    "two_point",
+    "screening"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/nonzero-qft",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L27-L34@13e5f527fc49"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "在三维最近邻临界 Ising 的任一自由态中，设 $S$ 是有限站集，$f_x\\ge0$，$Y=\\sum_{x\\in S}f_x\\sigma_x$，$V=E[Y^2]$，$G$ 为二点函数。则 $V^4\\le 9(\\sum_{x\\in S}f_x^2)^2(\\sum_{x,y\\in S}G(y-x)^2)(3V^2-E[Y^4])$。",
+   "id": "ising-lattice-fourth-deficit",
+   "kind": "conclusion",
+   "scope": "使用有限支撑与非负系数。右侧的二点平方和只取支撑中的点对。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Power.lean#L17-L18@d9ce2e789c7f",
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Lattice.lean#L19-L31@76ac5bf4afd4"
+   ],
+   "title": "有限非负权的格点四阶亏损界",
+   "topic_list": [
+    "non_gaussian",
+    "two_point"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/nonzero-qft",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L27-L34@13e5f527fc49"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "三维最近邻临界 Ising 对每个临界自由态都可选取严格递增的正整数半径列。取倒数为格距，在同一子列得到非零 OS 场及混合矩收敛，并有四个紧支撑实 Schwartz 测试，闭支撑两两不交，联合四阶连通矩非零。",
+   "id": "ising-separated-fourth-tangent",
+   "kind": "conclusion",
+   "scope": "命题 B 的目标是存在性。逐个临界自由态的入口保留具体半径列，未断言任意子列的极限相同。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Challenge.lean#L16-L17@a1d40616e4a8",
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Challenge.lean#L21-L22@a1d40616e4a8"
+   ],
+   "title": "命题 B 的同一子列分离四阶见证",
+   "topic_list": [
+    "non_gaussian",
+    "formalization"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/nonzero-qft",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/comparator-b.json@56fe7b3ad512"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "给定三维最近邻临界 Ising 的一个自由态和任意一个非负非零实 Schwartz 归一化探针，存在一列趋零正格距，使方差归一化磁化场收敛到具有非高斯实 Schwartz 边缘的场律。",
+   "id": "ising-probe-nongaussian-marginal",
+   "kind": "conclusion",
+   "scope": "该辅助声明中，见证非高斯的测试可与归一化探针不同。正窗加强另给出同一子列上逐窗的严格结论。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Challenge.lean#L30-L31@a1d40616e4a8"
+   ],
+   "title": "任意归一化探针下的非高斯边缘",
+   "topic_list": [
+    "non_gaussian",
+    "formalization"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/nonzero-qft",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/comparator-marginal.json@b86861729562"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "三维最近邻临界 Ising 的每个自由态可选严格递增的正整数半径列 $N_j$，使同一列同时给出非零 OS 极限、分离四阶见证和二点平方和上界。记 $G$ 为二点函数，$\\chi(N)$ 为半径 $N$ 盒 $Q_N$ 中二点函数之和。存在 $C>0$ 使每个所选半径 $N$ 都满足 $\\sum_{x\\in Q_N}G(x)^2\\le C\\chi(N)^2/N^3$。",
+   "id": "ising-selected-bubble-control",
+   "kind": "conclusion",
+   "scope": "只对选出的半径列作此估计。常数先于测试窗选取。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Selection.lean#L24-L25@fdf8e8e5f1be",
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Selection.lean#L14-L20@fdf8e8e5f1be"
+   ],
+   "title": "非高斯子列上的二点平方和界",
+   "topic_list": [
+    "screening",
+    "two_point"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/positive-fourth-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/README.md#L13-L21@0cccf7563acc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "在按固定探针归一化的三维临界 Ising 子列极限 $X$ 上，若该子列同时保留分离四阶见证和选列二点平方和界，则存在统一的 $M>0$。对任意非零、非负、至多为一的紧支撑实 Schwartz 窗 $p$，若非零集直径至多为一，记 $V=E[X(p)^2]$，则 $V>0$ 且 $V^4\\le M(3V^2-E[X(p)^4])$。",
+   "condition": "沿同一半径列满足 FourthTangent 与 BubbleScales。",
+   "id": "ising-small-window-deficit",
+   "kind": "conclusion",
+   "scope": "常数对这类窗统一，二阶矩可随窗变小。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Limit.lean#L20-L24@58722a267995",
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Window.lean#L17-L20@037b8dab1634"
+   ],
+   "title": "小窗二阶矩与四阶亏损的统一比较",
+   "topic_list": [
+    "non_gaussian",
+    "two_point"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/positive-fourth-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/README.md#L13-L21@0cccf7563acc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对三维临界 Ising 的探针归一化场，设全部混合矩沿正格距列收敛到场律 $\\mu$ 的矩。若四组实 Schwartz 测试逐点满足 $|g_i|\\le f_i$，则 $\\lvert D_\\mu(g_1,g_2,g_3,g_4)\\rvert\\le D_\\mu(f_1,f_2,f_3,f_4)$，其中 $D$ 为三个二点配对的和减去四点矩。",
+   "condition": "输入是同一自由态、同一归一化探针及同一格距列的全部混合矩收敛。",
+   "id": "ising-fourth-absolute-envelope",
+   "kind": "conclusion",
+   "scope": "只要求相应的矩收敛。此处给出非严格比较。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Comparison.lean#L33-L36@551558f2f8d0"
+   ],
+   "title": "四槽连通矩的逐点包络界",
+   "topic_list": [
+    "non_gaussian"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/positive-fourth-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对三维最近邻临界 Ising 的每个自由态，可先选一列严格递增的正整数半径，再取倒数为格距。按指定探针归一化后，磁化场及全部混合矩沿同一列收敛到非零 OS 场 $X$。对每个非负非零实 Schwartz 测试 $f$ 都有 $E[X(f)^4]-3E[X(f)^2]^2<0$，该边缘不服从任何实高斯律。",
+   "id": "ising-strict-fourth-all-positive",
+   "kind": "conclusion",
+   "scope": "先选子列再量化测试。没有对所有窗统一的正缺口要求，也没有证明全格距收敛。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth.lean#L18-L32@8e013ae95fc9",
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L78-L80@de1dc9f53020"
+   ],
+   "title": "同一子列对每个非负非零窗严格非高斯",
+   "topic_list": [
+    "non_gaussian",
+    "formalization"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/positive-fourth-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "三维最近邻临界 Ising 的每个自由态都有一条方差归一化收敛子列。在其非零 OS 极限场上，存在四个非负紧支撑实 Schwartz 窗，闭支撑两两不交，联合四阶连通矩严格为负。",
+   "id": "ising-separated-positive-witness",
+   "kind": "conclusion",
+   "scope": "存在一组这样的分离窗。任意四个不同正窗、任意子列极限上的严格性不在这一声明内。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth.lean#L18-L32@8e013ae95fc9",
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Separation.lean#L31-L32@0b3f393ab74f"
+   ],
+   "title": "四个分离非负窗的严格负连通矩",
+   "topic_list": [
+    "non_gaussian"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/positive-fourth-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "对于每个三维最近邻临界 Ising 自由态，存在一组严格递增的整数半径和一个按指定探针方差归一化的极限场。对任何非负非零实 Schwartz 探针，都可在同一组半径上按新探针归一化，极限为原场乘仅依赖探针的正常数。全部混合矩收敛、逐窗严格负四阶累积量和分离见证均保留。",
+   "id": "ising-same-radii-all-probes",
+   "kind": "conclusion",
+   "scope": "不同探针共用这一选列。这没有比较两组不同半径列。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L103-L106@de1dc9f53020",
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Unit.lean#L64-L67@cd24986bd4ec"
+   ],
+   "title": "同一组半径兼容所有正归一化探针",
+   "topic_list": [
+    "non_gaussian",
+    "full_law"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/positive-fourth-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49"
+    ],
+    "status": "formal_verification"
+   }
+  },
+  {
+   "claim": "在已有逐正窗严格四阶极限的三维临界 Ising 选列上，固定一个非负非零实 Schwartz 测试 $f$，记格点归一化读数为 $X_j(f)$。存在 $d>0$，使所有充分大的 $j$ 满足 $3E[X_j(f)^2]^2-E[X_j(f)^4]>d$。",
+   "condition": "需同一选列、同一探针下的 PositiveFourthLimit。",
+   "id": "ising-positive-deficit-tail",
+   "kind": "conclusion",
+   "scope": "下界和起始指标都可依赖测试函数。",
+   "source_location_list": [
+    "ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L89-L92@de1dc9f53020"
+   ],
+   "title": "原格选列尾部的固定测试正亏损",
+   "topic_list": [
+    "non_gaussian"
+   ],
+   "unit": "ising-3d-scaling-limit-lean/research/positive-fourth-lean",
+   "verification": {
+    "record_location_list": [
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/check.json@06c9d072dcbc",
+     "ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L18-L26@13e5f527fc49"
+    ],
+    "status": "formal_verification"
+   }
+  }
+ ]
 }

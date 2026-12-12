@@ -1,0 +1,117 @@
+unit: ising-3d-scaling-limit-lean/research/atlas-tangent-lean
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-12T17:17:00+08:00'
+result_list:
+- id: ising-gaussian-probe-normalization
+  kind: conclusion
+  title: 高斯形探针给出全格距可用的方差单位
+  claim: 对三维最近邻临界 Ising 自由态，取 $f_\star(x)=\exp(-\sum_{i=0}^2x_i^2)$ 和 $M_a(f)=a^3\sum_{z\in\mathbb Z^3}\sigma_z f(az)$。对每个实格距 $a>0$，有 $E[M_a(f_\star)^2]\ge a^6$。因此可用该二阶矩的正平方根归一化全部读数。
+  scope: 归一化在每个正格距都有定义。沿全部格距的收敛仍是独立问题。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt@11961d3c1f8c
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/STATE.md#L13-L17@75d12a13830a
+  topic_list:
+  - two_point
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Gaussian.lean#L49-L50@d0d19289019b
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Normalization.lean#L61-L62@5aed21997f8a
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Normalization.lean#L78-L80@5aed21997f8a
+- id: ising-selected-inverse-distance
+  kind: conclusion
+  title: 保留远距二点估计的非高斯子列
+  claim: 对三维最近邻临界 Ising 的每个自由态，可在同一严格递增半径列 $N_j$ 上得到分离四阶见证、二点平方和界与远距离上界。记 $Z_a$ 为指定选列探针的格点磁化标准差。存在 $D>0$ 使对充分大的 $j$ 及格点半径 $r(z)\ge N_j$，二点函数满足 $G(z)/Z_{1/N_j}^2\le D N_j/r(z)$。
+  scope: 上界使用选列探针的场单位和格点盒半径。未给出其他尺度上的唯一极限。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt@11961d3c1f8c
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/STATE.md#L18-L24@75d12a13830a
+  topic_list:
+  - screening
+  - two_point
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Selection.lean#L17-L19@27a55bc22f7a
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/SelectionInfrared.lean#L21-L29@b85060ba09b0
+- id: ising-subsequence-polynomial-cluster
+  kind: conclusion
+  title: 任意方向远移下的多项式聚类
+  claim: 对三维最近邻临界 Ising 的选列极限场，取两组有限个实 Schwartz 测试。第二组共同平移到无穷远时，两组磁化读数各自乘积的协方差趋于零，平移方向可以改变。
+  condition: 同一选列满足 FourthTangent 及 SelectedPointwiseDecay。
+  scope: 不要求两组测试紧支撑。该结果适用于保留相应远距控制的子列。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L169-L187@11961d3c1f8c
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/comparator-89.json@3694f104b2e7
+  topic_list:
+  - non_gaussian
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Clustering.lean#L23-L25@da7ed5ec8888
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Clustering.lean#L47-L48@da7ed5ec8888
+- id: ising-polynomial-reflection-positive
+  kind: conclusion
+  title: 从全部测试混合矩收敛取得多项式反射正性
+  claim: 对三维最近邻临界 Ising 的探针归一化场，若沿正格距列全部混合矩收敛到同一场律的矩，则该场律满足 Atlas 题面定义的多项式反射正性。各项次数可以不同。
+  condition: 要求每个格距严格为正且 ProbeMomentsConverge 对同一探针与场律成立。
+  scope: 涉及正时间测试的有限多项式和相应反射形式的可积性及非负性。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L169-L187@11961d3c1f8c
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/comparator-89.json@3694f104b2e7
+  topic_list:
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Reflection.lean#L19-L22@7c8a45a46b36
+- id: ising-atlas-89-variance-qft
+  kind: conclusion
+  title: Atlas 第 89 题的方差归一化 OS 子列
+  claim: 三维最近邻临界零场 Ising 存在一个自由态和一列严格递减到零的正格距。磁化场按固定探针方差归一化后，场律及全部混合矩收敛到同一非零居中标量 OS 场。极限满足欧氏不变性、增长界、多项式反射正性、任意方向的多项式聚类以及严格正的反射二点配对。
+  scope: 第 89 题 Main 的原声明通过 Comparator 默认内核检查。该声明要求子列存在性，不包含全格距唯一性。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/comparator-89.json@3694f104b2e7
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L41-L43@11961d3c1f8c
+  topic_list:
+  - formalization
+  - screening
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Main.lean#L15-L28@7535cb4d8b1f
+- id: ising-atlas-13-variance-nongaussian
+  kind: conclusion
+  title: Atlas 第 13 题方差归一化的非高斯子列
+  claim: 三维最近邻临界零场 Ising 有一列趋零正格距，方差归一化的磁化场沿这条子列得到满足题面要求的标量 OS 极限，并有一个实 Schwartz 测试的边缘分布不是高斯分布。
+  scope: 通过 Comparator 的是 VarianceNonGaussian 子声明，不包括共形协变或完整唯一性。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/comparator-13.json@eed78b265d89
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L49-L51@11961d3c1f8c
+  topic_list:
+  - formalization
+  - non_gaussian
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/VarianceNonGaussian.lean#L14-L17@398cb2f6c646
+- id: ising-atlas-common-positive-witness
+  kind: conclusion
+  title: 方差归一化与逐正窗四阶严格性的共同见证
+  claim: 给定三维最近邻临界 Ising 的任一自由态，可取同一列正整数倒数作格距。按固定高斯形探针归一化所得的极限场同时满足 Atlas 的方差归一化极限要求和逐非负非零 Schwartz 窗的严格负四阶累积量结论。
+  scope: 这种共同选择保留聚类和分离四阶见证。这里使用的是 Lean 工程的内部加强命题。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/work/verification/lean.txt#L163-L168@11961d3c1f8c
+    - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/README.md#L17-L32@f16c6080ac52
+  topic_list:
+  - non_gaussian
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/atlas-tangent-lean/output/AtlasTangent/Common.lean#L36-L40@1fc45b6b8c24
+  - ising-3d-scaling-limit-lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L19-L28@de1dc9f53020

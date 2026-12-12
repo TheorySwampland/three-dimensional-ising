@@ -1,0 +1,114 @@
+unit: ising-3d-scaling-limit-lean/research/nonzero-qft
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-12T17:17:00+08:00'
+result_list:
+- id: ising-free-state-unique
+  kind: conclusion
+  title: 同温度的自由边界极限唯一
+  claim: 对同一逆温，若两份格点自旋概率律都满足题面指定的自由边界柱事件极限，它们作为格点自旋律相等。
+  scope: 只固定热力学极限中的自由态。不同格距趋零时的场律选择仍需另证。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/STATE.md#L15-L22@9b8f47923d41
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/output/README.md#L26-L31@f50c40147cfc
+  topic_list:
+  - screening
+  - full_law
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/FreeState.lean#L126-L127@d479e406b176
+- id: ising-critical-box-bounds
+  kind: conclusion
+  title: 临界盒磁化率的线性下界与二次上界
+  claim: 对三维最近邻临界 Ising 的每个无限体积自由态，以 $\chi(r)$ 表示二点函数在半径 $r$ 的格点立方体上的和。存在常数 $C>0$，使所有正整数 $r$ 都满足 $r/6\le\chi(r)\le Cr^2$。
+  scope: 这是原格盒和的界，未确定临界指数。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/STATE.md#L15-L22@9b8f47923d41
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/output/README.md#L18-L24@f50c40147cfc
+  topic_list:
+  - two_point
+  - screening
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/BalancedLowerActual.lean#L20-L21@a10f4d7cd84a
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/AtlasUpperCube.lean#L15-L16@0784843662f4
+- id: ising-os-nonzero-subsequence
+  kind: conclusion
+  title: 命题 A 的非零标量 OS 场子列
+  claim: 三维最近邻临界 Ising 有一个无限体积自由态、一列趋零的正格距和确定的正场单位，使磁化场在 Schwartz 强对偶上依律收敛，任意有限组实 Schwartz 测试的混合矩沿同一列收敛。极限为非零居中标量场，满足题面的欧氏不变性、OS 公理与增长界。
+  scope: 命题 A 只要求存在子列。严格正的反射二点配对给出非零性。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/STATE.md#L9-L13@9b8f47923d41
+  topic_list:
+  - formalization
+  - screening
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/Challenge.lean#L54-L55@435859e675ab
+- id: ising-susceptibility-power-subsequence
+  kind: conclusion
+  title: 平方盒磁化率超过体积幂的子列
+  claim: 对三维最近邻临界 Ising 的每个自由态，记 $\chi(n)$ 为格点立方体半径 $n$ 内二点函数之和。存在 $0<\delta<1$，使 $\chi(n)^2/n^{3+\delta}$ 在正整数半径上无界。
+  scope: 不要求每个充分大的半径都达到同一个幂下界。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L27-L34@13e5f527fc49
+  topic_list:
+  - two_point
+  - screening
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Growth.lean#L19-L20@ccba723334b2
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Lattice.lean#L13-L17@76ac5bf4afd4
+- id: ising-lattice-fourth-deficit
+  kind: conclusion
+  title: 有限非负权的格点四阶亏损界
+  claim: 在三维最近邻临界 Ising 的任一自由态中，设 $S$ 是有限站集，$f_x\ge0$，$Y=\sum_{x\in S}f_x\sigma_x$，$V=E[Y^2]$，$G$ 为二点函数。则 $V^4\le 9(\sum_{x\in S}f_x^2)^2(\sum_{x,y\in S}G(y-x)^2)(3V^2-E[Y^4])$。
+  scope: 使用有限支撑与非负系数。右侧的二点平方和只取支撑中的点对。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L27-L34@13e5f527fc49
+  topic_list:
+  - non_gaussian
+  - two_point
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Power.lean#L17-L18@d9ce2e789c7f
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Lattice.lean#L19-L31@76ac5bf4afd4
+- id: ising-separated-fourth-tangent
+  kind: conclusion
+  title: 命题 B 的同一子列分离四阶见证
+  claim: 三维最近邻临界 Ising 对每个临界自由态都可选取严格递增的正整数半径列。取倒数为格距，在同一子列得到非零 OS 场及混合矩收敛，并有四个紧支撑实 Schwartz 测试，闭支撑两两不交，联合四阶连通矩非零。
+  scope: 命题 B 的目标是存在性。逐个临界自由态的入口保留具体半径列，未断言任意子列的极限相同。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/comparator-b.json@56fe7b3ad512
+  topic_list:
+  - non_gaussian
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Challenge.lean#L16-L17@a1d40616e4a8
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Challenge.lean#L21-L22@a1d40616e4a8
+- id: ising-probe-nongaussian-marginal
+  kind: conclusion
+  title: 任意归一化探针下的非高斯边缘
+  claim: 给定三维最近邻临界 Ising 的一个自由态和任意一个非负非零实 Schwartz 归一化探针，存在一列趋零正格距，使方差归一化磁化场收敛到具有非高斯实 Schwartz 边缘的场律。
+  scope: 该辅助声明中，见证非高斯的测试可与归一化探针不同。正窗加强另给出同一子列上逐窗的严格结论。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/comparator-marginal.json@b86861729562
+  topic_list:
+  - non_gaussian
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Challenge.lean#L30-L31@a1d40616e4a8
