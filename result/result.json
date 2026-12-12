@@ -783,6 +783,184 @@
    }
   },
   {
+   "claim": "设 F:\\mathbb R^m\\to\\mathbb R 光滑，N 为实轴上的 Lebesgue 零测 Borel 集，p=p_ω 为位置算子测度的谱点标量概率。若 F(\\mathbf x)∈N，则 ∑_i ∂_iF(\\mathbf x)δ_{x_i}=(∑_i ∂_iF(\\mathbf x))p，其中 δ_{x_i} 是位置 x_i 的点质量。",
+   "condition": "沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p 的质心为零、二阶矩为 Λ²。",
+   "id": "null-set-derivative-identity",
+   "kind": "conclusion",
+   "scope": "对每个预先固定的 F 和 N，在谱控制测度 ρ 几乎每个谱点上，对 p^m 几乎每个样本成立。例外集可随选定的零集和相位改变。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L9-L15@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L7@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c"
+   ],
+   "title": "零集上的导数测度恒等式",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 F:\\mathbb R^m\\to\\mathbb R 是光滑的正次数齐次函数，p=p_ω 为位置算子测度在谱点 ω 的标量概率，ρ 为谱控制测度。F 在联合测度 dρ(ω) dp_ω^m(\\mathbf x) 下的分布，限制在实轴去掉零点后，对 Lebesgue 测度绝对连续。",
+   "condition": "沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p 的质心为零、二阶矩为 Λ²。ρ 可取有限控制测度。",
+   "id": "homogeneous-law-off-zero",
+   "kind": "conclusion",
+   "scope": "适用于固定的 F，结论是联合测度下分布在非零实轴上的绝对连续性。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L17@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L7@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c"
+   ],
+   "title": "正次数齐次相位在非零处绝对连续",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 μ 为位置算子测度，其谱点标量概率 p_ω 的二阶矩为 Λ(ω)²，Λ≥0。对固定的 Lebesgue 零测 Borel 集 N，有算子等式 μ(N)=1_{0∈N}1_{Λ=0}，并且 I−μ({0})=1_{Λ>0}。这里 1_{Λ=0} 和 1_{Λ>0} 是对应的谱投影。",
+   "condition": "沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p_ω 的质心为零、二阶矩为 Λ²。",
+   "id": "position-null-set-projection",
+   "kind": "conclusion",
+   "scope": "零集 N 逐个固定，谱表示的例外集可随 N 改变，各谱点仍可有位置随谱点变化的非零原子。原文将零长度空间对质量或自旋的约化留作未证。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L39-L44@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L37@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L46@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c"
+   ],
+   "title": "位置零测集的算子测度",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "概率平均下，真空偶扇区里真实无迹应力的两个标签映射 J_t 和 J_w 的像全部落在正长度谱子空间，即 1_{Λ>0}J_t=J_t 且 1_{Λ>0}J_w=J_w，其中 Λ≥0，Λ² 是谱点标量位置概率的二阶矩。",
+   "condition": "沿用质量稿的乘法与闭性，并假设有界实剖面的二重对易饱和、谱点标量位置概率的质心为零及二阶矩为 Λ²。另以概率平均下真空偶扇区的候选完整两光线向量等式为输入，使用其中 P J_t=J_t、P J_w=J_w，P=I−μ({0})，μ 为位置算子测度。该候选等式依赖任意自旋色散、角向余项、有理接触项及偶扇区无零质量等输入，并使用软极限给出的高自旋消去。",
+   "id": "stress-labels-positive-length",
+   "kind": "conclusion",
+   "scope": "概率平均下的真空偶扇区，限于两个标签映射的像。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L46@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L39-L44@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c"
+   ],
+   "title": "概率平均下的应力标签落在正长度侧",
+   "topic_list": [
+    "stress"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 μ 为位置算子测度，Λ≥0，Λ² 为其谱点标量概率的二阶矩。位置傅里叶乘子 μ(e^{ivx}) 的弱算子极限是零长度谱投影 1_{Λ=0}，即对任意固定的两个向量，其矩阵元趋于该投影的相应矩阵元。",
+   "condition": "沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且谱点标量位置概率的质心为零、二阶矩为 Λ²。",
+   "id": "position-fourier-weak-limit",
+   "kind": "conclusion",
+   "scope": "逐对固定向量的矩阵元收敛，属弱算子极限。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L46@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L39-L44@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c"
+   ],
+   "title": "位置傅里叶乘子的弱算子极限",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "固定实系数 c_1,…,c_m，且 ∑_i c_i=0。对谱点位置概率 p 的 m 重样本 \\mathbf x，将下标按样本位置 x_i 相同分组。线性相位 ∑_i c_i x_i 为零，当且仅当每组系数之和都为零。",
+   "condition": "沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p 的质心为零、二阶矩为 Λ²。",
+   "id": "zero-sum-phase-resonance",
+   "kind": "conclusion",
+   "scope": "对预先固定的系数，在 dρ(ω) dp_ω^m(\\mathbf x) 几乎处处成立，ρ 为谱控制测度。例外集可随相位改变。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L52@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L50@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c"
+   ],
+   "title": "总系数为零的相位共振判据",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "固定实系数 c_1,…,c_m，记 a=∑_i c_i≠0。对谱点位置概率 p 的 m 重样本 \\mathbf x，线性相位 ∑_i c_i x_i 为零，当且仅当 p 只支在样本取到的位置上，且每个样本位置 y 的总系数 ∑_{i:x_i=y}c_i=a p({y})。样本取到 p 的零质量位置时，允许该处总系数为零。",
+   "condition": "沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p 的质心为零、二阶矩为 Λ²。",
+   "id": "nonzero-sum-phase-resonance",
+   "kind": "conclusion",
+   "scope": "对预先固定的系数，在 dρ(ω) dp_ω^m(\\mathbf x) 几乎处处成立，ρ 为谱控制测度。例外集可随相位改变。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L53@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L50@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c"
+   ],
+   "title": "总系数非零的相位共振判据",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "固定实系数 c_1,…,c_m。设 p_ω 为谱点 ω 的标量位置概率，ρ 为谱控制测度，H(ω,\\mathbf x) 关于 dρ(ω) dp_ω^m(\\mathbf x) 可积。则当 v→+∞ 时，∫ e^{iv∑_i c_i x_i} H(ω,\\mathbf x) dp_ω^m dρ 趋于 ∫_{\\{∑_i c_i x_i=0\\}} H(ω,\\mathbf x) dp_ω^m dρ。",
+   "condition": "沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p_ω 的质心为零、二阶矩为 Λ²。",
+   "id": "weighted-phase-resonance-limit",
+   "kind": "conclusion",
+   "scope": "对每个预先固定的线性相位及任意一次可积密度，极限成立于对谱点和位置样本的联合积分。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L57-L62@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L50@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L55@8d2b5f2ea8f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c"
+   ],
+   "title": "可积密度下线性相位的振荡极限",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
    "claim": "在三维最近邻临界零场无限体积自由态中，取固定非负非零、支撑分离的光滑紧支窗 u₀,v₀。令 A_R(f)=R⁻³∑ᵢf(i/R)σᵢ，D(R)=E[A_R(u₀)A_R(v₀)]，F_f(t)=D(eᵗ)⁻ⁿᐟ²E∏ᵢA_{eᵗ}(fᵢ)。存在有限组窗表 P 及 q,ρ>0、t₀。以 tⱼ=j log 2，记 dⱼ=max_{h∈P,k∈{2,3}}|F_h(tⱼ+log k)−F_h(tⱼ)|，则 t≥t₀ 时 |F′_f(t)|≤C_f[e⁻ᑫᵗ+sup_{j:tⱼ≥t₀}e^{−ρ|t−tⱼ|}dⱼ]。dⱼ→0 足以使各实际切线分别尺度协变。∑ⱼdⱼ<∞ 足以得到完整 Comparator C，即在固定正探针方差单位下沿全部正实格距得到同一非零整场弱极限及全部混合矩，任一其他确定正单位下的非零弱切线仅差正常数。",
    "condition": "采用原格幂精度导数上盖、迹窗、奇磁投影统一余量、远端偶混合、峰列构造与双向径向谱、两磁系数与逐环微分、整体变形单射性。恢复固定题面单位的全律另用原格探针论证与有号图样奇投影。共同候选输入包括全尺度平方泡、严格滑动幂界、接线臂、内点比较与错配屏蔽。速度估计不预设实际切线有尺度律。dⱼ→0 和绝对可和分别是附加充分条件，原文尚无可和估计。",
    "id": "finite-moment-speed",
@@ -2241,6 +2419,805 @@
     "two_point"
    ],
    "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 M 为内部非负质量，μ 为交换正算子值概率测度，令 F=μ(f)、G=μ(g)，其中 f、g 为函数及各阶导数均有界的实光滑剖面。在 Dom M 上有 e^{-itG}M²e^{itG}=M²+tZ_g+t²Γ_g，其中 Z_g=i[M²,G]，Γ_g=Γ_{gg}，且 Γ_{fg}=½[F,[M²,G]]=μ(f′g′)−μ(f′)μ(g′)。",
+   "condition": "在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」和「二阶矩 (1)」。前者给出 ½[G_f,[ℒ,G_g]]=G_{f′g′} 及 R_g=0，其中 ℒ=−∂_Y²+M²，G_f=μ(f(Y+·))，也可换为「08 的支配刚性」。后者给出 μ(x²)=h，且设 μ(x)=0。局部化使用「调和波的内部型」的局部化及图连续性与「二重对易子 (1)」的二次型共轭。",
+   "id": "bounded-profile-mass-form",
+   "kind": "conclusion",
+   "scope": "逐条实际切线的内部质量图域。交换子均按型理解，局部化可取到每个横向坐标 Y，且无须调和波、伸缩平均或应力质量密度下界。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L7-L16@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/local.md#结论@f25a21585155",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/orbit.md#结论@39dc20aac097",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/harmonic.md#内部型@11c152f394e6",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/metric.md#输入与结论@13d8f3463ac6"
+   ],
+   "title": "有界剖面的内部质量二次型",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 M 为内部非负质量，μ 为交换正算子值概率测度，g 为函数及各阶导数均有界的实光滑剖面。令 U_g=e^{iμ(g)}、Z_g=i[M²,μ(g)]、Γ_g=μ((g′)²)−μ(g′)²。对 v∈Dom M，有 |Z_g(v,v)|≤2‖Mv‖‖√Γ_g v‖，且 |‖MU_gv‖−‖Mv‖|≤‖√Γ_g v‖。",
+   "condition": "沿用同一增广网和实际切线上的上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。使用有界剖面的内部质量二次型及其对所有实参数的正性。",
+   "id": "bounded-profile-mass-bounds",
+   "kind": "conclusion",
+   "scope": "逐条实际切线的 Dom M，Z_g 按型理解。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L18-L23@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L7-L16@117ab71c6d9a"
+   ],
+   "title": "有界剖面共轭的质量范数界",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 M 为内部非负质量，μ 为交换正算子值概率测度，h=μ(x²)，p(x)=x²。令 V=Dom M∩Dom√h、U(t)=e^{ith}。存在连续对称型 d，使 U(t)V=V，且在 V 上 U(−t)M²U(t)=M²+4td+4t²h。抛物线剖面的混合二次项为 Γ_{pg}=2μ(xg′)，其中 g 为函数及各阶导数均有界的实光滑剖面，对角二次项为 Γ_p=4h。d 的归一为 (i/4)[M²,h]。",
+   "condition": "在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。",
+   "id": "parabolic-mass-form",
+   "kind": "conclusion",
+   "scope": "逐条实际切线的公共图域 V。交换子归一在 V∩Dom M²∩Dom h 上是通常的伴随配对，一般情形以图极限定义。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L27-L40@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a"
+   ],
+   "title": "无界抛物线剖面的内部质量二次型",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 M 为内部非负质量，μ 为交换正算子值概率测度，h=μ(x²)。取 p_j(x)=x²/(1+x²/j²)。在 Dom M∩Dom√h 上，有界剖面的连续型 i[M²,μ(p_j)]/4 逐对收敛至连续对称型 d，且 |d(v,v)|≤‖Mv‖‖√h v‖。在 Dom M²∩Dom h 的共同测试域上，极限给出 (i/4)[M²,h] 的通常伴随配对。",
+   "condition": "在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。",
+   "id": "parabolic-linear-form-bound",
+   "kind": "conclusion",
+   "scope": "逐条实际切线的公共图域上的型收敛和对角界。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L42-L51@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L27-L40@117ab71c6d9a"
+   ],
+   "title": "抛物线质量共轭线性型的界",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 M 为内部非负质量，μ 为交换正算子值概率测度，h=μ(x²)，V=Dom M∩Dom√h。取 p_j(x)=x²/(1+x²/j²)。对每个 v∈V 和实数 t，e^{itμ(p_j)}v 在质量图范数中强收敛到 e^{ith}v。抛物线剖面酉群 t↦e^{ith} 在 V 上强连续。",
+   "condition": "在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。",
+   "id": "parabolic-strong-graph-convergence",
+   "kind": "conclusion",
+   "scope": "逐条实际切线，对公共图域中的每个向量及固定实参数成立。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L53-L63@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L42-L51@117ab71c6d9a"
+   ],
+   "title": "抛物线剖面酉群的强图收敛与连续性",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 M 为内部非负质量，μ 为交换正算子值概率测度，h=μ(x²)，V=Dom M∩Dom√h。对函数及各阶导数均有界的实光滑剖面 g，令 U(t)=e^{ith}、U_{sg}=e^{isμ(g)}、d=(i/4)[M²,h]、Z_g=i[M²,μ(g)]、Γ_g=μ((g′)²)−μ(g′)²。在 V 上，(U(t)U_{sg})*M²(U(t)U_{sg})=M²+4td+sZ_g+4t²h+4tsμ(xg′)+s²Γ_g。另有 U(−t)dU(t)=d+2th，U_{sg}*dU_{sg}=d+sμ(xg′)，U(−t)Z_gU(t)=Z_g+4tμ(xg′)。μ(g) 保持 V，且 i[d,μ(g)]=μ(xg′) 为连续型，μ(xg′) 受 ‖g′‖∞√h 控制。",
+   "condition": "在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。",
+   "id": "mixed-profile-mass-form",
+   "kind": "conclusion",
+   "scope": "逐条实际切线的公共图域，对任意实数 s、t 成立。交换子 i[d,μ(g)] 按 V 上可微的有界剖面群理解。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L67-L77@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L27-L40@117ab71c6d9a"
+   ],
+   "title": "抛物线与有界剖面的混合共轭",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在实际磁切线的光向分解中，令 b 为光向动量，Y 为横向质心，k=−i∂_Y，M 为内部非负质量，h 为截锥内部长度平方，Q=b(Y²+h)，且 a=(k²+M²)/(2b) 于 b>0。令 d=(i/4)[M²,h] 为内部连续型，D=½(Yk+kY)+d。酉 e^{icQ} 保持公共型域 Dom√a∩Dom√Q，且在其上 e^{-icQ}ae^{icQ}=a+2cD+2c²Q，满足 |D(v,v)|≤√2‖√a v‖‖√Qv‖。",
+   "condition": "在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。",
+   "id": "cone-length-conjugation-form",
+   "kind": "conclusion",
+   "scope": "逐条实际切线。等式按型理解，覆盖全部正 b；在 ker b 上将 D 取零后，等式成立于整个公共型域。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L79-L88@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a"
+   ],
+   "title": "截锥长度平方的精确共轭型",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 Q=b(Y²+h) 为截锥长度平方，a=(−∂_Y²+M²)/(2b) 于 b>0，D=½(Yk+kY)+d，其中 k=−i∂_Y，d 是内部质量平方在 e^{ith} 共轭下的线性系数的四分之一。公共型域上的 e^{-icQ}ae^{icQ}=a+2cD+2c²Q 只能直接给出型等式。径向保楔的算子论证另需自伴 D 及共同本质自伴核上的算子等式，包括 e^{icQ} 将核向量送入 Dom a。内部长度平方酉群 e^{ith} 的抛物线和混合剖面型等式仍留下 d 的自伴实现待构造。",
+   "condition": "型等式沿用同一增广网和实际切线上的上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。",
+   "id": "radial-operator-core-obstruction",
+   "kind": "route",
+   "scope": "逐条实际切线。从公共型域恒等式直接转入径向保楔算子核论证的障碍。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L92@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L79-L88@117ab71c6d9a",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/loss/radial.md#核条件下的结论@d2b7219fad09"
+   ],
+   "title": "截锥共轭型与径向保楔的算子核条件",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "固定任意实际磁切线 X，令 X_t=σ_tX，其中 σ_t 为对数伸缩流。在任意长度为一的对数区间 I 上，取按 t 标记的直积分 ∫_I^⊕ H_{X_t}dt，或以非负有界权 ω(t)dt 作直积分。采用光向分解时，有界光滑剖面 g 的模平移满足 H_g=b∫g(Y+x)μ(dx)，K(W_g)=e^{iH_g}K(W)。这里 b 是光向动量，Y 为横向质心，K(W) 和 K(W_g) 分别是原楔及剖面变形楔的标准实子空间。内部测度 μ 为交换正算子值概率测度，与截锥内部长度平方 h 强对易，一阶矩为零，二阶矩 κ≤h。不同剖面的生成元彼此交换。",
+   "condition": "采用「单纤维稿」的光向分解，保留「08 有界剖面推导」的上游候选性质。原文允许单纤维谱测度 ρ_{j,X} 的有界密度尚未建立，并且此处无须三点的输出动量光滑性或 κ=h。",
+   "id": "orbit-window-profile-measure",
+   "kind": "conclusion",
+   "scope": "任意一条实际磁切线的长度一对数轨道窗。所有对象按 t 分解，重复出现的切线仍保留各自的 t 标签。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#结论@49d4cf4c64b1",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#指定纤维的结论@49d4cf4c64b1",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/fiber.md#命题@86173a92e6fb"
+   ],
+   "title": "有限对数轨道窗的模平移测度",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对任意单独指定的实际磁切线 X，在其光向分解中，有界光滑剖面 g 的模平移为 H_g=b∫g(Y+x)μ_X(dx)，K(W_g)=e^{iH_g}K(W)。其中 b 是光向动量，Y 是横向质心，K(W) 和 K(W_g) 是原楔及剖面变形楔的标准实子空间。μ_X 是交换正算子值概率测度，与截锥内部长度平方 h 强对易，且一阶矩为零、二阶矩 κ_X≤h。若 U_a 是由 σ_{log a}X 到 X 的内部换元酉，则 U_a μ_{σ_{log a}X}(E)U_a^{-1}=μ_X(aE)，U_a κ_{σ_{log a}X}U_a^{-1}=a^{-2}κ_X。",
+   "condition": "采用「单纤维稿」的光向分解，保留「08 有界剖面推导」的上游候选性质。原文允许单纤维谱测度 ρ_{j,X} 的有界密度尚未建立，并且此处无须三点的输出动量光滑性或 κ=h。",
+   "id": "single-tangent-profile-measure",
+   "kind": "conclusion",
+   "scope": "逐条指定的实际磁切线。伸缩协变式适用于由伸缩相连的两个内部空间，未给出固定切线的内部伸缩不变性。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#结论@49d4cf4c64b1",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#指定纤维的结论@49d4cf4c64b1"
+   ],
+   "title": "单条实际切线的模平移与伸缩协变",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "任意指定的实际磁切线 X 上，剖面生成元的线性适用于全部紧支光滑剖面，并扩充到常数加紧支剖面和有界光滑剖面。有界光滑 g 的模平移为 H_g=b∫g(Y+x)μ_X(dx)，K(W_g)=e^{iH_g}K(W)，其中 b 是光向动量，Y 是横向质心，K(W) 和 K(W_g) 是原楔及剖面变形楔的标准实子空间。μ_X 是与截锥内部长度平方 h 强对易的交换正算子值概率测度，具有零一阶矩及二阶矩 κ_X≤h。若 U_a 为从 σ_{log a}X 到 X 的内部换元酉，则 U_a μ_{σ_{log a}X}(E)U_a^{-1}=μ_X(aE)，U_a κ_{σ_{log a}X}U_a^{-1}=a^{-2}κ_X。",
+   "condition": "保留「08 有界剖面推导」的上游候选性质，扩充使用「08 交换测度稿」的正紧截断和谱序上下夹，以及「代数稿 (4)」。原文允许单纤维谱测度 ρ_{j,X} 的有界密度尚未建立，并且此处无须三点的输出动量光滑性或 κ=h。",
+   "duplicate_id": "single-tangent-profile-measure",
+   "id": "specified-tangent-profile-measure",
+   "kind": "conclusion",
+   "scope": "结论传到每一条单独指定的实际磁切线。轨道窗中的共同满测集用于搬回指定切线。伸缩公式是纤维间的换元关系。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#指定纤维的结论@49d4cf4c64b1",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#结论@49d4cf4c64b1"
+   ],
+   "title": "指定纤维的剖面线性与模平移",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在单条实际磁切线的光向分解中，令 h_g=H_g/b 为剖面 g 的归一化半侧生成元，其中 H_g 为模平移生成元，b 为正光向动量。两个剖面的生成元满足 ‖h_g−h_{g′}‖≤‖g−g′‖∞。",
+   "condition": "保留「08 有界剖面推导」的上游候选性质，使用半侧生成元的谱序和常数平移。",
+   "id": "single-tangent-profile-norm-bound",
+   "kind": "conclusion",
+   "scope": "单纤维的剖面范数界，原文在将线性传到指定切线时对紧支光滑实剖面使用此界。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#指定纤维的结论@49d4cf4c64b1"
+   ],
+   "title": "单纤维半侧生成元的上确界范数界",
+   "topic_list": [
+    "conformal"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设 K 是实际归一磁切线集，σ_t 是对数伸缩流，F 是固定点集，S=K∖F，b(X) 是单位距迹二点。若 S 非空，可在 S 上选到伸缩不变的 Radon 测度 m，使 0<∫_S√b(X)dm(X)<∞。对任意有限个 f_i∈C(K) 和实数 s_i，只要 G=∑_i(f_i−f_i∘σ_{s_i})∈L¹(m)，就有 ∫_S G dm=0。若 F 为空，任取不变概率即足够。",
+   "condition": "S 非空。",
+   "id": "nonfixed-scaling-return-measure",
+   "kind": "conclusion",
+   "scope": "对结论所选的测度成立，允许 m(S)=∞。可积性只要求有限和整体满足，各 f_i 在固定点上可取任意值。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/return.md#结论@25bde457a092"
+   ],
+   "title": "非固定磁切线集上的不变测度与积分消去",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "沿一条连接两个不同固定点的游走轨道推前轨道时间的 Lebesgue 测度，所得测度对流不变，但一个可积差 f−f∘σ_s 的积分可等于两端固定点处的函数值之差，因而可以非零。测度不变性本身不足以保证可积差的积分为零。",
+   "condition": "例子取一条连接两个不同固定点的游走轨道，并用其时间参数推前 Lebesgue 测度。",
+   "id": "wandering-orbit-coboundary-counterexample",
+   "kind": "counterexample",
+   "scope": "针对仅凭测度不变性推断积分消去的一般说法。原文以游走轨道举例。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/return.md#结论@25bde457a092"
+   ],
+   "title": "连接不同固定点的游走轨道反例",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "固定三维临界 Ising 的一条实际磁切线 X，将轴距一的二点函数归一为一，记 g(h)²=E[X(0)X(he₃)]。令 ξ 为真平面 {x₃=0} 的迹，π 为其律，Γξ 为给定 ξ 的上半空间协方差。光滑概率窗 A_h^y 以 (y,h/2) 为中心、半宽 h/16，读数除以 g(h)。取 H_y=A_1^y、b_h(y)=Γξ(A_h^y,H_y) 及 W_{q,h}(y)=b_h(y)^q/E_π[b_h(y)^q]。对每个实 q，存在唯一相容的穿孔面概率 μ_{q,y}。在以 y 为中心、半宽 s 的闭方片外部资料 𝓕_s^y 上，其相对于 π 的密度 L_{q,s}(y) 与 W_{q,s}(y) 双向可比，且 E_π[W_{q,h}(y)∣𝓕_s^y]=L_{q,s}(y)[1+O_q((h/s)^ε)]。q=0 时得到 π 的限制。",
+   "condition": "以真实平面协方差重权混合、条件协方差乘积的平均秩一公式及其上游为条件输入。重权混合承接 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。平均秩一另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3) 和平方稿 (10)。另用 t13s 的整面与挖孔片迹，以及 ising-c4-05 在 5a2c4d9 的平方标定。",
+   "id": "punctured-plane-power-tilts",
+   "kind": "conclusion",
+   "scope": "固定一条实际磁切线及一个面点 y，0<h≪s≤h₀，h₀>0 为充分小的固定常数。密度比较在完整面资料上按 π 几乎处处理解，常数可对有界 q 一致。穿孔面可用二幂挖孔所余方片的可数记录实现，结论限于穿孔面资料。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L14-L27@8060ebd78190",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190"
+   ],
+   "title": "穿孔真平面的幂重权概率",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "固定三维临界 Ising 的一条实际磁切线 X，令 π 为其真平面迹律，g(s)²=E[X(0)X(se₃)]，轴距一的二点函数归一为一。取读数除以 g(h)、中心在 (y,h/2)、半宽 h/16 的光滑概率窗 A_h^y，以 H_y=A_1^y 为参考。将 π 按给定平面迹的上半空间协方差 Γξ(A_h^y,H_y) 的平方归一重权，再令 h↓0，所得相容穿孔面律 μ_{2,y} 与 π 在穿孔面上的限制互奇异。若 L_{2,s}(y) 为 μ_{2,y} 在以 y 为中心、半宽 s 的闭方片外的相对密度，有限分辨率的 Hellinger 亲和度 E_π[√L_{2,s}(y)] 与 1/(√s·g(s)) 双向可比，且至多 C s^{α−1/2}，其中 α>1/2。",
+   "condition": "以真实平面协方差重权混合、条件协方差乘积的平均秩一公式及其上游为条件输入。重权混合承接 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。平均秩一另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3) 和平方稿 (10)。另用 t13s 的整面与挖孔片迹，以及 ising-c4-05 在 5a2c4d9 的平方标定。",
+   "id": "quadratic-plane-tilt-singularity",
+   "kind": "conclusion",
+   "scope": "固定一条实际磁切线及一个面点 y。奇异性在穿孔面资料上成立，亲和度估计适用于 0<s≤h₀ 的挖孔外部资料，h₀ 为充分小的固定常数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L14-L27@8060ebd78190",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190"
+   ],
+   "title": "平方重权面律的奇异性与亲和度",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对三维临界 Ising 的一条实际磁切线 X，令 π 为真平面迹律，Γξ 为给定平面迹的上半空间协方差。取中心在 (y,h/2)、半宽 h/16、读数除以 g(h)=√E[X(0)X(he₃)] 的光滑概率窗 A_h^y，令 H_y=A_1^y。对任意固定有界且紧支在正高度的读数 F，比值 Γξ(A_h^y,F)/Γξ(A_h^y,H_y) 在 L∞(π) 中以 O_F(h^ε) 收敛到有界穿孔面读数 D_yF。若 𝓕_s^y 为以 y 为中心、半宽 s 的闭方片外部资料，则 ‖D_yF−E_π[D_yF∣𝓕_s^y]‖∞≤C_F s^ε。由外部近似指定的同一版本在按 Γξ(A_h^y,H_y)^q 归一重权所得的每个极限穿孔面律下均有定义。D_yH_y=1。",
+   "condition": "以真实平面协方差重权混合、条件协方差乘积的平均秩一公式及其上游为条件输入。重权混合承接 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。平均秩一另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3) 和平方稿 (10)。另用 t13s 的整面与挖孔片迹，以及 ising-c4-05 在 5a2c4d9 的平方标定。",
+   "id": "punctured-plane-response",
+   "kind": "conclusion",
+   "scope": "固定一条实际磁切线、面点 y 和有界正高度紧支读数。误差估计分别在 π 下的 L∞ 和充分小的挖孔外部资料上成立。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L29-L46@8060ebd78190",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190"
+   ],
+   "title": "穿孔面响应的有界极限",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "对三维临界 Ising 的一条实际磁切线 X，令 Γξ 为给定真平面迹的上半空间协方差。取中心在 (y,h/2)、半宽 h/16、读数除以 √E[X(0)X(he₃)] 的光滑概率窗 A_h^y，以 H_y=A_1^y 为参考。令 D_yF=lim_{h↓0}Γξ(A_h^y,F)/Γξ(A_h^y,H_y)，μ_{q,y} 为将平面迹律按 Γξ(A_h^y,H_y)^q 归一重权后所得的极限穿孔面律。对固定有界、紧支在正高度的读数 F、G，有 ∂₃E[X(y,0)F]=∂₃E[X(y,0)H_y]∫D_yF dμ_{1,y}，以及 e_y(F,G)=e_y(H_y,H_y)∫D_yF D_yG dμ_{2,y}。∂₃ 仅作用于第一个点的竖直坐标，e_y 为扣除面乘法项后的法向能量密度。两个标定系数均为严格正的常数，与 y 无关。",
+   "condition": "以真实平面协方差重权混合、条件协方差乘积的平均秩一公式及其上游为条件输入。重权混合承接 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。平均秩一另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3) 和平方稿 (10)。另用 t13s 的整面与挖孔片迹、ising-c4-05 在 5a2c4d9 的平方标定，以及 ising-c4-05 的法向能量密度。",
+   "id": "normal-pairings-under-plane-tilts",
+   "kind": "conclusion",
+   "scope": "固定一条实际磁切线及固定正高度紧支读数。两式分别在一次和平方重权的穿孔面律下积分。能否用共同的原面律替换这两个重权律仍未解决。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L29-L46@8060ebd78190",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L14-L27@8060ebd78190"
+   ],
+   "title": "一次与平方重权下的法向配对",
+   "topic_list": [
+    "stress",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 的实际磁切线真平面上，令 W_{q,h}(z) 为给定平面迹的窗协方差的 q 次幂除以其均值。两窗分别为中心在 (z,h/2)、半宽 h/16、按轴向二点函数平方根归一的光滑概率窗，以及同一构造在尺度一的参考窗。令 N_q 为相应的极限面质量。对 q=1,2 及以 y 为中心、半宽 r 的水平正方形 D_r，把有限尺度质量 ∫_{D_r}W_{q,h}(z)d²z 和极限质量 N_q(D_r) 都除以 r²W_{q,r}(y)。所得归一化质量的任意固定实阶 b 矩均至多 C_b。给定半宽 Kr 的同心方片外的全部面记录后，条件矩仍至多 C_b。归一化质量倒数有伸展指数尾上界。任一固定开片的质量具有所有负矩。",
+   "id": "normalized-plane-mass-moments",
+   "kind": "conclusion",
+   "scope": "固定一条实际磁切线，q=1,2，r 充分小且 0≤h≤cr，h=0 对应极限面质量。K 为充分大的固定数。固定开片的负矩结论使用固定 r 时 W_{q,r} 夹在两个正常数之间。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mass.md#结论@f7edfd881132",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190"
+   ],
+   "title": "归一化面质量的统一实阶矩",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 的同一实际磁切线上，对固定正磁参考窗 H，面测度 M^H 与平方权重的极限面测度 N₂ 在任意固定紧集上逐面双向可比。N₂ 的有限尺度权重 W_{2,h}(z) 是给定真平面迹的上半空间协方差 Γξ(A_h^z,A_1^z) 的平方除以其均值，其中 A_h^z 是中心在 (z,h/2)、半宽 h/16、按轴向二点函数平方根归一的光滑概率窗。对以 y 为中心、半宽 r 的小正方形 D_r，用 M^H(D_r) 作分子，保留分母 r²W_{2,r}(y)，所得质量继承统一实阶矩上界、给定半宽 Kr 的同心方片外全部面记录后的条件矩上界，以及倒数的伸展指数尾上界。固定开片质量具有所有负矩。对正高度紧支的固定磁参考，原文以有界清洁壳代表 M^H。",
+   "condition": "使用两端稿的单位换算和清洁 Harnack。两端稿将真面单端分部积分 (1)、点标记、测度强收敛 (1)–(2)、分离双通量 (1)–(2)、法向位移密度 (1)–(4)，以及 ising-c4-05 的外部底面权 (1)、通量与小窗、两点响应核均作为候选输入。",
+   "id": "fixed-reference-plane-mass-comparison",
+   "kind": "conclusion",
+   "scope": "固定一条实际磁切线及一个固定正磁参考窗。双向可比在任意固定紧集上逐面成立。矩界用于充分小的正方形，条件矩界取 K 为充分大的固定数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mass.md#结论@f7edfd881132",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/plane/chain.md#单位@3f462f3db038"
+   ],
+   "title": "固定参考窗面测度与平方权重面质量可比",
+   "topic_list": [
+    "other"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维最近邻、单位耦合、临界零场 Ising 自由态中，令 Q_s 为原点最大范数半宽 s 的闭盒，π 为零层自旋图样的律，Γξ 为给定零层图样的上半空间协方差。令 z_s=(0,0,s)，X_s=σ_{z_s}/√E[σ₀σ_{z_s}]，b=Γξ(X_r,X_R)，P=E_π[b²]。对读闭上半空间 Q_r 内记录的 F₁、F₂ 和读同一闭半空间 Q_{MR} 外记录的 G₁、G₂，置 𝒜(F₁,F₂;G₁,G₂)=E_π[Γξ(F₁,G₁)Γξ(F₂,G₂)]。则 P 与 (r/R)³ 双向可比。存在统一 ε>0，使 𝒜(F₁,F₂;G₁,G₂) 与 𝒜(F₁,F₂;X_R,X_R)𝒜(X_r,X_r;G₁,G₂)/P 的绝对差至多 C(r/R)^{3+ε}。",
+   "condition": "承接真实平面协方差重权混合及其前提。其输入为 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3)，P 的量级直接引用 ising-c4-05 的平方稿 (10)。",
+   "id": "annealed-covariance-product-rank-one",
+   "kind": "conclusion",
+   "scope": "原格上 r、R 为正整数，R/r 充分大，M 为充分大的固定数。普通读数上确界至多一，内外端分别允许参考读数 X_r、X_R。读数可与底面图样相关，秩一首项及余项对真平面律 π 平均后成立。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L7-L25@531eb518d4f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mixing.md#陈述@41c85d9575be"
+   ],
+   "title": "真平面平均后条件协方差乘积的秩一首项",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维最近邻、单位耦合、临界零场 Ising 自由态中，给定零层图样 ξ，记上半空间条件协方差为 Γξ。令 z_s=(0,0,s)，X_s=σ_{z_s}/√E[σ₀σ_{z_s}]，b=Γξ(X_r,X_R)。若 F 读闭上半空间内原点最大范数半宽 r 的闭盒内记录，G 读同一闭半空间内半宽 MR 的闭盒外记录，则两端比值 L(F)=Γξ(F,X_R)/b 与 N(G)=Γξ(X_r,G)/b 均一致有界。存在 η>0，使 |Γξ(F,G)/b−L(F)N(G)|≤C(r/R)^η。",
+   "condition": "承接真实平面协方差重权混合的前提，即 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3)。",
+   "id": "quenched-relative-covariance-factorization",
+   "kind": "conclusion",
+   "scope": "原格上逐底面成立。r、R 为正整数，R/r 充分大，M 为充分大的固定数。普通读数上确界至多一，内外端分别允许参考读数 X_r、X_R。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L27-L41@531eb518d4f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L7-L25@531eb518d4f7"
+   ],
+   "title": "逐底面的条件协方差相对分解",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维最近邻、单位耦合、临界零场 Ising 自由态中，令 π 为零层自旋图样的律，Γξ 为给定该图样的上半空间协方差。若 F₁、F₂ 读闭上半空间内原点最大范数半宽 r 的闭盒内记录，G₁、G₂ 读同一闭半空间内半宽 MR 的闭盒外记录，则存在 η>0，使 E_π[|det(Γξ(F_i,G_j))_{i,j≤2}|]≤C(r/R)^{3+η}。行列式由同一底面图样下的条件协方差组成，取绝对值后再对 π 平均。",
+   "condition": "使用逐底面的条件协方差相对分解，承接真实平面协方差重权混合的前提，即 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3)，以及平方稿 (10) 给出的 E_π[Γξ(X_r,X_R)²] 量级，其中 X_s 为中心轴高度 s 的自旋除以轴向二点函数的平方根。",
+   "id": "annealed-covariance-minor-bound",
+   "kind": "conclusion",
+   "scope": "原格上 r、R 为正整数，R/r 充分大，M 为充分大的固定数。普通读数上确界至多一，内外端各允许相应的归一化轴上参考读数。上界在真平面平均意义下成立。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L27-L41@531eb518d4f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L7-L25@531eb518d4f7"
+   ],
+   "title": "条件协方差二阶行列式的平均绝对值上界",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界零场 Ising 自由态的原格真平面设定中，记 Γξ 为给定零层图样 ξ 的上半空间协方差，π 为该图样的律。对内外分离的读数 F_i、G_j，由 E_π[|det(Γξ(F_i,G_j))_{i,j≤2}|]≤C(r/R)^{3+η} 单独无法得到 E_π[Γξ(F₁,G₁)Γξ(F₂,G₂)] 的秩一首项及其严格幂余项。原文指出，还须从底面图样中分离内外两端因子。",
+   "condition": "原文以所给条件协方差行列式上界为出发点。",
+   "id": "covariance-minor-factorization-obstruction",
+   "kind": "route",
+   "scope": "针对原格上内盒半宽 r、外部读数起于半宽 MR 的分离尺度设定，以及对真平面律 π 平均的乘积公式。r、R 为正整数，R/r 充分大，M 为充分大的固定数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L27-L41@531eb518d4f7",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L7-L25@531eb518d4f7"
+   ],
+   "title": "二阶行列式上界不足以推出平均秩一",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界最近邻 Ising 原格自由态中，令 ξ 为零层自旋，π 为其律，H={x₃≥1}。对 x=(i,n)，令 aₓ(R) 为给定 ξ 后，将以 x 为中心的最大范数盒壁在 H 内的部分分别钉全正、全负时，x 点条件磁化的差，保留根的实际外场。记 qᵣ 为全格轴向距离 r 的二点函数，gᵣ=√qᵣ。则 Eπ aₓ(R)² ≍ qₙ(n/R)³。此处及以下的 ≍ 表示统一的双侧常数比较。",
+   "condition": "采用逐图样贴壁估计、整面热浴及其候选输入。整面热浴用零场自由半空间贴壁二点的统一可和性 supᵢ∑ⱼK(i,j)<∞，原文保留严格表面臂作为候选输入。采用严格滑动幂 c(s/t)ᵇ≤gₜ/gₛ≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4，以及自由壁指数 p>1。逐图样贴壁估计采用有号中转的输入和半盒切去边条估计。还用平面历史或正梯度表示、逐图样梯度界、有号中转、给定外壁的相对密度比较和全记录相对密度比较。",
+   "id": "wall-amplitude-second-moment",
+   "kind": "conclusion",
+   "scope": "三维临界原格，1≤n≤R。对实际零层边际先取振幅平方再平均。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L5-L20@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L3@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L85-L95@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L97@fdbe63dce6bf"
+   ],
+   "title": "侧顶面振幅的平方平均",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界最近邻 Ising 原格自由态中，给定零层自旋 ξ 后，记 Γξ(x,y) 为上半空间两点自旋的条件协方差，π 为 ξ 的律。对 x=(i,n)、y=(j,m)，设 d=max(|x−y|∞,1)，qᵣ 为全格轴向距离 r 的二点函数。若 n,m≤d，则 Eπ Γξ(x,y)² ≍ qₙqₘn³m³/d⁶。特别地，Eπ Γξ((i,1),(j,1))² ≍ (1+|i−j|)⁻⁶。",
+   "condition": "采用逐图样贴壁估计、整面热浴及其候选输入，包括严格表面臂给出的零场自由半空间贴壁二点统一可和性。采用严格滑动幂 c(s/t)ᵇ≤gₜ/gₛ≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4，gᵣ=√qᵣ，以及自由壁指数 p>1。还用半盒切去边条、平面历史或正梯度表示、逐图样梯度界、有号中转、给定外壁的相对密度比较和全记录相对密度比较。",
+   "id": "conditional-covariance-second-moment",
+   "kind": "conclusion",
+   "scope": "高度 n,m 均不超过 d。对同一底面图样下的截断二点先平方，再对真实底面边际平均。两个端点都在距底面至少固定正比例 d 的内区时，原文另给逐图样的两内点比较。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L5-L20@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L3@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L97@fdbe63dce6bf"
+   ],
+   "title": "半空间条件二点的平方平均",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中，令 π 为零层自旋 ξ 的律，T f(ξ)=E[f(η)|ξ] 为由实际下一层 η 定义的一步传递，v(ξ)=ξ₀。记 Dᵢ 为第 i 站取正与取负时函数值之差的一半，ℰ(f)=∑ᵢEπ Var(f|ξ≠ᵢ)，qₙ=⟨v,Tⁿv⟩。则 ∑ᵢEπ|DᵢTⁿv|² ≍ ℰ(Tⁿv) ≍ qₙ/n。",
+   "condition": "采用整面热浴的双向形式比较，其前提为零场自由半空间贴壁二点的统一可和性 supᵢ∑ⱼK(i,j)<∞，原文保留严格表面臂作为候选输入。采用平面单点有限能、实际平面传递的自伴正压缩性质，以及严格滑动幂 c(s/t)ᵇ≤√(qₜ/qₛ)≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4。",
+   "id": "whole-plane-heat-bath-loss",
+   "kind": "conclusion",
+   "scope": "所有整数 n≥1。求和遍及整张平面，期望取真实平面边际。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L24-L29@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/layer.md#一步物理传递与整面单站热浴的双向比较@933fa0465d60"
+   ],
+   "title": "整面热浴的一步损失",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中，T 是相邻整层之间的条件期望传递，v 是层上原点自旋，Dᵢ 是将零层第 i 站分别取正、负所得函数值之差的一半。对给定零层图样 ξ，记 Γξ 为上半空间条件协方差，则 DᵢTⁿv ≍ Γξ((i,1),(0,n))。右侧保留根 (i,1) 由实际 ξᵢ 产生的场。",
+   "condition": "采用实际平面历史的条件核或梯度表示。根场在 −βc 与 βc 之间改变时，给定根符号后的条件均值与该场无关，根的条件方差有统一的常数界。",
+   "id": "flip-gradient-covariance",
+   "kind": "conclusion",
+   "scope": "逐底面图样的比较，适用于 n≥1 和任意平面站 i，比较常数统一。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L31-L43@fdbe63dce6bf"
+   ],
+   "title": "平面翻号梯度与条件协方差",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中给定零层自旋 ξ。设 u=(i,1)、z=(0,n)、N=n+|i|，Γξ 为上半空间条件协方差，gₙ 为全格轴向距离 n 的二点函数的平方根。令 aᵢ*(r) 为保留根 u 实际外场时，以 u 为中心的最大范数盒壁在上半空间内取全正和全负所得根磁化之差。取充分小的固定 c₀，则 Γξ(u,z)≤C aᵢ*(⌊c₀N⌋)gₙ(n/N)ᵖ。对 |i|≤Ln，另有 Γξ(u,z) ≍ₗ aᵢ*(⌊c₀n⌋)gₙ。",
+   "condition": "采用梯度稿的原格点态界、清洁磁化上界、严格自由壁臂 p>1、逐图样贴壁估计及其有号中转与半盒切去边条输入，并用有限步 Harnack 比较和有限能。",
+   "id": "wall-to-height-covariance-bounds",
+   "kind": "conclusion",
+   "scope": "逐底面图样。第一式适用任意 i 和 n≥1。第二式限于固定 L 的 |i|≤Ln，常数可依赖 L。整数半径取至少一。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L31-L43@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/wall.md#点与外壁@a5155afe2b44"
+   ],
+   "title": "贴壁点到高处点的逐图样界",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中，令 π 为零层自旋的律。对根 (i,1)，给定零层并保留根的实际外场，记 aᵢ*(r) 为以根为中心的最大范数盒壁在上半空间内分别钉全正和全负所得根磁化之差。则 Eπ aᵢ*(r)² ≍ r⁻³。",
+   "condition": "采用整面热浴及其无条件站数的场披露证明，保留零场自由半空间贴壁二点统一可和性及严格表面臂候选输入。采用平面单点有限能、严格滑动幂 c(s/t)ᵇ≤gₜ/gₛ≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4，和翻号梯度的条件协方差表示。还用带自由壁指数 p>1 的原格逐图样梯度界、逐图样贴壁估计及其候选输入与有限步 Harnack 比较。",
+   "id": "wall-root-amplitude-second-moment",
+   "kind": "conclusion",
+   "scope": "贴壁第一层任意根，全部整数半径 r≥1，对实际零层边际作平方平均。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L47-L60@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L24-L29@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L31-L43@fdbe63dce6bf"
+   ],
+   "title": "贴壁根振幅的三次衰减",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中给定零层自旋 ξ，记 Γξ 为上半空间 H={x₃≥1} 的条件协方差。令 zₛ=(0,s)，Σₙ=H∩∂Qₙ(0)，Qₙ(0) 为最大范数盒。记 V(n,t)=osc_w E[σ_{zₜ}|Σₙ=w,ξ]，即外点 zₜ 的条件磁化随半盒壁图样改变的最大差。则 V(n,t) 只依赖水平距离至少 n 的底面图样，并满足 V(n,t) ≍ Γξ(zₙ,zₜ)/gₙ，其中 gₙ 为全格轴向距离 n 的二点函数的平方根。",
+   "condition": "采用逐图样贴壁估计中的薄条吸收、严格自由壁指数 p>1、有号中转及其候选输入、内区 Harnack 比较和两内点协方差下界。该下界使用给定外壁的相对密度比较和严格滑动幂 1/2<a≤b<3/4。",
+   "id": "outer-spin-sensitivity-comparison",
+   "kind": "conclusion",
+   "scope": "逐底面图样，1≤n≤t/32。水平距离从原点量起。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L64-L72@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L74@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L76-L81@fdbe63dce6bf"
+   ],
+   "title": "外点对半盒壁图样的灵敏度",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中给定零层自旋 ξ。对相距 d 且各自距底面至少 c d 的两个上半空间点 x,y，其自旋条件协方差满足 Γξ(x,y) ≍_c q_d，其中 q_d 为全格轴向距离 d 的二点函数。",
+   "condition": "采用指定外壁后的相对密度比较、全格二点与磁化上界、严格滑动幂 c₁(s/t)ᵇ≤gₜ/gₛ≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4，gᵣ=√qᵣ，以及清洁盒的内点协方差比较及其候选输入。上界也用实场比较。",
+   "id": "interior-pair-covariance",
+   "kind": "conclusion",
+   "scope": "逐底面图样，c>0 固定，两个端点都须达到所述内区余量。距离取最大范数。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L74@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#清洁中转盒@8e63adc71cf5"
+   ],
+   "title": "半空间两内点的条件协方差",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中给定零层自旋 ξ。令 u=(0,1)，zₜ=(0,t)，Γξ 为上半空间条件协方差。令 a₀*(r) 为保留 u 的实际外场时，以 u 为中心的最大范数盒壁在上半空间内钉全正和全负所得根磁化之差。令 V(n,t) 为 zₜ 的条件磁化随原点最大范数半盒壁 H∩∂Qₙ(0) 的图样改变的最大差。对充分小的固定 c₂，有 Γξ(u,zₜ) ≍ a₀*(⌊c₂n⌋)V(n,t)。两个因子分别只读根附近小盒的底面记录及距原点水平距离至少 n 的底面记录。",
+   "condition": "采用清洁盒有号中转的协方差乘积下界及其候选输入、贴壁点到高处点的逐图样比较、外点灵敏度比较与有限步 Harnack。所引逐图样和灵敏度比较使用半盒切去边条、自由壁指数 p>1、相对密度比较和严格滑动幂 1/2<a≤b<3/4。",
+   "id": "wall-to-outer-spin-factorization",
+   "kind": "conclusion",
+   "scope": "逐底面图样，n 充分大且 n≤t/32。c₂ 固定后比较常数统一。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L85-L95@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#清洁中转盒@8e63adc71cf5"
+   ],
+   "title": "贴壁根到远点的两段乘积",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中，π 为零层自旋 ξ 的律。令 V(n,t) 为给定 ξ 后，上半空间点 (0,t) 的条件磁化随原点最大范数盒壁在上半空间内的图样改变的最大差。则 Eπ V(n,t)² ≍ qₜ(n/t)³，其中 qₜ 为全格轴向距离 t 的二点函数。",
+   "condition": "采用全记录相对密度比较，将分离的内外底面记录上的两个因子的平方期望以固定倍数相乘。采用贴壁根到远点的逐图样乘积比较及其有号中转、逐图样贴壁、半盒切去边条、相对密度比较和 Harnack 输入。还用贴壁根平方平均的三次衰减及其整面热浴与自由壁候选输入，包括贴壁二点统一可和性、自由壁指数 p>1 和严格滑动幂 1/2<a≤b<3/4。",
+   "id": "outer-spin-sensitivity-second-moment",
+   "kind": "conclusion",
+   "scope": "1≤n≤t/32，先取给定真实底面时的振幅，再平方并平均。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L85-L95@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L47-L60@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L64-L72@fdbe63dce6bf"
+   ],
+   "title": "外点灵敏度的平方平均",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中，π 为零层自旋 ξ 的律，Γξ 为给定 ξ 后上半空间的条件协方差。令 zₙ=(0,n)、zₜ=(0,t)，qᵣ 为全格轴向距离 r 的二点函数。则 Eπ Γξ(zₙ,zₜ)² ≍ qₙqₜ(n/t)³。",
+   "condition": "采用外点灵敏度与 Γξ(zₙ,zₜ)/√qₙ 的逐图样比较，以及外点灵敏度的平方平均。原文用全记录相对密度比较、贴壁根到远点的逐图样乘积、贴壁根平方平均、有号中转、逐图样贴壁和半盒切去边条估计、整面热浴及其贴壁二点统一可和性候选输入、自由壁指数 p>1 和严格滑动幂 1/2<a≤b<3/4。",
+   "id": "vertical-pair-covariance-second-moment",
+   "kind": "conclusion",
+   "scope": "同一竖线，1≤n≤t/32。先在实际底面图样下取条件协方差，再平方平均。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L85-L95@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L64-L72@fdbe63dce6bf"
+   ],
+   "title": "同一竖线上两点的条件协方差平方平均",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维临界 Ising 原格自由态中，令 ξ 为零层图样、π 为其律，ξⁱ、ξʲ、ξⁱʲ 分别为翻动 i、j、两站所得图样。用给定其余站的两站条件表来定义 Dᵢⱼ=log[π(ξ)π(ξⁱʲ)/(π(ξⁱ)π(ξʲ))]。若 |i−j|≥2，则 Eπ Dᵢⱼ² ≍ |i−j|⁻⁶。上下半空间的场混差贡献同具符号 ξᵢξⱼ，并且在两处场各于 [−βc,βc] 变化时，协方差与原实际场下相应贴壁点的条件协方差统一可比。",
+   "condition": "采用真实平面边际对数的两站翻号公式，以及贴壁第一层条件协方差平方平均的六次衰减。后者依赖逐图样贴壁、整面热浴及其贴壁二点统一可和性候选输入、自由壁指数 p>1、严格滑动幂 1/2<a≤b<3/4、有号中转与全记录相对密度比较。",
+   "id": "plane-log-cross-ratio-second-moment",
+   "kind": "conclusion",
+   "scope": "真实零层边际，站距 |i−j|≥2，结论是平方平均。原文将跨尺度振幅和高阶联合律留为未决。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L101-L106@fdbe63dce6bf",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L5-L20@fdbe63dce6bf"
+   ],
+   "title": "平面两站对数交叉比的平方平均",
+   "topic_list": [
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在任意有限铁磁 Ising 系统中，设最大范数盒 Q_R(z) 的内部完整，只有原格临界最近邻键且内部无场。记 Γ 为该系统的协方差，q_R 为三维临界全格轴向距离 R 的二点函数。对任意两个只读盒外的递增函数 f,h，有 Γ(f,h)≥c Γ(f,σ_z)Γ(h,σ_z)/q_R。",
+   "condition": "原文采用有序外壁相对投影、任意有号投影、图样比较、有号分歧簇碰内盒及其全尺度输入，并引两端无外场时的中转比较。全格记号采用 qᵣ=G(0,⌊r⌋e₁)、gᵣ=√qᵣ。",
+   "id": "clean-box-covariance-relay",
+   "kind": "conclusion",
+   "scope": "有限系统中的完整无场盒。盒边界及外部允许任意实场、钉扎和外部铁磁图，两个测试函数均只读盒外。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L7-L16@8e63adc71cf5",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L3@8e63adc71cf5"
+   ],
+   "title": "清洁盒中转的协方差乘积下界",
+   "topic_list": [
+    "comparison",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在任意有限铁磁 Ising 系统中，设以 z 为中心、半宽 R 的最大范数盒内部完整，只有原格临界最近邻键且内部无场。对只读盒外的递增函数 f，若 |w−z|≤c₀R，则 Γ(f,σ_w) ≍ Γ(f,σ_z)，其中 Γ 为该系统的协方差，c₀ 为充分小的固定常数。",
+   "condition": "采用有序外壁相对投影、任意有号投影、图样比较、有号分歧簇碰内盒及其全尺度输入。原文注明有限屏稿已用过此比较，此处核对接入方式，并用小盒边界预测的 Cgₛ 上界，其中 gₛ 为全格轴向二点函数的平方根。",
+   "id": "clean-box-interior-covariance-comparison",
+   "kind": "conclusion",
+   "scope": "有限系统。盒边界及外部允许任意实场、钉扎和外部铁磁图。比较限于盒中心附近所述范围。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L7-L16@8e63adc71cf5",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L3@8e63adc71cf5",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L18-L25@8e63adc71cf5"
+   ],
+   "title": "清洁盒内挪动测点的协方差比较",
+   "topic_list": [
+    "comparison",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在有限铁磁 Ising 系统中，设最大范数盒 Q_R(z) 内部完整、无场且只有临界原格最近邻键，f 为只读盒外的递增函数，Γ 为该系统的协方差。取 s=⌊δR⌋，δ>0 充分小且固定。令 ρ 为临界全格在 Q_s(z) 的边际，u 为该盒任一图样，1_u 为图样指示函数，gₛ 为全格轴向距离 s 的二点函数的平方根。则 Γ(f,1_u)=ρ(u)Γ(f,σ_z)[ℓ(u)+O(δ^γ/gₛ)]，且 |ℓ(u)|≤C/gₛ。这里 ℓ(u) 是全格给定 u 时远端磁化与全格二点函数 G(z,y) 之比在 y 远去时的极限。",
+   "condition": "采用有序外壁相对投影。该页同时采用任意有号投影、图样比较、有号分歧簇碰内盒及其全尺度输入。原文用 FKG 与有限有序耦合将以 f−Ef 加权的外壁有号测度分解为有序图样之差。",
+   "id": "clean-box-pattern-relative-projection",
+   "kind": "conclusion",
+   "scope": "有限系统的清洁中转盒。盒边界及外部允许任意实场、钉扎和外部铁磁图。估计针对所选小比例内盒中的任一图样。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L18-L25@8e63adc71cf5",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L3@8e63adc71cf5",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#清洁中转盒@8e63adc71cf5"
+   ],
+   "title": "清洁盒内图样的相对投影",
+   "topic_list": [
+    "comparison",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05",
    "verification": {
     "record_location_list": [],
     "status": "candidate"

@@ -1,0 +1,226 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T19:39:45+08:00'
+result_list:
+- id: wall-amplitude-second-moment
+  kind: conclusion
+  title: 侧顶面振幅的平方平均
+  claim: 在三维临界最近邻 Ising 原格自由态中，令 ξ 为零层自旋，π 为其律，H={x₃≥1}。对 x=(i,n)，令 aₓ(R) 为给定 ξ 后，将以 x 为中心的最大范数盒壁在 H 内的部分分别钉全正、全负时，x 点条件磁化的差，保留根的实际外场。记 qᵣ 为全格轴向距离 r 的二点函数，gᵣ=√qᵣ。则 Eπ aₓ(R)² ≍ qₙ(n/R)³。此处及以下的 ≍ 表示统一的双侧常数比较。
+  condition: 采用逐图样贴壁估计、整面热浴及其候选输入。整面热浴用零场自由半空间贴壁二点的统一可和性 supᵢ∑ⱼK(i,j)<∞，原文保留严格表面臂作为候选输入。采用严格滑动幂 c(s/t)ᵇ≤gₜ/gₛ≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4，以及自由壁指数 p>1。逐图样贴壁估计采用有号中转的输入和半盒切去边条估计。还用平面历史或正梯度表示、逐图样梯度界、有号中转、给定外壁的相对密度比较和全记录相对密度比较。
+  scope: 三维临界原格，1≤n≤R。对实际零层边际先取振幅平方再平均。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L5-L20@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L3@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L85-L95@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L97@fdbe63dce6bf
+- id: conditional-covariance-second-moment
+  kind: conclusion
+  title: 半空间条件二点的平方平均
+  claim: 在三维临界最近邻 Ising 原格自由态中，给定零层自旋 ξ 后，记 Γξ(x,y) 为上半空间两点自旋的条件协方差，π 为 ξ 的律。对 x=(i,n)、y=(j,m)，设 d=max(|x−y|∞,1)，qᵣ 为全格轴向距离 r 的二点函数。若 n,m≤d，则 Eπ Γξ(x,y)² ≍ qₙqₘn³m³/d⁶。特别地，Eπ Γξ((i,1),(j,1))² ≍ (1+|i−j|)⁻⁶。
+  condition: 采用逐图样贴壁估计、整面热浴及其候选输入，包括严格表面臂给出的零场自由半空间贴壁二点统一可和性。采用严格滑动幂 c(s/t)ᵇ≤gₜ/gₛ≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4，gᵣ=√qᵣ，以及自由壁指数 p>1。还用半盒切去边条、平面历史或正梯度表示、逐图样梯度界、有号中转、给定外壁的相对密度比较和全记录相对密度比较。
+  scope: 高度 n,m 均不超过 d。对同一底面图样下的截断二点先平方，再对真实底面边际平均。两个端点都在距底面至少固定正比例 d 的内区时，原文另给逐图样的两内点比较。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L5-L20@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L3@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L97@fdbe63dce6bf
+- id: whole-plane-heat-bath-loss
+  kind: conclusion
+  title: 整面热浴的一步损失
+  claim: 在三维临界 Ising 原格自由态中，令 π 为零层自旋 ξ 的律，T f(ξ)=E[f(η)|ξ] 为由实际下一层 η 定义的一步传递，v(ξ)=ξ₀。记 Dᵢ 为第 i 站取正与取负时函数值之差的一半，ℰ(f)=∑ᵢEπ Var(f|ξ≠ᵢ)，qₙ=⟨v,Tⁿv⟩。则 ∑ᵢEπ|DᵢTⁿv|² ≍ ℰ(Tⁿv) ≍ qₙ/n。
+  condition: 采用整面热浴的双向形式比较，其前提为零场自由半空间贴壁二点的统一可和性 supᵢ∑ⱼK(i,j)<∞，原文保留严格表面臂作为候选输入。采用平面单点有限能、实际平面传递的自伴正压缩性质，以及严格滑动幂 c(s/t)ᵇ≤√(qₜ/qₛ)≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4。
+  scope: 所有整数 n≥1。求和遍及整张平面，期望取真实平面边际。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L24-L29@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/layer.md#一步物理传递与整面单站热浴的双向比较@933fa0465d60
+- id: flip-gradient-covariance
+  kind: conclusion
+  title: 平面翻号梯度与条件协方差
+  claim: 在三维临界 Ising 原格自由态中，T 是相邻整层之间的条件期望传递，v 是层上原点自旋，Dᵢ 是将零层第 i 站分别取正、负所得函数值之差的一半。对给定零层图样 ξ，记 Γξ 为上半空间条件协方差，则 DᵢTⁿv ≍ Γξ((i,1),(0,n))。右侧保留根 (i,1) 由实际 ξᵢ 产生的场。
+  condition: 采用实际平面历史的条件核或梯度表示。根场在 −βc 与 βc 之间改变时，给定根符号后的条件均值与该场无关，根的条件方差有统一的常数界。
+  scope: 逐底面图样的比较，适用于 n≥1 和任意平面站 i，比较常数统一。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L31-L43@fdbe63dce6bf
+- id: wall-to-height-covariance-bounds
+  kind: conclusion
+  title: 贴壁点到高处点的逐图样界
+  claim: 在三维临界 Ising 原格自由态中给定零层自旋 ξ。设 u=(i,1)、z=(0,n)、N=n+|i|，Γξ 为上半空间条件协方差，gₙ 为全格轴向距离 n 的二点函数的平方根。令 aᵢ*(r) 为保留根 u 实际外场时，以 u 为中心的最大范数盒壁在上半空间内取全正和全负所得根磁化之差。取充分小的固定 c₀，则 Γξ(u,z)≤C aᵢ*(⌊c₀N⌋)gₙ(n/N)ᵖ。对 |i|≤Ln，另有 Γξ(u,z) ≍ₗ aᵢ*(⌊c₀n⌋)gₙ。
+  condition: 采用梯度稿的原格点态界、清洁磁化上界、严格自由壁臂 p>1、逐图样贴壁估计及其有号中转与半盒切去边条输入，并用有限步 Harnack 比较和有限能。
+  scope: 逐底面图样。第一式适用任意 i 和 n≥1。第二式限于固定 L 的 |i|≤Ln，常数可依赖 L。整数半径取至少一。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L31-L43@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/wall.md#点与外壁@a5155afe2b44
+- id: wall-root-amplitude-second-moment
+  kind: conclusion
+  title: 贴壁根振幅的三次衰减
+  claim: 在三维临界 Ising 原格自由态中，令 π 为零层自旋的律。对根 (i,1)，给定零层并保留根的实际外场，记 aᵢ*(r) 为以根为中心的最大范数盒壁在上半空间内分别钉全正和全负所得根磁化之差。则 Eπ aᵢ*(r)² ≍ r⁻³。
+  condition: 采用整面热浴及其无条件站数的场披露证明，保留零场自由半空间贴壁二点统一可和性及严格表面臂候选输入。采用平面单点有限能、严格滑动幂 c(s/t)ᵇ≤gₜ/gₛ≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4，和翻号梯度的条件协方差表示。还用带自由壁指数 p>1 的原格逐图样梯度界、逐图样贴壁估计及其候选输入与有限步 Harnack 比较。
+  scope: 贴壁第一层任意根，全部整数半径 r≥1，对实际零层边际作平方平均。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L47-L60@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L24-L29@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L31-L43@fdbe63dce6bf
+- id: outer-spin-sensitivity-comparison
+  kind: conclusion
+  title: 外点对半盒壁图样的灵敏度
+  claim: 在三维临界 Ising 原格自由态中给定零层自旋 ξ，记 Γξ 为上半空间 H={x₃≥1} 的条件协方差。令 zₛ=(0,s)，Σₙ=H∩∂Qₙ(0)，Qₙ(0) 为最大范数盒。记 V(n,t)=osc_w E[σ_{zₜ}|Σₙ=w,ξ]，即外点 zₜ 的条件磁化随半盒壁图样改变的最大差。则 V(n,t) 只依赖水平距离至少 n 的底面图样，并满足 V(n,t) ≍ Γξ(zₙ,zₜ)/gₙ，其中 gₙ 为全格轴向距离 n 的二点函数的平方根。
+  condition: 采用逐图样贴壁估计中的薄条吸收、严格自由壁指数 p>1、有号中转及其候选输入、内区 Harnack 比较和两内点协方差下界。该下界使用给定外壁的相对密度比较和严格滑动幂 1/2<a≤b<3/4。
+  scope: 逐底面图样，1≤n≤t/32。水平距离从原点量起。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L64-L72@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L74@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L76-L81@fdbe63dce6bf
+- id: interior-pair-covariance
+  kind: conclusion
+  title: 半空间两内点的条件协方差
+  claim: 在三维临界 Ising 原格自由态中给定零层自旋 ξ。对相距 d 且各自距底面至少 c d 的两个上半空间点 x,y，其自旋条件协方差满足 Γξ(x,y) ≍_c q_d，其中 q_d 为全格轴向距离 d 的二点函数。
+  condition: 采用指定外壁后的相对密度比较、全格二点与磁化上界、严格滑动幂 c₁(s/t)ᵇ≤gₜ/gₛ≤C(s/t)ᵃ，s≤t，1/2<a≤b<3/4，gᵣ=√qᵣ，以及清洁盒的内点协方差比较及其候选输入。上界也用实场比较。
+  scope: 逐底面图样，c>0 固定，两个端点都须达到所述内区余量。距离取最大范数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L74@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#清洁中转盒@8e63adc71cf5
+- id: wall-to-outer-spin-factorization
+  kind: conclusion
+  title: 贴壁根到远点的两段乘积
+  claim: 在三维临界 Ising 原格自由态中给定零层自旋 ξ。令 u=(0,1)，zₜ=(0,t)，Γξ 为上半空间条件协方差。令 a₀*(r) 为保留 u 的实际外场时，以 u 为中心的最大范数盒壁在上半空间内钉全正和全负所得根磁化之差。令 V(n,t) 为 zₜ 的条件磁化随原点最大范数半盒壁 H∩∂Qₙ(0) 的图样改变的最大差。对充分小的固定 c₂，有 Γξ(u,zₜ) ≍ a₀*(⌊c₂n⌋)V(n,t)。两个因子分别只读根附近小盒的底面记录及距原点水平距离至少 n 的底面记录。
+  condition: 采用清洁盒有号中转的协方差乘积下界及其候选输入、贴壁点到高处点的逐图样比较、外点灵敏度比较与有限步 Harnack。所引逐图样和灵敏度比较使用半盒切去边条、自由壁指数 p>1、相对密度比较和严格滑动幂 1/2<a≤b<3/4。
+  scope: 逐底面图样，n 充分大且 n≤t/32。c₂ 固定后比较常数统一。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L85-L95@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#清洁中转盒@8e63adc71cf5
+- id: outer-spin-sensitivity-second-moment
+  kind: conclusion
+  title: 外点灵敏度的平方平均
+  claim: 在三维临界 Ising 原格自由态中，π 为零层自旋 ξ 的律。令 V(n,t) 为给定 ξ 后，上半空间点 (0,t) 的条件磁化随原点最大范数盒壁在上半空间内的图样改变的最大差。则 Eπ V(n,t)² ≍ qₜ(n/t)³，其中 qₜ 为全格轴向距离 t 的二点函数。
+  condition: 采用全记录相对密度比较，将分离的内外底面记录上的两个因子的平方期望以固定倍数相乘。采用贴壁根到远点的逐图样乘积比较及其有号中转、逐图样贴壁、半盒切去边条、相对密度比较和 Harnack 输入。还用贴壁根平方平均的三次衰减及其整面热浴与自由壁候选输入，包括贴壁二点统一可和性、自由壁指数 p>1 和严格滑动幂 1/2<a≤b<3/4。
+  scope: 1≤n≤t/32，先取给定真实底面时的振幅，再平方并平均。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L85-L95@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L47-L60@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L64-L72@fdbe63dce6bf
+- id: vertical-pair-covariance-second-moment
+  kind: conclusion
+  title: 同一竖线上两点的条件协方差平方平均
+  claim: 在三维临界 Ising 原格自由态中，π 为零层自旋 ξ 的律，Γξ 为给定 ξ 后上半空间的条件协方差。令 zₙ=(0,n)、zₜ=(0,t)，qᵣ 为全格轴向距离 r 的二点函数。则 Eπ Γξ(zₙ,zₜ)² ≍ qₙqₜ(n/t)³。
+  condition: 采用外点灵敏度与 Γξ(zₙ,zₜ)/√qₙ 的逐图样比较，以及外点灵敏度的平方平均。原文用全记录相对密度比较、贴壁根到远点的逐图样乘积、贴壁根平方平均、有号中转、逐图样贴壁和半盒切去边条估计、整面热浴及其贴壁二点统一可和性候选输入、自由壁指数 p>1 和严格滑动幂 1/2<a≤b<3/4。
+  scope: 同一竖线，1≤n≤t/32。先在实际底面图样下取条件协方差，再平方平均。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L85-L95@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L64-L72@fdbe63dce6bf
+- id: plane-log-cross-ratio-second-moment
+  kind: conclusion
+  title: 平面两站对数交叉比的平方平均
+  claim: 在三维临界 Ising 原格自由态中，令 ξ 为零层图样、π 为其律，ξⁱ、ξʲ、ξⁱʲ 分别为翻动 i、j、两站所得图样。用给定其余站的两站条件表来定义 Dᵢⱼ=log[π(ξ)π(ξⁱʲ)/(π(ξⁱ)π(ξʲ))]。若 |i−j|≥2，则 Eπ Dᵢⱼ² ≍ |i−j|⁻⁶。上下半空间的场混差贡献同具符号 ξᵢξⱼ，并且在两处场各于 [−βc,βc] 变化时，协方差与原实际场下相应贴壁点的条件协方差统一可比。
+  condition: 采用真实平面边际对数的两站翻号公式，以及贴壁第一层条件协方差平方平均的六次衰减。后者依赖逐图样贴壁、整面热浴及其贴壁二点统一可和性候选输入、自由壁指数 p>1、严格滑动幂 1/2<a≤b<3/4、有号中转与全记录相对密度比较。
+  scope: 真实零层边际，站距 |i−j|≥2，结论是平方平均。原文将跨尺度振幅和高阶联合律留为未决。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L101-L106@fdbe63dce6bf
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/second.md#L5-L20@fdbe63dce6bf
+- id: clean-box-covariance-relay
+  kind: conclusion
+  title: 清洁盒中转的协方差乘积下界
+  claim: 在任意有限铁磁 Ising 系统中，设最大范数盒 Q_R(z) 的内部完整，只有原格临界最近邻键且内部无场。记 Γ 为该系统的协方差，q_R 为三维临界全格轴向距离 R 的二点函数。对任意两个只读盒外的递增函数 f,h，有 Γ(f,h)≥c Γ(f,σ_z)Γ(h,σ_z)/q_R。
+  condition: 原文采用有序外壁相对投影、任意有号投影、图样比较、有号分歧簇碰内盒及其全尺度输入，并引两端无外场时的中转比较。全格记号采用 qᵣ=G(0,⌊r⌋e₁)、gᵣ=√qᵣ。
+  scope: 有限系统中的完整无场盒。盒边界及外部允许任意实场、钉扎和外部铁磁图，两个测试函数均只读盒外。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L7-L16@8e63adc71cf5
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L3@8e63adc71cf5
+- id: clean-box-interior-covariance-comparison
+  kind: conclusion
+  title: 清洁盒内挪动测点的协方差比较
+  claim: 在任意有限铁磁 Ising 系统中，设以 z 为中心、半宽 R 的最大范数盒内部完整，只有原格临界最近邻键且内部无场。对只读盒外的递增函数 f，若 |w−z|≤c₀R，则 Γ(f,σ_w) ≍ Γ(f,σ_z)，其中 Γ 为该系统的协方差，c₀ 为充分小的固定常数。
+  condition: 采用有序外壁相对投影、任意有号投影、图样比较、有号分歧簇碰内盒及其全尺度输入。原文注明有限屏稿已用过此比较，此处核对接入方式，并用小盒边界预测的 Cgₛ 上界，其中 gₛ 为全格轴向二点函数的平方根。
+  scope: 有限系统。盒边界及外部允许任意实场、钉扎和外部铁磁图。比较限于盒中心附近所述范围。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L7-L16@8e63adc71cf5
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L3@8e63adc71cf5
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L18-L25@8e63adc71cf5
+- id: clean-box-pattern-relative-projection
+  kind: conclusion
+  title: 清洁盒内图样的相对投影
+  claim: 在有限铁磁 Ising 系统中，设最大范数盒 Q_R(z) 内部完整、无场且只有临界原格最近邻键，f 为只读盒外的递增函数，Γ 为该系统的协方差。取 s=⌊δR⌋，δ>0 充分小且固定。令 ρ 为临界全格在 Q_s(z) 的边际，u 为该盒任一图样，1_u 为图样指示函数，gₛ 为全格轴向距离 s 的二点函数的平方根。则 Γ(f,1_u)=ρ(u)Γ(f,σ_z)[ℓ(u)+O(δ^γ/gₛ)]，且 |ℓ(u)|≤C/gₛ。这里 ℓ(u) 是全格给定 u 时远端磁化与全格二点函数 G(z,y) 之比在 y 远去时的极限。
+  condition: 采用有序外壁相对投影。该页同时采用任意有号投影、图样比较、有号分歧簇碰内盒及其全尺度输入。原文用 FKG 与有限有序耦合将以 f−Ef 加权的外壁有号测度分解为有序图样之差。
+  scope: 有限系统的清洁中转盒。盒边界及外部允许任意实场、钉扎和外部铁磁图。估计针对所选小比例内盒中的任一图样。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L18-L25@8e63adc71cf5
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#L3@8e63adc71cf5
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-05/relay.md#清洁中转盒@8e63adc71cf5

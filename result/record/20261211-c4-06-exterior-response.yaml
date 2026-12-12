@@ -1,0 +1,136 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T19:45:07+08:00'
+result_list:
+- id: null-set-derivative-identity
+  kind: conclusion
+  title: 零集上的导数测度恒等式
+  claim: 设 F:\mathbb R^m\to\mathbb R 光滑，N 为实轴上的 Lebesgue 零测 Borel 集，p=p_ω 为位置算子测度的谱点标量概率。若 F(\mathbf x)∈N，则 ∑_i ∂_iF(\mathbf x)δ_{x_i}=(∑_i ∂_iF(\mathbf x))p，其中 δ_{x_i} 是位置 x_i 的点质量。
+  condition: 沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p 的质心为零、二阶矩为 Λ²。
+  scope: 对每个预先固定的 F 和 N，在谱控制测度 ρ 几乎每个谱点上，对 p^m 几乎每个样本成立。例外集可随选定的零集和相位改变。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L9-L15@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L7@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c
+- id: homogeneous-law-off-zero
+  kind: conclusion
+  title: 正次数齐次相位在非零处绝对连续
+  claim: 设 F:\mathbb R^m\to\mathbb R 是光滑的正次数齐次函数，p=p_ω 为位置算子测度在谱点 ω 的标量概率，ρ 为谱控制测度。F 在联合测度 dρ(ω) dp_ω^m(\mathbf x) 下的分布，限制在实轴去掉零点后，对 Lebesgue 测度绝对连续。
+  condition: 沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p 的质心为零、二阶矩为 Λ²。ρ 可取有限控制测度。
+  scope: 适用于固定的 F，结论是联合测度下分布在非零实轴上的绝对连续性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L17@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L7@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c
+- id: position-null-set-projection
+  kind: conclusion
+  title: 位置零测集的算子测度
+  claim: 设 μ 为位置算子测度，其谱点标量概率 p_ω 的二阶矩为 Λ(ω)²，Λ≥0。对固定的 Lebesgue 零测 Borel 集 N，有算子等式 μ(N)=1_{0∈N}1_{Λ=0}，并且 I−μ({0})=1_{Λ>0}。这里 1_{Λ=0} 和 1_{Λ>0} 是对应的谱投影。
+  condition: 沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p_ω 的质心为零、二阶矩为 Λ²。
+  scope: 零集 N 逐个固定，谱表示的例外集可随 N 改变，各谱点仍可有位置随谱点变化的非零原子。原文将零长度空间对质量或自旋的约化留作未证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L39-L44@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L37@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L46@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c
+- id: stress-labels-positive-length
+  kind: conclusion
+  title: 概率平均下的应力标签落在正长度侧
+  claim: 概率平均下，真空偶扇区里真实无迹应力的两个标签映射 J_t 和 J_w 的像全部落在正长度谱子空间，即 1_{Λ>0}J_t=J_t 且 1_{Λ>0}J_w=J_w，其中 Λ≥0，Λ² 是谱点标量位置概率的二阶矩。
+  condition: 沿用质量稿的乘法与闭性，并假设有界实剖面的二重对易饱和、谱点标量位置概率的质心为零及二阶矩为 Λ²。另以概率平均下真空偶扇区的候选完整两光线向量等式为输入，使用其中 P J_t=J_t、P J_w=J_w，P=I−μ({0})，μ 为位置算子测度。该候选等式依赖任意自旋色散、角向余项、有理接触项及偶扇区无零质量等输入，并使用软极限给出的高自旋消去。
+  scope: 概率平均下的真空偶扇区，限于两个标签映射的像。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L46@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L39-L44@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c
+- id: position-fourier-weak-limit
+  kind: conclusion
+  title: 位置傅里叶乘子的弱算子极限
+  claim: 设 μ 为位置算子测度，Λ≥0，Λ² 为其谱点标量概率的二阶矩。位置傅里叶乘子 μ(e^{ivx}) 的弱算子极限是零长度谱投影 1_{Λ=0}，即对任意固定的两个向量，其矩阵元趋于该投影的相应矩阵元。
+  condition: 沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且谱点标量位置概率的质心为零、二阶矩为 Λ²。
+  scope: 逐对固定向量的矩阵元收敛，属弱算子极限。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L46@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L39-L44@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c
+- id: zero-sum-phase-resonance
+  kind: conclusion
+  title: 总系数为零的相位共振判据
+  claim: 固定实系数 c_1,…,c_m，且 ∑_i c_i=0。对谱点位置概率 p 的 m 重样本 \mathbf x，将下标按样本位置 x_i 相同分组。线性相位 ∑_i c_i x_i 为零，当且仅当每组系数之和都为零。
+  condition: 沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p 的质心为零、二阶矩为 Λ²。
+  scope: 对预先固定的系数，在 dρ(ω) dp_ω^m(\mathbf x) 几乎处处成立，ρ 为谱控制测度。例外集可随相位改变。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L52@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L50@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c
+- id: nonzero-sum-phase-resonance
+  kind: conclusion
+  title: 总系数非零的相位共振判据
+  claim: 固定实系数 c_1,…,c_m，记 a=∑_i c_i≠0。对谱点位置概率 p 的 m 重样本 \mathbf x，线性相位 ∑_i c_i x_i 为零，当且仅当 p 只支在样本取到的位置上，且每个样本位置 y 的总系数 ∑_{i:x_i=y}c_i=a p({y})。样本取到 p 的零质量位置时，允许该处总系数为零。
+  condition: 沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p 的质心为零、二阶矩为 Λ²。
+  scope: 对预先固定的系数，在 dρ(ω) dp_ω^m(\mathbf x) 几乎处处成立，ρ 为谱控制测度。例外集可随相位改变。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L53@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L50@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c
+- id: weighted-phase-resonance-limit
+  kind: conclusion
+  title: 可积密度下线性相位的振荡极限
+  claim: 固定实系数 c_1,…,c_m。设 p_ω 为谱点 ω 的标量位置概率，ρ 为谱控制测度，H(ω,\mathbf x) 关于 dρ(ω) dp_ω^m(\mathbf x) 可积。则当 v→+∞ 时，∫ e^{iv∑_i c_i x_i} H(ω,\mathbf x) dp_ω^m dρ 趋于 ∫_{\{∑_i c_i x_i=0\}} H(ω,\mathbf x) dp_ω^m dρ。
+  condition: 沿用质量稿的乘法与闭性。假设有界实剖面的二重对易饱和，且 p_ω 的质心为零、二阶矩为 Λ²。
+  scope: 对每个预先固定的线性相位及任意一次可积密度，极限成立于对谱点和位置样本的联合积分。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L57-L62@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L3@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L50@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/atom.md#L55@8d2b5f2ea8f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-06-exterior-response/scalar/mass.md#乘法与闭性@c30e5fffc10c

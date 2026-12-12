@@ -1,0 +1,210 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T19:36:09+08:00'
+result_list:
+- id: bounded-profile-mass-form
+  kind: conclusion
+  title: 有界剖面的内部质量二次型
+  claim: 设 M 为内部非负质量，μ 为交换正算子值概率测度，令 F=μ(f)、G=μ(g)，其中 f、g 为函数及各阶导数均有界的实光滑剖面。在 Dom M 上有 e^{-itG}M²e^{itG}=M²+tZ_g+t²Γ_g，其中 Z_g=i[M²,G]，Γ_g=Γ_{gg}，且 Γ_{fg}=½[F,[M²,G]]=μ(f′g′)−μ(f′)μ(g′)。
+  condition: 在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」和「二阶矩 (1)」。前者给出 ½[G_f,[ℒ,G_g]]=G_{f′g′} 及 R_g=0，其中 ℒ=−∂_Y²+M²，G_f=μ(f(Y+·))，也可换为「08 的支配刚性」。后者给出 μ(x²)=h，且设 μ(x)=0。局部化使用「调和波的内部型」的局部化及图连续性与「二重对易子 (1)」的二次型共轭。
+  scope: 逐条实际切线的内部质量图域。交换子均按型理解，局部化可取到每个横向坐标 Y，且无须调和波、伸缩平均或应力质量密度下界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L7-L16@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/local.md#结论@f25a21585155
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/orbit.md#结论@39dc20aac097
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/harmonic.md#内部型@11c152f394e6
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/metric.md#输入与结论@13d8f3463ac6
+- id: bounded-profile-mass-bounds
+  kind: conclusion
+  title: 有界剖面共轭的质量范数界
+  claim: 设 M 为内部非负质量，μ 为交换正算子值概率测度，g 为函数及各阶导数均有界的实光滑剖面。令 U_g=e^{iμ(g)}、Z_g=i[M²,μ(g)]、Γ_g=μ((g′)²)−μ(g′)²。对 v∈Dom M，有 |Z_g(v,v)|≤2‖Mv‖‖√Γ_g v‖，且 |‖MU_gv‖−‖Mv‖|≤‖√Γ_g v‖。
+  condition: 沿用同一增广网和实际切线上的上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。使用有界剖面的内部质量二次型及其对所有实参数的正性。
+  scope: 逐条实际切线的 Dom M，Z_g 按型理解。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L18-L23@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L7-L16@117ab71c6d9a
+- id: parabolic-mass-form
+  kind: conclusion
+  title: 无界抛物线剖面的内部质量二次型
+  claim: 设 M 为内部非负质量，μ 为交换正算子值概率测度，h=μ(x²)，p(x)=x²。令 V=Dom M∩Dom√h、U(t)=e^{ith}。存在连续对称型 d，使 U(t)V=V，且在 V 上 U(−t)M²U(t)=M²+4td+4t²h。抛物线剖面的混合二次项为 Γ_{pg}=2μ(xg′)，其中 g 为函数及各阶导数均有界的实光滑剖面，对角二次项为 Γ_p=4h。d 的归一为 (i/4)[M²,h]。
+  condition: 在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。
+  scope: 逐条实际切线的公共图域 V。交换子归一在 V∩Dom M²∩Dom h 上是通常的伴随配对，一般情形以图极限定义。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L27-L40@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a
+- id: parabolic-linear-form-bound
+  kind: conclusion
+  title: 抛物线质量共轭线性型的界
+  claim: 设 M 为内部非负质量，μ 为交换正算子值概率测度，h=μ(x²)。取 p_j(x)=x²/(1+x²/j²)。在 Dom M∩Dom√h 上，有界剖面的连续型 i[M²,μ(p_j)]/4 逐对收敛至连续对称型 d，且 |d(v,v)|≤‖Mv‖‖√h v‖。在 Dom M²∩Dom h 的共同测试域上，极限给出 (i/4)[M²,h] 的通常伴随配对。
+  condition: 在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。
+  scope: 逐条实际切线的公共图域上的型收敛和对角界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L42-L51@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L27-L40@117ab71c6d9a
+- id: parabolic-strong-graph-convergence
+  kind: conclusion
+  title: 抛物线剖面酉群的强图收敛与连续性
+  claim: 设 M 为内部非负质量，μ 为交换正算子值概率测度，h=μ(x²)，V=Dom M∩Dom√h。取 p_j(x)=x²/(1+x²/j²)。对每个 v∈V 和实数 t，e^{itμ(p_j)}v 在质量图范数中强收敛到 e^{ith}v。抛物线剖面酉群 t↦e^{ith} 在 V 上强连续。
+  condition: 在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。
+  scope: 逐条实际切线，对公共图域中的每个向量及固定实参数成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L53-L63@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L42-L51@117ab71c6d9a
+- id: mixed-profile-mass-form
+  kind: conclusion
+  title: 抛物线与有界剖面的混合共轭
+  claim: 设 M 为内部非负质量，μ 为交换正算子值概率测度，h=μ(x²)，V=Dom M∩Dom√h。对函数及各阶导数均有界的实光滑剖面 g，令 U(t)=e^{ith}、U_{sg}=e^{isμ(g)}、d=(i/4)[M²,h]、Z_g=i[M²,μ(g)]、Γ_g=μ((g′)²)−μ(g′)²。在 V 上，(U(t)U_{sg})*M²(U(t)U_{sg})=M²+4td+sZ_g+4t²h+4tsμ(xg′)+s²Γ_g。另有 U(−t)dU(t)=d+2th，U_{sg}*dU_{sg}=d+sμ(xg′)，U(−t)Z_gU(t)=Z_g+4tμ(xg′)。μ(g) 保持 V，且 i[d,μ(g)]=μ(xg′) 为连续型，μ(xg′) 受 ‖g′‖∞√h 控制。
+  condition: 在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。
+  scope: 逐条实际切线的公共图域，对任意实数 s、t 成立。交换子 i[d,μ(g)] 按 V 上可微的有界剖面群理解。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L67-L77@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L27-L40@117ab71c6d9a
+- id: cone-length-conjugation-form
+  kind: conclusion
+  title: 截锥长度平方的精确共轭型
+  claim: 在实际磁切线的光向分解中，令 b 为光向动量，Y 为横向质心，k=−i∂_Y，M 为内部非负质量，h 为截锥内部长度平方，Q=b(Y²+h)，且 a=(k²+M²)/(2b) 于 b>0。令 d=(i/4)[M²,h] 为内部连续型，D=½(Yk+kY)+d。酉 e^{icQ} 保持公共型域 Dom√a∩Dom√Q，且在其上 e^{-icQ}ae^{icQ}=a+2cD+2c²Q，满足 |D(v,v)|≤√2‖√a v‖‖√Qv‖。
+  condition: 在同一增广网和实际切线上，使用上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。
+  scope: 逐条实际切线。等式按型理解，覆盖全部正 b；在 ker b 上将 D 取零后，等式成立于整个公共型域。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L79-L88@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L3@117ab71c6d9a
+- id: radial-operator-core-obstruction
+  kind: route
+  title: 截锥共轭型与径向保楔的算子核条件
+  claim: 设 Q=b(Y²+h) 为截锥长度平方，a=(−∂_Y²+M²)/(2b) 于 b>0，D=½(Yk+kY)+d，其中 k=−i∂_Y，d 是内部质量平方在 e^{ith} 共轭下的线性系数的四分之一。公共型域上的 e^{-icQ}ae^{icQ}=a+2cD+2c²Q 只能直接给出型等式。径向保楔的算子论证另需自伴 D 及共同本质自伴核上的算子等式，包括 e^{icQ} 将核向量送入 Dom a。内部长度平方酉群 e^{ith} 的抛物线和混合剖面型等式仍留下 d 的自伴实现待构造。
+  condition: 型等式沿用同一增广网和实际切线上的上游候选输入「分离横窗的推论 (1)」或「08 的支配刚性」，以及「二阶矩 (1)」即 μ(x²)=h，μ(x)=0。
+  scope: 逐条实际切线。从公共型域恒等式直接转入径向保楔算子核论证的障碍。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L92@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/review/internal.md#L79-L88@117ab71c6d9a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/loss/radial.md#核条件下的结论@d2b7219fad09
+- id: orbit-window-profile-measure
+  kind: conclusion
+  title: 有限对数轨道窗的模平移测度
+  claim: 固定任意实际磁切线 X，令 X_t=σ_tX，其中 σ_t 为对数伸缩流。在任意长度为一的对数区间 I 上，取按 t 标记的直积分 ∫_I^⊕ H_{X_t}dt，或以非负有界权 ω(t)dt 作直积分。采用光向分解时，有界光滑剖面 g 的模平移满足 H_g=b∫g(Y+x)μ(dx)，K(W_g)=e^{iH_g}K(W)。这里 b 是光向动量，Y 为横向质心，K(W) 和 K(W_g) 分别是原楔及剖面变形楔的标准实子空间。内部测度 μ 为交换正算子值概率测度，与截锥内部长度平方 h 强对易，一阶矩为零，二阶矩 κ≤h。不同剖面的生成元彼此交换。
+  condition: 采用「单纤维稿」的光向分解，保留「08 有界剖面推导」的上游候选性质。原文允许单纤维谱测度 ρ_{j,X} 的有界密度尚未建立，并且此处无须三点的输出动量光滑性或 κ=h。
+  scope: 任意一条实际磁切线的长度一对数轨道窗。所有对象按 t 分解，重复出现的切线仍保留各自的 t 标签。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#结论@49d4cf4c64b1
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#指定纤维的结论@49d4cf4c64b1
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/fiber.md#命题@86173a92e6fb
+- id: single-tangent-profile-measure
+  kind: conclusion
+  title: 单条实际切线的模平移与伸缩协变
+  claim: 对任意单独指定的实际磁切线 X，在其光向分解中，有界光滑剖面 g 的模平移为 H_g=b∫g(Y+x)μ_X(dx)，K(W_g)=e^{iH_g}K(W)。其中 b 是光向动量，Y 是横向质心，K(W) 和 K(W_g) 是原楔及剖面变形楔的标准实子空间。μ_X 是交换正算子值概率测度，与截锥内部长度平方 h 强对易，且一阶矩为零、二阶矩 κ_X≤h。若 U_a 是由 σ_{log a}X 到 X 的内部换元酉，则 U_a μ_{σ_{log a}X}(E)U_a^{-1}=μ_X(aE)，U_a κ_{σ_{log a}X}U_a^{-1}=a^{-2}κ_X。
+  condition: 采用「单纤维稿」的光向分解，保留「08 有界剖面推导」的上游候选性质。原文允许单纤维谱测度 ρ_{j,X} 的有界密度尚未建立，并且此处无须三点的输出动量光滑性或 κ=h。
+  scope: 逐条指定的实际磁切线。伸缩协变式适用于由伸缩相连的两个内部空间，未给出固定切线的内部伸缩不变性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#结论@49d4cf4c64b1
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#指定纤维的结论@49d4cf4c64b1
+- id: specified-tangent-profile-measure
+  kind: conclusion
+  title: 指定纤维的剖面线性与模平移
+  claim: 任意指定的实际磁切线 X 上，剖面生成元的线性适用于全部紧支光滑剖面，并扩充到常数加紧支剖面和有界光滑剖面。有界光滑 g 的模平移为 H_g=b∫g(Y+x)μ_X(dx)，K(W_g)=e^{iH_g}K(W)，其中 b 是光向动量，Y 是横向质心，K(W) 和 K(W_g) 是原楔及剖面变形楔的标准实子空间。μ_X 是与截锥内部长度平方 h 强对易的交换正算子值概率测度，具有零一阶矩及二阶矩 κ_X≤h。若 U_a 为从 σ_{log a}X 到 X 的内部换元酉，则 U_a μ_{σ_{log a}X}(E)U_a^{-1}=μ_X(aE)，U_a κ_{σ_{log a}X}U_a^{-1}=a^{-2}κ_X。
+  condition: 保留「08 有界剖面推导」的上游候选性质，扩充使用「08 交换测度稿」的正紧截断和谱序上下夹，以及「代数稿 (4)」。原文允许单纤维谱测度 ρ_{j,X} 的有界密度尚未建立，并且此处无须三点的输出动量光滑性或 κ=h。
+  scope: 结论传到每一条单独指定的实际磁切线。轨道窗中的共同满测集用于搬回指定切线。伸缩公式是纤维间的换元关系。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#指定纤维的结论@49d4cf4c64b1
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#结论@49d4cf4c64b1
+  duplicate_id: single-tangent-profile-measure
+- id: single-tangent-profile-norm-bound
+  kind: conclusion
+  title: 单纤维半侧生成元的上确界范数界
+  claim: 在单条实际磁切线的光向分解中，令 h_g=H_g/b 为剖面 g 的归一化半侧生成元，其中 H_g 为模平移生成元，b 为正光向动量。两个剖面的生成元满足 ‖h_g−h_{g′}‖≤‖g−g′‖∞。
+  condition: 保留「08 有界剖面推导」的上游候选性质，使用半侧生成元的谱序和常数平移。
+  scope: 单纤维的剖面范数界，原文在将线性传到指定切线时对紧支光滑实剖面使用此界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/ward.md#指定纤维的结论@49d4cf4c64b1
+- id: nonfixed-scaling-return-measure
+  kind: conclusion
+  title: 非固定磁切线集上的不变测度与积分消去
+  claim: 设 K 是实际归一磁切线集，σ_t 是对数伸缩流，F 是固定点集，S=K∖F，b(X) 是单位距迹二点。若 S 非空，可在 S 上选到伸缩不变的 Radon 测度 m，使 0<∫_S√b(X)dm(X)<∞。对任意有限个 f_i∈C(K) 和实数 s_i，只要 G=∑_i(f_i−f_i∘σ_{s_i})∈L¹(m)，就有 ∫_S G dm=0。若 F 为空，任取不变概率即足够。
+  condition: S 非空。
+  scope: 对结论所选的测度成立，允许 m(S)=∞。可积性只要求有限和整体满足，各 f_i 在固定点上可取任意值。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/return.md#结论@25bde457a092
+- id: wandering-orbit-coboundary-counterexample
+  kind: counterexample
+  title: 连接不同固定点的游走轨道反例
+  claim: 沿一条连接两个不同固定点的游走轨道推前轨道时间的 Lebesgue 测度，所得测度对流不变，但一个可积差 f−f∘σ_s 的积分可等于两端固定点处的函数值之差，因而可以非零。测度不变性本身不足以保证可积差的积分为零。
+  condition: 例子取一条连接两个不同固定点的游走轨道，并用其时间参数推前 Lebesgue 测度。
+  scope: 针对仅凭测度不变性推断积分消去的一般说法。原文以游走轨道举例。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/balance/return.md#结论@25bde457a092

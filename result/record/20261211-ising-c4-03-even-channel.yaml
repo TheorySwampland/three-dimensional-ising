@@ -1,0 +1,147 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T19:42:44+08:00'
+result_list:
+- id: punctured-plane-power-tilts
+  kind: conclusion
+  title: 穿孔真平面的幂重权概率
+  claim: 固定三维临界 Ising 的一条实际磁切线 X，将轴距一的二点函数归一为一，记 g(h)²=E[X(0)X(he₃)]。令 ξ 为真平面 {x₃=0} 的迹，π 为其律，Γξ 为给定 ξ 的上半空间协方差。光滑概率窗 A_h^y 以 (y,h/2) 为中心、半宽 h/16，读数除以 g(h)。取 H_y=A_1^y、b_h(y)=Γξ(A_h^y,H_y) 及 W_{q,h}(y)=b_h(y)^q/E_π[b_h(y)^q]。对每个实 q，存在唯一相容的穿孔面概率 μ_{q,y}。在以 y 为中心、半宽 s 的闭方片外部资料 𝓕_s^y 上，其相对于 π 的密度 L_{q,s}(y) 与 W_{q,s}(y) 双向可比，且 E_π[W_{q,h}(y)∣𝓕_s^y]=L_{q,s}(y)[1+O_q((h/s)^ε)]。q=0 时得到 π 的限制。
+  condition: 以真实平面协方差重权混合、条件协方差乘积的平均秩一公式及其上游为条件输入。重权混合承接 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。平均秩一另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3) 和平方稿 (10)。另用 t13s 的整面与挖孔片迹，以及 ising-c4-05 在 5a2c4d9 的平方标定。
+  scope: 固定一条实际磁切线及一个面点 y，0<h≪s≤h₀，h₀>0 为充分小的固定常数。密度比较在完整面资料上按 π 几乎处处理解，常数可对有界 q 一致。穿孔面可用二幂挖孔所余方片的可数记录实现，结论限于穿孔面资料。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L14-L27@8060ebd78190
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190
+- id: quadratic-plane-tilt-singularity
+  kind: conclusion
+  title: 平方重权面律的奇异性与亲和度
+  claim: 固定三维临界 Ising 的一条实际磁切线 X，令 π 为其真平面迹律，g(s)²=E[X(0)X(se₃)]，轴距一的二点函数归一为一。取读数除以 g(h)、中心在 (y,h/2)、半宽 h/16 的光滑概率窗 A_h^y，以 H_y=A_1^y 为参考。将 π 按给定平面迹的上半空间协方差 Γξ(A_h^y,H_y) 的平方归一重权，再令 h↓0，所得相容穿孔面律 μ_{2,y} 与 π 在穿孔面上的限制互奇异。若 L_{2,s}(y) 为 μ_{2,y} 在以 y 为中心、半宽 s 的闭方片外的相对密度，有限分辨率的 Hellinger 亲和度 E_π[√L_{2,s}(y)] 与 1/(√s·g(s)) 双向可比，且至多 C s^{α−1/2}，其中 α>1/2。
+  condition: 以真实平面协方差重权混合、条件协方差乘积的平均秩一公式及其上游为条件输入。重权混合承接 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。平均秩一另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3) 和平方稿 (10)。另用 t13s 的整面与挖孔片迹，以及 ising-c4-05 在 5a2c4d9 的平方标定。
+  scope: 固定一条实际磁切线及一个面点 y。奇异性在穿孔面资料上成立，亲和度估计适用于 0<s≤h₀ 的挖孔外部资料，h₀ 为充分小的固定常数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L14-L27@8060ebd78190
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190
+- id: punctured-plane-response
+  kind: conclusion
+  title: 穿孔面响应的有界极限
+  claim: 对三维临界 Ising 的一条实际磁切线 X，令 π 为真平面迹律，Γξ 为给定平面迹的上半空间协方差。取中心在 (y,h/2)、半宽 h/16、读数除以 g(h)=√E[X(0)X(he₃)] 的光滑概率窗 A_h^y，令 H_y=A_1^y。对任意固定有界且紧支在正高度的读数 F，比值 Γξ(A_h^y,F)/Γξ(A_h^y,H_y) 在 L∞(π) 中以 O_F(h^ε) 收敛到有界穿孔面读数 D_yF。若 𝓕_s^y 为以 y 为中心、半宽 s 的闭方片外部资料，则 ‖D_yF−E_π[D_yF∣𝓕_s^y]‖∞≤C_F s^ε。由外部近似指定的同一版本在按 Γξ(A_h^y,H_y)^q 归一重权所得的每个极限穿孔面律下均有定义。D_yH_y=1。
+  condition: 以真实平面协方差重权混合、条件协方差乘积的平均秩一公式及其上游为条件输入。重权混合承接 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。平均秩一另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3) 和平方稿 (10)。另用 t13s 的整面与挖孔片迹，以及 ising-c4-05 在 5a2c4d9 的平方标定。
+  scope: 固定一条实际磁切线、面点 y 和有界正高度紧支读数。误差估计分别在 π 下的 L∞ 和充分小的挖孔外部资料上成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L29-L46@8060ebd78190
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190
+- id: normal-pairings-under-plane-tilts
+  kind: conclusion
+  title: 一次与平方重权下的法向配对
+  claim: 对三维临界 Ising 的一条实际磁切线 X，令 Γξ 为给定真平面迹的上半空间协方差。取中心在 (y,h/2)、半宽 h/16、读数除以 √E[X(0)X(he₃)] 的光滑概率窗 A_h^y，以 H_y=A_1^y 为参考。令 D_yF=lim_{h↓0}Γξ(A_h^y,F)/Γξ(A_h^y,H_y)，μ_{q,y} 为将平面迹律按 Γξ(A_h^y,H_y)^q 归一重权后所得的极限穿孔面律。对固定有界、紧支在正高度的读数 F、G，有 ∂₃E[X(y,0)F]=∂₃E[X(y,0)H_y]∫D_yF dμ_{1,y}，以及 e_y(F,G)=e_y(H_y,H_y)∫D_yF D_yG dμ_{2,y}。∂₃ 仅作用于第一个点的竖直坐标，e_y 为扣除面乘法项后的法向能量密度。两个标定系数均为严格正的常数，与 y 无关。
+  condition: 以真实平面协方差重权混合、条件协方差乘积的平均秩一公式及其上游为条件输入。重权混合承接 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。平均秩一另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3) 和平方稿 (10)。另用 t13s 的整面与挖孔片迹、ising-c4-05 在 5a2c4d9 的平方标定，以及 ising-c4-05 的法向能量密度。
+  scope: 固定一条实际磁切线及固定正高度紧支读数。两式分别在一次和平方重权的穿孔面律下积分。能否用共同的原面律替换这两个重权律仍未解决。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L29-L46@8060ebd78190
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L14-L27@8060ebd78190
+- id: normalized-plane-mass-moments
+  kind: conclusion
+  title: 归一化面质量的统一实阶矩
+  claim: 在三维临界 Ising 的实际磁切线真平面上，令 W_{q,h}(z) 为给定平面迹的窗协方差的 q 次幂除以其均值。两窗分别为中心在 (z,h/2)、半宽 h/16、按轴向二点函数平方根归一的光滑概率窗，以及同一构造在尺度一的参考窗。令 N_q 为相应的极限面质量。对 q=1,2 及以 y 为中心、半宽 r 的水平正方形 D_r，把有限尺度质量 ∫_{D_r}W_{q,h}(z)d²z 和极限质量 N_q(D_r) 都除以 r²W_{q,r}(y)。所得归一化质量的任意固定实阶 b 矩均至多 C_b。给定半宽 Kr 的同心方片外的全部面记录后，条件矩仍至多 C_b。归一化质量倒数有伸展指数尾上界。任一固定开片的质量具有所有负矩。
+  scope: 固定一条实际磁切线，q=1,2，r 充分小且 0≤h≤cr，h=0 对应极限面质量。K 为充分大的固定数。固定开片的负矩结论使用固定 r 时 W_{q,r} 夹在两个正常数之间。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mass.md#结论@f7edfd881132
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mark.md#L7-L12@8060ebd78190
+- id: fixed-reference-plane-mass-comparison
+  kind: conclusion
+  title: 固定参考窗面测度与平方权重面质量可比
+  claim: 在三维临界 Ising 的同一实际磁切线上，对固定正磁参考窗 H，面测度 M^H 与平方权重的极限面测度 N₂ 在任意固定紧集上逐面双向可比。N₂ 的有限尺度权重 W_{2,h}(z) 是给定真平面迹的上半空间协方差 Γξ(A_h^z,A_1^z) 的平方除以其均值，其中 A_h^z 是中心在 (z,h/2)、半宽 h/16、按轴向二点函数平方根归一的光滑概率窗。对以 y 为中心、半宽 r 的小正方形 D_r，用 M^H(D_r) 作分子，保留分母 r²W_{2,r}(y)，所得质量继承统一实阶矩上界、给定半宽 Kr 的同心方片外全部面记录后的条件矩上界，以及倒数的伸展指数尾上界。固定开片质量具有所有负矩。对正高度紧支的固定磁参考，原文以有界清洁壳代表 M^H。
+  condition: 使用两端稿的单位换算和清洁 Harnack。两端稿将真面单端分部积分 (1)、点标记、测度强收敛 (1)–(2)、分离双通量 (1)–(2)、法向位移密度 (1)–(4)，以及 ising-c4-05 的外部底面权 (1)、通量与小窗、两点响应核均作为候选输入。
+  scope: 固定一条实际磁切线及一个固定正磁参考窗。双向可比在任意固定紧集上逐面成立。矩界用于充分小的正方形，条件矩界取 K 为充分大的固定数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mass.md#结论@f7edfd881132
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/plane/chain.md#单位@3f462f3db038
+- id: annealed-covariance-product-rank-one
+  kind: conclusion
+  title: 真平面平均后条件协方差乘积的秩一首项
+  claim: 在三维最近邻、单位耦合、临界零场 Ising 自由态中，令 Q_s 为原点最大范数半宽 s 的闭盒，π 为零层自旋图样的律，Γξ 为给定零层图样的上半空间协方差。令 z_s=(0,0,s)，X_s=σ_{z_s}/√E[σ₀σ_{z_s}]，b=Γξ(X_r,X_R)，P=E_π[b²]。对读闭上半空间 Q_r 内记录的 F₁、F₂ 和读同一闭半空间 Q_{MR} 外记录的 G₁、G₂，置 𝒜(F₁,F₂;G₁,G₂)=E_π[Γξ(F₁,G₁)Γξ(F₂,G₂)]。则 P 与 (r/R)³ 双向可比。存在统一 ε>0，使 𝒜(F₁,F₂;G₁,G₂) 与 𝒜(F₁,F₂;X_R,X_R)𝒜(X_r,X_r;G₁,G₂)/P 的绝对差至多 C(r/R)^{3+ε}。
+  condition: 承接真实平面协方差重权混合及其前提。其输入为 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3)，P 的量级直接引用 ising-c4-05 的平方稿 (10)。
+  scope: 原格上 r、R 为正整数，R/r 充分大，M 为充分大的固定数。普通读数上确界至多一，内外端分别允许参考读数 X_r、X_R。读数可与底面图样相关，秩一首项及余项对真平面律 π 平均后成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L7-L25@531eb518d4f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/mixing.md#陈述@41c85d9575be
+- id: quenched-relative-covariance-factorization
+  kind: conclusion
+  title: 逐底面的条件协方差相对分解
+  claim: 在三维最近邻、单位耦合、临界零场 Ising 自由态中，给定零层图样 ξ，记上半空间条件协方差为 Γξ。令 z_s=(0,0,s)，X_s=σ_{z_s}/√E[σ₀σ_{z_s}]，b=Γξ(X_r,X_R)。若 F 读闭上半空间内原点最大范数半宽 r 的闭盒内记录，G 读同一闭半空间内半宽 MR 的闭盒外记录，则两端比值 L(F)=Γξ(F,X_R)/b 与 N(G)=Γξ(X_r,G)/b 均一致有界。存在 η>0，使 |Γξ(F,G)/b−L(F)N(G)|≤C(r/R)^η。
+  condition: 承接真实平面协方差重权混合的前提，即 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3)。
+  scope: 原格上逐底面成立。r、R 为正整数，R/r 充分大，M 为充分大的固定数。普通读数上确界至多一，内外端分别允许参考读数 X_r、X_R。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L27-L41@531eb518d4f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L7-L25@531eb518d4f7
+- id: annealed-covariance-minor-bound
+  kind: conclusion
+  title: 条件协方差二阶行列式的平均绝对值上界
+  claim: 在三维最近邻、单位耦合、临界零场 Ising 自由态中，令 π 为零层自旋图样的律，Γξ 为给定该图样的上半空间协方差。若 F₁、F₂ 读闭上半空间内原点最大范数半宽 r 的闭盒内记录，G₁、G₂ 读同一闭半空间内半宽 MR 的闭盒外记录，则存在 η>0，使 E_π[|det(Γξ(F_i,G_j))_{i,j≤2}|]≤C(r/R)^{3+η}。行列式由同一底面图样下的条件协方差组成，取绝对值后再对 π 平均。
+  condition: 使用逐底面的条件协方差相对分解，承接真实平面协方差重权混合的前提，即 ising-c4-05 在 4c6016c 的中转 (1)、任意底面 Harnack 与振幅、半环 (2)、两段比较 (7)–(10)，以及 t13s 在 53550e6 的任意实场相对表 (3) 和滑动幂。另用 ising-c4-05 在 450e0fa 的任意图样相对表 (1)、(3)，以及平方稿 (10) 给出的 E_π[Γξ(X_r,X_R)²] 量级，其中 X_s 为中心轴高度 s 的自旋除以轴向二点函数的平方根。
+  scope: 原格上 r、R 为正整数，R/r 充分大，M 为充分大的固定数。普通读数上确界至多一，内外端各允许相应的归一化轴上参考读数。上界在真平面平均意义下成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L27-L41@531eb518d4f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L7-L25@531eb518d4f7
+- id: covariance-minor-factorization-obstruction
+  kind: route
+  title: 二阶行列式上界不足以推出平均秩一
+  claim: 在三维临界零场 Ising 自由态的原格真平面设定中，记 Γξ 为给定零层图样 ξ 的上半空间协方差，π 为该图样的律。对内外分离的读数 F_i、G_j，由 E_π[|det(Γξ(F_i,G_j))_{i,j≤2}|]≤C(r/R)^{3+η} 单独无法得到 E_π[Γξ(F₁,G₁)Γξ(F₂,G₂)] 的秩一首项及其严格幂余项。原文指出，还须从底面图样中分离内外两端因子。
+  condition: 原文以所给条件协方差行列式上界为出发点。
+  scope: 针对原格上内盒半宽 r、外部读数起于半宽 MR 的分离尺度设定，以及对真平面律 π 平均的乘积公式。r、R 为正整数，R/r 充分大，M 为充分大的固定数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L27-L41@531eb518d4f7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/annealed.md#L7-L25@531eb518d4f7
