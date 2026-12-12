@@ -1,0 +1,107 @@
+# 结果列表的配置，由 script/result/result.py 读取。相对路径以仓库根目录为基准。
+# 结果列表只做逐条可查的导航：记录原文说了什么、证据到哪一级、在哪里，不替原文下判断，也不建依赖图。
+
+# 原文所在的仓库：name 是位置中的仓库名，path 相对 $HOME/Project/Research。
+# 位置写作 <name>/<仓库内路径>#<锚点>@<文件的 Git blob 前缀>；@ 之后由 pin 填写，用来发现原文已改。
+repository_list:
+  - name: research-atlas-cache
+    path: research-atlas-cache
+    url: https://github.com/ACACIA0047/research-atlas-cache
+  - name: ising-model-cache
+    path: Topic/ising-model-cache
+    url: https://github.com/ACACIA0047/ising-model-cache
+  - name: ising-model
+    path: Topic/ising-model
+    url: https://github.com/ACACIA0047/ising-model
+  - name: ising-3d-scaling-limit-lean
+    path: Lean/ising-3d-scaling-limit-lean
+    url: https://github.com/ACACIA0047/ising-3d-scaling-limit-lean
+  - name: constructive-qft-comparator
+    path: Lean/constructive-qft-comparator
+    url: https://github.com/ACACIA0047/constructive-qft-comparator
+  - name: research-discussion
+    path: research-discussion
+    url: https://github.com/ACACIA0047/research-discussion
+  - name: research-task
+    path: research-task
+    url: https://github.com/ACACIA0047/research-task
+
+# 发现层：逐份扫描这些目录中的原文，列出可定位的条目（Markdown 标题、带标签的 TeX 定理类环境、Lean 定理声明），
+# 未经人工提炼的只作原文索引。unit 为研究单元的路径模式，按它分组统计覆盖；include 为扫描的后缀。
+source_list:
+  - name: current-and-prior-attempt
+    title: '#13 的全部同题尝试，含 16 个现任单元'
+    repository: research-atlas-cache
+    root: problem/0013-three-dimensional-ising-limit/attempt
+    unit: '*'
+  - name: cache-unit
+    title: 'ising-model-cache 的研究单元（可复用的前序结果）'
+    repository: ising-model-cache
+    root: research
+    unit: '*'
+  - name: phase-1-unit
+    title: 'ising-model 的 Phase 1 研究单元（旧版 Finding DAG 的原文，大部分未经旧 DAG 处理）'
+    repository: ising-model
+    root: research
+    unit: '*'
+  - name: lean-doc
+    title: '#13/#89 的 Lean 工程：文档、论文与定理声明（#89 的正式结果在此）'
+    repository: ising-3d-scaling-limit-lean
+    root: .
+    unit: '*'
+    exclude: ['.lake', 'lake-packages']
+  - name: lean-statement
+    title: 'Comparator 题面 A、B、C 与核验状态'
+    repository: constructive-qft-comparator
+    root: problem/ising-3d
+    unit: '.'
+  - name: discussion
+    title: '近似重整化等讨论，含勘误'
+    repository: research-discussion
+    root: topic/approximate-renormalization
+    unit: '.'
+  - name: swarm-review
+    title: '本轮跨端复评、讨论勘误与形式化范围'
+    repository: research-task
+    root: task/research-swarm/ising
+    unit: '*'
+    exclude: ['session']
+include: ['.md', '.tex', '.lean']
+# Lean 文件只取定理声明；这些目录名下的文件不扫描。
+exclude: ['.git', '.lake', 'lake-packages', 'node_modules', '.cache', '__pycache__']
+
+# 旧 Finding DAG 的只读投影：不重誊，检索时直接读取，标为旧版、未复核。原文在 source_repository 中。
+legacy:
+  repository: ising-model-cache
+  path: navigation/graph.json
+  source_repository: ising-model
+  title: 'Phase 1 Finding DAG（旧版，未复核）'
+
+# 人工提炼的记录：result/record/<名字>.yaml，每份对应一个研究单元或一组原文。
+record: result/record
+
+# 取值。
+kind:
+  conclusion: 结论
+  counterexample: 反例
+  route: 已排除的路线
+  erratum: 勘误
+# 核验程度按证据定，不因引用次数升格；条件写在 condition，有条件的结论列为条件性。
+status:
+  candidate: 候选：只有作者自查或没有复核记录
+  partial_review: 局部复核：部分步骤有独立复核或复算
+  chain_review: 整链复核：整条证明链有独立复核记录
+  formal_verification: 形式核验：所列陈述在 Lean 中证明，量词范围以 scope 为准
+topic:
+  screening: 原格筛选
+  non_gaussian: 非高斯
+  full_law: 全律
+  stress: 应力
+  comparison: 比较
+  two_point: 二点函数
+  conformal: 共形与旋转
+  formalization: 形式化
+  other: 其它
+
+# 查重：同一位置出现在两条记录中，或两条陈述的相似度不低于 similarity 时提示。
+similarity: 0.82
