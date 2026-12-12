@@ -31,35 +31,46 @@ def document(bullets, intro="# 笔记\n\n## 结论\n\n"):
     return intro + "".join(f"* 第 {k} 条结论：$a_{{{k}}}>0$。\n" for k in bullets)
 
 
+# the full state: what packets handled, by text within the same document and by location at a version
+V1, V2 = "a" * 40, "b" * 40
+OTHER = "research-atlas-cache/problem/x/attempt/w/note.md"
+
 # a long section spans packets: each packet takes what is still pending, the last one the remainder, as the 661
 # items of the title index of 20261211-tangent-uniqueness would
 text = document(range(1, 662))
 items = result.items_of(LOCATION, ".md", text)
 expect("paragraph items", len(items), 661)
-handled = set()
+handled, place = {LOCATION: set()}, {}
 taken = []
 while True:
-    todo = result.pending(items, handled, set(), set())
+    todo = result.pending(items, V1, handled, place, {})
     if not todo:
         break
     batch = todo[:LIMIT]
     taken.append(len(batch))
-    handled |= {i.hash for i in batch}
+    handled[LOCATION] |= {i.hash for i in batch}
+    place.update({i.location: V1 for i in batch})
 expect("packets of a long section", taken, [60] * 11 + [1])
 
-# a revision: a new paragraph on top moves every line, one paragraph changes; only these two are pending
+# a revision, with the full state: a new paragraph on top moves every line and paragraph 7 gains a premise; only
+# these two are pending, although paragraph 7 keeps a location that was handled at the old version
 revised = document(range(1, 662)).replace("* 第 1 条结论", "* 新增的结论：$b>0$。\n* 第 1 条结论").replace(
-    "第 7 条结论：$a_{7}>0$", "第 7 条结论：$a_{7}\\ge0$")
-todo = result.pending(result.items_of(LOCATION, ".md", revised), handled, set(), set())
+    "第 7 条结论：$a_{7}>0$", "第 7 条结论：若 $c>0$，则 $a_{7}>0$")
+todo = result.pending(result.items_of(LOCATION, ".md", revised), V2, handled, place, {})
 expect("revision", {i.location for i in todo}, {f"{LOCATION}#L5", f"{LOCATION}#L12"})
 # a record located by line range follows its paragraph when lines move, by the hash of the paragraph's text
 moved = {i.hash: i.location for i in result.items_of(LOCATION, ".md", revised)}
 expect("relocation", moved.get(items[1].hash), f"{LOCATION}#L7")
 
-# an item a packet left unresolved stays pending; a section handled as a whole covers its paragraphs
+# the same text in another unit's document is not covered by what was handled here
+expect("other document", len(result.pending(result.items_of(OTHER, ".md", text), V1, handled, place, {})), 661)
+
+# a section handled or cited as a whole covers its paragraphs at the same version only
 section = f"{LOCATION}#结论"
-expect("section covers paragraphs", result.pending(items, set(), {section}, set()), [])
-expect("cited paragraph", len(result.pending(items, set(), set(), {items[0].location})), 660)
+expect("section at its version", result.pending(items, V1, {}, {section: V1}, {}), [])
+expect("section at another version", len(result.pending(items, V2, {}, {section: V1}, {})), 661)
+expect("cited paragraph", len(result.pending(items, V1, {}, {}, {items[0].location: V1[:12]})), 660)
+expect("cited paragraph changed", len(result.pending(items, V2, {}, {}, {items[0].location: V1[:12]})), 661)
 
 # a title index is navigation, prose with links is not
 index = "# 索引\n\n" + "".join(f"* [第 {k} 篇](work/{k}.md)\n" for k in range(1, 30))

@@ -777,23 +777,47 @@ def paragraphs(location, anchor, lines, line):
 
 
 def state():
-    """What earlier work covers: (hashes of the items a packet recorded or skipped, locations so handled, locations
-    that records cite). An item a packet left unresolved stays pending."""
-    handled, place = set(), set()
+    """What earlier work covers, each part tied to its own document and version:
+    handled  {document: hashes of the items a packet recorded or skipped}, which hold for any version, since a hash
+             is that of the item's own text;
+    place    {location: version of the document when a packet handled it}, for items handled by location, such as a
+             whole section;
+    cited    {location: pinned version or None}, the locations that records cite.
+    An item a packet left unresolved stays pending."""
+    handled, place = defaultdict(set), {}
     for row in ledger():
+        version = row.get("version") or {}
         for entry in row.get("item_state") or []:
             if entry.get("action") in ("record", "skip"):
-                handled.add(entry["hash"])
-                place.add(entry["location"])
-    cited = {x.split("@")[0] for _, _, r in load_records() for x in r.get("source_location_list") or []}
+                document = entry["location"].split("#")[0]
+                handled[document].add(entry["hash"])
+                place[entry["location"]] = version.get(document)
+    cited = {}
+    for _, _, r in load_records():
+        for x in r.get("source_location_list") or []:
+            base, _, pinned = x.partition("@")
+            cited[base] = pinned or None
     return handled, place, cited
 
 
-def pending(items, handled, place, cited):
-    """The items not yet covered: neither handled by a packet (by text, or by location for a whole section), nor
-    cited by a record, nor inside a section handled or cited as a whole."""
-    return [i for i in items if i.hash not in handled and i.location not in cited and
-            not (i.parent and (i.parent in place or i.parent in cited)) and i.location not in place]
+def pending(items, version, handled, place, cited):
+    """The items of one document at version that earlier work does not cover. An item is covered when its text was
+    handled in this same document, or when its location, or the section it belongs to, was handled or cited at this
+    same version. An item whose text changed, such as a paragraph that gained a premise, is pending again even at an
+    old location; text handled in another document covers nothing here."""
+    def same(at):
+        return at is None or (version or "").startswith(at) or (at or "").startswith(version or "-")
+
+    out = []
+    for i in items:
+        document = i.location.split("#")[0]
+        if i.hash in handled.get(document, ()):
+            continue
+        if any(where in place and place[where] is not None and same(place[where]) or
+               where in cited and same(cited[where]) for where in (i.location, i.parent) if where):
+            continue
+        out.append(i)
+    return out
 
 
 def command_packet(argument):
@@ -819,8 +843,12 @@ def command_packet(argument):
                 if depth and path.name in ("result.md", "INDEX.md", "REFERENCE.md", "README.md"):
                     follow(path, depth - 1)
 
-    follow(entry, 1)
-    order.append(f"{root}/{entry.name}")
+    if argument.document:
+        order = [f"{root}/{d}" for d in argument.document]  # documents chosen by the coordinator, in this order
+    else:
+        follow(entry, 1)
+        order.append(f"{root}/{entry.name}")
+    limit = min(argument.item or EXTRACTION["item"], EXTRACTION["item"])
     items, documents, version = [], [], {}
     for key in order:
         file = base / key
@@ -828,8 +856,8 @@ def command_packet(argument):
         text = data.decode("utf-8", "replace")
         if navigation(text):
             continue
-        todo = pending(items_of(f"{repository}/{key}", file.suffix, text), handled, place, cited)
-        room = EXTRACTION["item"] - len(items)
+        todo = pending(items_of(f"{repository}/{key}", file.suffix, text), blob(data), handled, place, cited)
+        room = limit - len(items)
         if not todo:
             continue
         if documents and (len(documents) >= EXTRACTION["document"] or room <= 0):
@@ -900,19 +928,27 @@ def command_run(argument):
 
 
 def command_ingest(argument):
+    """Merge a packet's output into the records of its unit. A packet is ingested once: its ledger row, written
+    before the records, names the IDs it added, so that a replay is refused, or with --replace first removes them."""
     out = RUN / argument.packet
     output = Path(argument.output) if getattr(argument, "output", None) else out / "output.json"
     data = json.loads(output.read_text())
     unit = argument.packet.rsplit("-", 1)[0]
     repository, root = unit_root(unit)
     file = RECORD / f"{unit}.yaml"
+    rows = ledger()
+    earlier = [row for row in rows if row["packet"] == argument.packet]
+    if earlier and not getattr(argument, "replace", False):
+        raise SystemExit(f"{argument.packet} is already ingested; use --replace to ingest it again")
     head = yaml.load(file.read_text(), Loader=LOADER) if file.exists() else None
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec="seconds")
     if not head:
         head = {"unit": f"{repository}/{root}", "extraction": {"method": "semantic_extraction",
                                                                  "model": EXTRACTION["model"], "extracted_at": now},
                 "result_list": []}
-    taken = {r["id"] for _, _, r in load_records()} | {r["id"] for r in head["result_list"]}
+    gone = {i for row in earlier for i in row.get("result_id") or []}
+    head["result_list"] = [r for r in head["result_list"] if r["id"] not in gone]
+    taken = {r["id"] for n, _, r in load_records() if n != file.name} | {r["id"] for r in head["result_list"]}
     rename = {}
     for item in data["result_list"]:
         new = item["id"]
@@ -922,6 +958,23 @@ def command_ingest(argument):
             k += 1
         rename[item["id"]] = new
         taken.add(new)
+    side = PACKET / f"{argument.packet}.json"
+    sidecar = json.loads(side.read_text()) if side.exists() else {"item": [], "version": {}}
+    by_item = {d["item"].strip("`"): d["action"] for d in data["disposition"]}
+    clock = json.loads((out / "time.json").read_text()) if (out / "time.json").exists() else {}
+    action = Counter(d["action"] for d in data["disposition"])
+    row = {"packet": argument.packet, "unit": unit, "model": EXTRACTION["model"], "effort": EXTRACTION["effort"],
+           "item": [d["item"] for d in data["disposition"]],
+           "item_state": [{"location": x["location"], "hash": x["hash"],
+                           "action": by_item.get(x["location"], "unresolved")} for x in sidecar["item"]],
+           "version": sidecar.get("version", {}), "result_id": [rename[i["id"]] for i in data["result_list"]],
+           "record": action["record"], "skip": action["skip"], "unresolved": action["unresolved"],
+           "result": len(data["result_list"]), "usage": usage(out / "events.jsonl"),
+           "minute": round((clock.get("finished", 0) - clock.get("started", 0)) / 60, 1) if clock else None,
+           "ingested_at": now}
+    PACKET.mkdir(parents=True, exist_ok=True)
+    LEDGER.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows if r["packet"] != argument.packet)
+                      + json.dumps(row, ensure_ascii=False) + "\n")
     for item in data["result_list"]:
         record = {"id": rename[item["id"]], "kind": item["kind"], "title": item["title"], "claim": item["claim"]}
         for key in ("condition", "scope"):
@@ -937,25 +990,11 @@ def command_ingest(argument):
                 record[key] = rename.get(item[key], item[key])
         head["result_list"].append(record)
     file.write_text(yaml.safe_dump(head, allow_unicode=True, sort_keys=False, width=1000))
-    clock = json.loads((out / "time.json").read_text()) if (out / "time.json").exists() else {}
-    action = Counter(d["action"] for d in data["disposition"])
-    side = PACKET / f"{argument.packet}.json"
-    hashes = {x["location"]: x["hash"] for x in json.loads(side.read_text())["item"]} if side.exists() else {}
-    by_item = {d["item"].strip("`"): d["action"] for d in data["disposition"]}
-    row = {"packet": argument.packet, "unit": unit, "model": EXTRACTION["model"], "effort": EXTRACTION["effort"],
-           "item": [d["item"] for d in data["disposition"]],
-           "item_state": [{"location": loc, "hash": h, "action": by_item.get(loc, "unresolved")}
-                          for loc, h in hashes.items()],
-           "record": action["record"], "skip": action["skip"],
-           "unresolved": action["unresolved"], "result": len(data["result_list"]), "usage": usage(out / "events.jsonl"),
-           "minute": round((clock.get("finished", 0) - clock.get("started", 0)) / 60, 1) if clock else None,
-           "ingested_at": now}
-    PACKET.mkdir(parents=True, exist_ok=True)
-    with open(LEDGER, "a") as handle:
-        handle.write(json.dumps(row, ensure_ascii=False) + "\n")
-    print(f"{argument.packet}: {len(data['result_list'])} records into result/record/{file.name}; "
-          f"{action['record']} items recorded, {action['skip']} skipped, {action['unresolved']} unresolved; "
-          f"usage {row['usage']}; {row['minute']} min")
+    tokens = row["usage"] or {}
+    print(f"{argument.packet}: {len(data['result_list'])} records into result/record/{file.name}"
+          + (f", replacing {len(gone)}" if gone else "") + f"; {action['record']} items recorded, "
+          f"{action['skip']} skipped, {action['unresolved']} unresolved; input {tokens.get('input_tokens', 0)} "
+          f"(cached {tokens.get('cached_input_tokens', 0)}), output {tokens.get('output_tokens', 0)}; {row['minute']} min")
     return 0
 
 
@@ -983,11 +1022,15 @@ def main():
     sub.add_parser("status")
     packet = sub.add_parser("packet")
     packet.add_argument("--unit", required=True)
+    packet.add_argument("--document", action="append", metavar="PATH",
+                        help="cut from these documents of the unit, relative to its root, instead of following its entry")
+    packet.add_argument("--item", type=int, help="at most this many items, below the limit of config/result.yaml")
     run = sub.add_parser("run")
     run.add_argument("packet")
     ingest = sub.add_parser("ingest")
     ingest.add_argument("packet")
     ingest.add_argument("--output")
+    ingest.add_argument("--replace", action="store_true", help="ingest a packet again, replacing its records")
     argument = parser.parse_args()
     global ONLY
     ONLY = getattr(argument, "file", None)

@@ -6304,6 +6304,249 @@
    }
   },
   {
+   "claim": "在包含最大范数格盒 $B_{5R}$ 的三维最近邻临界 Ising 有限零场自由图中，取内端 $A=B_R$、观测壳 $U=B_{3R}\\setminus B_{2R}$、外端 $B=(B_{4R})^c$ 与图的交集。以无限自由态轴向二点 $q_R=G(0,Re_1)$ 定义 $\\chi_R=R^3q_R$。在 $U$ 各站报告 $Y_i=\\sqrt{t/\\chi_R}\\,\\sigma_i+Z_i$，噪声为独立标准高斯且独立于自旋。记 $p_Y$ 为两端完整自旋记录的后验联合表，$p_Y^A,p_Y^B$ 为其边际。则 $D_Y=\\sup_{a,b}|\\log[p_Y(a,b)/(p_Y^A(a)p_Y^B(b))]|$ 一致至多为 $C$，且 $\\mathbb E D_Y\\le Ct^{-\\alpha}$，其中 $C,\\alpha>0$。",
+   "condition": "采用分区稿的全尺度上、下幂和接线界。记 $g_s=\\sqrt{q_s}$，则对某个 $\\delta>0$，$c(r/R)^{3/4-\\delta}\\le g_R/g_r\\le C(r/R)^{1/2+\\delta}$（$1\\le r\\le R$）；$a_r^+\\lesssim g_r$，其中 $a_r^+$ 为正边界中心磁化，小盒与远外壁各自接线的二点至多 $C g_R/g_r$，小盒与相距 $R$ 的单站二点至多 $Cq_R/g_r$（$R\\ge Cr$）。还用细簇估计 (2)，即完整 $B_{3r}$ 内有局部分歧 FK 簇碰 $B_r$ 和 $\\partial B_{2r}$ 且站数不超过 $\\epsilon r^3g_r$ 的概率至多 $C\\exp(-c\\epsilon^{-a})$，$0<\\epsilon<1$；该输入沿用固定倍径比较、正衰减幂、行和上界 $\\sum_{|i|\\le r}q_{1\\vee|i|}\\lesssim r^3q_r$ 和局部 Harnack 原格输入。相邻带估计使用相对梯度界 $|G(x+e,y)-G(x,y)|\\le C q_s/s$，$s=|x-y|_\\infty\\ge2$，$e$ 为单位向量。",
+   "id": "gaussian-shell-posterior-screening",
+   "kind": "conclusion",
+   "scope": "有限自由图，$t\\ge1$、$R\\ge C\\sqrt t$。四个相对半径可换成任意固定严格递增的正数，图在最外层以前须完整，常数可依赖所选半径。外端可换为整个外邻层，原文以最近邻 Markov 性给出两版本等价。衰减界在观测律下取平均。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L3-L20@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/sector.md#两份零场自旋的分歧簇在新盒里有正的厚度概率@3bf18a5c6182",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/thin.md#分歧-fk-簇的直径不能以很小的质量实现@3cfe64ce35bc",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/fusion.md#结论与假设@d59644f1e833"
+   ],
+   "title": "厚壳高斯观测后的完整记录筛选",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在有限铁磁 Ising 图上，设 $p_h$ 为任意实场 $h$ 下两组不交自旋的联合表，$+$、$-$ 表示一组中各自旋全部同号。极端对数交叉比 $L_h=\\log[p_h(+,+)p_h(-,-)/(p_h(+,-)p_h(-,+))]$ 满足 $0\\le L_h\\le4\\operatorname{arctanh}d_0$，其中 $d_0$ 为在零场把两组各自收缩为一枚自由自旋后所得的二点函数。",
+   "condition": "采用 Ding–Song–Sun 的实场差比较。",
+   "id": "arbitrary-field-extremal-odds",
+   "kind": "conclusion",
+   "scope": "任意有限铁磁图，两组自旋不交，共同实场可任意指定。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L24-L29@2cfa8cc5bc79"
+   ],
+   "title": "任意实场下的极端交叉比",
+   "topic_list": [
+    "comparison",
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "有限铁磁 Ising 图上，在实场 $h$ 下记两组不交自旋的联合表为 $p_h$，极端对数交叉比为 $L_h=\\log[p_h(+,+)p_h(-,-)/(p_h(+,-)p_h(-,+))]$，其中 $\\pm$ 表示组内全同号。对任意两端图样 $a,b$，有 $1\\le p_h(a,b)p_h(-,-)/[p_h(a,-)p_h(-,b)]\\le e^{L_h}$。联合表对自身边际乘积的密度在 $[e^{-2L_h},e^{2L_h}]$ 内。若外组已有若干站固定，可删去这些站，在邻站加相应实场，对剩余自旋应用同一控制。",
+   "id": "full-spin-table-density-bound",
+   "kind": "conclusion",
+   "scope": "任意有限铁磁图上的完整联合表，允许共同实场及外组部分自旋固定。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L31-L35@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/mixing.md#不限制事件的正负号或概率@d499381e4424"
+   ],
+   "title": "极端交叉比控制完整自旋表",
+   "topic_list": [
+    "screening",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维最近邻临界原格上，有限自由图中两组自旋在任意共同实场下的极端对数交叉比 $L_h$，即两组同号联合概率之积与异号联合概率之积的对数比，满足以下上界。若内组在半径 $r$ 小盒内、外组在距离至少 $R\\gg r$ 的远处，则 $L_h\\le Cg_R/g_r$，其中 $g_s=\\sqrt{G(0,se_1)}$，$G$ 为零场无限自由态二点。若内组直径为 $O(R)$ 且两组间距至少 $cR$，则 $L_h\\le C_c$。",
+   "condition": "采用任意实场极端交叉比界及零场接线界。全尺度正边界中心磁化满足 $a_s^+\\le K g_s$；在 $R\\ge C_Kr$ 时，小盒和远外壁各自接线后的零场二点至多 $C_Kg_R/g_r$。",
+   "id": "separated-group-odds-bounds",
+   "kind": "conclusion",
+   "scope": "有限原格自由图，分别适用于小盒与远端、以及直径和间距同阶的两种几何。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L37@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/mixing.md#分离内外两区的相对混合与完整分划@d499381e4424"
+   ],
+   "title": "分离两组自旋的交叉比上界",
+   "topic_list": [
+    "screening",
+    "comparison"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在包含 $B_{5R}$ 的三维最近邻临界 Ising 有限零场自由图中，$B_s$ 为最大范数格盒。把内端 $B_R$ 与外端 $(B_{4R})^c$ 在图内的部分分别收缩成自由自旋 $S,T$，记所得先验和观测联合律为 $P$。中间壳 $U=B_{3R}\\setminus B_{2R}$ 采用独立标准高斯加自旋信号的报告。给定任意一部分报告，$S,T$ 的四种符号组合各有后验概率至少 $c_*>0$。接线先验与原零场自由先验产生的整份报告律的双向密度一致有界。",
+   "condition": "采用零场接线界及由此得到的固定有限分块的极端交叉比界，用于相隔固定比例距离的 $U$ 与两端并集。",
+   "id": "wired-prior-posterior-nondegeneracy",
+   "kind": "conclusion",
+   "scope": "有限自由图，常数对报告的取值和读取的壳站子集一致。两种先验使用相同观测核。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L41-L45@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/mixing.md#分离内外两区的相对混合与完整分划@d499381e4424"
+   ],
+   "title": "接线先验的四项后验概率下界",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维最近邻临界 Ising 零场自由图的厚壳观测中，记 $D_Y$ 为内盒和远外区的完整记录后验联合表相对其边际乘积的对数密度绝对值上确界。以 $P$ 表示将内、外两端分别收成自由自旋 $S,T$ 并使用同一壳上高斯报告的联合律。给出全部报告后，$S,T$ 二元表的对数交叉比等于原模型两端各取全正或全负时的极端对数交叉比 $L_h$，且 $D_Y\\le 2L_h\\le C\\operatorname{Cov}_P(S,T\\mid Y)$。逐站加入报告时，在 $P$ 下平均的端点后验协方差非增。",
+   "condition": "使用两端极端交叉比及完整表密度界，并使用接线先验在任意部分观测后的四项条件概率统一正下界。",
+   "id": "wired-endpoint-covariance-control",
+   "kind": "conclusion",
+   "scope": "有限原格自由图。内端 $B_R$、外端 $(B_{4R})^c$ 与图的交集，观测壳为 $B_{3R}\\setminus B_{2R}$。非增性是对已读报告取平均的结论。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L47-L52@2cfa8cc5bc79"
+   ],
+   "title": "接线端点协方差控制后验相对依赖",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在有限零场自由图中将内盒 $B_R$ 收为自由端点自旋 $S$，并把远外端另收为一枚自由自旋。把观测壳 $B_{3R}\\setminus B_{2R}$ 自内向外铺设连续格带 $U_j$，记 $\\mathcal H_{j-1}$ 为第 $j$ 带之前的高斯报告历史，$P$ 为该接线先验及报告联合律。给定历史，取分别条件于 $S=+1$ 和 $S=-1$ 的独立样本。在双副本的分歧域取双倍耦合 FK 键，设 $C$ 为包含 $S$ 的分歧簇。把第一份样本在 $C$ 上翻转，得到两种端点条件律的单调耦合，耦合样本只在 $C$ 上不同。记 $M_j=\\sum_{i\\in U_j}\\sigma_i$、$p=P(S=+1\\mid\\mathcal H_{j-1})$，则 $\\operatorname{Cov}_P(S,M_j\\mid\\mathcal H_{j-1})=4p(1-p)\\mathbb E[|C\\cap U_j|\\mid\\mathcal H_{j-1}]$。",
+   "condition": "采用双副本分区。共同实场由历史报告产生，只位于已经读过的内带；分歧域无共同线性场，一致域承受双倍共同实场。",
+   "id": "disagreement-cluster-band-coupling",
+   "kind": "conclusion",
+   "scope": "第 $j$ 带读数加入前的条件律。原文取大整数 $N$，$t\\ge C_0N^2$、$R\\ge C_1N$，带厚 $Kr$，$r=\\lfloor R/(KN)\\rfloor$，$K$ 为充分大的固定整数，$C_1\\ge2K$。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L56-L66@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/sector.md#两份零场自旋的分歧簇在新盒里有正的厚度概率@3bf18a5c6182"
+   ],
+   "title": "空带磁化协方差的分歧簇表示",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在厚壳分带观测中，以 $P$ 表示将内端 $B_R$ 和远外端 $(B_{4R})^c$ 分别收为自由自旋 $S,T$ 后的先验及报告联合律，$\\mathcal H_{j-1}$ 为第 $j$ 带之前的报告历史。给定历史，在分别固定 $S=+1,-1$ 的两个样本中构造双倍键 FK 分歧簇 $C$，取含 $S$ 的一簇。将第 $j$ 带中央完整最大范数格面分成由 $O(N^2)$ 个半径 $r$ 的盒 $J$ 覆盖的小片，三倍盒有界重叠。则 $\\operatorname{Cov}_P(S,T\\mid\\mathcal H_{j-1})\\le C(g_R/g_r)\\sum_J\\Pr(C\\cap J\\ne\\varnothing\\mid\\mathcal H_{j-1})$，其中 $g_s=\\sqrt{G(0,se_1)}$，$G$ 为零场无限自由态二点。",
+   "condition": "采用双副本单调耦合、任意实场的极端交叉比界及零场接线界 $Cg_R/g_r$，用于固定格面其余自旋时比较一片图样对远端均值的影响。",
+   "id": "middle-surface-covariance-bound",
+   "kind": "conclusion",
+   "scope": "有限原格自由图上的第 $j$ 带读数加入前。带位于 $B_{3R}\\setminus B_{2R}$，有 $N$ 道带，带厚 $Kr$，$r=\\lfloor R/(KN)\\rfloor$，$t\\ge C_0N^2$、$R\\ge C_1N$，$K$ 为充分大的固定整数，$C_1\\ge2K$。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L68-L73@2cfa8cc5bc79"
+   ],
+   "title": "由格面分歧概率控制两端协方差",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "设三维最近邻临界 Ising 有限零场自由图的内盒 $B_R$ 与远外区 $(B_{4R})^c$ 分别接成自由自旋 $S,T$，并在壳 $B_{3R}\\setminus B_{2R}$ 内由内向外报告 $N$ 道带的带噪自旋。记 $P$ 为接线先验及报告联合律，$\\mathcal H_{j-1}$ 为第 $j$ 带之前的历史，$M_j$ 为第 $j$ 带磁化，$c_j=\\operatorname{Cov}_P(S,T\\mid\\mathcal H_{j-1})$，$a_j=\\operatorname{Cov}_P(S,M_j\\mid\\mathcal H_{j-1})$。取 $g_s=\\sqrt{G(0,se_1)}$、$v_r=r^3g_r$，则 $c_j\\le C(g_R/g_r)\\{a_j/(\\epsilon v_r)+N^2e^{-c\\epsilon^{-a}}\\}$，其中 $0<\\epsilon<1$。",
+   "condition": "使用接线端点二元表的统一正下界、带磁化协方差的分歧簇表示、格面分歧概率界、任意实场极端交叉比给出的局部密度上盖，以及零场局部薄簇估计 (2)。后者在完整 $B_{3r}$ 中将碰到 $B_r$ 和 $\\partial B_{2r}$ 且站数不超过 $\\epsilon v_r$ 的分歧 FK 簇事件控制为 $C\\exp(-c\\epsilon^{-a})$，沿用分区稿的全尺度输入。分区正关联与薄簇估计用于两份无实场的局部样本。",
+   "id": "thin-cluster-band-covariance-bound",
+   "kind": "conclusion",
+   "scope": "第 $j$ 带尚未观测，带厚 $Kr$，$r=\\lfloor R/(KN)\\rfloor$，$t\\ge C_0N^2$、$R\\ge C_1N$。各格面覆盖盒的三倍盒在本带内有完整无场缓冲，并有界重叠。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L75-L81@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/thin.md#分歧-fk-簇的直径不能以很小的质量实现@3cfe64ce35bc"
+   ],
+   "title": "局部薄簇界控制带前端点协方差",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在接线先验下，记 $P$ 为把内盒 $B_R$ 与图内远外区 $(B_{4R})^c$ 分别收为自由自旋后得到的自旋与观测联合律。观测壳 $B_{3R}\\setminus B_{2R}$ 自内向外分成 $N$ 道连续格带 $U_j$。给定反映强度 $t$ 的报告 $Y_i=\\sqrt{t/\\chi_R}\\,\\sigma_i+Z_i$，其中 $Z_i$ 为独立标准高斯且独立于自旋，定义 $L_j=\\sqrt{\\chi_R/t}\\sum_{i\\in U_j}Y_i$。设 $q_s=G(0,se_1)$、$\\chi_s=s^3q_s$、$v_r=r^3\\sqrt{q_r}$，$\\mathcal H_{j-1}$ 为此前的报告历史。则 $\\mathbb E_P\\operatorname{Var}_P(L_j\\mid\\mathcal H_{j-1})\\le\\mathbb E_P(L_j-L_{j-1})^2\\le CN^2v_r^2$。",
+   "condition": "采用 $\\chi_R/\\chi_r\\lesssim(R/r)^{2-2\\delta}$、$q_l/q_d\\lesssim(d/l)^{1+2\\delta}$、原格二点行和及固定倍径比较，并使用相对梯度界 $|G(x+e,y)-G(x,y)|\\le C q_s/s$，$s=|x-y|_\\infty\\ge2$、$e$ 为单位向量。使用接线先验与原零场律的密度比较及有限自由图与无限自由格的实场交叉比比较。",
+   "id": "adjacent-band-readout-variance",
+   "kind": "conclusion",
+   "scope": "有限自由图中的相邻完整立方带，$j\\ge2$，带厚 $d=Kr\\asymp r$，$r=\\lfloor R/(KN)\\rfloor$，$t\\ge C_0N^2$、$R\\ge C_1N$。条件方差在报告历史上取平均。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L85-L90@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/fusion.md#结论与假设@d59644f1e833"
+   ],
+   "title": "相邻厚带读数差的二阶矩",
+   "topic_list": [
+    "screening",
+    "two_point"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在三维最近邻临界 Ising 有限零场自由图上，将内盒 $B_R$ 与远外区 $(B_{4R})^c$ 分别收为自由自旋 $S,T$，在中间壳 $B_{3R}\\setminus B_{2R}$ 观测 $Y_i=\\sqrt{t/(R^3q_R)}\\,\\sigma_i+Z_i$，其中 $q_R=G(0,Re_1)$ 为无限自由态轴向二点，$Z_i$ 为独立标准高斯且独立于自旋。以 $P$ 为接线先验及其观测联合律，用 $N$ 道连续带估计时有 $\\mathbb E_P\\operatorname{Cov}_P(S,T\\mid Y)\\le CN^{-\\delta/2}$。取 $N$ 为 $\\sqrt t$ 的足够小固定倍数向下取整，原未接线模型的两端完整记录后验联合表相对边际乘积的对数密度绝对值上确界，其观测平均衰减可取指数 $\\alpha=\\delta/4$。",
+   "condition": "采用分区稿全尺度上、下幂及接线界，其中 $g_s=\\sqrt{q_s}$，$g_R/g_r\\lesssim N^{-1/2-\\delta}$、$r=\\lfloor R/(KN)\\rfloor$。还采用局部薄簇估计、其给出的逐带协方差界、使用原格相对梯度界的相邻带读数二阶矩界，以及接线与原先验的观测律密度比较。",
+   "id": "averaged-wired-covariance-decay",
+   "kind": "conclusion",
+   "scope": "协方差在接线先验 $P$ 的整份报告律下取平均，包括最后剩余壳带的报告。分带估计取 $t\\ge C_0N^2$、$R\\ge C_1N$；改用 $t$ 表示原先验的筛选衰减时，范围为 $t\\ge1$、$R\\ge C\\sqrt t$。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L98-L111@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/sector.md#两份零场自旋的分歧簇在新盒里有正的厚度概率@3bf18a5c6182"
+   ],
+   "title": "接线端点平均协方差的衰减指数",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
+   "claim": "在包含 $B_{5R}$ 的三维最近邻临界 Ising 有限零场自由图中，$B_s$ 为最大范数格盒。取内端 $A=B_R$、外端 $B=(B_{4R})^c$ 与图的交集，并在 $U=B_{3R}\\setminus B_{2R}$ 报告 $Y_i=\\sqrt{t/(R^3q_R)}\\,\\sigma_i+Z_i$，其中 $q_R=G(0,Re_1)$ 为无限自由态轴向二点，$Z_i$ 为独立标准高斯且独立于自旋。报告生成与后验计算使用同一 Ising 先验。记 $p_Y$ 为两端完整自旋记录的后验联合表、$p_Y^A,p_Y^B$ 为边际，则对每个固定 $p<\\infty$，$\\mathbb E\\sup_{a,b}|\\log[p_Y(a,b)/(p_Y^A(a)p_Y^B(b))]|\\le C_p t^{-p}$。",
+   "condition": "沿用本页厚壳筛选界的全尺度上、下幂、零场接线界、局部薄簇估计和相邻带估计所用的原格相对梯度界，并使用逐层振幅乘积 (10)。其输入为按固定正比例间距选取完整立方表面后，给定实场的总极端对数交叉比至多为各中间段极端对数交叉比的乘积乘 $C_k$，$k$ 为预先固定的段数。原文也引用错配观测稿 (3) 已包含的同先验情形。",
+   "id": "arbitrary-power-posterior-screening",
+   "kind": "conclusion",
+   "scope": "有限自由图，$t\\ge1$，保留 $R\\ge C\\sqrt t$ 的原范围。任意幂上界作用于观测平均。",
+   "source_location_list": [
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/posterior.md#L115@2cfa8cc5bc79",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/mismatch.md#陈述@c95995720829",
+    "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/mismatch.md#穿过多段的振幅乘积@c95995720829"
+   ],
+   "title": "厚壳高斯观测筛选的任意幂上界",
+   "topic_list": [
+    "screening"
+   ],
+   "unit": "research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness",
+   "verification": {
+    "record_location_list": [],
+    "status": "candidate"
+   }
+  },
+  {
    "claim": "固定 $\\mathbb Z^3$ 最近邻、单位耦合、零场、精确临界、自由边界盒热力学极限的原题，以及 Comparator C，都只涉及自旋场的极限，没有指定格点应力；应力迹二点的长距离衰减不是原题或 C 的一部分，须先从实际磁场切线的分离应力回溯原格代表才能提出。",
    "id": "lattice-stress-not-specified-by-problem",
    "kind": "conclusion",
