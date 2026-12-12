@@ -16,7 +16,7 @@ uv run script/result/result.py query entropy --unit 20261211-scale-information -
 
 输出按层标明来源：
 
-* `record`：人工提炼的结果，带核验程度与条件；全部记录见 [RESULT.out.md](RESULT.out.md)，机器读取用 [result.json](result.json)。
+* `record`：提炼记录，由模型或人从原文提炼，提炼者见各条的“提炼”；带核验程度与条件，提炼本身不是复核；全部记录见 [RESULT.out.md](RESULT.out.md)，机器读取用 [result.json](result.json)。
 * `legacy`：Phase 1 Finding DAG 的只读投影，旧版、未复核。
 * `source`：原文索引，即各来源全部原文中的 Markdown 标题、带标签的 TeX 定理与 Lean 定理声明；未提炼的条目只指向原文，不是结论。
 
@@ -31,4 +31,4 @@ uv run script/result/result.py query entropy --unit 20261211-scale-information -
 
 ## Source
 
-来源与取值见 [config/result.yaml](../config/result.yaml)：#13 的全部同题尝试（含 16 个现任单元）、ising-model-cache 与 ising-model 的研究单元、#13 与 #89 的 Lean 工程与 Comparator 题面、讨论与本轮跨端复评。提炼与维护见 [Result](../workflow/result.md)。
+来源与取值见 [config/result.yaml](../config/result.yaml)：#13 的全部同题尝试（含各现任单元，见[现任表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md#swarm)）、ising-model-cache 与 ising-model 的研究单元、#13 与 #89 的 Lean 工程与 Comparator 题面、讨论与本轮跨端复评。提炼与维护见 [Result](../workflow/result.md)。

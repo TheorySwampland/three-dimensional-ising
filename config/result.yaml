@@ -27,10 +27,10 @@ repository_list:
     url: https://github.com/ACACIA0047/research-task
 
 # 发现层：逐份扫描这些目录中的原文，列出可定位的条目（Markdown 标题、带标签的 TeX 定理类环境、Lean 定理声明），
-# 未经人工提炼的只作原文索引。unit 为研究单元的路径模式，按它分组统计覆盖；include 为扫描的后缀。
+# 未提炼成记录的只作原文索引。unit 为研究单元的路径模式，按它分组统计覆盖；include 为扫描的后缀。
 source_list:
   - name: current-and-prior-attempt
-    title: '#13 的全部同题尝试，含 16 个现任单元'
+    title: '#13 的全部同题尝试，含各现任单元'
     repository: research-atlas-cache
     root: problem/0013-three-dimensional-ising-limit/attempt
     unit: '*'
@@ -77,7 +77,7 @@ legacy:
   source_repository: ising-model
   title: 'Phase 1 Finding DAG（旧版，未复核）'
 
-# 人工提炼的记录：result/record/<名字>.yaml，每份对应一个研究单元或一组原文。
+# 提炼记录：result/record/<名字>.yaml，每份对应一个研究单元或一组原文；提炼者（模型或人）写在各文件的 extraction。
 record: result/record
 
 # 取值。
@@ -116,4 +116,11 @@ extraction:
   minute: 20
   document: 3
   item: 60
+  # 超过 section 行的一节按段落与顶层列表项拆成输入项，以行号定位；一份原文的待处理项超过一包时，余下的进下一包。
+  section: 25
+  # 纯导航页只留在原文索引中，不切包：除标题外至少 line 行，其中 share 以上是除链接外不足 rest 字的链接行。
+  navigation:
+    line: 8
+    share: 0.8
+    rest: 12
   heading: '结论|结果|定理|命题|引理|推论|反例|勘误|更正|撤回|判据|障碍|排除|不可行|失效|Conclusion|Result|Theorem|Proposition|Lemma|Corollary|Counterexample|Erratum|Correction|Criterion|Obstruction|Withdraw'

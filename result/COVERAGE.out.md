@@ -2,11 +2,11 @@
 
 <!-- 由 script/result/result.py build 生成，勿直接修改。 -->
 
-按来源与研究单元统计：原文份数、可定位条目数（Markdown 标题、带标签的 TeX 定理、Lean 定理声明）、人工提炼的记录数、被记录引用的原文份数、旧版 Finding DAG 处理过的原文份数，以及原文在提炼后改过的记录数。未被引用的原文只在原文索引中可查；收录目录不等于覆盖。
+按来源与研究单元统计：原文份数、可定位条目数（Markdown 标题、带标签的 TeX 定理、Lean 定理声明）、提炼记录数、被记录引用的原文份数、旧版 Finding DAG 处理过的原文份数，以及原文在提炼后改过的记录数。未被引用的原文只在原文索引中可查；收录目录不等于覆盖。
 
-## #13 的全部同题尝试，含 16 个现任单元
+## #13 的全部同题尝试，含各现任单元
 
-`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：41 个单元，6852 份原文，35617 个可定位条目，208 条记录；32 个单元尚无记录。
+`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：41 个单元，7034 份原文，36601 个可定位条目，314 条记录；31 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -33,24 +33,24 @@
 | `20261209-native-block-gain` | 7 | 26 | 0 | 0 | 0 | 0 |
 | `20261209-outward-contact-weight` | 4 | 15 | 0 | 0 | 0 | 0 |
 | `20261209-relative-annulus-gain` | 7 | 33 | 0 | 0 | 0 | 0 |
-| `20261211-c4-01-dilation-order` | 299 | 1812 | 0 | 0 | 0 | 0 |
-| `20261211-c4-06-exterior-response` | 323 | 1901 | 0 | 0 | 0 | 0 |
-| `20261211-conformal-locality` | 453 | 2143 | 72 | 18 | 0 | 0 |
+| `20261211-c4-01-dilation-order` | 301 | 1823 | 0 | 0 | 0 | 0 |
+| `20261211-c4-06-exterior-response` | 327 | 1919 | 0 | 0 | 0 | 0 |
+| `20261211-conformal-locality` | 470 | 2224 | 72 | 18 | 0 | 46 |
 | `20261211-critical-magnetic-path` | 16 | 60 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-02-entropy` | 378 | 2066 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-03-even-channel` | 331 | 1836 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-05` | 604 | 2977 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-07-radial-comparison` | 552 | 2913 | 30 | 37 | 0 | 10 |
-| `20261211-ising-c4-08-even-spectrum` | 222 | 1224 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-09` | 360 | 1966 | 30 | 36 | 0 | 4 |
-| `20261211-ising-c4-10-replica-coupling` | 370 | 1908 | 2 | 1 | 0 | 2 |
-| `20261211-ising-kac-fold` | 280 | 1518 | 0 | 0 | 0 | 0 |
-| `20261211-scale-information` | 441 | 2334 | 34 | 40 | 0 | 2 |
-| `20261211-scale-rigidity` | 247 | 1315 | 0 | 0 | 0 | 0 |
-| `20261211-tangent-uniqueness` | 684 | 3469 | 0 | 0 | 0 | 0 |
-| `20261212-ising-11-scale-rigidity` | 24 | 155 | 0 | 0 | 0 | 0 |
-| `20261212-ising-12-scale-flow` | 58 | 325 | 0 | 0 | 0 | 0 |
-| `20261212-ising-trace-ward` | 13 | 83 | 1 | 1 | 0 | 1 |
+| `20261211-ising-c4-02-entropy` | 386 | 2115 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-03-even-channel` | 335 | 1860 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-05` | 606 | 2988 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-07-radial-comparison` | 568 | 2997 | 30 | 37 | 0 | 10 |
+| `20261211-ising-c4-08-even-spectrum` | 246 | 1357 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-09` | 369 | 2021 | 30 | 36 | 0 | 4 |
+| `20261211-ising-c4-10-replica-coupling` | 377 | 1942 | 2 | 1 | 0 | 2 |
+| `20261211-ising-kac-fold` | 289 | 1567 | 0 | 0 | 0 | 0 |
+| `20261211-scale-information` | 452 | 2392 | 34 | 40 | 0 | 2 |
+| `20261211-scale-rigidity` | 271 | 1447 | 0 | 0 | 0 | 0 |
+| `20261211-tangent-uniqueness` | 698 | 3540 | 106 | 97 | 0 | 0 |
+| `20261212-ising-11-scale-rigidity` | 30 | 189 | 0 | 0 | 0 | 0 |
+| `20261212-ising-12-scale-flow` | 75 | 414 | 0 | 0 | 0 | 0 |
+| `20261212-ising-trace-ward` | 21 | 134 | 1 | 1 | 0 | 1 |
 
 ## ising-model-cache 的研究单元（可复用的前序结果）
 
@@ -134,11 +134,11 @@
 
 ## 近似重整化等讨论，含勘误
 
-`research-discussion/topic/approximate-renormalization`：1 个单元，15 份原文，70 个可定位条目，0 条记录；1 个单元尚无记录。
+`research-discussion/topic/approximate-renormalization`：1 个单元，16 份原文，77 个可定位条目，0 条记录；1 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `discussion` | 15 | 70 | 0 | 0 | 0 | 0 |
+| `discussion` | 16 | 77 | 0 | 0 | 0 | 0 |
 
 ## 本轮跨端复评、讨论勘误与形式化范围
 

@@ -6,7 +6,7 @@
 
 检索同时覆盖三层，输出时标明所属层：
 
-* **记录**：人工提炼的结果，写在 `result/record/<名字>.yaml`，生成的列表为 [RESULT.out.md](../result/RESULT.out.md)。
+* **记录**：提炼记录，由模型或人从原文提炼，提炼者写在文件的 `extraction`；提炼本身不是复核。写在 `result/record/<名字>.yaml`，生成的列表为 [RESULT.out.md](../result/RESULT.out.md)。
 * **旧版**：Phase 1 Finding DAG 的只读投影，检索时直接读取，标为旧版、未复核，不重誊。
 * **原文索引**：配置中各来源的全部原文的可定位条目，即 Markdown 标题、带标签的 TeX 定理与 Lean 定理声明。未提炼成记录的条目只是指向原文的索引，不是结论。
 

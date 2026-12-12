@@ -1,0 +1,1550 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T19:04:26+08:00'
+result_list:
+- id: box-susceptibility-comparison
+  kind: conclusion
+  title: 盒易感率的轴向比较
+  claim: 在三维最近邻单位耦合临界零场无限格自由态中，令 G(x)=E[σ₀σₓ]，Qᵣ 为最大范数半宽 r 的格盒，qᵣ=G(⌊r⌋e₁)。则盒易感率 ∑_{x∈Qᵣ}G(x) 与 r³qᵣ 同阶。
+  scope: 针对原格盒和这里写出的盒和定义。原文另用 χᵣ 表示 r³qᵣ。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L14@fe61ed99803b
+- id: site-cell-normalization
+  kind: conclusion
+  title: 格站与格胞方差归一换算
+  claim: 在三维最近邻临界零场无限格自由态中，固定正高斯窗 ψ，令 M_R(f)=∑_z f(z/R)σ_z。格站场 M_R(f)/√Var M_R(ψ) 与格胞场 ∫f(x)u_Rσ_{⌊Rx⌋}dx 用同一窗各自归一到方差一。u_R 与 G(⌊R⌋e₁)^{-1/2} 一致可比，每个 Schwartz 窗上的两种读数的均方根差为 O_f(R^{-1})。
+  condition: 采用原格比较中的全尺度二点比较与方差估计。
+  scope: 任意趋于无穷的正实 R。格站和格胞的比较针对固定 Schwartz 窗。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L16@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/mesh.md#允许任意大的整数倍率@d2ea639b5ae5
+- id: all-scale-square-bubble
+  kind: conclusion
+  title: 全尺度平方泡与下增长
+  claim: 在三维最近邻临界零场无限格自由态中，令 G(x)=E[σ₀σₓ]，B_s=∑_{x∈Q_s}G(x)²，J_s=s³G(⌊s⌋e₁)²，其中 Q_s 为最大范数半宽 s 的格盒。存在统一 η>0，使 B_R≲J_R 且 B_r/B_R+J_r/J_R≲(r/R)^η。
+  condition: 沿用非高斯子列稿 §2–6 的设定与输入，接入接线单臂、非负补偿场、多壳预算、内点 Harnack 及整盒加强的带尾命中 (7)。带尾命中的指数须与选取轮次无关。
+  scope: 任意 1≤r≤R。全尺度版本使用整盒命中。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md@1d971fa4bad9
+- id: sliding-magnetic-powers
+  kind: conclusion
+  title: 磁尺度的滑动双侧幂界
+  claim: 在三维最近邻临界零场无限格自由态中，令 g_s=E[σ₀σ_{⌊s⌋e₁}]^{1/2}。有 1/2<a≤b<3/4 及统一正常数 c,C，使 c(r/R)^b≤g_R/g_r≤C(r/R)^a。
+  condition: 使用子列稿的谱与尺度比较、有限图四点不等式、场紧性、排除 Coulomb 长窗的两类谱及四点刚性输入，以及全尺度平方泡下增长。
+  scope: 任意起终半径 1≤r≤R。结论是滑动界，正则变化和磁指数存在性仍未确定。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md@c839f45bd7e7
+- id: plus-and-free-arm-comparison
+  kind: conclusion
+  title: 全正臂与自由臂的同阶估计
+  claim: 在三维最近邻临界零场模型中，设 a_R⁺ 为半宽 R 格盒的内顶点边界全钉正时的中心磁化，a_R 为无限自由 FK–Ising 中原点连到该边界的概率。两者均与无限格自由态的轴向二点平方根 g_R=E[σ₀σ_{⌊R⌋e₁}]^{1/2} 同阶。
+  scope: 全尺度原格结论。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex@02ff161bf2ec
+- id: strict-fourth-cumulants
+  kind: conclusion
+  title: 每条切线的严格负四阶累积量
+  claim: 在三维最近邻临界零场无限格自由态中，取非零非负 Schwartz 参考窗 ψ，以 M_R(f)=∑_z f(z/R)σ_z 定义 X_R(f)=M_R(f)/√Var M_R(ψ)。对任意四个非零非负实 Schwartz 窗 f₁,…,f₄，负联合四阶累积量 −κ₄(X_R(f₁),…,X_R(f₄)) 有严格正的下极限。因此每条方差归一磁场切线在这些窗上都有严格负的联合四阶累积量。
+  scope: 覆盖任意实尺度列的方差归一切线，也覆盖支撑彼此分离的非负紧支窗。有号混合窗的严格性未断言。原文注明前次文本固定于仓库版本 b70dac2。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - non_gaussian
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex@02ff161bf2ec
+- id: signed-magnetic-rank-one
+  kind: conclusion
+  title: 有号图样的磁首项
+  claim: 在三维最近邻临界零场无限格自由态中，令 g_s=E[σ₀σ_{⌊s⌋e₁}]^{1/2}，G(y)=E[σ₀σ_y]。内侧局部读数 F 的远端系数 ℓ(F)=lim_{|y|→∞}E[Fσ_y]/G(y) 存在。对内外读数 F,H，|Cov(F,H)−ℓ(F)E[σ₀H]|≤C(g_R/g_r)(r/R)^η E|F|E|H|，其中 η>0。
+  condition: 使用双侧完整环带、接线相对混合、偶图样混合及全尺度平方泡界。
+  scope: F 读 Qᵣ，H 读 Q_{R−1} 外，R/r 充分大。误差常数对图样概率和点数一致，允许任意稀有有号图样。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/signed.md@9ab10a0ac2c8
+- id: even-thermal-rank-one
+  kind: conclusion
+  title: 翻号偶协方差的热首项
+  claim: 在三维最近邻临界零场无限格自由态中，用 P(r,R) 表示两份独立自旋的一致域和分歧域从 0、re₁ 各走一条不同域的实臂到半径 R 的概率除以 qᵣ=E[σ₀σ_{re₁}]。当内外读数 F,H 至少一端整体翻号偶时，协方差绝对值至多 C P(r,R)E|F|E|H|。有格对称不变的局部线性热系数 Λ，在最近邻自旋积上取一，使扣去 Λ(F)Cov(σ₀σ_{e₁},H) 的余项再小一个因子 (r/R)^γ，γ>0。
+  condition: 采用分区稿的全尺度输入，特别是全正臂上界和滑动磁幂界，并用偶融合、热秩一、热臂准乘和奇奇传递。
+  scope: F 读半径 r 的盒，H 读半径 R−1 的盒外，R/r 充分大。允许稀有图样。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/rank.md@a891ba5fb0df
+- id: thermal-arm-sliding-bounds
+  kind: conclusion
+  title: 双域热臂的滑动上界与两种下界
+  claim: 在三维最近邻临界零场无限格自由态中，令 q_s=E[σ₀σ_{⌊s⌋e₁}]，P(r,R) 为从 0 和 re₁ 在两份独立自旋的一致域、分歧域分别走实臂到半径 R 的双臂概率除以 qᵣ，短比例按原文取 P=1。有 γ,η>0，使 P(r,R)≲(q_R/q_r)(r/R)^γ，同时 P(r,R)≳(q_R/q_r)(r/R)^{1−γ}。盒边比较另给 P(r,R)≳χ_r/χ_R≳(r/R)^{2−η}，χ_s 为半宽 s 格盒内二点之和。
+  condition: 二阶外幂界沿用热秩一的全尺度前提。盒边界采用热乘积、偶混合与无根双臂、小盒命中、局部 Harnack 及严格滑动磁幂。原文所述应力替代证法另以镜奇首项、热双臂准乘、分离应力和平移公式为待复核输入。
+  scope: 全宽比较 1≤r≤R。严格小于二指热尺度的滑动幂上界，热指数存在性未预设。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/wedge.md@63c3ef70dd1d
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/scale/boundary.md@cbb19718afee
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/thermal-bound.md@89d682ddb0b5
+- id: site-mirror-dipoles
+  kind: conclusion
+  title: 站镜奇读数的磁偶极与热偶极
+  claim: 在三维最近邻临界零场无限格自由态中，取关于站镜 x₁=0 为奇的内侧读数 F。整体翻号奇时用 Z(x)=σₓ、a_s=g_s，整体翻号偶时用横键 Z(x)=σₓσ_{x+e₂}−E[σ₀σ_{e₂}]、a_s=P(1,s)，其中 P 为双域实臂热尺度。令 D₁Z=Z(e₁)−Z(−e₁)。远端比值 L₁(F)=lim_{N→∞}E[FZ(Ne₁)]/E[(D₁Z)Z(Ne₁)] 存在。对外侧读数 H，扣去 L₁(F)E[(D₁Z)H] 后，|E[FH]−L₁(F)E[(D₁Z)H]|≤C(r/R)^{1+γ}(a_R/a_r)E|F|E|H|。
+  condition: 沿用站镜正配对的前提，热项另用双臂准乘。
+  scope: 原格坐标站镜、镜上中心和相应法向。F 在半径 r 的盒内，H 读半径 R−1 的盒外，R≥C₀r。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/mirror-rank.md@7ebdcc04ae93
+- id: mismatched-shell-screening
+  kind: conclusion
+  title: 错配高斯报告下的厚壳屏蔽
+  claim: 在三维临界原格自由图的完整厚立方壳上，令报告为独立单位白噪声加任意独立于噪声的信号。以 χᵣ=r³E[σ₀σ_{⌊r⌋e₁}]、强度 λᵢ≍1/χᵣ 将报告 Yᵢ 读成 Ising 实场 √λᵢYᵢ。若所用每个半宽 10r 的壳内小盒的报告相对白噪声密度有统一 L² 上界，则尺度 R 的厚壳两端极端对数交叉比的期望 ≤C_j(r/R)^j，对每个固定 j 成立。两端完整微观联合表相对自身边际乘积的对数密度上确界也有同样的期望上界。
+  condition: 采用分区稿全尺度输入与局部薄簇上界。报告噪声各站独立，整份信号独立于整份噪声，信号内部可任意相依。
+  scope: 有限原格自由图，壳及缓冲几何比例固定，1≤r≤R。对壳外任意实场一致。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/mismatch.md#陈述@c95995720829
+- id: mixed-length-shell-screening
+  kind: conclusion
+  title: 两种观测长度分离时的屏蔽
+  claim: 两张临界原格的格宽分别为 1/S 与 1/R。第一张格以强度 t_P 产生加物理单位白噪声的格胞磁报告，第二张格以强度 t_Q 和自己的 Ising 先验解读。在物理长度 1/N 上令 s=S/N、r=R/N、a_P=t_Pχ_s/χ_S、a_Q=t_Qχ_r/χ_R，其中 χ_u=u³E[σ₀σ_{⌊u⌋e₁}]。若 s,r≥1、a_Q≤C 且 c≤a_Pa_Q≤C，第二张格在固定正厚度的立方开壳两端的极端对数交叉比期望至多 C_jN^{-j}，任意固定 j 均可。
+  condition: 采用错配屏蔽的原格输入，另用同号场的有效相互作用比较 (4)。以同一物理白噪声报告作格胞积分，并按两格胞交叠体积读取信号。
+  scope: 允许两种观测长度之比无界。壳中间使用完整格胞，第二张格壳外实场任意。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/cross.md@c6dd4cd694fb
+- id: open-shell-conditional-independence
+  kind: conclusion
+  title: 完整开壳分隔两侧场资料
+  claim: 对三维最近邻临界自由 Ising 磁场的任一子列极限，由两个同心坐标立方夹出的完整开壳 U，其内外两侧开域的场资料，在给定 U 内全部光滑紧支场读数生成的完备资料后条件独立。
+  condition: 采用分区稿全尺度输入。传递涉及微观端点的断言时使用壳内有限高斯观测逼近。
+  scope: 无限原格，或宿主边长与尺度可比的有限自由立方。开壳及正宽内外缓冲须在完整区域内。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/markov.md@ae9c695a8011
+- id: microscopic-endpoint-kernel
+  kind: conclusion
+  title: 两端完整微观核的强收敛
+  claim: 在三维临界自由 Ising 原格上，以 K_R 表示两张严格分离的同心坐标立方之间的内外两端完整自旋联合律相对两边际乘积的密度。沿磁化场收敛的子列，将两端边际分别耦合到其开域极限场，再独立相乘。若生成各边际资料的可数光滑读数依概率收敛，则 K_R 在每个有限 L^p 中趋向两侧极限场联合律相对其边际乘积的密度。
+  condition: 采用开壳稿前提、任意背景比较及壳内有限高斯观测逼近。
+  scope: 给定收敛子列和分别耦合后的独立边际乘积。有限自由宿主中两张表面与宿主边界须有固定正的宏观距离。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/kernel.md@e0398bd9a93c
+- id: free-half-space-arm
+  kind: conclusion
+  title: 自由半空间的两端接线臂
+  claim: 在三维最近邻临界零场半盒 Q_R∩{z≥0} 中，把内半盒 Qᵣ∩{z≥0} 和外半盒表面 (∂Q_R)∩{z≥0} 分别接成两枚符号自由的端点。两端 FK 实连接概率 d(r,R)≤Cr/R。原文另引同题端给出的严格表面幂改进，指数为 1+κ。
+  condition: 半径比上界采用全尺度正臂上界、内点比较与单盒去接线、分离区域赔率界。严格表面幂保留为原文所引另一研究端的候选加强。
+  scope: 1≤r<R，底面除两端占据部分外自由。适用边界为这一自由表面设置。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/surface.md@99b9300f147c
+- id: sharp-coordinate-trace
+  kind: conclusion
+  title: 坐标面线性磁迹的分隔与强预测
+  claim: 任一三维临界自由 Ising 磁切线中，给定坐标立方表面或整张坐标平面的二幂方片线性磁迹，两侧场资料条件独立，两侧完备资料之交即迹资料。对整张坐标平面，若一侧有界微观读数与片迹联合收敛，且耦合使片迹依概率收敛，则给定整张微观格平面的条件均值在 L² 中趋于给定极限磁迹的条件均值。
+  condition: 采用平面迹、相邻切面接触的平方和、自由半空间接线臂、片迹及局部重采样输入。任意旋转方向另需全旋转不变性输入。
+  scope: 强预测沿给出该切线的收敛列，微观读数位于固定宏观盒内并与格面有固定正的宏观距离。坐标面分隔适用于每条切线。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/sharp.md#格平面条件均值的强收敛@6c9d0da14851
+- id: single-plane-law-reconstruction
+  kind: conclusion
+  title: 完整单面迹律决定整场
+  claim: 若两条三维临界自由 Ising 磁切线在同一张坐标平面上的全部线性片迹联合律相同，则整场律相同。若两张面迹的律相差一个正倍数，则整场律也相差同一个正倍数。固定参考窗方差一后，该倍数由归一化确定。
+  condition: 采用单面分隔、片迹条件资料、局部投影及其全部输入，另采用完整 OS 重构中平移谱包含于前向光锥的输入。
+  scope: 需要一张面的完整联合律。单面律的跨格选择仍待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/single.md@f17aa8b04865
+- id: periodic-cylinder-low-band
+  kind: conclusion
+  title: 周期柱零模分离与低动量单粒子带
+  claim: 三维临界 Ising 周期柱的截面为 C_a×C_b，4≤a≤b。第一正传递能量 m 在零动量处是单根，其他非常数零动量能量至少为 m+c/a。在短轴动量零、长轴允许动量 |p|≤ε/a 的低带，每个动量恰有一枚翻号奇的单根能态，能量至多 m+δ₀/(3a)。同一动量的其余非常数能量大于 m+δ₀/a，带外能量大于 m+δ/a。有限柱低带能量与同动量膜色散之差至多 (C/a)e^{-cb/a}。
+  condition: 零模分离使用柱谱平方腿比较及其全部输入。单粒子带另采用任意长宽比零动量分离。
+  scope: 周期边界及所列动量和相对第一磁隙的能量范围。常数对长宽比一致。两边同时放大的极限仍待选择。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/zero.md@83af58a03620
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/particle.md@d36b2787ae1c
+- id: marked-gap-derivative
+  kind: conclusion
+  title: 带标磁隙一阶导数的平面律判据
+  claim: 在周期柱 C_a×C_{a²} 上，令 W(t)=e^{tF/2}We^{tF/2}，D(F) 为首两传递本征值对数比在零处的导数乘以 −⌊b/a⌋，其中 b=a²。取沿长轴约在 ±b/3 的两枚标记自旋 σ_u,σ_v，D(Aσ_uσ_v)/D(σ_uσ_v) 以一致指数小的相对误差读出中央的翻号偶记录 A 的期望。取 a=N²、b=N⁴，在中央用宽 N 的实光滑紧支磁窗求和。所有偶阶带标矩在固定非零非负窗下方差归一后都有极限，等价于三维方差归一磁场全律唯一。
+  condition: 采用零动量谱隙及其全部输入，读出全律另用单面重建的全部输入、原格赔率比较、翻号偶比较、Wick 上界和单面迹。
+  scope: 磁隙导数取零扰动。标记与中央区域相隔许多短周期，唯一性判据沿指定的柱尺度 a=N²、b=N⁴。各偶阶比值的收敛仍待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/slope.md#与全律唯一性的等价@4b9372652a7f
+- id: strength-integral-extremum
+  kind: conclusion
+  title: 紧支窗强度积分与单侧共同极值
+  claim: 对三维临界自由 Ising 的实际磁切线，令 Q_Z(f) 为以 e^{Z(f)} 倾斜后的归一远端磁响应。固定非零非负光滑紧支窗 v，把每条切线乘正数使 ∫₁²Q_Z(tv)dt/t=½∫v。在所得场族中，两条不同律不能在全部非负光滑紧支源上按磁荷比较出一致大小。只在 {v>0} 内比较也足以由有序推出同律。方差归一全律唯一等价于每对非负光滑紧支源的磁荷上极限可以在同一尺度列上同时逼近，也等价于普遍可同时逼近下极限。
+  condition: 采用远端磁荷、短点平方的全阶自平均、有号磁首项、正窗整函数阶数、同题另一端的远端严格 Rayleigh 界 (1) 及分离核实解析。均为候选输入。
+  scope: 局部比较用于识别同律。由成对极值到全体共同极值的判据用全空间源，成对测试可要求支撑相隔任意预设距离。原格同时逼近仍待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L42@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/touch.md#判据@2211447272b6
+- id: weak-source-two-cluster-loss
+  kind: conclusion
+  title: 固定比例间距下的两团三次合并损失
+  claim: 在三维临界自由 Ising 原格上，两个非负源 h,k 的远端磁荷分别为 p,q，合并后的磁荷为 L(h+k)。两个支撑盒的半宽至多 C₀r、相距至少 c₀r、合并支撑包含在半宽 C₁r 的大盒内。令 gᵣ 为原格轴向二点平方根。若 (p+q)gᵣ 足够小，则 0≤p+q−L(h+k)≤Cpq(p+q)gᵣ²。
+  condition: 采用非负源合并、同异号场比较 (4) 与完整环带输入，使用 GHS。
+  scope: 允许源支撑盒的半径与间距只相差固定倍数，允许两源强度悬殊。常数可依赖几何比例。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md#相距固定比例时的三次损失@06ea137e8541
+- id: axial-source-replication
+  kind: conclusion
+  title: 轴向二分复制放大共同极值缺口
+  claim: 在紧支窗强度积分定标的三维临界 Ising 切线族中，令 G_*(L) 为所有切线在轴距 L 的二点平方根的最大值。沿长度 L 的轴向线段作二分布置，可放 N≍1/G_*(L) 份同形非负紧支源，使每份平均磁荷合并损失任意小。若全律唯一性失败，可选固定两源，使复制后的共同上极值缺口至少为 c/G_*(L)≥c′L^a，其中 a>1/2，缺口是各自磁荷最大值之和减去磁荷之和的最大值。因而若同样布置在某列 L→∞ 上有 O(√L) 的缺口上界，即可得到全律唯一。
+  condition: 采用紧支窗强度积分定标及其候选输入、滑动磁幂、非负源合并和同异号场比较 (4)。
+  scope: 复制份数与中心依赖 L。先固定有限 L 取原格极限，再让 L 增长。单位损失的任意小上界通过选取布置常数得到，平方根缺口上界仍待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md@06ea137e8541
+- id: gaussian-charge-extrema
+  kind: conclusion
+  title: 高斯窗磁荷定标的双侧共同极值
+  claim: 把每条三维临界自由 Ising 磁切线乘正数，令其高斯窗 ψ(x)=e^{−|x|²} 的远端磁荷 Q_Z(ψ) 等于 ½∫ψ。方差归一全律唯一等价于这个定标族在全部非负光滑紧支源的磁荷偏序中同时有最大场与最小场。也等价于每对源的磁荷上极限可在同一尺度列同时逼近，且下极限另可在一条尺度列同时逼近。
+  condition: 使用远端磁响应与恢复、非负两团合并 (2)、短点平方及同题另一端从尺度律推出反演的候选输入。
+  scope: 各源对可以分别选取自己的尺度列，上、下极限可用不同列。可仅考察支撑有正距的源对。原格共同极值仍待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/envelope.md#只问两枚正源的极值@7f9fbb84994b
+- id: single-extremum-common-kernels
+  kind: conclusion
+  title: 单侧共同极值固定二点与两种响应核
+  claim: 在高斯窗远端磁荷统一定标的三维临界自由 Ising 切线族中，若存在一个场同时最大化所有非负紧支源的磁荷，或同时最小化，则全族共享纯幂二点 A|x−y|^{-2Δ}、磁荷在零源处的三阶导数 D³Q_Z(0)，以及热系数作用在两个磁窗乘积上的双线性响应。热系数用同一个非负径向紧支概率窗的平方定标后，热响应核为同一个 C|x−y|^ξ，0<ξ<1。
+  condition: 沿用高斯磁荷定标的设定、偏序与候选输入，此单侧推导不调用反演。另以孤立远腿、热秩一及归一热响应为待复核输入。
+  scope: 三阶磁荷导数是带一条归一无穷远腿的四点连通量。结论覆盖定标后的全部实际切线。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/one-side.md@63a472dfa079
+- id: isolated-thermal-far-leg
+  kind: conclusion
+  title: 双域实臂的一条外腿可单独送远
+  claim: 在三维临界自由 Ising 原格的双域实臂设置中，两根 a=0,c 相距 r，近外腿位置 x 满足 t=|x|∞≥Cr，远外腿 z 满足 |z|∞≥Ct。双域分离连接量与 G(z)P(1,t) 同阶，G(z)=E[σ₀σ_z]。因此中心化自旋积乘近外腿自旋的远端磁系数 ℓ((σ_aσ_c−E[σ_aσ_c])σ_x) 与 P(1,t) 同阶，其中 ℓ 以轴外远端响应除以二点函数定义。
+  condition: 沿用双域分离稿的一致域、分歧域实臂设置及其输入，并用磁首项的远端线性系数。
+  scope: 分离比例满足所列下界，比较常数对 |z|∞/t 一致。允许单独送远 z，适用时无需先选尺度律。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/far-leg.md@bd7b74458d32
+- id: thermal-charge-from-gradient
+  kind: conclusion
+  title: 磁荷梯度次项读取热荷
+  claim: 对一条三维临界自由 Ising 磁切线 Z，令 Q_Z 为远端磁荷、ℒ_Z 为远端线性磁泛函、K_Z(r) 为轴向二点。固定非负光滑紧支概率窗 φ，令 φ_r=φ(·−re₁)，T_Z(r)=ℒ_Z((Z(φ)²−EZ(φ)²)Z(φ_r))。T_Z(r) 对充分大 r 为正。以 φ 的平方作热单位，实 Schwartz 源 f 的热荷为 H_Z(f)=lim_{r→∞}[DQ_Z(f)[φ_r]−1+Q_Z(f)²K_Z(r)]/T_Z(r)。
+  condition: 使用孤立远腿、热秩一及同题另一端的多盒公式 (2)。
+  scope: 逐条实际切线及其任意固定正倍数，未选定尺度律时也适用。固定支撑盒和固定零场方差上界内有一致严格幂误差，一般 Schwartz 源允许误差常数依赖源。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/read.md@d7b368548958
+- id: dilated-merger-loss
+  kind: conclusion
+  title: 逐站膨胀前后的实际合并损失
+  claim: 在三维临界自由 Ising 原格上，设 D(h) 是若干分离非负源的各团远端磁荷之和减去合并磁荷。把所有作用站及中心同时按整数 k≥1 膨胀，保留作用强度，得 h^{[k]}。若原格磁尺度的滑动指数满足 1/2<a≤b<3/4，则 c k^{-2b}D(h)≤D(h^{[k]})≤C k^{3b−2a}D(h)。
+  condition: 沿用任意多团合并的分离条件、截断势表示、原格三次容量 (7) 与滑动磁幂。
+  scope: 同一原格上的逐站膨胀，源可为非负实场或全正硬钉，允许原损失任意小。比较量是实际合并损失。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/potential.md#逐站膨胀@77108d2be4fc
+- id: multicluster-merger-loss
+  kind: conclusion
+  title: 任意多团非负源的双侧损失估计
+  claim: 在三维临界自由 Ising 原格上，对有限多个非负源 h_i，令 a_i=L(h_i) 为各团远端磁荷、x_i 为中心、d_{ijk} 为三中心的最大范数直径。总荷减合并荷 ∑a_i−L(∑h_i) 与 min_{0≤w≤a}[∑(a_i−w_i)+∑_{i,j,k 不全相等}w_iw_jw_k G(⌊d_{ijk}⌋e₁)] 同阶，其中 G 是原格二点。三次和保留恰有两个指标相同的项。
+  condition: 使用两团相对合并、同题其他端的相邻环带 (4)–(7) 及同盒合并下盖 (1)。
+  scope: 团数、直径与强度可各异，允许全正硬钉。每对中心的距离须至少为两团支撑半径较大者的充分大固定倍数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cluster.md@d643f75deb2f
+- id: signed-equidistant-replica-error
+  kind: conclusion
+  title: 等距有号实源的二次单位误差
+  claim: 对统一正紧单位下的三维临界 Ising 实际切线 Z，将 N 个振幅一致有界、支撑在固定大小盒内的实源 f_i 等距放在长度 L 的轴向线段上，间距大于支撑直径的固定倍数。合并磁荷与各磁荷之和的差的绝对值至多 C N³K_Z(Le₁)，其中 K_Z 是零场二点。因而以 ρ=N max_Z√K_Z(Le₁) 计，等距复制的每份误差至多 O(ρ²)。
+  condition: 沿用轴向复制的场单位和布置，采用同题其他端的双流删根 (2) 与零场四点上盖 (1)，均为候选输入。
+  scope: 等距、有限振幅、固定大小支撑。一般有号源给误差上界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/replica.md#结论@2839cc775748
+- id: submultiplicative-cube-capacity
+  kind: conclusion
+  title: 单条切线上次乘立方容量必为纯幂
+  claim: 在任一三维临界 Ising 实际磁切线 Z 的固定正单位中，令 C_Z(A) 为 A 上全正硬钉的远端磁荷，B 为单位坐标立方，归一到 C_Z(B)=1。若 C_Z(rsB)≤C_Z(rB)C_Z(sB) 对全部 r,s>0 成立，则存在 Δ 使 C_Z(rB)=r^Δ 对全部 r>0 成立。
+  condition: 采用 GHS、硬钉传递与平移不变性。次乘前提须同时覆盖正向与反向伸缩。
+  scope: 单条实际切线上的立方容量。无需硬立方动边界可微。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/box-slope.md#盒容量@debf1437b24e
+- id: common-maximal-cube-calibration
+  kind: conclusion
+  title: 共同最大硬钉容量的伸缩与全律判据
+  claim: 把每条三维临界 Ising 磁切线的单位立方全正硬钉磁荷定为一。若某场 W 同时最大化所有允许立方并的硬钉磁荷，则 W 具有尺度律，全族单位立方伸缩后的容量均为同一个 r^Δ，1/2<Δ<3/4。W 同时支配所有非负光滑紧支源的磁荷。固定非零非负光滑紧支窗 v，令 S_Z=∫₁²Q_Z(tv)dt/t。全律唯一等价于存在上述 W 同时最小化 S_Z，也等价于有某场同时最大化各立方并 D 的 C_Z(D)−S_Z。
+  condition: 采用同题另一端的同尺寸全正立方容量与硬钉可加性、正源有序替换及强度积分高阶接触。共同最大容量仍是前提。
+  scope: D 为有限枚同尺寸、两两有正距、顶点有理的坐标立方之非空并集，各图样尺寸可不同。共同最大点自身有尺度律，公共容量幂适用于全族。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cube.md#归一化及结论@aa4a313d71e9
+- id: fixed-wiring-sign-criterion
+  kind: conclusion
+  title: 固定全正接线图样的变号判据
+  claim: 取一张由有限枚同尺寸、顶点有理、相互分离的坐标立方组成的固定图样 D，避开前两张坐标面，并满足 (1+θ₂)(1−θ₁)1_D=0，θᵢ 为第 i 张坐标面的反射。把放大后 RD 内的格点收缩为零场自由 FK–Ising 图上的同一自由点 b，令 p_R± 为 ±e₁ 到 b 的连接概率。三维方差归一磁场全律唯一等价于对每张允许图样，R(p_R+−p_R−)/(p_R++p_R−) 不出现下极限严格负、上极限严格正。
+  condition: 采用非负磁窗双镜布置、同题另一端的同尺寸正钉容量及镜奇磁投影。
+  scope: 同一固定几何整体放大，可仅用顶点公分母的整数倍 R。须排除的是两种具有严格归一余量的符号。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/wired.md#可直接比较的概率@4438ed75719f
+- id: wired-direction-separation
+  kind: conclusion
+  title: 全正接线方向差分开紧切线族
+  claim: 在三维临界 Ising 的参考窗方差一切线族中，任给两个不交紧子族，可选一张固定的全正接线立方图样，整体放大后收为同一自由点。用 ±e₁ 到该点的 FK 连接概率之差，乘以 R 和方差归一格胞场的磁密度乘子，沿取出切线的尺度列求极限，所得值在两个紧族上分别具有统一的严格正、负余量。用两个方向的概率差之比，还可在全体切线上一致逼近任一连续实函数，所选分母极限有统一正下界。
+  condition: 采用固定接线稿输入、两团合并 (2)、同题另一端的磁荷相加三次修正 (2) 及硬钉容量恢复。
+  scope: 允许图样由同尺寸、相互分离的有理坐标立方组成。两方向版本使用相应反射约束并避开三张坐标面。归一差沿实现切线的尺度列定义。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/direction.md#结论@2eec43e054f8
+- id: cubic-positive-source-capacity
+  kind: conclusion
+  title: 有限非负源磁荷的三次容量
+  claim: 对三维临界自由 Ising 原格上的有限非负源 h，令 v_i=tanh h_i，q_r=E[σ₀σ_{⌊r⌋e₁}]。其远端磁荷与下述容量同阶：在 0≤w≤v 且 ∑_{i,j,l}w_iw_jw_l q_{1∨diam∞{i,j,l}}≤∑_iw_i 的条件下，最大化 ∑_iw_i。求和允许重复点，全正硬钉取 v 为钉集指标。
+  condition: 沿用分离合并的模型和候选输入。
+  scope: 任意有限非负源，比较常数对点数、几何和场强一致，允许正无穷强度。将全部递增局部读数缩限为这类源缺少依据。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/capacity.md@cf103242ebca
+- id: two-mesh-common-change
+  kind: conclusion
+  title: 两格共同变化的两级选择判据
+  claim: 取格宽 1/R 与 1/(kR) 的两份独立三维临界自由 Ising 原格，分别按同一正高斯窗真实标准差归一，各以固定非零非负光滑紧支源的正负倾斜构成两个产品端点。令 I_*(R,k) 为端点耦合中在各粗格胞比较两层真实正磁化差所得的最优共同量。若 k=2,3 各有 limsup_{R→∞}I_*(R,k)>0，则每条实际切线都尺度协变。若另外存在一列 R→∞，使内层先固定 R 时 liminf_{k→∞}I_*(R,k)≥R^{-o(1)}，则方差归一极限全律唯一。另一充分条件是所有整数倍率的该上极限有共同正下界。
+  condition: 采用固定倍率分解及原格共同变化估计。固定倍率成功子列与无界倍率下界均是待证的原格输入。输运入口亦允许在相应校准前提下使用同权仪器或粗站一枚叶的共同变化量。
+  scope: R 可为正实数，k 为正整数。2、3 两个倍率可用不同子列。无界倍率条件只需选出一列 R，内层先固定 R。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场@aac5302e366d
+- id: fixed-order-transport-counterexample
+  kind: counterexample
+  title: 固定次序的逐步最优可严格差于整体最优
+  claim: 原文记录了一组有限联合输运例子，其中按任意固定次序使用单对最优的固定与合并策略，费用均严格差于整体最优。单对策略在已知历史下的最优性，以及后续有序耦合保留该步期望，都不足以推出全局最优。
+  condition: 采用有限例子所指定的端点表与固定、合并费用。
+  scope: 有限输运例子。原文记载整数最小费用流的有限复算，比较范围限于这些例子。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#已有下界与障碍@aac5302e366d
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L9@fe61ed99803b
+- id: total-variation-transport-obstacle
+  kind: route
+  title: 总变差等价不足以传递无界费用
+  claim: 规则位置的稀疏两层实验已有候选的整表等价及直方图费用结果，将实验接到高斯差报告。仅以整表的总变差等价作输入，不能自动把无界联合输运费传过去。
+  condition: 稀疏实验的比较沿用同题另一端整表等价 (3) 和直方图费用的规则位置、稀疏强度、支撑及远端条件。
+  scope: 障碍针对无界费用及只有总变差等价的比较。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48@fe61ed99803b
+- id: radial-even-spectrum-selection
+  kind: conclusion
+  title: 单条切线径向偶谱的唯一性判据
+  claim: 对三维临界 Ising 的实际磁切线，以 D 表示尺度协变时的径向生成元，以 H_c 表示球面资料中均值零、翻号偶且立方群不变的实子空间。若有一条尺度协变切线满足 dim 1_{(0,3]}(D)H_c≤1，则方差归一全律唯一。若每条切线都已尺度协变，只需至少一条满足 1_{ {3} }(D)H_c=0。
+  condition: 采用格上坐标微分、远端投影、径向收缩、分离磁矩等候选推导。尺度协变时还采用同题另一端的共形提升与球面径向传递。两种谱前提在实际模型中均待证。
+  scope: 第一种条件只查一条协变切线。第二种条件要求每条切线各自协变，谱检查仍只需一条。谱计数限于所定义的均值零偶标量子空间。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md@04f31bd5cbf5
+- id: averaged-lattice-annulus-selection
+  kind: conclusion
+  title: 选出长格环后的平均收缩判据
+  claim: 在三维临界 Ising 无限格自由态的欧氏格球面上，令 H_s 为均值零、翻号偶、立方群不变的 L² 子空间，T_{s,ks} 为向外球面的条件传递。令 Q_{ks} 扣除中心平均短键能量在外球面上的归一条件投影，m_s(k)=‖Q_{ks}T_{s,ks}:H_s→H_{ks}‖。若某个固定 k>1、η>0 和某些 s_i→∞、n_i→∞ 满足 n_i^{-1}∑_{j<n_i}max{−1,log(k³m_{k^j s_i}(k))}≤−η，则方差归一全律唯一。在所用输入下，这等价于存在一条尺度协变切线，其均值零、翻号偶、立方不变径向子空间在 (0,3] 的谱投影至多一维。
+  condition: 沿用单切线径向选择的工作输入及格环传递。所需的负平均仍待证。
+  scope: 真实无限自由态的格球面边际。收缩只要求在选出的长区间平均成立。使用该原格表述时无需先假定有尺度协变切线。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/annulus.md@7ed2e669bc61
+- id: fixed-window-even-remainder
+  kind: conclusion
+  title: 单条切线的偶磁窗余项判据
+  claim: 对一条轴距一处二点归一的三维临界 Ising 磁切线 X，令 X_[r](x)=X(rx)/√E[X(0)X(re₁)]。取固定立方平均的非零非负光滑窗 φ、ψ，分别支撑在 B_{1/8} 和 2<|x|<3，令 A_r=X_[r](φ)²、B=X(ψ)²。P_r 为 X_[r] 上支撑在 B₂ 内的固定偶磁窗多项式，G 为 X 上支撑在 |x|>1 的固定偶磁窗多项式，两者作立方群平均。若对所有这样的测试，在 r=2^{-n} 上 Cov(P_r,G)−Cov(P_r,B)Cov(A_r,G)/Cov(A_r,B)=o(r³)，则方差归一全律唯一。在所用输入下，该条件等价于同一条切线尺度协变且其均值零、翻号偶、立方不变的径向能量不超过三的子空间至多一维。
+  condition: 采用单切线选择、热首项、开壳条件独立及同题另一端一般切线上的分离应力等工作输入。
+  scope: 只需在一条实际切线、二幂小尺度和固定内外测试上检验。无需预设该切线有尺度律。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/pair.md@5dc59a39bc5b
+- id: thermal-remainder-threshold-obstacle
+  kind: route
+  title: 已有热秩一余量不足以达到三次阈值
+  claim: 三维临界 Ising 的已有候选热秩一估计在热首项之外只给一个严格正幂余量。仅凭该余量与热方向严格领先，无法达到偶标量唯一性判据要求的半径比三次小量，也无法推出均值零、翻号偶、立方不变的径向能量区间 (0,3] 中至多一维。
+  condition: 障碍以已有热秩一正幂余量为输入。径向谱表述沿用共形提升与径向传递的候选输入。
+  scope: 针对单靠已有余量的路线。所需谱阈值和三次小量仍待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md@04f31bd5cbf5
+- id: local-law-from-magnetic-charge
+  kind: conclusion
+  title: 小非负源的远端磁响应恢复局部全律
+  claim: 取一条三维临界 Ising 方差归一磁切线 X 或其固定正倍数。固定两个非负光滑紧支概率窗 φ、ρ，令 ρ_y=ρ(·−y)，并用 e^{X(f)} 倾斜定义 E_f。磁响应 L_X(f)=lim_{|y|→∞}E_f X(ρ_y)/E[X(φ)X(ρ_y)] 存在。对有界开集 D，知道所有支撑紧含于 D、振幅充分小的非负光滑源 f 的 L_X(f)，即唯一决定 X 在 D 内的场律。
+  condition: 沿用局部读数的全尺度输入和有号图样磁首项。
+  scope: 逐条实际切线或其固定正倍单位，恢复范围为源所遍历的有界开集。无需预先识别二点核随距离的形状。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md@7a1b44d2d6f3
+- id: zero-integral-charge-separation
+  kind: conclusion
+  title: 零积分小源一致分开两组切线
+  claim: 同题另一端给出的候选分离结果，以同一个零积分小源的磁荷符号一致分开任意两个不交的紧磁切线族。原文同时引述热荷分离作为可区分性输入。要由这些读数选出三维临界 Ising 原格的方差归一全律，还须排除原格尺度列产生这种分离。
+  condition: 保留原文引用的零积分场一致分离与热荷分离为候选输入。
+  scope: 可区分性针对切线族。原格排除分离仍待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50@fe61ed99803b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#其他端可直接接用的结果@aac5302e366d
+- id: fixed-dipole-sign-stability
+  kind: conclusion
+  title: 固定两枚异号钉点的符号稳定判据
+  claim: 在三维临界零场无限格自由 Ising 态中，始终给定同一个条件 σ_{e₁}=+1、σ_{−e₁}=−1。预定任意无界的正奇数集，对其中每个 m 和每组互异非零点 a₁,…,a_m，令 W_R=E[∏_iσ_{⌊Ra_i⌋}∣σ_{e₁}=+1,σ_{−e₁}=−1]。任意两条正实网格列给出同一方差归一极限全律，等价于对所选每个 m 和 Lebesgue 几乎每组 a_i，W_R 沿整数 R→∞ 最终有固定的严格符号。
+  condition: 采用固定偶极稿的前提，包括两钉稿的分离核、共形提升与径向输入，另用镜奇投影 (1)–(3) 的磁项、两钉稿 (5)–(7) 的混合 Hessian 和对称双光锥 (1)。原格上的符号稳定仍待证。
+  scope: 固定一对原格钉点和同一个无限体积条件律，变化的是整数 R 与测量点。各点表可以有不同的起始半径。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据@05ae916c7e10
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/dipole.md@9ee002ae57f0
+- id: three-shift-parity-sign
+  kind: conclusion
+  title: 三次平移的三个奇偶约束判据
+  claim: 在三维临界零场无限格自由 Ising 态中，取任意预定无界正奇数集中的 m 个有理点，要求向 (x₂,x₃) 平面的投影互异且非原点。取互异有理数 t₁,t₂,t₃，把这组点沿 e₁ 分别平移 t_j，在同一整数尺度 R 上读三组自旋乘积 B_j(R)。令 m_ε(R)=E[σ₀∣B_j(R)=ε_j, j=1,2,3]。方差归一全律唯一等价于每张允许的表都排除比值 m_{+--}(R)/m_{+++}(R) 的下极限严格负且上极限严格正。
+  condition: 采用三次平移稿的候选设置，原格符号能否稳定仍待证。原文的无分母、几乎处处最终定号版本另用分离核实解析输入。
+  scope: 三组奇偶约束、同一个尺度，无需另选远端。整数 R 可限于该表公分母的倍数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据@05ae916c7e10
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/triple.md#原格实验@115bb640e23b
+- id: common-mass-selection
+  kind: conclusion
+  title: 两种倍率的共同质量判据
+  claim: 固定三维最近邻临界零场自由态，两层按各自高斯参考窗的真实标准差归一，并各用同一非零非负光滑紧支源作正负倾斜。共同量可取完整原格耦合中按粗胞聚合的最优共同正差、按共同磁单位校准的二值仪器最优同翻，或只要求校准粗叶保序的字典序费用。倍率 2、3 各有正的共同量上极限时，每条实际切线各有伸缩律。再有无界倍率的次幂下盖时，全部正实格宽切线同律。两步可用不同实验。
+  condition: 采用原格比较、局部预测、磁响应恢复与固定倍率保序分解的工作输入。待证的是对 k=2,3 分别有 limsup_{R→∞}J(R,k)>0，并存在一列 R→∞ 使 liminf_{k→∞}J(R,k)≥R^{-o(1)}。
+  scope: 无界倍率先固定粗层格宽分母 R，再让整数倍率 k 趋于无穷。允许慢变振幅。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L7@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场@aac5302e366d
+- id: independent-flow-activation-loss
+  kind: route
+  title: 插入长稀疏段无法返还独立单层流的损失
+  claim: 在固定基数且有间隙的多级格面表上，设第 j 级有 M_j 个点、半径 r_j，w_j=M_j q_{r_j}，q_r 为轴向零场二点，并取 w_0=1。计数 N 为满足 w_j≥δ∑_{h=0}^j w_h 的级数。单层确定性高斯观测流在均匀标 I 的末端归一倾斜速度 V_I 满足 E√V_I≤Ce^{-cN}，其中速度按该尺度二点平方根归一。若另一层独立地产生速度 U 且各标的期望有统一上盖，E min(V_I,U_I) 也至多为指数阶。两层同律时同样成立。
+  condition: 固定 0<δ<1、固定基数和间隙，每级数字数介于 2 与基数平方之间。使用通常梯度与磁荷分支的候选输入、三近一远等原格工作输入和充分小的体窗倾斜。
+  scope: 仅限制先独立生成两层速度再取小者的下盖方法。整表可乘固定整数倍率。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L9@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/activation.md#可以任意选择的层级@791ff2bf9511
+- id: balanced-leaf-subcell
+  kind: conclusion
+  title: 粗叶和细子胞的同单位输运
+  claim: 令粗细格宽分母为 R 与 S=kR，g_r 为轴向二点的平方根。可选细子胞边长 m≤k，使 s=g_m≍max(g_k,g_S/g_R)。用条件均值为 θσ 的粗二值叶，θ=min(1,g_S/(s g_R))/2，并将细子胞翻号数除以 m³s，两层响应均为 c_*=g_S/s 的量级。把最优共同量按每胞 c_* 归一，真实量 J 与粗叶精度一、细站精度 (m³s²)^{-1} 的独立高斯报告量 K 满足 cK^{15}≤J≤K≤C，常数与倍率无关。
+  condition: 采用整胞传回、网格历史上盖和单枚粗叶校准的工作输入。两层各按真实方差单位受同向 ±f 倾斜，同端独立。
+  scope: R 为充分大的整数，k 为任意正整数。真实量读取完整单位盒内每个粗胞的一枚叶和指定细子胞。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L10@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/balance.md#子胞和观测强度@a4766bb37a06
+- id: sparse-batch-response-transfer
+  kind: conclusion
+  title: 已读稀疏表向新一批自旋传递响应
+  claim: 在单位盒的 N=R³ 个粗标用同一组独立均匀标签生成嵌套的概率 p、q 抽样表。令 J_p=E J(A_p)/(pNg_R)，其中 J 为最优同翻数，g_R 为轴向二点平方根。对任一已读表的保序计划 π，有 qJ_q≥pJ_p(π)+(q-p)[cW_p(r;π)-C(qχ_r)²]。W_p 是在未读站分别把半径 r 内各层旧翻号用本层零场二点加权、再取两层较小值并按 Ng_R 归一的和。若只保留同站旧翻号，正项可取 cpχ_rJ_p，其中 χ_r 为半径 r 的易感率量级。
+  condition: 采用任意强度稀疏表与旧钉局部传回的工作输入。固定整数倍率及非负非零光滑紧支体窗，两层各按自身规范作同向 ±f 倾斜。
+  scope: 0<p<q≤1，1≤r≤R/K，K 固定充分大。旧计划可依赖已读表，先于后续标签抽样选定。结论对抽样和耦合取平均。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L11@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/batch.md#传递整个邻域的响应@6c96e3d0680e
+- id: whole-cell-power-transfer
+  kind: conclusion
+  title: 独立整胞高斯报告的十五次幂传回
+  claim: 粗格分母 R、细格分母 S=kR。每胞用粗站半差和细胞 k³ 个半差之和除以 k³g_k，取两者的最小值并作胞平均，原站保序最优值记 J。粗站和细站分别以精度一与 (k³g_k²)^{-1} 独立加高斯噪声，匹配上述均值单位所得报告最优值记 K。写 a=g_R、b=g_S/g_k，则 c[K/(a+b)]^{15}≤J/(a+b)≤K/(a+b)≤C，g_r 为轴向二点平方根。
+  condition: 采用网格比较与有序报告路径局部协方差缺口的工作输入。固定非零非负光滑紧支体窗，端点在各自真实方差单位下同向倾斜，且同端两层独立。
+  scope: 适用于任意整数倍率、充分大 R 和单位盒中任意非空完整粗胞批次。细站逐站独立加噪。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L12@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cell.md#单位与结论@dc366c0d5d5c
+- id: critical-ratio-rate-upper-bound
+  kind: conclusion
+  title: 临界权比附近的衰减率上盖
+  claim: 两份切线拉回同一单位立方，记其远端归一磁响应为 Q_X、Q_Y，Q_{ρY}(f)=Q_Y(ρf)/ρ。令 T_X=-D³Q_X(0)，U=D^{2m+1}(Q_X-Q_{ρY})(0)，D_0=d_X+ρ²d_Y，d_X,d_Y 为常窗方差。置 κ=4‖T_X‖²₂/(18D_0²)，ζ=‖U‖²₂/[(2m+1)(2m+1)!D_0^{2m}]。先以强度比 δ 复制一次再以 1+δ 复制 j 次，所选表的微分同翻量负对数除以 jδ^{m+1} 的上极限至多 Λ_*=√(κζ)/(2π)。常权末次复制后的归一真实体窗量具有同一上盖。
+  condition: 在固定倍率的共同聚点列上，两层归一磁响应匹配至 2m−1 阶并在 2m+1 阶首差，m≥2，ρ>0。采用联合下盖、首差、逐槽投影、一维主值和三近一远的候选输入。
+  scope: δ↓0、jδ^{m+1}→∞、jδ^{m+2}≤c₁，c₁ 固定充分小。每个有限终深可重新选择实际半径。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L13@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/coefficient.md#两枚张量@84cea850c6c6
+- id: critical-table-constant-overlap
+  kind: conclusion
+  title: 临界数字表的真实同翻保持固定比例
+  claim: 三维最近邻单位耦合临界零场无限自由态中，在 R=B^n 的真格面数字表 E_n 上，对齐粗细站 i 与 ki。各层按自身真实方差单位受同一体窗的同向正负倾斜。完整原站保序耦合的最优同时翻号数 J(E_n)≍_{k,f}|E_n|g_R，且 |E_n|≍g_R^{-2}，其中 g_R 是轴向二点平方根。
+  condition: 采用原格工作输入、稀疏表确定性流、数字表、外场变化与后验行和的候选前提。体窗 f 固定非负、非零、光滑、紧支。
+  scope: 固定正整数倍率 k，仅在选出的几何尺度 R=B^n 和数字表上计数。允许同步平移。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#结论@cf1b3b1d9fc7
+- id: critical-table-variance-obstruction
+  kind: route
+  title: 临界数字表的磁化方差障碍
+  claim: 在零场临界数字表 E_n 上，以 g_R 为磁密度单位，等权站平均的归一方差为 n+1 量级。任取总和为一的非负站权，归一方差仍至少为 c(n+1)。这一增长阻止在该表上直接使用格面历史上盖所需的相对平滑。
+  condition: 采用数字表各级的二点与计数工作输入，R=B^n、|E_n|g_R²≍1。
+  scope: 只涉及该类真格面数字表及其非负权。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#信息量的缺口@cf1b3b1d9fc7
+- id: antisymmetric-positive-gaussian-correction
+  kind: conclusion
+  title: 反对称局部化给出真正的高斯校正密度
+  claim: 分层白噪声替换中，以 θ_X、θ_Y 为叶强度、λ 为两层原格磁单位比。对正费用权 a,b，令 r=λθ_Ya/(θ_Xb)，ω²=α_X²α_Y²/(α_Y²+r²α_X²)，e=(ω/α_X,rω/α_Y)。可取两份非负归一密度 p̂_X,p̂_Y，使新表微分费用下极限至少为旧表费用在随机权 (ap̂_X,bp̂_Y) 下的平均。两密度各距一 O(δ) 于任意固定有限高矩范数，密度差至第 m 个偶阶 Wiener 混沌由 (Q_X−Q_{rY})(f) E e^{Z_X(f)+rZ_Y(f)} 在零处的 3 至 2m+1 阶奇导数给出，第 2l 阶系数为 ω^{2l}/(2l+1)!、层方向为 e^{⊗2l}，余项 O_{L^p}(δ^{m+1})。构造无需裁负。
+  condition: 采用极限梯度、正磁荷密度、各槽连续性与逐槽投影的候选输入。对角通道强度 α_i≍√δ，权比 a/b 落在固定正紧区间。
+  scope: 固定旧表的一步规则复制极限，费用只读逐标和。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L15@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cutoff.md#结论@1bfca000dc16
+- id: ordered-path-covariance-deficit
+  kind: conclusion
+  title: 任意单调报告路径的协方差缺口
+  claim: 在三维格宽分母 S=kR 上，对正负体窗端点分别给有限站集逐站加独立高斯报告，精度 t=ε/(k³q_k)，其中 q_k 是零场轴向二点。任取有序报告耦合及由负端到正端的坐标非减分段线性路径 z。令 C_{lj}(z) 是正端再叠加路径场后的截断二点，G 为零场二点。对与 l 相距在 c_*k 和 C_*k 之间的报告站集 J_l，有 E∑_{j∈J_l}∫(G_{lj}−C_{lj}(z))dz_j≤Cε^{1+1/14}√q_S。
+  condition: 采用稀疏比较的原格工作输入和任意实场两点比较，滑动幂为 1/2<a₀≤b₀<3/4。体窗固定非零非负光滑紧支，每站至多观测一次。
+  scope: 0<ε≤ε₀、R≥ε^{-1}。路径可依赖两端记录及额外信息。k 有固定上盖时允许近距及对角。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L16@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/deficit.md#任意有序高斯报告路径上的局部协方差缺口@40aba5ff8336
+- id: fixed-increment-arbitrary-depth
+  kind: conclusion
+  title: 固定增幅的任意终深与首项损失
+  claim: 从一对真站或固定强度二值叶起，以强度比 δ 复制一次再以 1+δ 复制 j 次，令 S=jδ²、t=jδ^{m+1}、η=δ^{m-1}。所有有限 j 均有选表使单位双权微分同翻量至少为 ce^{-Ct}。若归一磁响应在 2m+1 阶首差，t→∞ 时负对数除以 t 趋于系数 Λ_*，真站末次常权复制后的归一真实体窗同翻也如此。若叶强度校准后磁单位比等于低阶匹配比例 ρ，只需 S→∞，权 (1+ηz,1−ηz) 的负对数除以 t 便趋于 Λ_*。当 t→0 时分子可换为相对于一的损失。
+  condition: 固定倍率共同聚点列，m≥2，ρ>0，磁响应匹配至 2m−1 阶。采用高斯正校正、精确费率、形状曲率、早时损失和分层替换的候选输入。首差用于费率结论，真实体窗须非负、非零、光滑、紧支并与测量立方有正距。Λ_* 为三次张量与首差张量给出的 √(κζ)/(2π)。
+  scope: δ 充分小，每个有限终深重选实际原格表。过渡结论对 z 的固定有界集一致。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L17@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/depth.md#结论@df8f0522962b
+- id: planar-digit-table-row-sums
+  kind: conclusion
+  title: 逐距离档行和为常数阶的真格面表
+  claim: 令 q_r 为原格轴向二点，取充分大固定整数 B、r_n=B^n。从 M₀=1 起，令 N_n=⌊1/(M_{n−1}q_{r_n})⌋、M_n=M_{n−1}N_n，以每档 N_n 枚有间隙的二维数字平移前一级表。所得真格面表满足 1/2≤M_nq_{r_n}≤1，每一距离档的二点行和为常数阶。任何子表在半宽 d 的盒内至多有 C/q_d 个点。完整第 n 级块的行和为 n+1 量级，围绕平均行和的站平均平方偏差至多 C(n+1)。
+  condition: 使用原格二点上下盖、c(r/R)^b≤√(q_R/q_r)≤C(r/R)^a、1/2<a≤b<3/4，以及单步相对梯度的工作输入。
+  scope: 确定性的几何尺度真格面表，可整体乘固定正整数倍率，常数允许依赖倍率和基数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L18@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/digit.md#计数与行和@a109deafa89b
+- id: critical-window-magnetic-drift
+  kind: conclusion
+  title: 窄权比区间的一步磁荷展开
+  claim: 令 η=δ^{m−1}，对参数 z 的读数族，用两层磁荷 a,b 写总荷 w=ρa+b、放大差 r=(b−ρa)/η。一次强度比 1+δ 的驻点读数更新给出 w̄−w=δ²(B+c w′)+O(δ³)，r̄−r−z(w̄−w)=δ²w′(‖h‖²−⟨h,ℛ_z⟩)/2+O(δ³)。B 是未加线性势时的二阶系数，c 是线性势系数，h 是中心化势梯度，ℛ_z 由三次张量的二阶混沌和首差张量的 2m 阶混沌组成。余项在固定参数区间的 C² 范数一致。
+  condition: 归一磁响应匹配至 2m−1 阶而在 2m+1 阶首差，m≥2。r′=zw′，−w′ 有固定正下界，w,r 具有所需固定阶光滑界。采用理想参数读数、驻点更新、导数方差校准和张量系数的工作输入，固定有限等体积胞分区并满足驻点稿给定的高斯曲线方差与弱导数界。
+  scope: 固定紧参数区间的一步理想高斯更新。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L19@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/drift.md#两种小量@4da89c4edfff
+- id: quadratic-time-first-loss
+  kind: conclusion
+  title: 校准后在二次时间内的首项损失
+  claim: 从校准二值叶对起，按 δ 复制一次、按 1+δ 复制 j 次。令 η=δ^{m−1}，用 J 表示各层按叶强度归一的双权远端微分同翻量。δ↓0、jδ²→t<∞ 时，可选真实表使 [1−J(1+ηz,1−ηz)]/η→E_z|Z_t|，其中 Z_0=z，dZ_s=√(κZ_s²+ζ/4)dW_s，κ、ζ 分别由三次磁荷张量及首差张量的平方范数给出。
+  condition: 固定共同聚点列，磁响应匹配至 2m−1 阶、在 2m+1 阶首差，m≥2。固定 0<θ_X,θ_Y≤1 且 λθ_Y/θ_X=ρ，λ 为原格磁单位比，ρ 为配准比例。采用分层旧表替换、系数、窄区间漂移和窗口读数的候选输入。
+  scope: 每个有限终深选实际半径，对 z 的任一固定紧集一致，结论在微分远端单位下。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L20@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/early.md#公式@adad752a841f
+- id: first-odd-mismatch-exponent
+  kind: conclusion
+  title: 首差奇阶决定复制表同翻的指数阶
+  claim: 两层归一远端磁响应在正比例 ρ 校准后匹配至 2m−1 阶、首次在 2m+1 阶不同。以 δ 起步、随后 j 次以 1+δ 复制，所选表的远端微分最优同翻以及最后一次常权复制后的真实体窗归一最优同翻，均至多 Ce^{-c jδ^{m+1}}。当 jδ^{m+2}≤c₁ 时，两种量各至少 ce^{-C jδ^{m+1}}。五次首差时控制量为 jδ³。
+  condition: 固定共同聚点列、测量立方、两枚真标种子和 ρ>0，m≥2。采用联合下盖、相邻合并及有限反射游走的候选输入。
+  scope: 每个终深选取实际半径。上盖适用于任意有限终深，所列下盖有额外终深限制。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L21@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/escape.md#同表两向指数@a6c3a1124e35
+- id: finite-time-weighted-overlap-curve
+  kind: conclusion
+  title: 有限重标度时间的双权同翻曲线
+  claim: 从一对真站按 δ 复制一次，再按 1+δ 复制 j 次。若 δ↓0、jδ²→∞、jδ^{m+1}→t∈[0,∞)，可选表使双权远端微分同翻 J(a,b)→min(λa,ρb)e^{-Λ_*t}/max(λ,ρ)。λ 是两层原格磁单位之比的极限，ρ 是低阶配准比例，Λ_* 是由三次和首差张量确定的衰减系数。即使 t=0，λ 与 ρ 的失配仍保留在前因子中。
+  condition: 固定整数倍率 k≥2 的共同聚点列，在固定立方上磁响应匹配至 2m−1 阶而在 2m+1 阶首差，m≥2。沿用精确费率的候选输入。
+  scope: 每个终深重选实际原格半径，在非负权的任一有界集上一致。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L22@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/finite.md#有限重标度时间的整条同翻费用曲线@421c98033146
+- id: gaussian-gradient-overlap-bound
+  kind: conclusion
+  title: 白噪声伴随散度给出真实表费用下盖
+  claim: 固定旧表并作一次规则复制。对两份极限场 Z_X,Z_Y 与独立白噪声的对角通道，记 α_i 为通道强度、m_i 为将第 i 层信号期望换成归一远端磁荷后的有号密度。若平方可积非负密度 p_X,p_Y 逐位置对白噪声积分为一，且高斯伴随散度满足 div* (aα_Xp_X/θ_X,−bα_Yp_Y/(λθ_Y))=am_X/θ_X−bm_Y/(λθ_Y)，则新表双权微分费用的下极限至少为 ∫J_old(ap_X,bp_Y) dz dΓ。θ_i 是叶强度，λ 是原格磁单位比，Γ 是两份白噪声的基准律。
+  condition: 采用分层替换、规则表试验、原格磁荷及点核估计的工作输入。两个通道强度均为正且充分小，旧表两层分数方差为正。
+  scope: 固定旧表及叶强度后让下一步半径趋于无穷。散度约束可按多项式测试，只要求两项合起来成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L23@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/gradient.md#约定与结论@f5e10f59732a
+- id: centroid-small-window-with-far-samples
+  kind: conclusion
+  title: 有远点时内部位置的线性小窗上盖
+  claim: 在一条实际三维临界 Ising 切线的内部位置概率 μ 上，取固定推进 Gaussian 测试 x 或其有限复线性组合，用固定正紧带 I 和有界横区间 K 截成 u=1_{b∈I,Y∈K}x。这里 b 为光向标架变量，Y 为横位置算子。以 ⟨u,·u⟩ 为未归一期望，则 ⟨u, μ{|t−z|<h} μ{|t−z|>H}² u⟩≤ChH^{-3/2}。z=0 即质心小窗。固定 H,z 时首因子可换成近 z 的 Borel 集 B 的质量，右侧相应取 C|B|H^{-3/2}。
+  condition: 采用内部质量型、移频壳和移回单切线壳的候选前提，限三者共同适用的扇区。一般向量版本要求 u∈Dom M² 并满足原文的内部质量型控制。
+  scope: 单条实际切线、固定测试和截断盒。0<H≤1、h>0，z 在固定紧段。常数可依赖测试、盒及紧段。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L25@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/law/center.md#结论@19351b26cff4
+- id: fixed-partition-transport-continuity
+  kind: conclusion
+  title: 固定物理剖分的真实输运值连续
+  claim: 两张格胞场分别弱收敛到方差一的实际切线 X,Y。每端两层独立，分别以各自光滑非负紧支窗作同向正负倾斜。固定有界盒的有限矩形剖分 P，最大化 E∑_{B∈P}min(ΔX(B),ΔY(B))。原格完整逐站保序的最优值收敛到切线全空间保序的最优值，切线的两层正增量按局部有限测度理解。
+  condition: 采用网格单位、图割费用的保序最优性、固定盒高斯噪声密度的原格工作输入。
+  scope: 物理剖分保持有限且固定。两张格宽可以不同步、无固定倍率，原格胞按实际交体积积分。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L26@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/limit.md#端点与费用@ac91fea1c9da
+- id: local-pinned-response-transfer
+  kind: conclusion
+  title: 旧钉局部变化传回新站
+  claim: 给有限旧表 S₀ 任意两份有序钉值，以 D_j 为第 j 站的钉值半差，G 为零场二点，g_d 为轴向二点平方根。对未读站 i，正窗场 h 与负窗场 −h 下的条件均值半差 A_i 满足 A_i≥(1−C_f g_L/g_r)∑_{j∈S₀∩Q_r(i)}G(i−j)D_j−e_i，Q_r(i) 为半宽 r 的盒。e_i 是只用 Q_L(i) 内旧钉的正线性预测余项。两边固定为相同倾斜时仍成立，直接倾斜响应可另加。
+  condition: 采用原格接线臂上盖、二点上下盖与滑动幂、任意实场比较及带鬼点的预测余项工作输入。
+  scope: 1≤r≤L/8，L 不超过格宽倒数。适用于任意已读表保序计划，误差只计局部钉。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L27@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/local.md#一层的确定性比较@bb43603048b5
+- id: whole-cell-logarithmic-transfer
+  kind: conclusion
+  title: 整胞高斯报告传回只损一个对数
+  claim: 对粗格分母 R、细格分母 S=kR，令 a=g_R、b=g_S/g_k，g_r 为轴向二点平方根。J 为粗站与整胞细站在共同单位下的真实保序最优共同量，K 为粗标精度一、细站精度 1/(k³g_k²) 的逐站独立高斯报告对应费用。均按胞平均时，cK/[1+log(1+(a+b)/K)]≤J≤K。K=0 时下盖取零。粗叶与同单位细子胞的归一费用有同式，其中 a+b 换成一。
+  condition: 沿用整胞比较、一致集中、有序边界相对投影和二点空间梯度的工作输入，两层在各自方差单位下同向作 ±f 倾斜。
+  scope: 充分大的 R 和任意整数 k≥1，常数与 k 无关。此加强估计沿用额外输入。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L28@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/log.md#整胞高斯报告传回真实自旋只损一个对数@3e996ac45e14
+- id: all-order-matched-overlap-curve
+  kind: conclusion
+  title: 全阶配准保留一对权并确定极限曲线
+  claim: 两份切线在固定立方上的归一远端磁响应满足 Q_X(f)=Q_{ρY}(f) 时，固定非空旧表作规则复制，权 (ρ,λ₀) 的归一微分费用在半径极限中精确保留，λ₀=λθ_Y/θ_X。写该初始费用为 c₀，固定充分小增幅 δ 时，j 层后的全部双权费用在逐次极限下落在 c₀ min(a/ρ,b/λ₀) 与该值加 C(a+b)e^{-cjδ²} 之间。一对校准叶且 λ₀=ρ 时，每个有限深度在逐次极限中保留全部费用 min(a,b)。
+  condition: 在固定测量立方、固定共同聚点列上，存在 ρ>0 使全磁响应等式对所有充分小的非负光滑紧支源成立。采用高斯梯度、两表对称路径、磁荷恢复和反射分裂工作输入。
+  scope: 固定旧表后取每次复制的半径极限，允许真站及固定正强度二值叶。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L29@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/match.md#一对权的精确保留@f90c5e81bc26
+- id: positive-linear-prediction-remainder
+  kind: conclusion
+  title: 线性预测余项的正路径上盖
+  claim: 有限零场铁磁 Ising 图中，令 K_{ij}=Eσ_iσ_j。对未读站 i 和已读表 A，余项 H_i=∑_{j∈A}K_{ij}σ_j−E[σ_i∣σ_A] 随各钉值递增。任一站 w 满足 0≤E[σ_wH_i]≤∑_{j,l∈A,j≠l}K_{ij}K_{jl}K_{lw}，按有序对计。单钉时余项为零。
+  condition: 使用任意有场背景下的有场差比较与 FKG。
+  scope: 有限图，w 可属于已读表，表内行和无小量限制。无限自由态的有限表可按自由耗尽取得。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L30@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/path.md#已读自旋的线性预测余项有一条正的两步路径上盖@660ea751f8f9
+- id: planar-overlap-power-gain
+  kind: conclusion
+  title: 真格面同翻比独立耦合多一个正幂
+  claim: 在三维原格的坐标面 R×R 上匹配 i 与 ki。令 I_Π 为完整原站保序耦合的最优面上同翻数除以 R²g_R，g_R 是轴向二点平方根。存在 0<ζ<1/2 使 I_Π≥c_{k,f}(R²g_R²)^{-1/2+ζ}≥c′_{k,f}R^{-(1−a)(1−2ζ)}。独立耦合的归一值为 g_R 量级，因而增益至少为 cR^{2a−1+2(1−a)ζ}。
+  condition: 同向非零非负光滑体窗倾斜。采用稀疏表工作输入和基础估计中的原格二点、接线臂上盖及 1/2<a≤b<3/4 的滑动幂。
+  scope: 固定整数倍率、正整数 R，只在一枚坐标面计数，端点为完整三维产品律。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界@d009ffcee466
+- id: planar-overlap-history-bound
+  kind: conclusion
+  title: 真格面共同量的体场律历史上盖
+  claim: 固定倍率 k 的归一真格面同翻 I_Π(R,k)≤C exp[−c∫₁^R1_{d(μ_t,μ_{kt})≥δ}dt/t]，μ_t 为方差归一体场律，d 为体场律度量。若倍率 2、3 各有正的该量上极限，则每条实际切线分别具有伸缩律。
+  condition: 另用原格历史、平面迹收敛、单面恢复整场及面磁荷短点配对等候选输入。伸缩结论还要求倍率 2、3 的正上极限，原文未证。
+  scope: 固定整数倍率和 δ>0，端点是完整三维体场，费用在一枚坐标真格面上计。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界@d009ffcee466
+- id: positive-layer-magnetic-density
+  kind: conclusion
+  title: 对角白噪声通道的正磁荷密度
+  claim: 设 p₀ 是两层独立白噪声加各自场信号的普通密度，m_i 是将第 i 层先验换为归一磁荷所得的有号密度。存在一阶高斯 Sobolev 密度 p_i，满足 div_i*(α_i p_i)=m_i、E_Γp_i(z,W)=1 和 0≤p_i≤Cp₀。空间槽 w 的高斯导数绝对值至多 C√δ[|M_j(w,W)|+(1+|z−w|^{-b_*})p₀(W)]，其中 M_j 是在普通密度中多插第 j 层一枚场的有号密度。另有用各通道强度下的普通密度和带磁荷密度经高斯平滑给出的共同下盖。
+  condition: 沿用高斯梯度构造的工作输入，通道为对角，0<α_i≤C√δ，δ 充分小，全尺度磁幂上端 b_*<3/4。
+  scope: 密度与导数估计在相应测度下几乎处处成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L32@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/posterior.md#所需密度@2896c64b348b
+- id: variable-increment-overlap-threshold
+  kind: conclusion
+  title: 变增幅复制的同翻阈值
+  claim: 用 δ_i=d(1+id²)^{-ν}、1/(m+2)≤ν≤1/2，先以强度比 d 复制一次，随后以 1+δ_i 复制。令 B_j=∑_{i≤j}δ_i^{m+1}。所选表的远端微分同翻和末次常权复制的归一真实体窗同翻同阶，且各至少 ce^{-CB_j}。若 2m+1 阶为首差，同一批表上两者之和至多 Ce^{-cB_j}。首差情形按 ν 大于、等于或小于 1/(m+1)，分别得到正下界、双向负幂界和以 j^{1−(m+1)ν} 为指数阶的衰减。
+  condition: 固定 k≥2 的共同聚点列、测量立方、两枚真标种子和有正距的非负光滑紧支体窗。磁响应匹配至 2m−1 阶，m≥2；上盖另需下一奇阶不同。采用联合下盖与首差上盖候选输入，初始 d 固定充分小。
+  scope: 增幅规则固定，每个有限终深可重选实际半径，常数对终深一致。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L33@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/profile.md#同一批原格表的估计@239b88841433
+- id: adaptive-cell-report-completion
+  kind: conclusion
+  title: 自适应共同报告的整胞补全
+  claim: 有限铁磁图的两层有序端点上，为各标选可预测速率 d_i(t)≥0，累计至多 T。每块投影掉向量 (√d_i a_i)_i 的方向，a_i 为同一历史下相应后验均值半差，得到两端同路径律的共同报告。补全后各端给定原站的最终高斯仪器逐坐标独立。令 F 为给定非负二部边权的最优容量配对，若胞内完全配对则逐胞先分别求和再取小者。设 H=T^{-1}∫₀¹E F((d_i a_i)_i)dt，则独立高斯报告最优值 K_T≥H，真实自旋最优值至少为 (TH/8)sech⁴(L+T+√(2T log(4A/H)))，其中 L 为读标局部参数上界，A 为边权加权的初始响应上盖。
+  condition: 采用有限图分段传回及逐对配平与正交补全的工作输入。每端两层产品律、同层两端键相同且实场有序。分段速率有界，在段初按历史选定；正权边两端必须同块。
+  scope: 有限读标和有限确定时间分割，分块及速率可适应历史。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L34@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/project.md#报告与下盖@3c521677064e
+- id: first-mismatch-exact-rate
+  kind: conclusion
+  title: 指定首差下的同翻精确费率
+  claim: 取两枚实际聚点场的归一远端磁响应，设 T=-D³Q_X(0)，U=D^{2m+1}(Q_X−Q_{ρY})(0)，D₀=d_X+ρ²d_Y，其中 d_X,d_Y 为同一测量立方拉回的常窗方差。强度比 δ 起步、再以 1+δ 复制 j 步，所选原格表的微分同翻量及末次常权复制的真实体窗同翻量除以标数与粗层磁单位后的值，其负对数除以 jδ^{m+1} 均趋于 (2π)^{-1}√{[4‖T‖₂²/(18D₀²)] [‖U‖₂²/((2m+1)(2m+1)!D₀^{2m})]}。
+  condition: 固定倍率 k≥2 的共同聚点列，ρ>0，m≥2，磁响应匹配至 2m−1 阶，在下一奇阶首差。两真标起步，真实体窗非负、非零、光滑、紧支且与测量立方保持正距。采用衰减系数、窄区间漂移、有限时间控制、粗分裂、驻点更新、理想读数及磁荷投影等候选输入。
+  scope: δ↓0，jδ^{m+1}→∞、jδ^{m+2}≤c₁，c₁ 固定充分小。先定终深及光滑控制参数，再选实际半径。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L35@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/rate.md#结论@3919e257b182
+- id: matched-magnetic-charge-joint-lower-bound
+  kind: conclusion
+  title: 低阶磁荷配准下的联合下盖
+  claim: 在固定倍率的共同聚点列上，从两枚真标以 δ 复制一次、再以 1+δ 复制 j 次，最后以强度比一复制。可同时选择真实表，使末次表的真实体窗最优同翻数除以标数及粗层磁单位，与末次复制前的远端微分最优同翻同阶，且至少为 ce^{-Cjδ^{m+1}}。
+  condition: 固定 k≥2，X_R⇒X、X_{kR}⇒Y 且 b_{kR}/b_R→λ>0，b_R 为格胞磁密度归一因子的倒数。固定立方内 D^{2h+1}Q_X(0)=ρ^{2h}D^{2h+1}Q_Y(0)，1≤h<m，m≥2、ρ>0。采用标记投影、一次规则复制、二阶矩阵迭代与相应原格工作输入。真实窗与测量立方有正距，并为非零非负光滑紧支。
+  scope: δ↓0，jδ^{m+2}≤c₁，每个有限终深可重选全部半径。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L36@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/ratio.md#磁荷匹配与表@2c446ac9ad91
+- id: integrable-posterior-row-deficit
+  kind: conclusion
+  title: 临界稀疏表后验行和的可积缺口
+  claim: 对 M 个站的完整第 n 级数字表作独立布朗报告 Y_i(t)=tσ_i+W_i(t)。记 C_t 为后验协方差矩阵，则 0≤1−(t/M)E∑_{i,j}C_{t,ij}≤C_f[(1+(n+1)t)^{-1}+log^{-2}(1/t)]。在 1/(n+1) 到固定小 t₀ 之间以 dt/t 积分一致有界。
+  condition: 采用数字表与外场变化的工作输入。允许先验以三维非负体窗 X_P(f) 作 e^{b′X_P(f)} 倾斜，|b′|≤1。
+  scope: 0<t≤t₀。P 至少为完整表边长且与之固定倍可比，也适用于固定倍率细层。估计为全表和报告平均。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L37@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/row.md#临界稀疏表上后验行和的可积缺口@de394c8d2a50
+- id: segmented-report-to-spin-transfer
+  kind: conclusion
+  title: 分段报告传回允许逐胞先聚合
+  claim: 有限铁磁图的两层有序端点中，以非负边权二部图定义翻号容量的最优配对 F。同一物理胞内完全配对、边权相同时，F 可先分别求两层容量和再取小者。令 J 为原站保序最优值，K_T 为精度 T 的独立高斯报告保序最优值，K_T^Φ 为改用 Φ′(s)=sech⁴(L+|s|)/8 的有界报告最优值，A 为边权加权初始响应。则 c_{L,T}J≤K_T^Φ≤J≤K_T≤A，且 K_T>0 时 J≥(TK_T/8)sech⁴(L+T+√(2T log(4A/K_T)))。
+  condition: 每端两层产品律，同一层两端键相同、实场逐站有序。每站至多读一次。每个读标的全部入射耦合和加两端原场绝对值较大者至多 L。使用两站保序耦合公式。
+  scope: 有限图和有限读标边际。固定 L,T 时，普通报告与原站归一最优值的正下界、趋零及对数衰减首阶一致。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L38@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/segment.md#普通报告与有界读数@c8b800948e5d
+- id: quadratic-time-overlap-semigroup
+  kind: conclusion
+  title: 二次复制时间的双权扩散曲线
+  claim: 令 T_X,T_Y 为两层负三次磁荷张量，d_X,d_Y 为常窗方差，λ 为磁单位比。定义 v(s)=‖(T_X−e^{2s}T_Y)/(d_X+e^{2s}d_Y)‖²₂/18，dS=√v(S)dW，并置 U(t,s)=E_s exp[−∫₀ᵗv(S_r)dr/8−|S_t−log λ|/2]。由一对真站按 δ 起步、随后 j 次以 1+δ 复制，δ↓0、jδ²→t<∞ 时，双权费用趋于 √(ab)U(t,log(λa/b))，零权处取零。末次常权复制后的真实归一费用由这条曲线按两层局部体窗响应积分。有零点 s_* 时，U(t,log λ) 在 t→∞ 趋于 e^{−|s_*−log λ|}。
+  condition: 固定 k≥2 的共同聚点列和测量立方，采用有限时间曲线、反射游走及上游原格工作输入。末次真实费用另用体窗传回工作输入。
+  scope: 任一有限二次时间与非负权有界集，终深给定后选实际半径。长期式是所得扩散曲线的时间极限。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L39@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/semigroup.md#结论@08cc669433ce
+- id: separate-layer-gaussian-replacement
+  kind: conclusion
+  title: 分层旧表使高斯输入矩阵从起点正定
+  claim: 一次规则复制的高斯替换可用两层各自完整的旧叶表作为试验输入，最终允许函数仍只读每标两层叶之和。按原站远端磁荷的两个分数 F_X,F_Y 构造的 Gram 矩阵为 diag(EF_X²,EF_Y²)。单对叶时即为 diag(θ_X²,θ_Y²)，其中 θ_i 是相应叶的条件均值强度。两份归一磁荷给单对叶的初始双权费用 min(a,b)。
+  condition: 采用一次复制与逐槽投影的候选前提，各层独立，叶给定两格后独立且固定 0<θ_X,θ_Y≤1。
+  scope: 用于高斯替换的中间观测和最终和表费用，允许 θ_i=1 的真站。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L40@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/separate.md#证明中增加的资料@50c7e0369c01
+- id: all-intensity-sparse-overlap-lower-bound
+  kind: conclusion
+  title: 任意抽样强度的真实自旋同翻下盖
+  claim: 单位粗盒 N=R³ 站与 k 倍细格对齐。令 J(A) 为完整保序耦合中表 A 上最大同时翻号数期望，g_*=min(g_R,g_{kR})，g_r 为轴向二点平方根。独立概率 p 抽表有 E J(A_p)/(pNg_*)≥c_f(1+pNg_*²)^{-1/2+ζ}。预定 M 点表若标间距至少 c₀R/M^{1/3}，有 J(A)≥c_fMg_*(1+Mg_*²)^{-1/2+ζ}，其中 0<ζ<1/2。
+  condition: 采用格胞规范、原格工作输入、确定性观测流及二值转换的工作论证。两层为独立三维最近邻临界零场自由态，各按自身方差单位施加同一非零非负光滑紧支窗的 ±f 倾斜。
+  scope: 充分大整数 R、任意整数倍率 k 和 0<p≤1。抽样表先给定再优化并取抽样平均，体窗可与表分离。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L41@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/sparse.md#任意强度稀疏表上真实自旋的同翻下盖@bccf2e3a0232
+- id: adjacent-branch-variance-budget
+  kind: conclusion
+  title: 相邻读数分裂合并的方差预算
+  claim: 固定旧表的 N=⌈δ^{-m}⌉ 路奇递增读数，每路两层磁荷为 a_r,b_r。强度比 q∈[1,2] 的复制后，可将每路常权平均精确拆成和不变的两支，磁荷分别为 (1/2±ζ_r)a_r、(1/2∓ζ_r)b_r，ζ_r=ξψ_r/N。相隔至多两路的正负支合并后，在新原格磁单位中，两层投影方差按参考荷归一的和至多 (E_r+E_{r′})/(2q)+C₀，其中 E_r 是旧路的相应预算。端点可令 ψ_r=0 作反射。
+  condition: 固定倍率共同聚点，X≠Y，磁单位比趋于正值。采用规则复制、远端传递、有限探针及原格工作输入。两层磁荷各自在正参考荷的 1/2 至 2 倍内，近邻相对差 O(1/N)，旧预算 E_r≤K/δ，0≤ψ_r≤1 且相邻差≤8/N。固定 K 充分大，ξ 充分小。
+  scope: 一步复制，先固定旧表、有限读数与参数，再选充分大的新半径。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L42@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/split.md#一步需要保持的量@5cf5909aaf63
+- id: terminal-volume-tilt-cost
+  kind: conclusion
+  title: 末次复制的真实体窗费用积分
+  claim: 固定旧表 E 并作末次规则复制得 E′。两层实际切线的 ±f 倾斜平均差在测量立方拉回坐标中有有界非负连续密度 D_X,D_Y。令 λ 为两层原格磁单位比，h 为末次高斯通道矩阵的平方范数，则真实同翻 2J_f(E′)/(M′b_R) 与 ∫J_E(D_X(z),λD_Y(z))dz 的绝对差之上极限至多 C√h，其中 M′ 是新表标数，b_R 是粗层磁单位，J_E 是旧表按原自旋单位的双权远端微分费用。
+  condition: 采用一次规则复制及其上游工作输入。固定倍率共同极限，λ>0，体窗非零非负光滑紧支并与实际测量立方有正距，通道强度 h≤h₀ 充分小。
+  scope: 固定有限旧表及本步参数后取新半径极限，常数可依赖聚点、倍率、体窗和立方。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L43@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/terminal.md#从任意固定旧表开始@fc5d9ac8edf6
+- id: tiled-critical-table-overlap-and-variance
+  kind: conclusion
+  title: 平铺临界表兼有正同翻比例与有界方差
+  claim: 把边长 r=B^n 的临界数字表放入 m² 个互隔的真格面盒，整体格宽分母 R=10mr。总标数为 M，令 T=Mg_R²。零场归一磁化 (Mg_R)^{-1}∑σ_i 的方差为 1+(n+1)/T 量级，两层最优同翻数除以 Mg_R 至少为 c_{k,f}(1+T/(n+1))^{-1/2}。取使 T 首次达到 L(n+1) 的 m，固定 L≥1，即同时有有界方差与至少 c_{k,f}/√L 的同翻比例。
+  condition: 采用数字表、后验行和及临界表常数下盖的工作输入，固定倍率与同向正负体窗。
+  scope: 所选平铺真格面表，细层同步乘固定倍率。方差估计与同翻下盖对 m,n 一致。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L44@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/tile.md#方差与下盖@908b6ae7254e
+- id: pure-noise-cell-covariance-concentration
+  kind: conclusion
+  title: 纯噪声场下的胞内二点一致集中
+  claim: 边长 k 的格胞和固定倍缓冲内，对任意观测子集施加独立实高斯场 z_x，方差 ε/(k³q_k)，q_k 为轴向零场二点。令 C_{jl}(z) 为截断二点，G_{jl} 为零场二点。对胞内距离至少 c_*k 的所有点对同时有 P(max |C_{jl}(z)−G_{jl}|/q_k>α)≤Ce^{-c/ε}。线性响应 P_j=q_k^{-1/2}∑_xG_{jx}z_x 满足 P(max_j|P_j|>u)≤Ce^{-cu²/ε}，u≥√ε。
+  condition: 采用局部缺口的三维原格输入、有序边界相对投影和三点梯度的乘积论证。场为纯高斯噪声。α>0、缓冲倍数与 c_*>0 固定。
+  scope: 有限维估计，0<ε≤ε₀，常数对 k 和观测子集一致。k 在固定有界范围时可包含近对和对角。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L45@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/uniform.md#所需的一致性@609aa0ad497c
+- id: common-submeasure-variation-transport
+  kind: conclusion
+  title: 切线共同子测度等于差场输运节约
+  claim: 两层实际切线 X,Y 的同向倾斜端点中，令 ρ^± 为差场 X−Y 在有界盒 D 的律。若 W_var 是 ρ^- 与 ρ^+ 间任意耦合下样本差的全变差质量的期望下确界，M 是两层在 D 内总增量的期望，则全空间保序耦合中最大共同子测度期望为 (M−W_var)/2。差场普通输运最优值可由一份全空间保序计划实现。样本差若无法表示为 D 上有限有号测度，费用取无穷。
+  condition: 采用固定物理胞输运连续性、相同倾斜端点设定及图割工作输入。允许两张实际切线异律。
+  scope: 共同子测度在有界开盒 D 内计量，保序约束作用于全空间两层。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L46@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation-cut.md#切线的共同子测度和差场的全变差输运@fe8c106fed9d
+- id: remote-field-covariance-stability
+  kind: conclusion
+  title: 同一稀疏报告下远场扰动的二点均方估计
+  claim: 在第 n 级真格面表的两个完整不同子块 U,V 上，用同一份布朗报告比较两组有序先验实场后的协方差。令 r 为第 n 级半径，D≥10r 为到两场变化站的最短距离，l 为到两场全部非零初始场的最短距离。写 a=√q_D，若仅一站变化则 a=q_D。跨块协方差差的平方和期望除以 |U||V|a²q_r 至多 C min(1,(r/l)^{2ν})+Ct^ρ exp(C√(nt))，其中 q_r 为轴向零场二点。
+  condition: 采用数字表、接线臂与有号首项、任意实背景赔率比较、远端磁荷上盖及相对实际边界差的有号投影，均为工作输入。两组有限支撑有序实场可含单侧相容硬钉。观测表包含 U,V 并满足统一计数上盖，其余观测站与 U∪V 距离至少 10r_{n−1}。
+  scope: 0<t≤t₀，报告可由任一真实先验产生，在同一报告值下比较。估计是块平均均方，允许共同外钉。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L47@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation.md#两份先验与同一份报告值@cd2ed3237fde
+- id: reflected-walk-variable-growth-cost
+  kind: conclusion
+  title: 变基数表的反射游走同翻上盖
+  claim: 在固定倍率异律聚点对上，从单站开始逐层按规则中心以 q_i=1+δ_i 复制。若有限磁荷辨认阶为 m，则每个终深 j 可选实际表，使真实体窗同翻数除以标数和粗层磁单位至多 C exp(−c∑_{i≤j}δ_i^{2m})。两点已不同时可取 m=1。对 δ_i=(log(i+e²))^{-1} 或 δ_i=i^{-γ}/2、0<γ≤1/2 的 m=1 情形，加入单层速度下盖后，同表有指数阶 ∑δ_i² 的两向界。
+  condition: 采用相邻合并及其候选输入，两切线不同且磁单位比有正极限，体窗与测量立方有正距。0<δ_i≤1、δ_i↓0，且 δ_{i+⌈4δ_i^{-2m}⌉}≥c₁δ_i 对充分大 i 成立。两向界另用单层速度的 Fisher 下盖输入。
+  scope: 固定整数倍率和选定聚点列，每个有限终深可重选实际尺度。费用在所构造的表上计数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L48@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/walk.md#结论与层级@77391a429fb9
+- id: critical-ratio-window-splitting
+  kind: conclusion
+  title: 窄比值窗口的有限时间二元分裂
+  claim: 旧表奇递增父读数的两磁荷为 a,b，令 M=ρa+b，x=(b−ρa)/M，η=δ^{m−1}。若 |x|≤Lη，在 (T+1+o(1))δ^{-2} 次强度比 1+δ 的复制中，可把全部常权平均精确拆成两个奇递增子读数。按两子质量份额抽取，理想递推满足 E x′=x、E|x′|≥η(Λ_*−ε)T、|x′|≤C_{L,ε}(1+T)η。两份额有正下盖，子读数仍满足两层投影平方预算。
+  condition: 采用窄区间漂移、粗分裂、理想读数和系数工作输入，m≥2、ρ 为低阶配准比例、Λ_* 由三次与首差张量给出。父读数归一投影平方和≤K/δ，K 固定并满足粗分裂归纳。固定 0<ε<Λ_* 与充分大的 T，再令 δ 小。
+  scope: 固定窗口与扩散时间。真实表在有限终深可把绝对值期望下盖逼近到任意小误差，并精确保留质量平均。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L49@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/window.md#一次二元分裂的目标@948812b6fa46
+- id: binary-instrument-calibration
+  kind: conclusion
+  title: 粗细二值仪器的统一磁单位
+  claim: 格宽分母 R、S=kR，对每个细胞 j 分别独立读取粗站和细站的二值观测 A_j,B_j，条件均值为 u_Rσ_{i(j)}/U、u_Sτ_j/U，U=max(u_R,u_S)，u 为真实方差归一磁密度。用 U/S³ 为每坐标权，两层仪器的总均值增量 M 等于真实磁化增量之和。令 W 为差读数 A−B 两端律的普通一阶输运费，则真实仪器最优同翻 I°=(M−W)/4，整段对数历史上盖的常数与倍率无关。只读一枚粗叶时，也可用强度 min(1,g_S/(g_Rg_k)) 消除字典序比较中的显式倍率损失。
+  condition: 采用原格网格、字典序费用、图割最优性、固定倍率树与滑动幂工作输入。两端以共同正窗作正负倾斜，仪器噪声给定原图后独立。
+  scope: 第一种读法覆盖单位盒完整粗胞的全部细胞，保序在仪器边际上。第二种仅要求粗叶有序，固定倍率时历史可从固定半径开始。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L50@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#完全同权的二值差@fad876105374
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#一枚粗站观测叶@fad876105374
+- id: remote-magnetic-response-law-recovery
+  kind: conclusion
+  title: 归一远端磁响应确定局部全律
+  claim: 取实际方差归一磁场切线 X 或其固定正倍数。对固定非负光滑紧支概率窗 φ、ρ，令 ρ_y 为 ρ 平移至 y，读数 L_X(f)=lim_{|y|→∞} E_f X(ρ_y)/E[X(φ)X(ρ_y)]，E_f 是 e^{X(f)} 倾斜期望。极限存在，分母近端平均的选择不影响它。对任一有界开集 D，知道所有支撑紧含于 D 的非负光滑小源 f 的这个读数，便唯一决定 X 在 D 内的律。
+  condition: 沿用局部读数的全尺度输入、有号图样首项、二点相对连续性与一致指数矩的工作输入。
+  scope: 每条切线分别成立，读数是同一个远端响应泛函在一族小源上的值。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L51@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md#由一个远端磁响应恢复完整场律@7a1b44d2d6f3
+- id: two-site-optimal-common-report
+  kind: conclusion
+  title: 固定与合并实现两站最佳共同翻号
+  claim: 同一有限铁磁图的两个有序端点上，设待测两站为 x,y，a、b 是各自均值半差，c 是 xy 的均值半差。两站保序耦合中，从双负同时翻为双正的最大概率是 min(a,b,(a+b−|c|)/2)。可用共同报告实现：相同状态固定，正流的两个状态按报告合并。此步的最优共同翻号期望为后续任意保序补全所保留。
+  condition: 同一图、两端有序实场，两个不同站尚未固定，允许已有固定站和合并站。
+  scope: 有限图、给定已知历史的一对站。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L53@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/contract.md#实现为共同报告@9054a3598f2f
+- id: holley-ordered-cut-transport
+  kind: conclusion
+  title: 图割位移费用存在保序最优耦合
+  claim: 有限实链的有限直积上，若严格正的概率质量 μ^-,μ^+ 满足 Holley 交叉格条件，且位移半范数 C 满足 C(v)=C(v⁺)+C(v⁻)，则最小化 E C(Y−X) 的耦合中至少有一份满足 X≤Y。此条件包括任意非负加权的 |c_i v_i−c_j v_j| 与单坐标绝对值之和，c_i>0，允许零权和非平凡零空间。
+  condition: μ^-(x)μ^+(y)≤μ^-(x∧y)μ^+(x∨y) 对所有 x,y 成立，并满足所述半范数分解。
+  scope: 有限维有限链输运。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L54@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/cut.md#定理@e2cc656489bd
+- id: diagonal-partition-gap-criterion
+  kind: conclusion
+  title: 保持边际的对角配分差判据
+  claim: 固定盒 D=(-1,1)³，在两张方差归一网格上以 exp(λ∫_Dxy) 作正核并缩放两边际，使交叉配分为一且耦合保持原场边际。令 Δ_λ 为两份缩放边际自配分的对数平均，M_λ 为两格独立加密的 Δ_λ 上极限，P_λ 为未缩放单格双层对数配分上极限。全网格唯一时各固定 λ 有 M_λ=0。异律时充分大 λ 有 cλ^{3/(3−2a)}≤c′P_λ≤M_λ≤CP_λ≤C′λ^{3/(3−2b)}。所以 liminf_{λ→∞}M_λ/P_λ=0 或 liminf_{λ→∞}M_λ/λ^{3/(3−2a)}=0 各与全网格唯一等价。
+  condition: 使用全尺度平方泡、严格滑动幂 1/2<a≤b<3/4、双层压力及全矩核强收敛的工作输入。两项强耦合消失检验均待证。
+  scope: 固定盒，先固定 λ 取网格极限，再取强耦合极限。最大值中的切线对可随 λ 变化。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L55@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/diagonal.md#只在一枚固定盒内缩放正核@d0f9be8c0747
+- id: response-balanced-two-layer-clock
+  kind: conclusion
+  title: 连续配平时钟的停时共同量下盖
+  claim: 有限两层铁磁图共享公平鬼符号 S。对不交活动对 x_i,y_i，按后验响应 a_i=E_t[Sx_i]、b_i=E_t[Sy_i] 取 r_i=√(b_i/a_i)，报告漂移 r_ix_i−r_i^{-1}y_i。报告与 S 独立，活动期内后验竖键以单位速率增加。以累计 ∫r_i²dt、∫r_i^{-2}dt 任一达到预算 M 或到终时 T 停止。用终点响应分别加权的 P_i,Q_i 下，a_i(0)E_{P_i}∫r_i²dt=b_i(0)E_{Q_i}τ_i，且有对调式。加权停时平均的正下盖可转为同时翻号的正下盖，并保持两端最初的两层产品律。
+  condition: 每对匹配不交，所测站有严格正的鬼键，停时共同量估计用到匹配站入射键强度上界。固定倍率原格应用采用网格、正磁窗和单站响应工作输入，还须证明固定预算停时的空间平均沿一列有正上极限。
+  scope: 有限图精确保留端点边际。固定倍率应用沿所选粗格列，尚需对侧观测预算控制。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L56@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-clock.md#停止以前累积的竖键@05514e67ac8e
+- id: single-end-independence-obstruction
+  kind: route
+  title: 单端条件均值独立使共同质量消失
+  claim: 在一条方差归一实际磁切线的两端 Y^± 上，设 K=Y^+−Y^- 为正测度。对任意共同抽样的非负测度 H，若它给定 Y^+ 或 Y^- 任一端的条件均值测度等于无条件均值，则单位盒二幂剖分上的 E∑_B min(H(B),K(B))≤Cρ^δ，ρ 为胞边长。只把一层上端和另一层下端配对的区间热浴具有所需独立性，因此这样的单方向时钟无法保留共同子测度，即使同网格同磁源。
+  condition: 两端在扩大的固定盒上的参考切线密度二范数、以及 H 在单位盒的期望质量均有统一上盖。采用固定倍率平滑、凸探针及相对混合的工作输入；热浴应用取区间独立平衡初值或时齐耦合的平衡态。
+  scope: 每条实际切线、固定单位盒及二幂剖分，两种端点条件分别足够。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L57@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-contact.md#盒内质量的接收条件@a6a8e784d755
+- id: positive-field-current-count
+  kind: conclusion
+  title: 正场多标分量计数与逐键单调性
+  claim: 对非负源 h，令 P_Z(h)=log E e^{Z(h)}，L_Z(h)=E_hZ(h)−Var_h Z(h)，B_Z(h)=2P_Z(h)−E_hZ(h)。在有限零场铁磁图把 h 接作鬼键后，取两份增广无源电流并去掉鬼点和鬼边，令 N_{2j} 为带 2j 个鬼边端标的物理并图分量数，则 L_Z(h)=E∑_{j≥2}jN_{2j}。L、B 均随非负源各坐标增加，B 也随每条铁磁键增加。
+  condition: 有限图非负鬼边强度。采用正场双流计数、GHS、GKS 与删根式工作输入。
+  scope: 多标计数在有限图使用，读数可经自由耗尽延伸。逐键单调比较在同一图上进行。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - non_gaussian
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#有限图上的计数和单调性@f09136bba1c7
+- id: one-mask-pressure-selection
+  kind: conclusion
+  title: 一侧正场掩码缺口等价于全律选择
+  claim: 任取正场读数 J=L 或 B，L_Z(h)=E_hZ(h)−Var_h Z(h)，B_Z(h)=2log E e^{Z(h)}−E_h Z(h)。在增长物理盒 Ω_R 内，取所有粗胞合集 A 和正整数 n，令 D_J(R,k) 为 [J_{X_R}(n1_A)−J_{X_{kR}}(n1_A)]/(n²|Ω_R|) 的上确界。若两网格趋向同律切线则 D_J→0，异律则下极限严格为正。全律唯一等价于 liminf_{R→∞}limsup_{k→∞}D_J(R,k)=0，一个比较方向足够，也可统一取反方向。
+  condition: 采用格胞方差规范、严格幂、全正边界臂、GHS、Wick、固定盒传递与局部化工作输入。实际网格的一侧体积次阶缺口仍待证。
+  scope: 增长物理盒、单个粗胞合集和单一正整数强度，格宽分母 R、kR，内层取整数倍率。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#只在一枚增长盒内放置掩码@f09136bba1c7
+- id: positive-source-compact-family-separation
+  kind: conclusion
+  title: 一枚非负源分离紧切线集
+  claim: 用高斯方差归一的正场读数 J=L 或 B，其中 L_Z(h)=E_hZ(h)−Var_hZ(h)，B_Z(h)=2log E e^{Z(h)}−E_hZ(h)。对单条切线和不含它的紧切线集，分别存在一枚非负光滑紧支源在所选方向给出严格间隔，两种方向均可。加入磁荷异号及两源展开后，对任意两个非空不交紧切线集，可用一枚非负光滑紧支源的 J 在两族之间给严格间隔，且源可取立方对称或正整数乘有限有理小立方合集指示。
+  condition: 单切线与紧集的结论采用平方的局部迹、正场读数强度积分及远源局部化工作输入。任意两族版本另采用磁荷符号与两源乘积展开的候选输入，特别是热通道快于两条磁腿的严格幂。
+  scope: 实际方差归一切线的紧集，使用各自原高斯单位。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#单枚非负源分离一条切线与紧集@f09136bba1c7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#额外输入下分离任意两族@f09136bba1c7
+- id: single-positive-source-density
+  kind: conclusion
+  title: 单个正场读数一致逼近连续函数
+  claim: 在实际方差归一切线的紧族上，任意连续实函数可由 A J_X(h)+b 一致逼近，A>0，h 为单个非负光滑紧支源，J 为 E_hX(h)−Var_h X(h) 或 2log E e^{X(h)}−E_hX(h)。源可取立方对称，也可改为正整数乘立方对称的有限有理小立方合集指示。这类紧族上，若两份概率平均的单源读数逐一有序，则两份概率相同。
+  condition: 采用正场平均的压力恢复、磁荷和两源三次项候选输入。另要求存在无界整数距离列 r_j 和 U_j>0，使 c≤K_X(r_je₁)/U_j≤C 在紧族上一致；或在二幂距离有共同 U_j>0、ζ>0 及连续 a_X,c_X、c_X>0，使 K_X(2^je₁)=U_j 2^{-ja_X}(c_X+O(2^{-ζj})) 一致成立。
+  scope: 只在满足所述远处轴向二点条件的紧族上，使用原高斯方差单位。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#条件和结论@770b0e2bc1f4
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#只在一条无界列上可比@770b0e2bc1f4
+- id: two-positive-source-ratio-density
+  kind: conclusion
+  title: 两个正场读数的仿射商一致逼近
+  claim: 在任意实际高斯方差归一切线紧族上，可用 (A₁J_X(h₁)+b₁)/(A₂J_X(h₂)+b₂) 一致逼近任意连续实函数。J 为正场的磁化减方差读数或两倍压力减磁化读数，A_i>0，h_i 为非负光滑紧支源，分母在紧族上有严格正下界。源可取立方对称，或用正整数乘立方对称的有限有理小立方合集指示。
+  condition: 采用正场多标读数、两源压力交叉式、两源三次项及共同正因子逼近的候选输入。
+  scope: 任意紧切线族，无需额外的远处轴向二点比较假设。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#没有二点比较时可以取两个读数之商@770b0e2bc1f4
+- id: finite-negative-index-uniqueness
+  kind: conclusion
+  title: 单向二点商的有限负指数判据
+  claim: 把稠密序列中的每枚非负小窗以 t_j=2^{-j} 重复放 j 次，位置为 ae^{(j+1)²}e₁、1≤a≤j，得到单一预置光滑可积正源 h。任两条异律实际切线 X,Y 的未中心化二点商 K_Y^h/K_X^h，在紧支光滑实测试上有无穷负指数，次序任取。有限网格上将此二点商加高斯空间权、置零对角得矩阵 B(R,k)。若 s_p^-(B) 是第 p 大负本征值的绝对值，缺项补零，则存在固定有限 p 使 liminf_{R→∞}limsup_{k→∞}s_p^-(B)/‖B‖_F=0，与全律唯一等价。
+  condition: 采用单源二点商规范、离对角极限、积分算子收敛、粗细取整及两组标号不等式的候选输入。稠密窗每项反复出现并满足支撑及范数增长限制。实际网格的谱条件待证。
+  scope: 一个比较方向和一列成功粗网格即可。内层取任意充分大的整数倍率，前 p−1 个负本征值可失控。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L60@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-index.md#结论@9266386f223b
+- id: one-sided-pressure-gap-moment-control
+  kind: conclusion
+  title: 单侧压强缺口定量控制高斯窗矩
+  claim: 方差归一网格 X_R 与 X_{kR} 上，用 B_Z(h)=2log E e^{Z(h)}−E_h Z(h)。令 D_B 为正整数 n 乘同一粗胞合集指示的单侧 B 差除以 n² 和盒体积的上确界。写 ε=max(D_B,R^{-1},L_R^{-1})，L_R 为增长盒边长。系数和至多一、平移量至多一的非负高斯窗组合上，压力差至多 Cε^{1/40}。任意固定 m 阶的这些平移高斯窗联合矩差至多 C_m ε^{1/80}，常数与整数倍率无关。可取两个方向中较小的缺口。
+  condition: 采用单掩码比较、严格幂、全正边界臂、GHS 与 Wick 的工作输入。若截断强度 n≤N，在 ε 中另加入充分大常数乘 N^{-8}。原格缺口自身的趋零待证。
+  scope: 有限网格，固定矩阶，使用高斯参考窗及其指定范围的平移。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L61@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-rate.md#一侧压强缺口控制有限网格的全部高斯窗矩@56c0941dbbd9
+- id: off-diagonal-moment-ratio-criterion
+  kind: conclusion
+  title: 离对角偶矩商的渐近半正定判据
+  claim: 令 M_R(A) 为按高斯窗方差一的格胞规范归一的偶点矩。在一枚固定有内点的开盒内取任意多个 l 点表 A_i，全部物理点互异。矩阵非对角项 Q_{ij}=M_{kR}(A_i∪A_j)/M_R(A_i∪A_j)。全律唯一等价于对每个固定 l 存在 C_l，使所有这些表及实权 v 都有 liminf_{R→∞}inf_{k≥1}∑_{i≠j}v_iv_jQ_{ij}≥−C_l∑v_i²。C_l 与点数和最小间距无关。只取 l=1 足以检验二点唯一。
+  condition: 采用分离点矩极限、GKS、Wick 及粗细网格可以任一次序实现两条切线的工作输入。原格所需的矩商下界待证。
+  scope: 有理点与有理权足够，k 为整数，检验在固定开盒及各个固定点数阶上进行。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表@50bdbc1c0fcf
+- id: random-sign-moment-factorization
+  kind: conclusion
+  title: 随机符号全矩表给出矩商正性
+  claim: 对有序切线对 X,Y 和正数 c，在任一有限标集上定义 r(∅)=1、奇数子集 r=0、非空偶子集 r(I)=c^{|I|}M_Y(I)/M_X(I)。若按对称差组成的矩阵 [r(I△J)] 半正定，则 r 是随机符号图样的全矩表。若每个有限标集都满足此条件，互不相交的 l 点组的矩商在切线极限上满足统一对角补偿 C_l=c^{-2l} 的正性检验。
+  condition: 假定所述对称差矩阵在全部有限标集上半正定。矩为互异点的归一切线矩。
+  scope: 指定有序切线对的充分条件。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表@50bdbc1c0fcf
+- id: preset-source-negative-spectrum
+  kind: conclusion
+  title: 预置正场的二点商负谱判据
+  claim: 取在各紧支盒内稠密且每项重复出现的非负光滑窗序列 f_j，以强度 2^{-j} 放在 e^{(j+1)²}e₁，组成单一光滑有界可积源。两网格施加相同物理截断源。把细格与粗格的未中心化二点商乘高斯空间权的几何平均，置零对角，得 B(R,k)。全律唯一等价于 R→∞ 时对所有正整数 k 一致地有 ∑_{λ(B)<0}λ(B)²/‖B‖_F²→0。也可只用最小本征值负部平方作分子。
+  condition: 采用高斯方差归一、分离点矩与严格幂、GKS、GHS、Wick 和粗细网格取整工作输入。预置窗支撑及各阶导数满足原文的增长条件。实际模型的负谱消失待证。
+  scope: 只施加单一预置源的一种强度，截断盒半边长 log(2+R)，矩阵使用未中心化二点。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L63@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-source.md#有限矩阵@5b91a098359e
+- id: overlap-prediction-variance-criterion
+  kind: conclusion
+  title: 同一重叠的单向预测方差判据
+  claim: 两份独立格胞场 X_R、X_{kR} 在增长盒内以同一个粗胞集 A 的指示源分别正倾斜。取 E⊂A，将同一粗胞的两层平均场乘积在 E 内积分为 U_E。记 D(R,k) 为 Var(E[U_E∣X_R])−Var(E[U_E∣X_{kR}]) 在所有嵌套粗胞集上的最大值除以盒体积，则 0≤D≤C。两格趋向同律切线时 D→0，趋向异律切线时 D 的下极限严格为正。因此全律唯一等价于 liminf_{R→∞}limsup_{k→∞}D(R,k)=0。
+  condition: 采用格胞方差规范、分离点矩与严格幂、全正边界单臂上盖、GKS、GHS、Wick 及粗细取整的工作输入。实际原格的方差缺口消失待证。
+  scope: 只需一个差的方向和一列粗格成功，内层为充分大整数倍率。盒边长可按任意指定方式趋于无穷。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L64@0be3d5ab5600
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-variance.md#两层各自知道的重叠@4923e11f35bb

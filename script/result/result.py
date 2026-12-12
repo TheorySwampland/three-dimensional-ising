@@ -7,7 +7,8 @@
 
 Three layers are searched together, each labelled as such:
 
-* record: results distilled by hand into result/record/<name>.yaml, each with its claim, conditions, scope, the
+* record: results distilled into result/record/<name>.yaml by a model or a person, named in the file's extraction,
+  each with its claim, conditions, scope, the
   level of verification its evidence supports, and its locations in the original documents.
 * legacy: a read-only projection of the Phase 1 Finding DAG; it is an old version and was not reviewed again.
 * source: the locatable entries of every original document in the configured sources, that is Markdown headings,
@@ -418,6 +419,25 @@ def findings():
     return violation, note
 
 
+def moved(location):
+    """Where the paragraph that a packet item located by line range now stands, found by the hash of its text in
+    the ledger: the new location, the same one when only other text changed, or None when the paragraph itself
+    changed or the location has no hash."""
+    if not hasattr(moved, "hash"):
+        moved.hash = {e["location"]: e["hash"] for row in ledger() for e in row.get("item_state") or []}
+    base, _, _ = location.partition("@")
+    p = parse(base)
+    if not p or not re.fullmatch(r"L\d+(-L\d+)?", p["anchor"] or "") or base not in moved.hash:
+        return None
+    file = REPOSITORY[p["repository"]] / p["path"]
+    if not file.is_file():
+        return None
+    for item in items_of(f"{p['repository']}/{p['path']}", file.suffix, file.read_text(errors="replace")):
+        if item.hash == moved.hash[base]:
+            return item.location
+    return None
+
+
 def check_location(location, original):
     p = parse(location)
     if not p:
@@ -435,7 +455,13 @@ def check_location(location, original):
     if not p["blob"]:
         note.append(f"location {key}: not pinned; run pin")
     elif not current.startswith(p["blob"]):
-        note.append(f"location {key}: the original changed since it was read; review the record, then pin --refresh")
+        new = moved(location)
+        if new and new != location.split("@")[0]:
+            note.append(f"location {location.split('@')[0]}: the paragraph moved to {new}; pin --refresh relocates it")
+        elif new:
+            note.append(f"location {key}: changed elsewhere, the paragraph itself is unchanged; pin --refresh")
+        else:
+            note.append(f"location {key}: the original changed since it was read; review the record, then pin --refresh")
     return violation, note
 
 
@@ -472,7 +498,10 @@ def command_pin(argument):
             found = original(p["repository"], p["path"])
             if found is None:
                 return location
-            pinned = f"{location.split('@')[0]}@{found[0][:12]}"
+            target = location.split("@")[0]
+            if argument.refresh and p["blob"] and not found[0].startswith(p["blob"]):
+                target = moved(location) or target  # a paragraph that moved is located anew
+            pinned = f"{target}@{found[0][:12]}"
             changed += pinned != location
             return pinned
 
@@ -524,7 +553,7 @@ def render(records, commit):
     """result/RESULT.out.md."""
     out = ["# Result", "",
            "<!-- 由 script/result/result.py build 按 result/record/ 与 config/result.yaml 生成，勿直接修改。 -->", "",
-           "三维临界 Ising 研究结果的人工提炼列表，逐条给出陈述、条件、适用范围、核验程度与原文位置。"
+           "三维临界 Ising 研究结果的提炼记录，逐条给出陈述、条件、适用范围、核验程度、原文位置与提炼者；提炼由模型或人完成，本身不是复核。"
            "列表只做导航，采用结论前回到原文；未提炼的原文与旧版 Finding DAG 用 "
            "`uv run script/result/result.py query <词>` 一并检索，覆盖见 [COVERAGE.out.md](COVERAGE.out.md)。"
            "原文链接指向读取时所在的提交；尚未提交的原文链接到本机文件。", ""]
@@ -564,6 +593,9 @@ def entry(head, record, commit):
     if record.get("duplicate_id"):
         lines += [f"* 与 `{record['duplicate_id']}` 为同一结果"]
     lines += ["* 原文：" + "；".join(link(x, commit) for x in record["source_location_list"])]
+    extraction = head.get("extraction") or {}
+    if extraction:
+        lines += [f"* 提炼：{extraction.get('method', '')}，{extraction.get('model', '')}，{extraction.get('extracted_at', '')}"]
     evidence = (record.get("verification") or {}).get("record_location_list") or []
     if evidence:
         lines += ["* 核验：" + "；".join(link(x, commit) for x in evidence)]
@@ -592,7 +624,7 @@ def coverage(records):
     out = ["# Coverage", "",
            "<!-- 由 script/result/result.py build 生成，勿直接修改。 -->", "",
            "按来源与研究单元统计：原文份数、可定位条目数（Markdown 标题、带标签的 TeX 定理、Lean 定理声明）、"
-           "人工提炼的记录数、被记录引用的原文份数、旧版 Finding DAG 处理过的原文份数，以及原文在提炼后改过的记录数。"
+           "提炼记录数、被记录引用的原文份数、旧版 Finding DAG 处理过的原文份数，以及原文在提炼后改过的记录数。"
            "未被引用的原文只在原文索引中可查；收录目录不等于覆盖。", ""]
     for source in CONFIG["source_list"]:
         docs = {k: v for k, v in document.items() if v[0] == source["name"]}
@@ -685,14 +717,92 @@ def unit_root(unit):
     return repository, str(Path(*parts[:parts.index(unit) + 1]))
 
 
+class Item:
+    """One input item of a packet: a result section, or a paragraph of a long one, at a location of the current
+    version of its document. Its hash is that of its own text, so that it is recognized after the lines around it
+    move, and becomes pending again once its text changes."""
+
+    def __init__(self, location, text, parent):
+        self.location, self.parent = location, parent
+        self.hash = hashlib.sha1(re.sub(r"\s+", " ", text).strip().encode()).hexdigest()[:16]
+
+
+def navigation(text):
+    """Whether a document only navigates: nearly every line other than its headings is a link with a short label,
+    as in a title index. It stays in the source index and is not cut into packets."""
+    lines = [l for l in text.splitlines() if l.strip() and not HEADING.match(l)]
+    if len(lines) < EXTRACTION["navigation"]["line"]:
+        return False
+    rest = EXTRACTION["navigation"]["rest"]
+    link = sum(1 for l in lines if LINK.search(l) and len(LINK.sub("", l).strip(" *-|·,，、;；:：.。")) < rest)
+    return link >= EXTRACTION["navigation"]["share"] * len(lines)
+
+
+def items_of(location, suffix, text):
+    """The input items of a document at location: its result sections, a long one split into its paragraphs and
+    top-level list items located by line range; without result headings, its first heading as one item."""
+    lines = text.splitlines()
+    heads = entries(Path("x" + suffix), text)
+    chosen = [e for e in heads if RESULT_HEADING.search(e[1])]
+    if not chosen and not location.endswith(("/FORUM.md", "/HANDOFF.md", "/RECOVERY.md", "/RESUME.md")):
+        chosen = heads[:1]  # a document without result headings is read whole; a discussion log only where it states results
+    out = []
+    for anchor, title, line, excerpt in chosen:
+        out += paragraphs(location, anchor, lines, line)
+    return out
+
+
+def paragraphs(location, anchor, lines, line):
+    """The items of one section: the section itself, or, when longer than the limit, its paragraphs and top-level
+    list items, each located by line range with the section as parent."""
+    section = f"{location}#{anchor}"
+    if not anchor or line < 1 or line > len(lines):
+        return [Item(section, "\n".join(lines[max(line, 1) - 1:line + 3]), None)]
+    level = len(lines[line - 1]) - len(lines[line - 1].lstrip("#"))
+    end = next((i for i in range(line, len(lines)) if (m := HEADING.match(lines[i])) and len(m.group(1)) <= level),
+               len(lines))
+    body = lines[line:end]
+    if len(body) <= EXTRACTION["section"]:
+        return [Item(section, "\n".join(lines[line - 1:end]), None)]
+    out, start = [], None
+    for i, text in enumerate(body + [""], start=line + 1):
+        new_block = not text.strip() or re.match(r"^[*+-] |^\d+[.)] |^#{1,6} ", text)
+        if new_block and start is not None:
+            where = f"{location}#L{start}-L{i - 1}" if i - 1 > start else f"{location}#L{start}"
+            out.append(Item(where, "\n".join(lines[start - 1:i - 1]), section))
+            start = None
+        if text.strip() and start is None:
+            start = i
+    return out or [Item(section, "\n".join(body), None)]
+
+
+def state():
+    """What earlier work covers: (hashes of the items a packet recorded or skipped, locations so handled, locations
+    that records cite). An item a packet left unresolved stays pending."""
+    handled, place = set(), set()
+    for row in ledger():
+        for entry in row.get("item_state") or []:
+            if entry.get("action") in ("record", "skip"):
+                handled.add(entry["hash"])
+                place.add(entry["location"])
+    cited = {x.split("@")[0] for _, _, r in load_records() for x in r.get("source_location_list") or []}
+    return handled, place, cited
+
+
+def pending(items, handled, place, cited):
+    """The items not yet covered: neither handled by a packet (by text, or by location for a whole section), nor
+    cited by a record, nor inside a section handled or cited as a whole."""
+    return [i for i in items if i.hash not in handled and i.location not in cited and
+            not (i.parent and (i.parent in place or i.parent in cited)) and i.location not in place]
+
+
 def command_packet(argument):
     repository, root = unit_root(argument.unit)
     base = REPOSITORY[repository]
     entry = next((base / root / n for n in ("ATTEMPT.md", "ENTRY.md", "README.md") if (base / root / n).is_file()), None)
     if entry is None:
         raise SystemExit(f"{argument.unit}: no entry document")
-    cited = {(parse(x) or {}).get("path") for _, _, r in load_records() for x in r.get("source_location_list") or []}
-    done = {item.split("#")[0] for row in ledger() for item in row.get("item", [])}
+    handled, place, cited = state()
     order = []
 
     def follow(document, depth):
@@ -711,35 +821,38 @@ def command_packet(argument):
 
     follow(entry, 1)
     order.append(f"{root}/{entry.name}")
-    items, documents = [], []
+    items, documents, version = [], [], {}
     for key in order:
-        if key in cited or f"{repository}/{key}" in done:
-            continue
         file = base / key
-        heads = entries(file, file.read_text(errors="replace"))
-        chosen = [e for e in heads if RESULT_HEADING.search(e[1])]
-        if not chosen and file.name not in ("FORUM.md", "HANDOFF.md", "RECOVERY.md", "RESUME.md"):
-            chosen = heads[:1]  # a document without result headings is read whole; a discussion log only where it states results
-        if not chosen:
+        data = file.read_bytes()
+        text = data.decode("utf-8", "replace")
+        if navigation(text):
             continue
-        if documents and (len(documents) >= EXTRACTION["document"] or len(items) + len(chosen) > EXTRACTION["item"]):
+        todo = pending(items_of(f"{repository}/{key}", file.suffix, text), handled, place, cited)
+        room = EXTRACTION["item"] - len(items)
+        if not todo:
+            continue
+        if documents and (len(documents) >= EXTRACTION["document"] or room <= 0):
             break
         documents.append(key)
-        items += [f"{repository}/{key}#{e[0]}" for e in chosen[:EXTRACTION["item"]]]
+        version[f"{repository}/{key}"] = blob(data)
+        items += todo[:room]  # the rest of a long document goes into the next packet
     if not items:
         print(f"{argument.unit}: nothing left to pack")
         return 0
-    number = 1 + sum(1 for row in ledger() if row["unit"] == argument.unit) + \
-        len(list(PACKET.glob(f"{argument.unit}-*.md"))) if PACKET.exists() else 1
-    name = f"{argument.unit}-{number:02d}"
-    while (PACKET / f"{name}.md").exists():
+    taken = {p.stem for p in PACKET.glob(f"{argument.unit}-*.md")} | {row["packet"] for row in ledger()}
+    number = 1
+    while f"{argument.unit}-{number:02d}" in taken:
         number += 1
-        name = f"{argument.unit}-{number:02d}"
+    name = f"{argument.unit}-{number:02d}"
     text = (ROOT / "template" / "result-packet.md").read_text().format(
         packet=name, unit=argument.unit, repository_path=Path(base).relative_to(RESEARCH).as_posix(),
-        count=len(items), items="\n".join(f"* `{x}`" for x in items))
+        count=len(items), items="\n".join(f"* `{i.location}`" for i in items))
     PACKET.mkdir(parents=True, exist_ok=True)
     (PACKET / f"{name}.md").write_text(text)
+    (PACKET / f"{name}.json").write_text(json.dumps(
+        {"item": [{"location": i.location, "hash": i.hash, "parent": i.parent} for i in items], "version": version},
+        ensure_ascii=False, indent=1) + "\n")
     print(f"result/packet/{name}.md: {len(documents)} documents, {len(items)} items")
     return 0
 
@@ -826,8 +939,14 @@ def command_ingest(argument):
     file.write_text(yaml.safe_dump(head, allow_unicode=True, sort_keys=False, width=1000))
     clock = json.loads((out / "time.json").read_text()) if (out / "time.json").exists() else {}
     action = Counter(d["action"] for d in data["disposition"])
+    side = PACKET / f"{argument.packet}.json"
+    hashes = {x["location"]: x["hash"] for x in json.loads(side.read_text())["item"]} if side.exists() else {}
+    by_item = {d["item"].strip("`"): d["action"] for d in data["disposition"]}
     row = {"packet": argument.packet, "unit": unit, "model": EXTRACTION["model"], "effort": EXTRACTION["effort"],
-           "item": [d["item"] for d in data["disposition"]], "record": action["record"], "skip": action["skip"],
+           "item": [d["item"] for d in data["disposition"]],
+           "item_state": [{"location": loc, "hash": h, "action": by_item.get(loc, "unresolved")}
+                          for loc, h in hashes.items()],
+           "record": action["record"], "skip": action["skip"],
            "unresolved": action["unresolved"], "result": len(data["result_list"]), "usage": usage(out / "events.jsonl"),
            "minute": round((clock.get("finished", 0) - clock.get("started", 0)) / 60, 1) if clock else None,
            "ingested_at": now}
