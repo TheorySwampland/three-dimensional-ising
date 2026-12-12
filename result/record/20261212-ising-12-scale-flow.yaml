@@ -1,0 +1,129 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T20:00:53+08:00'
+result_list:
+- id: hardy-intersection-convergence-obstruction
+  kind: route
+  title: 方向和单个谱的收敛不足以控制 Hardy 交
+  claim: 两份截锥模条带乘子的方向趋同及各自谱的收敛，不足以推出两个 Hardy 乘法值域交的正交投影强收敛到共向极限的投影。原文援引圆群及 Lorentz 算子反例，并在实际磁切线上的强收敛中使用完整的 Poincaré 几何与局域图输入。
+  scope: 排除仅凭变动方向及单个谱收敛推出投影强收敛的抽象算子路线。所引反例的范围为抽象算子模型。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L3@90fff6cf8341
+- id: concentric-angular-score-limit
+  kind: conclusion
+  title: 同心角分数的全半径极限
+  claim: 固定三维最近邻、单位键、精确临界、零场、无限体积自由态的一枚实际磁切线 X，使用增广网，轴距二点函数归一为 K_X(1)=1。令 X_R=σ_{log R}X，其中 σ 是伸缩作用。γ_m 是单位盘中心第 m 阶调和导数的模四分之一次幂向量的范数平方，m=0 取普通中心。对任意 φ∈C_c([0,∞))，当 R→∞ 时，Σ_{m≥0}φ(m/R²)K_X(R)γ_m(X_R) 趋于 2√π∫₀^∞φ(u)‖e^{uκ/2}u_u‖² du/√u。这里 u_s=J[e^{−M²/(4s)}]，M 为磁质量变量，J 为单磁质量等距嵌入，κ=Λ² 为内部长度平方。φ 也可取固定有界区间的指标或任意固定正率的指数衰减权。
+  condition: 合用 06 盘外交 (1)、Hardy 交 (1)–(6)、复旋转 (1)，本端近向指数图 (1)–(5)、公共倍数强收敛 (1)、强插值 (1)–(7)、角谱测度 (1)–(5)、复角参数 (1)–(5) 和各自候选前提。强收敛使用完整的 Poincaré 几何与局域图输入。近向公共倍数用了实空间交、复 Lorentz 旋转及特定的局域图核，均依所列上游的候选结论。
+  scope: 同一枚实际磁切线内遍历全部实半径的极限。按 m/R² 对角分数加权求和，包含零阶。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L7-L17@90fff6cf8341
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L3@90fff6cf8341
+- id: two-variable-angular-window-gram-limit
+  kind: conclusion
+  title: 双变量角窗的 Gram 核极限
+  claim: 固定三维最近邻、单位键、精确临界、零场、无限体积自由态的一枚实际磁切线 X，使用增广网并取 K_X(1)=1。令 b_R(p,q) 为半径 R 的盘的模四分之一次幂磁向量，在零面相对盘心坐标 (−R(p+q)/2,−iR(p−q)/2) 处的双变量全纯延拓。对任何有限组固定参数 Re t>0、|q|<1，当 R→∞ 时，向量 b_R(1−t/R²,q) 的 Gram 核收敛到向量 e^{Q_y/2}Ψ(u_y=i(1−q),v_y=it,x=0) 的 Gram 核。这里 Q_y 为正 y 光方向的截锥荷，Ψ 为复时空点处的磁波，u_y=t_phys−y，v_y=t_phys+y。单参数先靠边时的范数平方下界因此达到等号，并给出极限。
+  condition: 合用 06 盘外交 (1)、Hardy 交 (1)–(6)、复旋转 (1)，本端近向指数图 (1)–(5)、公共倍数强收敛 (1)、强插值 (1)–(7)、角谱测度 (1)–(5)、复角参数 (1)–(5) 和各自候选前提。复角参数稿采用双圆盘延拓、同向截锥因子 (1)–(5)、角谱 (1)–(5)、整锥标准质量极限 (3) 和各自候选前件。
+  scope: 同一枚实际磁切线内的全实半径极限。参数固定于 Re t>0、|q|<1，收敛指任意有限复线性组合的范数收敛。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L23-L30@90fff6cf8341
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L3@90fff6cf8341
+- id: angular-boundary-iterated-kernel-limit
+  kind: conclusion
+  title: 双角参数靠边的迭代核极限
+  claim: 固定三维最近邻、单位键、精确临界、零场、无限体积自由态的一枚实际磁切线 X，使用增广网，轴距二点函数满足 K_X(1)=1。令 b_R(p,q) 为半径 R 的盘的模四分之一次幂磁向量在零面相对盘心坐标 (−R(p+q)/2,−iR(p−q)/2) 处的双变量全纯延拓。固定 Re z>0、Re w>0 和 0<α<2π，令 ϑ=π−α/2。先令 R→∞，再令 ε↓0，则 ‖b_R(1−z/(R²ε),e^{iα}(1−εw))‖² 的迭代极限等于 K_ϑ(2√(Re z Re w))，其中 K_ϑ 是角层 ϑ 的整锥标准磁质量条带核，允许为零。α=0 时同一迭代极限由实际二点函数 K_X 在同一距离处给出。
+  condition: 合用 06 盘外交 (1)、Hardy 交 (1)–(6)、复旋转 (1)，本端近向指数图 (1)–(5)、公共倍数强收敛 (1)、强插值 (1)–(7)、角谱测度 (1)–(5)、复角参数 (1)–(5) 和各自候选前提。复角参数稿采用双圆盘延拓、同向截锥因子 (1)–(5)、角谱 (1)–(5)、整锥标准质量极限 (3) 和各自候选前件。对全部固定参数取等的前提由双变量角窗的 Gram 核极限给出。
+  scope: 同一枚实际磁切线内，先取全部实半径的极限，再让 ε 从正侧趋零。z、w 与角度逐个固定。原文未预设关于 α 的连续性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L40-L47@90fff6cf8341
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L23-L30@90fff6cf8341
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L3@90fff6cf8341
+- id: angular-band-gap-limit
+  kind: conclusion
+  title: 固定角带上的严格差与伸缩固定判据
+  claim: 固定三维最近邻、单位键、精确临界、零场、无限体积自由态的一枚实际磁切线 X，使用增广网并取轴距二点函数 K_X(1)=1。令 X_R=σ_{log R}X。以 γ_m 表示盘中心第 m 阶调和导数的模四分之一次幂向量的范数平方，以 B_m 表示相应的二点几何上盖，即将 [z^m]K(2sinθ√(1−z)) 对 0<θ<π 取几何平均，其中 K 是所读切线的轴距二点函数。对预先固定的 0<a<b<∞，当 R→∞ 时，K_X(R)Σ_{aR²≤m≤bR²}(B_m(X_R)−γ_m(X_R)) 趋于 2√π∫_a^b A(u/2)(1−‖F_{u/2}(−i)‖²)du/√u。这里 A(s)=|o_s(−i)|²，o_s 是下半平面外函数，实边模平方为 ‖u_{s(1+t²)}‖²，且在负虚轴上取正值。F_s(t)=e^{istκ}u_{s(1+it)}/o_s(t)，u_z=J[e^{−M²/(4z)}]，J 为单磁质量等距嵌入，M 为磁质量变量，κ=Λ² 为内部长度平方。积分为零当且仅当 X 整场在伸缩下固定。每枚非固定切线在每个这样的角带上都有严格正的极限差。
+  condition: 合用 06 盘外交 (1)、Hardy 交 (1)–(6)、复旋转 (1)，本端近向指数图 (1)–(5)、公共倍数强收敛 (1)、强插值 (1)–(7)、角谱测度 (1)–(5)、复角参数 (1)–(5) 和各自候选前提。差式使用同心角分数极限与角谱稿 (3)，并采用调和导数几何上盖和纤维稿 (2)。
+  scope: 同一枚实际磁切线内的全实半径极限。对预先固定的正角带 a≤m/R²≤b 求和。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L51-L62@90fff6cf8341
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L3@90fff6cf8341
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L7-L17@90fff6cf8341
+- id: fixed-mode-vanishing-obstruction
+  kind: route
+  title: 逐阶消失不足以封闭角带差
+  claim: 在三维最近邻、单位键、精确临界、零场、无限体积自由态的实际磁切线上，令 K_X 为归一轴距二点函数、X_R 为 X 的半径 R 伸缩、γ_m 为中心角分数、B_m 为相应几何上盖。每个固定 m 的 K_X(R)γ_m(X_R) 趋零，不能推出任意预先固定的正角带 a≤m/R²≤b 上的归一上盖差 K_X(R)Σ_{aR²≤m≤bR²}(B_m(X_R)−γ_m(X_R)) 趋零。要使所有实际磁切线整场伸缩固定，原文给出的充分检验是对每枚切线在一个固定角带上证明该差的下极限为零，原文尚无所需上盖。
+  condition: 所述充分检验依赖同一行段的固定角带差公式及其零差判据。合用 06 盘外交 (1)、Hardy 交 (1)–(6)、复旋转 (1)，本端近向指数图 (1)–(5)、公共倍数强收敛 (1)、强插值 (1)–(7)、角谱测度 (1)–(5)、复角参数 (1)–(5) 和各自候选前提。
+  scope: 逐阶消失指 m 独立于 R。所缺上盖针对单枚实际磁切线内随 R² 移动的整条固定角带。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L51-L62@90fff6cf8341
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/limit.md#L3@90fff6cf8341
+- id: fixed-wave-remainder-obstruction
+  kind: route
+  title: 固定波的一阶小余项无法直接用于横向大推进
+  claim: 对三维最近邻单位键、精确临界、零场、无限体积自由态的一枚实际磁切线，使用增广网。当磁波同时向横向作大推进时，两份单侧截锥荷在此极限都处在有限非零阶。固定输入磁波的一阶展开所给的小余项不能直接用于该随推进变化的磁波。
+  condition: 采用 02 单侧截锥 (1)–(3)、每条切线的二阶矩、有界剖面及其上游。所比较的一阶输入为 02 固定波一阶 (1)。
+  scope: 同一枚实际磁切线内，同时作横向大推进的磁波及其两份截锥荷。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/strip.md#L3@7368423aaa9f
+- id: nested-modular-strip-contraction
+  kind: conclusion
+  title: 嵌套 Tomita 实空间的模条带收缩
+  claim: 令 G(A) 为 Tomita 标准实空间，Δ_A 为其模算子，K_A=−logΔ_A/(2π)。若 G(D)⊂G(C)⊂G(W)，则实轴上定义的 U_{W,D}(z)=e^{−izK_W}e^{izK_D} 有 −π<Im z<0 的全纯收缩延拓。条带上有 U_{W,D}(z)=U_{W,C}(z)U_{C,D}(z)，中点满足 U_{W,D}(−iπ/2)Δ_D^{1/4}v=Δ_W^{1/4}v，对每个 v∈G(D) 成立。
+  scope: 同一 Hilbert 空间中按 G(D)⊂G(C)⊂G(W) 嵌套的 Tomita 标准实空间。中点恒等式适用于 v∈G(D)。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/strip.md#L7-L19@7368423aaa9f
+- id: nested-strip-small-window-identity
+  kind: conclusion
+  title: 模条带中点恒等式适用于小窗极限向量
+  claim: 令 G(D)⊂G(C)⊂G(W) 为嵌套的 Tomita 标准实空间，Δ_A 为相应模算子，K_A=−logΔ_A/(2π)。对取小窗极限所得的模四分之一次幂向量，条带中点恒等式仍成立。把实轴乘积 e^{−izK_W}e^{izK_D} 的全纯收缩延拓在 z=−iπ/2 处作用于 D 的四分之一次幂向量，得到同一输入对应的 W 的四分之一次幂向量。
+  scope: 嵌套标准实空间的条带中点，适用于已经由小窗极限得到的四分之一次幂向量。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/strip.md#L21@7368423aaa9f
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-12-scale-flow/strip.md#L7-L19@7368423aaa9f

@@ -1,0 +1,51 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T19:58:12+08:00'
+result_list:
+- id: holomorphic-boundary-gluing
+  kind: conclusion
+  title: 矩形上下边中点的比较
+  claim: 设 S>8 且 e^S=c₀N^{2κ}。在矩形 |Re z|≤S、0≤Im z≤π 中，如果 F_P、F_Z 分别给出外侧和中央的下边近似，并在整条上边共同近似 f_π，则下边实值目标 f₀ 与上边实值目标 f_π 的中点值满足 |f₀(0)−f_π(0)|≤C(Ne^{−S}+q^{−ν/3})，其中 q^{−ν} 是 F_P 的下边近似误差。
+  condition: F_P、F_Z 在矩形内部全纯，连续到边，模至多 q^B，B 固定。实值函数 f₀、f_π 的绝对值有固定上盖。整条上边两函数与 f_π 的差的模至多 q^{−J}，J 可事先取得比 B 充分大。下边 |Re z|≤6 时 F_Z 严格实，与 f₀ 的差的模至多 q^{−J}。F_Z 在整条上边也严格实。下边 2≤|Re z|≤S 时 F_P 与 f₀ 的差的模至多 q^{−ν}，其中 0<ν<1 固定。
+  scope: 估计比较所给矩形的上下边中点。原文未假定一般算子在快度方向可微。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity/glue.md#L40-L49@9229551654dc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity/glue.md#L34@9229551654dc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity/glue.md#L36@9229551654dc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity/glue.md#L37@9229551654dc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity/glue.md#L38@9229551654dc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity/glue.md#L58-L59@9229551654dc
+- id: null-plane-contact-extension
+  kind: conclusion
+  title: 跨过源点零坐标平面的磁词配对消失
+  claim: 设 p 是源点，W(p) 是其向量值分布读数，Ω 是真空向量。对有限长时空磁词 T=φ(f₁)⋯φ(fₙ)，用第二槽线性的内积定义 ℒₚ(T)=⟨W(p),TΩ⟩−⟨T*Ω,W(p)⟩。若各窗均避开 u=uₚ 时该配对消失，则在给定的加权范数估计下，对所有支撑互相严格类空且各自与 p 严格类空的光滑紧支窗，均有 ℒₚ(T)=0，包括支撑接触或跨过 u=uₚ 的窗。
+  condition: 写相位 au+bv−ky，2ab=M²+k²，E=1+(a+b)/√2。对每个 p，有固定的 m≥0 和 0≤s≤1/2，使 ‖E^{−s}(1+b)^{−m}W(p)‖≤C。假定各窗支撑均避开 u=uₚ、互相严格类空且各自与 p 严格类空时，ℒₚ(T)=0。原文以归一后的「07 比值 (2)」记录为估计的例子，取 W(p)=ib e^{i(auₚ+bvₚ−kyₚ)}w，外测度 db dk/b，滑动上幂 β<3/4，且 ‖𝟙_{M≤L}w‖≤CL^{β−1/2+η} 于 L≥1。该例取 0<η<1/20、(β+η)/2<s<1/2 及足够大的 m。
+  scope: 适用于有限长时空磁词的真空配对。整组窗和 p 可各自作任意小的独立平移，条件是严格分隔仍成立。各点满足同一固定判别时，可对 p 作实光滑紧支总窗积分，测试窗与总窗逐点严格类空即可。加权估计可作为极限网读数的独立输入。对满足共同估计的列在光滑图测试上的极限，须保持同一配对上盖。归一读数例的估计无需 b 的正下界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity/contact.md#输入与结论@bbf9b0c3b9a3
+- id: parabolic-horn-conditional-expectation
+  kind: conclusion
+  title: 抛物角域与对侧半平面的条件期望界
+  claim: 在零时面坐标 (x,y) 中，给定 d,T>0，置 P={x>d，y²<Tx}、L={x<−d}、H=1+√(T/d)。以 π 记真面磁迹律，以 X_{P∪L} 记两片上的磁记录。对 P 上实值有界面记录函数 f，令 𝒢(f,f) 为将 f 的支撑向左平移 d/2 后，该读数与其关于 x=0 的镜像读数的乘积期望。若实向量 Z∈L²(π) 对 f 与 L 上实值有界面记录函数 g 的乘积满足 |⟨Z,fg⟩|≤ε√𝒢(f,f)‖g‖₂，则 ‖𝔼[Z∣X_{P∪L}]‖₂≤ε exp(CH)，C 与 X,d,T 无关。
+  condition: 乘积配对估计须对所述两片上的实值有界面记录函数 f,g 成立。原文引用 t16w 稿 (6) 作为应用输入，取该稿中 Z_R 的虚部，第二份四分之一圈映射为收缩，ε=C_F R^{−γ}d^{−2m}，并保留该稿对 F、d 及谱参数的条件。
+  scope: 允许互换方向或任意减小两片。只在第一侧要求镜像范数，适用范围包括无界的 P 和 L。应用中以相距 δ 的波替换极点波时，δ 只加到最终的条件期望界。给定任意 γ′>0，若 T≤cd(log R)²，可先固定充分小的 c>0，使 exp(CH)=O(R^{γ′})。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-11-scale-rigidity/horn.md#结论@21435e4c2ad6

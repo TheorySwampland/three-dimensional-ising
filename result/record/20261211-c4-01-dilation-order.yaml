@@ -1,0 +1,122 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T19:51:02+08:00'
+result_list:
+- id: two-copy-path-identity
+  kind: conclusion
+  title: 双副本的路径积分恒等式
+  claim: 设 V 是自旋顶点集，M(h)=E exp(h·σ)，G_{oi}=E[σ_oσ_i]。从 o 到 i 的路径测度 W_{oi} 总质量为 G_{oi}，路径反转给出 W_{io}。以 W_{oi}[·] 表示对路径构造中的一对配置 A、B 积分，则对任意 h,g∈ℂ^V，有 (∂_o M)(h)M(g)+M(h)(∂_o M)(g)=∑_i(h_i+g_i)W_{oi}[exp(h·A+g·B)]。对多项式或闭立方上 C¹ 的 F、H，有 E[σ_oF]EH+EF E[σ_oH]=∑_i W_{oi}[∂_iF(A)H(B)+F(A)∂_iH(B)]，左侧函数在自旋上取值。对独立副本 σ、τ 和联合多项式 P，相应公式为 E[(σ_o+τ_o)P(σ,τ)]=∑_i W_{oi}[(∂_{A_i}+∂_{B_i})P(A,B)]。差表只用一份条件乘积律。
+  scope: V 上的自旋体系及其路径测度。联合函数的延拓陈述针对联合多项式。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/phase/path.md#定理@334e3c6b6a4d
+- id: common-short-distance-subsequence
+  kind: conclusion
+  title: 排名归一化与共同非零短距子列
+  claim: 对实际切线的正倍数 X、Y，令 λ_{n,Z}(f) 为场 Z 在窗 f 上的第 n 个倒根，m(X,Y)=sup_{f,n≥1}λ_{n,X}(f)/λ_{n,Y}(f)，其中 f 遍取非负非零光滑紧支窗。记 g_Z(r) 为二点尺度函数。只要 sup_r g_X(r)/g_Y(r) 有限，即可换单位使 m(X,Y)=1。同一场的两个固定空间倍率适用此归一化，包括互换比较方向。对这两个固定倍率，总能沿同一列 l↓0，以 c_l=g_X(l) 为共同单位，使 X(l·)/c_l 和 Y(l·)/c_l 都收敛到非零极限。
+  condition: 排名归一化的充分条件为 sup_r g_X(r)/g_Y(r)<∞。
+  scope: 共同非零短距极限的提取针对同一实际切线的两个固定空间倍率，沿共同子列成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/rank/transfer.md#L7-L24@1361c202144e
+- id: signed-count-transfer
+  kind: conclusion
+  title: 扣除相同局部根数后的有号比较
+  claim: 令 M_Z(w)=E exp(iZ(w))，H_Z(w)=ℒ_Z(sin Z(w))，磁荷规范为 ℒ_Z(Z(f))=∫f。对非根实窗定义 J_Z(w)=H_Z(w)/M_Z(w) 及 k_Z(w)=⌊arg(M_Z(w)+iH_Z(w))/π+1/2⌋，辐角从零连续提升。取有限多个非负非零光滑紧支小窗 h_j，若它们在共同短距极限 X₀、Y₀ 下均非根，且逐个满足 k_{X₀}(h_j)=k_{Y₀}(h_j)，则任取非负光滑紧支宏观窗 v_j，有 k_X(∑_j J_{X₀}(h_j)v_j)≤k_Y(∑_j J_{Y₀}(h_j)v_j)。两边还可各加入同一非负光滑紧支窗。
+  condition: X、Y 为实际切线的正倍数。对非负非零光滑紧支窗和全部排名取倒根比上确界，有 m(X,Y)=1。沿同一列 l↓0，以 c_l=g_X(l) 为共同单位，X(l·)/c_l→X₀、Y(l·)/c_l→Y₀，两极限非零。
+  scope: 依赖选定的共同短距子列。每个小窗必须同时非根且局部有号计数相等，所得两个宏观实窗也必须同时非根。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/rank/transfer.md#L26-L46@1361c202144e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/rank/transfer.md#L7-L24@1361c202144e
+- id: short-distance-quotient-order
+  kind: conclusion
+  title: 共同短距极限的磁荷商次序与负值界
+  claim: 记 J_Z(h)=ℒ_Z(sin Z(h))/E exp(iZ(h))，磁荷规范为 ℒ_Z(Z(f))=∫f。有号计数 k_Z(h) 由 E exp(iZ(h))+iℒ_Z(sin Z(h)) 从零连续提升的辐角除以 π、加 1/2 后向下取整。对共同短距极限 X₀、Y₀，取在两场下均非根且 k_{X₀}(h)=k_{Y₀}(h) 的非负非零光滑紧支小窗 h。写 a=J_{X₀}(h)、b=J_{Y₀}(h)，则 a≤b。若 b<0，反向全部排名的最优倒根比 D=m(Y,X) 有限，且 a≤Db。即使负的 b 接近零，该界仍无加性损失。
+  condition: X、Y 为实际切线的正倍数，m(X,Y)=1，其中 m 是对非负非零光滑紧支窗和全部排名取倒根比上确界。沿同一列 l↓0，以 c_l=g_X(l) 为共同单位，X(l·)/c_l→X₀、Y(l·)/c_l→Y₀，两极限非零。
+  scope: 适用于选定共同短距子列中的同时非根、局部有号计数相等的小窗。乘法界和 D 有限的结论要求 b<0。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/rank/transfer.md#L26-L46@1361c202144e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/rank/transfer.md#L7-L24@1361c202144e
+- id: negative-quotient-macroscopic-order
+  kind: conclusion
+  title: 由负磁荷商得到的宏观有号比较
+  claim: 令 M_Z(w)=E exp(iZ(w))，H_Z(w)=ℒ_Z(sin Z(w))，磁荷规范为 ℒ_Z(Z(f))=∫f。设 J_Z=H_Z/M_Z，k_Z 为将 M_Z+iH_Z 从零连续提升的辐角除以 π、加 1/2 后向下取整所得的有号计数。若存在非负非零光滑紧支小窗 h，在共同短距极限 X₀、Y₀ 下均非根且 k_{X₀}(h)=k_{Y₀}(h)，并有 J_{Y₀}(h)<0，则取 ξ=J_{X₀}(h)/J_{Y₀}(h)，有 k_X(u−ξv)≤k_Y(u−v)，其中 u、v 为非负光滑紧支宏观窗。ξ 也可取所有这种比值的下确界。
+  condition: X、Y 为实际切线的正倍数。对非负非零光滑紧支窗和全部排名取倒根比上确界，有 m(X,Y)=1。沿同一列 l↓0，以 c_l=g_X(l) 为共同单位，X(l·)/c_l→X₀、Y(l·)/c_l→Y₀，两极限非零。至少有一个符合局部计数条件的小窗使 J_{Y₀}(h)<0。
+  scope: 比值取自选定的共同短距极限。任取所得比值或取其下确界时，宏观比较均只在两个最终实窗同时非根处读取。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/rank/transfer.md#L26-L46@1361c202144e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/rank/transfer.md#L7-L24@1361c202144e
+- id: strict-regularized-root-order
+  kind: conclusion
+  title: 有限二分能量正源的严格倒根序
+  claim: 对任一对共同非零短距极限 X₀、Y₀，取非零正 Radon 测度 ν，固定偶数 p≥4，且两场的二分能量 E_{p,Z}(ν)=∑_j∑_{Q∈𝒟_j}(g_Z(2^j)ν(Q))^p 均有限，其中 𝒟_j 是边长 2^j 的二分立方体层，g_Z 是二点核的正平方根。对光滑截断窗 u，将场 Z 的特征函数 M_Z(tu) 乘以 exp(∑_{1≤i≤p/2}t^{2i}[s^{2i}](−log M_Z(su)))，先截断 ν 再磨光，取局部一致极限得到 ν 的正则化配分。以其第 k 个正根的倒数为 λ_{k,Z}(ν)，则每个 k≥1 都有 λ_{k,X₀}(ν)<λ_{k,Y₀}(ν)。
+  condition: 宏观场对 X、Y 是实际切线的正倍数，满足短距代换的设定，m(X,Y)=1、D=m(Y,X)>1。m 是对非负非零光滑紧支窗和全部排名取倒根比上确界。X₀、Y₀ 沿同一列 l↓0 以 c_l=g_X(l) 为共同单位取得。ν 为非零正 Radon 测度，某个固定偶数 p≥4 使 E_{p,X₀}(ν)、E_{p,Y₀}(ν) 均有限。
+  scope: 适用于任一对按上述共同单位取得的非零短距极限。源允许无穷方差及无穷总质量。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/annulus.md#结论@d1e6a0dc0e8e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/rank/transfer.md#L7-L24@1361c202144e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/canonical.md#陈述@8708800cc7eb
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/power.md#记号与结论@1ee019173b4b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/trial.md#结论@8f1ff7ff14bd
+- id: annular-circle-subexponential-lower-bound
+  kind: conclusion
+  title: 孤立正根周围的圆周次指数下界
+  claim: 在逐层加入外壳的原格构造中，记 M(tu_j) 为第 j 层累计窗的特征函数，m_* 为起始归一化因子，m_i 为第 i 层的自由壳归一化因子。令 Φ_j(t)=M(tu_j)/(m_*∏_{i=j₀}^{j−1}m_i)。在围绕所选正根的圆盘 𝓑 的边界上，有 inf_{t∈∂𝓑}|Φ_j(t)|≥c exp[−o(j)]，其中 c>0。指数中的 o(j) 可取为固定常数加 ∑_{i=j₀}^{j−1}e_i，且 e_i→0 对所有格表一致。
+  condition: 在偶数 p≥4 的有限二分能量设定下，固定两场之一和该场正则化配分的一枚单纯正根 y。在 |t|≤T 内取以 y 为中心的小闭圆盘 𝓑，使略大的圆盘仍只含这一枚根且不含零。原格条件分解使用最近邻 Markov 性和给定内壁后的内外独立。
+  scope: 适用于所选正根周围的固定圆周，以及逐层归一化后的原格配分函数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/annulus.md#L103-L118@d1e6a0dc0e8e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/annulus.md#L120-L127@d1e6a0dc0e8e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/annulus.md#结论@d1e6a0dc0e8e
+- id: fixed-power-sum-gap
+  kind: route
+  title: 任意固定倒根幂和有相对上盖时排除最优比趋一
+  claim: 令 λ_{k,Z}(f) 为场 Z 对窗 f 的第 k 个倒根，S_{q,Z}(f)=∑_{k≥1}λ_{k,Z}(f)^q。对每个固定实数 q≥2 和 B<∞，存在 δ_{q,B}>0，使对所有充分晚的场对 (X_n,Y_n)、所有非零非负光滑窗 f 和所有排名 k，若 S_{q,X_n}(f)≤Bλ_{k,X_n}(f)^q，则 λ_{k,X_n}(f)/λ_{k,Y_n}(f)≤1−δ_{q,B}。尤其在固定有界排名的最优比列上，以首根为单位，每一个固定幂和都必须发散。排名本身发散时，固定幂和的相对上盖条件必然失败。
+  condition: 实际切线对 (X_n,Y_n) 满足全尺度双向二点可比，共同乘正系数使 g_{X_n}(1)=1。存在固定宏观场对 (X,Y) 满足 m(X,Y)=1、D=m(Y,X)>1，其中 m 为对非负非零光滑紧支窗和全部排名取倒根比上确界。任取 r_n>0，任何共同重标度极限 (X_n(r_n·)/g_{X_n}(r_n),Y_n(r_n·)/g_{X_n}(r_n))→(X*,Y*) 均为 (X,Y) 的共同短距极限，必要时沿任意子列理解。
+  scope: 间隙对每个固定 q、B 一致，适用于充分晚的场对及满足相对上盖的所有窗和排名。有界排名下固定幂和发散的极限、排名发散的极限均仍待排除。长距极限是否属于共同短距极限仍是应用条件。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/annulus.md#对任意固定幂和的排除@d1e6a0dc0e8e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/profile.md#全排名最优比列@3316a1aa94b0
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/canonical.md#陈述@8708800cc7eb
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-c4-01-dilation-order/terminal/annulus.md#结论@d1e6a0dc0e8e

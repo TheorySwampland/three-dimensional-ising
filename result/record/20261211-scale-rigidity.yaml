@@ -1,0 +1,173 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T20:05:47+08:00'
+result_list:
+- id: scale-failure-scalar-response
+  kind: conclusion
+  title: 非尺度协变蕴含非零标量外响应
+  claim: 若紧集中的单位轴距二点归一实际磁场切线有一枚非尺度协变，则至少有一枚实际切线 X 带有非零线性外响应 H。H 定义在所有有界区的平方可积读数上，中心化，且在翻号、平移和正交变换下不变。对读自任意球 B_R 的 F，设 ℰ_R 为开球外资料，则 H(E[F | ℰ_R])=H(F)，且对所有 R>0 有 |H(F)|≤C_H R³ E|F|，其中 C_H 与球及 F 无关。
+  condition: 实际磁场切线集在单位轴距二点归一下紧，存在非尺度协变的实际切线。使用开壳分隔和无穷远解析性，后者给出分离磁点矩阵元的实解析性。
+  scope: 非零外响应仅要求在切线集中存在一枚，承载它的切线可以与非尺度协变的见证不同。该外响应的存在是全律选择失败的必要条件，原文也允许全律已唯一而该空间仍非零。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/mirror/cycle.md#判据@3718b10b4335
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/mirror/infinity.md#设定和结论@63d373e82149
+- id: selection-failure-scalar-dimension
+  kind: conclusion
+  title: 尺度律下全律选择失败的外响应维数下界
+  claim: 若单位轴距二点归一的实际磁场切线各自有尺度律，而实际切线的全律选择仍失败，则每枚切线 X 的标量外响应空间至少二维。该空间由定义在有界区平方可积读数上的中心化线性泛函 H 构成，要求 H 在翻号、平移和正交变换下不变，对球内读数 F 满足 H(E[F | ℰ_R])=H(F)，并以同一 C_H 对所有球半径 R>0 满足 |H(F)|≤C_H R³ E|F|。ℰ_R 是相应开球的外部资料。
+  condition: 全部实际切线各有尺度律，但全律选择失败。使用开壳分隔、无穷远解析性、一维消漂给出的维数三偶标量空间至少二维，以及径向态在无穷远的代表。
+  scope: 在所述条件下适用于每枚实际切线。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/mirror/cycle.md#判据@3718b10b4335
+- id: thermal-response-exclusion
+  kind: conclusion
+  title: 热首项排除于三次增长的外响应空间
+  claim: 实际磁场切线的热首项不属于如下标量外响应空间：其元素是有界区平方可积读数上的中心化线性泛函，在翻号、平移和正交变换下不变，保持开球外条件期望下的配对，并对任意半径 R>0 的球内读数 F 以同一常数 C_H 满足 |H(F)|≤C_H R³ E|F|。
+  condition: 使用热尺度在 R↓0 时的严格幂界，即热定标、热双臂和准乘性给出的热响应尺度上界指数严格小于 3。
+  scope: 排除的是热首项，所用限制是三次增长界必须成立到任意小球。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/mirror/cycle.md#判据@3718b10b4335
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/mirror/scalar.md#L30-L38@8c99d702121d
+- id: continuum-charge-capacity
+  kind: conclusion
+  title: 任意形状正源的磁荷与三次能量容量可比
+  claim: 对任一实际磁切线 X 及非负光滑紧支源 f，定义磁荷 Q_X(f)=ℒ_X(e^{X(f)})/E[e^{X(f)}]，其中磁响应按 ℒ_X(X(f))=∫f 定标。令 K_X(r)=E[X(0)X(re₁)]，K_X(0)=+∞，以三点欧氏直径 D 定义能量 ℰ_X(ν)=∭K_X(D(x,y,z)) ν(dx)ν(dy)ν(dz)。设 𝒞_X(f) 为满足 0≤ν≤f dx 且 ℰ_X(ν)≤|ν| 的子测度总质量 |ν| 的上确界。则 c𝒞_X(f)≤Q_X(f)≤C𝒞_X(f)，模型常数与切线、源的形状、支撑和幅度无关。
+  condition: 使用原格能量定理、磁响应传递、单面迹、全尺度两点输入，全部结论按候选推导使用。原格能量定理使用正源合并定理的条件输入。分离核收敛可用点核传递。
+  scope: 适用于三维体源和固定平面上的二维源。两种情形都使用原三维径向二点核，场的单位可乘任意固定正常数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L15-L31@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L3-L13@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L37-L41@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/energy.md#L3-L11@bb73a6cc575f
+- id: cross-tangent-charge-ratio
+  kind: conclusion
+  title: 切线间最坏磁荷比由二点比控制
+  claim: 对实际磁切线 X、Y，令 g_Z(r)=√E[Z(0)Z(re₁)]，Q_Z(f)=ℒ_Z(e^{Z(f)})/E[e^{Z(f)}]，其中 ℒ_Z(Z(f))=∫f。则 sup_{f≥0, f≠0} Q_X(f)/Q_Y(f) ≍ max(1, sup_{r>0} g_Y(r)/g_X(r))。两边可同时为无穷。
+  condition: 使用原格能量定理、磁响应传递、单面迹、全尺度两点输入及由此得到的候选连续磁荷容量比较。原格能量定理使用正源合并定理的条件输入。分离核收敛可用点核传递。
+  scope: 上确界取遍非零非负光滑紧支源。适用于三维体源或同一固定平面上的二维源，g_Z 均取原三维径向二点核的平方根。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L15-L31@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L3-L13@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L47-L51@c2b60bd30290
+- id: positive-source-dilation-ratio
+  kind: conclusion
+  title: 正源最坏放大率与二点核的比较
+  claim: 对实际磁切线 X，令 g_X(r)=√E[X(0)X(re₁)]，Q_X(f)=ℒ_X(e^{X(f)})/E[e^{X(f)}]，其中 ℒ_X(X(f))=∫f。对 λ≥1，将源按 f_λ(x)=λ⁻ᵈ f(x/λ) 作保质量放大，则 sup_{f≥0, f≠0} Q_X(f_λ)/Q_X(f) ≍ sup_{r>0} g_X(r)/g_X(λr)。最坏放大率至少为 cλ^α，α>1/2，至多为 Cλ^β，β<3/4。
+  condition: 使用原格能量定理、磁响应传递、单面迹、全尺度两点输入及由此得到的候选连续磁荷容量和切线间磁荷比比较。原格能量定理使用正源合并定理的条件输入。分离核收敛可用点核传递。
+  scope: 逐枚实际切线成立，适用于所有实倍率 λ≥1。上确界取遍非零非负光滑紧支源，三维体源取 d=3，固定平面源取 d=2，二点核始终为原三维径向核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L15-L31@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L3-L13@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L47-L51@c2b60bd30290
+- id: plateau-charge-saturation
+  kind: conclusion
+  title: 正平台窗的饱和磁荷尺度
+  claim: 设 ρ 是支于单位球、带有一块正平台的固定非负光滑窗，ρ_r 是其尺度 r 的窗口。对实际磁切线 X，令 g_X(r)=√E[X(0)X(re₁)]，Q_X(f)=ℒ_X(e^{X(f)})/E[e^{X(f)}]，其中 ℒ_X(X(f))=∫f。则对 r>0 有 sup_{t>0} Q_X(tρ_r) ≍ 1/g_X(r)。
+  condition: 使用候选连续磁荷容量比较及近重合积分和严格幂界。连续比较使用原格能量定理、磁响应传递、单面迹、全尺度两点输入。原格能量定理使用正源合并定理的条件输入。分离核收敛可用点核传递。
+  scope: 固定窗形后改变尺度并对正幅度取上确界，适用于三维体窗和固定平面窗，二点核取原三维径向核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L47-L51@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L3-L13@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L15-L31@c2b60bd30290
+- id: maximal-charge-dilation-exponent
+  kind: conclusion
+  title: 最大磁荷放大率的渐近指数
+  claim: 对实际磁切线 X，令 g_X(r)=√E[X(0)X(re₁)]，Q_X(f)=ℒ_X(e^{X(f)})/E[e^{X(f)}]，其中 ℒ_X(X(f))=∫f。记 A_X(λ)=sup_f Q_X(f_λ)/Q_X(f)，其中 f_λ(x)=λ⁻ᵈ f(x/λ)，上确界取遍非零非负光滑紧支源。对 λ,μ≥1 有 A_X(λμ)≤A_X(λ)A_X(μ)。因此 lim_{t→∞} t⁻¹ log A_X(eᵗ)=inf_{t>0} t⁻¹ log A_X(eᵗ)=lim_{t→∞} t⁻¹ sup_{r>0} log[g_X(r)/g_X(eᵗr)]。
+  condition: 使用候选正源放大比比较给出的有界区间上盖。该比较使用原格能量定理、磁响应传递、单面迹和全尺度两点输入。原格能量定理使用正源合并定理的条件输入。分离核收敛可用点核传递。
+  scope: 逐枚实际切线、逐种源维度取指数。体源取 d=3，固定平面源取 d=2，g_X 始终来自三维径向核。原文将其与最小饱和放大指数是否相同留作未证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L55-L62@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L3-L13@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L15-L31@c2b60bd30290
+- id: minimal-saturated-dilation-exponent
+  kind: conclusion
+  title: 最小饱和磁荷放大率的渐近指数
+  claim: 对实际磁切线 X，令 g_X(r)=√E[X(0)X(re₁)]，Q_X(f)=ℒ_X(e^{X(f)})/E[e^{X(f)}]，其中 ℒ_X(X(f))=∫f。固定 λ≥1，以 f_λ(x)=λ⁻ᵈ f(x/λ) 放大源，对 Q_X(af_λ) 和 Q_X(af) 分别取 a→∞ 的正源饱和极限。所得放大比在所有非零非负光滑紧支窗形上的下确界与 inf_{r>0} g_X(r)/g_X(λr) 可比。该下确界超乘，因而存在对应的最小渐近指数。
+  condition: 使用候选连续磁荷容量比较、正平台窗磁荷尺度估计和全尺度两点输入。连续比较使用原格能量定理、磁响应传递和单面迹。原格能量定理使用正源合并定理的条件输入。分离核收敛可用点核传递。
+  scope: 逐枚实际切线，放大比的两端都取无限剂量极限。体源取 d=3，固定平面源取 d=2。两个渐近指数是否相同尚未证，原文说明即使相同也无法由该结果推出全律选择唯一。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L55-L62@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L3-L13@c2b60bd30290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/capacity/continuum.md#L47-L51@c2b60bd30290
+- id: signed-window-remote-rayleigh
+  kind: conclusion
+  title: 任意有号窗的远端严格 Rayleigh 界
+  claim: 在三维最近邻、单位耦合、精确临界、零场无限自由态中，取任一实际磁切线 X。对实光滑紧支窗 v，设 M(v)=E[e^{iX(v)}]、H(v)=ℒ_X(sin X(v))，远端磁响应按 ℒ_X(X(g))=∫g 定标。对固定有界盒 A，以及支撑在 A 内的非负光滑紧支方向 g，有 c_{A,v}∫g≤M(v) DH(v)[g]−H(v) DM(v)[g]≤∫g，其中 D 表示方向导数且 c_{A,v}>0。因此对任意有号窗 v，M(v) 和 H(v) 不同时为零。
+  condition: 使用严格 Rayleigh 稿和远端磁响应定标。引用的全尺度和电流推导按工作稿使用。探针方差固定为一，或乘一个限在正紧集中的系数。
+  scope: 逐枚实际切线成立，下界常数对所述全部切线以及支撑和振幅有共同上界的 v 一致。允许高根和一般有号场的零集。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/zero/remote.md#L3-L12@3654176c2ecc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/zero/remote.md#L16-L21@3654176c2ecc
+- id: distant-endpoint-current-bound
+  kind: conclusion
+  title: 双电流删去带端分量后的远区一致界
+  claim: 在三维最近邻、单位耦合、精确临界、零场无限自由态中，令 R 为原格观测宽度，G 为原格二点函数，q(d)=G(de₁)。固定有界盒 A，取 x∈RA 和 |y|∞=d≥C_*R 的远端 y，其中 C_* 是选定的大常数。令 μ_{xy} 为源集分别为 {x,y} 和空集的双电流中带端分量 K 的律乘有限图二点函数，Φ_{Γ∖K}(v) 为在宿主图 Γ 删去 K 后、保留原定标的有号窗特征函数。则 c_{A,v}q(d)≤∫Φ_{Γ∖K}(v)² dμ_{xy}≤G(x−y)，其中 c_{A,v}>0。
+  condition: 沿用严格 Rayleigh 稿的 (2) 至 (10)。引用的全尺度和电流推导按工作稿使用。窗 v 支在固定盒内且振幅有共同上盖。
+  scope: 原格有限自由宿主先对每组给定位置充分耗尽。远端距离比 d/R 可任意大，界在所述远区一致。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/zero/remote.md#L16-L21@3654176c2ecc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-rigidity/zero/remote.md#L3-L12@3654176c2ecc

@@ -1,0 +1,113 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T20:02:47+08:00'
+result_list:
+- id: wedge-half-plane-algebra
+  kind: conclusion
+  title: 零时半面重采样代数等于楔区场代数
+  claim: '在固定的最近邻实际磁切线上，取右楔 W₊={(t,x,y): x>|t|}、左楔 W₋=−W₊，并令 H₊、H₋ 分别为它们的零时半面。零时重采样代数 M(H₊)、M(H₋) 分别等于相应的实时间磁场局域代数 W(W₊)、W(W₋)。'
+  condition: 沿用能量界及实时间网的设定，采用锐面分隔和单面重建的全部前件，包括所取的标量 OS 重构前件。零时重采样代数沿用中间因子稿的设定。
+  scope: 固定的一条最近邻实际磁切线及上述左右楔与零时半面。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L5-L9@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L3@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/energy.md#L3@6df29cc14008
+- id: wedge-duality
+  kind: conclusion
+  title: 实时间磁场的楔对偶
+  claim: '在固定的最近邻实际磁切线上，令 W 为实时间磁场的局域网。右楔 W₊={(t,x,y): x>|t|} 的代数 W(W₊) 的交换子等于左楔 W₋=−W₊ 的代数 W(W₋)。'
+  condition: 沿用能量界及实时间网的设定，采用锐面分隔和单面重建的全部前件，包括所取的标量 OS 重构前件。零时重采样代数沿用中间因子稿的设定。
+  scope: 固定的一条最近邻实际磁切线上的实时间磁场网及上述一对楔。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L5-L9@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L3@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/energy.md#L3@6df29cc14008
+- id: poincare-diamond-net
+  kind: conclusion
+  title: 零时圆盘代数给出庞加莱协变的因果菱形网
+  claim: 固定最近邻实际磁切线的零时圆盘重采样代数 M(D) 给出庞加莱协变的因果菱形网，满足乘积表示及有限互信息结论。对半径 0<R<S 的同心圆盘 D_R、D_S，其代数之间存在 I 型因子。对 R<S≤2R，真空互信息满足 I(M(D_R):M(D_S)′)≤CR/(S−R)，其中撇号表示交换子。
+  condition: 沿用能量界及实时间网和中间因子稿的设定。能量稿采用锐面分隔和单面重建的全部前件，包括所取的标量 OS 重构前件。中间因子稿沿用乘积分解，允许在 M(O) 中对任意边界面积为零的有界开片 U⋐V⋐O 使用重采样投影，参考律仍为给定 V∖U 后的迹律。
+  scope: 固定的一条最近邻实际磁切线。所列 I 型因子包含及定量互信息界以零时同心圆盘表示，定量界限于 R<S≤2R。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L11@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/energy.md#L3@6df29cc14008
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/factor.md#L3-L13@2b4fa72457f8
+- id: wedge-reflection-boost-generator
+  kind: conclusion
+  title: 反射共轭反转 boost 生成元
+  claim: 令 π 为固定最近邻实际磁切线的零时面迹律，J 为 L²(π) 上的 x 反射与复共轭之积，U(p) 为时空平移，B(s)=exp(isK) 实现 (t,x,y)↦(t cosh s+x sinh s,x cosh s+t sinh s,y)。设 j(t,x,y)=(−t,−x,y)，则 J U(p) J=U(jp)，J B(s) J=B(s)，且 J K J=−K。
+  condition: 沿用能量界及实时间网的设定，采用锐面分隔和单面重建的全部前件，包括所取的标量 OS 重构前件。这里使用法向半群生成元 D 为实算子且与 x 反射可交换，以及实时间场在稠密多项式向量上的协变性。
+  scope: 固定的一条最近邻实际磁切线的零时面迹表示，以及 x 方向的 boost。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L15-L16@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/energy.md#L3@6df29cc14008
+- id: right-half-plane-boost-half-turn
+  kind: conclusion
+  title: 右半面读数的 boost 半圈等式
+  claim: 令 π 为零时面迹律，Ω=1 为 L²(π) 的真空向量，K 为 x 方向 boost B(s)=exp(isK) 的生成元，J 为 x 反射与复共轭之积。任意实有界的右半面 {t=0, x>0} 片迹读数 b 所给出的向量 bΩ 都属于 exp(−πK) 的定义域，并满足 exp(−πK)bΩ=JbΩ，此处指数中的 π 为圆周率。
+  condition: 沿用能量界及实时间网的设定，采用锐面分隔和单面重建的全部前件，包括所取的标量 OS 重构前件。
+  scope: 固定的一条最近邻实际磁切线，右零时半面的实有界片迹读数作用于真空所得的向量。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L20-L23@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L15-L16@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L18@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/energy.md#L3@6df29cc14008
+- id: wedge-translated-boost-half-turn
+  kind: conclusion
+  title: 向右楔平移后仍满足 boost 半圈等式
+  claim: 在零时面迹律的 L² 表示中，令 Ω=1，K 为 x 方向 boost B(s)=exp(isK) 的生成元，J 为 x 反射与复共轭之积，U(p) 为时空平移。对任意右楔位移 p∈{(t,x,y):x>|t|} 和任意实有界的右零时半面片迹读数 b，向量 U(p)bΩ 属于 exp(−πK) 的定义域，且 exp(−πK)U(p)bΩ=J U(p)bΩ。
+  condition: 沿用能量界及实时间网的设定，采用锐面分隔和单面重建的全部前件，包括所取的标量 OS 重构前件。
+  scope: 固定的一条最近邻实际磁切线，右零时半面的实有界片迹读数作用于真空后，以开右楔中的位移平移。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L40-L43@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L18@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L38@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/energy.md#L3@6df29cc14008
+- id: boosted-translate-half-turn
+  kind: conclusion
+  title: 右楔平移后再作实 boost 仍满足半圈等式
+  claim: 在零时面迹律的 L² 表示中，令 Ω=1，B(s)=exp(isK) 为 x 方向的实 boost，J 为 x 反射与复共轭之积，U(p) 为时空平移。对任意实数 s、右楔位移 p∈{(t,x,y):x>|t|} 和实有界的右零时半面片迹读数 b，向量 v=B(s)U(p)bΩ 属于 exp(−πK) 的定义域并满足 exp(−πK)v=Jv。
+  condition: 沿用能量界及实时间网的设定，采用锐面分隔和单面重建的全部前件，包括所取的标量 OS 重构前件。
+  scope: 固定的一条最近邻实际磁切线，右零时半面实有界片迹读数的真空向量经过开右楔内的位移及 x 方向实 boost 后所得的向量。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L45@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L18@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/wedge.md#L38-L43@b5f698938c38
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-kac-fold/modular/energy.md#L3@6df29cc14008

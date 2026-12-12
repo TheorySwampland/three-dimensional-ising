@@ -1,0 +1,195 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-12T19:56:36+08:00'
+result_list:
+- id: lorentzian-stress-distribution
+  kind: conclusion
+  title: 实时间应力的局域算子值分布
+  claim: 在实时间能量 D 的光滑域 𝒟∞＝⋂ₘ Dom(1+D)ᵐ 上存在对称张量的算子值温和分布 T。取度规 (+,−,−) 和从左到右递增的欧氏时间，Wick 对应是 S_{μν}＝(−i)ʲ Tᴱ_{μν}，其中 j 是两个下标中的时间指标数。对每个实紧支光滑张量窗 f，T(f) 是保持 𝒟∞ 的稠密定义对称算子，满足 ‖(1+D)ᵐ T(f)ξ‖≤Cₘpₘ(f)‖(1+D)ᵐ⁺³ξ‖，其中 pₘ 是固定 Schwartz 半范数。若 f 支撑于开菱形 Q，T(f) 的闭包从属于局部代数 𝒜(Q)，且 T(f)Ω 属于 𝒜(Q) 的自伴元作用于真空 Ω 所得向量的实闭包。T 与磁场的所有真空 Wightman 乘积均存在，按张量 Poincaré 协变，满足谱条件和 ∂^μT_{μν}＝0。在严格欧氏时间序开集上，Wick 回转给出原欧氏分离核。
+  scope: 局域从属性针对窗支撑所在的开菱形。欧氏识别限于严格时间序的分离核。原文对本质自伴性及欧氏应力任意次碰撞的接触项留白。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/operator.md#结论@f0ebc07f1990
+- id: log-length-mass-form
+  kind: conclusion
+  title: 对数谱长度上的质量能量型
+  claim: 以真谱长度 λ 为径向坐标，令 x＝log λ、p＝−i∂ₓ，取 (𝒯v)(λ)＝λ¹ᐟ²v(log λ)。这一 +1/2 次幂使内部质量能量型在 x 上平移不变。设 𝒩 为径向重数空间，则其上有非负自伴算子 A，且在 𝒱_A＝Dom√A 上有连续 Hermitian 型 C，使内部质量算子 𝕄 满足 ‖𝕄𝒯v‖²＝∫P(ξ)(v̂(ξ),v̂(ξ))dξ，其中 P(ξ)＝ξ²I+2ξC+A≥0，A 按 √A 的平方型理解，Fourier 变换取酉规范。A 在实结构下不变，C 变号，且 |C(v,v)|≤‖v‖‖√A v‖。
+  condition: v 在 x 有紧支撑且 𝒯v∈Dom 𝕄。
+  scope: C 按型理解。质量能量型的全局闭型域未必包含于单独的 p 型域或算子域。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L13-L28@c47d8c16ed12
+- id: radial-form-commutators
+  kind: conclusion
+  title: 径向质量型与剖面算子的交换关系
+  claim: 设 A 和 C 分别为对数谱长度上质量能量型的常数项和一次项系数的一半，ν(g) 为横向变量 y 上剖面 g 对应的算子。对实 f,g∈C_c^∞(ℝ)，ν(g) 保持 𝒱_A＝Dom√A，且在此域上有型恒等式 [C,ν(g)]＝0 和 ½[ν(f),[A,ν(g)]]＝ν(f′g′)−ν(f′)ν(g′)−ν(yf′)ν(yg′)。
+  scope: 交换关系在 𝒱_A 上按型成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L30-L38@c47d8c16ed12
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L13-L28@c47d8c16ed12
+- id: conditional-radial-angular-operator
+  kind: conclusion
+  title: 径向联络型消失时的角算子
+  claim: 若对数谱长度上的质量能量型 ξ²I+2ξC+A 的联络型 C 为零，则以真谱长度 λ 为坐标、径向微分式写作 −∂²_λ+λ⁻² 乘角算子时，对应的角算子为 A−I/4。
+  condition: 若另能证明 C＝0。原文保留此条件为未证。
+  scope: 对应开半轴内部的径向微分式。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L30-L38@c47d8c16ed12
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L13-L28@c47d8c16ed12
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/helicity/radial.md#条件和结论@bfe68bc50b79
+- id: fiberwise-augmented-local-net
+  kind: conclusion
+  title: 增广局域网的逐纤维分解
+  claim: 令 𝒲(W) 为含全部中心乘法 L∞(π) 的磁楔直积分代数，定义 𝒞(Q) 为严格包含闭菱形 Q̄ 的所有楔代数之交，𝓜(O) 为内紧含于 O 的各 𝒞(Q) 生成的代数，K(O) 为 𝓜(O) 的自伴元作用于真空 Ω 所得向量的实闭包。楔的生成表共同可测，交与生成所用的并均可取可数族。𝒞(Q)、𝓜(O) 及 K(O) 因而逐纤维分解。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。使用磁网的可数稠密生成表以及标准实空间稿的面迹逼近和强连续性。
+  scope: 在固定任意伸缩不变概率 π 的直积分中。对固定 O 只需可数个满测条件。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L15@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L7-L13@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+- id: augmented-net-locality-and-covariance
+  kind: conclusion
+  title: 增广局域网的楔一致性与协变性
+  claim: 将一个菱形的代数定义为严格包住其闭包的磁楔直积分代数之交，再令 𝓜(O) 为 O 内紧含的菱形代数生成的代数。对楔 W，𝓜(W)＝𝒲(W)，其中 𝒲(W) 是原磁楔直积分代数。严格类空的两枚闭菱形可由对楔分开，所建网满足局域性。真空对 𝓜(O) 循环且分离。整个构造在 Poincaré 群、纵横反射、时间反射及伸缩下协变。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。伸缩作用沿用标准实空间稿的伸缩。
+  scope: 固定任意伸缩不变概率的直积分。真空循环且分离的陈述适用于非空且含于一楔的开区 O。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L16@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L7-L13@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+- id: direct-integral-stress-localization
+  kind: conclusion
+  title: 直积分应力算子的可测性与从属性
+  claim: 实时间应力 T(f) 在能量 D 的光滑域 𝒟∞＝⋂ₘ Dom(1+D)ᵐ 上可测，整体闭包分解为纤维闭包。若 f 的支撑紧含于开菱形 Q，闭包从属于严格包含 Q̄ 的磁楔直积分代数之交 𝒞(Q)，其有界极截断可在增广网上使用。实窗 f 支撑于开区 O 时，T(f)Ω 属于 K(O)，即 O 内菱形代数生成的代数之自伴元作用于真空所给的实闭包。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。可测性与从属性使用实时间应力稿 (1)–(4)、其中的楔从属性和标准实空间稿的可测性论证。
+  scope: 固定任意伸缩不变概率的直积分。一般开区中的无界因子在共同光滑域上按小片作和，从属性逐片使用。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L17@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L7-L13@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+- id: augmented-net-cone-comparison
+  kind: conclusion
+  title: 截锥谱投影比较在增广实空间上成立
+  claim: 把局部实空间取为增广局域代数的自伴元作用于真空所得向量的实闭包后，原截锥论证仍适用。特别是在正零向平移谱 b>0 的部分，截锥生成元为 Q＝b(Y²+h)，其中 Y 为横向 Weyl 坐标算子，h 为非负自伴内部算子，各质量波的谱投影比较仍成立。由截锥定位通往极端配对的系数判据可沿用。各纤维的菱形代数是相应楔对偶构造的内核网。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。使用截锥 (1)–(7)、局域性与对楔，以及楔对偶给出的内核网。
+  scope: 固定任意伸缩不变概率的直积分，公式 Q＝b(Y²+h) 适用于 b>0，内核网的识别逐纤维成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L19@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L7-L13@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/parabola.md#几何生成元@a57778a6c3fa
+- id: spacelike-closed-field-commutation
+  kind: conclusion
+  title: 闭场的类空交换与应力三点配对
+  claim: 若两个闭场 L、S 分别从属于彼此对易的代数且保持同一光滑域，则在该域上 LS＝SL。对锐时磁乘法这类未必保持光滑域的因子，原文采用伴随配对，通过两份有界截断的伴随向量收敛传递应力三点的类空交换性。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。算子乘积的交换要求两个闭场分别从属于对易代数且保持共同光滑域。
+  scope: 用于固定伸缩不变概率的直积分。算子乘积等式限于共同光滑域，锐时磁乘法的陈述按伴随配对理解。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L21@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+- id: profile-modular-generators
+  kind: conclusion
+  title: 剖面代数的半侧模生成元
+  claim: 在零坐标 u,v 与横坐标 y 下取楔 W＝{u<0<v}。剖面区 W_f 是由 u<0 且 v+(y−z)²/(−2u)≥f(z) 对每个 z 成立所定集合的内部。对非负 f，增广局域代数的向内半侧包含给出生成元 H_f≥0，满足 H_fΩ＝0、J_W H_f J_W＝H_f、e^{isB}H_fe^{−isB}＝eˢH_f 和 H_{λf}＝λH_f（λ>0）。这里 B 是楔的推进生成元，J_W 是楔模共轭，Δ_f 是 𝓜(W_f) 的模算子。区域代数满足 𝓜(W_f)＝Ad(e^{iH_f})𝓜(W)，模群满足 Δ_f^{−is/(2π)}＝e^{i(1−eˢ)H_f}e^{isB}。H_f 与沿 v 的平移生成元 b 强对易，常数平移满足 H_{f+c}＝H_f+cb。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。使用有界定位稿的剖面区、两代数的共同循环分离向量及截锥稿的 Borchers 论证。相对交换子代数的循环性可省。
+  scope: 固定任意伸缩不变概率的直积分。初始非负剖面为光滑有界剖面、正曲率抛物线或二者之和。除正性外，所列公式延及有下界的有符号剖面。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L25-L34@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/cut.md#L4-L9@69f0723d4b5b
+- id: profile-spectral-order
+  kind: conclusion
+  title: 剖面逐点序给出的生成元谱序
+  claim: 对有下界且可比较的剖面 f≤g，相应剖面区半侧模生成元满足 H_f≤_sp H_g，即 H_g 每一个低谱空间都包含于 H_f 的同门槛低谱空间。在沿 v 的平移生成元 b 为正的部分，剥去公共因子 b 及共同的常数平移后，可以按同一谱序比较 H_f/b 与 H_g/b。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。使用截锥稿的条带比较及生成元的常数平移公式。
+  scope: 固定任意伸缩不变概率的直积分，剖面属于所构造的剖面族。除以 b 的陈述限于 b>0。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L36@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L25-L34@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+- id: profile-generators-at-zero-momentum
+  kind: conclusion
+  title: 有界与抛物线剖面生成元在零动量空间上消失
+  claim: 沿 v 的零向平移生成元 b 的核是零动量空间。在 ker b 上，夹于两个常数之间的有界剖面 g 的生成元 H_g 为零，正曲率抛物线的生成元也为零。推进生成元 B 在此空间为零，截锥生成元 Q 亦为零。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。使用条带比较、旋转连续性、截锥剪切关系和推进下的齐次性。
+  scope: 固定任意伸缩不变概率的直积分，限于 ker b。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L36@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/parabola.md#几何生成元@a57778a6c3fa
+- id: bounded-and-parabolic-profile-operators
+  kind: conclusion
+  title: 有界剖面与平移抛物线的生成元公式
+  claim: 在沿 v 的平移生成元 b>0 的部分，对光滑有界实剖面 g，其半侧模生成元可写为 H_g＝b h_g，且 ‖h_g‖≤‖g‖∞。h_g 与 b 及推进强对易，因而与 b 变量无关。对横向平移的抛物线 p_d(y)＝(y−d)²，相应生成元为 H_{p_d}＝b((Y−d)²+h)，其中 Y 是横向 Weyl 坐标算子，h 是使用增广局部实空间所得的截锥内部算子。
+  condition: 沿用不变平均、实时间应力、标准实空间及截锥的候选输入。使用对常数剖面的谱比较与横向平移。
+  scope: 固定任意伸缩不变概率的直积分，限于 b>0。g 为光滑有界实函数，原文后续使用的 C_b^∞ 还要求每阶导数有界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L38-L43@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L3@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/algebra.md#L19@8209a5e5bc59
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/parabola.md#几何生成元@a57778a6c3fa
