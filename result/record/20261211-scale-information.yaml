@@ -1,0 +1,483 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information
+extraction:
+  method: semantic_extraction
+  model: claude-opus-5-5
+  extracted_at: '2026-12-12T17:22:04+08:00'
+result_list:
+- id: bilayer-pressure-differentiable-every-positive-dose
+  kind: conclusion
+  title: 两份实际磁切线的双层压强在每个正剂量处可微
+  claim: 题定模型为三维最近邻、单位耦合、精确临界、零场、无限体积自由态 Ising。取其两份独立的实际磁切线 $A,B$（沿某列格距按某确定正归一化得到的非零弱极限场，各可乘正常数，允许不同切线、不同格宽、不同正单位）。在有界立方 $D$ 上令 $V_D=\int_D AB$（重叠积分取固定域二次极限），$Y_D=A(\mathbf 1_D)+B(\mathbf 1_D)$，$F(t,h)=\lim_{D\uparrow\mathbb R^3}|D|^{-1}\log Ee^{tV_D+hY_D}$，双层压强 $P(t)=F(t,0)$。则对每个 $t>0$ 有 $P'_-(t)=P'_+(t)$，故 $P'$ 连续；先验在实际切线紧族中按场律与全部混合矩收敛、单位在正紧段收敛时，$P'$ 还与先验及剂量联合连续。证明不要求同格有序或尺度律，也不预设无场磁化 $m(t,0+)$ 为零。
+  condition: 采用本单元 gradient/layer.md (1)–(10) 的两层压强输入（含两层二点上盖 (5)–(7)、分块面积代价 (9)–(10)），20261211-tangent-uniqueness 单元 core/bilayer.md (2) 的有限图四标换源与 field/zero.md 的正源 Lee–Yang 成对根乘积，以及这些稿所引的同题候选前提；有限图层面另用 GKS、GHS 与有限图 Lee–Yang 定理。
+  scope: 只证明竖键方向的一阶可微，未断言二阶导数处处存在，也未断言 structure.md (3) 末项取等。这是加竖键的辅助双层模型中的偶律选择，与题定原格未耦合切线的选择不同，不给出 Comparator C。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/order/smooth.md#陈述@b5dbad64457f
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/order/smooth.md#应用范围@b5dbad64457f
+- id: bilayer-local-law-limit-at-differentiable-dose
+  kind: conclusion
+  title: 双层压强可微点上局部偶律不依赖格距、盒宽与外接线
+  claim: 取题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）的实际磁切线 $A_i\to A$、$B_i\to B$（两层可取不同正实格距列与不同正单位，收敛指场律与全部混合矩），$t_i\to t>0$，$D_i$ 为包含中心半径 $R_i\to\infty$ 立方的有界可测域，以 $\exp(t_i\int_{D_i}A_iB_i)$ 归一重权两份独立场。记 $\pi_{A,B;t}$ 为极限对以 $t$ 耦合后自由耗尽所得的局部极限，$P(A,B;u)$ 为双层压强。若 $u\mapsto P(A,B;u)$ 在 $u=t$ 可微，则上述双层耦合律在每组固定紧支有界磁窗上依律及全部混合矩收敛到 $\pi_{A,B;t}$，对应白噪声报告密度在每个局部盒按 $L^q(\gamma)$（$1<q<\infty$）弱收敛。对任一 $t>0$，双层接线盒与自由切边盒中固定内部立方 $J$ 的竖键均值 $E_{D_L,t}\int_JAB$ 分别趋于 $|J|P'_+(t)$ 与 $|J|P'_-(t)$；在可微点，增长盒外可任意添加零场铁磁接线（含共同鬼点、删键或补非负键），按整体翻号对称化后局部律与全部矩仍收敛到 $\pi_{A,B;t}$，盒宽与网格分母可任意同时趋于无穷。另有：$P'_-(t)=P'_+(t)$ 当且仅当两种边界下全部偶次局部乘积期望之差趋零（逆向只需一层一枚的二次乘积）。
+  condition: 采用本单元 gradient/layer.md (1)–(10)、gradient/input.md (1)–(4)、wall.md (1)–(2) 的钉面边界估计（扣去钉正独立背景的竖键均值，不要求贴壁原能量一致可积）；20261211-conformal-locality 单元 choice/magnetic/propagate.md (1)–(5) 的有序两图内区传播；20261211-tangent-uniqueness 单元 thermal/strict.md 奇奇正消息严格配对的一色奇版本、box/posterior.md 任意实场截断协方差比较、fk/mixing.md 任意图样相对混合、rigidity/upper.md (2) 严格滑动幂、core/wired.md 全正臂；这些稿所引原格结果均作候选前提。
+  scope: 前件是压强在 $t$ 可微；order/smooth.md (1) 在其前提下给出每个正剂量可微，故可对所有 $t>0$ 使用。不可微点只对固定宽度盒先过网格极限给两侧读数，同步增长时上下极限分别受 $P'_-(t),P'_+(t)$ 夹逼。未对强制相反符号的边界作断言；只讨论加竖键的比较模型，没有假定先验的全格距唯一性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/continuity.md#结论@3acf612efbf9
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/phase.md#两侧极限@fa7298af4e53
+- id: reverse-dilation-pressure-second-order-identity
+  kind: conclusion
+  title: 反向伸缩双层压强的二阶系数等于 9(P−W)/2
+  claim: 固定题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）的任一实际磁切线 $X$ 及其正单位、剂量 $t>0$。令 $T_aX(x)=e^{3a/2}X(e^ax)$（保持白噪声律的伸缩），$p^t_{a,D}$ 为标准白噪声加 $\sqrt t\,T_aX$ 在有界立方 $D$ 上相对白噪声的密度，$Z_{a,t;D}=\langle p^t_{a,D},p^t_{-a,D}\rangle$，$C(a,t)=\lim_D|D|^{-1}\log Z_{a,t;D}$，$P(t)=C(0,t)$ 为自重叠（双层）压强。记 $E=tP'_-(t)$，$e,p$ 为相对位移的纵向、横向谱测度 $\chi_E,\chi_P$ 的总质量，$W=E-e-4p/3$。则 $C(a,t)=P(t)+\tfrac92[P(t)-W(t)]a^2+o_t(a^2)$，且两份双层重权 $Q_{a,t;D}\propto p^t_{a,D}p^t_{-a,D}\gamma_D$ 与 $Q_{0,t;D}$ 的对称相对熵密度为 $o_t(a^2)$。若 $P$ 在 $t$ 可微，还有联合极限 $\lim_{u\to t,\,a\to0}(C(a,u)-P(u))/a^2=\tfrac92[P(t)-W(t)]$，不需 $u$ 都是可微点。
+  condition: 沿用本单元 relative/affine.md (1)–(10) 的模型、单位与候选输入；相对位移谱取自 relative/spectrum.md (1)–(2)，其上游为本单元 gradient/layer.md、gradient/input.md 所引全尺度磁幂、欧氏性、局部微分、错配屏蔽与切线反射正性。局部前提：$a\to0$ 时局部极限 $Q_{a,t}\to Q_{0,t}$（固定局部光滑柱测试弱收敛），由 relative/continuity.md (1)–(2) 在 $P$ 于 $t$ 可微时给出；联合极限要求该前提对 $(a,u)\to(0,t)$ 联合成立。
+  scope: 只对有界域上的单层密度用一次强微分，不要求有限体积二阶导数对域一致收敛。结合 order/smooth.md 的无角点结论，适用于每个正剂量。作者端复读了反射负号、局部换元的两次求导、挖洞与相对熵双向比较，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/curvature.md#陈述@1d7aa27dc4c7
+- id: relative-displacement-orbit-average-necessary-condition
+  kind: conclusion
+  title: C 失败时相对位移谱在伸缩不变测度上有严格正的上积分
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）的实际磁切线上取压强单位 $P_X(1)=1$，$P_X$ 为同一切线两份独立副本以竖键剂量耦合的双层压强。若 Comparator C（全部正实格距收敛到同一非零场律、全部混合矩收敛、任意确定正归一化的弱切线只差正常数）失败，取无尺度律开集 $\mathcal U$ 上的非零伸缩不变 Radon 测度 $\mu$（允许 $\mu(\mathcal U)=\infty$）。在剂量一上记 $E=P'_-(1)$，$e,p$ 为相对位移纵向、横向谱测度的总质量。则 $\overline{\int}_{\mathcal U}[1-(1+e+4p/3)/E]\,d\mu>0$，正部不可积时上积分取 $+\infty$。若正部可积，则被积函数绝对可积，并有分解 $\int g(W-1)d\mu=\int g(W-g/m_a)d\mu+\tfrac19\int(dT/dm)^2dm$（$g=1/P'_+(1)$，$W=E-e-4p/3$），其中第一项被积函数几乎处处严格为正，第二项含斜率测度奇异部分的全部质量。因此若能把该上积分压到零，就推出完整 C。
+  condition: 沿用本单元 relative/affine.md (1)–(3)、slope.md (1)–(10) 及其中所引候选输入；伸缩不变测度来自 20261211-ising-c4-07-radial-comparison 单元 orbit/average.md (1)–(2) 的非定常轨道测度，并依赖该单元消漂候选链（sphere/conjugacy.md、drift/length.md）；另用本单元前批的严格夹角前提（gradient/unitary.md、gradient/angle.md）与 gradient/flow.md (7) 的单位压强。
+  scope: 这是 C 失败的必要条件，尚无反向不等式（等价的目标符号为 $W\le P$）；$\mu$ 无穷时不可把分式拆开分别积分。未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/average.md#必要条件@c7b81352c8ab
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/average.md#消去导数@c7b81352c8ab
+- id: occupation-structure-factor-spectral-bounds
+  kind: conclusion
+  title: 磁矩平方点过程的零频结构因子夹在 E²/(E−e) 与 V 之间且超出 E 至少 e+3p
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）任一实际磁切线 $X$（任意正单位）与剂量 $t>0$，把两份独立副本以 $t\int X_1X_2$ 耦合，按磁矩核平方 $S_n^2$ 加权得到位置点过程，其计数强度为 $E=tP'_-(t)$（$P$ 为双层压强），$S(q)$ 为计数协方差的 Fourier 乘子，$S(0)=\lim_{q\downarrow0}S(q)$ 为大立方计数的极限方差密度；$e,p$ 为相对位移纵、横谱测度的总质量，$b(u)=e^uP'_-(e^u)$，可微时 $V=b'(\log t)$。则对每个 $q>0$，纵谱 $e(q)\le EB(q)/(E+B(q))$（$B=S-E$），等价地 $4M_L(q)S(q)\ge E^2q^2$；并有 $S(0)\le\liminf_{\epsilon\to0}(b(u+\epsilon)-b(u))/\epsilon$，$b$ 可微时 $E\le E^2/(E-e)\le S(0)\le V$ 且 $E-e>0$。以两张垂直镜面（一面折叠分离偶奇自旋，一面作反射正配对）还得横向径向核比较 $0\le T(r)\le H(r)$、$0\le-T'(r)\le-H'(r)$（$H$ 为计数协方差离开对角的密度，$T=F_E-rF'_P$ 由两份位移谱构造），从而 $S(0)-E=\int H\ge e+3p$，在 $b$ 可微点 $e+3p\le V-E$。
+  condition: 采用本单元 particle.md (1)–(7)、relative/spectrum.md (1)–(7)、relative/continuity.md 的双层局部矩与重叠、gradient/layer.md 的热力学极限；difference.md (1)–(2) 另用 20261211-conformal-locality 单元 field/collision.md 的碰撞估计、stress/local.md 的微分和局部化及本单元 gradient/input.md 的双层输入；滑动幂上指数 $\beta<3/4$。各篇原格及连续场前提均作候选输入，仍依赖局部微分和错配屏蔽。
+  scope: 不预设单层尺度律或压强可微；不把 $S(0)$ 认作 $V$（右端来自均匀改剂量，左端只用固定域波动）。这两条只给谱总量的上界，没有推出相对位移所需的反向符号。作者端复读了有限间距负号、系数四与近对碰撞，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/structure.md#陈述@2c894abf7635
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/mirror.md#不等式@7629f7e92902
+- id: bilayer-stress-trace-lower-bound
+  kind: conclusion
+  title: 双层报告应力迹下界 W ≥ E²/S(0)
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）任一实际磁切线 $X$（可乘固定正常数）及任意剂量 $t>0$，令 $P$ 为两份副本以 $t\int X_1X_2$ 耦合的双层压强，$E=tP'_-(t)>0$，$S=S(0)$ 为磁矩平方点过程的零频计数方差密度，$e,p$ 为相对位移纵、横谱测度的总质量，$W=E-e-4p/3$。则 $W\ge E^2/S$（$S=\infty$ 时右端取零）。若 $X$ 有维数 $\Delta$ 的尺度律，则 $W=P$ 且 $S=E^2/P=\partial^2_{\log t}P(t)=3E/(3-2\Delta)$。关键是在结构因子压缩给出的 $E-e$ 中再扣去 $4p/3$，即识别剪切方差并分离其与占据量的混合项。
+  condition: 采用本单元 relative/affine.md (4)–(7)、particle.md (1)–(3)、structure.md (1)–(4)、bilayer.md (1)–(3) 的局部等价与 relative/infrared.md (1) 的局部自旋上盖的假设与候选输入；后者用 20261211-scale-rigidity 单元 mirror/boost.md (4)–(6) 的谱变换与角带计数；另用 20261211-conformal-locality 单元 stress/local.md (1) 的局部微分与本单元 gradient/input.md (5)–(6) 的换测度核对。
+  scope: 不预设尺度律或 $P$ 二次可微；未在一般情形把零频数涨落等同于剂量方向二阶导数。作者端已初读减去剪切及其与计数的混合项，未统一复核全部域及逼近。该下界没有推出 relative/average.md 所需的反向符号。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/trace.md#结论@ed3e46651893
+- id: bilayer-stress-trace-equality-iff-scaling-law
+  kind: conclusion
+  title: 应力迹取等 W=E²/S 当且仅当该切线有尺度律
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）任一实际磁切线 $X$ 与任意固定剂量 $t>0$，记 $P$ 为两份副本以 $t\int X_1X_2$ 耦合的双层压强，$E=tP'_-(t)$，$S$ 为磁矩平方点过程的零频计数方差密度，$e,p$ 为相对位移纵、横谱总质量，$W=E-e-4p/3$。则 $W=E^2/S$ 当且仅当 $X$ 有尺度律，即存在 $\Delta$ 使 $e^{\Delta s}X(e^s\cdot)\overset{d}{=}X$ 对所有实 $s$ 成立；取等时 $S<\infty$，维数 $\Delta=3(1-E/S)/2$。无尺度律时另有 $W>0$。在 $S<\infty$ 时这等价于：固定剂量下报告应力迹读数 $\Theta$ 与增益读数的积分协方差矩阵 $\begin{pmatrix}9W/4&3E/2\\3E/2&S\end{pmatrix}$ 奇异；其中 $\Theta$ 的协方差绝对可积且积分恰为 $9W/4$。
+  condition: 沿用 relative/trace.md (1)–(6) 的全部候选前提（见应力迹下界一条）；另用本单元 gradient/input.md (4)–(6) 的重权输入、gradient/unitary.md (6)–(9) 的严格夹角及 gradient/exterior.md 的外相容响应；矩阵形式另用 relative/integral.md (1)–(3)，其中需大立方上 $Q$ 对 $Q_D$ 的面积相对熵上盖与仿射 Jensen。
+  scope: 对每条切线、每个固定 $t>0$ 分别成立，不要求 $P$ 二次可微；只刻画单条切线是否有尺度律，不直接比较不同格距。依赖链未经统一独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/strict.md#判别@d40afecc7d46
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/integral.md#陈述@ff6911e0fc8f
+- id: reflection-positive-spin-readout-decay-bound
+  kind: conclusion
+  title: 反射正欧氏场中自旋 ℓ 局部读数的远距衰减上盖
+  claim: 设 $\mathcal Q$ 为 $\mathbb R^3$ 上实广义场（允许有限多分量）的概率律，平稳、欧氏不变且反射正，不需尺度律、稠密磁插入或壳分隔。令 $F(z)$ 为中心在 $z$、半径 $R>0$ 球内同一读数沿平移得到的一族实向量，按 $O(3)$ 自旋 $\ell\ge1$ 的某个实正交不可约表示变换（允许两种中心反演符号），$M=\|F(0)\|_{L^2(\mathcal Q)}$，$C(x)=E_{\mathcal Q}F(0)F(x)^\top$。则 $E_{\mathcal Q}F=0$ 且 $\|C(x)\|\le C_\ell M^2(1+|x|/R)^{-2\ell-1}$。若 $F$ 只二次可积、但在半径 $R\ge1$ 的球中有任意次 $O_N(R^{-N})$ 的二次范数局部逼近（可快速局部化），仍有 $\|C(x)\|\le C_F(1+|x|)^{-2\ell-1}$；两枚自旋分别为 $\ell,k\ge1$ 的可快速局部化读数的混合二点为 $O((1+|x|)^{-\ell-k-1})$。证明由反射空间平移谱的正矩阵测度表示与欧氏转动诱导的谱变换（Lorentz 型推动）给出低能谱质量上界。
+  condition: 使用 20261211-scale-rigidity 单元 mirror/boost.md (4)–(6) 的谱变换与角带计数，以及本单元 cone.md 的反射空间平移谱（均为候选推导）。用于双层输入时另需 bilayer.md 给出的双层报告律的欧氏不变性与反射正性。
+  scope: 没有给自旋零读数的无条件远距可积性；自旋一的指数三在三维只够对数损失，自旋二的指数五足以识别缓变剪切的方差密度（用于应力迹下界）。未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/infrared.md#命题@25a43bef33a6
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/relative/infrared.md#快速局部化@25a43bef33a6
+- id: mirror-remainder-strict-structure-factor-excess
+  kind: conclusion
+  title: 镜面余项的严格比例给出 S(0) > E+e+3p
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）任一实际切线 $X$ 的两份同格同单位副本与剂量 $t>0$，令 $H=t^2Q_t$ 为齐次剂量下竖键截断（即磁矩平方点过程计数协方差的非接触核），$T=F_E-rF'_P$ 为由两份相对位移谱构造的横向径向核，$A=H-T$，$C(r)$ 为已乘剂量的异层二点，$E=tP'_X(t)$，$e,p$ 为相对位移纵、横谱总质量。则 $A(0)-A(r)$ 与短距上盖 $2(E^2-C(r)^2)$ 之比在原点附近一致远离零和一，沿每条再缩放极限两份系数由带一枚无穷远磁点的四磁投影和裸二点的法向斜率积分给出；特别 $S_t(0)>E+e+3p$。另对每个正剂量，薄层扣除 $\int_0^h(R_E+3R_P)-hR_P(h)$ 后的有限部 $D^{\rm fin}_t=2\pi\int_0^\infty rA(r)dr>0$。在这些前提下，相对位移所需的压强目标等价于 $\int_{\mathbb R^3}A+\tfrac53p\le S_t(0)-2E+P_X(t)$。
+  condition: 依赖各篇注明的未独立复核输入，尤其全尺度滑动幂、图样混合、壳条件独立、镜面差商识别、两臂比较及正相磁化率链（riccati.md、order/jump.md）；奇磁三点投影另用 20261211-conformal-locality 单元的任意外记录导数与 20261211-tangent-uniqueness 单元的严格热幂。
+  scope: 只给 $\int A$ 的严格正性及近端信息；尚缺目标式的上盖或 relative/average.md 意义的反向符号，不能把 $\int A>0$ 当作所需下盖。作者端手算复核了若干因子、单位与符号，未经独立复核；量级与比例均未预设纯幂。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#两项主结果@0de6961767d4
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#核验范围与下一步@0de6961767d4
+- id: positive-vertical-coupling-long-range-order
+  kind: conclusion
+  title: 正竖键双层的长程有序与增长自由盒的磁化平台
+  claim: 固定题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态），$X$ 为任意实际三维磁切线，以单位距离磁二点 $K_X(1)=1$ 归一。两份独立副本在有界域以 $\exp(t\int_DX_1X_2)$ 改权后自由耗尽得 $\pi_t$，同层二点 $G_t(|x-y|)=E_{\pi_t}X_1(x)X_1(y)$，$m_t^2=\lim_{r\to\infty}G_t(r)$。则对每个 $t>0$ 有 $m_t^2>0$，下界对 $t\in[a,b]\Subset(0,\infty)$ 与全部归一实际切线一致；对任意 $\delta>0$ 与 $R\ge1$，$\int_a^b[G_t(R)-m_t^2]dt\le C_{a,b,\delta}R^{-2+\delta}$。在同一网格、同一单位的原格双层（正竖键 $\lambda=t/(n^3g_n^2)$）中，任取 $L=L_n\to\infty$，在增长盒内保留完整原格与竖键、外部可删键或添任意零场铁磁接线（允许共同鬼点）并整体翻号对称化，则对内部任意位置、边长在 $[\delta nL,2nL]$ 且距边界至少 $\delta nL$ 的立方 $I$ 的层平均磁化 $M_\ell(I)$，有 $EM_\ell(I)^2\to m_t^2$、$EM_\ell(I)^4\to m_t^4$，且不同容许立方和层之间 $E(M_\ell(I)-M_k(J))^2\to0$，即任意有限组此类读数趋于同一公平符号乘 $m_t$；盒尺度与网格分母可同时任意增长，$m_t$ 在全部正剂量连续。
+  condition: 采用本单元 bilayer.md 的局部双层、order/local.md (1)–(6) 的弱竖键内向两臂、order/hole.md (1) 的挖洞重标及其中注明的同题候选输入（严格滑动幂、薄簇、两色分离、远小盒命中等）；增长盒部分另用 order/smooth.md (1)、phase.md (1)–(2)、route.md (3) 的固定尺度两臂与 order/deficit.md 的正相平台。
+  scope: 只讨论加正竖键的同切线、同格、同单位比较模型；有序指翻号对称态中有正的远距二点平台，单点奇矩仍为零。无需尺度协变或压强可微。作者端复读了外根保留、同层插入需两枚竖键、行列式与对数积分，该链尚待独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/order/positive.md#陈述@e51a18a2395e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/order/finite.md#结论@34c99f8ebcc4
+- id: ordered-bilayer-susceptibility-locally-integrable
+  kind: conclusion
+  title: 正相三维磁化率关于正剂量局部可积且剂量测度无奇异部分
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）同一实际磁切线、同一单位、同一格网的两物理层正剂量 $t$ 辅助模型中，令 $\pi_{t,+}$ 为共同正磁源 $h\downarrow0$ 选出的正向态（单层均值 $m_t>0$），$Y_J=X_1(\mathbf1_J)+X_2(\mathbf1_J)$，$V_J=\int_JX_1X_2$，$D_R=(-R,R)^3$，$I=D_{1/2}$，$\chi_t,T_t,B_t$ 分别为 $\operatorname{Cov}_{t,+}(Y_I,Y_{D_R})$、$\operatorname{Cov}_{t,+}(Y_I,V_{D_R})$、$\operatorname{Cov}_{t,+}(V_I,V_{D_R})$ 在 $R\to\infty$ 的极限（允许无穷）。对任意 $[a,b]\Subset(0,\infty)$ 有环带比较 $\Gamma(Y_I,Y_{D_{2R}\setminus D_R})\le C\Gamma(Y_I,V_{D_{AR}\setminus D_{R/A}})+Ce^{-cR^{1/4}}$，进而 $\chi_t\le C(1+T_t)$、$\chi_t\le C(1+B_t)$、$B_t+T_t\le C(1+\chi_t)$，三者在剂量的正紧段局部可积，并有测度等式 $2\,dm_t=T_tdt$、$db(t)=B_tdt$（$b=P'$，$P$ 为双层压强）、$d[tb(t)]=S_t(0)dt/t$；特别 $\partial_{\log t}(tP')=S_t(0)$ 几乎处处成立，没有额外奇异测度。
+  condition: 沿用本单元 order/animal.md (1) 的连通块集、route.md (1)–(2) 的固定尺度两臂、order/deficit.md (1) 的无场响应所列候选输入（含原格的全尺度磁幂、单份 FK 巨簇与翻号等估计）。
+  scope: 未假定 $\chi_t$ 在每个剂量有限（每个剂量的有界性由 riccati.md 与 order/jump.md 另给）。仅限同切线同格同单位的辅助双层。独立复核只覆盖式 (8) 中鬼点作外根的用法（核对 $N\ge10L$、块至 $4L$、壳从 $2N$ 开始），其余步骤与上游未经独立复核。
+  verification:
+    status: partial_review
+    record_location_list:
+    - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/FORUM.md#2026-12-12-0005-pst--讨论收束@b4a36b3f0cfe
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/order/sum.md#结论@aafd64333853
+- id: finite-ferromagnet-ghost-projection-matrix-order
+  kind: conclusion
+  title: 有限铁磁图加键时截断协方差的单侧矩阵序
+  claim: 对任意有限铁磁 Ising 图，指数为 $\sum J_{ab}\sigma_a\sigma_b+\sum h_i\sigma_i$，$J_{ab}\ge0$，$h_i\ge0$，令 $\Gamma$ 为有场截断二点矩阵，$Y=\sum f_i\sigma_i$（$f$ 为任意实向量）。则 $\partial_{J_{ab}}\operatorname{Var}(Y)\le2\operatorname{Cov}(Y,\sigma_a)\operatorname{Cov}(Y,\sigma_b)$。等价地，若 $J(s)$ 对称无对角、非对角元导数非负且外场不随 $s$ 变，则在二次型序下 $\Gamma'\preceq\Gamma J'\Gamma$，即 $(\Gamma^{-1}+J)'\succeq0$，$J'$ 不需半正定。证明把非负磁源写成连到一枚自由鬼点的铁磁边，在增广图零场点使用 Ding–Song–Sun 任意实外场协方差比较（推论 1.3）。
+  scope: 对任意有限铁磁图与非负外场成立；未把该式极化成两个不同磁读数的逐项序，不对一般有号外场断言。正外场的逆协方差序不能直接用于逐胞异号源。作者交流页记有另一研究端对此式的局部复核，复核方记录只涉及 order/sum.md (8)，故按候选列出。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/riccati.md#有限图的单侧矩阵序@caf663f7f205
+- id: ordered-bilayer-responses-continuous-every-dose
+  kind: conclusion
+  title: 每个正剂量的正相磁化率有界且全部响应联合连续
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）归一实际磁切线 $X$（$K_X(1)=1$）的同格同单位双层辅助模型中，令 $F(t,h)$ 为共同正磁源 $h$ 下的压强，$P(t)=F(t,0)$，$2m_t$ 为正向选择下两层磁化之和，$\chi_t,T_t,B_t$ 为零磁源正向态的总磁化–总磁化、竖键–总磁化、竖键–竖键全空间截断积分，$S_t(0)$ 为磁矩平方点过程的零频计数方差密度。则对所有 $t>0$ 有 $2m'_t=T_t$、$P''(t)=B_t$、$\partial^2_{\log t}P(t)=S_t(0)$；$\chi_t,T_t,B_t$ 随 $(X,t)$ 联合连续，在归一实际切线与正剂量紧段上一致有界且积分尾一致趋零；$F$ 的三种二阶导在 $h\downarrow0$ 时连续延伸到这三项；$P$ 局部 $C^{1,1}$，$m_t$ 局部 Lipschitz。
+  condition: 采用本单元 riccati.md (1)–(7) 的鬼点投影、order/sum.md (1)–(3) 的环带比较、order/response.md (1) 的正磁源响应、order/smooth.md (3) 的磁源全纯性，以及其中所列候选前提（含 order/animal.md、route.md、order/deficit.md 的原格输入）。
+  scope: 限同格同单位的两份同一实际切线；若在负磁源处仍用对称压强，$h=0$ 处磁化有两种选择。未由可积性断言每个剂量有指数混合，也未把压强方向的导数等同于反向伸缩的二阶系数。作者端复读了外壳选相、任意起点环带、斜线及两次归一正规族；上游未统一复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/order/jump.md#结果@1b2aad6cf14e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/riccati.md#其余响应和右导数@caf663f7f205
+- id: ordered-bilayer-inverse-spectrum-order
+  kind: conclusion
+  title: 有序双层的逆谱序与压强对高斯参照的严格剩余
+  claim: 取题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）同一实际磁切线 $X$ 的同格同单位副本（$K_X(1)=1$），$k(q)$ 为 $K_X$ 的谱密度（约定 $1/k(0)=0$），在正向双层态 $\pi_{t,+}$ 下 $L_t,R_t$ 为 $(X_1+X_2)/\sqrt2$ 与 $(X_1-X_2)/\sqrt2$ 扣除平台后的截断二点谱密度（不含剂量单位）。则 $0\le1/L_t-1/k+t\le1/R_t-1/k-t$，且两个修正都随 $t$ 非减；从而 $0<R_t\le\min\{k/(1+tk),\,L_t/(1+2tL_t)\}$。令 $P$ 为双层压强、$B_t=P''(t)$、$T_t=2m'_t$，$dq_*=(2\pi)^{-3}d^3q$，则 $P'(t)=\int(k-R_t)dq_*$，$\int R_t^2dq_*\le B_t\le\int L_t^2dq_*+2m_tT_t$。只读原二点的 $P_0(t)=\int[tk-\log(1+tk)]dq_*$ 满足 $P'(t)-P_0'(t)=\int(k/(1+tk)-R_t)dq_*>0$、$P(t)>P_0(t)$、$\frac{d}{dt}\{t^2[P'(t)-P_0'(t)]\}>0$，且该余量与 $P'$ 同阶。
+  condition: 沿用本单元 riccati.md (1)–(7)、order/jump.md (1)、linear.md (1)–(7) 所列候选输入；余量同阶另用 20261211-tangent-uniqueness 单元 rigidity/inverse.md 的谱和磁核比较及滑动幂。
+  scope: 不对一般有号外场断言逆谱序；所给余量没有直接控制相对位移所需的符号。未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/inverse.md#陈述@ed2a6e649ee7
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/inverse.md#压强的严格剩余@ed2a6e649ee7
+- id: fixed-box-single-site-posterior-sign-criterion
+  kind: conclusion
+  title: 固定观测盒中一站后验磁化符号的 C 等价判据
+  claim: 固定 $D=[-1,1)^3$、原点、任意 $\tau>0$ 与 $D$ 上一份标准物理白噪声 $W$。对正整数 $R$，令 $A_R^2$ 为原格自旋对固定正高斯探针的真实方差，把 $W$ 在边长 $1/R$ 的格胞 $B_{R,j}\subset D$ 上的积分作为有限支撑外场施于题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态），读一站后验磁化的符号 $B_R(W)=\operatorname{sgn}E_\nu[\sigma_0\exp(\tau\frac{R^3}{A_R}\sum_jW(\mathbf 1_{B_{R,j}})\sigma_j)]$，两次网格共用同一份白噪声（$R,S$ 不必整除）。则 Comparator C 成立当且仅当 $\lim_{N\to\infty}\sup_{R\ge N,\,S\ge NR}\Pr\{B_R(W)\ne B_S(W)\}=0$；条件 $S\ge NR$ 可换成 $S\ge\max\{N,\Phi(N,R)\}$（$\Phi$ 任意预定）或仅 $S\ge N$。连续版：对两条实际切线 $X_1,X_2$（各乘正常数）以同一纯白噪声为输入，$D$ 内同律当且仅当中心一站后验磁化几乎必然相等，当且仅当其符号几乎必然相同；局部律不同时两份后验磁化点值的联合律关于二维 Lebesgue 测度绝对连续。
+  condition: 依赖全尺度严格磁幂和热臂等候选原格结果：20261211-conformal-locality 单元 field/base.md (5) 的固定域报告及插入、stress/local.md 不假设尺度律的约定；20261211-tangent-uniqueness 单元 entropy/mismatch.md 的固定盒密度负矩、rigidity/square.md (3) 的中心化平方、higher/signed.md (2) 的有号投影及全正臂、严格滑动幂与固定盒收敛；本单元 affine/family.md 的空间连续性、affine/contact.md (1)、(5)–(6)、affine/point.md (2)、affine/grid.md 的正实半径衔接；20261211-ising-c4-09 单元 third.md (6) 的三窗界。
+  scope: 免去大观测盒、非尺度轨道、消漂链、跨网格共同二点与额外增长率假设；结论覆盖全部正实格距、全部混合矩与任意确定正归一化（沿用 research-task 唯一性量词复评的换单位论证），不要求纯幂。判据右侧（原格上的符号一致）尚未得到。作者端复读了由局部符号恢复全律与两列均趋无穷的量词，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#判据@08711e06522c
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#由格上符号到-comparator@08711e06522c
+- id: distribution-preserving-readout-isomorphism-recovers-law
+  kind: conclusion
+  title: 立方内线性读数空间的保分布满射同构决定场律
+  claim: 取 $D=(0,1)^3$，$X,Y$ 为题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）的两条实际磁切线（各可乘正常数），$\mathcal M_X(D)$ 为 $X(f)$（$f\in C_c^\infty(D)$）在零场概率空间 $L^2$ 中的实闭线性张成，只保留这个抽象向量空间与每个向量的单变量分布，忘掉测试函数的标号、位置和符号。若有从 $\mathcal M_X(D)$ 到 $\mathcal M_Y(D)$ 的满射实线性映射保持每个向量的分布，则必有常数 $c\ne0$ 与保持立方的欧氏等距 $F$，使该映射在普通测试上恰为 $X(f)\mapsto Y(cf\circ F)$；故 $X$ 的全空间律等于 $|c|Y$ 的律，高斯探针方差均为一时 $|c|=1$，反向显然。映射不需局部、不需保正锥、也不需在 $L^2(D)$ 测试上有界，保分布自动给方差等距。于是 C 所需条件可换为：任两条切线的局部闭线性读数空间之间存在保分布的满射线性映射（充分且必要）。
+  condition: 在本单元 pressure.md (1)–(7) 强场变分极限的模型与输入上（有号次高斯、正场估计、分离密度比），另用实际切线的欧氏不变性、分离磁矩的实解析性与 Wick 上盖（见 20261211-tangent-uniqueness 单元 rigidity/order.md 的引用）。
+  scope: 不预设两张协方差相同；按单位立方作满射至关重要，小立方的限制一般只给嵌入。尚未得到跨格距对应的存在性，无限维 Hilbert 空间等距只自动匹配二矩。作者已检查方差完备化中的恢复列、可测集作用、边界延拓与三维微分恒等式，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/congruence.md#命题@bdd999e74ec9
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/congruence.md#尚缺的输入@bdd999e74ec9
+- id: common-translation-readout-identifies-law
+  kind: conclusion
+  title: 一枚公共平移读数即识别两份场律
+  claim: 令 $X,Y$ 为题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）按同一探针方差一归一的实际磁切线，$\mathcal M_X,\mathcal M_Y$ 为各自全部实 Schwartz 窗读数在全空间的闭线性张成，$\tau_z$ 为位置平移。下列条件等价：(1) $X,Y$ 同律；(2) 有非零 $A\in\mathcal M_X$、$B\in\mathcal M_Y$ 使平移过程 $(\tau_zA)_z$ 与 $(\tau_zB)_z$ 的全部有限维分布相同；(3) 存在一份同时平移不变的两层耦合使 $\mathcal M_X\cap\mathcal M_Y\ne\{0\}$；(4) 在用同一份白噪声的共同强实现中 $\mathcal M_X\cap\mathcal M_Y\ne\{0\}$；(5) 在 (4) 中对一枚固定非零实 Schwartz 窗 $f$ 有 $X(f)\in\mathcal M_Y$。读数可为广义源，甚至只在 Fourier 空间正测度可测集上有支撑；证明经平移过程得谱乘子 $|a|^2k_X=|b|^2k_Y$，再用强场稿识别卷积乘子。
+  condition: 采用本单元 intertwine/momentum.md (2)、(8) 的动量解析与 pressure.md 强场稿的前提，另需 20261211-tangent-uniqueness 单元的锐时间面 Markov 性及谱锥、有号次高斯；共同强实现用 intertwine/realize.md (1)，依赖实际后验与该单元的逐站屏蔽、强密度和接线臂。
+  scope: 不要求本来有场的耦合，也不假设读数在有界域内。共同白噪声实现只给跨层磁二点与两层磁二点几何平均可比，正跨层磁相关尚未提升为一枚精确相等的公共读数，故未得 C。作者复读了共同驱动的紧域收敛、动量部分和的正则区与例外区、相位消除及非紧支强场极限，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/intertwine/multiplier.md#结论@7459f1f68c2c
+- id: non-scaling-dilation-fisher-volume-lower-bound
+  kind: conclusion
+  title: 非尺度切线的伸缩 Fisher 信息在任意线性修正后仍有体积下界
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）的实际磁切线 $X$，在 $D_L=(-L,L)^3$ 内观察 $Y=X+W$（$W$ 为独立标准白噪声），$J_L(X,A)$ 为无穷小空间伸缩 $X(e^s\cdot)$ 与线性变形 $X+sAX$ 在 $s=0$ 对报告律一阶响应之差的 Fisher 量（对盒内柱多项式 $F$ 取 $|d(F)-d_A(F)|^2/\operatorname{Var}F(Y)$ 的上确界），$A$ 为 $L^2(D_L)$ 上任意有界实算子。若 $X$ 无尺度律，则存在 $c_X>0$，使所有充分大 $L$ 有 $\inf_{\|A\|_{\rm op}\le c_XL}J_L(X,A)\ge c_XL^3$（早先面积稿给 $c_XL^{4a}$，$1/2<a<3/4$ 为全尺度磁指数下界）；若 $X$ 有维数 $\Delta$ 的尺度律则 $J_L(X,-\Delta I)=0$。因此只要每条切线各有一列 $L\to\infty$ 与 $\|A_L\|=o(L)$ 使 $J_L(X,A_L)=o(L^3)$，即排除所有非尺度切线；再接消漂候选链，该条件与 Comparator C 等价。
+  condition: 依赖本单元 area.md (4)–(7) 的磁矩见证及其输入：intertwine/momentum.md (2)、(6) 的动量正则区、intertwine/multiplier.md (3)–(5) 的全空间乘子，20261211-tangent-uniqueness 单元 fk/mixing.md 的两盒混合与 fk/even.md 的偶读数平方增益；seam/peak.md (1)–(9)（真场开壳分隔、有限字母观测、翻号偶混合与紧性）、seam/frequency.md (1)–(8)（外侧单磁腿导数、动量谱比较）、fisher/carrier.md (3)–(8)（奇投影、严格三近一远、磁荷换元）。与 C 的等价另用 20261211-ising-c4-07-radial-comparison 单元 sphere/conjugacy.md 的有限阶共轭与 drift/length.md 的原格轨道长度候选链。
+  scope: $A$ 无须是乘法、卷积、自伴或局部算子，也不要求有极限；不用消漂链时只刻画每条切线是否有尺度律。反向的次体积上盖尚未取得。作者端复读了峰、频率、三窗融合等新增步骤，依赖各稿注明的候选前提，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/seam/volume.md#结论@19379302c816
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/area.md#结论和输入@028ca57c6640
+- id: fisher-density-moment-inequality-scaling-equality
+  kind: conclusion
+  title: 大盒 Fisher 密度的纵横二次矩不等式，取等恰为尺度律
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）任一实际磁切线 $X$ 加独立标准白噪声，取局部速度与增益变形 $(v,a)$ 的得分 $S(v,a)$，用一枚径向光滑紧支概率密度 $\chi$ 构造平移核 $M_{ij}(z)=E[U_i(0)U_j(z)]$、$N_i(z)=E[U_i(0)V(z)]$、$P(z)=E[V(0)V(z)]$（$U_i=S(\chi_ze_i,0)$，$V=S(0,\chi_z)$），并令 $l=-\tfrac12\int z_1^2M_{11}$、$h=-\tfrac12\int z_1^2M_{22}$、$b=-\tfrac13\int z\cdot N$、$k=\int P$（均不依赖 $\chi$）。则对任意实三阶方阵 $H$ 与实数 $c$，仿射变形 $(Hx,c)$ 的得分二阶矩除以 $|D_L|$ 的极限为 $2h|(\operatorname{sym}H)^0|^2+(l-\tfrac43h)(\operatorname{tr}H)^2+2bc\operatorname{tr}H+kc^2$；且 $h>0$、$k>0$、$l\ge\tfrac43h+b^2/k$，末式取等当且仅当 $X$ 有尺度律，此时场维数为 $-3b/k$。等价地，只调场单位时伸缩 Fisher 信息的最小体积密度为 $\inf_c\lim_LJ_L(X,-cI)/|D_L|=9(l-\tfrac43h-b^2/k)$。
+  condition: 输入同本单元 fisher/innovation.md 与 fisher/volume.md 的条件证明（局部得分、屏蔽与动量等同题候选前提）；与 C 的等价另用 20261211-ising-c4-07-radial-comparison 单元 sphere/conjugacy.md 的消漂候选链。
+  scope: 在消漂候选链下，Comparator C 等价于全部实际切线上 $l=\tfrac43h+b^2/k$ 取等；尚未证出取等。四个空间矩只用紧支速度、时间取一；左端只读盒内仪器，右端读整个空间。子任务条件证明，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/fisher/density.md#结论@26f1935aeeb0
+- id: single-site-mutual-information-selection-criterion
+  kind: conclusion
+  title: 一站、一种强度与固定小开集的互信息选择判据
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）原格上，以精度 $s$ 的弱格边报告（每条正向格边的自旋差加独立高斯误差）观测，记 $I(\sigma_0;\mathcal U_s)$ 为原点真自旋与全部报告的互信息，$v(s)=2[I(\sigma_0;\mathcal U_s)-c_1s-c_2s^2]$（$c_1,c_2$ 为单站稿的固定常数），$r(s)=(s^3v(s))^{-1/3}$；$s\downarrow0$ 时 $v>0$ 连续且 $r\to\infty$。固定任一有界非空开集 $O$（$0\notin\overline O$），对 $O$ 内任意有限个闭有理立方之并 $A$，令 $\mathcal U_s(A)$ 只给正向格边首站满足 $x/r(s)\in A$ 的报告，$J_s(A)=2I(\sigma_0;\mathcal U_s(A))/v(s)$。则 Comparator C 等价于：对每个固定 $A$，$\lim_{s\downarrow0}J_s(A)$ 存在。所有互信息都对同一枚真自旋；$A$ 可收窄到有理二幂网格中的有限并；$r(s)$ 的定义不使用场单位或临界指数。
+  condition: 取 screen/entropy.md 单站稿的原格先验、格边报告与全部条件，其格边链依赖 20261211-tangent-uniqueness 单元的严格滑动幂、格梯度、真图样相对混合与白报告估计及 20261211-conformal-locality 单元的自由半空间接线臂；另用 20261211-tangent-uniqueness 单元 entropy/mismatch.md (4)–(6) 的固定域报告密度、field/zero.md (2) 的 Lee–Yang 配对乘积，20261211-conformal-locality 单元 stress/kernel.md 的分离磁矩实解析性，以及本单元 annulus.md (7)、transfer.md (9)–(10) 的格边环带与转移估计。
+  scope: 所需的原格极限仍待证明；判据只用单条切线上的结论，无需预先的全格距选择。子任务条件证明，作者端复读了局部误差、二元熵与首个不同累积量平方差的证明，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/screen/profile.md#原格判据@27b8049d3ce6
+- id: parallel-plate-detects-two-four-point-difference
+  kind: conclusion
+  title: 一对平行平板上的积分亏损检出二点与四点之差
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）的两条方差一实际切线 $X,Y$，取频集 $E_h(\epsilon)=\{|p_1|,|p_2|<1,\ ||p_3|-h|<\epsilon\}$（带心 $h\in I=[5/4,7/4]$），$l(X,Y;E)$ 为在所有同时平移不变耦合上，两层按各自磁二点谱白化后的归一互谱 $r$ 的积分亏损 $\int_E(1-\Re r)\,dm$ 的下确界（格距极限在前，频带宽度极限在后）。若 $X,Y$ 的二点或四点不同，则存在非空开区间 $J\subset I$ 与 $c,\epsilon_0>0$，使 $l(X,Y;E_h(\epsilon))\ge c\epsilon^3$（$h\in J$，$0<\epsilon<\epsilon_0$）；任一实际切线对白场 $W$ 也如此，并有一致平均下盖 $\inf_X\int_Il(X,W;E_h(\epsilon))dh\ge c_*\epsilon^3$。反之对任意预先固定的带心 $h_0$，若原格满足 $\liminf_{\epsilon\downarrow0}\epsilon^{-3}\limsup_{\min(P,Q)\to\infty}l(P,Q;E_{h_0}(\epsilon))=0$（$P,Q$ 为两正实格距的倒数），则所有实际切线的二点与四点相同，方差归一原格的二、四阶混合矩沿全部正实格距收敛。
+  condition: 采用 band/plate.md (2)–(3) 的判别输入：band/four.md (1)–(3) 所用 intertwine/momentum.md (2)、(6) 的动量解析、fisher/carrier.md (4)–(5) 的三窗融合与磁谱比较，以及 band/mesh.md (1) 的原格传递；上游含 20261211-tangent-uniqueness 单元的全尺度泡、正边界臂、一般与翻号偶混合、开壳条件独立、错配屏蔽等候选推导。
+  scope: 不用联合熵、后验估计或薄壳耦合上界；只识别二、四阶，不当作完整 C（完整判据需多张共振平板与 07 单元消漂链）。现有上盖为 $O(\epsilon^{2+\delta})$，不足 $o(\epsilon^3)$；平均下盖表明仅对白场分别求平方误差之和无法证明 $o(\epsilon^3)$，下一步须用两份真实非高斯先验的共同信息。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - non_gaussian
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/one.md#结论@0e05815057e2
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#先读判别端@cfb01f95ff5c
+- id: reverse-dilation-coupling-defect-orbit-average
+  kind: conclusion
+  title: 反向伸缩最优夹角在无尺度律处恰为二阶及 C 失败的轨道平均条件
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）的实际磁切线 $X$，取压强单位 $P_X(1)=1$，$U_hX(x)=e^{3h/2}X(e^hx)$，$P(A,B;t)$ 为两独立信号以 $t$ 竖向耦合的单位体积对数配分，$A_h(X)=\min_{v\in\mathbb R}\tfrac12[e^{3h}P_X(e^v)+e^{-3h}P_X(e^{-v})]-P(U_hX,U_{-h}X;1)$。若 $X$ 无尺度律，则对充分小 $|h|>0$ 有 $c_Xh^2\le A_h(X)\le Ch^2$（同类量 $R_h$ 亦然），$C$ 对全部切线一致；有尺度律时两量恒为零。若 Comparator C 失败，在无尺度律开集 $\mathcal U$ 上的非零伸缩不变测度 $\mu$ 下，$\liminf_{h\to0}h^{-2}\overline{\int}_{\mathcal U}\log\lambda(U_hX,U_{-h}X)\,d\mu>0$，其中 $\lambda(A,B)$ 为使 $P(A,B;\lambda)=1$ 的正耦合强度。故若能对该测度沿任意一列小伸缩把左端压到零，即证完整 C。
+  condition: 接本单元 slope.md (1)–(7)，另用 gradient/unitary.md (1) 的保正酉换元、gradient/input.md 的混合输入、gradient/exterior.md 的外相容响应与 gradient/flow.md (6)–(8) 的单位压强；轨道平均部分依赖 20261211-ising-c4-07-radial-comparison 单元 orbit/average.md (1)–(2) 的非定常轨道测度及其前提。
+  scope: 不要求压强在剂量或伸缩方向可微；单条无尺度律轨道上 $\log\lambda$ 允许为负，结论只论指定的轨道平均。是否存在使两量严格正的实际切线、以及所需的反向上盖均未得。比 gradient/flow.md 的有限步判据放宽为容许小于二阶的误差，且无需两步不可公度。作者端复读了变元替换与压强单位换算，未经独立复核。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/defect.md#反向伸缩的最优夹角在无尺度律处恰为二阶@7cb746500e28
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/defect.md#平均上的符号@7cb746500e28
+- id: lattice-edge-table-two-multiplier-cosine-criterion
+  kind: conclusion
+  title: 一张非高斯格边累积量表在二、三倍率下的余弦检验 C
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）原格上，取偶数 $m\ge2$，$T=T_{3m}$ 为从格边差矩母函数扣去二、四阶累积量指数后取导数得到的 $3m$ 阶表。对 $R=2^j$、$d=\lfloor\sqrt R\rfloor$，令 $\Gamma_R$ 为首端都在 $(-R,R)^3$ 内、按 $|x_i-x_j|_\infty\le d$ 连接后每个连通分量恰含三枚标号且各分量锚点（最小标号首端）相距大于 $10d$ 的 $3m$ 元正向格边组；$D_k\mathbf e$ 把每个分量的三条边同步平移 $(k-1)x$（$x$ 为锚点，$k=2,3$）。令 $c_m(R,k)=\sum_{\Gamma_R}T(\mathbf e)T(D_k\mathbf e)/(\sum T(\mathbf e)^2\sum T(D_k\mathbf e)^2)^{1/2}$。则存在有限偶数 $m_0$，对任意固定偶数 $m\ge m_0$，Comparator C 当且仅当 $\lim_{j\to\infty}(c_m(2^j,2)+c_m(2^j,3))=2$。该检验无需选磁场单位，也不需预先找出远磁荷非零的三边图样。
+  condition: 沿用本单元 screen/cluster.md (1)–(3) 三边组集中的候选输入；有限阶充分性依赖 20261211-conformal-locality 单元 choice/variation/speed.md (1) 的有限阶速度、20261211-ising-c4-07-radial-comparison 单元 sphere/conjugacy.md 的有限阶共轭与 drift/length.md 的消漂候选链。
+  scope: $m_0$ 为速度稿有限表内最大磁阶与二的最大值，未给显式数值；由 C 推余弦趋二的方向不用有限阶速度或消漂。尚未取得余弦的原格下盖，也未证明余弦趋一。子任务条件推导，作者端未作全链独立核验。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - non_gaussian
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/screen/cosine.md#原格量@99e65e84df06
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/screen/cosine.md#返回原格@99e65e84df06
+- id: final-report-conditional-mean-relative-entropy-identity
+  kind: conclusion
+  title: 末次报告条件均值校正下的相对熵恒等式
+  claim: 设 $P,Q$ 为有限维实 Hilbert 空间 $H$ 上有界支撑的两个先验，信号 $S\sim P$，报告 $Z_t=tS+B_t$（$B$ 为独立标准布朗运动），$L_i(t,z)=\log E_i\exp\{\langle z,S\rangle-t\|S\|^2/2\}$，按先验 $i$ 解释报告的后验均值 $m_i=\nabla_zL_i$、协方差 $C_i=\nabla_z^2L_i$。取末精度 $T>0$、$b=T-t$，对 $t<T$ 令 $h=h(t,z)$ 为使两份末次报告条件均值相等的唯一确定性校正：$z+bm_P(t,z)=z+h+bm_Q(t,z+h)$。记 $\delta C=C_P(t,z)-C_Q(t,z+h)$，$A=I+bC_Q(t,z+h)$。若两先验无条件均值相同，则 $D(P_T\Vert Q_T)=\tfrac12\int_0^T(T-t)\,E_{P_t}\|A^{-1/2}\delta C\|_{\rm HS}^2\,dt$；均值不同时右边加 $V(0,0)$（$V$ 为对应的 Legendre 型校正势）。两先验不必有相同协方差或支撑，第二份不必绝对连续于第一份。
+  scope: 有限维直接证明（反向热方程、包络求导与 Itô 公式），作者已按包络求导复核，并在双自旋先验上作浮点数值检查（不是证明）。没有跨尺度上盖；连续场版本（limit.md）另依赖错配熵稿的候选前提。即使后验校正的期望抵消，被积项仍可严格为正，要选定全部切线须进一步控制这份平方费用。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/identity.md#恒等式@dac27c7ff9cd
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/identity.md#恒等式的尺度@dac27c7ff9cd
+- id: lattice-edge-report-white-noise-posterior
+  kind: conclusion
+  title: 全格格边差分报告在切线上等效为白噪声报告
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）原格上，令 $A_R$ 为高斯窗的真实标准差，$\ell_R=A_R^2/R^3$，精度 $s_R$ 满足 $s_R^3\ell_R\to\lambda^3\in(0,\infty)$，$I_3\in(0,\infty)$ 为格边三阶磁荷常数，$t=I_3\lambda^3$。全格报告 $U_R$ 给每条正向格边的自旋差加独立方差 $1/s_R$ 的高斯误差，逐站报告 $V_R$ 给每站自旋加独立方差 $1/(I_3s_R^3)$ 的高斯误差。沿任一 $X_R\Rightarrow X$ 的列，令 $V=X+t^{-1/2}W$（$W$ 为独立标准白噪声），$F_R$ 为固定实 Schwartz 窗有限组读数的有界连续函数或多项式、$F$ 为 $X$ 的对应读数，则 $E\operatorname{Var}(F_R\mid U_R)\to E\operatorname{Var}(F\mid V)$ 且 $E\operatorname{Var}(F_R\mid V_R)\to E\operatorname{Var}(F\mid V)$；任意有限组目标的格边条件均值连同真场联合依律趋于 $(X,(E[F\mid V])_F)$，$U_R$ 的局部三次多项式给出一份渐近充分统计量。
+  condition: 假设 screen/swap.md (1) 的格边与逐站替换成立（含给出或不给出真外自旋两版），以及 20261211-tangent-uniqueness 单元 entropy/mismatch.md (4)–(6) 的固定域密度与 box/mismatch.md (1)–(3) 的带噪开壳；格边链另依赖该单元的严格滑动幂、格梯度、真图样相对混合、白报告估计与 20261211-conformal-locality 单元的自由半空间接线臂（见 screen/lower.md 的先验输入）。
+  scope: 只比较固定宏观读数，限同一列 $X_R\Rightarrow X$；不假定切线有尺度律，没有比较不同先验切线，不能当作跨格距唯一性。上游未作全链独立审阅。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/posterior.md#结论@5efdf0ce475c
+- id: posterior-dependence-chain-product-bound
+  kind: conclusion
+  title: 有限链后验依赖度的乘积上盖与环带平方递推
+  claim: 对有限值变量 $A,B$ 与报告 $Y$，令 $\beta(A,B\mid Y)=E\sum_{a,b}|\Pr(a,b\mid Y)-\Pr(a\mid Y)\Pr(b\mid Y)|$（平均条件总变差的两倍）。若固定全体报告时 $(A,B,Y)$ 的未归一联合表有非负矩阵乘积分解 $P=LK_1D_1K_2\cdots D_{n-1}K_nH$，每个 $K_j$ 是两道局部记录 $(X_j,Z_j)$ 与局部报告 $Y_j$ 的联合表（总质量一），连接段因子 $D_j$ 对其报告积分后逐项至多 $C\ge1$，端因子 $L,H$ 积分求和后行列至多一，则 $\beta(A,B\mid Y)\le2^{1+3n/2}C^{n-1}\prod_{j=1}^nb_j^{1/2}$，$b_j=\beta(X_j,Z_j\mid Y_j)$ 按单独的 $K_j$ 计算；另有链式 $\beta((A_1,\dots,A_m),B\mid Y)\le\sum_i\beta(A_i,B\mid Y,A_{<i})$ 与 $\beta(A,B\mid Y,V_A,V_B)\le4\beta(A,B\mid Y)$。用于平移不变最近邻 Markov 自旋先验的格上四重环带迭代：若无报告先验下相隔至少 $N/10$、半径在 $[N,4N+1]$ 的两张同心立方表面的联合密度对边际乘积至多常数 $C$，则环带依赖度 $e(N)\le C_1e(\lfloor N/2048\rfloor)^2$；只要某个固定倍径区间上 $e_R$ 足够小，就对所有更大尺度有拉伸指数衰减 $e_R(N)\le C_2\exp[-c(N/(LR))^{\log_{2048}2}]$。
+  condition: 有限链不等式无未证前提。用于题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）时，表面密度比上界由 20261211-tangent-uniqueness 单元 box/posterior.md 的两端极端比及固定比例分离盒的接线估计给出（候选）；对独立高斯格边差分，小初值 (9) 另由本单元 annulus.md 的条件互信息插值与 screen/sheet.md 的有片白噪声屏蔽给出。
+  scope: 每一道环带只要求在原先验下的一份局部试验平均，允许报告大幅改变单一后验中的转移，无需最坏图样间的收缩；常数未优化，不依赖报告噪声或取值空间。观测中须允许附带固定数量的真面片。只在固定一套通道的各空间尺度间比较，未更换模型耦合。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/transfer.md#一条有限链@ea421cbedb89
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/transfer.md#格上迭代@ea421cbedb89
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/transfer.md#一个固定倍径区间足够@ea421cbedb89
+- id: copied-cut-counterexample-uniform-cut-bound
+  kind: counterexample
+  title: 复制切口反例排除只靠离散单调与 Lipschitz 条件的真实切口统一上盖
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）原格上，采用 20261211-ising-c4-10-replica-coupling 单元 boundary/physical.md (1)–(4) 的真实切口定义。给定 $\epsilon>0$、$M>0$，任意大的整数 $R$ 都可选到只读 $Q_R=[-R,R]^2\cap\mathbb Z^2$ 的同一枚奇读数 $F$，满足离散单调与 Lipschitz 条件 $0\le F(d')-F(d)\le R^{-2}\sum_{x\in Q_R}(d'_x-d_x)$（$d\le d'$）与 $p(F)\le\epsilon$，而切口总响应 $J_{\rm sum}(F)\ge M$（改变非线性项符号亦可 $\le-M$）；$F$ 可光滑延拓、保持格正方形群对称，且 $p+d+u\le\epsilon$，一阶格差与任意预定阶 $m$ 内的高阶导数乘 $R^2$ 后至多 $\epsilon$（$p,d,u$ 按该单元原格选择稿的定义）。因此该单元真实切口 (4) 若只用离散单调和 Lipschitz 条件，所求统一上盖不成立。机制是一张长差表能在许多位置留下可辨认的局部记录，借禁止相邻对辨认复制层，再选择逐档叠加的测试。
+  condition: 另用 20261211-ising-c4-10-replica-coupling 单元 boundary/stack.md (1)–(2) 的单条切口两窗、20261211-tangent-uniqueness 单元 higher/signed.md (1) 的有号磁荷、fk/mixing.md (4) 的图样交叉比与共同严格磁幂等候选前提。
+  scope: 未使用任何无尺度律切线；没有把 $F$ 限制在该单元三路分支的像中，也没有把 $J_{\rm sum}$ 当作逐站插值的伸缩导数。不触及限定递推来源（如固定三路复合读数族）或把改变分散在不留可辨痕迹的随机位置的判据；非线性选取项在未作切口的真表上连同一阶导数以指数高概率为零，不能据此推断原切线有非零伸缩导数。被反驳的 20261211-ising-c4-10-replica-coupling 单元在讨论收束中采纳此反例并说明其影响范围，未列独立验算步骤，故仍为候选。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#结论@af84c53c6554
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#核验边界@af84c53c6554
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束@b77f0f2c2152
+- id: single-axis-pressure-convexity-not-root-order
+  kind: route
+  title: 整体单轴实压强凸性不能直接给出逐根排序
+  claim: 本单元 band/axis.md (1) 证明：对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）任一实际切线 $X$ 与三维实 Schwartz 窗 $f$，沿任选一轴作时间的伸缩 $B_X(s,f)=\sqrt s\,\Lambda_X(f(x,\sqrt s\,t))$（$\Lambda_X(f)=\log Ee^{X(f)}$）在 $(s,f)$ 上联合凸且关于 $s$ 非增，允许任意符号的时变面源。但由这种整体实压强凸性直接推出单个 Lee–Yang 根的排序是被排除的路线：在二态两脉冲例中，相关 $r=e^{-T}$ 时第二根 $\pi-\arctan(r^{-1/2})$ 的对数层距响应为 $T\sqrt r$ 阶，而固定剂量实压强的响应只有 $Tr$ 阶，两个根的一阶响应可以相互抵消。故用整体实压强控制单个根须另证估计。
+  condition: band/axis.md (1) 采用 20261211-tangent-uniqueness 单元 fk/sharp.md 的锐时间面分隔与半群候选输入（只用强连续可逆保正 Markov 半群）。二态反例来自 20261211-c4-01-dilation-order 单元 rank/band.md 的实际场两胞计算，本单元在交流页接受并核对其量级。
+  scope: 排除的是“由整体实压强凸性直接推出逐根序”的推理，不排除另行证明的单根估计。(1) 也不把正实外场的比较改成符号确定的磁化率比较，三轴分开的联合凸性未给三轴同时变动时的凸性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束@43319ecbef81
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#结论@2a7df400ceb6
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#回到磁面@2a7df400ceb6
+- id: two-external-labels-joint-shift-relative-error
+  kind: conclusion
+  title: 两枚远外标同时沿轴移动一格的相对误差
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）原格上，内区 $B_r(o)$ 加非负实场 $h$，$x$ 为内标，$Q=Q(h)$ 为远端磁荷，$b_x=\partial_{h_x}Q$，$G_y=G(o,y)$；两外标 $y,z$ 满足 $L=\min(|y-o|_\infty,|z-o|_\infty)\gg r\ge1$（允许 $y=z$），$\Delta$ 表把两外标都沿给定坐标方向前移一格后的值减原值。则存在 $C,\gamma>0$ 使 $L|\Delta\partial_{h_x}E_h(\sigma_y\sigma_z)|\le C(r/L)^\gamma b_xQG_yG_z$ 与 $L|\Delta(\kappa_{3,h}(x,y,z)+2b_xQG_yG_z)|\le C(r/L)^\gamma b_xQG_yG_z$（两标相距小于 $c_0L$ 时要求沿该轴有同侧空带）；积分得对任意非负有序增量 $h\le h'$，$L|\Delta_y\{b_h(y)-b_{h'}(y)-G_yQ_2\}|\le C(r/L)^\gamma G_yQ_2$，$Q_2=Q(h')^2-Q(h)^2$，$b_h(y)=\partial_{h_y}Q(h)$。常数不要求场有强弱上下盖；同侧空带下对每个固定阶 $j$ 的共同格差有 $L^j$ 版本；传到实际切线后 $L\Delta$ 可读作沿轴位移导数。
+  condition: 按 20261211-ising-c4-09 单元 entropy/remote.md 的记号与候选输入（小区振幅、有间隙相对传递、偶图样融合、有号图样、共同实场差比较）；分开外标的一格前差用 20261211-conformal-locality 单元 thermal-seam/nearest.md (1) 的键镜秩一估计；另用 20261211-tangent-uniqueness 单元 higher/signed.md (2) 的有号图样比较、本单元 gradient/slice.md 的格层转移，以及 09 单元 cosine/relative.md (3) 或 20261211-ising-kac-fold 单元 amplitude.md 的小区磁荷。
+  scope: 只需外标分离或共同移动的窗处在同侧空带，未把非分离的连续磁标乘积当作点值；远近比 $D/L$ 可任意大。局部复核限于 (1)–(5) 所用一格镜面估计的适用性，见 20261211-ising-c4-09 的 FORUM；其余步骤与上游未经独立复核。
+  verification:
+    status: partial_review
+    record_location_list:
+    - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#逐位置取等和清环@96af76cc34be
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#陈述@fa431ced70a8
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#保住磁荷和梯度@fa431ced70a8
+- id: two-external-labels-one-step-shortcut-withdrawn
+  kind: erratum
+  target_id: two-external-labels-joint-shift-relative-error
+  title: 撤回以一次普通转移余差从两格补一格的简说
+  claim: 在两枚远外标同时移动一格的相对误差证明中，早先用一次普通转移余差从两格前差补出一格前差的简短论证已撤回：当远近比 $D/L$（较远外标与较近外标到内区的距离比）无界时，它会损失远处一枚磁幂。现稿对分开的两外标直接用一格前差的键镜秩一估计（20261211-conformal-locality 单元 thermal-seam/nearest.md (1)），对近对用两张平行格面间一步正转移 $P$（$0\le P\le I$）的谱估计 $\sup_{0\le v\le1}v^{k-1}(1-v)$，结论 (1)–(5) 不变。
+  scope: 撤回只涉及该步的论证方式；现稿结论经 20261211-ising-c4-09 单元核对。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束@43319ecbef81
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#分开的一对@fa431ced70a8
+- id: band-local-row-anchor-same-box-correction
+  kind: erratum
+  title: 平滑局部行积须在同一报告盒内平均锚点
+  claim: 在薄频集平板上盖所用的局部报告共同鞅（band/local.md）中，旧版把各锚点的后验条件行换成随锚点移动的报告盒、并使用该盒正中心处的条件核版本；这不可靠，因为移动盒的正中央可能落在条件核的零测例外集。现稿对每个中心 $z$，把 $\phi*\xi_\lambda(z)$ 中所有锚点 $x$ 的行换成同一只盒 $Q_R(z)$ 内报告的条件行，位移只积中间半盒 $Q_{R/2}(z)$，再按 $\phi(z-x)dx$ 作锚点平均并分取实虚部；所需上盖 $A\le C(\Lambda R)^K\langle\lambda\rangle^{-b_0}$ 保持。
+  scope: 修正只涉及构造读数时锚点平均的位置，不改变平板积分亏损 $O(\epsilon^{2+\delta})$ 上盖的陈述；该上盖仍依赖候选上游，作者建议由他端再次审读局部目标与联合熵。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/local.md#适用的平滑局部行积@e08047c3c202
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#复核与限制@cfb01f95ff5c
+- id: two-sources-gap-speed-relative-error
+  kind: conclusion
+  title: 两枚源拉远时扣去线性响应的单轴速度符号与相对误差
+  claim: 在题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）原格上，有限实场 $u,v$ 支于 $B_r(0)$（$r\ge1$），$v_L$ 为 $v$ 沿第一坐标平移 $L$ 格，$\Lambda(u)=\log Ee^{\sigma(u)}$，$J(L)=\Lambda(u+v_L)-\Lambda(u)-\Lambda(v)$，$V(L)=E[\sigma(u)\sigma(v_L)]$，$a=\sum|u_i|$，$b=\sum|v_i|$，$A=Q(|u|)$，$B=Q(|v|)$（$Q$ 为远端磁荷），$D_*=ab-AB$，$d_*=(\sum u_i)(\sum v_i)-Q(u)Q(v)$，$q_L=G(0,Le_1)$，$\Delta$ 为 $L$ 的一步前差。则对每个固定整数 $j\ge0$ 与 $L\gg r$，$L^j|\Delta^j(J-Q(u)Q(v)q_L)|\le C_j(r/L)^\gamma q_LAB$，$L^j|\Delta^j(V-J-d_*q_L)|\le C_j(r/L)^\gamma q_LD_*$（第二式不是分别估计再相减）。对非负非零两窗 $d_*=D_*>0$，故超过固定分离倍率后 $0<(-1)^j\Delta^jJ<(-1)^j\Delta^jV$，两段正差分别等价于 $q_LAB/L^j$ 与 $q_LD_*/L^j$；场可同时趋强、趋弱或集中，两胞不需同形或镜偶。
+  condition: 用本单元 gap/odd.md (1) 的奇投影、20261211-tangent-uniqueness 单元 higher/signed.md (1)–(2) 的有号图样与有号振幅 (2)–(3)，以及单轴格层转移（gradient/slice.md）的候选输入。
+  scope: 差分只移动胞间空带，不动各胞内部；没有对所有 $j$ 共用的分离倍率；未得逐根排序或同一图样整体伸缩的符号。gap/rank.md 另有任意固定道数的随机门槛版，可用于每条实际切线。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/gap/speed.md#结论@d70803ae7a84
+- id: single-prior-results-not-cross-lattice-uniqueness
+  kind: route
+  title: 单一先验内的报告替换、零动量缺口与近饱和不能当作跨格距唯一性
+  claim: 以下本单元结果都只在单一先验切线内部成立或只给定性正量，不能当作 Comparator C 所需的跨格距唯一性：单一先验下的格边报告替换（posterior.md）、零动量后验 Fisher 信息的严格缺口（zero.md：$\delta\le tb_X(t)\le1-\delta$ 只说明比例严格在零与一之间，未知是否趋于唯一常数）、正跨层磁相关（intertwine/realize.md）、收缩频带或球壳上的近饱和耦合（intertwine/THIRD.md、intertwine/FOURTH.md，近饱和频集体积下盖仍随容差趋零）。较早稿中的一般线性修正下界已由体积稿（seam/volume.md）加强。
+  scope: 这是交接页的失效与限制提醒，不否定这些结果本身。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/HANDOFF.md#失效与限制@1e28b6f67ad1
+- id: bilayer-gap-defect-tail-sign-route
+  kind: route
+  title: 双层切口差额测度的远尾为负，不能靠整条时间轴同号证明压强符号
+  claim: 对题定模型（三维最近邻、单位耦合、精确临界、零场、无限体积自由态）同一实际切线 $X$ 的两份独立副本加正竖键 $t\int X_1X_2$，$P=P_X(t)$，$E=tP'_-(t)$，$e,p$ 为相对位移纵、横谱质量，$W=E-e-4p/3$，所需目标符号为 $e+4p/3\ge E-P$。在两份同格同切线之间撤去厚 $h$ 的作用带，单位面积压力损失减 $hP$ 记为 $A_t(h)$，$\zeta_t=-A_t''$ 为正测度且 $\int d\zeta_t=E-P$；两张切口分别反向移动两外侧的时钟或位置，给出差额测度 $\mathcal D_t=2(R_{E,t}+4R_{P,t}/3)ds-\zeta_t$，其总质量恰为 $P-W$。远尾有 $A_t(\infty)-A_t(h)\asymp h^{-2}$、$\zeta_t((h,\infty))\asymp h^{-3}$，而位移谱时间核的尾比任意逆幂小，故 $\mathcal D_t$ 的整段远尾严格为负；若有尺度律则总量为零，短时与长时均有严格贡献。因此不能用整条时间轴上同一符号来证明所需的压强符号。
+  condition: 远尾依赖 20261211-tangent-uniqueness 单元 fk/mixing.md (4) 的图样相对混合与本单元 gradient/layer.md 的分隔面比较；切口与位移谱部分用 relative/README.md 所列前提（含 07 单元消漂候选链）、独立层反射空间与有限域谱演算。
+  scope: 这是对一种证明策略的排除。薄间隙首项比（再缩小二点极限为 $r^{-d}$、$1<d<3/2$ 时比为 $(3-2d)(3d-1)/(3(d+1)(2d-1))>0$）只在几乎处处剂量且该极限为幂时给出，未预设每条列都有幂极限。作者端核对了求导负号、面积归一与非定常平均边界，未作全链独立核验。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#压强符号@c39374f3bb5a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#两端的量级@c39374f3bb5a

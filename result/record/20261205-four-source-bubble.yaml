@@ -1,0 +1,215 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble
+extraction:
+  method: semantic_extraction
+  model: claude-opus-5-5
+  extracted_at: '2026-12-12T17:23:22+08:00'
+result_list:
+  - id: four-source-common-scale-inverse-log-deficit
+    kind: conclusion
+    title: 同一尺度列上四枚确定自旋的逆对数四阶缺口
+    claim: |-
+      在三维最近邻 Ising 精确临界、零场、无限体积自由态中，记 $G$ 为二点函数，$Q_s=[-s,s]^3\cap\mathbb Z^3$，$h_s=|Q_s|^{-1}\sum_{z\in Q_s}G(z)$ 为盒内平均二点，$U(a,b,c,d)$ 为四个自旋的联合四阶累积量（四点矩减三个 Wick 配对积），距离用最大范数。存在一条无界二幂尺度列 $R$ 及常数 $c>0$，使对该列每个尺度、每个平移 $u$、每组 $a,b,c,d\in u+Q_{R/64}$（允许重合）都有 $-U(a,b,c,d)\ge c\,h_R^2/\log R$。若四点两两相距至少 $\delta R$，三个 Wick 配对之和 $W$ 与 $h_R^2$ 一致可比，故 $-U/W\ge c_\delta/\log R$；这条子列与 $\delta$ 及四点位置无关。把四点分别放进四个预定的、满足这一几何的光滑正窗积分，四个分离探针在原宽窗方差归一下的混合四阶缺口也至少 $c/\log R$。
+    condition: |-
+      以 ising-model-cache 的有限图四端首碰换源不等式 (14)（critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md）为输入，原稿称之为仓内既有结果；其余只用 MMS 二点比较与 Duminil-Copin–Panis 的三维临界泡图下界。
+    scope: |-
+      只在一条无界二幂子列上成立，不是每个大尺度；缺口为逆对数阶，不给尺度无关的常数下界，单独不推出非高斯子列。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/four-point.md#共同尺度的结论@c2686aff14e1
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/four-point.md#选尺及证明@c2686aff14e1
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/ATTEMPT.md#前期结果@285a3acf3e27
+
+  - id: strict-power-branch-dense-four-point-witness
+    kind: conclusion
+    title: 严格幂分支上常数四点缺口的见证尺度有正上密度
+    claim: |-
+      记 $q(s)=G(\lfloor s\rfloor e_1)$ 为轴向二点，$p_*=\liminf_{s\to\infty}[-\log q(s)]/\log s$。若 $p_*<3/2$，则在上一条共同尺度结论中 $1/\log R$ 可换成正常数，且所用见证尺度在二幂指标中有正的上自然密度。在这些尺度上取方差归一磁化场的紧子列，四个固定、支撑两两分离的光滑测试的混合四阶缺口仍为正，即得非高斯子列。
+    condition: |-
+      $p_*<3/2$ 只是分支前提，未证明原模型落在此分支。以 ising-model-cache 的有限图四端首碰换源不等式 (14)（marked-arm-recoloring.md）以及仓内方差归一场的紧性与混合矩传递（critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md）为输入。
+    scope: |-
+      只覆盖 $p_*<3/2$ 分支。该分支的非高斯性仓内已有证明，本结论新增的是见证尺度的正上密度及对每个分离构形的统一量词。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/four-point.md#共同尺度的结论@c2686aff14e1
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/four-point.md#选尺及证明@c2686aff14e1
+
+  - id: fusion-distance-crossed-wick-ratio
+    kind: conclusion
+    title: 任意融合距离下四点缺口对交叉 Wick 权之比
+    claim: |-
+      记号同上。取 $a,b,c,d$ 在同一个平移的 $Q_{R/64}$ 中，$c,d$ 到 $\{a,b\}$ 的距离都至少 $\delta R$（$c,d$ 之间不限），$s=1\vee|a-b|_\infty$，$W_\times=G(a,c)G(b,d)+G(a,d)G(b,c)$ 为两种交叉 Wick 积之和。存在一条与 $\delta$、四端及 $s$ 都无关的无界二幂尺度列，在其上同时有 $-U(a,b,c,d)/W_\times\ge c_\delta\,(1+\log(R/s))/(1+\log R)$，$s$ 可随尺度任意变化；由换源恒等式 $-U=2G(a,c)G(b,d)P_{ac|bd}$，两种交叉配对下两份原有源电流的四端同通率有同一下界。特别对固定 $0<\theta<1$ 与 $|a-b|\le R^\theta$，比值有只依赖 $\delta,\theta$ 的常数下界（较早的 fusion 稿另在一条列上给 $c_\delta(1-\theta^{1/4})$）；固定宏观近远比时只剩逆对数。若再设正则平方边际 $q(r)\asymp r^{-3/2}L(r)$（$L$ 慢变）且 $c,d$ 也相距至少 $\delta R$，则按四端分别优化共同点权所得的首碰下界 $\mathcal L$ 在每个充分大尺度满足 $\mathcal L/W_\times\asymp_\delta S_{k,n}/A_n$，其中 $s_j=2^{3j}q(2^j)^2$，$S_{k,n}=\sum_{j=k}^ns_j$，$A_n=S_{0,n}$，$n=\lfloor\log_2R\rfloor$，$k=\lfloor\log_2s\rfloor$。
+    condition: |-
+      以 ising-model-cache 的有限图四端首碰换源不等式 (14) 为输入。最优性部分另设二点为正则平方边际 $q(r)\asymp r^{-3/2}L(r)$，此前提未证。
+    scope: |-
+      下界只在一条共同二幂尺度列上。近对 $|a-b|\le R^\theta$ 的构形在原宏观窗的交叉 Wick 权中只占 $O_\delta(R^{-3(1-\theta)})$，积分后不给整窗常数缺口。最优性只约束这一共同点权方法。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/crossover.md#同一条尺度列上的任意融合距离@166ba56f1cb3
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/crossover.md#正则平方边际下的最优下界@166ba56f1cb3
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/fusion.md#固定幂融合距离上的原电流接通@6ccea9f3c5c2
+
+  - id: fused-near-pair-window-contribution-vanishes
+    kind: route
+    title: 融合近对的四点对四窗归一缺口贡献趋零
+    claim: |-
+      任取四个非负权 $f_i$，支于 $Q_{CR}$，可随 $R$ 改变并集中在个别格点，记 $V_i=f_i^{\mathsf T}Gf_i$，$\chi_l=\sum_{Q_l}G$，$E_s$ 为 $|a-b|\le s$ 且四条交叉端距都至少 $\delta R$ 的四端构形。则在每个尺度上，原四阶累积量 $-U$ 在 $E_s$ 上按 $f_1(a)f_2(b)f_3(c)f_4(d)$ 加权之和除以 $\sqrt{V_1V_2V_3V_4}$，介于 0 与 $C_{\delta,C}(\chi_R/R^3)(s^3/\chi_s)\le C_{\delta,C}\,s/R$ 之间。因此即使用随尺度集中的任意非负线性磁探针，单靠 $s=o(R)$ 的融合四元组，按四窗各自标准差归一的贡献仍趋零，这条路线不能给常数缺口。在融合估计的共同尺度列上，固定分离几何内这一受限贡献的上确界 $F_R(s)$ 满足 $c_\delta\frac{h_R}{h_s}\frac{1+\log(R/s)}{1+\log R}\le F_R(s)\le C_\delta\frac{h_R}{h_s}$，$h_l=\chi_l/l^3$。
+    condition: |-
+      上界不用仓内候选输入，只用二点能量、MMS 与 Aizenman–Duminil-Copin 滑动尺度红外界。$F_R(s)$ 的下侧依赖 ising-model-cache 的有限图四端首碰换源不等式 (14)。
+    scope: |-
+      上界直接针对真实四点，不只是证书；固定宏观比例 $s/R>0$ 的真实接通率不在此限制内。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/crossover.md#尖峰磁窗能否收回近对@166ba56f1cb3
+
+  - id: common-point-weight-certificate-ceiling
+    kind: route
+    title: 逐端选共同点权的首二矩四点证书至多为 χ²/(R³B)
+    claim: |-
+      在原临界态取 $f_x=\varphi(x/R)$（$\varphi\ge0$ 光滑紧支、在一枚立方上有正下界），$V=\operatorname{Var}\sum_xf_x\sigma_x$，$\chi_R=\sum_{Q_R}G$，$B_R=\sum_{Q_R}G^2$。对每组有序四端 $a$，令 $\mathcal L(a)$ 为首碰换源下界 $T(w)^2/(\sqrt{D_\pi(w)}+\sqrt{D_{\pi'}(w)})^2$ 在一切非负有限支撑共同点权 $w$（可看完四端再选、支撑遍及全格）与一切两种不同配对 $\pi\ne\pi'$ 上的上确界，$S_R=V^{-2}\sum_a(\prod_if_{a_i})\mathcal L(a)$。则对所有充分大 $R$ 有 $c_\varphi\chi_R^2/(R^3B_R)\le S_R\le C_\varphi\chi_R^2/(R^3B_R)$，无需两点正则变化，包括碰撞、任意速率的融合及窗外共同点。把图式二访和换成两条各补一份真空的磁根的真实二访矩只改变固定因子。若 $q(r)\asymp r^{-3/2}(\log r)^a$（$a>0$）则 $S_R\asymp1/\log R$，对一般慢变平方泡 $S_R\to0$。
+    condition: |-
+      以 ising-model-cache 的平台估计 (7)（marginal-contact-scale.md）、原格立方平方泡容量估计（critical-flux-feedback.md）及删簇与真实二访等式（current-encounter.md）为输入。
+    scope: |-
+      只是这类首、二矩（二访）证书能取得的上限，不是对真实 $-\kappa_4(M)/V^2$ 的上界，真实缺口可以更大。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/capacity.md#给每组外端分别选取共同点权重的极限@e3b628d7426e
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/capacity.md#真实的二访矩@e3b628d7426e
+
+  - id: double-vacuum-four-site-cycle-bounds
+    kind: conclusion
+    title: 双真空四站同簇率的 Hamilton 圈双侧界
+    claim: |-
+      在任意有限零场铁磁 Ising 图上，$G_{ij}=\langle\sigma_i\sigma_j\rangle$，$P_{00}$ 为两份独立无源整数电流并图之律。对四个标记，$C_1,C_2,C_3$ 为三种 Wick 配对的二点乘积，$W=\sum_iC_i$，$u=-U_4$，$P_4$ 为四站同簇概率，$\Gamma_4=2\sum_{i<j}C_iC_j$。则 $P_4\ge\max_{i<j}C_iC_j$，常数 1 在自由树上达到；并且逐构形 $\tfrac54u^2\le\Gamma_4-P_4\le\tfrac32Wu-u^2$，Hamilton 圈前的上界系数 2 与圈亏损的二次系数 5/4 都最优。由此在两点均与 $h$ 同阶的四个分离窗上，以 $h^4$ 归一的平均圈亏损有正下界当且仅当以 $h^2$ 归一的平均磁四点亏损有正下界。另外双真空中任意两项指定的二站连接事件正相关：$E\,\mathbf 1_{a\leftrightarrow b}\mathbf 1_{c\leftrightarrow d}\ge G_{ab}^2G_{cd}^2$。
+    condition: |-
+      下界用已发表的 Duminil-Copin–Lis–Qian 源单调性。上界与最优系数以 ising-model-cache 的双标删簇等式与两对分簇权（vacuum-loop-occupation.md、poisson-loop-contact.md）及四站 Hamilton 圈上界（vacuum-magnetic-angle.md）为输入。
+    scope: |-
+      有限图逐构形不等式，经自由耗尽用于无限态；本身不含临界尺度估计。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/vacuum-cycle.md#双真空四站同簇的-hamilton-圈下界@eb3bc205c776
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/vacuum-cycle.md#两个配对机会的真实二访@eb3bc205c776
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/cycle-deficit.md#双真空四站圈的精确系数与六个磁窗@9d97a69c49c2
+
+  - id: four-window-cluster-removal-loss
+    kind: conclusion
+    title: 跨四窗的真空大簇及清除它对远端磁关联的损失
+    claim: |-
+      在四窗共同尺度上取四个边长为 $R$ 小固定倍数、两两相距至少 $\delta R$ 的格盒 $W_i$，$N=R^3$，$\chi=\chi_R=\sum_{Q_R}G$，$h=\chi/N$。原双真空中以至少 $c$ 的概率有同一分量在四个 $W_i$ 各含至少 $c\chi$ 站；均匀取 $b\in W_1$，令 $H_b$ 为 $b$ 的双真空簇 $C_b$ 满足此质量条件，则 $\Pr(H_b)\asymp h$。若全部子列高斯，清除 $C_b$ 后另一宏观源点的相对磁势损失须在 $H_b$ 条件下按平方均值趋零：$d_{f}=-\kappa_4(M_f)/V_f^2\ge c'E[((F(a)-(G_{H-C_b}f)(a))/F(a))^2\mid H_b]$，$F=Gf$，$G_{H-C_b}$ 为删去 $C_b$ 后的二点，$a$ 在第五窗均匀。另一方向，在剩余平方边际 $q(r)=r^{-3/2+o(1)}$ 上，令 $B=1+\sum_{Q_{CR}}G^2$、$e_R=(\chi^2/N)/[B^2(1+\log B)^2]=R^{-o(1)}$：只删 $T=C_b\cap W_2$，在与前四窗宏观分离的两窗放非零非负光滑磁源 $f,g$，$V=G(f,g)$，则 $\Pr((V-G_{H-T}(f,g))/V<te_R\mid H_b)\le C_1\exp(-c_1t^{-1/4})$（$0<t\le1$），两磁端彼此及到删集都至少相距 $\delta R$；这份损失按原双标记权线性付回四个彼此分离窗的四点，$E_{b,x}[-\kappa_4(\sigma_b,\sigma_x,M_f,M_g)]/(hV)\ge c'e_R$（$x$ 在 $W_3$ 均匀）。同窗版本中清除整簇对 $G(g,g)$ 的相对损失以正条件概率至少 $ce_R$，且可只计离整簇至少 $R^\theta$（$\theta<3/4$）、彼此相距至少 $R^\gamma$（$\gamma<1$）的端点对。
+    condition: |-
+      第二部分设剩余平方边际 $q(r)=r^{-3/2+o(1)}$（分支前提）。以 ising-model-cache 的下列仓内推导为输入：三、四、八站圈估计与簇质量截断（vacuum-multiple-disk.md），原二点与非负 Yukawa 质量混合径向核的定量比较 $G(x)=K(|x|_2)+O_\xi(|x|^{-2+\xi})$（lattice-magnetic-markov-reference.md），有限图双标换源与两色首次命中式（local-thermal-bridge.md），独立骨架与一簇的命中上界（first-backbone-meeting.md），深平台逐键热导（magnetic-thermal-window.md），全阶访问链（conditional-arc-scale.md），一单位桥等式与均匀削键（layer-hole-supply.md）。共同尺度列来自 four-point.md（依赖首碰换源不等式 (14)）。
+    scope: |-
+      只在共同尺度列上。$e_R$ 可趋零，例如 $q\asymp r^{-3/2}(\log r)^a$ 时为 $(\log R)^{-2a-2}(\log\log R)^{-2}$ 量级；推出非高斯子列仍需尺度一致的正损失。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/vacuum-cycle.md#四个宏观体窗中的同一枚真空簇@eb3bc205c776
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/remote-hole.md#只删中间窗内的簇测量两个远窗之间的磁关联@3be53539f049
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/remote-hole.md#把桥的响应付给四个分离的原磁端@3be53539f049
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/cluster-hole.md#清除四窗大簇造成的远端磁响应损失@35a097ca942d
+
+  - id: loss-weighted-root-cluster-mesoscopic-mass
+    kind: conclusion
+    title: 按真实删簇损失取样的根簇在介观尺度有质量
+    claim: |-
+      取三枚彼此宏观分离的固定站 $a,b,c$，在原双真空 $P_{00}$ 中清除 $b$ 的整簇 $C=C_b$，$\Delta=G(a,c)-G_{H-C}(a,c)$；一访恒等式给 $E_{00}\Delta=G(a,b)G(b,c)$，故可按 $dQ=\Delta/(G(a,b)G(b,c))\,dP_{00}$ 以真实损失取样。在固定幂融合的共同尺度列上，对每个固定 $0<\theta<1$ 与一切 $1\le s\le R^\theta$，$E_Q|C\cap Q_s(b)|\asymp_\theta\chi_s$ 且 $Q\{|C\cap Q_s(b)|\ge c_\theta\chi_s\}\ge c_\theta$；$X_s=\sum_{x\in Q_s(b)}G(b,x)\mathbf 1_{x\in C}$ 以至少 $c_\theta$ 的 $Q$ 概率不小于 $c_\theta B_s$，而普通双真空下 $E_{00}X_s=O(1)$。换回原律，在平方边际对任意 $\varepsilon>0$，逐端相对损失 $\Delta/G(a,c)\ge R^{-\varepsilon}$ 且簇在 $b$ 周围介观环有 $c\chi_{R^{\theta'}}$ 质量的事件有原概率至少 $c_\varepsilon\chi_R/R^3$。
+    condition: |-
+      以 ising-model-cache 的有场删簇式与连通分拆（conditional-arc-scale.md 式 (2)）、cycle-deficit.md 引用的双标揭簇式，以及经 arXiv:2611.09151 勘误的有符号 Ursell 耦合单调性为输入。共同尺度列来自 fusion.md（依赖首碰换源不等式 (14)）。换回原律的部分另设平方边际 $q(r)=r^{-3/2+o(1)}$。
+    scope: |-
+      质量只保证在 $R^\theta$（$\theta<1$）以内的介观环，常数依赖三个远标的固定间距；未把同一权重保到固定比例距离。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/loss-weight.md#按真实远端损失取样的根簇在什么尺度有质量@638a4a2cfcf7
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/loss-weight.md#根附近实际积累的泡图质量@638a4a2cfcf7
+
+  - id: near-encounter-matching-criterion
+    kind: conclusion
+    title: 两条磁根近遇匹配的非高斯判据与 1/3 幂阈值
+    claim: |-
+      取两枚独立、同一非负磁窗 $f$ 的普通有源电流，记完整本色根为 $P,Q$，$d_f=-\kappa_4(M_f)/\operatorname{Var}(M_f)^2$；$\mathcal M_r$ 为 $P\cap W$ 与 $Q\cap W$ 间两站距离至多 $r$ 的最大匹配数（可看完两根再选，配对方向与距离各异）。在剩余幂边际 $q(t)=t^{-3/2+o(1)}$ 下，对每个 $0<\epsilon<1/3$ 及 $n\to\infty$，$(1-o(1))\Pr\{\mathcal M_{\lfloor n^{1/3-\epsilon}\rfloor}\ge n\}\le2d_f$，误差对 $W$、磁窗尺度和所选站形一致。所以只需在普通两根的固定正概率样本上供应这种匹配即得非高斯子列。反之，若预定的 $n$ 对端口距离都至少 $n^{1/3+\epsilon}$，同一份双真空接通其中任一对的概率至多 $n^{-3\epsilon+o(1)}$，即该指定配对试验的幂阈值为 $1/3$。同位移版本给出保留端口形状、无需为候选位移数付费的四点下界。
+    condition: |-
+      剩余幂边际 $q(t)=t^{-3/2+o(1)}$（分支前提）。以 ising-model-cache 的同一份双真空接两枚本色根式 (1)（marginal-cell-fusion.md）与双真空四站同簇上界 (2)（vacuum-magnetic-angle.md）为输入。
+    scope: |-
+      只给判据，未证明原律下普通两根以固定正概率产生所需匹配；在临界幂处慢因子与端口形状仍能影响命中率。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/near-contact.md#把许多近遇接回原来的两条磁根@93d8fff29941
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/near-contact.md#同一位移时保留端口形状@93d8fff29941
+
+  - id: near-encounter-supply-short-of-threshold
+    kind: route
+    title: 两条原磁根实际供应的近遇数达不到接回门槛
+    claim: |-
+      设 $q(t)=t^{-3/2+o(1)}$。固定四个两两分离的宏观端窗及与之分离的厚窗 $W$（均按 $R$ 缩放），存在同一无界尺度列，使对任意固定 $0<\theta<1$、$r=\lfloor R^\theta\rfloor$，两条独立、按各自真实二点权取端的原本色根在 $W$ 中距离至多 $r$ 的最大匹配数 $M_r$ 满足 $EM_r=r^{3/2+o(1)}$、$\Pr\{M_r\ge r^{3/2-o(1)}\}\ge R^{-o(1)}$，且对每个固定 $\eta,K>0$ 有 $\Pr\{M_r\ge r^{3/2+\eta}\}\le C_{\theta,\eta,K}R^{-K}$。另一方面，允许一枚近遇胞中所有红站与所有蓝站互接时，一份共用双真空以 $1-o(1)$ 条件概率接回两根只需 $r^\eta$ 枚分散近遇胞或 $r^{3/2+\eta}$ 个不重复近对。因此在 $r=R^\theta$ 时这一固定正幂的盈余不以固定概率出现，此路线在指数 $3/2$ 处须比较慢因子、胞的分散程度及其真实下分位数。严格分离样本上另有 $\Pr\{M_{Cr}\ge k_r,\ P\cap Q=\varnothing\}\ge c(r/R)^2-Cd_{f_R}-O(R^{-K})$。
+    condition: |-
+      剩余幂边际（分支前提）。以 ising-model-cache 的局部降温厚度与有标记势 (4)–(6)（marginal-root-distribution.md）、原两根平移共站矩（root-translation-volume.md）与多胞磁荷接通 (1)–(3)（marginal-cell-fusion.md）为输入。
+    scope: |-
+      针对无偏置的独立两根。附加的单质量 Yukawa 切核分支另有 $s=o(R)$ 的常数概率近遇供应，但缺 $M\lambda_s$ 的正下界。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/matching-supply.md#两条原有源磁根实际供应多少个近遇@f06bd6a6cf53
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/matching-supply.md#从一次近遇到一份实际桥@f06bd6a6cf53
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/matching-supply.md#严格分离样本上已经付到的尺度@f06bd6a6cf53
+
+  - id: frozen-root-port-second-moment-ceiling
+    kind: route
+    title: 冻结两条磁根后长端口二矩证书至多 J_R/B_s
+    claim: |-
+      按普通宽窗 $f_R(x)=f(x/R)$ 与原二点权抽端，取两份独立有源电流的完整本色根 $P,Q$，工作窗 $W=Q_{MR}$，$J_R=\chi_R^2/R^3$，$B_l=\sum_{Q_l}G^2$。冻结 $P,Q$ 后，对 $a\in P\cap W$、$b\in Q\cap W$、$|a-b|_\infty\ge s$ 的任意非负端口权 $w_{ab}$（可看完两根再选），令 $X_w=\sum w_{ab}\mathbf 1_{a\leftrightarrow b}$ 在一份独立双真空中计数，$\mathcal P_s=\sup_w(EX_w)^2/EX_w^2$。则对 $1\le s\le2MR$ 有 $E_{P,Q}\mathcal P_s\le C_MJ_R/B_s$，$s=\delta R$ 时更有 $E\mathcal P_s\le C_{\delta,M}(J_R/B_R)^2$；在 $B_s\gg J_R$ 的范围单靠长端口的确定非负选权及真实双真空二访留不下常数。另一方面，两根各取每站质量至多 $1/n$ 的荷（成功概率 $p$，$m=n^2/R^3$）时，平滑位移的真实二矩 $\mathcal F_R(r)\ge c_M(B_R/J_R)[p^2-C_M(J_R/B_R)B_{Cr}/m]_+^2$；在平方边际 $p\ge p_0$、$m\to\infty$ 时对 $r\le\min(R,m^A)$ 它发散，故必须直接保留实际近遇的概率份额。
+    condition: |-
+      以 ising-model-cache 的本色根容量真空覆盖估计 (1)–(3)（reflected-root-contact.md）、原位移谱判据与两访预算 (14)–(15)（root-translation-volume.md）、增广磁根真实两访 (1)–(2)（current-encounter.md）及本单元 vacuum-cycle.md 的四站同簇下界为输入；发散结论另设平方边际 $q(r)=r^{-3/2+o(1)}$。
+    scope: |-
+      只约束二矩给出的成功率下界；一次实际成功的概率仍可能高得多。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/pair-moment.md#冻结两枚原磁根后哪些二矩仍支付整个平方泡@4872a2118e99
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/pair-moment.md#两根的平滑位移二矩本身有发散下界@4872a2118e99
+
+  - id: vacuum-deletion-refit-gain-identity
+    kind: conclusion
+    title: 逐簇揭露后线性预测重新拟合的平方增量恒等式
+    claim: |-
+      固定有限自由宿主 $H$，非负磁窗 $f$，$F=Gf$，$V=f^{\mathsf T}Gf$。蓝端按 $f_af_bG(a,b)/V$ 抽取，$K$ 为其有源电流并独立真空后含端点的分量；对靶 $T$ 令 $L_H(T)=V\Pr(K\cap T\ne\varnothing)$，$P_H(T)=F_T^{\mathsf T}G_{TT}^{-1}F_T$（在靶上观测自旋线性预测 $M_f$ 所能解释的未归一方差）。在另一份独立双真空中按任意（可依已揭报告选择的）次序逐个揭出靶点的分量并整簇删去，则 $L_H(T)-P_H(T)=E_{00}\sum_{\rm 步}\Delta_D$，$\Delta_D$ 为每次揭露后重新拟合系数的平方增量（在余图二点度量下）；等价地 $L-P=E\sum_{\rm 步}[(G_D(f-\alpha))(z)]^2$，$\alpha$ 为冻结的初始系数。在三维最近邻临界格的宽窗内平台上，最近邻两点靶已有 $c\chi_R^2\le L_H-P_H\le C\chi_R^2$。对原宽窗与同窗抽取的普通本色根靶 $S$，$d_R/3-CJ_R/B_R\le V^{-1}E\sum\Delta_D\le d_R$（$d_R=-\kappa_4(M_f)/V^2$），故在剩余分支找到一列尺度使可辨认的揭露阶段贡献 $V$ 的正比例，就足以得到非高斯子列。
+    condition: |-
+      以 ising-model-cache 的有序清除秩一公式 (8)（reflected-root-contact.md）、整根线性预测与命中差额 (1)、(3)（root-magnetic-linear-prediction.md）及本色根直接相交（marginal-cell-fusion.md）为输入；最后一句的 $-CJ_R/B_R$ 估计另设剩余平方边际 $q(r)=r^{-3/2+o(1)}$。
+    scope: |-
+      恒等式为有限图结论；两点靶增益是单个局部靶。多站靶上的局部屏蔽下界可相加，但在剩余边际归一后趋零；能否在多站相互屏蔽后留下宏观份额仍开放。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/deletion.md#每次揭露后的精确增量@755d23721f7d
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/deletion.md#相邻二点已出现与一访同阶的严格增益@755d23721f7d
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/deletion.md#一枚红根上能相加的部分@755d23721f7d

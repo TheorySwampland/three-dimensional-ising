@@ -6,19 +6,19 @@
 
 ## #13 的全部同题尝试，含 16 个现任单元
 
-`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：40 个单元，6219 份原文，32106 个可定位条目，0 条记录；40 个单元尚无记录。
+`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：41 个单元，6497 份原文，33652 个可定位条目，136 条记录；33 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `20261130-euclidean-parity-tensor` | 62 | 474 | 0 | 0 | 0 | 0 |
+| `20261130-euclidean-parity-tensor` | 62 | 474 | 18 | 19 | 0 | 0 |
 | `20261130-free-field-crossing` | 70 | 505 | 0 | 0 | 0 | 0 |
 | `20261202-comparator-b-d` | 182 | 593 | 0 | 0 | 0 | 0 |
 | `20261205-block-face-gluing` | 6 | 21 | 0 | 0 | 0 | 0 |
 | `20261205-fk-overlap-growth` | 58 | 238 | 0 | 0 | 0 | 0 |
-| `20261205-four-source-bubble` | 14 | 58 | 0 | 0 | 0 | 0 |
+| `20261205-four-source-bubble` | 14 | 58 | 12 | 14 | 0 | 0 |
 | `20261205-local-interaction-tuning` | 28 | 113 | 0 | 0 | 0 | 0 |
 | `20261205-scale-polyline` | 203 | 1052 | 0 | 0 | 0 | 0 |
-| `20261205-thermal-variance-window` | 5 | 24 | 0 | 0 | 0 | 0 |
+| `20261205-thermal-variance-window` | 5 | 24 | 9 | 5 | 0 | 0 |
 | `20261206-retained-cluster-growth` | 151 | 665 | 0 | 0 | 0 | 0 |
 | `20261207-coulomb-endpoint-exclusion` | 1 | 4 | 0 | 0 | 0 | 0 |
 | `20261207-gap-audit` | 172 | 782 | 0 | 0 | 0 | 0 |
@@ -33,23 +33,24 @@
 | `20261209-native-block-gain` | 7 | 26 | 0 | 0 | 0 | 0 |
 | `20261209-outward-contact-weight` | 4 | 15 | 0 | 0 | 0 | 0 |
 | `20261209-relative-annulus-gain` | 7 | 33 | 0 | 0 | 0 | 0 |
-| `20261211-c4-01-dilation-order` | 276 | 1670 | 0 | 0 | 0 | 0 |
-| `20261211-c4-06-exterior-response` | 272 | 1597 | 0 | 0 | 0 | 0 |
-| `20261211-conformal-locality` | 434 | 2053 | 0 | 0 | 0 | 0 |
+| `20261211-c4-01-dilation-order` | 291 | 1765 | 0 | 0 | 0 | 0 |
+| `20261211-c4-06-exterior-response` | 299 | 1763 | 0 | 0 | 0 | 0 |
+| `20261211-conformal-locality` | 436 | 2063 | 0 | 0 | 0 | 0 |
 | `20261211-critical-magnetic-path` | 16 | 60 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-02-entropy` | 330 | 1812 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-03-even-channel` | 300 | 1660 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-05` | 528 | 2578 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-07-radial-comparison` | 482 | 2530 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-08-even-spectrum` | 199 | 1078 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-09` | 322 | 1751 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-10-replica-coupling` | 336 | 1710 | 0 | 0 | 0 | 0 |
-| `20261211-ising-kac-fold` | 266 | 1434 | 0 | 0 | 0 | 0 |
-| `20261211-scale-information` | 368 | 1984 | 0 | 0 | 0 | 0 |
-| `20261211-scale-rigidity` | 206 | 1101 | 0 | 0 | 0 | 0 |
-| `20261211-tangent-uniqueness` | 656 | 3325 | 0 | 0 | 0 | 0 |
-| `20261212-ising-11-scale-rigidity` | 14 | 68 | 0 | 0 | 0 | 0 |
-| `20261212-ising-12-scale-flow` | 17 | 83 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-02-entropy` | 355 | 1943 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-03-even-channel` | 321 | 1780 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-05` | 574 | 2815 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-07-radial-comparison` | 510 | 2702 | 30 | 37 | 0 | 0 |
+| `20261211-ising-c4-08-even-spectrum` | 201 | 1096 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-09` | 337 | 1838 | 30 | 36 | 0 | 0 |
+| `20261211-ising-c4-10-replica-coupling` | 355 | 1814 | 2 | 1 | 0 | 0 |
+| `20261211-ising-kac-fold` | 268 | 1449 | 0 | 0 | 0 | 0 |
+| `20261211-scale-information` | 413 | 2202 | 34 | 40 | 0 | 0 |
+| `20261211-scale-rigidity` | 214 | 1140 | 0 | 0 | 0 | 0 |
+| `20261211-tangent-uniqueness` | 659 | 3345 | 0 | 0 | 0 | 0 |
+| `20261212-ising-11-scale-rigidity` | 20 | 107 | 0 | 0 | 0 | 0 |
+| `20261212-ising-12-scale-flow` | 29 | 155 | 0 | 0 | 0 | 0 |
+| `20261212-ising-trace-ward` | 2 | 3 | 1 | 1 | 0 | 0 |
 
 ## ising-model-cache 的研究单元（可复用的前序结果）
 
@@ -141,13 +142,13 @@
 
 ## 本轮跨端复评、讨论勘误与形式化范围
 
-`research-task/task/research-swarm/ising`：3 个单元，40 份原文，220 个可定位条目，0 条记录；3 个单元尚无记录。
+`research-task/task/research-swarm/ising`：3 个单元，40 份原文，221 个可定位条目，1 条记录；2 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `discussion` | 7 | 34 | 0 | 0 | 0 | 0 |
-| `review` | 28 | 149 | 0 | 0 | 0 | 0 |
-| `swarm-review` | 5 | 37 | 0 | 0 | 0 | 0 |
+| `review` | 28 | 149 | 1 | 1 | 0 | 0 |
+| `swarm-review` | 5 | 38 | 0 | 0 | 0 | 0 |
 
 ## Phase 1 Finding DAG（旧版，未复核）
 

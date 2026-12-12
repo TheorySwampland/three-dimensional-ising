@@ -1,0 +1,297 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor
+extraction:
+  method: semantic_extraction
+  model: claude-opus-5-5
+  extracted_at: '2026-12-12T17:27:47+08:00'
+result_list:
+  - id: native-backbones-meet-remote-cube-exponent
+    kind: conclusion
+    title: Two native backbones meet in a prescribed remote cube with probability ℓ³n^(-3+o(1))
+    claim: |-
+      Zero-field nearest-neighbour critical Ising model on $\mathbb Z^3$, infinite free state, two-point function $G$. For two independent sourced currents with source pairs $\{a,v\}$ and $\{b,d\}$, let $\Gamma_r,\Gamma_b$ be their native odd-edge backbones (the trail from one source to the first arrival at its partner, read with any predetermined local priority orders), and $U_4$ the joint fourth cumulant. On the square-marginal branch, for any four fixed sites at pairwise distances comparable to $n$, any cube $S=Q_\ell(z)$ with $1\le\ell\le cn$ at distance comparable to $n$ from each site, and any two prescribed priority orders, $P^{av,bd}(\Gamma_r\cap\Gamma_b\cap S\ne\varnothing)=\ell^3n^{-3+o(1)}$ and $-U_4(a,v,b,d)=n^{-3+o(1)}$. The first statement holds for a single site with $\ell^3$ replaced by one, and with the same exponent if both backbones must traverse one prescribed bond. With unequal source scales (red pair at distance comparable to $n$ from $S$, blue pair of size $m$ around $S$, $|S|\asymp m^3$), $G(a,v)G(b,d)P^{av,bd}(\Gamma_r\cap\Gamma_b\cap S\ne\varnothing)=n^{-3+o(1)}$, so the localized native meeting retains the exponent of both crossed Wick products and at least an $n^{-o(1)}$ fraction of full four-source joining.
+    condition: |-
+      Square-marginal branch $G(z)=(1+|z|)^{-3/2+o(1)}$ uniformly in direction, which is not proved for the model. Uses the critical axial bond-energy estimate of ising-model-cache (critical-3d-ising-yang-mills-transfer/work/critical-energy-correlation.md) through the one-bond traversal bound (A13) of energy-native-excursion.md.
+    scope: |-
+      Exponent (subpower) accuracy only, at every sufficiently large scale. At a fixed macroscopic aspect ratio the normalized deficit may still decay logarithmically or by another subpower; a positive fraction of the uncrossed Wick product, i.e. a Binder floor, is not obtained.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/remote-native-meeting.md#four-deterministic-sources-and-an-arbitrary-target-direction@d46d090c3129
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/remote-native-meeting.md#a-native-four-terminal-meeting-on-a-long-excursion@d46d090c3129
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/output/status.md#status@59df8c05c583
+
+  - id: energy-response-forces-native-traversal
+    kind: conclusion
+    title: A remote energy response forces native-backbone traversal; sharp excursion exponents
+    claim: |-
+      In any finite free graph with positive couplings, for the sourced current whose sources are the endpoints of a bond $e$ and its native backbone $\gamma$ read with any priority order, $0\le\operatorname{Cov}(E_e,E_f)=\partial_{J_f}G_e\le c_\beta\,G_e\,\Pr(f\in\gamma)$ for every bond $f$, where $E_f$ is the bond energy $\sigma_i\sigma_j$, $G_e=EE_e$ and $c_\beta=\partial_J\log\tanh J$ at the coupling; so a positive remote energy response must be paid by a traversal of the native backbone. On the square-marginal branch of the critical $\mathbb Z^3$ model this gives, at all radii and uniformly in the priority prescription: the native trail of the $0,e_1$ current reaches $\partial Q_D(0)$ before arriving at $e_1$ with probability $D^{-3/2+o(1)}$; for fixed sources $a,v$ with $|a-v|_\infty=t=D^{\alpha+o(1)}$, $0\le\alpha<1$, it reaches $\partial Q_D(a)$ with probability $(t/D)^{3/2}D^{o(1)}$; and for any prescribed bond $h$ at $x$ in any direction, $r^{-o(1)}G(a,x)G(v,x)/G(a,v)\le P^{a,v}(h\in\Gamma)\le C\,G(a,x)G(v,x)/G(a,v)$ with $r=\min(|a-x|_\infty,|v-x|_\infty)$.
+    condition: |-
+      The finite-graph inequality has no further premise. The exponent statements assume the square-marginal branch $G(z)=(1+|z|)^{-3/2+o(1)}$ and use the upstream critical thermal-shell estimate and the fixed axial bond-energy estimate of ising-model-cache (critical-energy-correlation.md).
+    scope: |-
+      The endpoints are prescribed sources. A middle piece cut from a macroscopic four-source trajectory has an additional past and terminal continuation that are not covered.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#the-energy-derivative-forces-the-native-trail-to-cross-a-remote-bond@2132589a1e88
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#the-excursion-probability-for-two-neighboring-sources@2132589a1e88
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#moving-one-endpoint-while-the-other-three-stay-far-away@2132589a1e88
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#arbitrary-target-direction-and-magnetic-triangle@2132589a1e88
+
+  - id: paired-vacuum-loop-energy-covariance
+    kind: conclusion
+    title: Same-loop probability in one sourceless current dominates the bond-energy covariance
+    claim: |-
+      Let $D$ be a finite free subgraph of $\mathbb Z^3$ with positive couplings $J_e$. Draw one sourceless Ising current, keep its set $\eta$ of odd edges, and at every vertex match the incident occupied half-edges independently and uniformly; the resulting closed trails partition $\eta$. Write $e\sim f$ when two bonds lie on the same trail, $t_e=\tanh J_e$, $w_e=t_e/(1-t_e^2)$, $E_e=\sigma_u\sigma_v$ for $e=uv$, and $p_D(e)=P_D(e\in\eta)$. For distinct bonds, $P_D(e\sim f)=w_ew_f\operatorname{Cov}_D(E_e,E_f)+p_D(e)\,E[p_D(f)-p_{D'}(f)\mid e\in\eta]\ge w_ew_f\operatorname{Cov}_D(E_e,E_f)$, where $D'$ is the graph left after exposing the paired loop of $e$ together with the tested even edges.
+    scope: |-
+      Finite-graph identity for one current with local matching randomness, checked by exhaustive enumeration on the free 3×3 grid at $t=1/3$; the critical-lattice application is in macroscopic-vacuum-loop-relay.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/paired-vacuum-loop.md#an-exact-thermal-lower-bound@fd62078ef9eb
+
+  - id: macroscopic-vacuum-loop-relay
+    kind: conclusion
+    title: A single vacuum loop links both native backbones through two macroscopic windows
+    claim: |-
+      Take four fixed disjoint smooth source profiles paired in the ordinary two-point source law, and two cubes $A,B$ of radius $\lfloor R/20\rfloor$ centred at $0$ and $100Re_1$, disjoint from the sources. Let $\Gamma_1,\Gamma_2$ be the two independent native source backbones and add an independent sourceless current with uniform local pairings of odd half-edges. On the square-marginal branch, the event $U$ that a single paired loop touches $\Gamma_1$ in $A$ and $\Gamma_2$ in $B$ has comparison probability at least $c_\epsilon R^{-\epsilon}$ for every $\epsilon>0$ at every large $R$; the profiles can be replaced by four deterministic endpoints and the windows placed in any displacement direction. Transfer to the original two currents gives $P(D_0)+P(F)\ge P_{\rm comparison}(U)$ and $P(J)\ge\tfrac12P_{\rm comparison}(U)$, where $D_0$ is the event that the red backbone uses a tested blue edge, $F$ the event that the occupied union has a component containing all four sources and a closed edge-simple trail meeting both $A$ and $B$, and $J$ four-terminal joining.
+    condition: |-
+      Square-marginal branch $G(z)=(1+|z|)^{-3/2+o(1)}$ together with the cold-side length $L(\beta_ce^{-v})=v^{-2/3+o(1)}$, the latter proved conditionally on that branch in ising-model-cache. Uses the backbone transfer (BP3), (ST3) of backbone-source-transfer.md, the one-bond bound (A13) and the bond-energy estimate of ising-model-cache (critical-energy-correlation.md).
+    scope: |-
+      A subpower lower bound only; it still falls short of a scale-independent Binder deficit.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/macroscopic-loop-relay.md#four-sources-connected-through-two-macroscopic-windows@e367bc4b0d74
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/macroscopic-loop-relay.md#what-survives-in-the-original-two-currents@e367bc4b0d74
+
+  - id: long-native-return-near-blue-visit-criterion
+    kind: conclusion
+    title: A long red return near one blue visit has probability at most R^(-3(β-α)/2+o(1)) if all limits are Gaussian
+    claim: |-
+      Two original independent native backbones with normalized endpoint-leg bounds $h_1,h_2$ in a source-free window $W$ of volume $O(R^3)$, and $J=R^3h_1h_2$. Let $U(t,D)$ be the event that red visits $x\in W$, later reaches distance at least $D$ from $x$ and later returns within $t$ of $x$, while blue visits within $t$ of $x$ at any time. On the square-marginal branch, $\Pr(U(t,D))\le C_\epsilon J(1+t)^{3/2+\epsilon}D^{-3/2+\epsilon}$ for $1\le t$, $D\ge100(t+1)$, $D=O(R)$; in the fixed four-window geometry with $t=R^{\alpha+o(1)}$, $D=R^{\beta+o(1)}$, $0\le\alpha<\beta\le1$, this is $R^{-3(\beta-\alpha)/2+o(1)}$. Hence a subpower lower bound for one blue approach to the mouth of a long red return, along an unbounded sequence of the stated source scales, would exclude the all-Gaussian alternative. Without any exponent hypothesis, any measured $\Pr(U(t,D))$ converts into a lower bound for the fourth-cumulant deficit $d_r(F)$ of a fixed broad positive probe at radius $r\asymp D$ (equations (E3)–(E4)).
+    condition: |-
+      The exponent bound assumes the square-marginal branch and the cold-side length implication (T2); it uses the fixed-probe inverse-bubble estimate (2), (4) of ising-model-cache (critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md).
+    scope: |-
+      A criterion only. The interlacements actually constructed have comparable diameters; the required lower bound for a long return is open.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/native-excursion-return.md#a-long-return-of-one-path-near-a-single-approach-by-the-other@56f8e7772409
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/native-excursion-return.md#a-finite-radius-test-at-the-excursion-scale@56f8e7772409
+
+  - id: native-backbone-intersection-inverse-bubble
+    kind: conclusion
+    title: Literal intersection of two native backbones at every radius, at inverse-bubble cost
+    claim: |-
+      Write $b=1+\sum_{|x|_\infty\le C_0R}G(x)^2$ and $l=\log(2+b)$. There are four fixed nonnegative smooth compact endpoint profiles with mutually separated supports and a fixed-shape macroscopic source-free slab $W_R$ such that the two independent native ordered backbones $\Gamma_1,\Gamma_2$ of the original sourced currents, with pairs sampled by their two-point weights and normalizers, satisfy $\Pr\{\Gamma_1\cap\Gamma_2\cap W_R\ne\varnothing\}\ge c/(b^4l^6)$ for all sufficiently large integers $R$, without any assumed critical exponent. A literal meeting joins the four physical terminals before any auxiliary vacuum is added. On the square-marginal branch $b=R^{o(1)}$, so the probability is at least $c_\varepsilon R^{-\varepsilon}$ for every $\varepsilon>0$ at every large radius.
+    condition: |-
+      Uses ising-model-cache inputs, including the finite-scale susceptibility bound (critical-3d-ising-free-tangent/work/near-critical-length-amplitude.md, Eq. (4)) and the Duminil-Copin–Panis near-critical two-point lower bound. The $R^{-\varepsilon}$ form assumes the square-marginal branch.
+    scope: |-
+      The bound may vanish with the critical bubble; no scale-independent positive lower bound is claimed.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/bubble-native-intersection.md#a-finite-radius-inverse-bubble-bound-for-two-ordinary-source-paths@65cf16e38395
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/symmetric-source-window.md#native-intersection-at-every-radius-for-a-fixed-source-geometry@9b43f5002562
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/ATTEMPT.md#earlier-square-marginal-estimate@c20ea4bedd16
+
+  - id: interlaced-visit-order-four-site-criterion
+    kind: conclusion
+    title: Four common sites in interlaced visit orders give a Binder criterion
+    claim: |-
+      Count sets of four distinct common sites of the two native backbones in the window $W$ (diameter bound $D$), labelled by first-visit order on red, and let $X_\times$ count those visited by blue in order $2413$ or $3142$; their six magnetic legs form the complete graph $K_4$. With $q(t)=G(te_1)$, $s_0=1$, $s_j=2^{3j}q(2^j)^2$ and $B_D=\sum_{|x|_\infty\le D}G^2$, the anchored $K_4$ diagram is comparable to $\sum_{j\le\log_2D}s_j^3$ and $EX_\times\le CJ\sum_js_j^3$, where $J=R^3h_1h_2$ comes from the two source factors; hence $EX_\times/(JB_D^3)\le C(\max_js_j/B_D)^2$. If a sequence of true source scales has $EX_\times\ge\theta JB_D^3$ for a fixed $\theta>0$, then along unbounded radii $t\le D$ a fixed broad positive probe has normalized fourth-cumulant deficit $d_t(F)\ge c_F\sqrt\theta$, giving a non-Gaussian subsequential limit. Identical visit orders instead carry the full $B_D^3$, so ordinary fourth moments of contact counts do not suffice.
+    condition: |-
+      Uses the fixed-probe inverse-bubble inequality (2) of ising-model-cache (bubble-four-point-bound.md) to convert the pattern count into a Binder deficit.
+    scope: |-
+      A sufficient condition only. The required supply of interlaced quadruples has not been established in the critical lattice experiment; the radii found may be smaller than $R$.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/native-order-affinity.md#four-common-sites-in-incompatible-visit-orders@c0a8cdaf6743
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/ATTEMPT.md#earlier-four-visit-estimate@c20ea4bedd16
+
+  - id: native-near-approach-cell-criterion
+    kind: conclusion
+    title: Many separated near approaches of the native backbones would give a uniform Binder deficit
+    claim: |-
+      In the four separated endpoint windows with the original two-point sampling of each pair, suppose that with probability at least $\rho>0$ the two original unconditioned native backbones have, in at least $\zeta M$ distinct cells separated by $cR/M$, a red and a blue site within $g$ lattice spacings, where $M\to\infty$, $M=R^{o(1)}$ and $4\le g\le M^A$. With $\bar h_R=R^{-3}\sum_{Q_R}G$, $J_R=R^3\bar h_R^2$, $q(t)=G(\lfloor t\rfloor e_1)$, $L=\lceil C_\epsilon(1+g)^{1+\epsilon}\rceil$, $\mathcal B=1+B_{C_1L}$ and $H=C\mathcal B[1+\log_+(J_R(1+L)^3/M)]$, the fourth-cumulant deficit of the broad covering profile satisfies $d_R(F)\ge c\min\{1,Mg^2q(C_2g)^2/(H^2\min\{H,g\mathcal B\}^2)\}$. In particular, with $g=M^{\alpha+o(1)}$ and $\log(2+J_R)\le M^{\lambda+o(1)}$, a uniform positive lower bound follows whenever $\alpha+2\lambda+2\min\{\alpha,\lambda\}<1$ (for example $\alpha=1/4$, $\lambda=1/8$), improving the earlier condition $\alpha+12\lambda<1$.
+    condition: |-
+      Square-marginal branch $G(z)=(1+|z|)^{-3/2+o(1)}$, with the exterior magnetic legs comparable to $\bar h_R$ as in the cited cache (ising-model-cache critical-3d-ising-yang-mills-transfer, magnetic-backbone-gap.md (12)–(15)).
+    scope: |-
+      A sufficient condition. The positive-probability supply of such near approaches on the same sequence is not established; known FK contact and Yukawa common-cell estimates furnish different separations.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/backbone-gap-transfer.md#a-near-approach-of-two-native-backbones-and-the-fourth-cumulant@ad316eb485b9
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/output/status.md#a-near-approach-in-the-original-four-source-law@59df8c05c583
+
+  - id: polynomial-near-approach-supply-excluded
+    kind: route
+    title: Polynomially many packed near approaches have vanishing probability on the square-marginal branch
+    claim: |-
+      In the reflected four-source experiment with source-free thick window $W$ of volume $O(R^3)$, let $\mathcal N(s,g)$ be the largest number of pairs $x_i\in\Gamma_1\cap W$, $y_i\in\Gamma_2\cap W$ with $|x_i-y_i|\le g$ and the $x_i$ pairwise at distance at least $s$. On the square-marginal branch $E\mathcal N(s,g)\le C_\eta J_R(1+g)^\eta$ for every $\eta>0$ ($s\ge10g+10$). Consequently, for $g\asymp R^\gamma$, $s\asymp R^\sigma$, $0<\gamma<\sigma\le1$ and every fixed $\mu>0$, $\Pr\{\mathcal N(s,g)\ge cR^\mu\}\le R^{-\mu+o(1)}$. This rules out, in its own geometry, the positive-probability polynomial input of the block-diagonal criterion, which gives a positive Binder deficit if $R^\mu$ approaches within $R^\gamma$ in cells separated by $R^\sigma$ occur with fixed probability and $\mu>\gamma$, $\sigma>\gamma$, $\mu+6\sigma>8\gamma$. Likewise, with $g\le M^A$, $s\asymp R/M$, $M=R^{o(1)}\to\infty$, a fixed positive probability of $\zeta M$ packed near approaches requires $J_R\ge M^{1-o(1)}$.
+    condition: |-
+      Square-marginal branch and the cold-side length input (T2) $L(\beta_ce^{-v})=v^{-2/3+o(1)}$ (proved conditionally in ising-model-cache), through the one-site cooling inequality (T1).
+    scope: |-
+      Excludes only the polynomial-rate supply; the slow-diagonal criterion with subpower many cells is not decided, and the finite weighted witness still applies to actual lists.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/near-approach-count.md#an-upper-bound-from-both-local-path-masses@b0ef5706c202
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/block-diagonal-connection.md#a-polynomial-scale-consequence@e686f78098e2
+
+  - id: relay-double-current-square-chain-counterexample
+    kind: counterexample
+    title: No graph-uniform constant compares relay connection with the squared two-point function
+    claim: |-
+      Let $\mathsf Q_\Gamma$ be the relay law in which a sourceless native parity is completed by independent Bernoulli($t^2$) edges, $t=\tanh J$. On a single square with opposite poles $x,y$, $G(x,y)=2t^2/(1+t^4)$ and $\mathsf Q(x\leftrightarrow y)=(3t^4-t^8)/(1+t^4)$, so $\kappa(t)=\mathsf Q/G^2=1-(1-t^4)^2/4<1$. Joining $N$ such squares in series at opposite corners gives a nearest-neighbour subgraph of $\mathbb Z^3$ of maximum degree four for which $\mathsf Q(x_0\leftrightarrow x_N)/G(x_0,x_N)^2=\kappa(t)^N\to0$, even with every edge at the coupling $\beta_c(\mathbb Z^3)$. This excludes a positive graph-uniform constant in $\mathsf Q_\Gamma(x\leftrightarrow y)\ge c\,G_\Gamma(x,y)^2$, so the relay cycle-rank weight $d\mathsf Q/d\mathsf D=Z_t2^{-c(\omega)}$ cannot be removed uniformly over graphs.
+    scope: |-
+      A finite-subgraph example identifying the missing cost; it says nothing about the frequency of such geometry under the critical full-lattice source law and does not rule out estimates using more geometry.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/backbone-relay-cycle-cost.md#4-a-square-chain-obstruction@f4ad0f8c1116
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/ATTEMPT.md#the-remaining-relay-cost-is-a-cycle-rank-tilt@c20ea4bedd16
+
+  - id: positive-crossing-rank-obstruction
+    kind: route
+    title: Positive implementations of two crossing wires need the full label count
+    claim: |-
+      Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$, $P(x_+,x_-,y_+,y_-)=\mathbf 1\{x_+=x_-,y_+=y_-\}/(mn)$. If a probability tensor $Q=\sum_kA_k$ with entrywise nonnegative summands satisfies $\|Q-P\|_{\rm TV}\le\varepsilon$, and $r_k$ is the matrix rank of $A_k$ in either of the two alternate crossing flattenings assigned to it, then $\sum_kr_k\ge(1-2\varepsilon)_+mn$ (exactly $\ge mn$ when $\varepsilon=0$). Hence the algebraic exponent $\sqrt{t^2+u^2}$ of the tensor-network paper cannot replace $t+u$ in any universal positive implementation with small error.
+    scope: |-
+      A statement about the fixed colour-wire basis with nonnegative summands, not a lower bound for all partition encodings; for nonuniform label masses the count is replaced by the smallest support carrying mass $1-2\varepsilon$.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/euclidean-price-audit.md#2-exact-positive-crossing-requires-the-full-label-count@5f2526bf2653
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/euclidean-price-audit.md#3-small-total-variation-error-does-not-remove-the-obstruction@5f2526bf2653
+
+  - id: binary-color-tensor-loses-marked-event
+    kind: counterexample
+    title: Equal raw binary colour tensors with different marked connection probabilities
+    claim: |-
+      Under uniform zero-source parity, a simple cycle through three terminals $a,b,c$ has terminal partition law $\tfrac12\delta_{a|b|c}+\tfrac12\delta_{abc}$, and a theta graph with $a,b,c$ inside its three paths has law $\tfrac14\delta_{a|b|c}+\tfrac14(\delta_{ab|c}+\delta_{ac|b}+\delta_{bc|a})$. By the pointwise two-colour identity $P_{ab|c}(2)+P_{ac|b}(2)+P_{bc|a}(2)=P_{a|b|c}(2)+2P_{abc}(2)$, their raw binary colour tensors coincide exactly, while $\mathbb P(a\leftrightarrow b)$ is $1/2$ and $1/4$. Placed in a sourced experiment by a forced source path at $a$ and an independent red background meeting the piece only at $b$, they give different blue-to-red connection probabilities. No rank or Euclidean-price invariant of the raw tensor can recover the marked event; series–parallel composition amplifies the loss to limits $1-e^{-1}$ versus $0$.
+    scope: |-
+      Conditional finite-graph constructions; nothing is said about the mass of such records under the critical four-source law. Full partition joining with closed components of weight one remains faithful.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/stochastic-partition-sewing.md#3-equal-raw-binary-tensors-different-physical-connections@858b1e573606
+
+  - id: linear-price-ladder-exponential-joining
+    kind: counterexample
+    title: Linear Euclidean price with exponentially small four-source joining
+    claim: |-
+      On the width-one ladder with $n$ plaquettes used as the FK source component of both colours (red sources at column $0$, blue sources at column $n$, tree arms moving the sources to separated positions in a box of radius $R\asymp n$), the cycle-space tensor has Euclidean price $O(R)$, while the conditional probability of four-source joining in the odd union is exactly $(3/4)^n$ and that for the full integer-current support is exponentially small. Every normalized affine cut-family witness $X$ (any compatible cuts, any prior) has second moment $EX^2\ge(4/3)^n$. These are actual critical FK source records of positive probability in finite volume.
+    scope: |-
+      Excludes a deterministic price-to-probability implication for every record; it is not an averaged statement about the critical source law, whose source-weighted mass of such records is not bounded.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/ladder-obstruction.md#result@ee102013c1fb
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/ladder-obstruction.md#4-consequence-for-every-valid-affine-cut-family@ee102013c1fb
+
+  - id: dense-sprinkling-original-mass-vanishes
+    kind: route
+    title: The dense boundary-cluster sprinkling criterion has vanishing original mass
+    claim: |-
+      Let $\mathcal H$ be the full two-current support of the original critical four-source law, $h_R$ the mean two-point function, $A_R=R^{3/2}h_R$ and $\mathcal L_R=1+\log_+(R/A_R^2)$. For any physical subgraph $\omega\subseteq\mathcal H$ coupled with the source law, the event that boundary clusters in $Q_{8L}$, $L\asymp R$, visit every box of radius $\ell$ (the density premise of the supercritical double-current uniqueness criterion) has probability at most $C\ell^2A_R^2\mathcal L_R/R$. At bounded square-marginal height and $\ell=o(\log R)$ this tends to zero; a dense-cloud event of probability at least $\delta>0$ would force $\ell\ge c\sqrt{\delta R/(A_R^2\mathcal L_R)}$, of order $\sqrt{R/\log R}$, outside the sublogarithmic regime of that criterion. The bound holds before conditioning, so retaining only this event certifies at most its vanishing mass.
+    condition: |-
+      On the inherited square-marginal scale sequence, using the full-union envelope $P_{\rm src}(x\leftrightarrow y\text{ in }\mathcal H)\le[G_c(x-y)+Ch_R]^2$ with the endpoint normalizers retained.
+    scope: |-
+      Excludes this specific dense-cloud implementation on the stated height branch; it does not show that true joining vanishes or that all sprinkling arguments fail, since sparse suitable contacts can suffice.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/critical-bond-cost.md#5-what-dense-cloud-sprinkling-would-actually-pay@dd211a5453cb
+
+  - id: marked-shannon-deficit-joining-equivalence
+    kind: conclusion
+    title: Marked Shannon width deficit equals a geometric factor times the source mutual information
+    claim: |-
+      Fix sites $a,b,c,d$ with source pairs $ac$ and $bd$, whose current union has partition $\{\{a,c\},\{b,d\}\}$ with probability $1-p$ and full joining with probability $p$, and colour the blocks with independent fair bits. With the cut-integrated Shannon width $\mathcal W_1$, $S=|a-c|+|b-d|$, $g=S-W(\{a,b,c,d\})$ ($W$ the normalized mean width) and $j(p)=1-h_2((1-p)/2)$, one has exactly $S-\mathcal W_1=g\,j(p)$. For the fixed crossed source sector with the original two-point endpoint prior and fixed-$R$ free exhaustion, $g\in[g_-R,g_+R]$ and $\frac{g_-}{2\ln2}\bar p_R^2\le\mathcal D_R/R\le g_+\bar p_R$, with $\mathcal D_R$ the averaged deficit and $\bar p_R$ the averaged joining probability; on the selected square-marginal scales the normalized fourth deficit satisfies $\mathfrak B_R(\varphi)\ge w_*\bar p_R\ge(w_*/g_+)\mathcal D_R/R$. Thus an order-$R$ deficit is equivalent to a positive joining floor on this sector and would imply a Binder floor. Revealing a record $\mathcal H$ costs exactly $Ej(p_{\mathcal H})-j(p)=I(\mathcal H;X_a\oplus X_b)$, and a sound conditional certificate average $\mathcal A_R$ gives $\mathcal D_R\ge\bar g_Rj(\mathcal A_R/\bar g_R)\ge\mathcal A_R^2/(2\ln2\,\bar g_R)$.
+    condition: |-
+      The Binder relation uses the inherited source comparison $2C_{13,R}C_{24,R}/V_R(\varphi)^2\ge w_*>0$ on the selected square-marginal scales.
+    scope: |-
+      An exact reformulation and bookkeeping device, not an independently established lower bound; the order-$R$ lower bound remains open.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/marked-information-deficit.md#2-exact-four-terminal-source-identity@e8f4a9a84f43
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/marked-information-deficit.md#4-original-source-weights-and-the-binder-relation@e8f4a9a84f43
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/ATTEMPT.md#revealing-a-source-record-has-an-exact-information-cost@c20ea4bedd16
+
+  - id: triangle-example-root-unit-comparison
+    kind: conclusion
+    title: Three-port triangle improving on the root-unit certificate family (withdrawn)
+    claim: |-
+      An earlier comparison asserted that on the three-port triangle example a connection certificate does strictly better than the admissible root-unit family, i.e. the source-separating cut certificates with connected shores and exact root-unit probability $2^{1-k_B}$.
+    scope: |-
+      The withdrawn comparison used a cut that does not separate the sources and a trace marking both endpoints of each crossing edge.
+    retraction:
+      location: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/ATTEMPT.md#correction-in-this-continuation@c20ea4bedd16
+      note: Withdrawn by the unit. The source-separating bond δ({a}), with one physical endpoint marked per edge, already gives the exact probability 1/2, so the triangle does not improve on the root-unit family.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/ATTEMPT.md#correction-in-this-continuation@c20ea4bedd16
+
+  - id: gaussian-containment-is-proved-theorem
+    kind: erratum
+    title: The "Gaussian native containment" input is a proved theorem, not a Gaussian-field hypothesis
+    claim: |-
+      Correction: the phrase "Gaussian-containment hypothesis" in an earlier continuation was inaccurate. The input is a proved original-law containment theorem for a Gaussian endpoint envelope $w_R(x)=e^{-|x|^2/(2R^2)}$ (the CT manuscript, inherited as NMT4): the native source component escapes $Q_{MR}$ with probability at most $C/M$, uniformly in finite free graphs and without Binder vanishing or a selected sequence. TH transfers it to the fixed compact separated source profiles through square-marginal normalizer comparisons, so $Q_{g,R}(S\subset Q_{MR})\ge3/4$ and $EN_H\ge c/R$ hold on the selected square-marginal sequence without assuming a Gaussian field or Gaussian scaling limit.
+    scope: |-
+      Changes the stated assumptions only; the previously calculated lower-bound orders are unchanged.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/critical-bond-cost.md#6-assumption-audit-gaussian-source-profile-not-gaussian-field@dd211a5453cb
+
+  - id: parity-tensor-algebra-corrections
+    kind: erratum
+    title: Corrections to the finite tensor algebra of the parity-tensor route
+    claim: |-
+      Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent over $\mathbb C$ to $\Delta_3(2)$ (one shared bit), not $\Delta_3(4)$; binary indices do not require coefficients in characteristic two, the Fourier calculation is over $\mathbb C$, and the earlier change-of-characteristic argument was invalid. The macroscopic disjoint-cycle packing number is not a trace or matching rank, so the earlier implication from its $O(R^2)$ bound to the relevant matching modes is withdrawn. The four-region scalar quotient has at most one independent cycle bit. The multi-terminal identity requires the conditional uniform affine law after the background reveal, which arbitrary restriction of the blue graph does not recreate.
+    scope: |-
+      Corrections made in place in the original notes of this unit; they concern finite algebraic examples, not estimates for the critical lattice law.
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/output/status.md#correction@59df8c05c583

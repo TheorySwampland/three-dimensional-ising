@@ -1,0 +1,18 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward
+extraction:
+  method: semantic_extraction
+  model: claude-opus-5-5
+  extracted_at: '2026-12-12T17:46:00+08:00'
+result_list:
+- id: lattice-stress-not-specified-by-problem
+  kind: conclusion
+  title: 原题与 Comparator C 都没有指定格点应力
+  claim: 固定 $\mathbb Z^3$ 最近邻、单位耦合、零场、精确临界、自由边界盒热力学极限的原题，以及 Comparator C，都只涉及自旋场的极限，没有指定格点应力；应力迹二点的长距离衰减不是原题或 C 的一部分，须先从实际磁场切线的分离应力回溯原格代表才能提出。
+  scope: 这是对题面与 C 的阅读，不是新的估计。本单元刚开始，所称“现有切线稿给出条件性的 $O(t^{-6})$ 和零判据”出自其它单元（如 20261211-conformal-locality 的 stress/trace），以那些单元的记录为准；小量本身及 C 待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/ATTEMPT.md#三维临界-ising-的应力迹二点@c05bc5146cbf

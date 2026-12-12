@@ -25,7 +25,8 @@ Commands:
                       and --limit narrow the search; --json prints JSON lines. Read-only.
     index             Refresh the source index and the legacy layer from the originals.
     check             Validate the records: fields and values, unique IDs, locations that exist, anchors, the blob of
-                      each original, repeated locations and similar claims. Exit 1 on a violation.
+                      each original, repeated locations and similar claims. Exit 1 on a violation. check, pin and
+                      build take --file NAME to work on finished record files while others are still being written.
     pin               Record the blob of the original in each location that has none; --refresh renews all of them,
                       after the records were reviewed against the changed originals.
     build             Refresh the index, then write result/RESULT.out.md, the list of records with links to the source
@@ -229,10 +230,23 @@ def refresh():
 # Records
 
 
+ONLY = None  # the record files that check, pin and build are limited to, from --file
+
+
+def record_files():
+    files = sorted(RECORD.glob("*.yaml"))
+    if ONLY:
+        missing = set(ONLY) - {f.name for f in files}
+        if missing:
+            raise SystemExit(f"no such record file: {', '.join(sorted(missing))}")
+        files = [f for f in files if f.name in ONLY]
+    return files
+
+
 def load_records():
     """[(file name, unit header, record)] from result/record/."""
     out = []
-    for file in sorted(RECORD.glob("*.yaml")):
+    for file in record_files():
         data = yaml.load(file.read_text(), Loader=LOADER) or {}
         for record in data.get("result_list") or []:
             out.append((file.name, data, record))
@@ -437,7 +451,7 @@ def command_pin(argument):
     changed = 0
     pattern = re.compile(r"(?<=['\"\s-])(?:" + "|".join(map(re.escape, REPOSITORY)) +
                          r")/[^\s'\"#@]+(?:#[^\s'\"@]*)?(?:@[0-9a-f]{7,40})?(?=['\"\s,\]]|$)", re.M)
-    for file in sorted(RECORD.glob("*.yaml")):
+    for file in record_files():
         text = file.read_text()
 
         def fill(m):
@@ -648,13 +662,19 @@ def main():
     query.add_argument("--limit", type=int, default=20)
     query.add_argument("--json", action="store_true")
     sub.add_parser("index")
-    sub.add_parser("check")
+    check = sub.add_parser("check")
     pin = sub.add_parser("pin")
     pin.add_argument("--refresh", action="store_true")
     build = sub.add_parser("build")
     build.add_argument("--dry-run", action="store_true")
+    for command in (check, pin, build):
+        command.add_argument("--file", action="append", metavar="NAME",
+                             help="limit to this record file of result/record/, such as a unit whose records are done "
+                                  "while others are being written; repeatable")
     sub.add_parser("status")
     argument = parser.parse_args()
+    global ONLY
+    ONLY = getattr(argument, "file", None)
     return {"query": command_query, "index": command_index, "check": command_check, "pin": command_pin,
             "build": command_build, "status": command_status}[argument.command](argument)
 

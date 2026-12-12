@@ -1,0 +1,157 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window
+extraction:
+  method: semantic_extraction
+  model: claude-opus-5-5
+  extracted_at: '2026-12-12T17:25:10+08:00'
+result_list:
+  - id: variance-matched-temperature-cumulant-transfer
+    kind: conclusion
+    title: 按块方差选温的高温四阶缺口单调传回临界
+    claim: |-
+      三维最近邻零场 Ising 无限体积自由态。取固定光滑非负紧支窗 $w$（在某开盒内有正下界，支撑直径小于 1），$S_R=\sum_xw(x/R)\sigma_x$，$V_\beta(R)=\langle S_R^2\rangle_\beta$，$b_\beta(R)=-\kappa_{4,\beta}(S_R)/V_\beta(R)^2$。固定 $0<\theta<1$，对充分大 $R$ 存在 $\beta_R<\beta_c$ 使 $V_{\beta_R}(R)=\theta V_c(R)$，并且对任一这样的解有 $b_c(R)\ge\theta^2b_{\beta_R}(R)$，两边各用自己温度的方差。证明是对含重复指标的 $-u_4$ 用 Camia–Jiang–Newman 的铁磁耦合单调性（按 arXiv:2611.09151 勘误后的证明），逐四端乘非负窗权求和后取自由边界极限。因此沿一列 $R$ 若选温高温态有常数归一四阶缺口，临界同一窗也有，再经方差归一场的紧性与矩传递得非高斯子列。
+    condition: |-
+      最后一步（常数见证给非高斯子列）以仓内方差归一场紧性与矩传递（ising-model-cache 的 critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md）为输入。
+    scope: |-
+      比较在同一窗 $w$、同一 $R$ 上进行；本身不给 $b_{\beta_R}(R)$ 的常数下界。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian, comparison]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md#选温与传回@23ffffb79902
+
+  - id: square-marginal-high-temperature-exponents
+    kind: conclusion
+    title: 平方边际分支上高温侧的磁化率、泡图与相关长度指数
+    claim: |-
+      记 $t=\beta_c-\beta$，$\chi(t)=\sum_xG_\beta(x)$，$B(t)=\sum_xG_\beta(x)^2$，$q_c(r)=G_c(re_1)$，$p_*=\liminf_{r\to\infty}[-\log q_c(r)]/\log r$。若 $p_*\ge3/2$，则 $p_*=3/2$，$G_c(x)=|x|^{-3/2+o(1)}$，块方差 $V_c(R)=R^{9/2+o(1)}$，且 $\chi(t)=t^{-1+o(1)}$，$B(t)=t^{o(1)}$（允许发散），Duminil-Copin–Panis 的 sharp length $L=t^{-2/3+o(1)}$，每个固定 $k>0$ 的矩相关长度 $\xi_k=t^{-2/3+o(1)}$；按方差比例选的温度满足 $t_R=R^{-3/2+o(1)}$、$L(\beta_R)=R^{1+o(1)}$。另在同一分支 $m(\beta_c,h)=h^{1/3+o(1)}$，$m^+(\beta_c+t,0)=t^{1/2+o(1)}$。因此只要高温侧 $\log\chi/\log(1/t)$ 或 $\log\xi_2/\log(1/t)$ 有偏离 $1$ 或 $2/3$ 的聚点，就推出临界非高斯子列。另有位置一致的热响应界 $0\le G_c(x)-G_{\beta_c-t}(x)\le6\int_0^tB(s)\,ds$。
+    condition: |-
+      指数结论以分支前提 $p_*\ge3/2$ 为条件。“偏离即非高斯”一步引用仓内 $p_*<3/2$ 分支的非高斯结论（four-source-bubble 的 four-point.md，依赖 ising-model-cache 有限图首碰换源不等式 (14)）。
+    scope: |-
+      只在对数比（幂指数）意义下定位，$o(1)$ 均指指数修正；不确定 $L(\beta_R)/R$ 的极限。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [two_point, non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md#高温尺度的定位@23ffffb79902
+
+  - id: fk-monotone-coupling-variance-control
+    kind: conclusion
+    title: 两温度 FK 单调耦合下块方差差控制全部受控探针
+    claim: |-
+      对任意 $0\le\beta_0\le\beta_1\le\beta_c$，把两份自由边界 FK 配置单调耦合，使 $\beta_0$ 的每个簇含于 $\beta_1$ 的某个簇；小簇取独立对称符号，每个窗质量为正的大簇按子簇窗质量 $w_i/W$ 抽一个子簇并继承其符号。两端都是正确的 Edwards–Sokal 自旋律，且对每个满足 $|f_x|\le w_x$ 的探针有 $E|\sum_xf_x(\sigma^{(1)}_x-\sigma^{(0)}_x)|^2\le V_{\beta_1}(R)-V_{\beta_0}(R)$（$V$ 为非负主窗 $w(\cdot/R)$ 的块方差）。在幂边际取 $R=\lfloor t^{-s}\rfloor$、以 $\sqrt{V_c(R)}$ 归一时，$s<2/3$ 每个受控探针的均方误差至多 $t^{1-3s/2+o(1)}$，$s>2/3$ 高温主窗的归一方差至多 $t^{3s/2-1+o(1)}\to0$；按方差比例选的温度曲线位于这两种行为之间。
+    condition: |-
+      耦合不等式无额外前提。幂次部分用平方边际分支 $p_*=3/2$ 的高温指数（见 square-marginal-high-temperature-exponents）。
+    scope: |-
+      耦合先在有限盒构造，再对有限窗自旋取联合分布子列。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [comparison]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md#方差能够控制多少扰动@23ffffb79902
+
+  - id: half-variance-bubble-loss-inverse-log
+    kind: conclusion
+    title: 正则对数分支上方差减半处的泡图损失与逆对数四点
+    claim: |-
+      设 $q_c(r)\asymp r^{-3/2}(\log r)^a$，$a\ge0$，$\ell=\log R$，按 $V_{\beta_R}(R)=\theta V_c(R)$ 选温，$t_R=\beta_c-\beta_R$。则 $cR^{-3/2}\ell^{-a-1}\le t_R\le CR^{-3/2}\ell^{a+1}$（下界后改进为 $t_R\gtrsim R^{-3/2}\ell^{-a}/\log\ell$），$\sup_x(G_c-G_{\beta_R})(x)\le CR^{-3/2}\ell^{3a+2}$；半径 $R$ 内平方二点和的实际损失比例 $1-\sum_{Q_R}G_{\beta_R}^2/B_c(R)$ 夹在 $c_\theta/\log R$ 与 $C_\theta\log\log R/\log R$ 之间；单盒四源首碰估计给所有充分大 $R$ 的 $b_{\beta_R}(R)\ge c_{\theta,w,a}/\log R$。在选温态取 $h=(\log R)^{1/4}/\sqrt{V_{\beta_R}(R)}$，真实均匀场的磁化率损失 $\chi_{\beta_R}-m_{\beta_R}(h)/h\ge c\,u_R/\sqrt{\log R}$，$u_R=\sum_{Q_R}G_c$。
+    condition: |-
+      除最后一式外均设正则对数振幅 $q_c(r)\asymp r^{-3/2}(\log r)^a$，此前提未证。四点下界与磁化读数以 ising-model-cache 的有限图首碰换源不等式 (14)（marked-arm-recoloring.md）为输入。
+    scope: |-
+      只给逆对数阶，说明该单盒四源检验在选温曲线上为何丢一个对数，不给常数缺口。磁化率损失式在一般情形只在 thermal-four-point 的无穷多个二幂尺度上成立，正则对数分支下对所有充分大 $R$ 成立；除以 $\chi_{\beta_R}$ 后仍可趋零。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/ATTEMPT.md#方差减半后的实际泡图@23ffffb79902
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md#方差减半温度上的磁化读数@7dfe939429fa
+
+  - id: thermal-curve-separated-four-point-inverse-log
+    kind: conclusion
+    title: 整个方差比例区间上四个分离探针的逆对数缺口
+    claim: |-
+      固定 $0<\theta<1$。存在四个支撑两两分离、落在主窗 $w$ 正平台内的非负光滑探针 $f_i$，令 $M_i=\sum_xf_i(x/R)\sigma_x$，$d_n=\inf\{-\kappa_{4,\beta}(M_1,M_2,M_3,M_4)/V_c(R)^2:\ 0\le\beta\le\beta_c,\ V_\beta(R)\ge\theta V_c(R)\}$，$R=2^n$，$B_c(R)=\sum_{|x|_\infty\le R}G_c(x)^2$。则对充分大 $N$，$\sum_{n\le N}d_n\ge c_{\theta,w}\log B_c(2^N)-C_{\theta,w}\ge c'_{\theta,w}\log N-C'_{\theta,w}$。特别在同一列无穷多个 $R$ 上，四个分离探针在整个方差比例区间 $[\theta,1]$ 内都有 $c_{\theta,w}/\log R$ 的缺口（以临界方差为单位），允许二点任意振荡。
+    condition: |-
+      以 ising-model-cache 的有限图首碰换源不等式 (14)（marked-arm-recoloring.md）及 four-source-bubble 的选尺证明 (3) 为输入。
+    scope: |-
+      只在一条无穷尺度列上，逆对数阶，不给常数缺口。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md#在同一尺度上改变方差比例@4227011e3f13
+
+  - id: high-temperature-zero-momentum-amplitude-criterion
+    kind: conclusion
+    title: 高温零动量四点振幅为正即给临界非高斯子列
+    claim: |-
+      对 $\beta<\beta_c$ 的无限自由态，$\xi$ 为轴向指数相关长度，$r=\lceil\xi\rceil\ge2$，$\chi=\sum G_\beta$，$u_r=\sum_{Q_r}G_c$，$H=-u_{4,\beta}$，$D_\beta=\sum_{x,y,z}H(0,x,y,z)=-m_\beta'''(0)$，$g_\beta=D_\beta/(r^3\chi^2)$，$A_\beta=D_\beta/(r^3u_r^2)$。对任意趋向 $\beta_c$ 的高温序列，若 $\limsup A_\beta>0$，则精确临界场有非高斯子列，并有四个固定、支撑互离的光滑探针作见证。关键是不设临界指数的尾界：四端最大距离 $s>Kr$ 或最小距离 $d<\varepsilon r$ 部分的零动量四点和至多 $(Ce^{-cK}+C(\varepsilon+1/r)^3)\,r^3\chi^2$；另有 $\chi\le Cu_r$、$0\le g_\beta\le C$。在正则对数分支，同一见证可先转到方差减半曲线再传回临界。实场读数：取 $h_\beta=\lambda\sqrt\chi/(r^{3/2}u_r)$，有 $m_\beta(h_\beta)/(h_\beta\chi)\ge1/(1+\lambda^2A_\beta/6)$；在 $A_\beta\ge\delta>0$ 的列上，对任意固定 $\lambda>0$ 有 $1-m_\beta(h_\beta)/(h_\beta\chi)\ge c_\delta\lambda^2/(1+C_\delta\lambda^2)$。故 $A_\beta\to0$ 等价于该场单位下齐次响应趋于线性。
+    condition: |-
+      以 ising-model-cache 的正转移与原格长度比较 (1)（critical-3d-ising-free-tangent/work/near-critical-length-amplitude.md）为输入；传回临界用 Camia–Jiang–Newman 单调性（勘误后的证明），得子列用仓内方差归一场紧性与矩传递。$\limsup A_\beta>0$ 本身未证。
+    scope: |-
+      仅知 $g_\beta\ge c$ 时还须控制 $\chi/u_r$；沿 $\chi/u_r\to0$ 的子列 $A_\beta\to0$。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md#从高温零动量四点取出宏观分离的部分@4227011e3f13
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/thermal-four-point.md#一个均匀实场的读数@4227011e3f13
+
+  - id: three-field-magnetization-ratio-criterion
+    kind: conclusion
+    title: 三个正外场的磁化差分比与 4 的距离等价于高温四点振幅
+    claim: |-
+      高温无限自由态，$m(h)$ 为均匀无量纲场下单站磁化，$f(s)=m(s)/s$，$z=\chi/u_r$，$g=D/(r^3\chi^2)$，$A=gz^2$，$h_0=\sqrt\chi/(r^{3/2}u_r)$，$\ell(x)=1+\log_+(1/x)$，记号同高温零动量振幅判据。对固定 $\lambda>0$、$h=\lambda h_0$，比值 $\mathcal R_\beta(h)=[f(2h)-f(4h)]/[f(h)-f(2h)]$ 满足 $1/4\le\mathcal R\le4$ 与 $c_\lambda A\le4-\mathcal R_\beta(h)\le C\lambda^2z^2\sqrt g\,\ell(g)^{3/2}$，故 $A\to0$ 当且仅当 $\mathcal R_\beta(\lambda h_0)\to4$，沿子列 $\mathcal R\le4-\eta$ 即可提取临界非高斯见证；损失 $L(h)=1-m(h)/(h\chi)$ 满足 $1/(1+C\lambda^2z^2\sqrt g\,\ell(g)^{3/2})\le6L(\lambda h_0)/(\lambda^2A)\le1$。基础是统一于温度的六点积分界 $\tfrac{10}{3}g^2\le D_6/(r^6\chi^3)\le Cg^{3/2}\ell(g)^{3/2}$，$D_6=m^{(5)}(0)$。在正则对数分支 $q_c(n)\asymp n^{-3/2}(\log n)^a$ 上，$4-\mathcal R_\beta(\lambda h_0)\gtrsim_\lambda z^4/\log r\gtrsim(\log r)^{-1-8a}$。另一判据只用分位量：令 $\rho$ 为使 $\sum_{Q_\rho}G_\beta\ge3\chi/4$ 的最小半径，$s$ 满足 $m_\beta(s)=s\chi/2$，若 $\liminf_{\beta\uparrow\beta_c}s\rho^{3/2}u_\rho/\sqrt\chi<\infty$，则临界场有非高斯子列。
+    condition: |-
+      传回临界依赖高温零动量振幅判据（同其输入）。$(\log r)^{-1-8a}$ 下界以 ising-model-cache 的反泡图估计 $D\ge\chi^4/(16\sum G_\beta^2)$（marked-arm-recoloring.md）为输入，并设正则对数振幅。
+    scope: |-
+      比值与 4 保持固定距离、或分位判据左端有界，均未对原三维模型证明。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md#三个外场的判据@7dfe939429fa
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md#六点积分的空间估计@7dfe939429fa
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/cubic-response.md#用磁化率的分位半径选择尺度@7dfe939429fa
+
+  - id: first-decrease-field-location
+    kind: conclusion
+    title: 高温磁化差分首次下降的场强定位
+    claim: |-
+      固定 $\beta<\beta_c$，$t=\beta_c-\beta$，$f(h)=m_\beta(h)/h$，$\Delta(h)=f(h)-f(2h)$，$Q(h)=\Delta(2h)/\Delta(h)$，$H_q=\inf\{h>0:Q(h)\le q\}$，$H_1$ 为差分首次不增的场强；记号 $A,h_0,g,D,D_6$ 同三场比值判据。恒有 $1/2\le Q\le4$（Lee–Yang 与 GHS），$Q(0+)=4$，$Q(+\infty)=1/2$。在 $p_*=3/2$ 分支上，对每个固定 $2^{-2/3}<q<4$ 有 $H_q=t^{3/2+o(1)}$；无任何指数假设时 $H_1/h_0\le2^{1+C/A}$，于是 $\liminf H_1/h_0<\infty$ 与 $\limsup A>0$ 等价，足以推出临界非高斯子列。若 $q_c(n)\asymp n^{-3/2}(\log n)^a$，则每个充分近临界的高温态都有 $H_1/h_0\le C(\log r)^{18a+3}$，足够长的倍增场段中至少 $2/3-o(1)$ 的步满足 $\Delta(2h)\le\Delta(h)$，非线性区内比值的几何平均趋于 $2^{-2/3}$。在单个确定场 $h_b=\sqrt{6\chi/D}$ 上 $4-Q(h_b)\ge c/(1+\chi D_6/D^2)\ge c'\sqrt g/\ell(g)^{3/2}$。
+    condition: |-
+      主要结论以 $p_*=3/2$ 分支（或正则对数振幅）为前提；用三场比值判据与六点估计，以及 ising-model-cache 的零动量反泡图高温极限（marked-arm-recoloring.md）。
+    scope: |-
+      未把首次下降压到 $h_0$ 的固定倍数；$h_b/h_0=\sqrt{6/A}$ 在 $A\to0$ 时发散，$h_b$ 上的常数不能直接传回临界分离四点。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md#高温磁化差分首次下降的场强@cc43cce64c61
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md#首次下降与匹配场@cc43cce64c61
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/response-crossover.md#在由四阶响应确定的单个场强上@cc43cce64c61
+
+  - id: zero-field-fk-root-cluster-field-scale
+    kind: conclusion
+    title: 零场 FK 根簇体积尾与真实场中键图重排的差额
+    claim: |-
+      在剩余分支 $p_*=3/2$ 上，$X=|C(0)|$ 为零场无限体积自由 FK-Ising 原点簇体积，$\rho=\min\{n:\sum_{Q_n}G_\beta\ge3\chi/4\}$，按 $X/\chi$ 加权的根簇律记 $\phi^*_\beta$。则对每个 $\epsilon>0$ 有 $\phi^*_\beta\{\rho^{9/4-\epsilon}\le X\le\rho^{9/4+\epsilon}\}\to1$，临界 $\phi_c\{X\ge v\}=v^{-1/3+o(1)}$，临界自由一臂 $\pi(R)=R^{-3/4+o(1)}$。令 $F_\beta(h)=E_\beta\tanh(hX)/(h\chi)$，$T_\beta(h)=[m_\beta(h)-E_\beta\tanh(hX)]/(h\chi)\ge0$（真实场中键图按 $\prod_C\cosh(h|C|)$ 重排的贡献），$L(h)=1-m_\beta(h)/(h\chi)$。在 $F_\beta(s_\beta)=1/2$ 的剂量 $s_\beta=\rho^{-9/4+o(1)}$ 上有精确等式 $L(s_\beta)=1/2-T_\beta(s_\beta)$；若沿子列 $s_\beta/h_0$ 有界且 $T_\beta(s_\beta)\le1/2-\eta$，则 $A$ 有正下界，临界非高斯见证随之成立。键图重排后三阶响应的保留比例满足 $D/(2E_\beta X^3)\ge cg/(1+\log r)^3$，且 $L(\lambda h_0)/(1-F_\beta(\lambda h_0))\ge c_\lambda g/(1+\log r)^3$。
+    condition: |-
+      $p_*=3/2$ 分支前提。以 ising-model-cache 的正边界磁化界 $w(R)\le CR^{-3/4}B_c(R)^{9/4}$（critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md 式 (1)）为输入。
+    scope: |-
+      保留比例下界可趋零；在 $p_*=3/2$ 时只排除键图重排把损失再缩小固定幂次，不足以在 $h_0$ 读到常数缺口。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [non_gaussian]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/fk-field-scale.md#三场强转折处的零场-fk-簇@7fd9c539c56d
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/fk-field-scale.md#外场改变了哪一项@7fd9c539c56d
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-thermal-variance-window/fk-field-scale.md#同一温度下键图重排最多能抵消多少三阶响应@7fd9c539c56d

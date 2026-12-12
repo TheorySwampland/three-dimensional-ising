@@ -1,0 +1,506 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison
+extraction:
+  method: semantic_extraction
+  model: claude-opus-5-5
+  extracted_at: '2026-12-12T17:35:03+08:00'
+result_list:
+  - id: pinned-cell-contraction-report-screening
+    kind: conclusion
+    title: 任意钉住整胞下的局部收缩与共同报告下的指数屏蔽
+    claim: |-
+      在三维最近邻临界原格（允许实外场、删点与钉值）上，把格分成边长 $L$ 的格胞 $C_z$，在完整格区施加报告场 $h_x=\sqrt{\lambda_x}(Z_x+u_x)$：$Z$ 为独立标准高斯，$c/\chi_r\le\lambda_x\le C/\chi_r$，$\chi_r=r^3q_r$（$r$ 为观测长度，$q_r$ 为轴向二点），信号 $u$ 在半宽 $10r$ 的小盒上对标准高斯有统一二阶密度界。对任意 $0<\eta<1$ 存在只依赖 $Q_{3L}(o_z)$ 内报告的坏事件 $B_z$，$\Pr(B_z)\le C_{\eta,j}(r/L)^j$（对每个 $j$），使在 $B_z$ 之外，无论把其它格胞整体钉成何种共同自旋图样、在网面细带内改场或钉值，比较 $Q_{4L}$ 外任意两种边界条件，$C_z$ 内自旋条件律的全变差至多 $\eta$。若再有稀疏组乘积上界 $\Pr(\bigcap_{z\in I}B_z)\le(C_*p)^{|I|}$（$I$ 两两粗指标间距至少 20），则取 $L/r$ 为充分大的固定常数后，存在只读中心半宽 $R$ 内共同报告的随机量 $0\le D_R\le C$，$ED_R\le C\exp(-cR/r)$，使两种只在半宽 $R$ 外不同的远端条件下，中心格胞全部剩余自旋的任一事件概率比满足 $|\log(\Pr_1(A)/\Pr_2(A))|\le D_R$，并对一切共同整胞钉值、删点与面带改动同时有效。乘积上界对真报告、独立白噪声，以及信号胞小于物理 $L$、满足小盒条件的一类错配报告（另一格宽的临界态在相同物理比例给出信号）核对成立。
+    condition: |-
+      以 20261211-tangent-uniqueness 的任意实场交叉比 (3)、接线比较 (2)、严格滑动幂 (2)（$a>1/2$）与错配屏蔽 (3) 为输入，原稿按其本机版本 53550e6 引用，均为候选稿。指数屏蔽另需稀疏组坏事件的乘积上界 (1)；对任意相关的错配信号，逐小盒密度界推不出这一上界。
+    scope: |-
+      只估计同一份共用报告下的后验影响，不比较未加报告时两种格宽的磁场律是否同律，也不声称大面积报告有统一似然比；局部收缩不是对所有报告的确定性结论，不能在核心环带内部再任意钉站。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [screening]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/block.md#局部结论@2f6ec5cccab8
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#结论@a08e92ed0668
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#本端复用表@c8a3051db5e5
+
+  - id: mismatched-report-screening-needs-product-bound
+    kind: erratum
+    target_id: pinned-cell-contraction-report-screening
+    title: 勘误：错配报告的指数屏蔽需要稀疏组坏事件的乘积上界
+    claim: |-
+      勘误：共同报告下的指数屏蔽（channel/path.md (1)–(3)）用于错配报告，即由另一格宽的临界态在相同物理比例生成的信号时，需要稀疏组坏事件的乘积上界 $\Pr(\bigcap_{z\in I}B_z)\le(C_*p)^{|I|}$；只有逐小盒密度界不够，不能把任意相关的错配信号直接代入指数结论。真报告、独立白噪声，以及每个输入都有分离界、局部坏事件可拆为各片坏事件之并的有限个信号源，可以核对这一上界。
+    scope: |-
+      只限制指数屏蔽中错配与任意相关信号的情形；单个局部上盖仍可只用逐小盒密度假设。原稿现已把乘积上界列为前提。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [screening]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#分离输入@a08e92ed0668
+      - research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction@70a6e1a13a68
+
+  - id: finite-letter-report-posterior-mixing
+    kind: conclusion
+    title: 有限字母报告下逐份成立的后验指数混合
+    claim: |-
+      取 $R$ 为四的倍数，把格分成边长 $R$ 的格胞，场单位 $X_R(f)=(R^3g_R)^{-1}\sum_{x\in C}f(x/R)\sigma_x$，$g_R=\sqrt{G(\lfloor R\rfloor e_1)}$。对任一充分小的固定收缩目标 $\eta>0$，存在有限字母表 $\mathcal Y$ 与有限组核 $K^j(y\mid\sigma_D)=k^j_y((X_R(f))_{f\in\mathcal F})$：每个报告只读格胞内立方 $D$（半宽 $(1/2-s)R$）内的有限组光滑磁窗，$k^j_y$ 是全域有界 Lipschitz 的实解析函数，每个输出概率至少 $m>0$；对每个充分大 $R$ 可择一项 $j$，对每枚实际切线可在其相对邻域内的全部晚期原格用同一 $j$，且可换成平均一次误差小于 $\epsilon_*$ 的任意只读 $D$ 的严格正核。给定这些报告后：在目标格胞周围指标距离二的整圈格胞上任意指定字母（或整体固定部分格胞自旋），改变圈外任意边界条件，目标格胞自旋条件律的全变差至多 $\eta$；对任意大的有限粗格盒指定任意整张字母表并另钉部分格胞，远边界的改变在相距 $n$ 层以上的格胞上引起的全变差至多 $Ce^{-cn}$，常数不依赖 $R$ 与字母图样。核可取为翻号等变，并有一枚奇字母函数 $H$ 保持非零磁响应：$c\le g_R\,\ell(\sum_yH(y)\widetilde K(y\mid\sigma_D))\le C$，$\ell(F)=\lim_{|u|\to\infty}E[F\sigma_u]/G(u)$。
+    condition: |-
+      以 20261211-tangent-uniqueness 的整核收敛 (1)、交叉比 (3)、严格滑动幂 (2) 与有号首项 (1)–(2) 为候选输入，并用本单元局部收缩 (channel/block.md (1)) 与路径稿的确定性耦合段。
+    scope: |-
+      是选定通道下的后验估计，单独不能比较未观测的磁场律，也未由混合得出唯一切线；观察同一个输出不等于固定整胞自旋。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [screening]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/letter.md#格胞与归一化@3604b1287b24
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/letter.md#整圈的分离@3604b1287b24
+
+  - id: iterated-letter-block-transform
+    kind: conclusion
+    title: 固定大倍率的逐级有限字母块变换与字母律收敛判据
+    claim: |-
+      在有限字母报告的规范下（场单位改用固定窗 $p$ 的实际均方根 $Z_R\asymp g_R$），对任意充分大的固定整数倍率 $b$，下一层（格宽 $bR$）的粗字母只由细层字母经 $T(y\mid A)=k^{j'}_y((\lambda U_b(f))_f)$ 与私有随机数产生，$U_b(f)=b^{-3}\sum_if(i/b)H(A_i)$；所得有效核与理想核的平均一次误差至多 $C(b^{-\zeta}+|\lambda/\lambda_*-1|)$，且误差在任意多层迭代中不累积。增益可只用有限字母盒的连续条件概率计算，$\lambda=(E_{\nu^\alpha}U_b(p)^2)^{-1/2}$，相对误差 $C(b^{-\zeta}+M^{-a})$；字母场的单点条件核沿任何穷尽收敛到唯一的处处连续条件核。充分条件：若沿 $R_j=R_0b^j$ 的整格字母律 $\nu_j$ 弱收敛，则沿 $R_j$ 的方差规范磁场极限唯一；若两条公比对数比无理的等比列上字母律都收敛（或同一列对 $R_j$ 与 $b'R_j$ 给出同一极限），则极限对全部正倍率不变，经紧性得全正实收敛，再经量词归约得 Comparator C。
+    condition: |-
+      以 20261211-tangent-uniqueness 的局部读数 (3) 及有限字母报告的全部候选输入为前提；最后一步用 ising 协调区的量词归约（review/uniqueness/README.md）。
+    scope: |-
+      字母律收敛以及磁场任意两个聚点相同都尚未证明，判据本身不给 C；条件核的一致收敛也不保证选中唯一的 Gibbs 态。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [screening, full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#一步@dd8331a5e9a9
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#增益只用有限盒的条件概率@dd8331a5e9a9
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#若字母轨道收敛@dd8331a5e9a9
+
+  - id: single-cell-recursion-analytic-marginal
+    kind: conclusion
+    title: 任意整胞固定下的单胞收缩给局部边际的复解析展开
+    claim: |-
+      在 $\mathbb Z^3$（最大范数单位步邻接）上，每胞有任意有限个隐藏状态与一枚外加字母，参考权由严格正最近邻权与本胞权组成，允许非平移不变。设对任意（可有孔洞的）待积分集 $D$、$i\in D$ 及固定的外部整胞状态，给定 $D\cap(Q_3(i)\setminus Q_2(i))$ 后 $i$ 的参考边际对该环状态的依赖全变差至多 $\epsilon$。则存在绝对常数 $\epsilon_0,t,\rho>0$：若 $\epsilon\le\epsilon_0$ 且扰动 $V=\sum_AV_A$（$A$ 有限连通）满足 $\|V\|_1=\sup_i\sum_{A\ni i}e^{|A|}\|V_A\|_\infty<\rho$，则实扰动下所有单胞边际有复解析延拓，按连通支撑展开的范数 $\|M_{D,i}\|_{t,i}\le e^{1/4}$，界不依赖胞内状态数；远边界的影响均匀消失，故对实扰动，任意指定字母下隐藏模型的局部边际唯一。
+    condition: |-
+      前提是对任意孔洞一致的单胞混合假设 (1)；只有无孔盒上的混合估计时不能使用此递推。
+    scope: |-
+      独立的有限状态推导，未调用完全解析性定理；若只用直径指数代替连通覆盖大小的权，论证失去控制。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [screening]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/analytic.md#结论@e03b013b0db1
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/analytic.md#参考系与小扰动@e03b013b0db1
+
+  - id: compact-analytic-letter-block-map
+    kind: conclusion
+    title: 有限字母条件对数比上的紧解析分块映射
+    claim: |-
+      对有处处正连续单点条件概率的平移不变字母律，以相容条件对数比 $q_i(a)=\log[\Pr(A_i=a_i\mid A_{i^c})/\Pr(A_i=o\mid A_{i^c})]$ 为状态，放在按连通支撑加权 $e^{\alpha|P|}$ 的 Banach 空间 $\mathcal B_\alpha$ 中（$\alpha'>\alpha$ 时 $\mathcal B_{\alpha'}\to\mathcal B_\alpha$ 紧）。在固定足够小的逐字母全变差目标下，存在 $\alpha'>\alpha>0$ 与门槛 $b_0$，对每个固定整数 $b\ge b_0$：每一层允许核的字母条件对数比满足 $\|q\|_{\alpha'}\le C$（常数不随原格宽），故全部状态在 $\mathcal B_\alpha$ 中相对紧；对固定的目标报告函数，细层状态决定粗层状态，在实际细层状态闭包的一个开邻域内有实解析映射 $\mathcal R_{b,j}:\mathcal B_\alpha^{\mathbb R}\to\mathcal B_{\alpha'}^{\mathbb R}$，在一致大小的局部邻域有有界复延拓（界不依赖格宽与层数），作为 $\mathcal B_\alpha$ 上的映射局部紧、微分为紧算子；同一 $b$ 可取有限组图表。
+    condition: |-
+      依赖单胞递推、有限字母混合与逐级复合三页，后两者以 20261211-tangent-uniqueness 的候选稿为输入。
+    scope: |-
+      只在每份图表内部解析，未断言所有作用都能迭代，没有全局单调性；解析紧映射可有周期、复返与不同固定点，仪器记忆、边际谱与沿不动点集的法向速度另需处理，未推出 C。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [screening]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/map.md#陈述@d61277a50587
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/map.md#尚缺输入@d61277a50587
+
+  - id: calibrated-instrument-difference-contraction
+    kind: conclusion
+    title: 逐级校准后两份报告的仪器差按 b^(-ζ) 收缩
+    claim: |-
+      在同一份题定无限自由态上比较宽 $R$ 格胞的两个允许报告核 $K,L$（可起于不同目标图表，但共用同一枚取值 $\pm1$ 的奇位 $H$），记 $D_R(K,L)=(E_\mu(\sum_y|K(y\mid\sigma)-L(y\mid\sigma)|)^2)^{1/2}$。两者都用同一粗层目标 $j$，并按粗层自身一位条件概率定标增益来更新，记为 $\mathcal U_{b,j}K,\mathcal U_{b,j}L$。则存在 $C,\zeta>0$，对一切充分大的固定整数 $b$ 有 $D_{bR}(\mathcal U_{b,j}K,\mathcal U_{b,j}L)\le Cb^{-\zeta}D_R(K,L)$，$C$ 不依赖 $b$、$R$ 与所用核（允许依赖固定的有限组图表）；故可先取 $b$ 使系数至多 $1/2$，任意多步可更换图表，只要两端每步用相同粗层图表。粗层单点条件概率对核的差还满足 $C\,D_{bR}$ 的稳定性。收缩的是相对于物理系数的增益，原始增益 $\lambda$ 未必收缩。
+    condition: |-
+      以 20261211-tangent-uniqueness 的局部读数 (3)、有限字母稿的磁响应界 (3)、局部收缩 (1) 与校准稿 flow/gain.md 为输入，均为候选推导。
+    scope: |-
+      只消去报告仪器的选择差；结论在同一底层自旋先验上，不允许把它换成另一条切线的律。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [comparison]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/memory.md#结论@ae4d2b314f52
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/memory.md#校准后比较@ae4d2b314f52
+
+  - id: scale-covariant-tangent-fixed-point-encoding
+    kind: conclusion
+    title: b 倍不变的实际切线编码为解析映射的不动点及非孤立障碍
+    claim: |-
+      记 $\mathcal K$ 为全部实际归一磁切线的紧集，$D_bX$ 为放大长度 $b$ 后按固定窗 $p$ 重新取标准差一的律。对校准的每一份图表，在其稍小邻域内有连续单射 $X\mapsto q(X)\in\mathcal B_\alpha$，定义在满足 $D_bX=X$ 的每一枚实际切线上，且 $\mathcal R_{b,j}q(X)=q(X)$；字母条件比在 $\mathcal B_\alpha$ 的收敛与实际字母律的收敛等价。若所有实际切线各自有尺度律而 Comparator C 失败，则在每一枚这样的 $q(X)$ 处，$\mathcal R_{b,j}$ 的相容实状态不动点集含经过该点的非平凡实解析弧，局部不动点由一个有限维实解析方程给定，并有 $\operatorname{dist}_\alpha(q,\operatorname{Fix}\mathcal R_{b,j})\le C\|\mathcal R_{b,j}q-q\|_\alpha^\vartheta$；此时实际字母轨道在某一固定解析映射下有任意长的停留段，并以不同的不动点为极限。
+    condition: |-
+      第二部分以“所有实际切线各自有尺度律”为前提，未证明。依赖紧解析分块、增益校准、仪器收缩及 20261211-tangent-uniqueness 的局部读数 (3)，均为候选推导。
+    scope: |-
+      单射对每一枚满足 $D_bX=X$ 的切线逐枚成立，一枚 $b$ 不动的场不要求对其他倍率不动，也不推出其他切线的性质。零弧在相容实条件比空间中，未证明弧上每点都是实际切线；距离界测的是到全部相容不动点的距离，不控制到实际切线集的距离或沿该集的路程。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/fixed.md#结论@9fe9e5a51669
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#解析分块@c8a3051db5e5
+
+  - id: radial-block-spectrum-even-scalar-primaries
+    kind: conclusion
+    title: 单枚尺度协变切线处分块映射的非收缩谱只来自偶标量初级态
+    claim: |-
+      固定一枚具有尺度律的实际切线 $X$，取其立方对称精确报告的字母状态 $Q=q(X)$，以及 $b$ 倍解析分块映射在 $Q$ 处的线性化 $A$，在翻号偶、立方对称的条件比空间 $\mathcal B_\alpha^{\rm sym}$ 中计算。记 $E_d$ 为球面生成元中径向能量 $d$ 的翻号偶、$O(3)$ 标量初级态空间。则 $\operatorname{spec}(A)\cap\{|\lambda|\ge1\}=\{b^{3-d}:0<d\le3,\ E_d\ne0\}$，这些特征值全部半单，实特征空间与 $E_d$ 同维且自然同构；特别是不动点方程的线性核恰为 $E_3$，报告变量不额外带入中性方向。这是关于该枚切线 $X$ 的陈述。
+    condition: |-
+      以该切线 $X$ 自身的尺度律为前提。以 20261211-conformal-locality 的共形提升（ward/sum，使用该切线的尺度律）、球面空间 (2)–(3)、低能谱与无穷远读数为候选输入，另用本单元精确报告、微分与投影稿；关键一步把外投影低能系数为零的局部读数残差转成仪器微分。
+    scope: |-
+      只控制这一枚切线处的线性化，不假定、也不推出其他实际切线的尺度律，不给非线性流的定号。原稿称此链仍需独立审读。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [conformal, full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#紧解析映射在尺度协变切线处的非收缩谱@74a4c94a0c54
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#谱结论@74a4c94a0c54
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#径向谱识别@c8a3051db5e5
+
+  - id: per-tangent-scale-law-implies-comparator-c
+    kind: conclusion
+    title: 若每枚实际切线各有尺度律则得 Comparator C（排除慢漂移的条件主稿）
+    claim: |-
+      对固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，主张：若每一枚实际归一磁切线都各自具有尺度律，且下列工作稿前提成立，则 Comparator C 成立，即按格距确定的正归一化在全部正实格距下有非零弱极限且全部混合矩收敛，任意确定正单位所得的非零弱子列极限只差正常数，无需纯幂定标，也不预设边际重数或三点、四点型的非退化。证明链为：对每一枚有尺度律的切线 $X$，在固定的同一解析分块映射 $T$ 与任意给定阶 $n$ 下，用球面源流的局部插入、形式梯度与有限程代表构造形式共轭 $T(\widetilde q(g))=\widetilde q(B_{\log b}g)$（至 $n$ 阶），核方程由二次范数仪器收缩解出；整闭包与 Artin 逼近给实际解析势 $H$ 的相对梯度估计；有限维约化与双曲补给局部函数 $E$ 及短路径估计 $\sum_j\|z_{j+1}-z_j\|\le C(|E(z_0)|^{1-p}+|E(z_k)|^{1-p})$；若场聚点不唯一，$X$ 附近的轨道段两端字母状态趋于 $q(X),q(X')$ 而路程趋零，与不动点编码的单射矛盾。
+    condition: |-
+      前提一：每一枚实际归一磁切线各自有尺度律。这是主张的出发假设，未证明。前提二：所引工作稿全部成立，包括 20261211-tangent-uniqueness 的整核收敛、交叉比、严格滑动幂、有号首项、局部读数、选择条件与局部漂移；20261211-conformal-locality 的共形提升（ward/sum，使用单枚切线的尺度律）、球面空间、低能谱、无穷远读数、实际原格速度与一步二次式；20261211-scale-rigidity 的周期逼近；以及本单元有限字母报告、解析映射、谱识别、精确报告、局部插入、换元、球面恒等式、有限程代表、单胞修正、解析读出、整闭包与 Artin 逼近、有限维约化等候选步骤。前提三：混合矩、非零性与换单位由 ising 协调区的量词归约（review/uniqueness/README.md）接上。
+    scope: |-
+      从“每枚切线各有尺度律”到 C 的这一步本身是有条件的，依赖上列候选前提；新增长链只经同端三份子任务的条件审读（见 FORUM.md 的“独立审读”节），未重核上游长链，未作形式化。只找到一枚有尺度律的切线不够，存在一枚这样的切线也不排除轨道进出；含非尺度协变切线的情形未处理，未建立全局单调函数，也未证明每枚切线有尺度律。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#球面源流与原格解析分块的有限阶共轭@d61ac55f1cee
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#推论和边界@d61ac55f1cee
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/drift/length.md#对实际原格轨道的应用@78b0517b4a83
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#排除慢漂移的条件主稿@c8a3051db5e5
+
+  - id: comparator-c-failure-invariant-radon-measure
+    kind: conclusion
+    title: C 失败时非尺度切线上有总迹积分为一的伸缩不变 Radon 测度
+    claim: |-
+      在实际磁切线紧集 $\mathcal K$ 中记尺度协变切线为 $\mathcal F$，$\mathcal U=\mathcal K\setminus\mathcal F$，伸缩流为 $\sigma_t$，$B(X)=b_X(1)$ 为切线 $X$ 的应力迹二点（单位距离）。若 Comparator C 失败，则存在支在 $\mathcal U$ 上、非零、伸缩不变、$\sigma$ 有限的正 Radon 测度 $\mu$ 及常数 $0<r<1$，使 $\int_{\mathcal U}B\,d\mu=1$、$\int_{\mathcal U}B^{r/2}d\mu<\infty$，且对有限组分离磁矩的任意 $C^1$ 函数 $G$，轨道导数 $\dot G$ 满足 $\int(|\dot G|+|\dot G|^r)\,d\mu<\infty$ 与 $\int\dot G\,d\mu=0$（这一项包含入口与出口的平衡）。测度给 $\mathcal F$ 零质量，但可在 $\mathcal F$ 的每个邻域有无穷质量；若全部不变概率都集中在 $\mathcal F$，则 $\mu$ 必有无穷总质量。不用固定倍率的 Lipschitz 加强时，仍有某个 $1<r<2$ 的弱版本（不含 $\dot G$ 的两项）。
+    condition: |-
+      依赖本单元排慢漂稿（per-tangent-scale-law-implies-comparator-c，用于 $\mathcal U$ 为空时给出 C）及其全部上游候选输入，以及局部停留 (orbit/length.md)、单倍率控制 (orbit/trace.md) 与固定倍率 Lipschitz 加强 (orbit/regular.md)。
+    scope: |-
+      只控制应力的标量迹；平坦剪切的平均可为无穷，不能在已有的概率平均公式中把全部应力分量同时替换。没有证明这样的测度不存在。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/average.md#主张@e78274148e58
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/average.md#二择@e78274148e58
+
+  - id: whole-cone-equality-branch-excluded
+    kind: conclusion
+    title: 整锥等号分支被排除：正迹平均迫使整锥模期望 K_*>0
+    claim: |-
+      对伸缩不变概率（或 C 失败所给的 $\sigma$ 有限不变测度）及其增广网，设迹二点平均 $A=\int B\,d\pi$ 有限且严格正。以零时虚时点波 $\psi$ 定义整未来锥的模期望 $K_*=\lim_{s\to\infty}\langle\psi,K(C_s)\psi\rangle\in[0,\infty]$，其中 $C_s$ 为截锥 $V_+\cap\{u<s\}$，$K(C_s)=-\log\Delta_{C_s}/(2\pi_{\rm c})$（$\pi_{\rm c}$ 为圆周率）；它等于双迹零轴振幅虚部的极限，$\lim_{\epsilon\downarrow0}-\Im W(M,Me^{-i\pi_{\rm c}/2+i\epsilon})/M^2=16AK_*$，且 $K_*=0$ 时几乎处处 $B_X(r)=B_X(1)r^{-6}$。命题：在候选上游下 $K_*>0$，允许 $K_*=+\infty$。证明要点：若 $K_*=0$，投影到迹多项式真空波闭张成后，压缩应力在标准部分上按几何伸缩作用、局域且有三端惠更斯性质，分离三点只含距离平方的半奇整数幂与多项式，全光线二阶位置矩给两剪切列的质量微分型；两光线和式先迫使附加势 $\rho=0$，再要求正长度常波读数 $\langle Z,\nu(1)Z\rangle=0$，与其严格正值 $\tfrac{\pi^2}{4}\|d\|^2\int|y|\,d\rho_d(y)$ 矛盾。总量无穷时先按沿轨道常值的迹二点分解成不变有限部分。
+    condition: |-
+      以本单元迹多项式投影 (orbit/subspace.md)、压缩应力 (orbit/projected.md)、角估计与三端半整数幂 (tensor/angle.md、tensor/laurent.md)、质量微分型 (global/laurent.md)、截锥损失 (orbit/deficit.md) 等候选稿，以及 20261211-ising-c4-02-entropy 的两光线和式 (sum.md)、截锥式与点波判据、20261211-ising-c4-08-even-spectrum 的截锥判据、径向表示、实子空间等上游候选为前提；不假设整锥标准性，也不假设 $K_*$ 有限。
+    scope: |-
+      在不变概率或游走不变测度的平均下陈述，不是逐切线结论；只排除等号支 $K_*=0$，剩余分支 $0<K_*\le+\infty$ 未处理，C 待证。本单元 metric/audit.md 有同端子任务对接口的复算，未重证各自上游，也未在最近邻原格独立建立增广网；研究端仍标为候选。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [full_law, stress]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#命题@7f5674eb8065
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#总量可以无穷@7f5674eb8065
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/deficit.md#整锥模期望给出虚部的极限@9a805e0733c9
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#整锥等号的排除@c8a3051db5e5
+
+  - id: near-surface-first-state-surface-trace
+    kind: conclusion
+    title: 二次位置时钟首态在缩小半径下回到面磁迹，对全部切线一致
+    claim: |-
+      对每一枚实际磁切线 $X$（按其轴距一二点定磁单位，$g_X(t)=\sqrt{K_X(t)}$，$c(r/R)^\beta\le g_X(R)/g_X(r)\le C(r/R)^\alpha$，$1/2<\alpha\le\beta<3/4$），令 $v_r^x$ 为二次位置时钟（速率 $r+|y|^2/r$）的正取向单位非真空首态沿面平移到 $x$，$P_t=e^{-tA}$ 为真面热半群，$\xi_X$ 为面磁迹。固定非负光滑紧支面窗 $\psi$，令 $Z_X(r)=\|v_r(\psi)\|/\|\xi_X(\psi)\|$，$v_r(f)=\int f(x)v_r^x\,d^2x$。则对每个实光滑紧支面窗 $f$，$\lim_{r\downarrow0}\sup_X\|v_r(f)/Z_X(r)-\xi_X(f)\|=0$，$c\le Z_X(r)g_X(r)\le C_\varepsilon r^{-\varepsilon}$；固定正高度的物理预测也逐点收敛，$\sup_X\|P_tv_r^0/Z_X(r)-u^0_{X,t}\|\to0$，$u^0_{X,t}$ 为原磁点的预测。另有：任一列切线上两份递增近本征列合并（差及 $B^{1/2}$ 差趋零），首态谱投影秩一，热流归一后一致趋于首态，且切线收敛时谱底与首态强连续。
+    condition: |-
+      以本单元弱局部性 (exterior/boundary.md)、分离估计与强极限 (exterior/time.md)、梯度比与联合平均 (ground/picone.md、ground/average.md) 及二次时钟稿等候选为输入，另用 20261211-ising-c4-05 的清洁中转 (1)、20261211-tangent-uniqueness 的有号首项、局部余项、滑动幂与计数；结论经与 20261211-tangent-uniqueness、20261211-scale-rigidity 两端交叉核对。
+    scope: |-
+      每枚切线的首态陈述，常数对切线一致；不要求首态射线按 $P_t$ 传递，也不要求尺度律。左边的 $v_r$ 并未换成磁点：缩到边界后的强收敛尚不能把正半径首态替换为磁点，这需要射线关系（见 first-state-ray-transport-power-kernels）。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/exterior/record.md#结论@ede4c04b1f4b
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ground/strong.md#结论@c24c614510b9
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#近面首态与正高度@c8a3051db5e5
+
+  - id: first-state-ray-transport-power-kernels
+    kind: conclusion
+    title: 首态射线若按物理时间传递，则单枚切线有精确幂核
+    claim: |-
+      取任一枚实际切线 $X$（$K_X(1)=1$，$g_X=\sqrt{K_X}$）。在真面二次空间中 $P_t=e^{-tA}$，$D^*D=A$，$u_s^x$ 为高度 $s$、水平位置 $x$ 的磁点预测，$v_r^x$ 为时钟 $B_{r,x}=rA+r^{-1}D^*|y-x|^2D$ 的单位首态的水平平移，$\lambda_r$ 为 $B_{r,0}$ 在 $1^\perp$ 上的谱底。若附加的射线关系 $P_sv_r^0\in\mathbb Rv_{r+s}^0$（$r,s>0$）成立，则存在 $\alpha\le d\le\beta$（$1/2<\alpha\le\beta<3/4$ 为严格滑动幂的端点）及 $0<c\le1$，使 $\lambda_r=2d$，$w_r^x=(2r)^{-d}v_r^x$ 满足 $P_sw_r^x=w_{r+s}^x$、$\langle w_r^0,w_s^x\rangle=((r+s)^2+|x|^2)^{-d}$、$\langle w_r^0,u_s^x\rangle=c((r+s)^2+|x|^2)^{-d}$，并且 $g_X(r)\asymp r^{-d}$。即对这枚切线只假设法向射线关系，就在横向全部距离上得到两个精确幂核，$v_r$ 就是正高度单位磁点。
+    condition: |-
+      射线关系 $P_sv_r^0\in\mathbb Rv_{r+s}^0$ 是待证的附加条件。另以本单元第一谱点与两半径关系 (review-heat/ground.md、review-heat/profile.md) 及 20261211-tangent-uniqueness 的严格滑动幂为候选输入。
+    scope: |-
+      结论只针对单枚实际切线 $X$，且以其射线关系为前提；$g_X(r)\asymp r^{-d}$ 只是可比，不是等式，也不是对其他切线、全部尺度或全律的陈述。原稿称配合 20261211-scale-rigidity 的磁点判据 (3)–(4)、20261211-ising-kac-fold 的逐槽速度及消漂链足以得到 C，这一步同样是有条件的。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [two_point, full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/transport.md#条件及结论@a2783100dc82
+
+  - id: even-sector-two-light-ray-vector-identity
+    kind: conclusion
+    title: 伸缩不变概率下真空偶扇区的完整两光线向量等式
+    claim: |-
+      在伸缩不变概率及其增广网上，$M>0$ 为输出质量，横向动量 $q,r$，$v=q+r$，$z=iM$，$\nu(q)=I-\int e^{iqx}\mu(dx)$（$x$ 为内部横向位置，$\mu$ 为其谱测度），$Z=J_t1$，$v_r=J_t\frac{r^2}{M^2+r^2}-J_w\frac{Mr}{M^2+r^2}$，$Z_r=Z-v_r$，$S(q,r)=r^2\nu(q)Z_r$，$\mathscr R(v)$ 为把反向标架搬到正向标架的内部酉算子（先作静止平面横反射，再在自旋 $j$ 上乘 $((v-z)/(v+z))^j$）。则 $P=I-\mu(\{0\})$ 满足 $PJ_t=J_t$、$PJ_w=J_w$，接触常数 $u=0$，各自旋余项 $a_j=0$，且对 $qr\ne0$ 在整个内部 Hilbert 空间上 $(S(q,r)-\mathscr R(v)S(r,q))/(q^2r^2)=\mathcal E(q,r)$，按 $[\cdot]_\pm=J_t^*\pm iJ_w^*$ 读为 $[\mathcal E(q,r)]_+=\frac{D}{(v+z)^2}(\frac{q}{q-z}-\frac{r}{r+z})=\frac{Dvz}{(v+z)^2(q-z)(r+z)}$，负行把 $z$ 换为 $-z$，$D$ 为两个无迹偏振在 $dM$ 上的共同谱常数。较早的有理接触项稿只得到 $C(r)=-D\frac{r}{r+z}-u\frac{r}{r-z}$，常数 $u$ 未定，此处定出 $u=0$。
+    condition: |-
+      以 20261211-ising-c4-08-even-spectrum 的因果分裂与逐侧色散、20261211-ising-c4-02-entropy 的接触式与 $Z,Z_r,\nu$ 约定、本单元任意自旋色散 (global/angle.md)、角向余项 (global/residue.md)、偶扇区无零质量 (massless/README.md) 及软极限 (metric/soft.md) 为输入，所有上游均为候选。
+    scope: |-
+      只在伸缩不变概率的平均下推导，不是逐切线陈述。尚未断言所有向量上的零位置原子消失，也未由此消去迹的对数项或 $q_\kappa$；若只有应力三点的压缩色散式，全范数有界性的步骤不可沿用。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [stress]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/vector.md#结论@2820a352e4fc
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/contact.md#结论@05a3c7da3a3e
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#全自旋向量主稿@c8a3051db5e5
+
+  - id: even-sector-no-massless-shell
+    kind: conclusion
+    title: 每枚实际磁切线的翻号偶空间没有非真空零质量壳
+    claim: |-
+      以 $D_X,\mathbf P_X$ 表实际磁切线 $X$ 的物理 Wightman 平移的能量与二维空间动量，$\mathcal H_X^+$ 表翻号偶空间。则对每一枚实际磁切线，$\mathbf 1_{\{D_X>0,\ D_X^2=|\mathbf P_X|^2\}}\mathcal H_X^+=0$。由聚簇性零动量只有真空，故对切线概率的任意直积分，偶扇区上 $M=0$ 的部分恰为标签函数乘各纤维真空。不区分翻号的版本给完整非真空空间上的同一结论；另有固定局域实单位球、固定能量上限下对整族切线一致的近零壳小量，但未主张正质量与零隔开。
+    condition: |-
+      以 20261211-ising-kac-fold 的实时间磁网、楔模与圆盘识别、半壳计算与中间因子（含其所用 20261211-tangent-uniqueness 的锐面分隔、平面条件赔率与开壳分隔），20261211-ising-c4-08-even-spectrum 的伸缩搬运、实空间低能投影、齐次波消去、极端配对与实空间对偶，以及单纤维版所需的 20261211-tangent-uniqueness 整核、任意共同实场赔率、片迹与重采样投影为候选输入；连续自旋用 Longo–Morinelli–Rehren 定理 9.3 排除。未用 20261211-ising-c4-08-even-spectrum 关于应力截锥系数为零的待证前件。
+    scope: |-
+      逐枚切线成立，不要求场律满足尺度律；本身不证明 C。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [other]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#结论@480c8a4c87b0
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#任意单纤维版本@480c8a4c87b0
+
+  - id: fixed-order-equal-imaginary-pole-leading-term
+    kind: conclusion
+    title: 任意固定阶等虚度极点的全内部磁首项及跨尺度比较
+    claim: |-
+      对任一枚实际磁切线 $X$（$K_X(1)=1$，$g_X=\sqrt{K_X}$，不预设尺度律），$J=J_X$ 为单磁嵌入，$\Phi_X=J1$，$m$ 为输入磁质量，$M$ 为输出内部质量，$h_X(L)=L^{-1/2}g_X(1/L)$，$V_{j,X}(q)=J[(1+m^2/q^2)^{-j-1}]$，$w_X(q)=\mu_X(f(qx))V_{j,X}(q)$，$f=\cos$ 或 $\sin$，$j\ge0$ 为任一固定整数。存在只依赖 $j$ 及共同前提的 $\epsilon_j>0$、$C_j<\infty$，使沿 $\Phi_X$ 的实投影系数 $a_X(q)$ 满足 $|a_X(q)|\le C_j$，$f=\sin$ 时 $a_X(q)=0$；对 $1\le L\le q$，在全内部输出上按范数有 $\|\mathbf 1_{M\le LL_0}(w_X(q)-a_X(q)\Phi_X)\|\le C_jh_X(L)(L/q)^{\epsilon_j}$，以及与放大切线 $X^{[L]}=X(\cdot/L)/g_X(1/L)$ 的比较 $|a_X(q)-a_{X^{[L]}}(q/L)|\le C_j(L/q)^{\epsilon_j}$；对任意 $s>\beta-1/2$ 还有 $\|(1+M)^{-s}(w_X(q)-a_X(q)\Phi_X)\|\le C_{j,s,\epsilon}q^{-\epsilon}$。
+    condition: |-
+      以 20261211-ising-c4-02-entropy 的单磁输入规范、20261211-conformal-locality 的适配质量与一次波类空检验、20261211-ising-c4-08-even-spectrum 的真菱形磁偶极与记录 (1)–(4)、20261211-ising-kac-fold 的真局域硬截断、20261211-c4-06-exterior-response 的零阶直接法，以及本单元跨切线紧性 (massless/transfer.md) 等候选输入为前提。
+    scope: |-
+      每个固定阶 $j$ 分别成立，常数 $C_j$ 随阶数的增长未控制，单有各固定阶的幂误差不足以把无穷幂级数移过 $q\to\infty$；系数与真实磁二点的关系、真实磁维数及压力符号均待证，未推出 C。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [comparison]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#结论@032579adb6d7
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#收束@032579adb6d7
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#等虚度及近局域性@c8a3051db5e5
+
+  - id: inner-disk-remote-mutual-information-decay
+    kind: conclusion
+    title: 单枚切线上内盘与远端代数的量子互信息严格快于一次衰减
+    claim: |-
+      取任一枚实际磁场切线的零时平面，$D_R$ 为半径 $R$ 的开圆盘，$\mathcal M$ 为片迹乘法与局部重采样生成的代数，$a>1/2$ 为滑动上幂，$p>1$ 为真面条件赔率指数。则对每个 $1<\lambda<\min(2a,p)$，$I(\mathcal M(D_R):\mathcal M(D_S)')\le C_\lambda(R/S)^\lambda$（$S\ge2R$），由单调性也可改取外部场代数。关键是把两个量子边际的正泛函按离各自一侧的距离展开，每对分离增量同时有相对真实边际乘积的算子序上盖与带贴壁幂的态范数上盖。
+    condition: |-
+      以 20261211-ising-kac-fold 的乘积分解 (3)、(10)–(11)、远距上界 (3)、(7)、中间因子 (2) 与真面条件赔率 (3)，20261211-conformal-locality 的严格贴壁臂 (1)，以及 20261211-tangent-uniqueness 的有号首项与全尺度幂为候选输入。
+    scope: |-
+      逐枚切线成立，不预设尺度律，不限于翻号偶代数，没有条件区；与光锥条件信息的差别仍待克服。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [other]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/information.md#结论@56357b667921
+
+  - id: two-magnetic-point-vector-calibration
+    kind: conclusion
+    title: 单枚切线上两磁点对完整向量交换的一维压缩
+    claim: |-
+      固定一枚实际切线 $X$。$y<z$ 为共同时间与纵坐标为零的两个磁点的横坐标，$L=z-y$，$\theta(w)=w(1-w)$，$K=K_X$ 为其二点，$P(L,w)=P_X(L,w)$ 为 20261211-conformal-locality 端点剖面稿定义的剖面函数，$C(L)=-LK'(L)/2$；$Z=J_t1$，$N_k=\nu(k)Z$，$v_k=J_t\frac{k^2}{M^2+k^2}-J_w\frac{kM}{M^2+k^2}$，$\zeta_{y,z}$ 为共同纵动量截面。则按分布有 $\langle\zeta_{y,z}(k),N_k\rangle=\frac{(kL)^2}{2}\int_0^1e^{ik(y+wL)}P(L,w)\,dw$，$\langle\zeta_{y,z}(k),v_k\rangle=\frac{(kL)^2}{2}\int_0^1e^{ik(y+wL)}(P(L,w)-C(L)\theta(w))\,dw$，二者之差为 $C(L)(\int_0^1e^{ik(y+wL)}dw-\frac{e^{iky}+e^{ikz}}{2})$。即这枚切线上完整向量交换的这条一维压缩只读二点的普通平移导数，形状由完整向量式给定，系数由穿过整平面的平移 Ward 定出；$N_k$ 读数对全部 $k$ 为零等价于线段缺陷为零。
+    condition: |-
+      以 20261211-conformal-locality 的两横窗、端点剖面、换轴不变性、内段配对与线段公式，本单元单切线质量波 (orbit/fiber.md)，以及 20261211-ising-c4-02-entropy 的单切线向量式 (1)–(3) 为候选输入。
+    scope: |-
+      单枚切线上的压缩标量等式，没有把 $\zeta$ 认作两原子的普通共同谱向量；形状本身不能决定 $P$，尚未得到令 $P$ 恒零的等式或严格界，仍缺单项的符号。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [two_point]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#结果@df75f189cbf6
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#限制@df75f189cbf6
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#两点压缩与有标记的热浴@c8a3051db5e5
+
+  - id: single-atom-layer-excluded-per-tangent
+    kind: conclusion
+    title: 每枚实际磁切线的内部位置概率没有单原子层
+    claim: |-
+      对每一枚实际磁切线 $X$，在内部空间上 $\ker\kappa_X=0$，$\kappa_X$ 为内部（横向）位置概率的二阶矩；换言之，内部位置概率恰为单一原子的谱投影为零。若上游对完整磁网成立，这覆盖翻号奇、偶两扇区，否则只限偶扇区。证明反设 $\ker\kappa_X\ne0$，经正质量换元与弱极限在一枚极限切线 $X_*$ 中得到非零、交织全部平移、值域与真空正交的对称双腿无质量标量映射 $D$（$D^*D=\lambda>0$），再用对楔并、磁指数酉与局域偶低能界导出矛盾。
+    condition: |-
+      以本单元独立截锥定位 (commutator/cap.md)、双波支撑延拓 (commutator/double.md)、弱极限 (commutator/twin.md)、有界 Weyl 差商 (commutator/weyl.md)、无奇偶零壳排除 (massless/energy.md) 与换轴稿 (commutator/frame.md)，以及 20261211-ising-c4-08-even-spectrum 的对楔并与磁指数酉 (criterion.md) 和局域偶低能界 (5) (screen.md) 为候选前件。
+    scope: |-
+      逐枚切线成立，不假设任一切线有伸缩律；多枚原子及含非原子成分的谱部分不在此命题内。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [other]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/commutator/exclude.md#命题@6c436fba4150
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/commutator/exclude.md#跨切线的一份双波@6c436fba4150
+
+  - id: wedge-commutation-two-sided-field-route-fails
+    kind: route
+    title: 仅凭对楔交换等同两侧场并局域于有限段的旧推理失效
+    claim: |-
+      在排除实际切线内部位置概率的单原子层（即证明 $\ker\kappa_X=0$）时，旧推理仅凭对楔交换就把两侧场等同，并直接把它局域于有限段；这一推理失效。单原子排除改走有界 Weyl 差商与双波（见 single-atom-layer-excluded-per-tangent）。
+    scope: |-
+      交接页只记失效结论，未展开反例；逐原子楔变换、多原子比值与光向能量另有用途，多原子或混合测度均未排除。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [other]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/HANDOFF.md#其它复用与失效@4330e0a48565
+
+  - id: cubic-exterior-response-infinite-inertia
+    kind: route
+    title: 非零三次标量外响应的反射型惯性无穷（排除外响应的必要障碍）
+    claim: |-
+      对 20261211-scale-rigidity 的三次标量外响应（实际切线上的大球三次外响应），任一非零响应在任意镜球对上的局部反射型正、负方向数都是无穷，固定三阶差分见证可稀疏复制到任意面积；加减任意固定倍数的真空反射型后两种惯性依旧无穷；可先对全部实际切线和响应选同一个确切奇次。若上游成立而 C 失败，则在原格任意大三球窗口上有支撑与镜面事先固定的统一有限正弦表，全部标准化反例在其上都有两种严格惯性；任意有限个线性无关的大球三次外响应，局部反射型一端的二次像可同时逼近任意目标，因此每条非零行对真空预测范数都无界。所以只有对某个固定倍数和有限余维取得相对真空反射型的单侧上盖，才可能排除外响应，再接周期稿与消漂移复核完整 C。
+    condition: |-
+      以 20261211-scale-rigidity 的三次外响应与三球判据，以及各页指定的切线紧性、分离解析性、严格偶混合、平移微分、开壳分隔与压缩等候选输入为前提；惯性与真空补偿部分与 20261211-ising-c4-03-even-channel 的 algebra/index、support/magnetic 重合。
+    scope: |-
+      这是排除外响应路线的必要障碍，不是 C 的证明，也不是 Ising 反例；未给出确切奇次的数值。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/lattice/README.md#三次外响应的局部反射型@6b192f23158a
+
+  - id: cubic-response-relative-form-erratum
+    kind: erratum
+    target_id: cubic-exterior-response-infinite-inertia
+    title: 勘误：相对真空反射型须有一致的倍数，逐表倍数不足以排除外响应
+    claim: |-
+      勘误：初稿把相对型的强度当作不随测试选择变化。更正后，只对每一张有限表取得依表而变的真空倍数，或只对有限个半径有符号，都不足以排除三次外响应；正负方向数只在带号反射型上计算；通常的 OS 正性单独作用于真空项，不能代入有号插入。需要的是对某个固定倍数和有限余维的单侧上盖，缺少该输入时不把必要障碍当作证明。
+    scope: |-
+      针对本单元 lattice 目录相对型稿 (relative.md) 及其与 index、table 两稿的连接。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/lattice/README.md#三次外响应的局部反射型@6b192f23158a
+
+  - id: sphere-second-order-data-cannot-force-monotonicity
+    kind: counterexample
+    title: 球面二阶资料与反射正性不足以给尺度势严格正导数（显式反例泛函）
+    claim: |-
+      在三球面上，对满足圆球 Möbius 协变 $W(u)=W(u\circ h+\log\Omega_h)$ 的 $C^2$ 泛函 $W$（$u$ 为对数长度源，$w(t)=W(t\mathbf1)$，$K_t=D^2W_{t\mathbf1}$，$s$ 为弦距），常源 Ward 给 $3w'(t)-w''(t)=-\frac12\langle K_t,s^2\rangle$。核 $K=\operatorname{FP}s^{-6}+\frac13\operatorname{FP}s^{-4}+\frac16s^{-2}=\frac{\pi^2}{12}L(L-3)/\sqrt{L+1}$（$L=-\Delta_{S^3}$）半正、在常数与一次球谐上为零、分离核处处正、对任意赤道反射正且无额外二阶接触，却与 $w'=w''=0$ 及平坦迹核系数 $c=1$ 相容。进一步，在光滑三维共形度量上有显式曲率泛函，同时满足全局尺度不变、任意微分同胚换元、反射对称背景下的分离 Hessian 正性、非零平坦迹核与圆球无额外二阶接触，而对常源的所有尺度导数为零。所以单靠常源 Ward、分离反射正、平坦二点主项、无额外接触、球面对称与二阶反射正性，都不能证明尺度势有严格正导数或锁定全局单调性。
+    scope: |-
+      反例泛函不取自 Ising，只约束证明方法：它由维数一的响应（$(-\Delta)^{-1/2}$ 型核）产生，若该核有翻号偶局部代表，Ising 的严格偶混合会排除它；用三枚互不相交的度量测试可在平坦背景检出它的非零线性小半径首项，而实际 Ising 的分离应力三点为严格高于一次的幂。一般几何 Ward 能否排除这类低次项仍待证。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [full_law]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/sphere.md#一个无额外接触的核@a9a9efd79e41
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/curvature.md#与临界-ising-的差别@083e4a041a64
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#球面度量与尺度势@a3ccf564a84d
+
+  - id: three-polarization-example-satisfies-scalar-endpoint
+    kind: counterexample
+    title: 仅三偏振压缩资料与标量端点不能推出迹平均为零（改例）
+    claim: |-
+      记 $A$ 为应力迹平均。本单元在不变概率下的标量一致性给新约束 $[\nu(Qx)Z_{-Qx}]_\ell\to-A/8$（固定正质量与 $1<x<2$ 的测试）。20261211-ising-c4-08-even-spectrum 的横轴（helicity）代数例子在此给 $-1/2$，而其 $A=5$ 要求 $-5/8$，故该例不能作为完整物理色散数据。但把该例角矩阵 $G$ 的 $ev,ve$ 两格从 2 改为 $2-\cos(4\theta)$，同时保持零、一、二次角矩、质量嵌入、支撑以及 $A=5$、$D=101$、$q_\kappa=4$，Schur 补仍严格正，所得三偏振改例满足新的标量端点。因此仅用三个偏振的压缩资料及所列软、硬端点不能推出 $A=0$，须继续使用整空间条件。
+    condition: |-
+      标量一致性 (7)（metric/contact.md）及其依赖的双槽校准与重叠估计是候选输入；原稿称其中 Wick 换元与因果分裂仍须独立复核。
+    scope: |-
+      代数改例，未构造全部输出等式、实空间能量、其它极化的 Ward 或任何有界光线，不是 Ising 反例；只说明这一组压缩资料不足。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [stress]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/deformation.md#容许标量端点的三偏振改例@ccccf8dd5ecc
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/comparison.md#代数例子的标量软硬对照@1d033afd33c0
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#两光线接触@a3ccf564a84d
+
+  - id: narrow-cone-mutual-information-flux-diverges
+    kind: route
+    title: 保留两种参数协变的窄锥互信息差上确界为无穷
+    claim: |-
+      在一枚固定实际切线的实时间磁网 $\mathcal W$（在楔上与菱形内核网 $\mathcal A$ 相同）中，写 $u=t-x$，$v=t+x$，$W_a=\{u>a,v<0\}$，$Z_b=\{u<0,v>b\}$，$B_\lambda(u,v,y)=(\lambda u,\lambda^{-1}v,y)$。设非空开区域 $L_a,R_b$ 随参数递减，$L_a\subset W_{ca}$、$R_b\subset Z_{db}$、$L_a=aL_1$、$R_b=bR_1$、$B_\lambda L_a=L_{\lambda a}$、$B_\lambda R_b=R_{b/\lambda}$，即使各自削窄成很小的开锥。则对 $0<a<A$、$b>0$，$\sup_N[I(\mathcal W(L_a):N)-I(\mathcal W(L_A):N)]=+\infty$，$N$ 取 $\mathcal W(R_b)$ 中含单位的有限维矩阵因子；对平行全楔 $L_a=W_a$、$R_b=Z_b$，探针可限为单个有界因果菱形的代数。原因是磁场的类时管延拓会补出完整平行楔。因此二维互信息通量（Kudler-Flam 的 (3.1)）在此不能直接照搬。
+    condition: |-
+      以 20261211-ising-kac-fold 的实时间磁网、楔对偶与菱形网、中间因子为候选输入（只需谱条件与分裂性等，不假设场已伸缩协变）。
+    scope: |-
+      在单枚切线上，只排除所列未减除的上确界；不排除有限组合、变形截面、受限的单枚几何探针、有限距离上先作局部减除或其它尺度函数。窄锥版本对物理上严格内含的单枚菱形取上确界的情形没有证明。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [other]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/cone/tube.md#命题@0dafd8b4e7e5
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/cone/README.md#结果@02c72549d90a
+
+  - id: three-inner-point-spectral-cone-counterexample
+    kind: counterexample
+    title: 只用前缀和、后缀和谱条件时三内点逆序传播有反例
+    claim: |-
+      在伸缩不变概率下的压缩应力 $S=PTP$ 上，两内点情形有等价：对单迹真空波闭张成中的所有 $\psi$，严格类时降序两内点的反交换矩 $\langle\psi,(A(x)B(y)+B(y)A(x))\Omega\rangle=0$（$y\prec x$），当且仅当单迹外点严格早于两内点时可在真空三点中从一端移到另一端。这一两点结论不能仅凭前缀和、后缀和的同类谱条件推广到三内点：取严格未来协向量 $p$，分布 $D(x_1,x_2,x_3)=\delta(p\cdot(x_1-x_2+x_3)+1)$ 的正频部分沿 $(p,-p,p)$，所有后缀和在正闭锥，负频部分所有前缀和在负闭锥，它在 $0\prec x_1\prec x_2\prec x_3$ 上为零，却在 $V_+^3$ 上非零。
+    scope: |-
+      反例只检验谱锥推理，不满足也不代替所需的真实场乘积假设，未断言严格链生成整个整锥图；两内点等价本身依本单元压缩应力与迹多项式空间的候选输入。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [stress]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/reverse/pair.md#两点以外的限制@90f02a0c4e69
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/reverse/pair.md#结论@90f02a0c4e69
+
+  - id: triple-stress-coefficient-needs-mixed-exchange
+    kind: erratum
+    title: 勘误：三应力标量系数需要混合迹端点交换，三迹交换不能直接套用
+    claim: |-
+      勘误与范围：本单元三应力稿 (orbit/triple.md (1)) 确定最后一份标量系数时，需要混合 $T\Theta\Theta$（一枚应力、两枚迹）的两个迹端点交换；仅由三枚迹的交换不能直接套用该步，三标量迹的交换条件还允许对数项 $b_0(uvw)^{-3/2}$，不能直接套用混合槽的消去。另外，CPT 恒等式 $CBC=B^{-1}$ 本身不给 $B^\dagger$ 在单迹上的作用；若有限损失分支中 $B^\dagger\psi=-\psi$ 对某一非零单迹外波成立则该分支已被排除，但尚无使该伴随式成立的一般论证。
+    scope: |-
+      更正适用范围，不改变两内点逆序图的结论；三个标量插入本身是否已有非零类时反交换，仍须排除对数项。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [stress]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/reverse/README.md#勘误与范围@48019c70a15a
+
+  - id: light-plane-calibration-reference-term-erratum
+    kind: erratum
+    title: 勘误：光面校准须扣去参考二阶算子留下的 Aδ₀/4
+    claim: |-
+      勘误：零向真实割边的光面校准（nulljump/plane.md (1)–(4)，第一槽改为 $T_{nn}$ 乘质量差平方的权重）中，恒等算子虽被质量差平方消去，参考二阶微分算子还留下 $A\delta_0/4$（$A$ 为迹平均）；该项须在光面读数中扣去，双迹全轴主稿 (7) 的有理项已将它消掉。
+    scope: |-
+      只影响较弱的光面读法，不改变全轴主稿给出的跳跃读数 $-16AK_*/\pi_{\rm c}$。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [stress]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/nulljump/README.md#入口@8f2a8996b117
+
+  - id: odd-polarization-graph-error-blaschke-erratum
+    kind: erratum
+    title: 勘误：统一图误差只用单个 Blaschke 因子会在高质量段少一个质量权
+    claim: |-
+      勘误：奇偏振的统一图误差稿 (nulljump/polar.md (1)–(10)) 在伸缩不变概率上给 $\delta/D\ge c(B/D)^k$，$D$ 为单剪切谱系数，$B=\langle Z,\nu(1)Z\rangle$，$\delta=4F(1,0,1)$，$k$ 固定有限；原证明只用单个 Blaschke 因子，会在高质量段少一个质量权，已改用换轴相位分部与复参数两常数定理。
+    scope: |-
+      只修正证明手段；结论的指数仍只证明为固定有限（后续稿给 $k=3$ 的版本，待独立审读），未得线性下盖。
+    verification:
+      status: candidate
+      record_location_list: []
+    topic_list: [stress]
+    source_location_list:
+      - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/nulljump/README.md#奇偏振@8f2a8996b117
