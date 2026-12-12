@@ -9,8 +9,7 @@ Three layers are searched together, each labelled as such:
 
 * record: results distilled by hand into result/record/<name>.yaml, each with its claim, conditions, scope, the
   level of verification its evidence supports, and its locations in the original documents.
-* legacy: a read-only projection of the Phase 1 Finding DAG, read where it lies; it is an old version and was not
-  reviewed again.
+* legacy: a read-only projection of the Phase 1 Finding DAG; it is an old version and was not reviewed again.
 * source: the locatable entries of every original document in the configured sources, that is Markdown headings,
   labelled TeX theorems and Lean theorem declarations; an entry not distilled into a record is an index into the
   original only.
@@ -18,41 +17,46 @@ Three layers are searched together, each labelled as such:
 A location is <repository>/<path in the repository>#<anchor>@<Git blob prefix of the file>. The blob is filled by
 pin; check then reports a record whose original changed since. Configuration: config/result.yaml.
 
+The legacy layer and the source index live in the SQLite file result/.cache/index.sqlite. query only reads it, so
+many sessions can search at once; index refreshes it, reading only the files whose time or size changed.
+
 Commands:
-    query <word ...>  Search the three layers; every word must occur. --layer, --status, --topic, --unit and --limit
-                      narrow the search; --json prints JSON lines.
+    query <word ...>  Search the three layers; every word must occur, in any case. --layer, --status, --topic, --unit
+                      and --limit narrow the search; --json prints JSON lines. Read-only.
+    index             Refresh the source index and the legacy layer from the originals.
     check             Validate the records: fields and values, unique IDs, locations that exist, anchors, the blob of
                       each original, repeated locations and similar claims. Exit 1 on a violation.
     pin               Record the blob of the original in each location that has none; --refresh renews all of them,
                       after the records were reviewed against the changed originals.
-    build             Write result/RESULT.out.md, the list of records; result/COVERAGE.out.md, the coverage of each
-                      source and unit; and result/result.json. --dry-run only prints what would change.
-    status            Print the counts of the three layers.
-
-The source index is kept in result/.cache/ and refreshed by file modification time on every command.
+    build             Refresh the index, then write result/RESULT.out.md, the list of records with links to the source
+                      commits; result/COVERAGE.out.md, the coverage of each source and unit; and result/result.json.
+                      --dry-run only prints what would change.
+    status            Print the counts of the three layers and the time of the index.
 """
 
 import argparse
+import datetime
 import difflib
-import fnmatch
 import hashlib
 import json
-import os
 import re
+import sqlite3
+import subprocess
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 import yaml
 
+LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 ROOT = Path(__file__).resolve().parents[2]
-CONFIG = yaml.safe_load((ROOT / "config" / "result.yaml").read_text())
+CONFIG = yaml.load((ROOT / "config" / "result.yaml").read_text(), Loader=LOADER)
 RESEARCH = Path.home() / "Project" / "Research"
 REPOSITORY = {r["name"]: RESEARCH / r["path"] for r in CONFIG["repository_list"]}
 URL = {r["name"]: r.get("url") for r in CONFIG["repository_list"]}
 RECORD = ROOT / CONFIG["record"]
 OUTPUT = ROOT / "result"
-CACHE = OUTPUT / ".cache"
+INDEX = OUTPUT / ".cache" / "index.sqlite"
 LOCATION = re.compile(r"^(?P<repository>[A-Za-z0-9._-]+)/(?P<path>[^#@]+)(?:#(?P<anchor>[^@]*))?(?:@(?P<blob>[0-9a-f]{7,40}))?$")
 ID = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 FENCE = re.compile(r"^\s*(```|~~~)")
@@ -63,6 +67,14 @@ TEX_THEOREM = re.compile(r"\\begin\{(theorem|lemma|proposition|corollary|conject
 LEAN_DECLARATION = re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(?:private\s+|protected\s+)?(theorem|lemma)\s+([^\s:(\[{]+)",
                               re.M)
 LINK = re.compile(r"\[([^\]]*)\]\([^)]*\)")
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS document(key TEXT PRIMARY KEY, repository TEXT, path TEXT, source TEXT, unit TEXT,
+                                    mtime INTEGER, size INTEGER, blob TEXT);
+CREATE TABLE IF NOT EXISTS entry(key TEXT, anchor TEXT, title TEXT, line INTEGER, excerpt TEXT, text TEXT);
+CREATE INDEX IF NOT EXISTS entry_key ON entry(key);
+CREATE TABLE IF NOT EXISTS legacy(id TEXT, kind TEXT, state TEXT, title TEXT, summary TEXT, location TEXT, text TEXT);
+CREATE TABLE IF NOT EXISTS meta(name TEXT PRIMARY KEY, value TEXT);
+"""
 
 
 # Locations
@@ -149,30 +161,69 @@ def scan():
     return out
 
 
-def index():
-    """The source index, refreshed by modification time: {(repository, path): document}."""
-    CACHE.mkdir(parents=True, exist_ok=True)
-    cache_file = CACHE / "index.json"
-    old = json.loads(cache_file.read_text()) if cache_file.exists() else {}
-    new = {}
-    for (repository, path), (source, unit, file) in scan().items():
-        key = f"{repository}/{path}"
-        stat = file.stat()
-        stamp = [stat.st_mtime_ns, stat.st_size]
-        if key in old and old[key]["stamp"] == stamp:
-            new[key] = old[key]
-            new[key]["source"], new[key]["unit"] = source["name"], unit
-            continue
-        data = file.read_bytes()
-        text = data.decode("utf-8", "replace")
-        new[key] = {"stamp": stamp, "blob": blob(data), "source": source["name"], "unit": unit,
-                    "entry": entries(file, text)}
-    if new != old:
-        # several readers may run at once: write aside, then rename
-        temporary = cache_file.with_suffix(f".{os.getpid()}.tmp")
-        temporary.write_text(json.dumps(new, ensure_ascii=False))
-        os.replace(temporary, cache_file)
-    return new
+def connect(write=False):
+    """The index: read-only unless write, so that queries never block one another."""
+    if write:
+        INDEX.parent.mkdir(parents=True, exist_ok=True)
+        db = sqlite3.connect(INDEX, timeout=120)
+        db.execute("PRAGMA journal_mode=WAL")
+        db.executescript(SCHEMA)
+        return db
+    if not INDEX.exists():
+        raise SystemExit("no index yet: run `uv run script/result/result.py index`")
+    return sqlite3.connect(f"file:{INDEX}?mode=ro", uri=True, timeout=120)
+
+
+def indexed_at(db):
+    return (db.execute("SELECT value FROM meta WHERE name='indexed_at'").fetchone() or ["?"])[0]
+
+
+def refresh():
+    """Bring the index up to date with the originals; return (changed, removed, total)."""
+    db = connect(write=True)
+    known = {k: (m, z, s, u) for k, m, z, s, u in db.execute("SELECT key, mtime, size, source, unit FROM document")}
+    files = scan()
+    changed = 0
+    with db:
+        for (repository, path), (source, unit, file) in files.items():
+            key = f"{repository}/{path}"
+            stat = file.stat()
+            old = known.get(key)
+            if old and old[:2] == (stat.st_mtime_ns, stat.st_size):
+                if old[2:] != (source["name"], unit):
+                    db.execute("UPDATE document SET source=?, unit=? WHERE key=?", (source["name"], unit, key))
+                continue
+            data = file.read_bytes()
+            rows = entries(file, data.decode("utf-8", "replace"))
+            db.execute("DELETE FROM entry WHERE key=?", (key,))
+            db.execute("INSERT OR REPLACE INTO document VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                       (key, repository, path, source["name"], unit, stat.st_mtime_ns, stat.st_size, blob(data)))
+            db.executemany("INSERT INTO entry VALUES (?, ?, ?, ?, ?, ?)",
+                           [(key, a, t, n, x, f"{key} {t} {x}".lower()) for a, t, n, x in rows])
+            changed += 1
+        removed = set(known) - {f"{r}/{p}" for r, p in files}
+        for key in removed:
+            db.execute("DELETE FROM entry WHERE key=?", (key,))
+            db.execute("DELETE FROM document WHERE key=?", (key,))
+        legacy = CONFIG["legacy"]
+        data = (REPOSITORY[legacy["repository"]] / legacy["path"]).read_bytes()
+        stamp = blob(data)
+        if (db.execute("SELECT value FROM meta WHERE name='legacy'").fetchone() or [None])[0] != stamp:
+            db.execute("DELETE FROM legacy")
+            rows = []
+            for node in json.loads(data)["node"]:
+                if node.get("kind") == "source":
+                    continue
+                location = json.dumps([f"{legacy['source_repository']}/{x}" for x in node.get("source") or []])
+                text = " ".join(str(node.get(k) or "") for k in ("id", "title", "summary")).lower()
+                rows.append((node["id"], node.get("kind"), node.get("state"), node.get("title", ""),
+                             node.get("summary", ""), location, text))
+            db.executemany("INSERT INTO legacy VALUES (?, ?, ?, ?, ?, ?, ?)", rows)
+            db.execute("INSERT OR REPLACE INTO meta VALUES ('legacy', ?)", (stamp,))
+        now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec="seconds")
+        db.execute("INSERT OR REPLACE INTO meta VALUES ('indexed_at', ?)", (now,))
+    db.close()
+    return changed, len(removed), len(files)
 
 
 # Records
@@ -182,7 +233,7 @@ def load_records():
     """[(file name, unit header, record)] from result/record/."""
     out = []
     for file in sorted(RECORD.glob("*.yaml")):
-        data = yaml.safe_load(file.read_text()) or {}
+        data = yaml.load(file.read_text(), Loader=LOADER) or {}
         for record in data.get("result_list") or []:
             out.append((file.name, data, record))
     return out
@@ -204,12 +255,29 @@ def label(record):
     return flag
 
 
+class Original:
+    """The originals read during one run: their blob and anchors, each file read once."""
+
+    def __init__(self):
+        self.seen = {}
+
+    def __call__(self, repository, path):
+        key = (repository, path)
+        if key not in self.seen:
+            file = REPOSITORY[repository] / path
+            if not file.is_file():
+                self.seen[key] = None
+            else:
+                data = file.read_bytes()
+                self.seen[key] = (blob(data), {e[0] for e in entries(file, data.decode("utf-8", "replace"))})
+        return self.seen[key]
+
+
 # Commands
 
 
 def command_query(argument):
     words = [w.lower() for w in argument.word]
-    match = lambda text: all(w in text.lower() for w in words)  # noqa: E731
     out = []
     if argument.layer in (None, "record"):
         for name, head, record in load_records():
@@ -219,29 +287,27 @@ def command_query(argument):
                 continue
             if argument.unit and argument.unit not in (head.get("unit") or ""):
                 continue
-            if match(text_of(record) + " " + " ".join(record.get("source_location_list") or [])):
+            text = (text_of(record) + " " + " ".join(record.get("source_location_list") or [])).lower()
+            if all(w in text for w in words):
                 out.append({"layer": "record", "id": record["id"], "flag": label(record), "title": record["title"],
                             "claim": record["claim"], "condition": record.get("condition") or "",
                             "location": record.get("source_location_list") or []})
-    if argument.layer in (None, "legacy") and not (argument.status or argument.topic or argument.unit):
-        legacy = CONFIG["legacy"]
-        graph = json.loads((REPOSITORY[legacy["repository"]] / legacy["path"]).read_text())
-        for node in graph["node"]:
-            if node.get("kind") == "source":
-                continue
-            if match(" ".join(str(node.get(k) or "") for k in ("id", "title", "summary"))):
-                out.append({"layer": "legacy", "id": node["id"], "flag": ["旧版", "未复核", node.get("kind"),
-                                                                         node.get("state")],
-                            "title": node.get("title", ""), "claim": node.get("summary", ""),
-                            "location": [f"{legacy['source_repository']}/{s}" for s in node.get("source") or []]})
-    if argument.layer in (None, "source") and not (argument.status or argument.topic):
-        for key, document in index().items():
-            if argument.unit and argument.unit not in document["unit"]:
-                continue
-            for anchor, title, line, excerpt in document["entry"]:
-                if match(f"{key} {title} {excerpt}"):
-                    out.append({"layer": "source", "id": "", "flag": ["原文索引"], "title": title, "claim": excerpt,
-                                "location": [f"{key}#{anchor}"], "line": line})
+    narrow = argument.status or argument.topic
+    db = connect() if argument.layer != "record" else None
+    like = " AND ".join(["text LIKE ?"] * len(words))
+    pattern = [f"%{w}%" for w in words]
+    if argument.layer in (None, "legacy") and not (narrow or argument.unit):
+        for row in db.execute(f"SELECT id, kind, state, title, summary, location FROM legacy WHERE {like} LIMIT ?",
+                              pattern + [argument.limit + 1]):
+            out.append({"layer": "legacy", "id": row[0], "flag": ["旧版", "未复核", row[1], row[2]], "title": row[3],
+                        "claim": row[4], "location": json.loads(row[5])})
+    if argument.layer in (None, "source") and not narrow:
+        unit = " AND document.unit LIKE ?" if argument.unit else ""
+        query = (f"SELECT entry.key, anchor, title, line, excerpt FROM entry JOIN document ON entry.key = document.key "
+                 f"WHERE {like}{unit} LIMIT ?")
+        for row in db.execute(query, pattern + ([f"%{argument.unit}%"] if argument.unit else []) + [argument.limit + 1]):
+            out.append({"layer": "source", "id": "", "flag": ["原文索引"], "title": row[2], "claim": row[4],
+                        "location": [f"{row[0]}#{row[1]}"], "line": row[3]})
     shown = Counter()
     for item in out:
         if shown[item["layer"]] >= argument.limit:
@@ -251,8 +317,7 @@ def command_query(argument):
             print(json.dumps(item, ensure_ascii=False))
             continue
         flag = " · ".join(str(f) for f in item["flag"] if f)
-        head = f"[{item['layer']} · {flag}]" + (f" {item['id']} —" if item["id"] else "")
-        print(f"{head} {item['title']}")
+        print(f"[{item['layer']} · {flag}]" + (f" {item['id']} —" if item["id"] else "") + f" {item['title']}")
         if item["claim"]:
             print(f"    {item['claim'][:300]}")
         if item.get("condition"):
@@ -260,9 +325,11 @@ def command_query(argument):
         for location in item["location"][:3]:
             print(f"    {location}")
     total = Counter(item["layer"] for item in out)
-    print(f"# {', '.join(f'{layer} {total[layer]}' for layer in ('record', 'legacy', 'source'))}"
-          + (f"; showing at most {argument.limit} per layer" if any(v > argument.limit for v in total.values())
-             else ""), file=sys.stderr)
+    indexed = indexed_at(db) if db else ""
+    more = any(total[layer] > argument.limit for layer in total)
+    print(f"# {', '.join(f'{layer} {total[layer]}' + ('+' if total[layer] > argument.limit else '') for layer in ('record', 'legacy', 'source'))}"
+          + (f"; at most {argument.limit} shown per layer" if more else "")
+          + (f"; index of {indexed}" if indexed else ""), file=sys.stderr)
     return 0
 
 
@@ -270,7 +337,7 @@ def findings():
     """Violations and notes of the records."""
     violation, note = [], []
     records = load_records()
-    documents = index()
+    original = Original()
     seen = {}
     for name, head, record in records:
         where = f"{name}: {record.get('id', '?')}"
@@ -297,7 +364,7 @@ def findings():
             list((record.get("verification") or {}).get("record_location_list") or []) + \
             ([record["retraction"]["location"]] if (record.get("retraction") or {}).get("location") else [])
         for location in locations:
-            v, n = check_location(location, documents)
+            v, n = check_location(location, original)
             violation += [f"{where}: {x}" for x in v]
             note += [f"{where}: {x}" for x in n]
     ids = set(seen)
@@ -313,10 +380,9 @@ def findings():
             if p:
                 place[(p["repository"], p["path"], p["anchor"] or "")].append(record["id"])
     linked = {(r["id"], r["duplicate_id"]) for _, _, r in records if r.get("duplicate_id")}
-    for where, ids_here in place.items():
-        pairs = [(a, b) for a in ids_here for b in ids_here if a < b and (a, b) not in linked and (b, a) not in linked]
-        if pairs:
-            note.append(f"{where[0]}/{where[1]}#{where[2]}: located by {', '.join(sorted(set(ids_here)))}")
+    for where, here in place.items():
+        if any((a, b) not in linked and (b, a) not in linked for a in here for b in here if a < b):
+            note.append(f"{where[0]}/{where[1]}#{where[2]}: located by {', '.join(sorted(set(here)))}")
     claims = [(r["id"], re.sub(r"\s+", " ", r.get("claim") or "")) for _, _, r in records]
     for i, (a, ca) in enumerate(claims):
         for b, cb in claims[i + 1:]:
@@ -329,24 +395,20 @@ def findings():
     return violation, note
 
 
-def check_location(location, documents):
+def check_location(location, original):
     p = parse(location)
     if not p:
         return [f"location {location!r} is not <repository>/<path>#<anchor>@<blob>"], []
     if p["repository"] not in REPOSITORY:
         return [f"location {location!r}: repository not in config/result.yaml"], []
-    file = REPOSITORY[p["repository"]] / p["path"]
-    if not file.is_file():
+    found = original(p["repository"], p["path"])
+    if found is None:
         return [f"location {location!r}: no such file"], []
+    current, anchors = found
     violation, note = [], []
+    if p["anchor"] and p["anchor"] not in anchors and not re.fullmatch(r"L\d+(-L\d+)?", p["anchor"]):
+        violation.append(f"location {location!r}: no such anchor")
     key = f"{p['repository']}/{p['path']}"
-    document = documents.get(key)
-    if p["anchor"]:
-        anchors = {e[0] for e in document["entry"]} if document else {e[0] for e in entries(file, file.read_text(
-            errors="replace"))}
-        if p["anchor"] not in anchors and not re.fullmatch(r"L\d+(-L\d+)?", p["anchor"]):
-            violation.append(f"location {location!r}: no such anchor")
-    current = document["blob"] if document else blob(file.read_bytes())
     if not p["blob"]:
         note.append(f"location {key}: not pinned; run pin")
     elif not current.startswith(p["blob"]):
@@ -364,57 +426,85 @@ def command_check(argument):
     return 1 if violation else 0
 
 
+def command_index(argument):
+    changed, removed, total = refresh()
+    print(f"{changed} documents indexed, {removed} removed, {total} in all")
+    return 0
+
+
 def command_pin(argument):
-    documents = index()
+    original = Original()
     changed = 0
+    pattern = re.compile(r"(?<=['\"\s-])(?:" + "|".join(map(re.escape, REPOSITORY)) +
+                         r")/[^\s'\"#@]+(?:#[^\s'\"@]*)?(?:@[0-9a-f]{7,40})?(?=['\"\s,\]]|$)", re.M)
     for file in sorted(RECORD.glob("*.yaml")):
         text = file.read_text()
-        new = text
 
         def fill(m):
             nonlocal changed
             location = m.group(0)
             p = parse(location)
-            if not p or p["repository"] not in REPOSITORY:
+            if not p or (p["blob"] and not argument.refresh):
                 return location
-            if p["blob"] and not argument.refresh:
+            found = original(p["repository"], p["path"])
+            if found is None:
                 return location
-            target = REPOSITORY[p["repository"]] / p["path"]
-            if not target.is_file():
-                return location
-            key = f"{p['repository']}/{p['path']}"
-            current = documents[key]["blob"] if key in documents else blob(target.read_bytes())
-            base = location.split("@")[0]
-            if location != f"{base}@{current[:12]}":
-                changed += 1
-            return f"{base}@{current[:12]}"
+            pinned = f"{location.split('@')[0]}@{found[0][:12]}"
+            changed += pinned != location
+            return pinned
 
-        new = re.sub(r"(?<=['\"\s-])(?:" + "|".join(map(re.escape, REPOSITORY)) + r")/[^\s'\"#@]+(?:#[^\s'\"@]*)?"
-                     r"(?:@[0-9a-f]{7,40})?(?=['\"\s,\]]|$)", fill, text, flags=re.M)
+        new = pattern.sub(fill, text)
         if new != text:
             file.write_text(new)
     print(f"{changed} locations pinned")
     return 0
 
 
-def link(location):
-    """A Markdown link to a location, relative to result/, for reading on this machine."""
+class Commit:
+    """The commit at which a clean, tracked original can be read on the remote; None for a file that is uncommitted
+    or modified in its working tree."""
+
+    def __init__(self):
+        self.dirty, self.seen = {}, {}
+
+    def __call__(self, repository, path):
+        if repository not in self.dirty:
+            run = subprocess.run(["git", "--no-optional-locks", "-C", str(REPOSITORY[repository]), "status",
+                                  "--porcelain", "-z", "--untracked-files=all"], capture_output=True)
+            self.dirty[repository] = {x[3:].decode("utf-8", "replace") for x in run.stdout.split(b"\0") if x}
+        if path in self.dirty[repository]:
+            return None
+        if (repository, path) not in self.seen:
+            run = subprocess.run(["git", "--no-optional-locks", "-C", str(REPOSITORY[repository]), "log", "-1",
+                                  "--format=%H", "--", path], capture_output=True, text=True)
+            self.seen[repository, path] = run.stdout.strip() or None
+        return self.seen[repository, path]
+
+
+def link(location, commit):
+    """A Markdown link to a location: at the commit of the original on its remote, or else to the file on this
+    machine, relative to result/."""
     p = parse(location)
     if not p or p["repository"] not in REPOSITORY:
         return location
-    target = (REPOSITORY[p["repository"]] / p["path"]).resolve()
-    relative = Path(*[".."] * (len(OUTPUT.resolve().relative_to(RESEARCH).parts))) / target.relative_to(RESEARCH)
     anchor = f"#{p['anchor']}" if p["anchor"] else ""
-    return f"[{p['repository']}/{p['path']}{anchor}]({relative.as_posix()}{anchor})"
+    name = f"{p['repository']}/{p['path']}{anchor}"
+    at = commit(p["repository"], p["path"])
+    if at and URL.get(p["repository"]):
+        return f"[{name}]({URL[p['repository']]}/blob/{at}/{p['path']}{anchor})"
+    target = (REPOSITORY[p["repository"]] / p["path"]).resolve()
+    relative = Path(*[".."] * len(OUTPUT.resolve().relative_to(RESEARCH).parts)) / target.relative_to(RESEARCH)
+    return f"[{name}]({relative.as_posix()}{anchor})（本机，未提交）"
 
 
-def render(records):
+def render(records, commit):
     """result/RESULT.out.md."""
     out = ["# Result", "",
            "<!-- 由 script/result/result.py build 按 result/record/ 与 config/result.yaml 生成，勿直接修改。 -->", "",
            "三维临界 Ising 研究结果的人工提炼列表，逐条给出陈述、条件、适用范围、核验程度与原文位置。"
            "列表只做导航，采用结论前回到原文；未提炼的原文与旧版 Finding DAG 用 "
-           "`uv run script/result/result.py query <词>` 一并检索，覆盖见 [COVERAGE.out.md](COVERAGE.out.md)。", ""]
+           "`uv run script/result/result.py query <词>` 一并检索，覆盖见 [COVERAGE.out.md](COVERAGE.out.md)。"
+           "原文链接指向读取时所在的提交；尚未提交的原文链接到本机文件。", ""]
     count = Counter(r["verification"]["status"] for _, _, r in records)
     out.append("核验程度按证据定，不因引用次数升格；有未证前提的标为条件性。")
     out.append("")
@@ -424,89 +514,89 @@ def render(records):
     flagged = [x for x in records if x[2].get("retraction") or x[2]["kind"] in ("counterexample", "erratum")]
     if flagged:
         out += ["## 撤回、反例与勘误", ""]
-        out += [entry(head, record) for _, head, record in flagged]
+        out += [entry(head, record, commit) for _, head, record in flagged]
+    order = list(CONFIG["status"])[::-1]
     for topic, title in CONFIG["topic"].items():
-        group = [x for x in records if topic == (x[2].get("topic_list") or ["other"])[0]
-                 and not (x[2].get("retraction") or x[2]["kind"] in ("counterexample", "erratum"))]
+        group = [x for x in records if topic == (x[2].get("topic_list") or ["other"])[0] and x not in flagged]
         if not group:
             continue
         out += [f"## {title}", ""]
-        order = list(CONFIG["status"])[::-1]
         group.sort(key=lambda x: (order.index(x[2]["verification"]["status"]), x[2]["id"]))
-        out += [entry(head, record) for _, head, record in group]
+        out += [entry(head, record, commit) for _, head, record in group]
     return "\n".join(out).rstrip("\n") + "\n"
 
 
-def entry(head, record):
-    flag = " · ".join(label(record))
-    lines = [f"### {record['title']}", "", f"`{record['id']}` · {flag}", "", record["claim"].strip(), ""]
+def entry(head, record, commit):
+    lines = [f"### {record['title']}", "", f"`{record['id']}` · {' · '.join(label(record))}", "",
+             record["claim"].strip(), ""]
     if (record.get("condition") or "").strip():
         lines += [f"* 条件：{record['condition'].strip()}"]
     if (record.get("scope") or "").strip():
         lines += [f"* 范围：{record['scope'].strip()}"]
     if record.get("retraction"):
-        lines += [f"* 撤回：{record['retraction'].get('note', '')} {link(record['retraction'].get('location', ''))}"]
+        lines += [f"* 撤回：{record['retraction'].get('note', '')} "
+                  f"{link(record['retraction'].get('location', ''), commit)}"]
     if record.get("target_id"):
         lines += [f"* 更正：`{record['target_id']}`"]
     if record.get("duplicate_id"):
         lines += [f"* 与 `{record['duplicate_id']}` 为同一结果"]
-    lines += ["* 原文：" + "；".join(link(x) for x in record["source_location_list"])]
+    lines += ["* 原文：" + "；".join(link(x, commit) for x in record["source_location_list"])]
     evidence = (record.get("verification") or {}).get("record_location_list") or []
     if evidence:
-        lines += ["* 核验：" + "；".join(link(x) for x in evidence)]
+        lines += ["* 核验：" + "；".join(link(x, commit) for x in evidence)]
     return "\n".join(lines) + "\n"
 
 
-def coverage(records, documents):
+def coverage(records):
     """result/COVERAGE.out.md: per source and unit, the documents, locatable entries and records, and the documents
     that the legacy Finding DAG processed."""
+    db = connect()
     legacy = CONFIG["legacy"]
-    graph = json.loads((REPOSITORY[legacy["repository"]] / legacy["path"]).read_text())
-    old = {f"{legacy['source_repository']}/{s.split('#')[0]}" for n in graph["node"] if n.get("kind") != "source"
-           for s in n.get("source") or []}
-    cited = defaultdict(set)
-    stale = Counter()
+    old = {x for (value,) in db.execute("SELECT location FROM legacy") for x in
+           (y.split("#")[0] for y in json.loads(value))}
+    document = {key: (source, unit, b) for key, source, unit, b in
+                db.execute("SELECT key, source, unit, blob FROM document")}
+    count = dict(db.execute("SELECT key, count(*) FROM entry GROUP BY key"))
+    cited, stale = defaultdict(set), Counter()
     for name, head, record in records:
         for location in record.get("source_location_list") or []:
             p = parse(location)
-            if not p:
-                continue
-            key = f"{p['repository']}/{p['path']}"
-            if key in documents:
+            key = p and f"{p['repository']}/{p['path']}"
+            if key in document:
                 cited[key].add(record["id"])
-                if p["blob"] and not documents[key]["blob"].startswith(p["blob"]):
-                    stale[documents[key]["unit"], documents[key]["source"]] += 1
+                if p["blob"] and not document[key][2].startswith(p["blob"]):
+                    stale[document[key][:2]] += 1
     out = ["# Coverage", "",
            "<!-- 由 script/result/result.py build 生成，勿直接修改。 -->", "",
            "按来源与研究单元统计：原文份数、可定位条目数（Markdown 标题、带标签的 TeX 定理、Lean 定理声明）、"
-           "人工提炼的记录数、被记录引用的原文份数，以及原文在提炼后改过的记录数。未被引用的原文只在原文索引中可查；"
-           "收录目录不等于覆盖。", ""]
+           "人工提炼的记录数、被记录引用的原文份数、旧版 Finding DAG 处理过的原文份数，以及原文在提炼后改过的记录数。"
+           "未被引用的原文只在原文索引中可查；收录目录不等于覆盖。", ""]
     for source in CONFIG["source_list"]:
-        docs = {k: d for k, d in documents.items() if d["source"] == source["name"]}
+        docs = {k: v for k, v in document.items() if v[0] == source["name"]}
         if not docs:
             continue
-        units = sorted({d["unit"] for d in docs.values()})
-        record_count = {u: len({i for k, d in docs.items() if d["unit"] == u for i in cited.get(k, ())}) for u in units}
+        units = sorted({v[1] for v in docs.values()})
+        by_unit = {u: [k for k, v in docs.items() if v[1] == u] for u in units}
+        records_of = {u: len({i for k in by_unit[u] for i in cited.get(k, ())}) for u in units}
         legacy_docs = sum(1 for k in docs if k in old)
         out += [f"## {source['title']}", "",
                 f"`{source['repository']}/{source['root']}`：{len(units)} 个单元，{len(docs)} 份原文，"
-                f"{sum(len(d['entry']) for d in docs.values())} 个可定位条目，"
-                f"{sum(record_count.values())} 条记录；{sum(1 for u in units if not record_count[u])} 个单元尚无记录"
+                f"{sum(count.get(k, 0) for k in docs)} 个可定位条目，{sum(records_of.values())} 条记录；"
+                f"{sum(1 for u in units if not records_of[u])} 个单元尚无记录"
                 + (f"；旧版 Finding DAG 处理过其中 {legacy_docs} 份，其余 {len(docs) - legacy_docs} 份只在原文索引中"
                    if legacy_docs else "") + "。", "",
                 "| 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |",
                 "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
         for unit in units:
-            unit_docs = [k for k, d in docs.items() if d["unit"] == unit]
-            out.append(f"| `{unit}` | {len(unit_docs)} | {sum(len(docs[k]['entry']) for k in unit_docs)} | "
-                       f"{record_count[unit]} | {sum(1 for k in unit_docs if cited.get(k))} | "
-                       f"{sum(1 for k in unit_docs if k in old)} | {stale[unit, source['name']]} |")
+            keys = by_unit[unit]
+            out.append(f"| `{unit}` | {len(keys)} | {sum(count.get(k, 0) for k in keys)} | {records_of[unit]} | "
+                       f"{sum(1 for k in keys if cited.get(k))} | {sum(1 for k in keys if k in old)} | "
+                       f"{stale[source['name'], unit]} |")
         out.append("")
-    kinds = Counter(n.get("kind") for n in graph["node"] if n.get("kind") != "source")
+    kinds = Counter(k for (k,) in db.execute("SELECT kind FROM legacy"))
     out += [f"## {legacy['title']}", "",
             f"只读投影 `{legacy['repository']}/{legacy['path']}`："
-            + "，".join(f"{k} {v} 条" for k, v in kinds.most_common())
-            + "；不重誊，检索时直接读取。", ""]
+            + "，".join(f"{k} {v} 条" for k, v in kinds.most_common()) + "；不重誊，检索时直接读取。", ""]
     return "\n".join(out).rstrip("\n") + "\n"
 
 
@@ -517,11 +607,12 @@ def command_build(argument):
             print("violation  " + line)
         print("check the records first")
         return 1
-    records = [(n, h, r) for n, h, r in load_records()]
-    documents = index()
+    refresh()
+    records = load_records()
+    commit = Commit()
     files = {
-        OUTPUT / "RESULT.out.md": render(records),
-        OUTPUT / "COVERAGE.out.md": coverage(records, documents),
+        OUTPUT / "RESULT.out.md": render(records, commit),
+        OUTPUT / "COVERAGE.out.md": coverage(records),
         OUTPUT / "result.json": json.dumps({"result_list": [dict(r, unit=h.get("unit")) for _, h, r in records]},
                                            ensure_ascii=False, indent=1, sort_keys=True) + "\n",
     }
@@ -535,13 +626,13 @@ def command_build(argument):
 
 def command_status(argument):
     records = load_records()
-    documents = index()
-    legacy = CONFIG["legacy"]
-    graph = json.loads((REPOSITORY[legacy["repository"]] / legacy["path"]).read_text())
+    db = connect()
     print(f"record  {len(records)} in {len({n for n, _, _ in records})} files: "
           + ", ".join(f"{k} {v}" for k, v in Counter(r['verification']['status'] for _, _, r in records).items()))
-    print(f"legacy  {sum(1 for n in graph['node'] if n.get('kind') != 'source')} nodes, read-only")
-    print(f"source  {len(documents)} documents, {sum(len(d['entry']) for d in documents.values())} entries")
+    print(f"legacy  {db.execute('SELECT count(*) FROM legacy').fetchone()[0]} nodes, read-only")
+    print(f"source  {db.execute('SELECT count(*) FROM document').fetchone()[0]} documents, "
+          f"{db.execute('SELECT count(*) FROM entry').fetchone()[0]} entries, index of "
+          f"{indexed_at(db)}")
     return 0
 
 
@@ -556,6 +647,7 @@ def main():
     query.add_argument("--unit")
     query.add_argument("--limit", type=int, default=20)
     query.add_argument("--json", action="store_true")
+    sub.add_parser("index")
     sub.add_parser("check")
     pin = sub.add_parser("pin")
     pin.add_argument("--refresh", action="store_true")
@@ -563,8 +655,8 @@ def main():
     build.add_argument("--dry-run", action="store_true")
     sub.add_parser("status")
     argument = parser.parse_args()
-    return {"query": command_query, "check": command_check, "pin": command_pin, "build": command_build,
-            "status": command_status}[argument.command](argument)
+    return {"query": command_query, "index": command_index, "check": command_check, "pin": command_pin,
+            "build": command_build, "status": command_status}[argument.command](argument)
 
 
 if __name__ == "__main__":

@@ -2,11 +2,11 @@
 
 <!-- 由 script/result/result.py build 生成，勿直接修改。 -->
 
-按来源与研究单元统计：原文份数、可定位条目数（Markdown 标题、带标签的 TeX 定理、Lean 定理声明）、人工提炼的记录数、被记录引用的原文份数，以及原文在提炼后改过的记录数。未被引用的原文只在原文索引中可查；收录目录不等于覆盖。
+按来源与研究单元统计：原文份数、可定位条目数（Markdown 标题、带标签的 TeX 定理、Lean 定理声明）、人工提炼的记录数、被记录引用的原文份数、旧版 Finding DAG 处理过的原文份数，以及原文在提炼后改过的记录数。未被引用的原文只在原文索引中可查；收录目录不等于覆盖。
 
 ## #13 的全部同题尝试，含 16 个现任单元
 
-`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：40 个单元，6122 份原文，31593 个可定位条目，0 条记录；40 个单元尚无记录。
+`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：40 个单元，6159 份原文，31794 个可定位条目，0 条记录；40 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -34,22 +34,22 @@
 | `20261209-outward-contact-weight` | 4 | 15 | 0 | 0 | 0 | 0 |
 | `20261209-relative-annulus-gain` | 7 | 33 | 0 | 0 | 0 | 0 |
 | `20261211-c4-01-dilation-order` | 273 | 1656 | 0 | 0 | 0 | 0 |
-| `20261211-c4-06-exterior-response` | 263 | 1547 | 0 | 0 | 0 | 0 |
-| `20261211-conformal-locality` | 432 | 2044 | 0 | 0 | 0 | 0 |
+| `20261211-c4-06-exterior-response` | 267 | 1573 | 0 | 0 | 0 | 0 |
+| `20261211-conformal-locality` | 433 | 2049 | 0 | 0 | 0 | 0 |
 | `20261211-critical-magnetic-path` | 16 | 60 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-02-entropy` | 325 | 1787 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-03-even-channel` | 296 | 1641 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-05` | 512 | 2493 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-07-radial-comparison` | 471 | 2466 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-02-entropy` | 326 | 1792 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-03-even-channel` | 297 | 1647 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-05` | 518 | 2524 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-07-radial-comparison` | 475 | 2493 | 0 | 0 | 0 | 0 |
 | `20261211-ising-c4-08-even-spectrum` | 199 | 1078 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-09` | 316 | 1717 | 0 | 0 | 0 | 0 |
-| `20261211-ising-c4-10-replica-coupling` | 324 | 1652 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-09` | 318 | 1727 | 0 | 0 | 0 | 0 |
+| `20261211-ising-c4-10-replica-coupling` | 330 | 1680 | 0 | 0 | 0 | 0 |
 | `20261211-ising-kac-fold` | 266 | 1434 | 0 | 0 | 0 | 0 |
-| `20261211-scale-information` | 352 | 1897 | 0 | 0 | 0 | 0 |
+| `20261211-scale-information` | 357 | 1926 | 0 | 0 | 0 | 0 |
 | `20261211-scale-rigidity` | 206 | 1101 | 0 | 0 | 0 | 0 |
-| `20261211-tangent-uniqueness` | 652 | 3302 | 0 | 0 | 0 | 0 |
-| `20261212-ising-11-scale-rigidity` | 10 | 46 | 0 | 0 | 0 | 0 |
-| `20261212-ising-12-scale-flow` | 12 | 60 | 0 | 0 | 0 | 0 |
+| `20261211-tangent-uniqueness` | 655 | 3318 | 0 | 0 | 0 | 0 |
+| `20261212-ising-11-scale-rigidity` | 11 | 51 | 0 | 0 | 0 | 0 |
+| `20261212-ising-12-scale-flow` | 15 | 73 | 0 | 0 | 0 | 0 |
 
 ## ising-model-cache 的研究单元（可复用的前序结果）
 
