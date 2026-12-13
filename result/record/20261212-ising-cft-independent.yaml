@@ -1,0 +1,103 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-14T00:26:54+08:00'
+result_list:
+- id: clipped-window-thermal-charge
+  kind: conclusion
+  title: 以温变方差截顶的磁平方的热荷
+  claim: 设 X 为三维临界最近邻铁磁 Ising 的实际磁切线，Y 为沿同一原格序列、使用同一磁单位得到的齐次温变零场自由态磁律。令 ψ 为单位球内的非负光滑概率窗，ψρ(z)(x)=ρ⁻³ψ((x−z)/ρ)，以 Y 的方差构成磁场上的函数 Uρ(z)(M)=min{M(ψρ(z))²/EY[Y(ψρ(z))²], L}。把同一函数在临界律 X 下解释，保留分母的 Y 方差。按原临界远端热荷单位，其热荷 ℓρ=ΛX(Uρ(0)) 满足 ℓρ ≍ KX(ρe₁)⁻¹ᐟ²，其中 KX 是临界切线上两个分离的归一化热键插入的二点核。
+  condition: 原格磁场沿一条实际序列在 S′ 中弱收敛且全部混合矩收敛。沿用候选输入中的临界局部条件估计及其全正臂前提、磁与热滑动幂、磁与热单位、热秩一和远端热荷、分离插入及两端乘积给出的热核比较。Y 取 J=βc+κλR/(3R³) 的真实齐次模型的极限，沿用升温存在性或降温选相及其候选输入，双侧局部比较给出二点估计，截顶热荷使用有界面读数或磁对热荷的候选输入。平面版另需磁平面迹和格层收敛。L 固定充分大。
+  scope: 沿取到 X 的同一条实际原格序列。体窗用 ρ⁻³，平面窗用 ρ⁻²，平面取法向平移的平行面。两种约定的常数可不同，充分大的 L 的阈值可依输入而定。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L23-L33
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L12-L21
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/input.md#证明所需的量词
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/cutoff.md#有界的面读数
+- id: positive-fixed-probe-readout
+  kind: conclusion
+  title: 固定探针的磁律读数及其正极限
+  claim: 对三维最近邻铁磁 Ising 的齐次温变零场自由态磁律 Y，取非负光滑概率窗 f、g，分别支在 ±e₁/8 附近半径 1/100 的球内，并在各自中心的一邻域严格正。取单位球内的非负光滑概率窗 ψ。将中心 0、尺度 ρ 的 ψ 磁读数平方除以其在 Y 下的二阶矩，再在 L 处截顶，记所得函数为 Uρ。读数 dY(ρ)=CovY(Uρ,Y(f)Y(g)) 可由 Y 本身取得。以原临界磁切线 X 对同一函数的远端热荷 ℓρ=ΛX(Uρ) 归一化，dY(ρ)/ℓρ 在 ρ↓0 时趋于严格正且有限的 D(X,κ)。它等于沿原格序列对实际温度 J=βc+κλR/(3R³) 的配对 E_J[λR(Ae−E_JAe)XR(f)XR(g)] 取极限，其中 Ae 是从原点出发的指定最近邻键的自旋积，XR 是以原列磁单位取样的格点磁窗。D(X,κ) 可依赖 f、g，与 ψ、L 和键的方向无关。因此 dY(ρ) 在充分小的 ρ 上严格为正。
+  condition: 原格磁场沿实际序列在 S′ 中弱收敛且全部混合矩收敛。沿用原格与磁场候选输入中的局部条件估计及全正臂前提、滑动幂、磁与热单位、热秩一及远端热荷、分离插入及热核比较。Y 的存在使用体温度形变的前提及全正臂上界所给的升温侧结果，或降温选相、正斜率、自由薄膜有序及其候选输入。另用双侧局部比较、偶混合、同一锐窗替换及其候选输入，外部读数的一致绝对一阶矩，以及局部二点上下界、行列式比较与已变温盒热差下界。热差沿用有序外键与临界热差稿的候选输入。L 固定充分大，也可最后沿正整数趋于无穷。平面版另需磁平面迹和格层收敛。
+  scope: 固定 κ，沿取到 X 的同一条实际原格序列，格点热插入是起点在原点的单键。降温从单支出发时，先与翻号律等权混合。体窗与坐标平面窗分别使用，常数可不同，L 的阈值可依输入而定。平面版的 e₁ 取面内方向。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L23-L33
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L3-L8
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L12-L21
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L52
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L56-L61
+- id: variance-comparability
+  kind: conclusion
+  title: 温变与临界小磁窗的方差可比
+  claim: 对于同一实际三维 Ising 临界磁切线 X 及沿原列取得的齐次温变零场自由磁律 Y，取中心与尺度相同的非负光滑概率磁窗，窗半径为 ρ。X、Y 各自的磁窗二阶矩均与沿原格序列的 (uR gρR)² 的上极限和下极限可比，其中 uR 是共同的磁单位，gs 是临界距离 s 的自旋二点函数的平方根。两个方差的可比性足以把截顶磁平方的热荷上下界保留到采用 Y 方差作分母的读数。
+  condition: 沿用同一原格磁切线与磁单位、齐次温变自由磁律的升温存在性或降温选相及其候选输入。用双侧局部比较中的二点上盖及固定小比例子窗的下盖，并用临界滑动幂的 2β<2。平面版另用磁平面迹和格层收敛及有界面读数的热荷界，体窗版用磁对热荷的候选输入。截顶阈值 L 固定充分大。原文只要求两个方差可比。
+  scope: 沿取到 X 的同一条实际原格序列比较小窗尺度。体窗和平面窗各用自己的归一化和比较常数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L37
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/local.md#图表内二点
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/cutoff.md#有界的面读数
+- id: conditional-single-bond-replacement
+  kind: conclusion
+  title: 截顶磁平方在外部条件均值中替换单键
+  claim: 在三维最近邻铁磁 Ising 的实际齐次温度 J=βc+κλR/(3R³) 下，令 e 从格点 i(e) 出发，z=i(e)/R。以该温度的极限磁律 Y 的小磁窗方差为分母，将格点小磁窗平方在 L 处截顶，得 UR,ρ(z)。用实际温度的期望居中，再除以相同截顶函数在原临界切线 X 下的远端热荷 ℓρ，得 ŴR,ρ(z)。固定物理缓冲半径 s，以 𝒪s(z) 表示外部自旋的 σ 代数。先取原格序列上 R→∞ 的上极限，再令 ρ↓0，则 E_J[ŴR,ρ(z)−λR(Ae−E_JAe) | 𝒪s(z)] 的 L∞ 范数趋于零，其中 Ae 是键 e 的自旋积。
+  condition: 沿用原格与磁场候选输入中的局部条件估计及全正臂前提、磁热滑动幂、磁热单位、热秩一与远端热荷、分离插入与热核比较。Y 沿用升温存在性或降温选相及其候选输入。使用临界与温变磁窗方差可比、双侧局部比较、偶混合、单键振荡、外键传递、变温热差及同一锐窗替换所列候选输入，并使用同尺度磁窗的细微温差稳定性和一致次高斯界。L 固定充分大。平面版另需磁平面迹和格层收敛。
+  scope: 固定 κ 和物理缓冲半径 s，沿同一实际磁切线的原格序列，先取格距极限的上极限，再缩小磁窗。结论比较向固定外部投影后的条件均值。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L39-L46
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/replace.md#结论
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/replace.md#尺度相同的磁窗对细微温差稳定
+- id: centered-label-projection-bounds
+  kind: conclusion
+  title: 两类居中读数各自的单标与双标投影上界
+  claim: 在三维最近邻铁磁 Ising 的实际齐次温度下，两类读数分别满足同一形式的投影上界。一类是用温变极限磁律的方差归一、截顶、在实际温度下居中、再除以临界远端热荷的格点磁平方，另一类是在实际温度下居中的归一化单热键。令 PR(s)=p[max(1,⌊sR⌋)]/pR，其中 p 是临界热臂量。在有固定比例缓冲时，任一类的单个读数向物理尺度 u 的外部投影，上确界至多为 C PR(u)。相距 v 的两个同类读数在更大的面上的乘积投影，上确界至多为 C PR(v)²。乘积扣除实际温度期望后向尺度 u 的外部投影，上确界至多为 C PR(v)PR(u)。距离与标签半径可比或更小时，v 取距离和标签半径中的较大者。
+  condition: 沿用同一锐窗替换的候选输入，包括双侧局部比较、偶混合、单键振荡、外键传递、变温热差和磁窗截断。换用新方差时沿用原列磁与热单位、方差可比、截顶函数的临界热荷上下界、临界小盒的热秩一和同尺度磁窗稳定性。乘积上盖使用给定不交缓冲盒共同外部时的最近邻 Gibbs 条件独立性。平面版另需磁平面迹和格层收敛。
+  scope: 分别对两类同类标签使用，半径分别为 ρ 和 1/R。磁窗上界用于固定 ρ、沿原序列充分大 R 的情形。投影按物理坐标取缓冲。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L50
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/replace.md#结论
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/even.md
+- id: fixed-bond-spin-pair-lower-bound
+  kind: conclusion
+  title: 固定探针小窗内磁对与指定中心热键的正下界
+  claim: 在三维最近邻铁磁 Ising 的实际齐次温度 J=βc+κλR/(3R³) 的零场自由态，取 r=R/8，固定从原点出发的中心键 e，记 Ae 为该键的自旋积。取依 κ 选定的充分小 δ>0，使 ±(1+δ)re₁ 附近半径 δr/10 的两个格点小窗缩放后落在各自固定探针的严格正区内。对分别落在这两个小窗中的 x、y，有 Cov_J(σxσy,Ae)≥cκ p_r q_r，其中 cκ>0，p_r 是临界热臂量，q_r 是临界距离 r 的自旋二点函数。探针的其余区域由 GKS 给出同号贡献。
+  condition: 原探针是非负光滑概率窗，分别在 ±e₁/8 附近半径 1/100 的球内支撑，并在各自中心一邻域严格正。沿用原格临界磁、热尺度候选输入，以及真实温度窗的全正臂上盖和双侧局部二点上下界。使用不同温度的平面分离中的行列式比较与已变温盒热差下界。热差沿用有序外键及临界热差稿的候选输入。
+  scope: 固定 κ、指定中心单键 e 和选出的两个小窗。下界是格点上与真键的配对，中心键无需积分。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#L56-L61
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/disjoint.md#不同温度在同一磁平面上也可分
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/cell.md#行列式的来源
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/response.md
