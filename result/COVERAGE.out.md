@@ -6,7 +6,7 @@
 
 ## #13 的全部同题尝试，含各现任单元
 
-`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：42 个单元，9580 份原文，49327 个可定位条目，459 条记录；20 个单元尚无记录。
+`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：42 个单元，9580 份原文，49327 个可定位条目，484 条记录；20 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -35,23 +35,23 @@
 | `20261209-relative-annulus-gain` | 7 | 33 | 0 | 0 | 0 | 0 |
 | `20261211-c4-01-dilation-order` | 315 | 1903 | 8 | 7 | 0 | 0 |
 | `20261211-c4-06-exterior-response` | 347 | 2044 | 8 | 2 | 0 | 0 |
-| `20261211-conformal-locality` | 694 | 3354 | 72 | 18 | 0 | 46 |
+| `20261211-conformal-locality` | 694 | 3354 | 80 | 27 | 0 | 46 |
 | `20261211-critical-magnetic-path` | 16 | 60 | 1 | 3 | 0 | 0 |
-| `20261211-ising-c4-02-entropy` | 633 | 3414 | 21 | 17 | 0 | 0 |
+| `20261211-ising-c4-02-entropy` | 633 | 3414 | 23 | 18 | 0 | 0 |
 | `20261211-ising-c4-03-even-channel` | 568 | 3005 | 16 | 12 | 0 | 0 |
 | `20261211-ising-c4-05` | 624 | 3086 | 15 | 4 | 0 | 0 |
 | `20261211-ising-c4-07-radial-comparison` | 606 | 3223 | 30 | 37 | 0 | 10 |
 | `20261211-ising-c4-08-even-spectrum` | 303 | 1671 | 13 | 6 | 0 | 0 |
-| `20261211-ising-c4-09` | 646 | 3546 | 32 | 38 | 0 | 4 |
+| `20261211-ising-c4-09` | 646 | 3546 | 33 | 40 | 0 | 4 |
 | `20261211-ising-c4-10-replica-coupling` | 632 | 3214 | 11 | 8 | 0 | 2 |
 | `20261211-ising-kac-fold` | 328 | 1782 | 7 | 3 | 0 | 0 |
 | `20261211-scale-information` | 781 | 3986 | 38 | 45 | 0 | 2 |
 | `20261211-scale-rigidity` | 342 | 1845 | 11 | 6 | 0 | 0 |
-| `20261211-tangent-uniqueness` | 803 | 4066 | 118 | 102 | 0 | 63 |
+| `20261211-tangent-uniqueness` | 803 | 4066 | 120 | 104 | 0 | 63 |
 | `20261212-ising-11-scale-rigidity` | 48 | 316 | 3 | 3 | 0 | 0 |
 | `20261212-ising-12-scale-flow` | 104 | 603 | 9 | 2 | 0 | 0 |
-| `20261212-ising-cft-independent` | 460 | 1813 | 6 | 9 | 0 | 0 |
-| `20261212-ising-trace-ward` | 133 | 784 | 1 | 1 | 0 | 1 |
+| `20261212-ising-cft-independent` | 460 | 1813 | 15 | 14 | 0 | 0 |
+| `20261212-ising-trace-ward` | 133 | 784 | 4 | 5 | 0 | 1 |
 
 ## ising-model-cache 的研究单元（可复用的前序结果）
 
