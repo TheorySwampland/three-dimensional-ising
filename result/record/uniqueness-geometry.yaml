@@ -1,0 +1,39 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:31:16+08:00'
+result_list:
+- id: two-geometric-sequences-full-law
+  kind: conclusion
+  title: 二幂列和三幂列各自收敛即得全尺度同律
+  claim: 把原格磁场 $X_R$ 在同一正高斯参考窗 $\psi$ 上归一到方差一。若 $X_{2^j}$ 与 $X_{3^j}$ 分别沿所有整数 $j\to\infty$ 依律收敛到 $X,Y$，则 $X=Y$ 且 $X_R$ 沿全体实半径 $R\to\infty$ 收敛到该律。两底数可换成对数比无理的任意两个大于一的实数。
+  condition: 格胞伸缩与原格测试的误差趋零。沿 $X_{R_j}\Rightarrow X$、$s_j\to s>0$ 有 $X_{s_jR_j}\Rightarrow D_sX$，其中 $D_sX$ 是 $X(s\,\cdot)$ 再按同一窗归一。
+  scope: 比值 $3^j/2^{\lfloor j\log_2 3\rfloor}$ 的每个尾段在 $[1,2]$ 稠密，故每个 $s\in[1,2]$ 都有 $Y=D_sX$。取 $s=1$ 得同律。还须证明两条整列各自收敛。只在好尺度中再抽收敛子列不足以取得全部比值。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/comparison/angle.md#L63-L69@e2f60561b736
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/mesh.md#L7-L16@d2ea639b5ae5
+- id: cap-law-geometric-selection
+  kind: conclusion
+  title: 每个选定偶阶只读一只球帽内的相对权重
+  claim: 任选无界偶数集 $\mathcal N\subset\{4,6,\ldots\}$。对每个 $n\in\mathcal N$，在 $S^{3n-1}$ 任取闭包避开站点重合的非空开球帽。对全体 $n$ 站组成的向量 $\mathbf x$，在 $R\le|\mathbf x|<2R$ 且方向落入该帽时，用自由半空间底键与自旋乘积在全部允许平移下的协方差总和 $U_n(\mathbf x)$ 加权，归一成方向概率。每阶的方向概率沿二幂、三幂整列分别弱收敛，等价于正高斯窗归一的全尺度场律唯一。
+  condition: 采用原格全尺度紧性、表面键总响应与全格矩的一致比较、滑动幂界、Wick 上盖、分离点解析性及远隔混合。
+  scope: 保留第一枚站的坐标。共同平移补足一个径向自由度，解析延拓和向零求和消去壳积分，远隔窗对消去各阶的比例常数。球帽内密度有界或解析仍允许不同极限，方向概率的收敛待证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  - screening
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/comparison/angle.md#L7-L23@e2f60561b736
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/comparison/angle.md#L25-L61@e2f60561b736
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/comparison/point.md#L3-L17@5f4c2e0ac30e

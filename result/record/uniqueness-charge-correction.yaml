@@ -1,0 +1,22 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:31:16+08:00'
+result_list:
+- id: hole-loss-comparison-needs-enlargement
+  kind: erratum
+  title: 两场孔心损失的比较须允许扩大半径
+  claim: 孔心逆差积分使用 $Y_D$ 归一后，原式重复除以 $1+g_D^2J_s^2$。改用磁荷增量后，存在固定充分大的 $L$ 使 $d_{Z,LD}\lesssim d_{W,D}\lesssim d_{Z,D}$，两场的极限孔心损失仍同时为零或同时为正。
+  condition: 沿用同一极限源、连续外截断、首根序、完整磁荷及环上反正切增量的前提。
+  scope: 撤回无条件的同半径反向比较。现有 $d_{Z,D}\lesssim (1+g_DJ_W(D))d_{W,D}$，还需大侧归一磁荷有上界，才恢复同半径双向比较。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/projection/sync.md#L3-L5@48645869a524
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/projection/sync.md#L58-L81@48645869a524
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/RESUME.md#L11@f06e2097ffd1

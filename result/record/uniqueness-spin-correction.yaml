@@ -1,0 +1,38 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:31:16+08:00'
+result_list:
+- id: angular-division-loses-mass
+  kind: erratum
+  title: 反向旋转的单频除法少计一阶质量
+  claim: 记 $D=(1+\mathcal M^2)^{1/2}$、$\mathcal J=\mathcal M S$。从一般 $D$ 图作角零点除法只能直接控制 $D^{-2}\mathcal J$。撤回由此直接得到 $D^{-1}\mathcal J$ 的高通捷径。
+  condition: 单频加强仅在两种指定的双径向质量实现中以二阶导数和零迹补足。
+  scope: 实际磁切线的 Schwartz 横窗使用横窗稿式 (1) 的独立证明及其前提。无空间衰减的实指数窗不在此结论内。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/marginal/rotation.md#L5-L12@acb46c9eb72e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/marginal/rotation.md#L27@acb46c9eb72e
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/FORUM.md#L343-L345@2f404118917c
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/pencil/profile.md#L14-L16@775329670c10
+- id: endpoint-balance-needs-positive-measure
+  kind: erratum
+  title: 端点平衡要求在回归测度的正测度集合上严格
+  claim: 撤回仅从一条轨道上的严格不等式推出整体端点平衡矛盾的推法。必须使严格性落在回归测度选中的正测度集合上。
+  condition: 使用端点平衡积分及其回归测度。单条可积轨道上的加权次序判据另有可积性条件。
+  scope: 回归测度可能不给一条指定轨道正质量。不能直接将该轨道的严格性传给积分。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/FORUM.md#L430@2f404118917c
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/escape/height/order.md#L3-L13@83caa251224c

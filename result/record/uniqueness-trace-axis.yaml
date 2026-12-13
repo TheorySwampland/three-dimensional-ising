@@ -1,0 +1,60 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:32:29+08:00'
+result_list:
+- id: trace-scaling-quantifier-order
+  kind: conclusion
+  title: 原格全距小量、切线族一致小量与逐条小量的区别
+  claim: 取带平移荷的指定应力，记 $b_X(t)$ 为实际磁切线 $X$ 的中心化迹二点，$\Psi$ 为与它匹配的固定原格面函数。$n^6 E[\Psi_0\Psi_{ne_3}]\to0$ 等价于所有实际切线满足 $b_X(1)=0$。也等价于 $\sup_X t^6 b_X(t)\to0$，因为该上确界恒等于 $\max_X b_X(1)$。
+  condition: 采用实际切线紧性、固定面函数的逐列匹配、应力选择和逐条迹判据。归一化伸缩 $X\mapsto X_{[s]}$ 映满切线族且 $b_{X_{[s]}}(t)=s^6 b_X(st)$。
+  scope: 原格法向读数只有下极限为零时，只能得到至少一条共形切线。每条切线分别在远处有 $t^6 b_X(t)\to0$ 只控制前向聚点，不能直接令原切线在 $t=1$ 的读数为零。仅有 $O(t^{-6})$ 仍允许非零首项。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  - conformal
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/answer.md#L22-L43@aa7481362a6c
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/answer.md#L45-L53@aa7481362a6c
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/answer.md#L88-L92@aa7481362a6c
+- id: trace-axial-neighbouring-difference
+  kind: conclusion
+  title: 同轴相邻三个距离的键差判据
+  claim: 记 $P_i(z)=\sigma_z(\sigma_{z+e_i}+\sigma_{z-e_i})/2$，$D=P_3-(P_1+P_2)/2$，$J=P_1-P_2$，$U(n)=2 E[D(0)D(ne_3)]/3$，$V(n)=E[J(0)J(ne_3)]/2$。以 $\delta$ 为一阶中心差分、$\delta_*^2$ 为相邻三点二阶差分，令 $Z(n)=n^2\delta_*^2U(n)+7n\delta U(n)+6[U(n)-V(n)]$。则 $\limsup_n n^6 Z(n)\le0$ 等价于指定迹读数 $n^6 C_{\mathrm{tr}}(n,0)\to0$。
+  condition: 依赖原格径向守恒、固定面函数与三射线的定量差分。再加全体固定点的选择和排除慢漂移等输入，才得到与完整 C 的等价。
+  scope: 稿中得到的是 $Z(n)\ge(23/24)l_D^2 C_{\mathrm{tr}}(n,0)-O(n^{-6-\epsilon})$ 与 $|Z(n)|=O(n^{-6})$。尚缺反向上界。若对每个充分大的二幂都有 $Z(2^j)\le0$，在相应定量前提下已足够，此加强符号未证为必要。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  - screening
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/longitudinal.md#L3-L15@8a31d9849d84
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/longitudinal.md#L41-L71@8a31d9849d84
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/answer.md#L94-L112@aa7481362a6c
+- id: trace-dyadic-bond-plane-summability
+  kind: conclusion
+  title: 最近邻键差的二幂横向和可分别检验唯一性与纯幂定标
+  claim: 取对称近邻键差 $D=P_3-(P_1+P_2)/2$，$P_i(z)=\sigma_z(\sigma_{z+e_i}+\sigma_{z-e_i})/2$。令 $S_D(n)=\sum_{y\in\mathbb Z^2} E[D(0)D((y,n))]$，$s_j=2^{2j}\sqrt{S_D(2^j)}$。$\sum_j s_j<\infty$ 足以推出 C，$\sum_j j s_j<\infty$ 还可给出纯幂振幅并接至第 13 题。
+  condition: 采用面函数、迹导数、峰列外侧检出、磁偶高角估计及归一化微分。第 13 题还需共形提升、严格滑动幂和同一极限上的非高斯及欧氏场见证。两项充分条件均不要求另加固定点的排漂移。
+  scope: 现有 $S_D(n)=O(n^{-4})$。若再获得 $(\log n)^{-p}$ 因子，则 $p>2$ 足够第一步，$p>4$ 足够第二步。尚未得到任一所需的求和界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  - screening
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/area.md#L3-L30@548f81f954e1
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/speed.md#L5-L17@70fdcc04dc4f
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/longitudinal.md#L7-L14@8a31d9849d84
