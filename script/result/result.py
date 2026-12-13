@@ -40,7 +40,8 @@ Commands:
     run <packet>      Run one packet with codex exec, read-only and without subagents, in the account home, model and
                       effort of config/result.yaml, then ingest its output. One packet at a time.
     ingest <packet>   Turn the JSON output of a packet into records of result/record/<unit>.yaml, keeping IDs unique,
-                      and log the packet with its dispositions and token use in result/packet/ledger.jsonl.
+                      and log the packet with its dispositions and token use in result/packet/ledger.jsonl. When
+                      that file names another extractor, the records go to result/record/<unit>-<model>.yaml.
 """
 
 import argparse
@@ -929,7 +930,8 @@ def command_run(argument):
 
 def command_ingest(argument):
     """Merge a packet's output into the records of its unit. A packet is ingested once: its ledger row, written
-    before the records, names the IDs it added, so that a replay is refused, or with --replace first removes them."""
+    before the records, names the IDs it added, so that a replay is refused, or with --replace first removes them.
+    A file names one extractor: when the unit's file names another, the records go to <unit>-<model>.yaml."""
     out = RUN / argument.packet
     output = Path(argument.output) if getattr(argument, "output", None) else out / "output.json"
     data = json.loads(output.read_text())
@@ -941,6 +943,9 @@ def command_ingest(argument):
     if earlier and not getattr(argument, "replace", False):
         raise SystemExit(f"{argument.packet} is already ingested; use --replace to ingest it again")
     head = yaml.load(file.read_text(), Loader=LOADER) if file.exists() else None
+    if head and (head.get("extraction") or {}).get("model") != EXTRACTION["model"]:
+        file = RECORD / f"{unit}-{EXTRACTION['model']}.yaml"
+        head = yaml.load(file.read_text(), Loader=LOADER) if file.exists() else None
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec="seconds")
     if not head:
         head = {"unit": f"{repository}/{root}", "extraction": {"method": "semantic_extraction",
