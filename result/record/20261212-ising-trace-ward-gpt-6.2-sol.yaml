@@ -1,0 +1,168 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-14T00:42:17+08:00'
+result_list:
+- id: diagonal-plaquette-comparator
+  kind: conclusion
+  title: 斜向方格比值与完整 Comparator C 的等价性
+  claim: 在三维最近邻、单位耦合、零场、精确临界的无限体积自由态中，取单位方格读数 F(x)=σ_x σ_{x+e₁+e₂}−σ_{x+e₁} σ_{x+e₂}，置 V(n)=E[F(0)F(n(e₁+e₃))]、V⊥(m)=E[F(0)F(me₃)]，m_n 为 √2 n 的取整距离。V⊥(m) 对充分大的 m 为正，且 liminf V(n)/V⊥(m_n)≥0 等价于完整 Comparator C，经全体磁切线固定及固定点选择得到唯一的共形切线。V(n) 最终非负是充分条件，其符号尚未证明。C 成立时比值趋于零，允许从负侧趋零。
+  condition: 保留固定倍率传播和轴向守恒与回归的全部候选前提。固定倍率传播保留双镜 (1)–(2)、正向 (1)–(4)、剪切 (1)–(6)、换路、两端整张核 (1)、原格臂、格上分离点极限、应力点表示、切线紧性各自的候选前提。单位方格的传递另用薄层逼近、强核稿 (5) 和单位方格谱底原稿的第三轴移送。轴向稿使用最近邻主项 (4)、定标 (3)、分离守恒与核界、应力换算与连续性、迹判据，并保留回归平衡 (7) 和固定点选择的手稿前提。
+  scope: 比较同一方格在原格斜向位移 n(e₁+e₃) 和第三轴位移 m_n e₃ 的配对。下极限沿全体正整数 n 取，完整结论涉及全体实际磁切线。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - conformal
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/face.md#结论@909b1ca090bc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/face.md#四十五度@909b1ca090bc
+- id: diagonal-plaquette-conformal-tangent
+  kind: conclusion
+  title: 斜向方格单侧比较给出共形切线
+  claim: 在三维最近邻、单位耦合、零场、精确临界的无限体积自由态中，令 F(x)=σ_x σ_{x+e₁+e₂}−σ_{x+e₁} σ_{x+e₂}，m_n 为 √2 n 的取整距离。若斜向配对 E[F(0)F(n(e₁+e₃))] 除以最终为正的横向配对 E[F(0)F(m_n e₃)] 的下极限非负，则至少有一条共形磁切线。
+  condition: 假定所述原格比值下极限非负。除回归平衡和固定点选择外，其余依赖与完整比较相同，保留固定倍率传播及轴向稿的候选前提。固定倍率传播使用双镜 (1)–(2)、正向 (1)–(4)、剪切 (1)–(6)、换路、两端整张核 (1)、原格臂、格上分离点极限、应力点表示、切线紧性，方格传递另用薄层逼近、强核稿 (5) 和单位方格谱底原稿的第三轴移送。轴向稿使用最近邻主项 (4)、定标 (3)、分离守恒与核界、应力换算与连续性及迹判据，各保留原候选前提。
+  scope: 存在性结论，至少一条实际磁切线共形。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  - comparison
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/face.md#结论@909b1ca090bc
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/face.md#四十五度@909b1ca090bc
+- id: folded-contact-sum-and-difference
+  kind: conclusion
+  title: 折叠接触总量和偏差的精确格上公式
+  claim: 在三维最近邻、单位耦合、零场的临界 Ising 模型中，沿 x₂=1/2 键镜折叠，取 x₂=0 一侧为代表。同色活跃变量是镜像自旋的半和或半差。令 d_n=n(e₁+e₃)，p₊(n)、p₋(n) 分别是从 0 和 d_n 出发的两条 e₁ 底边接触同一对半和、半差 FK 簇，且由半差簇指向半和簇所定的取向相同、相反的概率。以 B(x)=σ_x σ_{x+e₁}、H_B(x)=Cov(B(0),B(x))、F(x)=σ_x σ_{x+e₁+e₂}−σ_{x+e₁} σ_{x+e₂} 记，则 4(p₊+p₋)=2H_B(d_n)−H_B(d_n+e₂)−H_B(d_n−e₂)，4(p₊−p₋)=E[F(0)F(d_n)]。
+  scope: 原格精确恒等式。接触概率可在有限对称自由盒定义，再分别取无限体积自由态极限。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L7-L19@92fb27d0e513
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/face.md#两个接触事件@909b1ca090bc
+- id: red-blue-contact-expansion
+  kind: conclusion
+  title: 同向与反向接触的红蓝边正权展开
+  claim: 在三维零场临界最近邻 Ising 的有限对称自由盒中，沿 x₂=1/2 折叠，令 τ_x=σ_x、D_x=σ_xσ_{θx}。内边的空、红、蓝三项来自 1+𝟙_{D_x=D_y}[cosh(2β_c)−1+sinh(2β_c)τ_xτ_y]。穿镜边权为 e^{−β_c}[1+(e^{2β_c}−1)𝟙_{D_x=+1}]，第二项接到正号鬼点。图权取所选项的系数乘积，乘以 2 的无鬼点连通分量数次幂，分量按红、蓝及鬼边的并集计。置 a=0、b=e₁、c=n(e₁+e₃)、d=c+e₁。令 W_{ac|bd}、W_{ad|bc} 为蓝边奇集是 {a,b,c,d}，且各对标记处在两个不同分量中的相应权和，W_∅ 为蓝边奇集为空且分划不限的权和。两条底边接触同一对折叠异色 FK 簇的同向、反向概率分别满足 4p₊=2W_{ac|bd}/W_∅、4p₋=2W_{ad|bc}/W_∅。
+  scope: 有限对称自由盒内的精确正权展开，两种图表示有相同的局部符号矩。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L23-L33@92fb27d0e513
+- id: half-box-minor-expansion
+  kind: conclusion
+  title: 斜向方格配对的半盒二阶子式公式
+  claim: 在三维零场临界最近邻 Ising 的有限对称自由盒中，沿 x₂=1/2 折叠。令 Π 为半盒底面，Z(S) 为半盒自由态自旋乘积 ∏_{x∈S}σ_x 的期望，t=tanh β_c，a=0、b=e₁、c=n(e₁+e₃)、d=c+e₁。对 F(x)=σ_x σ_{x+e₁+e₂}−σ_{x+e₁} σ_{x+e₂}，有 E[F(a)F(c)]=2(1−t²)²·[Σ_{R⊆Π∖{a,b,c,d}, |R| 偶} t^{|R|}𝒟(R)]/[Σ_{R⊆Π} t^{|R|}Z(R)²]，其中 𝒟(R)=Z(R∪{a,c})Z(R∪{b,d})−Z(R∪{a,d})Z(R∪{b,c})。
+  scope: 两份和都在同一有限对称自由盒中取，先取比，再令盒宽趋于无穷。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L37-L47@92fb27d0e513
+- id: half-box-current-covariance
+  kind: conclusion
+  title: 半盒二阶子式等于带源流协方差的负倍数
+  claim: 在三维零场临界最近邻 Ising 的自由半盒中，取底面标记 a=0、b=e₁、c=n(e₁+e₃)、d=c+e₁。对底面中与四个标记不交的偶站集 R，置 S=R∪{a,d}，以 Z(U) 记自由半盒自旋积期望，以 𝒵(S) 记奇集为 S 的随机流权和，以 N_e 记边重数。子式 𝒟(R)=Z(R∪{a,c})Z(R∪{b,d})−Z(R∪{a,d})Z(R∪{b,c}) 满足 𝒟(R)=−Z(S)² ∂_{J_ab}∂_{J_cd} log 𝒵(S)=−Z(S)² Cov_S(N_ab,N_cd)/β_c²，其中 J_e 已含逆温。斜向方格配对的半盒展开因而取的是带源流条件协方差的加权平均，带负号及相应权重。
+  scope: 有限半盒，边 ab、cd 互异，协方差按固定源集 S 的随机流取。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L49-L55@92fb27d0e513
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L37-L47@92fb27d0e513
+- id: negative-half-box-minor-at-small-beta
+  kind: counterexample
+  title: 半盒子式在小正逆温下可严格为负
+  claim: 在三维最近邻、单位耦合、零场自由半盒中，取 a=0、b=e₁、c=n(e₁+e₃)、d=c+e₁，R={ne₃,(n+1)e₁}，以 Z(U) 记逆温 β 下的自由半盒自旋积期望。对任一固定 n≥2，在容纳所需最短路的有限盒中，充分小的正 t=tanh β 使 Z(R∪{a,c})Z(R∪{b,d})−Z(R∪{a,d})Z(R∪{b,c}) 严格为负，构成全温逐 R 非负的反例。
+  scope: 固定 n≥2、容纳所需最短路的有限盒和充分小的正逆温。临界 β_c 下整个加权和的符号仍未定。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L57@92fb27d0e513
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L37-L47@92fb27d0e513
+- id: critical-contact-count-precision
+  kind: conclusion
+  title: 临界斜向接触的总量与相对偏差估计
+  claim: 在三维最近邻、单位耦合、零场的临界无限体积自由态中，沿 x₂=1/2 键镜折叠。令 p₊(n)、p₋(n) 是从 0 和 n(e₁+e₃) 出发的 e₁ 底边接触同一对折叠异色 FK 簇且两边取向相同、相反的概率，p(n)=P(1,n) 为从尺度 1 到 n 的双臂尺度，1/2<α<γ<3/4 为滑动磁幂常数。则 p₊+p₋≍n⁻²p(n)²≳n^{−8+4α}，|p₊−p₋|≤n^{−6+o(1)}，且 |p₊−p₋|/(p₊+p₋)≤n^{−(4α−2)+o(1)}。两项比例趋一，并有统一的正幂余量。
+  condition: 保留原文所列热与剪切候选前提，包括热键 (1),(9)、差分去窗、滑动磁幂 (1)、双端热量 (1)–(2)、热上盖 (1)–(3)、热单位 (1)–(2)、热插入 (1)，以及斜向方格稿 (3)–(4) 所用的固定倍率传播、轴向守恒与回归的候选前提。
+  scope: 固定临界模型的无限体积自由态，斜向分离 n(e₁+e₃)，估计沿充分大的整数 n 成立。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L61-L71@92fb27d0e513
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L3@92fb27d0e513
+- id: relative-contact-bias-obstruction
+  kind: route
+  title: 接触比例的正幂精度不足以完成比较
+  claim: 在三维最近邻、单位耦合、零场的临界无限体积自由态中，比较 x₂=1/2 键镜折叠下两条 e₁ 底边接触同一对异色 FK 簇的同向与反向概率。以两种概率之和为分母的绝对相对偏差即使按 n^{−(4α−2)+o(1)} 衰减，α>1/2，这份精度仍不足以得到完整 Comparator C 所需的斜向比较。改用第三轴位移 ne₃ 也有同样的正幂余量，而该方向的同向与反向概率之差为 n^{−6+o(1)}，在应力单位下有正下界，完整 Comparator C 成立时仍如此。
+  condition: 保留原文所列热与剪切候选前提，包括热键 (1),(9)、差分去窗、滑动磁幂 (1)、双端热量 (1)–(2)、热上盖 (1)–(3)、热单位 (1)–(2)、热插入 (1)，以及斜向方格稿 (3)–(4) 所用的固定倍率传播、轴向守恒与回归的候选前提。
+  scope: 障碍针对以接触总量为分母的这份相对误差估计。应力单位的正下界是第三轴配对的结论。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L61-L71@92fb27d0e513
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/face.md#四十五度@909b1ca090bc
+- id: radial-thermal-kernel-difference-limit
+  kind: conclusion
+  title: 沿实际磁切线的径向热键核与格差收敛
+  claim: 在三维最近邻、单位耦合、零场的临界无限体积自由态中，置 B(x)=σ_x σ_{x+e₁}、H_B(x)=Cov(B(0),B(x))。给定归一化磁场收敛到实际磁切线 X 的尺度列，选径向参考磁窗，取热插入归一化 λ_n≍P(1,n)⁻¹，其中 P(1,n) 是从尺度 1 到 n 的双臂尺度。对 x≠0，λ_n² H_B([nx]) 收敛到径向核 h_X(|x|)，且 h_X(1)≍1。在分离紧集上，任意固定阶 k 的格差有 C_k n⁻ᵏ 的界，相应缩放格差局部一致收敛。
+  condition: 承接计数段的热与剪切候选前提。此段具体使用热插入 (1)、双端热量 (1) 与固定倍比较、热上盖 (2)、差分去窗中的三个格方向及截断 Fourier 论证，并使用实际磁切线的旋转不变性。
+  scope: 沿给定实际磁切线的尺度列，取固定阶格差，局部一致性限于与零分离的紧集。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L73-L78@92fb27d0e513
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L61-L71@92fb27d0e513
+- id: contact-sum-radial-derivative-limit
+  kind: conclusion
+  title: 接触总量的缩放极限由径向热核导数给出
+  claim: 在三维最近邻、单位耦合、零场的临界无限体积自由态中，沿归一化磁场收敛到实际磁切线 X 的尺度列，取径向磁窗的热归一化 λ_n≍P(1,n)⁻¹。以 h_X(|x|) 记 λ_n² Cov(σ_0σ_{e₁},σ_[nx]σ_[nx]+e₁) 的分离点极限，其中第二个键的两端为 [nx] 和 [nx]+e₁。以 p₊、p₋ 记沿 x₂=1/2 折叠后，两条 e₁ 底边在同一对异色 FK 簇上的同向、反向接触概率。对斜向位移 n(e₁+e₃)，4n²λ_n²(p₊+p₋)→−h_X′(√2)/√2≍1。第三轴位移 ne₃ 的相应极限取径向距离 1。
+  condition: 承接计数段的热与剪切候选前提，并使用径向热核的分离格差收敛、双端热量的准乘、热上盖 (3) 和滑动磁幂。热归一化保留热插入 (1) 的候选条件。
+  scope: 极限沿给定实际磁切线的尺度列取得。斜向取径向距离 √2，第三轴取 1，斜向极限的正上下界对切线一致。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L80-L90@92fb27d0e513
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L73-L78@92fb27d0e513
