@@ -114,7 +114,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 在三球面上，对满足圆球 Möbius 协变 $W(u)=W(u\circ h+\log\Omega_h)$ 的 $C^2$ 泛函 $W$（$u$ 为对数长度源，$w(t)=W(t\mathbf1)$，$K_t=D^2W_{t\mathbf1}$，$s$ 为弦距），常源 Ward 给 $3w'(t)-w''(t)=-\frac12\langle K_t,s^2\rangle$。核 $K=\operatorname{FP}s^{-6}+\frac13\operatorname{FP}s^{-4}+\frac16s^{-2}=\frac{\pi^2}{12}L(L-3)/\sqrt{L+1}$（$L=-\Delta_{S^3}$）半正、在常数与一次球谐上为零、分离核处处正、对任意赤道反射正且无额外二阶接触，却与 $w'=w''=0$ 及平坦迹核系数 $c=1$ 相容。进一步，在光滑三维共形度量上有显式曲率泛函，同时满足全局尺度不变、任意微分同胚换元、反射对称背景下的分离 Hessian 正性、非零平坦迹核与圆球无额外二阶接触，而对常源的所有尺度导数为零。所以单靠常源 Ward、分离反射正、平坦二点主项、无额外接触、球面对称与二阶反射正性，都不能证明尺度势有严格正导数或锁定全局单调性。
 
 * 范围：反例泛函不取自 Ising，只约束证明方法：它由维数一的响应（$(-\Delta)^{-1/2}$ 型核）产生，若该核有翻号偶局部代表，Ising 的严格偶混合会排除它；用三枚互不相交的度量测试可在平坦背景检出它的非零线性小半径首项，而实际 Ising 的分离应力三点为严格高于一次的幂。一般几何 Ward 能否排除这类低次项仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/sphere.md#一个无额外接触的核](https://github.com/ACACIA0047/research-atlas-cache/blob/9c114f52ea08eb0c4f3288e2c0d88866dfe12fa0/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/sphere.md#一个无额外接触的核)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/curvature.md#与临界-ising-的差别](https://github.com/ACACIA0047/research-atlas-cache/blob/9c114f52ea08eb0c4f3288e2c0d88866dfe12fa0/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/curvature.md#与临界-ising-的差别)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#球面度量与尺度势](https://github.com/ACACIA0047/research-atlas-cache/blob/f89a2caaab862f29b2369d2b2628cd2feee59108/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#球面度量与尺度势)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/sphere.md#一个无额外接触的核](https://github.com/ACACIA0047/research-atlas-cache/blob/9c114f52ea08eb0c4f3288e2c0d88866dfe12fa0/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/sphere.md#一个无额外接触的核)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/curvature.md#与临界-ising-的差别](https://github.com/ACACIA0047/research-atlas-cache/blob/9c114f52ea08eb0c4f3288e2c0d88866dfe12fa0/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/curvature.md#与临界-ising-的差别)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#球面度量与尺度势](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#球面度量与尺度势)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 仅三偏振压缩资料与标量端点不能推出迹平均为零（改例）
@@ -125,7 +125,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：标量一致性 (7)（metric/contact.md）及其依赖的双槽校准与重叠估计是候选输入；原稿称其中 Wick 换元与因果分裂仍须独立复核。
 * 范围：代数改例，未构造全部输出等式、实空间能量、其它极化的 Ward 或任何有界光线，不是 Ising 反例；只说明这一组压缩资料不足。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/deformation.md#容许标量端点的三偏振改例](https://github.com/ACACIA0047/research-atlas-cache/blob/e8b92bb7c223293249237d9ed6ae21c8c8ecf3d3/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/deformation.md#容许标量端点的三偏振改例)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/comparison.md#代数例子的标量软硬对照](https://github.com/ACACIA0047/research-atlas-cache/blob/55a268a6d58437a3ac83aef9ed9eb6346d90d69f/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/comparison.md#代数例子的标量软硬对照)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#两光线接触](https://github.com/ACACIA0047/research-atlas-cache/blob/f89a2caaab862f29b2369d2b2628cd2feee59108/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#两光线接触)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/deformation.md#容许标量端点的三偏振改例](https://github.com/ACACIA0047/research-atlas-cache/blob/e8b92bb7c223293249237d9ed6ae21c8c8ecf3d3/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/deformation.md#容许标量端点的三偏振改例)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/comparison.md#代数例子的标量软硬对照](https://github.com/ACACIA0047/research-atlas-cache/blob/55a268a6d58437a3ac83aef9ed9eb6346d90d69f/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/comparison.md#代数例子的标量软硬对照)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#两光线接触](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/metric/README.md#两光线接触)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 只用前缀和、后缀和谱条件时三内点逆序传播有反例
@@ -207,7 +207,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：沿用本单元 entropy/remote.md (2)、(6) 的远端相对式、cosine/ledger.md (1)–(2) 的窗口、cosine/stretch.md (1) 的三边伸长及各自上游候选。
 * 范围：$w$ 可接近公共壁、尺度横跨任意多层；没有给出两胞距离固定可比胞宽时的反例。只排除跨表比较有任意背景的增量，不影响总损失的无背景序、本表撤邻居后的整胞替换（20261211-ising-kac-fold 单元 response/gradient.md (7)–(8) 与 10 单元 tilt/ancestor.md (4)–(10) 的原有量词）或仅对特定近极值列提出的条件。20261211-ising-c4-10-replica-coupling 单元在讨论收束中采纳此反测并说明影响，未列对它的独立验算步骤，故仍为候选；该处“核对”指本单元对 10 单元分离探针与祖先费用的核对，不是反向。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/exchange/wall.md#两个相邻立方](https://github.com/ACACIA0047/research-atlas-cache/blob/d2eddd0d65d12dfb27c7b1e99a80fab4f750547a/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/exchange/wall.md#两个相邻立方)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/exchange/wall.md#使用边界](https://github.com/ACACIA0047/research-atlas-cache/blob/d2eddd0d65d12dfb27c7b1e99a80fab4f750547a/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/exchange/wall.md#使用边界)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#远探针薄支撑与跨胞增量的讨论结论](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#远探针薄支撑与跨胞增量的讨论结论)（本机，未提交）；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束](https://github.com/ACACIA0047/research-atlas-cache/blob/2a86e1192bd78882d11739c31b85bc9349e7158d/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/exchange/wall.md#两个相邻立方](https://github.com/ACACIA0047/research-atlas-cache/blob/d2eddd0d65d12dfb27c7b1e99a80fab4f750547a/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/exchange/wall.md#两个相邻立方)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/exchange/wall.md#使用边界](https://github.com/ACACIA0047/research-atlas-cache/blob/d2eddd0d65d12dfb27c7b1e99a80fab4f750547a/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/exchange/wall.md#使用边界)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#远探针薄支撑与跨胞增量的讨论结论](https://github.com/ACACIA0047/research-atlas-cache/blob/fd81b9769759aef4427cefc4b7c2de2ae40c1de9/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#远探针薄支撑与跨胞增量的讨论结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 两窗硬接线上盖旧证误用钉死边界的一致下界
@@ -217,7 +217,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 本单元 cosine/wire.md 的两窗合并硬接线最优上盖：两枚归一非负窗 $x,y$ 满足 $F(x)=F(y)=1$（$F$ 为首根倒数），$d=\tanh(\Omega/4)$，$\Omega=\iint P_{st}\,ds\,dt$（$P(s,t)=\log Ee^{sX(x)+tX(y)}$），结论为 $F(ax+by)\ge1\Rightarrow\cot(\pi a/2)\cot(\pi b/2)\le d$（$0<a,b<1$）。旧证在双站解中直接以 $e^{\pi(|s|+|t|)/2}$ 统一下盖分母，遗漏了钉死一站的极限：$a=1$、$t\to+\infty$ 时第一站条件配分在 $s=\log\delta/\pi$ 处消失。现稿改用 Cauchy–Riemann 积分，不再使用该下盖，结论不变，作者端审查通过。
 
 * 范围：改正只涉及双站解的证明步骤；向实际切线使用时仍沿用四角实压稿所列候选前提，待独立审读。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/cosine/wire.md#双站解](https://github.com/ACACIA0047/research-atlas-cache/blob/f7149bd0f0d1464c40892d211564322b6b46d6c1/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/cosine/wire.md#双站解)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#两种场轴的比较](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#两种场轴的比较)（本机，未提交）
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/cosine/wire.md#双站解](https://github.com/ACACIA0047/research-atlas-cache/blob/f7149bd0f0d1464c40892d211564322b6b46d6c1/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/cosine/wire.md#双站解)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#两种场轴的比较](https://github.com/ACACIA0047/research-atlas-cache/blob/fd81b9769759aef4427cefc4b7c2de2ae40c1de9/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#两种场轴的比较)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 四阶求积早版在独立两站的负数值是数值伪影
@@ -238,7 +238,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：另用 20261211-ising-c4-10-replica-coupling 单元 boundary/stack.md (1)–(2) 的单条切口两窗、20261211-tangent-uniqueness 单元 higher/signed.md (1) 的有号磁荷、fk/mixing.md (4) 的图样交叉比与共同严格磁幂等候选前提。
 * 范围：未使用任何无尺度律切线；没有把 $F$ 限制在该单元三路分支的像中，也没有把 $J_{\rm sum}$ 当作逐站插值的伸缩导数。不触及限定递推来源（如固定三路复合读数族）或把改变分散在不留可辨痕迹的随机位置的判据；非线性选取项在未作切口的真表上连同一阶导数以指数高概率为零，不能据此推断原切线有非零伸缩导数。被反驳的 20261211-ising-c4-10-replica-coupling 单元在讨论收束中采纳此反例并说明其影响范围，未列独立验算步骤，故仍为候选。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9e636f5247c36403d75b67e1be954441e6712734/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#核验边界](https://github.com/ACACIA0047/research-atlas-cache/blob/9e636f5247c36403d75b67e1be954441e6712734/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#核验边界)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束](https://github.com/ACACIA0047/research-atlas-cache/blob/2a86e1192bd78882d11739c31b85bc9349e7158d/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9e636f5247c36403d75b67e1be954441e6712734/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#核验边界](https://github.com/ACACIA0047/research-atlas-cache/blob/9e636f5247c36403d75b67e1be954441e6712734/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/cut.md#核验边界)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/FORUM.md#十二月十二日讨论收束)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 撤回以一次普通转移余差从两格补一格的简说
@@ -249,7 +249,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 范围：撤回只涉及该步的论证方式；现稿结论经 20261211-ising-c4-09 单元核对。
 * 更正：`two-external-labels-joint-shift-relative-error`
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束)（本机，未提交）；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#分开的一对](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#分开的一对)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#分开的一对](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#分开的一对)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 平滑局部行积须在同一报告盒内平均锚点
@@ -259,7 +259,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 在薄频集平板上盖所用的局部报告共同鞅（band/local.md）中，旧版把各锚点的后验条件行换成随锚点移动的报告盒、并使用该盒正中心处的条件核版本；这不可靠，因为移动盒的正中央可能落在条件核的零测例外集。现稿对每个中心 $z$，把 $\phi*\xi_\lambda(z)$ 中所有锚点 $x$ 的行换成同一只盒 $Q_R(z)$ 内报告的条件行，位移只积中间半盒 $Q_{R/2}(z)$，再按 $\phi(z-x)dx$ 作锚点平均并分取实虚部；所需上盖 $A\le C(\Lambda R)^K\langle\lambda\rangle^{-b_0}$ 保持。
 
 * 范围：修正只涉及构造读数时锚点平均的位置，不改变平板积分亏损 $O(\epsilon^{2+\delta})$ 上盖的陈述；该上盖仍依赖候选上游，作者建议由他端再次审读局部目标与联合熵。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/local.md#适用的平滑局部行积](https://github.com/ACACIA0047/research-atlas-cache/blob/854e45b690b98ea376f0bd673ee5d648bb04d96c/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/local.md#适用的平滑局部行积)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#复核与限制](https://github.com/ACACIA0047/research-atlas-cache/blob/854e45b690b98ea376f0bd673ee5d648bb04d96c/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#复核与限制)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/local.md#适用的平滑局部行积](https://github.com/ACACIA0047/research-atlas-cache/blob/854e45b690b98ea376f0bd673ee5d648bb04d96c/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/local.md#适用的平滑局部行积)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#复核与限制](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#复核与限制)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 固定次序的逐步最优可严格差于整体最优
@@ -270,7 +270,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：采用有限例子所指定的端点表与固定、合并费用。
 * 范围：有限输运例子。原文记载整数最小费用流的有限复算，比较范围限于这些例子。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#已有下界与障碍](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#已有下界与障碍)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L9](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L9)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#已有下界与障碍](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#已有下界与障碍)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L9](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L9)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ## 原格筛选
@@ -318,7 +318,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 * 范围：只需外标分离或共同移动的窗处在同侧空带，未把非分离的连续磁标乘积当作点值；远近比 $D/L$ 可任意大。局部复核限于 (1)–(5) 所用一格镜面估计的适用性，见 20261211-ising-c4-09 的 FORUM；其余步骤与上游未经独立复核。
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#陈述](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#陈述)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#保住磁荷和梯度](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/separation.md#保住磁荷和梯度)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
-* 核验：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#逐位置取等和清环](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#逐位置取等和清环)（本机，未提交）
+* 核验：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#逐位置取等和清环](https://github.com/ACACIA0047/research-atlas-cache/blob/fd81b9769759aef4427cefc4b7c2de2ae40c1de9/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#逐位置取等和清环)
 
 ### 相邻厚带读数差的二阶矩
 
@@ -427,7 +427,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：采用分区稿的全尺度输入，特别是全正臂上界和滑动磁幂界，并用偶融合、热秩一、热臂准乘和奇奇传递。
 * 范围：F 读半径 r 的盒，H 读半径 R−1 的盒外，R/r 充分大。允许稀有图样。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/rank.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/rank.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/rank.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/rank.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 有限字母报告下逐份成立的后验指数混合
@@ -460,7 +460,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：半径比上界采用全尺度正臂上界、内点比较与单盒去接线、分离区域赔率界。严格表面幂保留为原文所引另一研究端的候选加强。
 * 范围：1≤r<R，底面除两端占据部分外自由。适用边界为这一自由表面设置。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/surface.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/surface.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/surface.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/surface.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 自由壁接线臂严格幂和偶通道三次量级
@@ -471,7 +471,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：严格壁臂使用唯一性工作稿的表面一次幂候选输入及两组分开钉正的磁化轮廓。三次量级采用表面上盖及精确下盖，后者要求完整自由平底。
 * 范围：最近邻原格自由半空间。三次上盖允许厚度至多 r 的底层内部减键。下盖限完整自由平底。无需尺度律。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 极端交叉比控制完整自旋表
@@ -503,7 +503,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：以 20261211-tangent-uniqueness 的局部读数 (3) 及有限字母报告的全部候选输入为前提；最后一步用 ising 协调区的量词归约（review/uniqueness/README.md）。
 * 范围：字母律收敛以及磁场任意两个聚点相同都尚未证明，判据本身不给 C；条件核的一致收敛也不保证选中唯一的 Gibbs 态。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#一步](https://github.com/ACACIA0047/research-atlas-cache/blob/24a01d34b7ec3465d28024f3060f402f4b66922c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#一步)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#增益只用有限盒的条件概率](https://github.com/ACACIA0047/research-atlas-cache/blob/24a01d34b7ec3465d28024f3060f402f4b66922c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#增益只用有限盒的条件概率)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#若字母轨道收敛](https://github.com/ACACIA0047/research-atlas-cache/blob/24a01d34b7ec3465d28024f3060f402f4b66922c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#若字母轨道收敛)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#一步](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#一步)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#增益只用有限盒的条件概率](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#增益只用有限盒的条件概率)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#若字母轨道收敛](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/iteration.md#若字母轨道收敛)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 局部荷一致小时远端磁荷的精确三次幂局部化
@@ -525,7 +525,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：采用开壳稿前提、任意背景比较及壳内有限高斯观测逼近。
 * 范围：给定收敛子列和分别耦合后的独立边际乘积。有限自由宿主中两张表面与宿主边界须有固定正的宏观距离。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/kernel.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/kernel.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/kernel.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/kernel.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 由格面分歧概率控制两端协方差
@@ -558,7 +558,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：采用分区稿全尺度输入与局部薄簇上界。报告噪声各站独立，整份信号独立于整份噪声，信号内部可任意相依。
 * 范围：有限原格自由图，壳及缓冲几何比例固定，1≤r≤R。对壳外任意实场一致。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/mismatch.md#陈述](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/mismatch.md#陈述)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/mismatch.md#陈述](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/mismatch.md#陈述)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 两种观测长度分离时的屏蔽
@@ -569,7 +569,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：采用错配屏蔽的原格输入，另用同号场的有效相互作用比较 (4)。以同一物理白噪声报告作格胞积分，并按两格胞交叠体积读取信号。
 * 范围：允许两种观测长度之比无界。壳中间使用完整格胞，第二张格壳外实场任意。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/cross.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/cross.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/cross.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/cross.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 完整开壳分隔两侧场资料
@@ -580,7 +580,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：采用分区稿全尺度输入。传递涉及微观端点的断言时使用壳内有限高斯观测逼近。
 * 范围：无限原格，或宿主边长与尺度可比的有限自由立方。开壳及正宽内外缓冲须在完整区域内。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/markov.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/markov.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/markov.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/box/markov.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 有序改键图的整区概率比
@@ -602,7 +602,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：以 20261211-tangent-uniqueness 的任意实场交叉比 (3)、接线比较 (2)、严格滑动幂 (2)（$a>1/2$）与错配屏蔽 (3) 为输入，原稿按其本机版本 53550e6 引用，均为候选稿。指数屏蔽另需稀疏组坏事件的乘积上界 (1)；对任意相关的错配信号，逐小盒密度界推不出这一上界。
 * 范围：只估计同一份共用报告下的后验影响，不比较未加报告时两种格宽的磁场律是否同律，也不声称大面积报告有统一似然比；局部收缩不是对所有报告的确定性结论，不能在核心环带内部再任意钉站。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/block.md#局部结论](https://github.com/ACACIA0047/research-atlas-cache/blob/fde45e975b34df1ee07a10506e357d75c025834c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/block.md#局部结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/fde45e975b34df1ee07a10506e357d75c025834c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#本端复用表](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#本端复用表)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/block.md#局部结论](https://github.com/ACACIA0047/research-atlas-cache/blob/fde45e975b34df1ee07a10506e357d75c025834c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/block.md#局部结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/fde45e975b34df1ee07a10506e357d75c025834c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#本端复用表](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#本端复用表)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 真实面上多块偶扰动的条件协方差界
@@ -668,7 +668,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：采用平面迹、相邻切面接触的平方和、自由半空间接线臂、片迹及局部重采样输入。任意旋转方向另需全旋转不变性输入。
 * 范围：强预测沿给出该切线的收敛列，微观读数位于固定宏观盒内并与格面有固定正的宏观距离。坐标面分隔适用于每条切线。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/sharp.md#格平面条件均值的强收敛](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/sharp.md#格平面条件均值的强收敛)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/sharp.md#格平面条件均值的强收敛](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/sharp.md#格平面条件均值的强收敛)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 有号图样的磁首项
@@ -679,7 +679,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：使用双侧完整环带、接线相对混合、偶图样混合及全尺度平方泡界。
 * 范围：F 读 Qᵣ，H 读 Q_{R−1} 外，R/r 充分大。误差常数对图样概率和点数一致，允许任意稀有有号图样。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/signed.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/signed.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/signed.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/signed.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 任意整胞固定下的单胞收缩给局部边际的复解析展开
@@ -701,7 +701,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 条件：沿用站镜正配对的前提，热项另用双臂准乘。
 * 范围：原格坐标站镜、镜上中心和相应法向。F 在半径 r 的盒内，H 读半径 R−1 的盒外，R≥C₀r。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/mirror-rank.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/mirror-rank.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/mirror-rank.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/mirror-rank.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 首根前无源格盒的小相位启动
@@ -1166,7 +1166,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 在三维最近邻临界零场无限格自由态中，取非零非负 Schwartz 参考窗 ψ，以 M_R(f)=∑_z f(z/R)σ_z 定义 X_R(f)=M_R(f)/√Var M_R(ψ)。对任意四个非零非负实 Schwartz 窗 f₁,…,f₄，负联合四阶累积量 −κ₄(X_R(f₁),…,X_R(f₄)) 有严格正的下极限。因此每条方差归一磁场切线在这些窗上都有严格负的联合四阶累积量。
 
 * 范围：覆盖任意实尺度列的方差归一切线，也覆盖支撑彼此分离的非负紧支窗。有号混合窗的严格性未断言。原文注明前次文本固定于仓库版本 b70dac2。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 严格幂分支上常数四点缺口的见证尺度有正上密度
@@ -1256,7 +1256,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用单切线径向选择的工作输入及格环传递。所需的负平均仍待证。
 * 范围：真实无限自由态的格球面边际。收缩只要求在选出的长区间平均成立。使用该原格表述时无需先假定有尺度协变切线。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/annulus.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/annulus.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/annulus.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/annulus.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 轴向二分复制放大共同极值缺口
@@ -1267,7 +1267,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用紧支窗强度积分定标及其候选输入、滑动磁幂、非负源合并和同异号场比较 (4)。
 * 范围：复制份数与中心依赖 L。先固定有限 L 取原格极限，再让 L 增长。单位损失的任意小上界通过选取布置常数得到，平方根缺口上界仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md](https://github.com/ACACIA0047/research-atlas-cache/blob/be9e7ac1fdebb9290ca5c08ef8490582507d1cfb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md](https://github.com/ACACIA0047/research-atlas-cache/blob/be9e7ac1fdebb9290ca5c08ef8490582507d1cfb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 有远点时内部位置的线性小窗上盖
@@ -1278,7 +1278,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用内部质量型、移频壳和移回单切线壳的候选前提，限三者共同适用的扇区。一般向量版本要求 u∈Dom M² 并满足原文的内部质量型控制。
 * 范围：单条实际切线、固定测试和截断盒。0<H≤1、h>0，z 在固定紧段。常数可依赖测试、盒及紧段。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L25](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L25)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/law/center.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/e33c9637549e7e8421b1c432dc4802e307006933/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/law/center.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L25](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L25)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/law/center.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/e33c9637549e7e8421b1c432dc4802e307006933/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/law/center.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单面磁荷变分比例等价于整场尺度律
@@ -1300,7 +1300,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用原格比较、局部预测、磁响应恢复与固定倍率保序分解的工作输入。待证的是对 k=2,3 分别有 limsup_{R→∞}J(R,k)>0，并存在一列 R→∞ 使 liminf_{k→∞}J(R,k)≥R^{-o(1)}。
 * 范围：无界倍率先固定粗层格宽分母 R，再让整数倍率 k 趋于无穷。允许慢变振幅。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L7](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L7)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L7](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L7)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 共同最大硬钉容量的伸缩与全律判据
@@ -1311,7 +1311,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用同题另一端的同尺寸全正立方容量与硬钉可加性、正源有序替换及强度积分高阶接触。共同最大容量仍是前提。
 * 范围：D 为有限枚同尺寸、两两有正距、顶点有理的坐标立方之非空并集，各图样尺寸可不同。共同最大点自身有尺度律，公共容量幂适用于全族。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cube.md#归一化及结论](https://github.com/ACACIA0047/research-atlas-cache/blob/53550e6324b02e056b339bef78e6358c904d55a4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cube.md#归一化及结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cube.md#归一化及结论](https://github.com/ACACIA0047/research-atlas-cache/blob/53550e6324b02e056b339bef78e6358c904d55a4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cube.md#归一化及结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 一枚公共平移读数即识别两份场律
@@ -1355,7 +1355,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：全部实际切线各有尺度律。采用局部坐标与法向速度、一步二次式及二维定号或三次型单调函数的候选推导。高维核另需内部图条件。实际谱满足这些条件待证。
 * 范围：判据以一处实际切线的局部谱和邻域为输入，结论针对原格完整 Comparator C。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 保持边际的对角配分差判据
@@ -1366,7 +1366,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：使用全尺度平方泡、严格滑动幂 1/2<a≤b<3/4、双层压力及全矩核强收敛的工作输入。两项强耦合消失检验均待证。
 * 范围：固定盒，先固定 λ 取网格极限，再取强耦合极限。最大值中的切线对可随 λ 变化。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L55](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L55)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/diagonal.md#只在一枚固定盒内缩放正核](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/diagonal.md#只在一枚固定盒内缩放正核)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L55](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L55)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/diagonal.md#只在一枚固定盒内缩放正核](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/diagonal.md#只在一枚固定盒内缩放正核)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 立方内线性读数空间的保分布满射同构决定场律
@@ -1399,7 +1399,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用单源二点商规范、离对角极限、积分算子收敛、粗细取整及两组标号不等式的候选输入。稠密窗每项反复出现并满足支撑及范数增长限制。实际网格的谱条件待证。
 * 范围：一个比较方向和一列成功粗网格即可。内层取任意充分大的整数倍率，前 p−1 个负本征值可失控。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L60](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L60)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-index.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-index.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L60](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L60)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-index.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-index.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### C 失败时同一有限表行在两种分辨率间出现两侧固定差
@@ -1432,7 +1432,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：依赖全尺度严格磁幂和热臂等候选原格结果：20261211-conformal-locality 单元 field/base.md (5) 的固定域报告及插入、stress/local.md 不假设尺度律的约定；20261211-tangent-uniqueness 单元 entropy/mismatch.md 的固定盒密度负矩、rigidity/square.md (3) 的中心化平方、higher/signed.md (2) 的有号投影及全正臂、严格滑动幂与固定盒收敛；本单元 affine/family.md 的空间连续性、affine/contact.md (1)、(5)–(6)、affine/point.md (2)、affine/grid.md 的正实半径衔接；20261211-ising-c4-09 单元 third.md (6) 的三窗界。
 * 范围：免去大观测盒、非尺度轨道、消漂链、跨网格共同二点与额外增长率假设；结论覆盖全部正实格距、全部混合矩与任意确定正归一化（沿用 research-task 唯一性量词复评的换单位论证），不要求纯幂。判据右侧（原格上的符号一致）尚未得到。作者端复读了由局部符号恢复全律与两列均趋无穷的量词，未经独立复核。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#判据](https://github.com/ACACIA0047/research-atlas-cache/blob/854e45b690b98ea376f0bd673ee5d648bb04d96c/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#判据)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#由格上符号到-comparator](https://github.com/ACACIA0047/research-atlas-cache/blob/854e45b690b98ea376f0bd673ee5d648bb04d96c/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#由格上符号到-comparator)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#判据](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#判据)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#由格上符号到-comparator](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/affine/finite.md#由格上符号到-comparator)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 固定两枚异号钉点的符号稳定判据
@@ -1443,7 +1443,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用固定偶极稿的前提，包括两钉稿的分离核、共形提升与径向输入，另用镜奇投影 (1)–(3) 的磁项、两钉稿 (5)–(7) 的混合 Hessian 和对称双光锥 (1)。原格上的符号稳定仍待证。
 * 范围：固定一对原格钉点和同一个无限体积条件律，变化的是整数 R 与测量点。各点表可以有不同的起始半径。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/dipole.md](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/dipole.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/dipole.md](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/dipole.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单条切线的偶磁窗余项判据
@@ -1454,7 +1454,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用单切线选择、热首项、开壳条件独立及同题另一端一般切线上的分离应力等工作输入。
 * 范围：只需在一条实际切线、二幂小尺度和固定内外测试上检验。无需预设该切线有尺度律。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/pair.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/pair.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/pair.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/pair.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 固定全正接线图样的变号判据
@@ -1465,7 +1465,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用非负磁窗双镜布置、同题另一端的同尺寸正钉容量及镜奇磁投影。
 * 范围：同一固定几何整体放大，可仅用顶点公分母的整数倍 R。须排除的是两种具有严格归一余量的符号。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/wired.md#可直接比较的概率](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/wired.md#可直接比较的概率)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/wired.md#可直接比较的概率](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/wired.md#可直接比较的概率)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 高斯窗磁荷定标的双侧共同极值
@@ -1476,7 +1476,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：使用远端磁响应与恢复、非负两团合并 (2)、短点平方及同题另一端从尺度律推出反演的候选输入。
 * 范围：各源对可以分别选取自己的尺度列，上、下极限可用不同列。可仅考察支撑有正距的源对。原格共同极值仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/envelope.md#只问两枚正源的极值](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/envelope.md#只问两枚正源的极值)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/envelope.md#只问两枚正源的极值](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/envelope.md#只问两枚正源的极值)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 二、三倍率上的单向硬钉梯度序等价于 C
@@ -1487,7 +1487,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：用本单元 polar/recover.md 的非负梯度与零面、slope.md (2) 的磁荷斜率、20261211-ising-kac-fold 单元 extremal/capacity.md 的硬钉磁荷及小胞替换 (1)–(7) 与 amplitude.md 的正场远端 (1)、20261211-tangent-uniqueness 单元 transport/charge.md 的远端磁荷；从端点选择回原格用 20261211-ising-c4-10-replica-coupling 单元 hinge/exit.md 的首次退出 (1) 及其所引 20261211-ising-c4-07-radial-comparison 单元 sphere/conjugacy.md 的固定点附近长度候选。
 * 范围：实际硬钉响应的膨胀序仍待证。原稿单条轨道两端经三倍算子的二重极限已补入并重读；核验只覆盖新增推导，未独立核验 07、10 单元的上游。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/polar/order.md#条件定理](https://github.com/ACACIA0047/research-atlas-cache/blob/1576e5778a1b2a94cd33ba1fb63e6b4d1d1d368f/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/polar/order.md#条件定理)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/polar/order.md#条件定理](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/polar/order.md#条件定理)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 单凭单调性与低阶变分上盖不能排除硬钉变分的全部近极值
@@ -1498,7 +1498,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：变分框架依赖 polar/order.md 与 polar/variation.md 的候选前件（20261211-ising-kac-fold 单元的硬钉磁荷与小胞替换、10 单元首次退出、07 单元局部长度等候选链）。
 * 范围：排除的是只用单调性与低阶变分上盖的论证，不否定硬钉序本身，也不影响相关单元原有命题的量词。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/ATTEMPT.md#第十二批](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/ATTEMPT.md#第十二批)（本机，未提交）；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#精确三次幂和一层替换](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#精确三次幂和一层替换)（本机，未提交）；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/polar/variation.md#变分值](https://github.com/ACACIA0047/research-atlas-cache/blob/792f2b43a607e66027f98f5f9d2bf6f9dc1ce93a/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/polar/variation.md#变分值)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/ATTEMPT.md#第十二批](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/ATTEMPT.md#第十二批)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#精确三次幂和一层替换](https://github.com/ACACIA0047/research-atlas-cache/blob/fd81b9769759aef4427cefc4b7c2de2ae40c1de9/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/FORUM.md#精确三次幂和一层替换)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/polar/variation.md#变分值](https://github.com/ACACIA0047/research-atlas-cache/blob/792f2b43a607e66027f98f5f9d2bf6f9dc1ce93a/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/polar/variation.md#变分值)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 一张非高斯格边累积量表在二、三倍率下的余弦检验 C
@@ -1531,7 +1531,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用局部读数的全尺度输入和有号图样磁首项。
 * 范围：逐条实际切线或其固定正倍单位，恢复范围为源所遍历的有界开集。无需预先识别二点核随距离的形状。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 带标磁隙一阶导数的平面律判据
@@ -1542,7 +1542,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用零动量谱隙及其全部输入，读出全律另用单面重建的全部输入、原格赔率比较、翻号偶比较、Wick 上界和单面迹。
 * 范围：磁隙导数取零扰动。标记与中央区域相隔许多短周期，唯一性判据沿指定的柱尺度 a=N²、b=N⁴。各偶阶比值的收敛仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/slope.md#与全律唯一性的等价](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/slope.md#与全律唯一性的等价)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/slope.md#与全律唯一性的等价](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/slope.md#与全律唯一性的等价)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 二次位置时钟首态在缩小半径下回到面磁迹，对全部切线一致
@@ -1553,7 +1553,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：以本单元弱局部性 (exterior/boundary.md)、分离估计与强极限 (exterior/time.md)、梯度比与联合平均 (ground/picone.md、ground/average.md) 及二次时钟稿等候选为输入，另用 20261211-ising-c4-05 的清洁中转 (1)、20261211-tangent-uniqueness 的有号首项、局部余项、滑动幂与计数；结论经与 20261211-tangent-uniqueness、20261211-scale-rigidity 两端交叉核对。
 * 范围：每枚切线的首态陈述，常数对切线一致；不要求首态射线按 $P_t$ 传递，也不要求尺度律。左边的 $v_r$ 并未换成磁点：缩到边界后的强收敛尚不能把正半径首态替换为磁点，这需要射线关系（见 first-state-ray-transport-power-kernels）。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/exterior/record.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/1c567d9e8a9ee5e43d82116b099a7f7830a98521/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/exterior/record.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ground/strong.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/1c567d9e8a9ee5e43d82116b099a7f7830a98521/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ground/strong.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#近面首态与正高度](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#近面首态与正高度)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/exterior/record.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/1c567d9e8a9ee5e43d82116b099a7f7830a98521/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/exterior/record.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ground/strong.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/1c567d9e8a9ee5e43d82116b099a7f7830a98521/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ground/strong.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#近面首态与正高度](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#近面首态与正高度)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 单个非偶阶倒根幂和决定全律并给出 C 的等价判据
@@ -1586,7 +1586,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用分离点矩极限、GKS、Wick 及粗细网格可以任一次序实现两条切线的工作输入。原格所需的矩商下界待证。
 * 范围：有理点与有理权足够，k 为整数，检验在固定开盒及各个固定点数阶上进行。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 一侧正场掩码缺口等价于全律选择
@@ -1597,7 +1597,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用格胞方差规范、严格幂、全正边界臂、GHS、Wick、固定盒传递与局部化工作输入。实际网格的一侧体积次阶缺口仍待证。
 * 范围：增长物理盒、单个粗胞合集和单一正整数强度，格宽分母 R、kR，内层取整数倍率。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#只在一枚增长盒内放置掩码](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#只在一枚增长盒内放置掩码)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#只在一枚增长盒内放置掩码](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#只在一枚增长盒内放置掩码)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单侧压强缺口定量控制高斯窗矩
@@ -1608,7 +1608,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用单掩码比较、严格幂、全正边界臂、GHS 与 Wick 的工作输入。若截断强度 n≤N，在 ε 中另加入充分大常数乘 N^{-8}。原格缺口自身的趋零待证。
 * 范围：有限网格，固定矩阶，使用高斯参考窗及其指定范围的平移。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L61](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L61)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-rate.md#一侧压强缺口控制有限网格的全部高斯窗矩](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-rate.md#一侧压强缺口控制有限网格的全部高斯窗矩)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L61](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L61)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-rate.md#一侧压强缺口控制有限网格的全部高斯窗矩](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-rate.md#一侧压强缺口控制有限网格的全部高斯窗矩)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 固定耦合方向下的轨道端点维数排序
@@ -1630,7 +1630,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用格胞方差规范、分离点矩与严格幂、全正边界单臂上盖、GKS、GHS、Wick 及粗细取整的工作输入。实际原格的方差缺口消失待证。
 * 范围：只需一个差的方向和一列粗格成功，内层为充分大整数倍率。盒边长可按任意指定方式趋于无穷。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L64](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L64)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-variance.md#两层各自知道的重叠](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-variance.md#两层各自知道的重叠)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L64](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L64)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-variance.md#两层各自知道的重叠](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-variance.md#两层各自知道的重叠)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 若每枚实际切线各有尺度律则得 Comparator C（排除慢漂移的条件主稿）
@@ -1641,7 +1641,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：前提一：每一枚实际归一磁切线各自有尺度律。这是主张的出发假设，未证明。前提二：所引工作稿全部成立，包括 20261211-tangent-uniqueness 的整核收敛、交叉比、严格滑动幂、有号首项、局部读数、选择条件与局部漂移；20261211-conformal-locality 的共形提升（ward/sum，使用单枚切线的尺度律）、球面空间、低能谱、无穷远读数、实际原格速度与一步二次式；20261211-scale-rigidity 的周期逼近；以及本单元有限字母报告、解析映射、谱识别、精确报告、局部插入、换元、球面恒等式、有限程代表、单胞修正、解析读出、整闭包与 Artin 逼近、有限维约化等候选步骤。前提三：混合矩、非零性与换单位由 ising 协调区的量词归约（review/uniqueness/README.md）接上。
 * 范围：从“每枚切线各有尺度律”到 C 的这一步本身是有条件的，依赖上列候选前提；新增长链只经同端三份子任务的条件审读（见 FORUM.md 的“独立审读”节），未重核上游长链，未作形式化。只找到一枚有尺度律的切线不够，存在一枚这样的切线也不排除轨道进出；含非尺度协变切线的情形未处理，未建立全局单调函数，也未证明每枚切线有尺度律。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#球面源流与原格解析分块的有限阶共轭](https://github.com/ACACIA0047/research-atlas-cache/blob/9d7e83fb4af9c925b430df71b5f9083583a7f4a2/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#球面源流与原格解析分块的有限阶共轭)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#推论和边界](https://github.com/ACACIA0047/research-atlas-cache/blob/9d7e83fb4af9c925b430df71b5f9083583a7f4a2/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#推论和边界)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/drift/length.md#对实际原格轨道的应用](https://github.com/ACACIA0047/research-atlas-cache/blob/a718bd1f2b427fbf4f4a8881a0b3956a1c6a7545/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/drift/length.md#对实际原格轨道的应用)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#排除慢漂移的条件主稿](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#排除慢漂移的条件主稿)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#球面源流与原格解析分块的有限阶共轭](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#球面源流与原格解析分块的有限阶共轭)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#推论和边界](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md#推论和边界)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/drift/length.md#对实际原格轨道的应用](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/drift/length.md#对实际原格轨道的应用)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#排除慢漂移的条件主稿](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#排除慢漂移的条件主稿)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 一枚非负源分离紧切线集
@@ -1652,7 +1652,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：单切线与紧集的结论采用平方的局部迹、正场读数强度积分及远源局部化工作输入。任意两族版本另采用磁荷符号与两源乘积展开的候选输入，特别是热通道快于两条磁腿的严格幂。
 * 范围：实际方差归一切线的紧集，使用各自原高斯单位。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#单枚非负源分离一条切线与紧集](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#单枚非负源分离一条切线与紧集)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#额外输入下分离任意两族](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#额外输入下分离任意两族)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#单枚非负源分离一条切线与紧集](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#单枚非负源分离一条切线与紧集)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#额外输入下分离任意两族](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#额外输入下分离任意两族)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 预置正场的二点商负谱判据
@@ -1663,7 +1663,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用高斯方差归一、分离点矩与严格幂、GKS、GHS、Wick 和粗细网格取整工作输入。预置窗支撑及各阶导数满足原文的增长条件。实际模型的负谱消失待证。
 * 范围：只施加单一预置源的一种强度，截断盒半边长 log(2+R)，矩阵使用未中心化二点。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L63](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L63)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-source.md#有限矩阵](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-source.md#有限矩阵)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L63](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L63)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-source.md#有限矩阵](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-source.md#有限矩阵)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 退化三点型时的四点全律判据
@@ -1685,7 +1685,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用格上坐标微分、远端投影、径向收缩、分离磁矩等候选推导。尺度协变时还采用同题另一端的共形提升与球面径向传递。两种谱前提在实际模型中均待证。
 * 范围：第一种条件只查一条协变切线。第二种条件要求每条切线各自协变，谱检查仍只需一条。谱计数限于所定义的均值零偶标量子空间。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 随机符号全矩表给出矩商正性
@@ -1696,7 +1696,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：假定所述对称差矩阵在全部有限标集上半正定。矩为互异点的归一切线矩。
 * 范围：指定有序切线对的充分条件。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L62)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-ratio.md#两种有限表)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### C 失败时相对位移谱在伸缩不变测度上有严格正的上积分
@@ -1718,7 +1718,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用局部读数的全尺度输入、有号图样首项、二点相对连续性与一致指数矩的工作输入。
 * 范围：每条切线分别成立，读数是同一个远端响应泛函在一族小源上的值。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L51](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L51)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md#由一个远端磁响应恢复完整场律](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md#由一个远端磁响应恢复完整场律)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L51](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L51)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md#由一个远端磁响应恢复完整场律](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/charge.md#由一个远端磁响应恢复完整场律)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 反向伸缩最优夹角在无尺度律处恰为二阶及 C 失败的轨道平均条件
@@ -1740,7 +1740,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：第二部分以“所有实际切线各自有尺度律”为前提，未证明。依赖紧解析分块、增益校准、仪器收缩及 20261211-tangent-uniqueness 的局部读数 (3)，均为候选推导。
 * 范围：单射对每一枚满足 $D_bX=X$ 的切线逐枚成立，一枚 $b$ 不动的场不要求对其他倍率不动，也不推出其他切线的性质。零弧在相容实条件比空间中，未证明弧上每点都是实际切线；距离界测的是到全部相容不动点的距离，不控制到实际切线集的距离或沿该集的路程。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/fixed.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/24a01d34b7ec3465d28024f3060f402f4b66922c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/fixed.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#解析分块](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#解析分块)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/fixed.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/flow/fixed.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#解析分块](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#解析分块)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 非尺度协变蕴含非零标量外响应
@@ -1762,7 +1762,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：两条不同切线采用所选非零割线窗口、预解式极点界及三点有限部分。一维消漂另采用原格对切线的割线比较及一维消漂稿。全部实际切线的尺度律和所需重数界待证。
 * 范围：三点核约束沿选出的两切线割线子列。一维判据同时使用两切线间与原格对切线的比较。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 逐切线开段无缺陷足以选择整场
@@ -1773,7 +1773,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：上述两个充分条件均待证。采用单条线段公式、单磁谱支撑、对数条带、02 的端点回归、标量支撑和平衡，以及 07 的全体有尺度律时排慢漂移并选定整场的候选桥梁。
 * 范围：型不等式对每条实际切线及偶 Schwartz 测试。无需事先证明磁权概率的支撑覆盖全部切线，也无需预先知道各切线的磁维数。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#本轮研究](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#本轮研究)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/selection.md#每条线段内部无缺陷足以选择整场](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/selection.md#每条线段内部无缺陷足以选择整场)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#本轮研究](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#本轮研究)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/selection.md#每条线段内部无缺陷足以选择整场](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/selection.md#每条线段内部无缺陷足以选择整场)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 尺度律下全律选择失败的外响应维数下界
@@ -1817,7 +1817,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用单面分隔、片迹条件资料、局部投影及其全部输入，另采用完整 OS 重构中平移谱包含于前向光锥的输入。
 * 范围：需要一张面的完整联合律。单面律的跨格选择仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/single.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/single.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/single.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/fk/single.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单个正场读数一致逼近连续函数
@@ -1828,7 +1828,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用正场平均的压力恢复、磁荷和两源三次项候选输入。另要求存在无界整数距离列 r_j 和 U_j>0，使 c≤K_X(r_je₁)/U_j≤C 在紧族上一致；或在二幂距离有共同 U_j>0、ζ>0 及连续 a_X,c_X、c_X>0，使 K_X(2^je₁)=U_j 2^{-ja_X}(c_X+O(2^{-ζj})) 一致成立。
 * 范围：只在满足所述远处轴向二点条件的紧族上，使用原高斯方差单位。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#条件和结论](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#条件和结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#只在一条无界列上可比](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#只在一条无界列上可比)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#条件和结论](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#条件和结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#只在一条无界列上可比](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#只在一条无界列上可比)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 逐切线中点或一阶调和矩的整场判据
@@ -1839,7 +1839,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用单读数选择或一阶调和矩的候选推导及选定整场的上游桥梁。两种符号条件均待证。
 * 范围：符号必须逐条实际切线成立。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 一站、一种强度与固定小开集的互信息选择判据
@@ -1850,7 +1850,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：取 screen/entropy.md 单站稿的原格先验、格边报告与全部条件，其格边链依赖 20261211-tangent-uniqueness 单元的严格滑动幂、格梯度、真图样相对混合与白报告估计及 20261211-conformal-locality 单元的自由半空间接线臂；另用 20261211-tangent-uniqueness 单元 entropy/mismatch.md (4)–(6) 的固定域报告密度、field/zero.md (2) 的 Lee–Yang 配对乘积，20261211-conformal-locality 单元 stress/kernel.md 的分离磁矩实解析性，以及本单元 annulus.md (7)、transfer.md (9)–(10) 的格边环带与转移估计。
 * 范围：所需的原格极限仍待证明；判据只用单条切线上的结论，无需预先的全格距选择。子任务条件证明，作者端复读了局部误差、二元熵与首个不同累积量平方差的证明，未经独立复核。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/screen/profile.md#原格判据](https://github.com/ACACIA0047/research-atlas-cache/blob/e8bc9908bd042ab9c1018e6d6e2eaa8acbb7e429/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/screen/profile.md#原格判据)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/screen/profile.md#原格判据](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/screen/profile.md#原格判据)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 原格稀疏正钉点表的单向有限常数比较足以决定 C
@@ -1872,7 +1872,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用远端磁荷、短点平方的全阶自平均、有号磁首项、正窗整函数阶数、同题另一端的远端严格 Rayleigh 界 (1) 及分离核实解析。均为候选输入。
 * 范围：局部比较用于识别同律。由成对极值到全体共同极值的判据用全空间源，成对测试可要求支撑相隔任意预设距离。原格同时逼近仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L42](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L42)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/touch.md#判据](https://github.com/ACACIA0047/research-atlas-cache/blob/54994a123d69ae446064809dbadcda21fb483918/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/touch.md#判据)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L42](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L42)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/touch.md#判据](https://github.com/ACACIA0047/research-atlas-cache/blob/54994a123d69ae446064809dbadcda21fb483918/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/touch.md#判据)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单条切线上次乘立方容量必为纯幂
@@ -1883,7 +1883,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用 GHS、硬钉传递与平移不变性。次乘前提须同时覆盖正向与反向伸缩。
 * 范围：单条实际切线上的立方容量。无需硬立方动边界可微。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/box-slope.md#盒容量](https://github.com/ACACIA0047/research-atlas-cache/blob/ddffe41eb99ffde528d266e95b1d2407bc5e04a2/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/box-slope.md#盒容量)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L46)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/box-slope.md#盒容量](https://github.com/ACACIA0047/research-atlas-cache/blob/ddffe41eb99ffde528d266e95b1d2407bc5e04a2/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/box-slope.md#盒容量)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 已有热秩一余量不足以达到三次阈值
@@ -1894,7 +1894,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：障碍以已有热秩一正幂余量为输入。径向谱表述沿用共形提升与径向传递的候选输入。
 * 范围：针对单靠已有余量的路线。所需谱阈值和三次小量仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/shell/selection.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 热首项排除于三次增长的外响应空间
@@ -1916,7 +1916,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用三次平移稿的候选设置，原格符号能否稳定仍待证。原文的无分母、几乎处处最终定号版本另用分离核实解析输入。
 * 范围：三组奇偶约束、同一个尺度，无需另选远端。整数 R 可限于该表公分母的倍数。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/triple.md#原格实验](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/triple.md#原格实验)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/ATTEMPT.md#同一条件律上的符号判据)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/triple.md#原格实验](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/triple.md#原格实验)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 倾斜远端磁荷决定整张平面的迹律
@@ -1938,7 +1938,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用固定倍率分解及原格共同变化估计。固定倍率成功子列与无界倍率下界均是待证的原格输入。输运入口亦允许在相应校准前提下使用同权仪器或粗站一枚叶的共同变化量。
 * 范围：R 可为正实数，k 为正整数。2、3 两个倍率可用不同子列。无界倍率条件只需选出一列 R，内层先固定 R。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#怎样从共同变化读出整场)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 两个正场读数的仿射商一致逼近
@@ -1949,7 +1949,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用正场多标读数、两源压力交叉式、两源三次项及共同正因子逼近的候选输入。
 * 范围：任意紧切线族，无需额外的远处轴向二点比较假设。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#没有二点比较时可以取两个读数之商](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#没有二点比较时可以取两个读数之商)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L59)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#没有二点比较时可以取两个读数之商](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-density.md#没有二点比较时可以取两个读数之商)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 固定表面键的总响应比等价于整场选择
@@ -1982,7 +1982,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：以本单元迹多项式投影 (orbit/subspace.md)、压缩应力 (orbit/projected.md)、角估计与三端半整数幂 (tensor/angle.md、tensor/laurent.md)、质量微分型 (global/laurent.md)、截锥损失 (orbit/deficit.md) 等候选稿，以及 20261211-ising-c4-02-entropy 的两光线和式 (sum.md)、截锥式与点波判据、20261211-ising-c4-08-even-spectrum 的截锥判据、径向表示、实子空间等上游候选为前提；不假设整锥标准性，也不假设 $K_*$ 有限。
 * 范围：在不变概率或游走不变测度的平均下陈述，不是逐切线结论；只排除等号支 $K_*=0$，剩余分支 $0<K_*\le+\infty$ 未处理，C 待证。本单元 metric/audit.md 有同端子任务对接口的复算，未重证各自上游，也未在最近邻原格独立建立增广网；研究端仍标为候选。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#命题](https://github.com/ACACIA0047/research-atlas-cache/blob/f69419546a539620dca50da663fb99351765bc61/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#命题)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#总量可以无穷](https://github.com/ACACIA0047/research-atlas-cache/blob/f69419546a539620dca50da663fb99351765bc61/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#总量可以无穷)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/deficit.md#整锥模期望给出虚部的极限](https://github.com/ACACIA0047/research-atlas-cache/blob/4d6cf69a452152fde58731a01c73bd2bab097647/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/deficit.md#整锥模期望给出虚部的极限)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#整锥等号的排除](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#整锥等号的排除)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#命题](https://github.com/ACACIA0047/research-atlas-cache/blob/f69419546a539620dca50da663fb99351765bc61/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#命题)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#总量可以无穷](https://github.com/ACACIA0047/research-atlas-cache/blob/f69419546a539620dca50da663fb99351765bc61/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/equal.md#总量可以无穷)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/deficit.md#整锥模期望给出虚部的极限](https://github.com/ACACIA0047/research-atlas-cache/blob/4d6cf69a452152fde58731a01c73bd2bab097647/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/deficit.md#整锥模期望给出虚部的极限)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#整锥等号的排除](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#整锥等号的排除)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 全正接线方向差分开紧切线族
@@ -1993,7 +1993,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用固定接线稿输入、两团合并 (2)、同题另一端的磁荷相加三次修正 (2) 及硬钉容量恢复。
 * 范围：允许图样由同尺寸、相互分离的有理坐标立方组成。两方向版本使用相应反射约束并避开三张坐标面。归一差沿实现切线的尺度列定义。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/direction.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/direction.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/direction.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/direction.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 零积分小源一致分开两组切线
@@ -2004,7 +2004,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：保留原文引用的零积分场一致分离与热荷分离为候选输入。
 * 范围：可区分性针对切线族。原格排除分离仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#其他端可直接接用的结果](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#其他端可直接接用的结果)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L50)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#其他端可直接接用的结果](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/README.md#其他端可直接接用的结果)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 一条切线无边际标量时的纯幂速度
@@ -2028,7 +2028,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用各阶极点与复参数区域的候选输入。固定阶强标量化另接顶点及 07 余项纪录，其常数未按阶数控制。
 * 范围：光向全类空配对。强标量化限每一固定阶。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 截锥谱投影比较在增广实空间上成立
@@ -2061,7 +2061,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：远尾依赖 20261211-tangent-uniqueness 单元 fk/mixing.md (4) 的图样相对混合与本单元 gradient/layer.md 的分隔面比较；切口与位移谱部分用 relative/README.md 所列前提（含 07 单元消漂候选链）、独立层反射空间与有限域谱演算。
 * 范围：这是对一种证明策略的排除。薄间隙首项比（再缩小二点极限为 $r^{-d}$、$1<d<3/2$ 时比为 $(3-2d)(3d-1)/(3(d+1)(2d-1))>0$）只在几乎处处剂量且该极限为幂时给出，未预设每条列都有幂极限。作者端核对了求导负号、面积归一与非定常平均边界，未作全链独立核验。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#压强符号](https://github.com/ACACIA0047/research-atlas-cache/blob/6ee8d9a0c39f0ace44f26111eaec8b278d535523/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#压强符号)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#两端的量级](https://github.com/ACACIA0047/research-atlas-cache/blob/6ee8d9a0c39f0ace44f26111eaec8b278d535523/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#两端的量级)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#压强符号](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#压强符号)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#两端的量级](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/README.md#两端的量级)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 应力迹取等 W=E²/S 当且仅当该切线有尺度律
@@ -2138,7 +2138,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：以 20261211-ising-c4-08-even-spectrum 的因果分裂与逐侧色散、20261211-ising-c4-02-entropy 的接触式与 $Z,Z_r,\nu$ 约定、本单元任意自旋色散 (global/angle.md)、角向余项 (global/residue.md)、偶扇区无零质量 (massless/README.md) 及软极限 (metric/soft.md) 为输入，所有上游均为候选。
 * 范围：只在伸缩不变概率的平均下推导，不是逐切线陈述。尚未断言所有向量上的零位置原子消失，也未由此消去迹的对数项或 $q_\kappa$；若只有应力三点的压缩色散式，全范数有界性的步骤不可沿用。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/vector.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/55a268a6d58437a3ac83aef9ed9eb6346d90d69f/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/vector.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/contact.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9c114f52ea08eb0c4f3288e2c0d88866dfe12fa0/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/contact.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#全自旋向量主稿](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#全自旋向量主稿)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/vector.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/55a268a6d58437a3ac83aef9ed9eb6346d90d69f/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/vector.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/contact.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9c114f52ea08eb0c4f3288e2c0d88866dfe12fa0/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/contact.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#全自旋向量主稿](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#全自旋向量主稿)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 增广局域网的逐纤维分解
@@ -2160,7 +2160,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用固定极点、全角与换轴位置的候选输入。等虚度强标量化另用 06 双镜展开。一般虚度比及系数仍待查。
 * 范围：固定一阶极点与等虚度设置。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 面切口的同频谐和波保留两种剪切极化
@@ -2171,7 +2171,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用同频调和波、去高端、零旋转及一般光滑剖面的候选推导，须满足各稿的消矩与剖面条件。
 * 范围：同频谐和面切口和满足条件的平滑剖面。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 两种应力真空质量谱的迹差
@@ -2192,7 +2192,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 固定 $\mathbb Z^3$ 最近邻、单位耦合、零场、精确临界、自由边界盒热力学极限的原题，以及 Comparator C，都只涉及自旋场的极限，没有指定格点应力；应力迹二点的长距离衰减不是原题或 C 的一部分，须先从实际磁场切线的分离应力回溯原格代表才能提出。
 
 * 范围：这是对题面与 C 的阅读，不是新的估计。本单元刚开始，所称“现有切线稿给出条件性的 $O(t^{-6})$ 和零判据”出自其它单元（如 20261211-conformal-locality 的 stress/trace），以那些单元的记录为准；小量本身及 C 待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/ATTEMPT.md#三维临界-ising-的应力迹二点](https://github.com/ACACIA0047/research-atlas-cache/blob/99a2ee5a988259e41899d33e1ca407963cb1249b/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/ATTEMPT.md#三维临界-ising-的应力迹二点)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/ATTEMPT.md#三维临界-ising-的应力迹二点](https://github.com/ACACIA0047/research-atlas-cache/blob/c01af4bd5c35864353c8b8d08a5fbe3a1728bac2/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/ATTEMPT.md#三维临界-ising-的应力迹二点)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:46:00+08:00
 
 ### 局部形变响应的远端误差和点态界
@@ -2203,7 +2203,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用切线与格点基本输入中除尺度协变以外的部分，包括欧氏不变性、分离正则性、严格双边幂界、矩紧性、Wick 上盖、碰撞估计、局部似然及错配屏蔽。远端比较保留半径和厚度可比的完整观测壳，并使用原文允许的共同信号、噪声及掩膜耦合。
 * 范围：单条实际切线。局部响应界在任意固定有限 Lᵖ 中，点态界针对球外资料。无需尺度律。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 对数谱长度上的质量能量型
@@ -2235,7 +2235,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用真面移动切口、线段公式、02 磁权概率、标量波及 Mellin 公式的候选输入。分离应力配对另用中点调和矩。反向中点符号及非支撑轨道的处理尚缺。
 * 范围：磁权概率下的平均，仅线段内段，允许任意迹接触参数 a。严格正性前提针对该概率的支撑。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/magnet.md#异侧磁点与线段中点](https://github.com/ACACIA0047/research-atlas-cache/blob/84f76afb4d18896ba02b0e4d49dea3f2b781af09/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/magnet.md#异侧磁点与线段中点)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/magnet.md#异侧磁点与线段中点](https://github.com/ACACIA0047/research-atlas-cache/blob/84f76afb4d18896ba02b0e4d49dea3f2b781af09/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/magnet.md#异侧磁点与线段中点)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 镜面余项的严格比例给出 S(0) > E+e+3p
@@ -2246,7 +2246,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：依赖各篇注明的未独立复核输入，尤其全尺度滑动幂、图样混合、壳条件独立、镜面差商识别、两臂比较及正相磁化率链（riccati.md、order/jump.md）；奇磁三点投影另用 20261211-conformal-locality 单元的任意外记录导数与 20261211-tangent-uniqueness 单元的严格热幂。
 * 范围：只给 $\int A$ 的严格正性及近端信息；尚缺目标式的上盖或 relative/average.md 意义的反向符号，不能把 $\int A>0$ 当作所需下盖。作者端手算复核了若干因子、单位与符号，未经独立复核；量级与比例均未预设纯幂。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#两项主结果](https://github.com/ACACIA0047/research-atlas-cache/blob/3a7158339f86b20b70f960feb16b12ba2af6be63/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#两项主结果)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#核验范围与下一步](https://github.com/ACACIA0047/research-atlas-cache/blob/3a7158339f86b20b70f960feb16b12ba2af6be63/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#核验范围与下一步)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#两项主结果](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#两项主结果)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#核验范围与下一步](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#核验范围与下一步)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 横动量下严格负转移的热波反演
@@ -2257,7 +2257,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用非零横动量两行反演、横动量差与剪切振幅的候选输入。横 Fourier 差为零尚未证明。
 * 范围：同一实际切线，严格负转移。零动量结论使用已扣常数接触的差。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 严格负光向转移磁窗的能量正则性
@@ -2268,7 +2268,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用负光向转移与外磁窗的候选推导及 07 探测器估计。
 * 范围：有界 b 的输入和离零的负转移窗。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 一次与平方重权下的法向配对
@@ -2301,7 +2301,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用零面点共轭及严格幂增益的候选输入。二阶横权项的识别尚缺。
 * 范围：零面磁点与指定的法向一阶热正规化。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 零面薄层的光向应力交换
@@ -2312,7 +2312,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用光向应力薄层及锐时势的候选输入。另列的压缩算子下盖要求同号异点质量上盖。
 * 范围：光向薄层、零面及相反调制的指定能量图。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 磁矩平方点过程的零频结构因子夹在 E²/(E−e) 与 V 之间且超出 E 至少 e+3p
@@ -2334,7 +2334,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用实核候选输入，要求 K≥R^{(1+β)/2+η} 且纵窗消去固定个数的矩。
 * 范围：所选调制尺度和两楔读数，未取无界波极限。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 跨面反射范数给出迹预算
@@ -2399,7 +2399,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用远面投影的候选构造。必要增长以两磁窗的内段缺陷非零为前提。
 * 范围：单条实际切线、远平面逆质量迹和两磁窗的线段内部读数。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 反向伸缩双层压强的二阶系数等于 9(P−W)/2
@@ -2421,7 +2421,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：短距存在协变极限，点迹首项分别满足 d<2 或 d<3/2，首项限制尚未得到。采用短距端局部作用的候选输入。
 * 范围：给定轨道的短距端及局部面场或体场。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 双磁窗低光向输出的严格幂上界
@@ -2432,7 +2432,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用双磁软输出与严格降频候选推导。
 * 范围：限定的局域光滑输入和两维能量频带。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 闭场的类空交换与应力三点配对
@@ -2454,7 +2454,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用倾楔、负转移、磁场能量图的共同候选输入。两侧差需在 a≤R^{3/2}、b≤L 的压缩中有 C(1+L)^mR⁻γ 上盖，1≤L≤R^{1/4}。零阶纵窗版本使用待核的小纵频上盖。
 * 范围：单条实际切线，固定磁场乘积与零面横支撑严格类空。结论为高阶能量图上的衰减，非零弱极限尚未得到。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 径向时间截断的应力修正项
@@ -2509,7 +2509,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用基本格点输入、实际欧氏切线及其双边幂界、局部微分与单元响应、双重替换、列和、去噪、任意磁阶接触、原格实现及分离核等候选推导。平移归一化取局部单位参数 Δ₀=0。
 * 范围：极限分布和同一磁子列上的实现。张量与磁腿有接触公式，多张量结论限张量支持相互分离。张量相互碰撞的全套接触分布尚未构造。这是带平移荷的极限应力及其平移 Ward 响应，不是逐格精确守恒的格点应力；ward、contact、lattice 各步不预设尺度律。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/stress/lattice.md#同一磁场子列上的原自旋插入](https://github.com/ACACIA0047/research-atlas-cache/blob/bfd893c33f478c950ea937e5325a8fc712d54ad9/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/stress/lattice.md#同一磁场子列上的原自旋插入)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#局部应力)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/stress/lattice.md#同一磁场子列上的原自旋插入](https://github.com/ACACIA0047/research-atlas-cache/blob/bfd893c33f478c950ea937e5325a8fc712d54ad9/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/stress/lattice.md#同一磁场子列上的原自旋插入)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 横向能量支撑的保真空条件期望
@@ -2520,7 +2520,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用横向支撑代数、真空积及有序窗的候选输入。
 * 范围：闭集上的精确支撑和有序横窗。张量嵌入的满射性及近似支撑的定量界尚未得到。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 零切向动量无迹剪切的双侧界
@@ -2544,7 +2544,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用有限图分段传回及逐对配平与正交补全的工作输入。每端两层产品律、同层两端键相同且实场有序。分段速率有界，在段初按历史选定；正权边两端必须同块。
 * 范围：有限读标和有限确定时间分割，分块及速率可适应历史。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L34](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L34)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/project.md#报告与下盖](https://github.com/ACACIA0047/research-atlas-cache/blob/e86b4b5c86b9a7ef2eb59bdaeba7764fde36ed91/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/project.md#报告与下盖)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L34](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L34)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/project.md#报告与下盖](https://github.com/ACACIA0047/research-atlas-cache/blob/e86b4b5c86b9a7ef2eb59bdaeba7764fde36ed91/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/project.md#报告与下盖)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 相邻读数分裂合并的方差预算
@@ -2555,7 +2555,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定倍率共同聚点，X≠Y，磁单位比趋于正值。采用规则复制、远端传递、有限探针及原格工作输入。两层磁荷各自在正参考荷的 1/2 至 2 倍内，近邻相对差 O(1/N)，旧预算 E_r≤K/δ，0≤ψ_r≤1 且相邻差≤8/N。固定 K 充分大，ξ 充分小。
 * 范围：一步复制，先固定旧表、有限读数与参数，再选充分大的新半径。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L42](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L42)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/split.md#一步需要保持的量](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/split.md#一步需要保持的量)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L42](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L42)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/split.md#一步需要保持的量](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/split.md#一步需要保持的量)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 有限仿射组合的中心单元余量
@@ -2577,7 +2577,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用格胞规范、原格工作输入、确定性观测流及二值转换的工作论证。两层为独立三维最近邻临界零场自由态，各按自身方差单位施加同一非零非负光滑紧支窗的 ±f 倾斜。
 * 范围：充分大整数 R、任意整数倍率 k 和 0<p≤1。抽样表先给定再优化并取抽样平均，体窗可与表分离。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L41](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L41)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/sparse.md#任意强度稀疏表上真实自旋的同翻下盖](https://github.com/ACACIA0047/research-atlas-cache/blob/615574e7729eb99e270be5381fb3e63be2e7a238/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/sparse.md#任意强度稀疏表上真实自旋的同翻下盖)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L41](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L41)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/sparse.md#任意强度稀疏表上真实自旋的同翻下盖](https://github.com/ACACIA0047/research-atlas-cache/blob/615574e7729eb99e270be5381fb3e63be2e7a238/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/sparse.md#任意强度稀疏表上真实自旋的同翻下盖)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 全阶配准保留一对权并确定极限曲线
@@ -2588,7 +2588,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：在固定测量立方、固定共同聚点列上，存在 ρ>0 使全磁响应等式对所有充分小的非负光滑紧支源成立。采用高斯梯度、两表对称路径、磁荷恢复和反射分裂工作输入。
 * 范围：固定旧表后取每次复制的半径极限，允许真站及固定正强度二值叶。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L29](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L29)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/match.md#一对权的精确保留](https://github.com/ACACIA0047/research-atlas-cache/blob/15387fa6f369f9dddd5e5ac047d435b4d05a8d9b/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/match.md#一对权的精确保留)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L29](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L29)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/match.md#一对权的精确保留](https://github.com/ACACIA0047/research-atlas-cache/blob/15387fa6f369f9dddd5e5ac047d435b4d05a8d9b/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/match.md#一对权的精确保留)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 固定角带上的严格差与伸缩固定判据
@@ -2632,7 +2632,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：存在无尺度律切线，并采用中心反号半差的候选推导。反向上盖尚缺。
 * 范围：同一原格上逐次选出的同心环及有界磁读数。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 反对称局部化给出真正的高斯校正密度
@@ -2643,7 +2643,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用极限梯度、正磁荷密度、各槽连续性与逐槽投影的候选输入。对角通道强度 α_i≍√δ，权比 a/b 落在固定正紧区间。
 * 范围：固定旧表的一步规则复制极限，费用只读逐标和。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L15](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L15)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cutoff.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/15387fa6f369f9dddd5e5ac047d435b4d05a8d9b/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cutoff.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L15](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L15)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cutoff.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/15387fa6f369f9dddd5e5ac047d435b4d05a8d9b/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cutoff.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 任意实场下的极端交叉比
@@ -2665,7 +2665,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用整胞传回、网格历史上盖和单枚粗叶校准的工作输入。两层各按真实方差单位受同向 ±f 倾斜，同端独立。
 * 范围：R 为充分大的整数，k 为任意正整数。真实量读取完整单位盒内每个粗胞的一枚叶和指定细子胞。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L10](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L10)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/balance.md#子胞和观测强度](https://github.com/ACACIA0047/research-atlas-cache/blob/47d9d3ea3e78d6f2ca4e64e63198ac52ef786ffb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/balance.md#子胞和观测强度)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L10](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L10)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/balance.md#子胞和观测强度](https://github.com/ACACIA0047/research-atlas-cache/blob/47d9d3ea3e78d6f2ca4e64e63198ac52ef786ffb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/balance.md#子胞和观测强度)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 双层压强可微点上局部偶律不依赖格距、盒宽与外接线
@@ -2698,7 +2698,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用原格网格、字典序费用、图割最优性、固定倍率树与滑动幂工作输入。两端以共同正窗作正负倾斜，仪器噪声给定原图后独立。
 * 范围：第一种读法覆盖单位盒完整粗胞的全部细胞，保序在仪器边际上。第二种仅要求粗叶有序，固定倍率时历史可从固定半径开始。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L50](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L50)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#完全同权的二值差](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#完全同权的二值差)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#一枚粗站观测叶](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#一枚粗站观测叶)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L50](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L50)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#完全同权的二值差](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#完全同权的二值差)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#一枚粗站观测叶](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/calibrate.md#一枚粗站观测叶)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 逐级校准后两份报告的仪器差按 b^(-ζ) 收缩
@@ -2764,7 +2764,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用固定物理胞输运连续性、相同倾斜端点设定及图割工作输入。允许两张实际切线异律。
 * 范围：共同子测度在有界开盒 D 内计量，保序约束作用于全空间两层。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L46](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L46)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation-cut.md#切线的共同子测度和差场的全变差输运](https://github.com/ACACIA0047/research-atlas-cache/blob/36b8fa4cb896898c3dccc6216df7fe414e13b79f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation-cut.md#切线的共同子测度和差场的全变差输运)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L46](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L46)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation-cut.md#切线的共同子测度和差场的全变差输运](https://github.com/ACACIA0047/research-atlas-cache/blob/36b8fa4cb896898c3dccc6216df7fe414e13b79f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation-cut.md#切线的共同子测度和差场的全变差输运)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 同心角分数的全半径极限
@@ -2797,7 +2797,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：在固定倍率的共同聚点列上，两层归一磁响应匹配至 2m−1 阶并在 2m+1 阶首差，m≥2，ρ>0。采用联合下盖、首差、逐槽投影、一维主值和三近一远的候选输入。
 * 范围：δ↓0、jδ^{m+1}→∞、jδ^{m+2}≤c₁，c₁ 固定充分小。每个有限终深可重新选择实际半径。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L13](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L13)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/coefficient.md#两枚张量](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/coefficient.md#两枚张量)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L13](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L13)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/coefficient.md#两枚张量](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/coefficient.md#两枚张量)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 窄比值窗口的有限时间二元分裂
@@ -2808,7 +2808,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用窄区间漂移、粗分裂、理想读数和系数工作输入，m≥2、ρ 为低阶配准比例、Λ_* 由三次与首差张量给出。父读数归一投影平方和≤K/δ，K 固定并满足粗分裂归纳。固定 0<ε<Λ_* 与充分大的 T，再令 δ 小。
 * 范围：固定窗口与扩散时间。真实表在有限终深可把绝对值期望下盖逼近到任意小误差，并精确保留质量平均。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/window.md#一次二元分裂的目标](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/window.md#一次二元分裂的目标)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L49](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L49)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/window.md#一次二元分裂的目标](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/window.md#一次二元分裂的目标)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 临界数字表的真实同翻保持固定比例
@@ -2819,7 +2819,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用原格工作输入、稀疏表确定性流、数字表、外场变化与后验行和的候选前提。体窗 f 固定非负、非零、光滑、紧支。
 * 范围：固定正整数倍率 k，仅在选出的几何尺度 R=B^n 和数字表上计数。允许同步平移。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 临界数字表的磁化方差障碍
@@ -2830,7 +2830,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用数字表各级的二点与计数工作输入，R=B^n、|E_n|g_R²≍1。
 * 范围：只涉及该类真格面数字表及其非负权。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#信息量的缺口](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#信息量的缺口)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L14)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#信息量的缺口](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/critical.md#信息量的缺口)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 窄权比区间的一步磁荷展开
@@ -2841,7 +2841,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：归一磁响应匹配至 2m−1 阶而在 2m+1 阶首差，m≥2。r′=zw′，−w′ 有固定正下界，w,r 具有所需固定阶光滑界。采用理想参数读数、驻点更新、导数方差校准和张量系数的工作输入，固定有限等体积胞分区并满足驻点稿给定的高斯曲线方差与弱导数界。
 * 范围：固定紧参数区间的一步理想高斯更新。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L19](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L19)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/drift.md#两种小量](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/drift.md#两种小量)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L19](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L19)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/drift.md#两种小量](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/drift.md#两种小量)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 切线间最坏磁荷比由二点比控制
@@ -2863,7 +2863,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用固定域和单格二阶识别、三次方向、三次速度上盖与法向定号。外圈系数另用逐格三次变化、近对配平及三次外圈。随机局部掩膜的二阶传递、两近点低谱相消、球截断下的余项换序及更换数据格的边界待复核。
 * 范围：多项式识别限于可实现方向。系数公式限于所列退化三点型和小局部增量的比较子列。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 有限非负源磁荷的三次容量
@@ -2874,7 +2874,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用分离合并的模型和候选输入。
 * 范围：任意有限非负源，比较常数对点数、几何和场强一致，允许正无穷强度。将全部递增局部读数缩限为这类源缺少依据。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/capacity.md](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/capacity.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L47)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/capacity.md](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/capacity.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 逐站膨胀前后的实际合并损失
@@ -2885,7 +2885,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用任意多团合并的分离条件、截断势表示、原格三次容量 (7) 与滑动磁幂。
 * 范围：同一原格上的逐站膨胀，源可为非负实场或全正硬钉，允许原损失任意小。比较量是实际合并损失。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/potential.md#逐站膨胀](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/potential.md#逐站膨胀)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/potential.md#逐站膨胀](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/potential.md#逐站膨胀)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 整条缝外高通投影的渐近实性
@@ -2896,7 +2896,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用 11 长带接合、07 竖条投影等候选前提。高角弥散的排除另用 06 两根零旋转及固定角强紧性。磁系数选择待证。
 * 范围：固定虚度比的实高通余项及整条缝外联合投影。高角结论要求所用归一列的强紧性。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 单条切线附近过快反向趋近的排除
@@ -2907,7 +2907,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：零与三之间的偶立方标量谱仅含热态。采用反向轨道的候选推导，进一步的根约束另需所列非退化条件。
 * 范围：单条切线附近的反向轨道及指定的快趋近情形。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 有限磁矩的二倍与三倍差控制各阶速度
@@ -2918,7 +2918,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用原格幂精度导数上盖、迹窗、奇磁投影统一余量、远端偶混合、峰列构造与双向径向谱、两磁系数与逐环微分、整体变形单射性。恢复固定题面单位的全律另用原格探针论证与有号图样奇投影。共同候选输入包括全尺度平方泡、严格滑动幂界、接线臂、内点比较与错配屏蔽。速度估计不预设实际切线有尺度律。dⱼ→0 和绝对可和分别是附加充分条件，原文尚无可和估计。
 * 范围：同一原格。有限表只在二幂尺度取样，比较倍率 2、3。上盖适用于每组固定、两两分离的光滑紧支磁窗和任意固定偶阶，奇阶恒零。有限表及其阶数尚未显式给出。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/variation/speed.md#有限个原格磁矩的两种倍率差控制全部阶的速度](https://github.com/ACACIA0047/research-atlas-cache/blob/7c23033755bf080dc40073b9b228779c73afa9c6/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/variation/speed.md#有限个原格磁矩的两种倍率差控制全部阶的速度)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#固定原格的比较](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#固定原格的比较)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/variation/speed.md#有限个原格磁矩的两种倍率差控制全部阶的速度](https://github.com/ACACIA0047/research-atlas-cache/blob/7c23033755bf080dc40073b9b228779c73afa9c6/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/choice/variation/speed.md#有限个原格磁矩的两种倍率差控制全部阶的速度)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#固定原格的比较](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#固定原格的比较)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 有限热强度整缝的严格分离
@@ -2940,7 +2940,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定整数倍率 k≥2 的共同聚点列，在固定立方上磁响应匹配至 2m−1 阶而在 2m+1 阶首差，m≥2。沿用精确费率的候选输入。
 * 范围：每个终深重选实际原格半径，在非负权的任一有界集上一致。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L22](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L22)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/finite.md#有限重标度时间的整条同翻费用曲线](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/finite.md#有限重标度时间的整条同翻费用曲线)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L22](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L22)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/finite.md#有限重标度时间的整条同翻费用曲线](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/finite.md#有限重标度时间的整条同翻费用曲线)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 指定首差下的同翻精确费率
@@ -2951,7 +2951,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定倍率 k≥2 的共同聚点列，ρ>0，m≥2，磁响应匹配至 2m−1 阶，在下一奇阶首差。两真标起步，真实体窗非负、非零、光滑、紧支且与测量立方保持正距。采用衰减系数、窄区间漂移、有限时间控制、粗分裂、驻点更新、理想读数及磁荷投影等候选输入。
 * 范围：δ↓0，jδ^{m+1}→∞、jδ^{m+2}≤c₁，c₁ 固定充分小。先定终深及光滑控制参数，再选实际半径。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L35](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L35)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/rate.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/rate.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L35](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L35)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/rate.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/rate.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 首差奇阶决定复制表同翻的指数阶
@@ -2962,7 +2962,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定共同聚点列、测量立方、两枚真标种子和 ρ>0，m≥2。采用联合下盖、相邻合并及有限反射游走的候选输入。
 * 范围：每个终深选取实际半径。上盖适用于任意有限终深，所列下盖有额外终深限制。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L21](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L21)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/escape.md#同表两向指数](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/escape.md#同表两向指数)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L21](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L21)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/escape.md#同表两向指数](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/escape.md#同表两向指数)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 固定增幅的任意终深与首项损失
@@ -2973,7 +2973,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定倍率共同聚点列，m≥2，ρ>0，磁响应匹配至 2m−1 阶。采用高斯正校正、精确费率、形状曲率、早时损失和分层替换的候选输入。首差用于费率结论，真实体窗须非负、非零、光滑、紧支并与测量立方有正距。Λ_* 为三次张量与首差张量给出的 √(κζ)/(2π)。
 * 范围：δ 充分小，每个有限终深重选实际原格表。过渡结论对 z 的固定有界集一致。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L17](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L17)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/depth.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/15387fa6f369f9dddd5e5ac047d435b4d05a8d9b/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/depth.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L17](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L17)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/depth.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/15387fa6f369f9dddd5e5ac047d435b4d05a8d9b/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/depth.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 逐阶消失不足以封闭角带差
@@ -2995,7 +2995,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：以 20261211-ising-c4-02-entropy 的单磁输入规范、20261211-conformal-locality 的适配质量与一次波类空检验、20261211-ising-c4-08-even-spectrum 的真菱形磁偶极与记录 (1)–(4)、20261211-ising-kac-fold 的真局域硬截断、20261211-c4-06-exterior-response 的零阶直接法，以及本单元跨切线紧性 (massless/transfer.md) 等候选输入为前提。
 * 范围：每个固定阶 $j$ 分别成立，常数 $C_j$ 随阶数的增长未控制，单有各固定阶的幂误差不足以把无穷幂级数移过 $q\to\infty$；系数与真实磁二点的关系、真实磁维数及压力符号均待证，未推出 C。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/266baaed64243a249d4428ab6372f9f26231a973/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#收束](https://github.com/ACACIA0047/research-atlas-cache/blob/266baaed64243a249d4428ab6372f9f26231a973/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#收束)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#等虚度及近局域性](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#等虚度及近局域性)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/266baaed64243a249d4428ab6372f9f26231a973/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#收束](https://github.com/ACACIA0047/research-atlas-cache/blob/266baaed64243a249d4428ab6372f9f26231a973/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/pole/record.md#收束)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#等虚度及近局域性](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#等虚度及近局域性)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 固定物理剖分的真实输运值连续
@@ -3006,7 +3006,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用网格单位、图割费用的保序最优性、固定盒高斯噪声密度的原格工作输入。
 * 范围：物理剖分保持有限且固定。两张格宽可以不同步、无固定倍率，原格胞按实际交体积积分。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L26](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L26)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/limit.md#端点与费用](https://github.com/ACACIA0047/research-atlas-cache/blob/36b8fa4cb896898c3dccc6216df7fe414e13b79f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/limit.md#端点与费用)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L26](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L26)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/limit.md#端点与费用](https://github.com/ACACIA0047/research-atlas-cache/blob/36b8fa4cb896898c3dccc6216df7fe414e13b79f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/limit.md#端点与费用)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 任意固定倒根幂和有相对上盖时排除最优比趋一
@@ -3028,7 +3028,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用 07 方片谱隙、严格壁臂和有界传递候选输入。删缝另用 07 倾棱与唯一性工作稿的固定输出候选估计。
 * 范围：每个固定带宽，删缝适用于固定 d>1 的定宽远缝。本单元讨论页已更正：沿定宽带完整输出平方和的一般版本只覆盖一维增长的中心列，早先的整平面说法已撤回。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/FORUM.md#2026-12-12-0207-pst--定宽远缝](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/FORUM.md#2026-12-12-0207-pst--定宽远缝)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/FORUM.md#2026-12-12-0207-pst--定宽远缝](https://github.com/ACACIA0047/research-atlas-cache/blob/7c5ee094e57d4eeb8f8b60316b5f3184f17dc546/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/FORUM.md#2026-12-12-0207-pst--定宽远缝)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 固定波的一阶小余项无法直接用于横向大推进
@@ -3061,7 +3061,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用分层替换、规则表试验、原格磁荷及点核估计的工作输入。两个通道强度均为正且充分小，旧表两层分数方差为正。
 * 范围：固定旧表及叶强度后让下一步半径趋于无穷。散度约束可按多项式测试，只要求两项合起来成立。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L23](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L23)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/gradient.md#约定与结论](https://github.com/ACACIA0047/research-atlas-cache/blob/e05bf6966aaffa1692a12b21e25e34cdeebe5351/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/gradient.md#约定与结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L23](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L23)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/gradient.md#约定与结论](https://github.com/ACACIA0047/research-atlas-cache/blob/e05bf6966aaffa1692a12b21e25e34cdeebe5351/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/gradient.md#约定与结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 方向和单个谱的收敛不足以控制 Hardy 交
@@ -3082,7 +3082,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：μ^-(x)μ^+(y)≤μ^-(x∧y)μ^+(x∨y) 对所有 x,y 成立，并满足所述半范数分解。
 * 范围：有限维有限链输运。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L54](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L54)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/cut.md#定理](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/cut.md#定理)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L54](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L54)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/cut.md#定理](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/cut.md#定理)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 矩形上下边中点的比较
@@ -3115,7 +3115,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定 0<δ<1、固定基数和间隙，每级数字数介于 2 与基数平方之间。使用通常梯度与磁荷分支的候选输入、三近一远等原格工作输入和充分小的体窗倾斜。
 * 范围：仅限制先独立生成两层速度再取小者的下盖方法。整表可乘固定整数倍率。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L9](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L9)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/activation.md#可以任意选择的层级](https://github.com/ACACIA0047/research-atlas-cache/blob/bbec75aa64ff170b109c36e333ce2b5929d3496f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/activation.md#可以任意选择的层级)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L9](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L9)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/activation.md#可以任意选择的层级](https://github.com/ACACIA0047/research-atlas-cache/blob/bbec75aa64ff170b109c36e333ce2b5929d3496f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/activation.md#可以任意选择的层级)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 整体积分能检出两磁系数为零的边际标量
@@ -3148,7 +3148,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用原格接线臂上盖、二点上下盖与滑动幂、任意实场比较及带鬼点的预测余项工作输入。
 * 范围：1≤r≤L/8，L 不超过格宽倒数。适用于任意已读表保序计划，误差只计局部钉。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L27](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/local.md#一层的确定性比较](https://github.com/ACACIA0047/research-atlas-cache/blob/615574e7729eb99e270be5381fb3e63be2e7a238/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/local.md#一层的确定性比较)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L27](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/local.md#一层的确定性比较](https://github.com/ACACIA0047/research-atlas-cache/blob/615574e7729eb99e270be5381fb3e63be2e7a238/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/local.md#一层的确定性比较)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 一条尺度协变切线附近的停留时间
@@ -3159,7 +3159,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：只给参考切线 Q 尺度律。采用固定模型 Taylor 与三次余项，p=3 时另用局部二阶识别与三次外圈。内部轮廓与返回分别用对应候选推导。两磁方向消去另需立方容量共同最大点。原格最终始终停留在该邻域尚未得到。
 * 范围：给定单条参考切线的充分小邻域及选定停留区间。B 依赖 c、Q。原格另有起始时间下限，端点距离至多取对数时间的一半。反复外出返回与更快的单侧趋近仍开放。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#只固定一条有尺度律的切线](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#只固定一条有尺度律的切线)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#只固定一条有尺度律的切线](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#只固定一条有尺度律的切线)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 低阶磁荷配准下的联合下盖
@@ -3170,7 +3170,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定 k≥2，X_R⇒X、X_{kR}⇒Y 且 b_{kR}/b_R→λ>0，b_R 为格胞磁密度归一因子的倒数。固定立方内 D^{2h+1}Q_X(0)=ρ^{2h}D^{2h+1}Q_Y(0)，1≤h<m，m≥2、ρ>0。采用标记投影、一次规则复制、二阶矩阵迭代与相应原格工作输入。真实窗与测量立方有正距，并为非零非负光滑紧支。
 * 范围：δ↓0，jδ^{m+2}≤c₁，每个有限终深可重选全部半径。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L36](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L36)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/ratio.md#磁荷匹配与表](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/ratio.md#磁荷匹配与表)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L36](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L36)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/ratio.md#磁荷匹配与表](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/ratio.md#磁荷匹配与表)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 最大磁荷放大率的渐近指数
@@ -3203,7 +3203,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：使用两团相对合并、同题其他端的相邻环带 (4)–(7) 及同盒合并下盖 (1)。
 * 范围：团数、直径与强度可各异，允许全正硬钉。每对中心的距离须至少为两团支撑半径较大者的充分大固定倍数。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cluster.md](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cluster.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cluster.md](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/cluster.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 全排名近等列在固定根区间内的根数必趋无穷
@@ -3247,7 +3247,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：参考切线边际重数不变。采用固定模型的一次 Taylor、虚拟一次变分、固定模型二次型、读出变化及三次余项的候选输入。
 * 范围：共同局部窗口中的二倍一步变化，使用参考切线自身的三点型和中心化报告。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格的二阶变化)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 双窗重定标后二倍伸缩的一步二次式
@@ -3269,7 +3269,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用外片时钟和单块探测的候选推导。
 * 范围：外部识别为弱识别，强紧性尚缺。重抽误差限于一列横线。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 抛物角域与对侧半平面的条件期望界
@@ -3291,7 +3291,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用 band/plate.md (2)–(3) 的判别输入：band/four.md (1)–(3) 所用 intertwine/momentum.md (2)、(6) 的动量解析、fisher/carrier.md (4)–(5) 的三窗融合与磁谱比较，以及 band/mesh.md (1) 的原格传递；上游含 20261211-tangent-uniqueness 单元的全尺度泡、正边界臂、一般与翻号偶混合、开壳条件独立、错配屏蔽等候选推导。
 * 范围：不用联合熵、后验估计或薄壳耦合上界；只识别二、四阶，不当作完整 C（完整判据需多张共振平板与 07 单元消漂链）。现有上盖为 $O(\epsilon^{2+\delta})$，不足 $o(\epsilon^3)$；平均下盖表明仅对白场分别求平方误差之和无法证明 $o(\epsilon^3)$，下一步须用两份真实非高斯先验的共同信息。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/one.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/854e45b690b98ea376f0bd673ee5d648bb04d96c/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/one.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#先读判别端](https://github.com/ACACIA0047/research-atlas-cache/blob/854e45b690b98ea376f0bd673ee5d648bb04d96c/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#先读判别端)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/one.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/854e45b690b98ea376f0bd673ee5d648bb04d96c/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/one.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#先读判别端](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/README.md#先读判别端)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 周期柱零模分离与低动量单粒子带
@@ -3302,7 +3302,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：零模分离使用柱谱平方腿比较及其全部输入。单粒子带另采用任意长宽比零动量分离。
 * 范围：周期边界及所列动量和相对第一磁隙的能量范围。常数对长宽比一致。两边同时放大的极限仍待选择。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/zero.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/zero.md)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/particle.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/particle.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L31-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/zero.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/zero.md)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/particle.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/particle.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 共面磁矩与交错截断矩的逐边单调性
@@ -3324,7 +3324,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：另用原格历史、平面迹收敛、单面恢复整场及面磁荷短点配对等候选输入。伸缩结论还要求倍率 2、3 的正上极限，原文未证。
 * 范围：固定整数倍率和 δ>0，端点是完整三维体场，费用在一枚坐标真格面上计。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 真格面同翻比独立耦合多一个正幂
@@ -3335,7 +3335,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：同向非零非负光滑体窗倾斜。采用稀疏表工作输入和基础估计中的原格二点、接线臂上盖及 1/2<a≤b<3/4 的滑动幂。
 * 范围：固定整数倍率、正整数 R，只在一枚坐标面计数，端点为完整三维产品律。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L31)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/plane.md#两边的界)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单面矩母函数和零强度接缝检验
@@ -3368,7 +3368,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：有限图非负鬼边强度。采用正场双流计数、GHS、GKS 与删根式工作输入。
 * 范围：多标计数在有限图使用，读数可经自由耗尽延伸。逐键单调比较在同一图上进行。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#有限图上的计数和单调性](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#有限图上的计数和单调性)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L58)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#有限图上的计数和单调性](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-current.md#有限图上的计数和单调性)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 对角白噪声通道的正磁荷密度
@@ -3379,7 +3379,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用高斯梯度构造的工作输入，通道为对角，0<α_i≤C√δ，δ 充分小，全尺度磁幂上端 b_*<3/4。
 * 范围：密度与导数估计在相应测度下几乎处处成立。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L32](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L32)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/posterior.md#所需密度](https://github.com/ACACIA0047/research-atlas-cache/blob/15387fa6f369f9dddd5e5ac047d435b4d05a8d9b/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/posterior.md#所需密度)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L32](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L32)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/posterior.md#所需密度](https://github.com/ACACIA0047/research-atlas-cache/blob/15387fa6f369f9dddd5e5ac047d435b4d05a8d9b/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/posterior.md#所需密度)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 正源最坏放大率与二点核的比较
@@ -3401,7 +3401,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定共同聚点列，磁响应匹配至 2m−1 阶、在 2m+1 阶首差，m≥2。固定 0<θ_X,θ_Y≤1 且 λθ_Y/θ_X=ρ，λ 为原格磁单位比，ρ 为配准比例。采用分层旧表替换、系数、窄区间漂移和窗口读数的候选输入。
 * 范围：每个有限终深选实际半径，对 z 的任一固定紧集一致，结论在微分远端单位下。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L20](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L20)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/early.md#公式](https://github.com/ACACIA0047/research-atlas-cache/blob/e05bf6966aaffa1692a12b21e25e34cdeebe5351/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/early.md#公式)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L20](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L20)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/early.md#公式](https://github.com/ACACIA0047/research-atlas-cache/blob/e05bf6966aaffa1692a12b21e25e34cdeebe5351/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/early.md#公式)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 二次复制时间的双权扩散曲线
@@ -3412,7 +3412,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定 k≥2 的共同聚点列和测量立方，采用有限时间曲线、反射游走及上游原格工作输入。末次真实费用另用体窗传回工作输入。
 * 范围：任一有限二次时间与非负权有界集，终深给定后选实际半径。长期式是所得扩散曲线的时间极限。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L39](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L39)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/semigroup.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/e05bf6966aaffa1692a12b21e25e34cdeebe5351/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/semigroup.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L39](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L39)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/semigroup.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/e05bf6966aaffa1692a12b21e25e34cdeebe5351/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/semigroup.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 邻近尺度协变切线的球壳割线极点界
@@ -3423,7 +3423,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用两律局部范数或加强范数、固定盒报告观测精度、有限域归一密度差紧性、球壳传递和三壳条件协方差残差。单极点结论另需重数局部最小。
 * 范围：共同极限附近选定的两列实际切线及子列极限，壳内分离固定测试。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#邻近切线的谱比较)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 变基数表的反射游走同翻上盖
@@ -3434,7 +3434,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用相邻合并及其候选输入，两切线不同且磁单位比有正极限，体窗与测量立方有正距。0<δ_i≤1、δ_i↓0，且 δ_{i+⌈4δ_i^{-2m}⌉}≥c₁δ_i 对充分大 i 成立。两向界另用单层速度的 Fisher 下盖输入。
 * 范围：固定整数倍率和选定聚点列，每个有限终深可重选实际尺度。费用在所构造的表上计数。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L48](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L48)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/walk.md#结论与层级](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/walk.md#结论与层级)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L48](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L48)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/walk.md#结论与层级](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/walk.md#结论与层级)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 正源反复微观替换使所有固定排名倒根平方同步平移
@@ -3456,7 +3456,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：每对匹配不交，所测站有严格正的鬼键，停时共同量估计用到匹配站入射键强度上界。固定倍率原格应用采用网格、正磁窗和单站响应工作输入，还须证明固定预算停时的空间平均沿一列有正上极限。
 * 范围：有限图精确保留端点边际。固定倍率应用沿所选粗格列，尚需对侧观测预算控制。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L56](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L56)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-clock.md#停止以前累积的竖键](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-clock.md#停止以前累积的竖键)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L56](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L56)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-clock.md#停止以前累积的竖键](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-clock.md#停止以前累积的竖键)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 同一格距上两份有界减键权的三项等价
@@ -3478,7 +3478,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用磁迹窗口及全格热传递的候选推导。弱接缝与有序图的远图样、有号磁窗比较分别采用对应输入。
 * 范围：整面同幅减键，原磁单位下的一枚正窗。两侧全部预测独立及固定降幅下体律分离尚开放。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#其它跨尺度比较](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#其它跨尺度比较)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#其它跨尺度比较](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#其它跨尺度比较)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 边际割线的四点有限部分约束
@@ -3489,7 +3489,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：相比较的实际切线均具尺度律，采用多球预解式、同时留数和四点有限部分的候选推导。两项重数均须局部常数。
 * 范围：邻近尺度协变实际切线的割线方向。有限部分在三个互异固定外点各自作球挖孔。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三点型退化后的检验)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 分段报告传回允许逐胞先聚合
@@ -3500,7 +3500,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：每端两层产品律，同一层两端键相同、实场逐站有序。每站至多读一次。每个读标的全部入射耦合和加两端原场绝对值较大者至多 L。使用两站保序耦合公式。
 * 范围：有限图和有限读标边际。固定 L,T 时，普通报告与原站归一最优值的正下界、趋零及对数衰减首阶一致。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L38](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/segment.md#普通报告与有界读数](https://github.com/ACACIA0047/research-atlas-cache/blob/e86b4b5c86b9a7ef2eb59bdaeba7764fde36ed91/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/segment.md#普通报告与有界读数)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L38](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/segment.md#普通报告与有界读数](https://github.com/ACACIA0047/research-atlas-cache/blob/e86b4b5c86b9a7ef2eb59bdaeba7764fde36ed91/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/segment.md#普通报告与有界读数)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 分层旧表使高斯输入矩阵从起点正定
@@ -3511,7 +3511,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用一次复制与逐槽投影的候选前提，各层独立，叶给定两格后独立且固定 0<θ_X,θ_Y≤1。
 * 范围：用于高斯替换的中间观测和最终和表费用，允许 θ_i=1 的真站。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L40](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L40)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/separate.md#证明中增加的资料](https://github.com/ACACIA0047/research-atlas-cache/blob/e05bf6966aaffa1692a12b21e25e34cdeebe5351/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/separate.md#证明中增加的资料)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L40](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L40)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/separate.md#证明中增加的资料](https://github.com/ACACIA0047/research-atlas-cache/blob/e05bf6966aaffa1692a12b21e25e34cdeebe5351/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/separate.md#证明中增加的资料)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 共同短距极限的磁荷商次序与负值界
@@ -3544,7 +3544,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用轴向复制的场单位和布置，采用同题其他端的双流删根 (2) 与零场四点上盖 (1)，均为候选输入。
 * 范围：等距、有限振幅、固定大小支撑。一般有号源给误差上界。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/replica.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9fb3873dce65b554880b132d646fe250d3c53502/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/replica.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L45)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/replica.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9fb3873dce65b554880b132d646fe250d3c53502/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/replica.md#结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 整体单轴实压强凸性不能直接给出逐根排序
@@ -3555,7 +3555,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：band/axis.md (1) 采用 20261211-tangent-uniqueness 单元 fk/sharp.md 的锐时间面分隔与半群候选输入（只用强连续可逆保正 Markov 半群）。二态反例来自 20261211-c4-01-dilation-order 单元 rank/band.md 的实际场两胞计算，本单元在交流页接受并核对其量级。
 * 范围：排除的是“由整体实压强凸性直接推出逐根序”的推理，不排除另行证明的单根估计。(1) 也不把正实外场的比较改成符号确定的磁化率比较，三轴分开的联合凸性未给三轴同时变动时的凸性。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束](../../../research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束)（本机，未提交）；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#回到磁面](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#回到磁面)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/FORUM.md#2026-12-12-0010-pst-讨论收束)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#回到磁面](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/band/axis.md#回到磁面)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 单端条件均值独立使共同质量消失
@@ -3566,7 +3566,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：两端在扩大的固定盒上的参考切线密度二范数、以及 H 在单位盒的期望质量均有统一上盖。采用固定倍率平滑、凸探针及相对混合的工作输入；热浴应用取区间独立平衡初值或时齐耦合的平衡态。
 * 范围：每条实际切线、固定单位盒及二幂剖分，两种端点条件分别足够。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L57](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L57)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-contact.md#盒内质量的接收条件](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-contact.md#盒内质量的接收条件)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L57](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L57)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-contact.md#盒内质量的接收条件](https://github.com/ACACIA0047/research-atlas-cache/blob/6cb89dfb6cdba7ff9fb1272be88afdc3b0ad9b5d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/dynamics-contact.md#盒内质量的接收条件)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单一先验内的报告替换、零动量缺口与近饱和不能当作跨格距唯一性
@@ -3576,7 +3576,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 以下本单元结果都只在单一先验切线内部成立或只给定性正量，不能当作 Comparator C 所需的跨格距唯一性：单一先验下的格边报告替换（posterior.md）、零动量后验 Fisher 信息的严格缺口（zero.md：$\delta\le tb_X(t)\le1-\delta$ 只说明比例严格在零与一之间，未知是否趋于唯一常数）、正跨层磁相关（intertwine/realize.md）、收缩频带或球壳上的近饱和耦合（intertwine/THIRD.md、intertwine/FOURTH.md，近饱和频集体积下盖仍随容差趋零）。较早稿中的一般线性修正下界已由体积稿（seam/volume.md）加强。
 
 * 范围：这是交接页的失效与限制提醒，不否定这些结果本身。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/HANDOFF.md#失效与限制](https://github.com/ACACIA0047/research-atlas-cache/blob/b3e6925ff3b4331c180c3a4e91e504ebd37e2b71/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/HANDOFF.md#失效与限制)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/HANDOFF.md#失效与限制](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/HANDOFF.md#失效与限制)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
 
 ### 格站与格胞方差归一换算
@@ -3587,7 +3587,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用原格比较中的全尺度二点比较与方差估计。
 * 范围：任意趋于无穷的正实 R。格站和格胞的比较针对固定 Schwartz 窗。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L16](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L16)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/mesh.md#允许任意大的整数倍率](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/mesh.md#允许任意大的整数倍率)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L16](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L16)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/mesh.md#允许任意大的整数倍率](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/mesh.md#允许任意大的整数倍率)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 小剂量比下任意两条切线的相位比较与加鬼首根精确最坏比
@@ -3609,7 +3609,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用任意强度稀疏表与旧钉局部传回的工作输入。固定整数倍率及非负非零光滑紧支体窗，两层各按自身规范作同向 ±f 倾斜。
 * 范围：0<p<q≤1，1≤r≤R/K，K 固定充分大。旧计划可依赖已读表，先于后续标签抽样选定。结论对抽样和耦合取平均。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L11](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L11)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/batch.md#传递整个邻域的响应](https://github.com/ACACIA0047/research-atlas-cache/blob/615574e7729eb99e270be5381fb3e63be2e7a238/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/batch.md#传递整个邻域的响应)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L11](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L11)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/batch.md#传递整个邻域的响应](https://github.com/ACACIA0047/research-atlas-cache/blob/615574e7729eb99e270be5381fb3e63be2e7a238/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/batch.md#传递整个邻域的响应)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 有限二分能量正源的严格倒根序
@@ -3642,7 +3642,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用一次规则复制及其上游工作输入。固定倍率共同极限，λ>0，体窗非零非负光滑紧支并与实际测量立方有正距，通道强度 h≤h₀ 充分小。
 * 范围：固定有限旧表及本步参数后取新半径极限，常数可依赖聚点、倍率、体窗和立方。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L43](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L43)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/terminal.md#从任意固定旧表开始](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/terminal.md#从任意固定旧表开始)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L43](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L43)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/terminal.md#从任意固定旧表开始](https://github.com/ACACIA0047/research-atlas-cache/blob/b4a63d966daf4c7e352bcdccebfdc6fc863187b4/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/terminal.md#从任意固定旧表开始)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 磁荷梯度次项读取热荷
@@ -3653,7 +3653,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：使用孤立远腿、热秩一及同题另一端的多盒公式 (2)。
 * 范围：逐条实际切线及其任意固定正倍数，未选定尺度律时也适用。固定支撑盒和固定零场方差上界内有一致严格幂误差，一般 Schwartz 源允许误差常数依赖源。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/read.md](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/read.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/read.md](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/read.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 平铺临界表兼有正同翻比例与有界方差
@@ -3664,7 +3664,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用数字表、后验行和及临界表常数下盖的工作输入，固定倍率与同向正负体窗。
 * 范围：所选平铺真格面表，细层同步乘固定倍率。方差估计与同翻下盖对 m,n 一致。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/tile.md#方差与下盖](https://github.com/ACACIA0047/research-atlas-cache/blob/bbec75aa64ff170b109c36e333ce2b5929d3496f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/tile.md#方差与下盖)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/tile.md#方差与下盖](https://github.com/ACACIA0047/research-atlas-cache/blob/bbec75aa64ff170b109c36e333ce2b5929d3496f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/tile.md#方差与下盖)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 总变差等价不足以传递无界费用
@@ -3675,7 +3675,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：稀疏实验的比较沿用同题另一端整表等价 (3) 和直方图费用的规则位置、稀疏强度、支撑及远端条件。
 * 范围：障碍针对无界费用及只有总变差等价的比较。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L48)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 原格平移分数的配对幂精度
@@ -3686,7 +3686,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用有限格稿、候选有号次高斯估计与区域相对密度界。格盒在 s 单位中的半宽至多 s^ε，掩膜有界且统一分片复杂度。
 * 范围：有限格盒内指定低模配对。未积分分数的无权范数仍使用早期稿的对数精度。无需尺度律。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#原格伸缩与维数三的标量)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 固定与合并实现两站最佳共同翻号
@@ -3697,7 +3697,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：同一图、两端有序实场，两个不同站尚未固定，允许已有固定站和合并站。
 * 范围：有限图、给定已知历史的一对站。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L53](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L53)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/contract.md#实现为共同报告](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/contract.md#实现为共同报告)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L53](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L53)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/contract.md#实现为共同报告](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/contract.md#实现为共同报告)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 双变量角窗的 Gram 核极限
@@ -3719,7 +3719,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：固定 k≥2 的共同聚点列、测量立方、两枚真标种子和有正距的非负光滑紧支体窗。磁响应匹配至 2m−1 阶，m≥2；上盖另需下一奇阶不同。采用联合下盖与首差上盖候选输入，初始 d 固定充分小。
 * 范围：增幅规则固定，每个有限终深可重选实际半径，常数对终深一致。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L33](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L33)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/profile.md#同一批原格表的估计](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/profile.md#同一批原格表的估计)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L33](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L33)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/profile.md#同一批原格表的估计](https://github.com/ACACIA0047/research-atlas-cache/blob/5b023a579fd5527497b10e541a160fcb3ef38695/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/profile.md#同一批原格表的估计)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 自由壁逐层磁响应恢复全格平面矩
@@ -3730,7 +3730,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用自由壁偶通道三次量级、半环带正消息收缩、单键与整层位移标定和逐层恢复的候选输入。
 * 范围：固定最近邻临界原格，使用全格平面磁窗或有自由面缓冲的支撑。总响应的跨格宽选择仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/bb97a01bd9d749e3e5bbd514b29b0c99d83be55e/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/result.md#可复用的结论与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#自由壁与全场选择)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 固定比例间距下的两团三次合并损失
@@ -3741,7 +3741,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用非负源合并、同异号场比较 (4) 与完整环带输入，使用 GHS。
 * 范围：允许源支撑盒的半径与间距只相差固定倍数，允许两源强度悬殊。常数可依赖几何比例。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md#相距固定比例时的三次损失](https://github.com/ACACIA0047/research-atlas-cache/blob/be9e7ac1fdebb9290ca5c08ef8490582507d1cfb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md#相距固定比例时的三次损失)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L43)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md#相距固定比例时的三次损失](https://github.com/ACACIA0047/research-atlas-cache/blob/be9e7ac1fdebb9290ca5c08ef8490582507d1cfb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/array.md#相距固定比例时的三次损失)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 整胞高斯报告传回只损一个对数
@@ -3752,7 +3752,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用整胞比较、一致集中、有序边界相对投影和二点空间梯度的工作输入，两层在各自方差单位下同向作 ±f 倾斜。
 * 范围：充分大的 R 和任意整数 k≥1，常数与 k 无关。此加强估计沿用额外输入。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L28](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L28)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/log.md#整胞高斯报告传回真实自旋只损一个对数](https://github.com/ACACIA0047/research-atlas-cache/blob/36b8fa4cb896898c3dccc6216df7fe414e13b79f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/log.md#整胞高斯报告传回真实自旋只损一个对数)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L28](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L28)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/log.md#整胞高斯报告传回真实自旋只损一个对数](https://github.com/ACACIA0047/research-atlas-cache/blob/36b8fa4cb896898c3dccc6216df7fe414e13b79f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/log.md#整胞高斯报告传回真实自旋只损一个对数)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 独立整胞高斯报告的十五次幂传回
@@ -3763,7 +3763,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用网格比较与有序报告路径局部协方差缺口的工作输入。固定非零非负光滑紧支体窗，端点在各自真实方差单位下同向倾斜，且同端两层独立。
 * 范围：适用于任意整数倍率、充分大 R 和单位盒中任意非空完整粗胞批次。细站逐站独立加噪。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L12](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L12)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cell.md#单位与结论](https://github.com/ACACIA0047/research-atlas-cache/blob/47d9d3ea3e78d6f2ca4e64e63198ac52ef786ffb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cell.md#单位与结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L12](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L12)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cell.md#单位与结论](https://github.com/ACACIA0047/research-atlas-cache/blob/47d9d3ea3e78d6f2ca4e64e63198ac52ef786ffb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/cell.md#单位与结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ## 二点函数
@@ -3809,7 +3809,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用非高斯子列稿 §2–6 的设定与输入，接入接线单臂、非负补偿场、多壳预算、内点 Harnack 及整盒加强的带尾命中 (7)。带尾命中的指数须与选取轮次无关。
 * 范围：任意 1≤r≤R。全尺度版本使用整盒命中。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 偶频带上盖给出纯幂二点聚点
@@ -3830,7 +3830,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 在三维最近邻单位耦合临界零场无限格自由态中，令 G(x)=E[σ₀σₓ]，Qᵣ 为最大范数半宽 r 的格盒，qᵣ=G(⌊r⌋e₁)。则盒易感率 ∑_{x∈Qᵣ}G(x) 与 r³qᵣ 同阶。
 
 * 范围：针对原格盒和这里写出的盒和定义。原文另用 χᵣ 表示 r³qᵣ。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L14](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L14)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L14](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L14)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 半空间条件二点的平方平均
@@ -3852,7 +3852,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用 02 平衡测度、光线两侧距离比与质量分辨的候选输入。距离比非零另需全律唯一性失败。
 * 范围：距离比结论为平衡测度下的加权异侧抽样结论。质量尾结论允许无穷总质量。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 首态射线若按物理时间传递，则单枚切线有精确幂核
@@ -3874,7 +3874,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用固定点系数及红外检验的候选输入。推广到有固定点作短距聚点的一般轨道需要 06 的严格异点判据和待证测度上盖。非固定聚点集需待证的磁权短长度质量上盖。
 * 范围：公式适用于具有整场尺度律的实际切线。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 平面翻号梯度与条件协方差
@@ -3896,7 +3896,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用数字表与外场变化的工作输入。允许先验以三维非负体窗 X_P(f) 作 e^{b′X_P(f)} 倾斜，|b′|≤1。
 * 范围：0<t≤t₀。P 至少为完整表边长且与之固定倍可比，也适用于固定倍率细层。估计为全表和报告平均。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L37](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L37)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/row.md#临界稀疏表上后验行和的可积缺口](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/row.md#临界稀疏表上后验行和的可积缺口)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L37](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L37)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/row.md#临界稀疏表上后验行和的可积缺口](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/row.md#临界稀疏表上后验行和的可积缺口)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 半空间两内点的条件协方差
@@ -3918,7 +3918,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用双域分离稿的一致域、分歧域实臂设置及其输入，并用磁首项的远端线性系数。
 * 范围：分离比例满足所列下界，比较常数对 |z|∞/t 一致。允许单独送远 z，适用时无需先选尺度律。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/far-leg.md](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/far-leg.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/far-leg.md](https://github.com/ACACIA0047/research-atlas-cache/blob/d342bc05ce6983ffb8670ba1dbc7c77b5422834a/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/far-leg.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 真长度平方的全质量谱读出
@@ -3929,7 +3929,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用真长度的全质量谱候选构造及 03 的抛物线乘子。低质量负图的排除和第二零点的排除待证。
 * 范围：磁权直积分的质量谱结论。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 负转移窗的低输出平方和
@@ -3940,7 +3940,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用低光向输出和线段端点的候选输入。
 * 范围：低输出细带及端点标度。线段中点符号仍待证。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 保留真实磁单位的法向调制误差
@@ -3951,7 +3951,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用法向间隙候选估计。未调制二阶波的门槛另用 07 分环结果。
 * 范围：指定法向调制误差及其未调制二阶波版本。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 有序双层的逆谱序与压强对高斯参照的严格剩余
@@ -3973,7 +3973,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用稀疏比较的原格工作输入和任意实场两点比较，滑动幂为 1/2<a₀≤b₀<3/4。体窗固定非零非负光滑紧支，每站至多观测一次。
 * 范围：0<ε≤ε₀、R≥ε^{-1}。路径可依赖两端记录及额外信息。k 有固定上盖时允许近距及对角。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L16](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L16)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/deficit.md#任意有序高斯报告路径上的局部协方差缺口](https://github.com/ACACIA0047/research-atlas-cache/blob/47d9d3ea3e78d6f2ca4e64e63198ac52ef786ffb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/deficit.md#任意有序高斯报告路径上的局部协方差缺口)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L16](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L16)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/deficit.md#任意有序高斯报告路径上的局部协方差缺口](https://github.com/ACACIA0047/research-atlas-cache/blob/47d9d3ea3e78d6f2ca4e64e63198ac52ef786ffb/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/deficit.md#任意有序高斯报告路径上的局部协方差缺口)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 外点对半盒壁图样的灵敏度
@@ -4006,7 +4006,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：使用原格二点上下盖、c(r/R)^b≤√(q_R/q_r)≤C(r/R)^a、1/2<a≤b<3/4，以及单步相对梯度的工作输入。
 * 范围：确定性的几何尺度真格面表，可整体乘固定正整数倍率，常数允许依赖倍率和基数。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L18](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L18)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/digit.md#计数与行和](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/digit.md#计数与行和)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L18](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L18)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/digit.md#计数与行和](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/digit.md#计数与行和)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 平面两站对数交叉比的平方平均
@@ -4038,7 +4038,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 在三维最近邻临界零场模型中，设 a_R⁺ 为半宽 R 格盒的内顶点边界全钉正时的中心磁化，a_R 为无限自由 FK–Ising 中原点连到该边界的概率。两者均与无限格自由态的轴向二点平方根 g_R=E[σ₀σ_{⌊R⌋e₁}]^{1/2} 同阶。
 
 * 范围：全尺度原格结论。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 线性预测余项的正路径上盖
@@ -4049,7 +4049,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：使用任意有场背景下的有场差比较与 FKG。
 * 范围：有限图，w 可属于已读表，表内行和无小量限制。无限自由态的有限表可按自由耗尽取得。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L30](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L30)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/path.md#已读自旋的线性预测余项有一条正的两步路径上盖](https://github.com/ACACIA0047/research-atlas-cache/blob/615574e7729eb99e270be5381fb3e63be2e7a238/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/path.md#已读自旋的线性预测余项有一条正的两步路径上盖)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L30](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L30)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/path.md#已读自旋的线性预测余项有一条正的两步路径上盖](https://github.com/ACACIA0047/research-atlas-cache/blob/615574e7729eb99e270be5381fb3e63be2e7a238/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/path.md#已读自旋的线性预测余项有一条正的两步路径上盖)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 正竖键双层的长程有序与增长自由盒的磁化平台
@@ -4071,7 +4071,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用点数消去、穿孔管、团内探测及双样本估计的候选输入。系数离一为额外未证条件，反向上盖待证。
 * 范围：给定切线的两处精确位置及其穿孔邻域。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 纯噪声场下的胞内二点一致集中
@@ -4082,7 +4082,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用局部缺口的三维原格输入、有序边界相对投影和三点梯度的乘积论证。场为纯高斯噪声。α>0、缓冲倍数与 c_*>0 固定。
 * 范围：有限维估计，0<ε≤ε₀，常数对 k 和观测子集一致。k 在固定有界范围时可包含近对和对角。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L45](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L45)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/uniform.md#所需的一致性](https://github.com/ACACIA0047/research-atlas-cache/blob/36b8fa4cb896898c3dccc6216df7fe414e13b79f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/uniform.md#所需的一致性)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L45](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L45)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/uniform.md#所需的一致性](https://github.com/ACACIA0047/research-atlas-cache/blob/36b8fa4cb896898c3dccc6216df7fe414e13b79f/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/uniform.md#所需的一致性)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 同一稀疏报告下远场扰动的二点均方估计
@@ -4093,7 +4093,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用数字表、接线臂与有号首项、任意实背景赔率比较、远端磁荷上盖及相对实际边界差的有号投影，均为工作输入。两组有限支撑有序实场可含单侧相容硬钉。观测表包含 U,V 并满足统一计数上盖，其余观测站与 U∪V 距离至少 10r_{n−1}。
 * 范围：0<t≤t₀，报告可由任一真实先验产生，在同一报告值下比较。估计是块平均均方，允许共同外钉。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L47](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L47)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation.md#两份先验与同一份报告值](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation.md#两份先验与同一份报告值)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L47](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/INDEX.md#L47)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation.md#两份先验与同一份报告值](https://github.com/ACACIA0047/research-atlas-cache/blob/2545a696c1ab5fc386a0104c98a2d991c1c55f76/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/transport/bridge/variation.md#两份先验与同一份报告值)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单侧共同极值固定二点与两种响应核
@@ -4104,7 +4104,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：沿用高斯磁荷定标的设定、偏序与候选输入，此单侧推导不调用反演。另以孤立远腿、热秩一及归一热响应为待复核输入。
 * 范围：三阶磁荷导数是带一条归一无穷远腿的四点连通量。结论覆盖定标后的全部实际切线。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/one-side.md](https://github.com/ACACIA0047/research-atlas-cache/blob/54994a123d69ae446064809dbadcda21fb483918/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/one-side.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L44)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/one-side.md](https://github.com/ACACIA0047/research-atlas-cache/blob/54994a123d69ae446064809dbadcda21fb483918/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/one-side.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单条切线的线段缺陷反演
@@ -4126,7 +4126,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：使用子列稿的谱与尺度比较、有限图四点不等式、场紧性、排除 Coulomb 长窗的两类谱及四点刚性输入，以及全尺度平方泡下增长。
 * 范围：任意起终半径 1≤r≤R。结论是滑动界，正则变化和磁指数存在性仍未确定。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 平方边际分支上高温侧的磁化率、泡图与相关长度指数
@@ -4148,7 +4148,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：二阶外幂界沿用热秩一的全尺度前提。盒边界采用热乘积、偶混合与无根双臂、小盒命中、局部 Harnack 及严格滑动磁幂。原文所述应力替代证法另以镜奇首项、热双臂准乘、分离应力和平移公式为待复核输入。
 * 范围：全宽比较 1≤r≤R。严格小于二指热尺度的滑动幂上界，热指数存在性未预设。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/21619913760b4605bc8c68721c88357983ca271d/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/wedge.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/wedge.md)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/scale/boundary.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/scale/boundary.md)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/thermal-bound.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/thermal-bound.md)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/REFERENCE.md#L20-L27)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/wedge.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/thermal/wedge.md)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/scale/boundary.md](https://github.com/ACACIA0047/research-atlas-cache/blob/176765b935e662a20e33dddc35752164c423705c/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/scale/boundary.md)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/thermal-bound.md](https://github.com/ACACIA0047/research-atlas-cache/blob/8ae28ad0585d09ce6b663215d1d19955343c0cb8/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/defect/thermal-bound.md)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:04:26+08:00
 
 ### 单枚切线上两磁点对完整向量交换的一维压缩
@@ -4159,7 +4159,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：以 20261211-conformal-locality 的两横窗、端点剖面、换轴不变性、内段配对与线段公式，本单元单切线质量波 (orbit/fiber.md)，以及 20261211-ising-c4-02-entropy 的单切线向量式 (1)–(3) 为候选输入。
 * 范围：单枚切线上的压缩标量等式，没有把 $\zeta$ 认作两原子的普通共同谱向量；形状本身不能决定 $P$，尚未得到令 $P$ 恒零的等式或严格界，仍缺单项的符号。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#结果](https://github.com/ACACIA0047/research-atlas-cache/blob/4d6cf69a452152fde58731a01c73bd2bab097647/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#结果)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#限制](https://github.com/ACACIA0047/research-atlas-cache/blob/4d6cf69a452152fde58731a01c73bd2bab097647/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#限制)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#两点压缩与有标记的热浴](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#两点压缩与有标记的热浴)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#结果](https://github.com/ACACIA0047/research-atlas-cache/blob/4d6cf69a452152fde58731a01c73bd2bab097647/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#结果)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#限制](https://github.com/ACACIA0047/research-atlas-cache/blob/4d6cf69a452152fde58731a01c73bd2bab097647/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/line.md#限制)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#两点压缩与有标记的热浴](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#两点压缩与有标记的热浴)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 非零内段缺陷迫使二点邻域质量下界
@@ -4170,7 +4170,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用二点分布邻域的候选估计，前提为该切线有非零内段缺陷。
 * 范围：逐条切线、正长度上的二点剖面区间及其 ε 邻域。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 同一竖线上两点的条件协方差平方平均
@@ -4236,7 +4236,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用单磁质量与真长度、单条线段公式。对距离 x>0、切口比例 0<w<1，波 F 满足 2wF_{wx}−(xF)_{xx}−xF_{tt}=0，F(w,x,0)=−wD(x,w)，F_t(w,x,0)=0，D 是按距离乘权的开段缺陷。F 在 t=0 附近为一阶连续可微的分布族。由负频插入与标量 Lorentz 变换得到该物理波及初值的衔接待核。
 * 范围：单条实际切线与所列负转移波的分布反演。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/wave.md#从余弦零点到整个磁质量轴的反演](https://github.com/ACACIA0047/research-atlas-cache/blob/492905b2958218749e2d348f5bfa40551b1480e9/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/wave.md#从余弦零点到整个磁质量轴的反演)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/wave.md#从余弦零点到整个磁质量轴的反演](https://github.com/ACACIA0047/research-atlas-cache/blob/492905b2958218749e2d348f5bfa40551b1480e9/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/light/wave.md#从余弦零点到整个磁质量轴的反演)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 弱齐次正场的热首项和原格增量
@@ -4269,7 +4269,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：采用窄窗压缩、切口两侧相等及所引近零质量紧性的候选输入。
 * 范围：逐条实际切线，仅 b>0。正长度处的二点邻域问题仍开放。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ## 共形与旋转
@@ -4370,7 +4370,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：以该切线 $X$ 自身的尺度律为前提。以 20261211-conformal-locality 的共形提升（ward/sum，使用该切线的尺度律）、球面空间 (2)–(3)、低能谱与无穷远读数为候选输入，另用本单元精确报告、微分与投影稿；关键一步把外投影低能系数为零的局部读数残差转成仪器微分。
 * 范围：只控制这一枚切线处的线性化，不假定、也不推出其他实际切线的尺度律，不给非线性流的定号。原稿称此链仍需独立审读。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#紧解析映射在尺度协变切线处的非收缩谱](https://github.com/ACACIA0047/research-atlas-cache/blob/a718bd1f2b427fbf4f4a8881a0b3956a1c6a7545/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#紧解析映射在尺度协变切线处的非收缩谱)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#谱结论](https://github.com/ACACIA0047/research-atlas-cache/blob/a718bd1f2b427fbf4f4a8881a0b3956a1c6a7545/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#谱结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#径向谱识别](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#径向谱识别)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#紧解析映射在尺度协变切线处的非收缩谱](https://github.com/ACACIA0047/research-atlas-cache/blob/a718bd1f2b427fbf4f4a8881a0b3956a1c6a7545/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#紧解析映射在尺度协变切线处的非收缩谱)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#谱结论](https://github.com/ACACIA0047/research-atlas-cache/blob/a718bd1f2b427fbf4f4a8881a0b3956a1c6a7545/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/spectrum/value.md#谱结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#径向谱识别](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#径向谱识别)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 截锥共轭型与径向保楔的算子核条件
@@ -4403,7 +4403,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：该切线平移、旋转、反射不变且对每个 a>0 有 a^Δ X(a·) 与 X 同律。采用欧氏不变和分离正则、基本尺度比较、矩紧性和 Wick 上盖、全尺度平方泡与严格滑动上幂、全正臂、有号场端面比较、错配屏蔽、镜面折叠、碰撞估计、条件似然、分层变形、单元替换及求和的候选输入。
 * 范围：只在一条已具尺度律的实际切线上，变换后的测试位于远离极点的开集。不需预先构造应力或选定原格收敛速度。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/9f2d2468201cb9edce5514ca5c1521af82c42926/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ward/sum.md#尺度协变的磁场切线满足特殊共形-ward-恒等式](https://github.com/ACACIA0047/research-atlas-cache/blob/c9e92109f634514b4db27c347f0f1dc40b7b2a10/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ward/sum.md#尺度协变的磁场切线满足特殊共形-ward-恒等式)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ward/sum.md#尺度协变的磁场切线满足特殊共形-ward-恒等式](https://github.com/ACACIA0047/research-atlas-cache/blob/c9e92109f634514b4db27c347f0f1dc40b7b2a10/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ward/sum.md#尺度协变的磁场切线满足特殊共形-ward-恒等式)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
 ### 单条实际切线的模平移与伸缩协变
@@ -4499,7 +4499,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 范围：未假定 $\chi_t$ 在每个剂量有限（每个剂量的有界性由 riccati.md 与 order/jump.md 另给）。仅限同切线同格同单位的辅助双层。独立复核只覆盖式 (8) 中鬼点作外根的用法（核对 $N\ge10L$、块至 $4L$、壳从 $2N$ 开始），其余步骤与上游未经独立复核。
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/order/sum.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9bae0020e32b15927bd59880d020122a9affbecf/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/order/sum.md#结论)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
-* 核验：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/FORUM.md#2026-12-12-0005-pst--讨论收束](https://github.com/ACACIA0047/research-atlas-cache/blob/2a6385f79a43285862d35ed44a3ed9dce583c183/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/FORUM.md#2026-12-12-0005-pst--讨论收束)
+* 核验：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/FORUM.md#2026-12-12-0005-pst--讨论收束](https://github.com/ACACIA0047/research-atlas-cache/blob/502462a74b1c2c5f37c154bcb4776e8585e459dc/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/FORUM.md#2026-12-12-0005-pst--讨论收束)
 
 ### 右楔平移后再作实 boost 仍满足半圈等式
 
@@ -4520,7 +4520,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：以 20261211-ising-kac-fold 的实时间磁网、楔模与圆盘识别、半壳计算与中间因子（含其所用 20261211-tangent-uniqueness 的锐面分隔、平面条件赔率与开壳分隔），20261211-ising-c4-08-even-spectrum 的伸缩搬运、实空间低能投影、齐次波消去、极端配对与实空间对偶，以及单纤维版所需的 20261211-tangent-uniqueness 整核、任意共同实场赔率、片迹与重采样投影为候选输入；连续自旋用 Longo–Morinelli–Rehren 定理 9.3 排除。未用 20261211-ising-c4-08-even-spectrum 关于应力截锥系数为零的待证前件。
 * 范围：逐枚切线成立，不要求场律满足尺度律；本身不证明 C。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/f89a2caaab862f29b2369d2b2628cd2feee59108/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#任意单纤维版本](https://github.com/ACACIA0047/research-atlas-cache/blob/f89a2caaab862f29b2369d2b2628cd2feee59108/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#任意单纤维版本)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#任意单纤维版本](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/massless/README.md#任意单纤维版本)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 末次报告条件均值校正下的相对熵恒等式
@@ -4605,7 +4605,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 
 * 条件：以 20261211-ising-kac-fold 的乘积分解 (3)、(10)–(11)、远距上界 (3)、(7)、中间因子 (2) 与真面条件赔率 (3)，20261211-conformal-locality 的严格贴壁臂 (1)，以及 20261211-tangent-uniqueness 的有号首项与全尺度幂为候选输入。
 * 范围：逐枚切线成立，不预设尺度律，不限于翻号偶代数，没有条件区；与光锥条件信息的差别仍待克服。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/information.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9c114f52ea08eb0c4f3288e2c0d88866dfe12fa0/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/information.md#结论)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/information.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/orbit/information.md#结论)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 全格格边差分报告在切线上等效为白噪声报告
@@ -4884,7 +4884,7 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 在排除实际切线内部位置概率的单原子层（即证明 $\ker\kappa_X=0$）时，旧推理仅凭对楔交换就把两侧场等同，并直接把它局域于有限段；这一推理失效。单原子排除改走有界 Weyl 差商与双波（见 single-atom-layer-excluded-per-tangent）。
 
 * 范围：交接页只记失效结论，未展开反例；逐原子楔变换、多原子比值与光向能量另有用途，多原子或混合测度均未排除。
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/HANDOFF.md#其它复用与失效](https://github.com/ACACIA0047/research-atlas-cache/blob/662e17fc053ea477cd36920deecf779833746c60/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/HANDOFF.md#其它复用与失效)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/HANDOFF.md#其它复用与失效](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/HANDOFF.md#其它复用与失效)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 实时间磁场的楔对偶
