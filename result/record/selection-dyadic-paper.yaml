@@ -1,0 +1,23 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:22:13+08:00'
+result_list:
+- id: ising-dyadic-gap-positive-lower-density
+  kind: conclusion
+  title: 四阶亏损的二幂好尺度有正下密度，收敛另取子列
+  claim: 三维临界零场最近邻自由态中，记 $G(x)=E[\sigma_0\sigma_x]$，$B_R=\sum_{\|x\|_\infty\le R}G(x)^2$。文稿以定理 1.1 的 $\epsilon>0$ 选取 $B_{2^{n+1}}/B_{2^n}\ge 2^\epsilon$ 的指数 $n$。这些指数有正下密度。以任意固定非负非零 Schwartz 窗的标准差归一后，每个固定的光滑非负非零紧支窗在这批尺度上的四阶累积量都有依窗而定的严格负上界。再抽一条 $R_j=2^{n_j}$ 子列，场律和全部混合矩共同收敛。
+  scope: 原论文的二幂选法。正下密度只说明四阶亏损在足够多的指数上有下界，未给最终收敛子列的密度、整条二幂列或三幂列的收敛。反证幂改进时用的低记录列另有用途。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - non_gaussian
+  - full_law
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path/work/argument.md#L7-L14@b948c496631a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path/paper/field.tex#L14-L24@beca57413aa5
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path/paper/field.tex#L33-L37@beca57413aa5
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path/paper/statement.tex#L16-L25@2d8274b8c033

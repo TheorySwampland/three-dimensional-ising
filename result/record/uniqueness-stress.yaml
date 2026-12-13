@@ -1,0 +1,107 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:24:59+08:00'
+result_list:
+- id: oscillator-uniform-low-rank
+  kind: conclusion
+  title: 弱零下界以下的振子谱投影秩一致有界
+  claim: 在三维临界最近邻零场 Ising 自由态的实际磁切线上，设质量与内部长度分别为 $M,\Lambda$，$\mathfrak h_s=(s^{-2}M^2+s^2\Lambda^2)/2$。若在变动切线的谱紧超积中去掉强副本后有共同下界 $\lambda_*$，则每个 $0<\lambda<\lambda_*$ 有 $\operatorname{rank}\mathbf1_{\mathfrak h_s\le\lambda}\le k_\lambda<\infty$，对所有切线和 $s>0$ 一致。
+  condition: 用热传递、点源计数、低带、正代表递推和强副本等候选。取 $\lambda_*>1/2$ 时另需正规部分的严格余量。
+  scope: 作用于两种翻号对称性的正质量内部空间。秩有限不排除实际低谱。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/track/volume.md#L1-L14@8872359bb190
+- id: even-internal-stress-leading-direction
+  kind: conclusion
+  title: 翻号偶内部空间在所有静止角上的低质量首项
+  claim: 在三维临界最近邻零场 Ising 自由态的每条实际磁切线，取正质量内部空间的质量 $M$、长度 $\Lambda$ 和光向应力 $T_{vv}$ 的点源方向 $U_X$。对翻号偶、长度谱支在 $[0,r]$ 的 $v$，存在相容线性系数 $c_X(v)$，满足 $|c_X(v)|\le C\sqrt r\|v\|$ 及 $\|\mathbf1_{M\le u}(v-c_X(v)U_X)\|\le C(ur)^{1/2+\eta}\|v\|$，$0<ur\le1$，$\eta>0$ 一致。
+  condition: 依赖弱零耗散、真面梯度、临界商、低扭率点源计数、平均方孔与标记传播、整线和局部推进等候选输入。
+  scope: 不截静止角，横反射负字符上系数为零。此处读出无迹应力方向，未推出普通标量迹消失或场律唯一。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/tile/even.md#L3-L15@03f8b99bb647
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/tile/even.md#L17-L24@03f8b99bb647
+- id: stress-light-axis-sign-convention
+  kind: erratum
+  title: 光向应力点源的二次系数符号更正
+  claim: 光向动量为 $b$，抛物线标架使用 $T_{vv}\Omega=b^2U$。若以 $(ib)^jw$ 记物理点源最高分量，则二阶应力的系数为 $w=-U$。偶部光轴、全动量与临界稿已将相应符号按 $b^2$ 统一。
+  scope: 影响两种标架间的系数换算。沿应力直线取商的估计不变，剪切势与交叉核仍用 $J_t^*U=1$。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/flight.md#L90-L92@5b9a7ef7ecd4
+- id: double-trace-vanishing-not-single-trace
+  kind: conclusion
+  title: 双迹尺度谱消失只直接推出双迹读数为零
+  claim: 对三维临界 Ising 实际切线的伸缩不变测度 $m$，写 $b$ 为单位距迹二点，$\int b\,dm=1$，$\int b^{\theta/2}\,dm<\infty$，$0<\theta<1$。以横线记该测度下的积分，$G_X(p,q)$ 为双迹远端 Gram 核，$D_X(r)$ 为双迹光轴系数对位置份额的积分。则 $r^5\overline D(r)=3p^2\overline G(p,p)/(2\pi)\ge0$。若 $\overline D(1)=0$，则几乎每条切线上的双迹光轴系数与两参数核均恒为零。
+  condition: 采用双迹两点、远端 Gram 核、二距离反演、迹的幂和及回归首项等候选输入。
+  scope: 允许测度总质量无穷。结论没有给出单点应力迹波为零，也未排除正谱分支。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/trace.md#L3-L18@a256a3f6eca0
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/table.md#L3-L16@c904b26063c4
+- id: trace-algebra-light-shell-vanishing
+  kind: conclusion
+  title: 双迹核为零时有界迹子网的光壳首项消失
+  claim: 在一条实际磁切线上，以 $\mathcal N(O)$ 表有界菱形 $O$ 内的实应力迹窗指数酉生成的代数。若双迹远端核 $G_X\equiv0$，则每个 $A\in\mathcal N(O)$ 的光壳首项 $F_A=0$。对有限迹酉词的线性组合 $A,B$ 和一枚紧支光滑应力窗 $T$，有 $F_{A^*TB}=F_T\langle\Omega,A^*B\Omega\rangle$。
+  condition: 采用三平面、局部推进能量图、局域场、全动量、纯迹词、单插槽与全偶恢复的候选前提。
+  scope: 第二式另允许有界元经光滑紧支时间平移卷积。不能由第一式认定应力窗本身属于该有界子网。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/algebra.md#L3-L21@f0ff849d05cc
+- id: trace-subnet-modular-tail-fourth-power
+  kind: conclusion
+  title: 非零迹且双迹核为零时的模谱尾与单腿逼近代价
+  claim: 在同一实际磁切线上设应力迹 $\Theta\ne0$ 且双迹远端核 $G_X\equiv0$。半径 $L\ge1$ 的菱形内取光壳首项非零的局域偶元或两腿图元素 $T$，真空为 $\Omega$。对真实迹子网的 Tomita 算子 $S_L$ 和 $\Delta_L=S_L^*S_L$，有 $\|\mathbf1_{\log\Delta_L>t}T\Omega\|^2\ge c_T[L(L+t)]^{-1/2}$，$t\ge0$。固定 $L$ 时，单腿误差 $\epsilon\to0$ 迫使伴随腿范数至少按 $\exp(c_L/\epsilon^4)$ 增长。
+  condition: 采用真子网、单腿及全动量稿的候选前提。
+  scope: 此为反例分支上的必要代价。带物理近光锥频宽限制的版本不能直接替换指数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/filtration.md#L3-L16@a4e4217831ee
+- id: zero-spectrum-centroid-annulus-obstruction
+  kind: conclusion
+  title: 平均迹谱为零的非固定回归要求质心环带代价倒数可和
+  claim: 若三维临界 Ising 的全律唯一性 C 失败且平均迹尺度谱为零，稿中取伸缩不变概率 $\pi$，在其支撑上双迹远端核为零、单位距迹二点沿轨道一致离零。令 $I_j=(2^{-j-1},2^{-j}]$ 为长度带，$P_n$ 为一次抽样距质心在 $(2^{-n-1},2^{-n}]$ 内的条件概率乘子，$v_X$ 为稿中归一迹波，$\zeta_X$ 为偶首项对偶代表。取 $B_n=2^n E_\pi\sum_{j\ge0}(1+j)^2\|P_n^{1/2}\mathbf1_{\Lambda\in I_j}(v_X-\zeta_X)\|^2$，则 $\sum_{n\ge n_0}B_n^{-1}<\infty$。
+  condition: 采用对偶二次矩、全偶首项、正长度、回归二分、内部概率及短尺度记录的候选推导。
+  scope: 若获得所有充分大 $n$ 上 $B_n=O((1+n)\log(2+n))$，即可排除此分支。现缺去掉远端权的质心上界，正谱分支另需处理。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/annulus.md#L3-L16@3135add88e2b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/annulus.md#L38-L58@3135add88e2b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/annulus.md#L91-L92@3135add88e2b

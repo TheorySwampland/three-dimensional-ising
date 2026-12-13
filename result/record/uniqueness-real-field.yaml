@@ -1,0 +1,65 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:26:51+08:00'
+result_list:
+- id: single-addition-weak-window-variance-order
+  kind: conclusion
+  title: 任意小正磁窗加场一次的方差反向次序判据
+  claim: 固定三维临界零场最近邻 Ising 自由态和任意 $\epsilon>0$。取非零非负光滑紧支窗 $f$，以 $p_i$ 表各格胞上的积分，$T=\sum_i p_i\sigma_i$。在正恒场 $h$ 下以单站磁化 $m(h)$ 解 $\operatorname{Var}_h T=m(h)^2$，读 $Q_R(f)=\operatorname{Var}_{h+p/m(h)}T/m(h)^2$。对每个峰值小于 $\epsilon$ 的固定窗对 $f,g$，只在两窗的两尺度读数全大于 $1-\epsilon$ 时计 $[Q_R(f)-Q_S(f)]_+[Q_S(g)-Q_R(g)]_+$，其余置零。全律唯一性 C 等价于此量在 $R\ge N,S\ge NR$ 上的上确界随 $N\to\infty$ 趋零。
+  condition: 依赖三阶偏斜、正窗刚性、配平、高阶与撤场传递、原格正源传递及全格距紧性等候选输入。
+  scope: 每个窗各自校准。允许取任意大而有限的支撑，也可取逐盒可数稠密表。尚未证明反向次序的乘积趋零。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/shear/small.md#L3-L20@254c4b690290
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/shear/small.md#L46-L73@254c4b690290
+- id: positive-profile-crossing-count
+  kind: conclusion
+  title: 两次正源的压强曲线只需控制正向简单穿越次数
+  claim: 固定三维最近邻临界零场自由态，任取固定非负非零光滑紧支窗的有理平移与正有理系数有限和 $f$，峰值小于预设的 $\epsilon>0$。设 $p_i$ 为尺度 $R$ 下的格胞积分，以恒场 $h$ 的磁化 $m(h)=e^{-u}$ 定义 $B_R(f,u)=\log E_h\exp(e^u\sum_i p_i\sigma_i)-\int f$。调 $u_R$ 使 $B_R(f,u_R)=1$，记 $W_R=B_R(2f,u_R)$。全律唯一性 C 等价于每个这样的 $f$ 的 $W_R$ 有极限，也等价于几乎每个 $\ell\in(2,4)$ 上每个给定窗的正向简单穿越只有有限次。
+  condition: 使用单窗反演、正实恒场传递、伸缩紧性与换单位等候选。
+  scope: 对每个窗分别取几乎处处水平。若唯一性失败，则有固定窗在某开区间内几乎每个水平上都双向穿越无穷多次。未证实际穿越的上界，无需先假设尺度律。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/shear/crossing.md#L3-L23@a6df2a224e2a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/shear/crossing.md#L25-L45@a6df2a224e2a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/shear/recover.md#L3-L12@eeed29d6e100
+- id: common-label-count-law-of-large-numbers
+  kind: conclusion
+  title: 同一原格标记的条件大数律可在两场间传递
+  claim: 取最优两场 $Z,W$ 及两张满足条件的面，首根泛函在原表 $f$ 上为一，记其导数为 $\alpha$。以共同中央标记方向 $b$ 给定标记数 $n\to\infty$，令 $d=\alpha(b)$。对同一原格权 $0\le g\le1$，设 $L_U(g)$ 为模型 $U$ 外访项中所有原插槽的权重和，$p=\alpha(gf)$。两场条件概率下，$dL_Z(g)/n-p\to0$ 与 $dL_W(g)/n-p\to0$ 依概率等价。
+  condition: 限于真格极值、好面、中央标记及删量迁移条件。采用远区计数、方向检测、下表迁移、方向条件、总次数、径向重叠和穿根系数等候选。
+  scope: 权可逐行改变，可以与标记重叠。等价性没有证明任意给定权下都发生集中。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/contact/law.md#L3-L14@64b828c49af1
+- id: count-spectrum-three-masses
+  kind: conclusion
+  title: 两场的计数谱在零、有限正值和无穷三部分各有相同总质量
+  claim: 在共同中央标记数 $N_b=n\to\infty$ 的原格最优两场设置下，固定两场共用的标记和格权。沿同一子列取计数标量谱在 $[0,\infty]$ 上的弱极限 $\xi_Z,\xi_W$。在 $\{0\}$、$(0,\infty)$ 和 $\{\infty\}$ 三个集合上，两份谱的质量分别相等。
+  condition: 依赖最大可集中部分、两场条件大数律、总次数谱与共同原格输入等候选。
+  scope: 无需二阶矩一致可积。三个质量相同仍未确定正半轴上的谱分布或其全部变换。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/contact/escape.md#L3-L17@a500210b7a8b

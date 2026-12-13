@@ -1,0 +1,35 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:26:51+08:00'
+result_list:
+- id: rank-count-by-position-and-scale
+  kind: conclusion
+  title: 径向谱带上的每个位置与跳跃尺度对都占用排名
+  claim: 沿中央标记数 $N_b=n\to\infty$ 的条件列，记 $d_b$ 为标记法向量，$\lambda_j(f)$ 为原表正倒根，$t=d_b/n$，$r_1=\infty,\ r_j=t\lambda_j(f)/(1-\lambda_j(f))$。在中央闭盒内取位置与跳跃尺度联合谱 $\zeta$，要求边界无极限法向质量。对 $0<L<H<\infty$，若 $k$ 为支撑中第二坐标落在 $(L,H)$ 的不同位置和尺度对数，则 $\liminf_n\#\{j\ge2:L<r_j<H\}\ge(k-1)_+$。
+  condition: 使用径向谱带、独立增量和重新补根的候选结论。
+  scope: 同一位置的不同尺度分别计数。只给必要的根数下界，原表仍可有未被位置谱看到的根。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/projection/seats.md#L3-L25@1e43b0812a05
+- id: integer-counts-ordered-ranks-variable-speed
+  kind: counterexample
+  title: 全部倒根有序及整数计数约束仍容许不同速度
+  claim: 有限星形图上的两个非负自伴矩阵 $L_U$ 可使 $K_U=(I+L_U)^{-1}$ 的偶行列式 $M_U(h)=\det(I-K_Uh)\det(I+K_Uh)$ 具有共同的全表首正倒根一和相同的位置导数。对所有非负表以及从全表删量至严格根前再沿正方向加量的全部排名，正倒根始终同向有序。原始整数计数和有限跳跃的位置质量仍容许不同叶子具有不同的速度倍率。
+  scope: 有限行列式反测。多项式在实射线上无界，不能作为真实随机场特征函数。未实现真实格距族的共同缩放与原窗严格三次差，不能据此否定 Ising 唯一性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/projection/startest.md#L1-L28@6eacac44d08c
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/projection/startest.md#L51-L59@6eacac44d08c
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-09/projection/startest.md#L61-L77@6eacac44d08c

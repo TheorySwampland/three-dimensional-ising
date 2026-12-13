@@ -1,0 +1,43 @@
+unit: ising-3d-scaling-limit-lean/research/nonzero-qft
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:22:13+08:00'
+result_list:
+- id: ising-balanced-record-radii
+  kind: conclusion
+  title: 从磁化率记录中选出双侧受控的整数半径
+  claim: 设 $\chi(n)$ 在正整数上严格为正，$\chi(n)\le Cn^2$，$0<\delta<1$，且 $F(n)=\chi(n)^2/n^{3+\delta}$ 无界。可取严格递增的整数列 $N_j\ge2$，使每个 $N=N_j$ 满足 $F(r)\le F(N)$ 及 $\chi(r)/\chi(N)\le\sqrt{r/N}$（$1\le r\le N$），同时 $\chi(s)/s^2\le 2\chi(N)/N^2$（$s\ge N$）。
+  scope: 这是带明示假设的 Lean 选列引理。对三维临界 Ising 取格盒磁化率，后续还要再抽子列。未指定 $N_j=2^j$ 或 $3^j$，没有给出所选半径的密度。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/RecordScale.lean#L94-L126@f2975a2b2e3a
+  topic_list:
+  - non_gaussian
+  - screening
+  - full_law
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/RecordScale.lean#L91-L102@f2975a2b2e3a
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/BalancedScale.lean#L24-L29@e744176aefb1
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Detection.lean#L99-L110@7dfc65d46a64
+- id: ising-fourth-deficit-subsequence-extraction
+  kind: conclusion
+  title: 固定四阶亏损可沿进一步抽出的同一子列保留
+  claim: 对每个三维最近邻临界自由态，给定严格递增的双侧受控半径列 $N_j$。若固定选择探针的方差归一读数在每个格距 $1/N_j$ 上的四阶矩都比二阶矩平方的三倍至少小同一个 $d>0$，则有严格递增指标 $k$ 和一个场律 $\mu$，使格距 $1/N_{k(j)}$ 上有场律和混合矩收敛、非零 OS 极限及四个分离窗的非零连通四阶矩。
+  scope: Lean 的双侧条件为 IsBalancedSusceptibilityScale。紧性保留一致亏损，结论只覆盖 $N\circ k$。即便输入半径列选自二幂，也未证明整条二幂列收敛。
+  verification:
+    status: formal_verification
+    record_location_list:
+    - ising-3d-scaling-limit-lean/research/positive-fourth-lean/work/verification/closure.json#L27-L34@13e5f527fc49
+    - ising-3d-scaling-limit-lean/research/nonzero-qft/work/NONGAUSSIAN.md#L33-L39@a396339782bc
+  topic_list:
+  - non_gaussian
+  - full_law
+  - formalization
+  source_location_list:
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Detection.lean#L55-L76@7dfc65d46a64
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonGaussianQFT/Detection.lean#L26-L36@7dfc65d46a64
+  - ising-3d-scaling-limit-lean/research/nonzero-qft/output/NonzeroQFT/BalancedScale.lean#L26-L29@e744176aefb1

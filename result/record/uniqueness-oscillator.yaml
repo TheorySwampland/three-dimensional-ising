@@ -1,0 +1,95 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:24:07+08:00'
+result_list:
+- id: weak-escape-strict-oscillator-margin
+  kind: conclusion
+  title: 弱零列的半阶严格余量只约束逃逸部分
+  claim: 在三维临界最近邻 Ising 零场自由态的实际磁场极限列上，记 $\mathcal K_c$ 为质量和真长度分别谱紧的内部超积，$\mathcal K_X$ 为目标的强副本。存在统一 $\kappa>0$，使所有 $s>0$ 和 $w\in\mathcal K_c\ominus\mathcal K_X$ 满足 $(s^{-2}\|M_* w\|^2+s^2\|\Lambda_* w\|^2)/2\ge(1/2+\kappa)\|w\|^2$。
+  condition: 采用共同空环、纵动量分配、原网严格余量、追踪到正规支撑、两点选取和纵位两端等候选输入，需内腿的真实二次矩。
+  scope: 下界限于强副本以外的弱零列。它不排除物理空间内严格低于半阶的本征态。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/lane/bound.md#L52-L64@7827725749a6
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/lane/bound.md#L1-L5@7827725749a6
+- id: nonfixed-recurrence-actual-low-oscillator
+  kind: conclusion
+  title: 唯一性若失败，实际偶空间必有严格低于半阶的本征波
+  claim: 对三维最近邻临界零场 Ising 自由态，若全格距唯一性 C 失败，可选非固定磁切线的回归平衡测度 $m$，单位距应力迹二点 $b$ 满足 $0<\int b\,dm<\infty$ 和 $\int\sqrt b\,dm<\infty$。在正测度的一族实际切线上，翻号偶内部振子 $T_X=(M^2+\Lambda^2)/2$ 有本征值 $0<\lambda_X<1/2$，相应本征波可取横反射偶，且与全偶首项的对偶热波 $V=e^{-\Lambda^2/2}\zeta_X$ 不正交。$M$ 为质量，$\Lambda$ 为内部长度。
+  condition: 依赖高斯余项、单余弦差、弱零严格余量、低谱秩、回归二择的端点论证及回归平衡等候选。
+  scope: 无须假定双迹远端核为零。没有得到统一的本征值缺口，也没有排除实际低谱。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/below.md#L3-L35@81c641b6687a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/gaussian.md#L3-L14@4e786ededbc7
+- id: two-heat-tests-detect-subhalf-spectrum
+  kind: conclusion
+  title: 两种热波各自检出半阶以下的实际谱
+  claim: 设 $U$ 为翻号偶应力首项，$\zeta$ 为其对偶代表。令 $T=(M^2+\Lambda^2)/2$，$V=e^{-\Lambda^2/2}\zeta$，$W=e^{\Lambda^2/2}e^{-M^2/4}U$。对非固定磁切线的回归平衡测度 $m$，若单位距迹二点 $b$ 满足 $0<\int b\,dm<\infty$、$\int\sqrt b\,dm<\infty$，则 $Z=V,W$ 各有 $\int\langle Z,(1/2-T)_+ Z\rangle\,dm\ge c\int b\,dm$。
+  condition: 采用高斯余项、严格低谱、两槽与跨尺度热传递的全偶改写及其候选前提。
+  scope: 两种检测在同一测度上，未要求发生在同一条切线或同一本征态上。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/both.md#L3-L37@2489ae7461b3
+- id: fixed-neighborhood-oscillator-isolation
+  kind: conclusion
+  title: 伸缩固定集附近的偶振子低谱至多保留一个方向
+  claim: 在伸缩固定的实际磁切线上，翻号偶去真空振子 $T=(M^2+\Lambda^2)/2$ 满足 $T\ge1/2$，半阶本征空间恰为两热波 $V=e^{-\Lambda^2/2}\zeta$ 与 $W=e^{\Lambda^2/2}e^{-M^2/4}U$ 所张的同一条直线。固定集有一个开邻域，在其中对垂直于 $V$ 或垂直于 $W$ 的向量，振子二次型有统一的 $1/2+\epsilon$ 下界。
+  condition: 采用固定点真实群、双向热传递、弱零严格余量、低谱秩及跨中心连续性候选。
+  scope: 固定点外只控制指定正交补上的二次型。不得据此给所有非固定切线的振子加半阶下界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/isolate.md#L3-L15@c8588018eb64
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/isolate.md#L35-L46@c8588018eb64
+- id: nonfixed-near-fixed-set-signed-pressure
+  kind: conclusion
+  title: 非固定回归若完全靠近固定集则有号压力矩严格为正
+  claim: 在三维临界 Ising 手稿的同一份回归平衡测度 $m$ 上，以 $b$ 表单位距迹二点、$\Phi$ 表迹质量的有号测度，$I=\int (u^2-1)\,d\Phi(u)$。两热波振子交叉项的平均为 $-I/4$，且 $|I|\le C\int b\,dm$。若测度支撑在谱隔离稿指定的固定集邻域，且有非固定回归，则 $I>0$。
+  condition: 采用迹质量、两波传递、高斯余项、对偶关系和固定集谱隔离的候选链，保留 $\int b\,dm<\infty$ 及 $\int b^{\theta/2}dm<\infty$ 的可积条件，$0<\theta<1$。
+  scope: 仍缺压力矩的相反符号或其它矛盾，未证明回归支撑必在该邻域。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/pressure.md#L3-L20@b5622cab4430
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/isolate.md#L52-L64@c8588018eb64
+- id: invariant-trace-heat-angle-identity
+  kind: conclusion
+  title: 不变平均下的迹二点与两热波夹角及单次热时读数
+  claim: 在实际磁切线上取伸缩不变测度 $m$，单位距应力迹二点满足 $0<\int b\,dm<\infty$。令 $H=M^2,Q=\Lambda^2$，$U$ 为全偶首项，$c_X$ 为其系数，$\zeta$ 为对偶代表，$V=e^{-Q/2}\zeta,\ W=e^{Q/2}e^{-H/4}U$。则 $\int b\,dm\asymp\int(\|V\|^2\|W\|^2-1+|4c_X(Qe^{-H/4}U)-2|^2)\,dm$。
+  condition: 采用两种波、压力、谱隔离、单份下界、图传递及各自的候选上游。
+  scope: 允许测度总量无穷。只是同一伸缩不变测度的积分比较，没有证明右端为零。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/angle.md#L3-L20@d12d1b423119
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/angle.md#L22-L31@d12d1b423119

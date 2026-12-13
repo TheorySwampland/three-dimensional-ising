@@ -1,0 +1,34 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:26:51+08:00'
+result_list:
+- id: all-harmonics-nonlinear-gain
+  kind: conclusion
+  title: 各角阶的最优磁调和响应严格超过线性窗的量级
+  claim: 三维临界最近邻零场 Ising 自由态的任一实际磁切线 $X$，取 $K_X(1)=1$，$K_X$ 为磁二点。令 $c_j,c_j^{\rm lin}$ 分别是单位球内所有平方可积读数、线性磁窗闭包上第 $j$ 阶无迹磁调和系数的算子范数，按球面面积规范。令 $n=j+1$，$h_X(u)^2=K_X(1/u)/u$。则 $c\sqrt n/h_X(n^{7/8})\le c_j\le C\sqrt n$，且 $c_j/c_j^{\rm lin}\ge c n^{(\alpha-1/2)/8}$，$\alpha>1/2$ 为滑动磁幂下界的指数。
+  condition: 依赖单阶选向、相切方片、短弧、单环和线性窗标定的候选输入。
+  scope: 无需预设共形协变。下界逐角阶成立，尚未达到共形标定的平方根尺度。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/turn/every.md#L3-L14@23931c957f8a
+- id: local-replica-swap-energy-tail
+  kind: conclusion
+  title: 局域副本交换从真空估计提升到整个低能带
+  claim: 在三维临界最近邻零场 Ising 的实际磁切线上，设 $H_2$ 为两副本能量和，$B_R$ 为零时面半宽 $R$ 的方片。对 $0<h\le R$、$Eh\ge1$，可在 $B_{R+6h}$ 的双份面代数内取自伴酉 $S$，精确交换 $B_R$ 内两副本，且对所有 $B\ge0$ 有 $\|\mathbf1_{H_2>E}S\mathbf1_{H_2\le B}\|\le C[\sqrt{R/h}(Eh)^{-\gamma}+\sqrt{Bh}(Eh)^{-\delta/(2p+2\delta)}]$。
+  condition: 采用双面、交换、平面可加性、乘积分解、中间因子、条件比较、前缀、留缝与热浴等候选。按交换稿选 $1<p<\min(p_0,1/2+\alpha)$，$0<\delta<\min(\alpha-1/2,p-1)$，$\gamma=\delta(p-1/2)/(p+\delta)$。
+  scope: 同一交换酉对各输入统一，允许随外部能量阈值改变。只涉及单条实际切线上的两个副本。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/turn/flip.md#L3-L22@3a6cdff636e5
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-10-replica-coupling/turn/relay.md#L3-L29@4ede4fb144a1
