@@ -1,0 +1,23 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:34:18+08:00'
+result_list:
+- id: fixed-layer-partition-two-geometric-grids
+  kind: conclusion
+  title: 固定一层的双副本配分判据只在外层取二幂和三幂
+  claim: 用两个独立的临界自由态，记 $B_R$ 为半径 $R$ 立方盒内磁二点的平方和，$V_R(u)=(R^3/B_R)^{1/4}\sigma_{\lfloor Ru\rfloor}$。固定任意 $t>0$，令 $Z(R,S)=E\exp(t\int e^{-|u|^2}V_R(u)V'_S(u)\,du)$。对每个充分大的固定 $n\in\{2^j,3^j:j\ge1\}$，若 $Z(n,kn)$ 在整数 $k\to\infty$ 时有极限，则方差归一的磁场全尺度同律且混合矩收敛。反向亦成立。
+  condition: 采用临界磁幂改进、全尺度比较、双层压强控制与非集中尺度的恢复论证。
+  scope: 还可将前件换成沿同一外层集合的 $\limsup_n[Z(n,n)-\liminf_k Z(n,kn)]\le0$。内层先固定 $n$ 再让 $k$ 遍历全部正整数，极限可随 $n$ 改变。两个前件均未从原格证明。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - screening
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/core/selection.md#L3-L20@58412415054a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/core/selection.md#L49-L53@58412415054a
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/core/response.md#L3@14962488e80b

@@ -1,0 +1,72 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T00:34:18+08:00'
+result_list:
+- id: zero-trace-table-separated-recurrence
+  kind: conclusion
+  title: 双迹核为零时非固定回归轨道与固定集一致分离
+  claim: 设 $b(X)$ 是单位距离应力迹二点，$\sigma_t$ 为归一化伸缩。若伸缩不变正测度 $m$ 满足 $\int b\,dm<\infty$ 且远端双迹核 $G_X$ 几乎处处恒零，则存在不依赖 $m$ 的 $\epsilon_*>0$，使几乎每条轨道满足 $b(X)=0$ 或 $\inf_{t\in\mathbb R}b(\sigma_tX)\ge\epsilon_*$。
+  condition: 采用实际磁切线紧性、共同强极限、正长度公式、固定点附近的双迹剪切和迹表反演。令 $W(X)=\sup_{s\ge0}e^{-\delta s}\sqrt{b(\sigma_{-s}X)}$，其中 $0<\delta<\min(2\alpha-1,1/2)$，$\alpha$ 为严格体磁下幂。在小而非零且 $W\le K\sqrt b$ 的点，双迹系数的份额积分与 $b$ 可比。
+  scope: 若 $\int b\,dm=1$，非固定部分可归一成远离固定集的紧不变集上的概率。尚须排除此紧集。平均双迹取零仍未证，双迹谱为正时另需控制。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/record.md#L3-L26@6e5e84e12857
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/record.md#L66-L75@6e5e84e12857
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-02-entropy/beam/trace.md#L7-L18@a256a3f6eca0
+- id: small-trace-beta-frequency-rank
+  kind: conclusion
+  title: 小迹列的归一化份额矩服从贝塔律，双频表的秩可任意大
+  claim: 在同一抽出的实际切线列上，按单位距迹二点 $b$ 归一的双迹系数 $A^\Theta(r,w)$ 的任意多项式份额矩，趋于一个正的径向系数乘 $\mathrm{Beta}(5/2,5/2)$ 的对应矩。该概率密度是 $128[w(1-w)]^{3/2}/(3\pi)$。双迹核 $G(\sqrt s,\sqrt t)/b$ 的极限在每组互异正频率上严格正定。
+  condition: 设 $b(X_i)>0$ 趋零且小尺度包络 $\sup_{s\ge0}e^{-\delta s}\sqrt{b(\sigma_{-s}X_i)}\le K\sqrt{b(X_i)}$，$K$ 固定，$\delta$ 在记录稿范围。使用固定点极限插入、双迹表、外调和塔和对角核控制。
+  scope: 对每个预定的 $N$，仅在依赖 $N,K$ 的充分小迹区间推出秩至少为 $N$。不能由此断言固定正振幅的无穷秩。贝塔律描述极限份额矩，未假设有限尺度读数本身具有概率密度。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/beta.md#L3-L27@65e96937ec29
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/diagonal.md#L3-L15@425ccace5cd1
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/record.md#L3-L8@6e5e84e12857
+- id: small-trace-interval-response
+  kind: conclusion
+  title: 固定集附近的双迹平均有显式端点修正
+  claim: 记 $b_t$ 为沿归一化伸缩的单位距迹二点，$W_t=\sup_{s\ge0}e^{-\delta s}\sqrt{b_{t-s}}$。以 $C_t=2\langle T^E_{12}(0)T^E_{12}(e_3)\rangle$ 表剪切读数，$D_{0,t}=\int_0^1 A^\Theta(1,w)\,dw$ 表双迹份额积分。若整个有限区间 $[u,v]$ 上 $W_t\le\epsilon$，则 $\int_u^v C_tD_{0,t}\,dt$ 等于 $\frac9{8\pi}\int_u^v b_t\,dt-\frac3{16\pi}(b_v-b_u)$ 加上 $o_{\epsilon\downarrow0}(1)(W_u^2+\int_u^v b_t\,dt)$。
+  condition: 使用小尺度记录、双频极限和全份额矩，$\delta$ 在记录稿范围。误差对段长及切线一致，不要求整段的 $W_t/\sqrt{b_t}$ 有界。
+  scope: 端点相同且入端代价受积分控制时得到正的主系数。离开固定集邻域后的项未受此式控制，不能直接对任意回归测度推出全局正性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/slope.md#L3-L20@a1c471c74122
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/slope.md#L34-L50@a1c471c74122
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/beta.md#L29-L35@65e96937ec29
+- id: thin-surface-amplitude-near-fixed-set
+  kind: conclusion
+  title: 固定集附近薄面相位的真空腿没有振幅一阶项
+  claim: 令 $Q=\Lambda^2$，$J_\ell$ 表逆质量迹嵌入，$c_X$ 为翻号偶首项系数，$M$ 为质量。对每个偶 Schwartz 窗 $\chi$，当单位距迹二点的小尺度包络 $W(X)=\sup_{s\ge0}e^{-\delta s}\sqrt{b(\sigma_{-s}X)}\to0$ 时，$c_X(QJ_\ell[M^2\chi(M)])=o(W(X))$。
+  condition: 采用全偶首项、固定点抛物线荷的群识别、共同带强演算、应力射线和短尺度归一化极限插入。$\delta$ 在记录稿范围。
+  scope: 允许双迹核非零。只控制真空腿，未得每个固定纤维上的相位系数极限或振子压力矩的全局符号。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/phase.md#L3-L22@55f6af805b1b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ray/phase.md#L43-L50@55f6af805b1b
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/FORUM.md#L5-L11@2f404118917c
