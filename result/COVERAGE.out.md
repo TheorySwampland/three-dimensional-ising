@@ -6,7 +6,7 @@
 
 ## #13 的全部同题尝试，含各现任单元
 
-`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：42 个单元，9580 份原文，49327 个可定位条目，504 条记录；20 个单元尚无记录。
+`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：44 个单元，9588 份原文，49368 个可定位条目，520 条记录；20 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -52,6 +52,8 @@
 | `20261212-ising-12-scale-flow` | 104 | 603 | 9 | 2 | 0 | 0 |
 | `20261212-ising-cft-independent` | 460 | 1813 | 24 | 19 | 0 | 0 |
 | `20261212-ising-trace-ward` | 133 | 784 | 15 | 7 | 0 | 1 |
+| `20261213-angle-excursions` | 4 | 24 | 10 | 4 | 0 | 0 |
+| `20261213-scale-angle-rigidity` | 4 | 17 | 6 | 2 | 0 | 0 |
 
 ## ising-model-cache 的研究单元（可复用的前序结果）
 

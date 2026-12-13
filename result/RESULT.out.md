@@ -6,7 +6,7 @@
 
 核验程度按证据定，不因引用次数升格；有未证前提的标为条件性。
 
-* **候选**（497 条）：只有作者自查或没有复核记录
+* **候选**（513 条）：只有作者自查或没有复核记录
 * **局部复核**（2 条）：部分步骤有独立复核或复算
 * **整链复核**（0 条）：整条证明链有独立复核记录
 * **形式核验**（23 条）：所列陈述在 Lean 中证明，量词范围以 scope 为准
@@ -282,6 +282,53 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 * 范围：固定 n≥2、容纳所需最短路的有限盒和充分小的正逆温。临界 β_c 下整个加权和的符号仍未定。
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L57](https://github.com/ACACIA0047/research-atlas-cache/blob/130c672430e0fa1e954875f59aace698f5bf9c75/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L57)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L37-L47](https://github.com/ACACIA0047/research-atlas-cache/blob/130c672430e0fa1e954875f59aace698f5bf9c75/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/bias.md#L37-L47)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-14T00:42:17+08:00
+
+### 全尺度精确平行时热波范数恒定，Bessel 例子缺少统一界
+
+`parallel-heat-wave-normalization` · 勘误 · 候选 · 条件性
+
+对 Carbon 第一稿命题 4 的适用范围作更正。若单条实际切线在每个尺度的热波夹角均为零，则 $L(t)=\log B_{1/(2\sqrt t)}$ 有界，五项方程的解 $a+c\log t+d/t$ 只能为常数。Bessel 模型的 $B_s$ 与 $s^{-2\alpha}$ 成正比，$\alpha>0$ 时违反上下界，源的累计谱量也以 $L^{1+2\alpha}$ 增长。
+
+* 条件：实际切线一侧采用两束热波的半群表示、内积归一、范数平方在全尺度有统一正下界和有限上界。
+* 范围：保留 Bessel 计算作为放宽假设后的例子。原函数有界不要求除以趋零迹幅后的一阶极限有界。
+* 更正：`bessel-parallel-power-example`
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#bessel-模型](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#bessel-模型)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#L63-L86](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#L63-L86)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L22-L28](https://github.com/ACACIA0047/research-atlas-cache/blob/4f318815312b06ff7691b55e8475c8418a97a573/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L22-L28)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
+
+### 维数三的投影选择不能直接认作标准应力三点耦合
+
+`marginal-trace-projection-scope` · 勘误 · 候选 · 条件性
+
+Carbon 第一稿 (9) 涉及的是归一化应力迹极限所给的正长度边界项。若同一规范下有 $-c_1 a_* =2\sum_h e^{(3-h)\tau}\Re\langle v_{1,*},\nu_*(1) Z[O_h]\rangle$，则 $h\ne3$ 的合并配对系数为零。这里 $\nu(1)$ 为有界位置差乘子。此推论没有删除各个 $O_h$ 态，也没有把留下的配对算成标准分离三点 $\langle T T O_3\rangle$ 的非零倍数。
+
+* 条件：依赖归一化迹的固定窗强传递、正长度截断、有界位置乘子传递、固定点初级分解及同一 Ward 规范下的另一腿与各伸缩像传递。后者的比例及符号须核准。
+* 范围：只约束放大极限的斜率解释。既未认定实际切线含有维数三标量，也未证明必须先排除它。
+* 更正：`near-fixed-heat-norm-slope`
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#维数三判据到底读到什么](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#维数三判据到底读到什么)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#需要补上的两个导数极限](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#需要补上的两个导数极限)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
+
+### 外部夹角界的反证须保留固定集邻域外的质量
+
+`exterior-mass-normalization-correction` · 勘误 · 候选 · 条件性
+
+Carbon 第二稿定理 1 的反证在将 $\int b\,dm$ 归一为一后，不能同时假定外部 $\int_{\mathcal O^c}b\,dm$ 有统一正下界。可直接归一化外部质量，或在与固定集不交的紧集 $D$ 上证明 $\inf_{X\in D}\int_{-L}^{L}E_1(\sigma_t X)\,dt>0$ 对某个有限 $L$ 成立，再对 $D$ 积分。
+
+* 条件：采用实际切线紧性、单位距离迹二点 $b$ 的连续性、全尺度热波界、五项关系和波形分离下界。$E_1$ 为单位尺度夹角正切平方。
+* 范围：修正选点论证，保留外部积分不等式。有限时间窗可以依赖 $D$。
+* 更正：`exterior-heat-angle-estimate`
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L87-L89](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L87-L89)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#离开时有统一有限时间的读数](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#离开时有统一有限时间的读数)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
+
+### Bessel 热波在放宽全尺度范数界后可精确平行而范数变化
+
+`bessel-parallel-power-example` · 反例 · 候选 · 条件性
+
+在半轴上取 $Q=\lambda^2$、$H=-\partial_\lambda^2+\alpha(\alpha-1)/\lambda^2$、$\zeta=\lambda^\alpha$，$0<\alpha<1/2$。对相应径向热核的端点源，热波内积为一、夹角恒零，$B_s=\|V_s\|^2=\Gamma(1/2+\alpha)s^{-2\alpha}/2$。在每个固定 $p>0$，余弦变分差的首项为 $\pi^2\alpha^2/3$。
+
+* 条件：取容许 $f(0)\ne0$ 的加权自然边界，闭型对 $f\lambda^\alpha$ 为 $\int_0^\infty|f'|^2\lambda^{2\alpha}\,d\lambda$，源读 $f(0)$。
+* 范围：只检验部分抽象算子关系。该模型不满足实际热波的全尺度范数界，不能反驳 Ising 夹角比较或唯一性。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#explicit-bessel-operator-sharpness-model](https://github.com/ACACIA0047/research-atlas-cache/blob/1623f7b71e6131298bd6b7f74519b5527d3a9f79/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#explicit-bessel-operator-sharpness-model)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:10:02+08:00
 
 ### 两场孔心损失的比较须允许扩大半径
 
@@ -1015,6 +1062,16 @@ In any finite free graph with positive couplings, for the sourced current whose 
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#the-energy-derivative-forces-the-native-trail-to-cross-a-remote-bond](https://github.com/ACACIA0047/research-atlas-cache/blob/c0494205bbf9c7436d64ff5ef69037763ea5ba95/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#the-energy-derivative-forces-the-native-trail-to-cross-a-remote-bond)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#the-excursion-probability-for-two-neighboring-sources](https://github.com/ACACIA0047/research-atlas-cache/blob/c0494205bbf9c7436d64ff5ef69037763ea5ba95/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#the-excursion-probability-for-two-neighboring-sources)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#moving-one-endpoint-while-the-other-three-stay-far-away](https://github.com/ACACIA0047/research-atlas-cache/blob/c0494205bbf9c7436d64ff5ef69037763ea5ba95/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#moving-one-endpoint-while-the-other-three-stay-far-away)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#arbitrary-target-direction-and-magnetic-triangle](https://github.com/ACACIA0047/research-atlas-cache/blob/c0494205bbf9c7436d64ff5ef69037763ea5ba95/problem/0013-three-dimensional-ising-limit/attempt/20261130-euclidean-parity-tensor/work/energy-native-excursion.md#arbitrary-target-direction-and-magnetic-triangle)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:27:47+08:00
 
+### 混合不同场律不会自动保留四阶累积量的负号
+
+`field-mixture-cumulant-obstruction` · 已排除的路线 · 候选
+
+对由指标 $i$ 混合的中心化场律，单窗读数 $Y$ 的四阶累积量满足 $\kappa_4(Y)=\mathbb E_i\kappa_{4,i}(Y)+3\operatorname{Var}_i(\mathbb E_iY^2)$。两份聚类场律的同一局部二点值若不同，远移并复制这对测试后，混合律的连通四点趋于该二点值的正方差。
+
+* 范围：前式只需条件中心化与有限四阶矩。后式取两份场律的非平凡混合并假定相应的分离聚类。改变尺度时另选场律还须满足同一原格的兼容性，未构成 Ising 唯一性的反例。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L5-L18](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L5-L18)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
+
 ### 高温磁化差分首次下降的场强定位
 
 `first-decrease-field-location` · 候选 · 条件性
@@ -1541,6 +1598,17 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/orbit.md#L60](https://github.com/ACACIA0047/research-atlas-cache/blob/6939aa939c99c088a147a83e56b4601dcf2ac5b0/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/orbit.md#L60)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#一枚可测的标尺](https://github.com/ACACIA0047/research-atlas-cache/blob/1b0b9a03fab14bc3aab3cbd7f7185cb42108c5b8/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#一枚可测的标尺)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/return.md#L72-L80](https://github.com/ACACIA0047/research-atlas-cache/blob/1b0b9a03fab14bc3aab3cbd7f7185cb42108c5b8/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/return.md#L72-L80)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-14T00:26:54+08:00
 
+### 远离固定集的迹二点积分受全空间热波夹角控制
+
+`exterior-heat-angle-estimate` · 候选 · 条件性
+
+设 $m$ 为实际磁切线上的伸缩不变正测度，单位距应力迹二点 $b$ 可积，$F=\{b=0\}$。对任意开邻域 $\mathcal O\supset F$，有 $\int_{\mathcal O^c} b\,dm\le C_{\mathcal O}\int E_1\,dm$，其中 $E_1$ 为单位尺度两热波夹角正切平方。
+
+* 条件：采用热半群五项式、全尺度范数界和单份波形分离等候选。反证须按外部质量选点，原稿第一步的归一化修正见 exterior-mass-normalization-correction。
+* 范围：允许无穷总质量。常数依赖所选邻域，无须排除维数三标量。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#unconditional-exterior-pure-angle-bound](https://github.com/ACACIA0047/research-atlas-cache/blob/1623f7b71e6131298bd6b7f74519b5527d3a9f79/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#unconditional-exterior-pure-angle-bound)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:10:02+08:00
+
 ### 单向二点商的有限负指数判据
 
 `finite-negative-index-uniqueness` · 候选 · 条件性
@@ -1684,6 +1752,17 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/orbit.md#L7-L14](https://github.com/ACACIA0047/research-atlas-cache/blob/6939aa939c99c088a147a83e56b4601dcf2ac5b0/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/orbit.md#L7-L14)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#一枚可测的标尺](https://github.com/ACACIA0047/research-atlas-cache/blob/1b0b9a03fab14bc3aab3cbd7f7185cb42108c5b8/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/readout.md#一枚可测的标尺)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/return.md#L3-L16](https://github.com/ACACIA0047/research-atlas-cache/blob/1b0b9a03fab14bc3aab3cbd7f7185cb42108c5b8/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/return.md#L3-L16)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/input.md#证明所需的量词](https://github.com/ACACIA0047/research-atlas-cache/blob/36958900adeace991e50093971d2db2d9061ed46/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/input.md#证明所需的量词)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-14T00:26:54+08:00
 
+### 不变平均下纯夹角控制迹二点，无须预先排除维数三偶标量
+
+`invariant-excursion-pure-angle` · 候选 · 条件性
+
+在三维临界 Ising 实际磁切线的非固定集 $S$ 上，设 $b$ 为单位距应力迹二点，$E_1$ 为两热波单位尺度夹角正切平方。存在固定紧集 $D'\subset S$，使所有伸缩不变正测度 $m$ 在 $0<\int b\,dm<\infty$ 时同时满足 $\int b\,dm\lesssim\int\sqrt b\,dm\lesssim\int_{D'}E_1\,dm\le\int E_1\,dm\lesssim\int b\,dm$。
+
+* 条件：依赖固定点与零迹等价、热波全尺度估计、单份波形分离、任意长停留段的迹幅积分界和非固定轨道不能整条困在固定集小邻域等候选。按最近过去或首次未来访问分解。
+* 范围：允许无穷总质量、只访问一次的轨道和局部维数三方向。无须端点平衡。该比较不能独自排除非固定切线。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#命题与依赖](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#命题与依赖)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#把停留段归到访问点](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#把停留段归到访问点)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#lacia-的判断](https://github.com/ACACIA0047/research-atlas-cache/blob/4f318815312b06ff7691b55e8475c8418a97a573/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#lacia-的判断)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
+
 ### 不变平均下的迹二点与两热波夹角及单次热时读数
 
 `invariant-trace-heat-angle-identity` · 候选 · 条件性
@@ -1694,6 +1773,17 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 范围：允许测度总量无穷。只是同一伸缩不变测度的积分比较，没有证明右端为零。
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/angle.md#L3-L20](https://github.com/ACACIA0047/research-atlas-cache/blob/991dc17b9015ea259c3af7383690dbd6808ebdda/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/angle.md#L3-L20)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/angle.md#L22-L31](https://github.com/ACACIA0047/research-atlas-cache/blob/991dc17b9015ea259c3af7383690dbd6808ebdda/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-03-even-channel/ray/angle.md#L22-L31)
 * 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T00:24:07+08:00
+
+### 唯一性若失败，显著夹角与严格低于半阶的实际本征波在同一批切线上出现
+
+`joint-angle-physical-low-mode` · 候选 · 条件性
+
+若三维临界 Ising 全格距唯一性 C 失败，则在按单位距迹二点 $\int b\,dm=1$ 归一的回归平衡测度上，存在统一正数 $\epsilon,q,\eta,\rho,c_0$，至少 $c_0$ 质量的实际切线同时满足 $b(X)\ge\epsilon$、热波夹角正切平方 $E_1(X)\ge q$，且偶内部振子 $T_X=(M^2+\Lambda^2)/2$ 有单位本征波 $e_X$，$0<\lambda_X\le1/2-\eta$、$|\langle V_1,e_X\rangle|^2\ge\rho$。$V_1$ 是对偶热波。
+
+* 条件：依赖端点平衡测度、低次幂停留段积分、负部谱矩下界和指数包络上界、夹角小值集估计、统一有限秩与无零质量原子等候选。
+* 范围：加强 nonfixed-recurrence-actual-low-oscillator 的选集结论。只在所选集合上有统一缺口，未断言两束波检出同一本征态。弱零列下界不约束这批真实本征向量。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#同一批实际低波](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#同一批实际低波)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L44-L52](https://github.com/ACACIA0047/research-atlas-cache/blob/4f318815312b06ff7691b55e8475c8418a97a573/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L44-L52)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
 
 ### 一张非高斯格边累积量表在二、三倍率下的余弦检验 C
 
@@ -2490,6 +2580,17 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L30-L38](https://github.com/ACACIA0047/research-atlas-cache/blob/5bd4a32bb3122f2387f0eb94d53b959d1ef22361/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L30-L38)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L13-L28](https://github.com/ACACIA0047/research-atlas-cache/blob/5bd4a32bb3122f2387f0eb94d53b959d1ef22361/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/ward/connection.md#L13-L28)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/helicity/radial.md#条件和结论](https://github.com/ACACIA0047/research-atlas-cache/blob/5bd4a32bb3122f2387f0eb94d53b959d1ef22361/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-08-even-spectrum/helicity/radial.md#条件和结论)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T19:56:36+08:00
 
+### 伸缩群下的热波对数导数无零频原子并有谱乘子界
+
+`dilation-log-norm-multiplier` · 候选 · 条件性
+
+令 $g_A,g_B$ 分别为两热波的范数平方对数沿伸缩流的导数，$\nu_A,\nu_B$ 为它们在不变测度 $m$ 的 $L^2$ 空间中对伸缩生成元的谱测度。两测度均无零频原子，且 $\int \omega^2(1+\omega^4)^{-1}\,d(\nu_A+\nu_B)\lesssim\int E_1\,dm$，$E_1$ 为单位尺度两热波夹角正切平方。
+
+* 条件：采用实际切线的两波估计、五项方程与伸缩协变等候选，单位距应力迹二点在非固定集上可积，$m$ 为伸缩不变正测度。
+* 范围：适用于总质量无穷的情形。结合单份波形分离下界和热时积分，得 $\int b\,dm\lesssim\epsilon^{-4}\int E_1\,dm+\nu_B(0<|\omega|<\epsilon)$，其中 $0<\epsilon\le1$。单靠无零频原子不能排除不同测度的低频集中。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#spectral-multiplier-bound-on-infinite-mass-invariant-measure](https://github.com/ACACIA0047/research-atlas-cache/blob/1623f7b71e6131298bd6b7f74519b5527d3a9f79/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#spectral-multiplier-bound-on-infinite-mass-invariant-measure)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:10:02+08:00
+
 ### 直积分应力算子的可测性与从属性
 
 `direct-integral-stress-localization` · 候选 · 条件性
@@ -2534,6 +2635,17 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/vector.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/55a268a6d58437a3ac83aef9ed9eb6346d90d69f/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/vector.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/contact.md#结论](https://github.com/ACACIA0047/research-atlas-cache/blob/9c114f52ea08eb0c4f3288e2c0d88866dfe12fa0/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/global/contact.md#结论)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#全自旋向量主稿](https://github.com/ACACIA0047/research-atlas-cache/blob/41bcf38ea8aa95639c9071cb492741d00c2ca24e/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/ATTEMPT.md#全自旋向量主稿)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
+### 停留段估计使热波对数导数的低频谱质量至多线性增长
+
+`excursion-dilation-low-frequency` · 候选 · 条件性
+
+写 $f(X)=\log B_1(X)$，其中 $B_1$ 为对偶热波范数平方，$g$ 为 $f$ 沿对数伸缩流的导数。对真实磁切线的任意伸缩不变正测度 $m$，单位距应力迹二点 $b$ 可积时，$g$ 的伸缩谱测度满足 $\nu_g([-\epsilon,\epsilon])\lesssim\epsilon\int b\,dm$。
+
+* 条件：采用 $f$ 的全局有界性、$g$ 由迹幅的指数包络控制，以及停留段分解给出的 $\int\sqrt b\,dm\lesssim\int b\,dm$。
+* 范围：由时间平均的 $L^1$ 和 $L^\infty$ 界得到。比对每份测度分别排除零频原子强，未断言谱隙。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L91-L101](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L91-L101)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
+
 ### 增广局域网的逐纤维分解
 
 `fiberwise-augmented-local-net` · 候选 · 条件性
@@ -2566,6 +2678,28 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 范围：同频谐和面切口和满足条件的平滑剖面。
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
+
+### 热波两时内积给出的五项方程及其连续解
+
+`heat-angle-five-term-logarithm` · 候选 · 条件性
+
+在三维临界 Ising 的实际磁切线上，以 $B_s=\|V_s\|^2$ 表对偶热波的范数平方，两热波内积为一，$E_s=\|W_s\|^2B_s-1$。设 $s(t)=1/(2\sqrt t)$、$L(t)=\log B_{s(t)}$、$r=(t+u)/2$。则 $L(tu/(t+u))-L(t)-L(u)-L(r/2)+2L(r)$ 的绝对值至多为 $C(t/u+u/t)^{1/4}$ 乘 $\sqrt{E_{s(t)}}+\sqrt{E_{s(u)}}+\sqrt{E_{s(r)}}$。把此五项式置零，正轴上的连续解恰为 $a+c\log t+d/t$。
+
+* 条件：热波不等式采用全偶应力首项与对偶源、两种热波的半群表示、内积归一和全尺度范数上下界等候选。
+* 范围：方程解的分类只需连续性。在全部正尺度上有界的解必为常数。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#global-two-time-logarithmic-inequality](https://github.com/ACACIA0047/research-atlas-cache/blob/1623f7b71e6131298bd6b7f74519b5527d3a9f79/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#global-two-time-logarithmic-inequality)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#closed-form-solution-of-the-functional-equation](https://github.com/ACACIA0047/research-atlas-cache/blob/1623f7b71e6131298bd6b7f74519b5527d3a9f79/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#closed-form-solution-of-the-functional-equation)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:10:02+08:00
+
+### 远离固定集时热波夹角很小的时间有统一幂上界
+
+`heat-angle-sublevel-time` · 候选 · 条件性
+
+对任意与伸缩固定集不交的紧集 $D$，存在 $C,\gamma>0$，使每条 $X\in D$ 在 $[-1,1]$ 内满足 $E_1(\sigma_u X)\le q$ 的时间集合长度至多 $Cq^\gamma$，$0<q\le1$。$E_1$ 为两束热波的夹角正切平方。伸缩不变正测度 $m$ 若有可积迹二点 $b$，还满足 $m(D\cap\{E_1\le q\})\le C' q^{\gamma'}\int b\,dm$。
+
+* 条件：采用热波负指数表示、半群与谱界、全尺度归一、实际磁切线的波形分离下界和迹二点对固定集的刻画。
+* 范围：由全纯向量差的标量投影和有限阶导数下界得到。指数依赖紧集，不保证趋于固定集时仍有同一幂次。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#夹角很小的时间有多长](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#夹角很小的时间有多长)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
 
 ### 两种应力真空质量谱的迹差
 
@@ -2641,6 +2775,17 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 范围：只给 $\int A$ 的严格正性及近端信息；尚缺目标式的上盖或 relative/average.md 意义的反向符号，不能把 $\int A>0$ 当作所需下盖。作者端手算复核了若干因子、单位与符号，未经独立复核；量级与比例均未预设纯幂。
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#两项主结果](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#两项主结果)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#核验范围与下一步](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-scale-information/virial/THIRD.md#核验范围与下一步)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:22:04+08:00
+
+### 固定点附近热波范数的一阶极限只允许对数斜率
+
+`near-fixed-heat-norm-slope` · 候选 · 条件性
+
+对实际磁切线 $X_i$，令 $r_i=\sqrt{b(X_i)}>0$，$b$ 为单位距离应力迹二点，$\sigma$ 为对数伸缩。若 $\sum_{n\in\mathbb Z}e^{-\delta|n|}\sqrt{b(\sigma_nX_i)}\le Kr_i$ 且 $\int e^{-2\delta|\tau|}E_{e^\tau}(X_i)\,d\tau=o(r_i^2)$，则 $r_i\to0$。以 $B_s$ 表对偶热波范数平方、$E_s$ 表夹角正切平方，$[\log B_{1/(2\sqrt t)}(X_i)-\log B_{1/2}(X_i)]/r_i$ 的每个局部一致极限均形如 $c\log t$。
+
+* 条件：采用热波五项式、指数包络对尺度导数的控制、单份波形分离下界和热时积分等候选，固定 $K<\infty$，$\delta$ 在上游允许的小正数范围内。
+* 范围：这是对放大后极限的限制，未证明存在这样的实际切线列。维数三投影与分离三点系数的区别见 marginal-trace-projection-scope。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#L78-L94](https://github.com/ACACIA0047/research-atlas-cache/blob/1623f7b71e6131298bd6b7f74519b5527d3a9f79/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#L78-L94)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#L100-L111](https://github.com/ACACIA0047/research-atlas-cache/blob/1623f7b71e6131298bd6b7f74519b5527d3a9f79/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#L100-L111)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:10:02+08:00
 
 ### 横动量下严格负转移的热波反演
 
@@ -2817,6 +2962,28 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
 
+### 有号压力矩等于两束热波和差方向能量差的加权平均
+
+`signed-pressure-sum-difference` · 候选 · 条件性
+
+在同一回归平衡测度上，令 $v,w$ 为对偶与正权热波各自的单位向量，$r=\langle v,w\rangle>0$、$E_1=r^{-2}-1$，$\mathcal R$ 为偶内部振子的 Rayleigh 商。对混合响应的实有号质量测度 $\Phi$，$I=\int(u^2-1)\,d\Phi(u)$ 满足 $I/2=\int E_1 J\,dm$，$J=r[\mathcal R(v-w)-\mathcal R(v+w)]$，零夹角时取被积函数为零。
+
+* 条件：依赖端点平衡、低次幂可积性、混合响应的有号质量表示、两份热波压力恒等式。若再用固定集谱隔离，则邻域内 $J$ 在正夹角处有统一正下界。
+* 范围：若另有 $I\le0$，以夹角加权的概率在邻域外、$J$ 不超过该下界一半的集合上有统一正份额。尚无整体符号，未证明该集合与实际低波集合相交。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#压力矩精确比较哪两个方向](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#压力矩精确比较哪两个方向)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
+
+### 小夹角退化序列的加权双迹平均趋于 $9/(8\pi)$
+
+`small-angle-weighted-two-trace-limit` · 候选 · 条件性
+
+对伸缩不变正测度列 $m_i$，若单位距迹二点 $\int b\,dm_i=1$ 且热波夹角正切平方 $\int E_1\,dm_i\to0$，则 $\int C(X)D_{0,X}(1)\,dm_i\to9/(8\pi)$。这里 $C(X)=2\langle T_{12}^E(0)T_{12}^E(e_3)\rangle_X$，$D_{0,X}(1)$ 是双迹光轴二阶系数对份额的积分。
+
+* 条件：采用外部夹角估计及其归一化修正、短尺度包络和带端点修正的双迹响应估计等候选。
+* 范围：假设存在退化序列才有此极限。加入统一停留段估计后，该序列由 invariant-excursion-pure-angle 排除。不能由此排除夹角有量的零双迹分支。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#exact-universal-two-trace-limit-in-the-small-angle-regime](https://github.com/ACACIA0047/research-atlas-cache/blob/1623f7b71e6131298bd6b7f74519b5527d3a9f79/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#exact-universal-two-trace-limit-in-the-small-angle-regime)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:10:02+08:00
+
 ### 小迹列的归一化份额矩服从贝塔律，双频表的秩可任意大
 
 `small-trace-beta-frequency-rank` · 候选 · 条件性
@@ -2992,6 +3159,17 @@ Let $P$ be the normalized tensor of two opposite wires with alphabet sizes $m,n$
 * 范围：闭集上的精确支撑和有序横窗。张量嵌入的满射性及近似支撑的定量界尚未得到。
 * 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变](https://github.com/ACACIA0047/research-atlas-cache/blob/85235164a7da341c4fdaf61001c4728ebeb98b46/problem/0013-three-dimensional-ising-limit/attempt/20261211-conformal-locality/ATTEMPT.md#三维临界-ising-的全律唯一性与共形协变)
 * 提炼：semantic_extraction，gpt-6.2-sol，2026-12-12T18:53:20+08:00
+
+### 小夹角退化极限不能排除整个零双迹分支
+
+`zero-double-trace-branch-remains` · 已排除的路线 · 候选 · 条件性
+
+在单位距离迹二点积分归一为一的伸缩不变测度上，若平均双迹二阶系数 $\overline D(1)$ 为零，则按双迹谱判据，双迹读数和远端核 $G_X$ 几乎处处消失。加权双迹积分也随之为零，故不能沿这支取到 $\int E_1\,dm\to0$ 的热波夹角退化序列。此推理仍允许 $G_X\equiv0$ 且 $\int E_1\,dm$ 有正下界。
+
+* 条件：采用双迹谱及其低次幂可积条件、固定集外的夹角估计和短尺度包络下的双迹端点公式。
+* 范围：澄清 Carbon 第二稿定理 3 的量词。一般有号积分为零不能直接推出乘以非恒定正权后仍为零，须先证明逐条消失。
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L103-L113](https://github.com/ACACIA0047/research-atlas-cache/blob/a47b707a1e0ed654d930c4bf98745a0d592beec3/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L103-L113)；[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L66-L70](https://github.com/ACACIA0047/research-atlas-cache/blob/4f318815312b06ff7691b55e8475c8418a97a573/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L66-L70)
+* 提炼：semantic_extraction，gpt-6.3-astra，2026-12-14T02:11:16+08:00
 
 ### 零切向动量无迹剪切的双侧界
 

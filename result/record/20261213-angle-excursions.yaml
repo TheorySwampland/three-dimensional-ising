@@ -1,0 +1,158 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T02:11:16+08:00'
+result_list:
+- id: parallel-heat-wave-normalization
+  kind: erratum
+  target_id: bessel-parallel-power-example
+  title: 全尺度精确平行时热波范数恒定，Bessel 例子缺少统一界
+  claim: 对 Carbon 第一稿命题 4 的适用范围作更正。若单条实际切线在每个尺度的热波夹角均为零，则 $L(t)=\log B_{1/(2\sqrt t)}$ 有界，五项方程的解 $a+c\log t+d/t$ 只能为常数。Bessel 模型的 $B_s$ 与 $s^{-2\alpha}$ 成正比，$\alpha>0$ 时违反上下界，源的累计谱量也以 $L^{1+2\alpha}$ 增长。
+  condition: 实际切线一侧采用两束热波的半群表示、内积归一、范数平方在全尺度有统一正下界和有限上界。
+  scope: 保留 Bessel 计算作为放宽假设后的例子。原函数有界不要求除以趋零迹幅后的一阶极限有界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#bessel-模型@2cee6ae46580
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#L63-L86@01e108fc5214
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L22-L28@a53b7219f5cd
+- id: marginal-trace-projection-scope
+  kind: erratum
+  target_id: near-fixed-heat-norm-slope
+  title: 维数三的投影选择不能直接认作标准应力三点耦合
+  claim: Carbon 第一稿 (9) 涉及的是归一化应力迹极限所给的正长度边界项。若同一规范下有 $-c_1 a_* =2\sum_h e^{(3-h)\tau}\Re\langle v_{1,*},\nu_*(1) Z[O_h]\rangle$，则 $h\ne3$ 的合并配对系数为零。这里 $\nu(1)$ 为有界位置差乘子。此推论没有删除各个 $O_h$ 态，也没有把留下的配对算成标准分离三点 $\langle T T O_3\rangle$ 的非零倍数。
+  condition: 依赖归一化迹的固定窗强传递、正长度截断、有界位置乘子传递、固定点初级分解及同一 Ward 规范下的另一腿与各伸缩像传递。后者的比例及符号须核准。
+  scope: 只约束放大极限的斜率解释。既未认定实际切线含有维数三标量，也未证明必须先排除它。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#维数三判据到底读到什么@2cee6ae46580
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#需要补上的两个导数极限@2cee6ae46580
+- id: exterior-mass-normalization-correction
+  kind: erratum
+  target_id: exterior-heat-angle-estimate
+  title: 外部夹角界的反证须保留固定集邻域外的质量
+  claim: Carbon 第二稿定理 1 的反证在将 $\int b\,dm$ 归一为一后，不能同时假定外部 $\int_{\mathcal O^c}b\,dm$ 有统一正下界。可直接归一化外部质量，或在与固定集不交的紧集 $D$ 上证明 $\inf_{X\in D}\int_{-L}^{L}E_1(\sigma_t X)\,dt>0$ 对某个有限 $L$ 成立，再对 $D$ 积分。
+  condition: 采用实际切线紧性、单位距离迹二点 $b$ 的连续性、全尺度热波界、五项关系和波形分离下界。$E_1$ 为单位尺度夹角正切平方。
+  scope: 修正选点论证，保留外部积分不等式。有限时间窗可以依赖 $D$。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L87-L89@2cee6ae46580
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#离开时有统一有限时间的读数@01e108fc5214
+- id: zero-double-trace-branch-remains
+  kind: route
+  title: 小夹角退化极限不能排除整个零双迹分支
+  claim: 在单位距离迹二点积分归一为一的伸缩不变测度上，若平均双迹二阶系数 $\overline D(1)$ 为零，则按双迹谱判据，双迹读数和远端核 $G_X$ 几乎处处消失。加权双迹积分也随之为零，故不能沿这支取到 $\int E_1\,dm\to0$ 的热波夹角退化序列。此推理仍允许 $G_X\equiv0$ 且 $\int E_1\,dm$ 有正下界。
+  condition: 采用双迹谱及其低次幂可积条件、固定集外的夹角估计和短尺度包络下的双迹端点公式。
+  scope: 澄清 Carbon 第二稿定理 3 的量词。一般有号积分为零不能直接推出乘以非恒定正权后仍为零，须先证明逐条消失。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L103-L113@2cee6ae46580
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L66-L70@a53b7219f5cd
+- id: invariant-excursion-pure-angle
+  kind: conclusion
+  title: 不变平均下纯夹角控制迹二点，无须预先排除维数三偶标量
+  claim: 在三维临界 Ising 实际磁切线的非固定集 $S$ 上，设 $b$ 为单位距应力迹二点，$E_1$ 为两热波单位尺度夹角正切平方。存在固定紧集 $D'\subset S$，使所有伸缩不变正测度 $m$ 在 $0<\int b\,dm<\infty$ 时同时满足 $\int b\,dm\lesssim\int\sqrt b\,dm\lesssim\int_{D'}E_1\,dm\le\int E_1\,dm\lesssim\int b\,dm$。
+  condition: 依赖固定点与零迹等价、热波全尺度估计、单份波形分离、任意长停留段的迹幅积分界和非固定轨道不能整条困在固定集小邻域等候选。按最近过去或首次未来访问分解。
+  scope: 允许无穷总质量、只访问一次的轨道和局部维数三方向。无须端点平衡。该比较不能独自排除非固定切线。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#命题与依赖@01e108fc5214
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/excursion.md#把停留段归到访问点@01e108fc5214
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#lacia-的判断@a53b7219f5cd
+- id: excursion-dilation-low-frequency
+  kind: conclusion
+  title: 停留段估计使热波对数导数的低频谱质量至多线性增长
+  claim: 写 $f(X)=\log B_1(X)$，其中 $B_1$ 为对偶热波范数平方，$g$ 为 $f$ 沿对数伸缩流的导数。对真实磁切线的任意伸缩不变正测度 $m$，单位距应力迹二点 $b$ 可积时，$g$ 的伸缩谱测度满足 $\nu_g([-\epsilon,\epsilon])\lesssim\epsilon\int b\,dm$。
+  condition: 采用 $f$ 的全局有界性、$g$ 由迹幅的指数包络控制，以及停留段分解给出的 $\int\sqrt b\,dm\lesssim\int b\,dm$。
+  scope: 由时间平均的 $L^1$ 和 $L^\infty$ 界得到。比对每份测度分别排除零频原子强，未断言谱隙。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L91-L101@2cee6ae46580
+- id: heat-angle-sublevel-time
+  kind: conclusion
+  title: 远离固定集时热波夹角很小的时间有统一幂上界
+  claim: 对任意与伸缩固定集不交的紧集 $D$，存在 $C,\gamma>0$，使每条 $X\in D$ 在 $[-1,1]$ 内满足 $E_1(\sigma_u X)\le q$ 的时间集合长度至多 $Cq^\gamma$，$0<q\le1$。$E_1$ 为两束热波的夹角正切平方。伸缩不变正测度 $m$ 若有可积迹二点 $b$，还满足 $m(D\cap\{E_1\le q\})\le C' q^{\gamma'}\int b\,dm$。
+  condition: 采用热波负指数表示、半群与谱界、全尺度归一、实际磁切线的波形分离下界和迹二点对固定集的刻画。
+  scope: 由全纯向量差的标量投影和有限阶导数下界得到。指数依赖紧集，不保证趋于固定集时仍有同一幂次。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#夹角很小的时间有多长@bb6c3f3a5323
+- id: joint-angle-physical-low-mode
+  kind: conclusion
+  title: 唯一性若失败，显著夹角与严格低于半阶的实际本征波在同一批切线上出现
+  claim: 若三维临界 Ising 全格距唯一性 C 失败，则在按单位距迹二点 $\int b\,dm=1$ 归一的回归平衡测度上，存在统一正数 $\epsilon,q,\eta,\rho,c_0$，至少 $c_0$ 质量的实际切线同时满足 $b(X)\ge\epsilon$、热波夹角正切平方 $E_1(X)\ge q$，且偶内部振子 $T_X=(M^2+\Lambda^2)/2$ 有单位本征波 $e_X$，$0<\lambda_X\le1/2-\eta$、$|\langle V_1,e_X\rangle|^2\ge\rho$。$V_1$ 是对偶热波。
+  condition: 依赖端点平衡测度、低次幂停留段积分、负部谱矩下界和指数包络上界、夹角小值集估计、统一有限秩与无零质量原子等候选。
+  scope: 加强 nonfixed-recurrence-actual-low-oscillator 的选集结论。只在所选集合上有统一缺口，未断言两束波检出同一本征态。弱零列下界不约束这批真实本征向量。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#同一批实际低波@bb6c3f3a5323
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md#L44-L52@a53b7219f5cd
+- id: signed-pressure-sum-difference
+  kind: conclusion
+  title: 有号压力矩等于两束热波和差方向能量差的加权平均
+  claim: 在同一回归平衡测度上，令 $v,w$ 为对偶与正权热波各自的单位向量，$r=\langle v,w\rangle>0$、$E_1=r^{-2}-1$，$\mathcal R$ 为偶内部振子的 Rayleigh 商。对混合响应的实有号质量测度 $\Phi$，$I=\int(u^2-1)\,d\Phi(u)$ 满足 $I/2=\int E_1 J\,dm$，$J=r[\mathcal R(v-w)-\mathcal R(v+w)]$，零夹角时取被积函数为零。
+  condition: 依赖端点平衡、低次幂可积性、混合响应的有号质量表示、两份热波压力恒等式。若再用固定集谱隔离，则邻域内 $J$ 在正夹角处有统一正下界。
+  scope: 若另有 $I\le0$，以夹角加权的概率在邻域外、$J$ 不超过该下界一半的集合上有统一正份额。尚无整体符号，未证明该集合与实际低波集合相交。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/spectrum.md#压力矩精确比较哪两个方向@bb6c3f3a5323
+- id: field-mixture-cumulant-obstruction
+  kind: route
+  title: 混合不同场律不会自动保留四阶累积量的负号
+  claim: 对由指标 $i$ 混合的中心化场律，单窗读数 $Y$ 的四阶累积量满足 $\kappa_4(Y)=\mathbb E_i\kappa_{4,i}(Y)+3\operatorname{Var}_i(\mathbb E_iY^2)$。两份聚类场律的同一局部二点值若不同，远移并复制这对测试后，混合律的连通四点趋于该二点值的正方差。
+  scope: 前式只需条件中心化与有限四阶矩。后式取两份场律的非平凡混合并假定相应的分离聚类。改变尺度时另选场律还须满足同一原格的兼容性，未构成 Ising 唯一性的反例。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - non_gaussian
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/work/check.md#L5-L18@2cee6ae46580

@@ -1,0 +1,93 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T02:10:02+08:00'
+result_list:
+- id: heat-angle-five-term-logarithm
+  kind: conclusion
+  title: 热波两时内积给出的五项方程及其连续解
+  claim: 在三维临界 Ising 的实际磁切线上，以 $B_s=\|V_s\|^2$ 表对偶热波的范数平方，两热波内积为一，$E_s=\|W_s\|^2B_s-1$。设 $s(t)=1/(2\sqrt t)$、$L(t)=\log B_{s(t)}$、$r=(t+u)/2$。则 $L(tu/(t+u))-L(t)-L(u)-L(r/2)+2L(r)$ 的绝对值至多为 $C(t/u+u/t)^{1/4}$ 乘 $\sqrt{E_{s(t)}}+\sqrt{E_{s(u)}}+\sqrt{E_{s(r)}}$。把此五项式置零，正轴上的连续解恰为 $a+c\log t+d/t$。
+  condition: 热波不等式采用全偶应力首项与对偶源、两种热波的半群表示、内积归一和全尺度范数上下界等候选。
+  scope: 方程解的分类只需连续性。在全部正尺度上有界的解必为常数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#global-two-time-logarithmic-inequality@67cc96209529
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#closed-form-solution-of-the-functional-equation@67cc96209529
+- id: near-fixed-heat-norm-slope
+  kind: conclusion
+  title: 固定点附近热波范数的一阶极限只允许对数斜率
+  claim: 对实际磁切线 $X_i$，令 $r_i=\sqrt{b(X_i)}>0$，$b$ 为单位距离应力迹二点，$\sigma$ 为对数伸缩。若 $\sum_{n\in\mathbb Z}e^{-\delta|n|}\sqrt{b(\sigma_nX_i)}\le Kr_i$ 且 $\int e^{-2\delta|\tau|}E_{e^\tau}(X_i)\,d\tau=o(r_i^2)$，则 $r_i\to0$。以 $B_s$ 表对偶热波范数平方、$E_s$ 表夹角正切平方，$[\log B_{1/(2\sqrt t)}(X_i)-\log B_{1/2}(X_i)]/r_i$ 的每个局部一致极限均形如 $c\log t$。
+  condition: 采用热波五项式、指数包络对尺度导数的控制、单份波形分离下界和热时积分等候选，固定 $K<\infty$，$\delta$ 在上游允许的小正数范围内。
+  scope: 这是对放大后极限的限制，未证明存在这样的实际切线列。维数三投影与分离三点系数的区别见 marginal-trace-projection-scope。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - conformal
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#L78-L94@67cc96209529
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#L100-L111@67cc96209529
+- id: bessel-parallel-power-example
+  kind: counterexample
+  title: Bessel 热波在放宽全尺度范数界后可精确平行而范数变化
+  claim: 在半轴上取 $Q=\lambda^2$、$H=-\partial_\lambda^2+\alpha(\alpha-1)/\lambda^2$、$\zeta=\lambda^\alpha$，$0<\alpha<1/2$。对相应径向热核的端点源，热波内积为一、夹角恒零，$B_s=\|V_s\|^2=\Gamma(1/2+\alpha)s^{-2\alpha}/2$。在每个固定 $p>0$，余弦变分差的首项为 $\pi^2\alpha^2/3$。
+  condition: 取容许 $f(0)\ne0$ 的加权自然边界，闭型对 $f\lambda^\alpha$ 为 $\int_0^\infty|f'|^2\lambda^{2\alpha}\,d\lambda$，源读 $f(0)$。
+  scope: 只检验部分抽象算子关系。该模型不满足实际热波的全尺度范数界，不能反驳 Ising 夹角比较或唯一性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/heat-angle-slope.md#explicit-bessel-operator-sharpness-model@67cc96209529
+- id: exterior-heat-angle-estimate
+  kind: conclusion
+  title: 远离固定集的迹二点积分受全空间热波夹角控制
+  claim: 设 $m$ 为实际磁切线上的伸缩不变正测度，单位距应力迹二点 $b$ 可积，$F=\{b=0\}$。对任意开邻域 $\mathcal O\supset F$，有 $\int_{\mathcal O^c} b\,dm\le C_{\mathcal O}\int E_1\,dm$，其中 $E_1$ 为单位尺度两热波夹角正切平方。
+  condition: 采用热半群五项式、全尺度范数界和单份波形分离等候选。反证须按外部质量选点，原稿第一步的归一化修正见 exterior-mass-normalization-correction。
+  scope: 允许无穷总质量。常数依赖所选邻域，无须排除维数三标量。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#unconditional-exterior-pure-angle-bound@cb7aab21eb1b
+- id: dilation-log-norm-multiplier
+  kind: conclusion
+  title: 伸缩群下的热波对数导数无零频原子并有谱乘子界
+  claim: 令 $g_A,g_B$ 分别为两热波的范数平方对数沿伸缩流的导数，$\nu_A,\nu_B$ 为它们在不变测度 $m$ 的 $L^2$ 空间中对伸缩生成元的谱测度。两测度均无零频原子，且 $\int \omega^2(1+\omega^4)^{-1}\,d(\nu_A+\nu_B)\lesssim\int E_1\,dm$，$E_1$ 为单位尺度两热波夹角正切平方。
+  condition: 采用实际切线的两波估计、五项方程与伸缩协变等候选，单位距应力迹二点在非固定集上可积，$m$ 为伸缩不变正测度。
+  scope: 适用于总质量无穷的情形。结合单份波形分离下界和热时积分，得 $\int b\,dm\lesssim\epsilon^{-4}\int E_1\,dm+\nu_B(0<|\omega|<\epsilon)$，其中 $0<\epsilon\le1$。单靠无零频原子不能排除不同测度的低频集中。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#spectral-multiplier-bound-on-infinite-mass-invariant-measure@cb7aab21eb1b
+- id: small-angle-weighted-two-trace-limit
+  kind: conclusion
+  title: 小夹角退化序列的加权双迹平均趋于 $9/(8\pi)$
+  claim: 对伸缩不变正测度列 $m_i$，若单位距迹二点 $\int b\,dm_i=1$ 且热波夹角正切平方 $\int E_1\,dm_i\to0$，则 $\int C(X)D_{0,X}(1)\,dm_i\to9/(8\pi)$。这里 $C(X)=2\langle T_{12}^E(0)T_{12}^E(e_3)\rangle_X$，$D_{0,X}(1)$ 是双迹光轴二阶系数对份额的积分。
+  condition: 采用外部夹角估计及其归一化修正、短尺度包络和带端点修正的双迹响应估计等候选。
+  scope: 假设存在退化序列才有此极限。加入统一停留段估计后，该序列由 invariant-excursion-pure-angle 排除。不能由此排除夹角有量的零双迹分支。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/work/dilation-spectral-concentration.md#exact-universal-two-trace-limit-in-the-small-angle-regime@cb7aab21eb1b
