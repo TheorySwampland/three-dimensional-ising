@@ -1,0 +1,147 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-14T21:55:47+08:00'
+result_list:
+- id: single-wave-reversal-response
+  kind: conclusion
+  title: 单枚实波确定换向响应及两个正定相关核
+  claim: 实际磁切线的全部换向响应可由单位预解残差波测量。令 $r=\Lambda,H=M^2$，$U$ 为翻号偶部应力点源，$\zeta$ 为首项局部代表，$C_p=p(H+p^2)^{-1}U$，$A_p=1/\langle U,C_p\rangle$，$w_p=e^{-pr}\zeta-A_pC_p$。式 (1) 给出 $\mathcal R_X(1-s)=s^{-1}\langle Mw_s,Mw_1\rangle+s\langle w_s,w_1\rangle$，可仅用 $w_1$ 的指数加权能量表示。端点平衡平均后，令 $d=\int(\|Mw_1\|^2+\|w_1\|^2)dm$，有号响应为 $J(s)=d-\mathcal R(1-s)$，且 $J(s)\le(1-s)d/2$ 于 $0<s\le1$。式 (7)–(9) 从正反响应恢复普通与质量两个正定核，长步却有 $J(s)=d+O(s^{-\eta}d)$。
+  condition: 采用 entropic.md (1)–(5) 的投影熵、指数交换及交叉上盖，neumann.md (1)–(4) 的余弦判据，transfer.md (1)–(4) 的实轴图传递候选输入。平均结论采用 return.md 的换单位不变端点平衡测度，$0<\int b_{\rm tr}dm<\infty$，$\int\sqrt{b_{\rm tr}}dm<\infty$，以及 single.md (2) 的余弦比较 $d\asymp\int b_{\rm tr}dm$，其中 $b_{\rm tr}$ 为单位距离应力迹二点。长步估计使用投影熵交叉上盖或 index.md (4) 的短端消去，$0<\eta<1/2$。
+  scope: 单波恒等式逐条适用于实际磁切线，无需双迹核消失。两个正定核及长步渐近在同一端点平衡测度下成立，$\mathcal R=\int\mathcal R_Xdm$。$s>3$ 时单波表达有号，短步下盖不能直接移用，换向未消去长步主项，未证唯一性 C。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/response.md#用一枚实波测全部换向响应@d3d5f9413506
+- id: mass-tail-critical-energy
+  kind: conclusion
+  title: 零双迹消去质量相关次项并迫使固定短长度带承担能量抵消
+  claim: 零双迹分支上，质量相关 $L(t)=\int e^{-t/2}\langle Mw_{e^t},Mw_1\rangle dm$ 的 $e^{-3t/2}$ 项消失。式 (2) 给出 $L(t)=e^{-t/2}\mathcal R(1)+O(e^{-(3/2+\eta)t}d)$，$\mathcal R(1)\ge d/2$。令 $w_p=e^{-pr}\zeta-A_pC_p$ 为应力预解残差，$w=w_1$，$d=\int(\|Mw\|^2+\|w\|^2)dm$，$y=\sqrt r e^{r/2}w$。式 (3)–(4) 将次项消失写成质量能量与长端正势能之和恰由 $r<1$ 的负势能抵消，势为 $V(r)=(3r+1)(r-1)e^r/(4r)$。式 (5) 在统一正迹下盖下给出共同的 $l_0,c_0>0$，使 $\int\|My\|^2dm$ 与 $\int\|\mathbf1_{l_0\le r<1}w\|^2dm$ 均至少为 $c_0$。
+  condition: 沿用 response.md 的投影熵、余弦传播与比较、实轴图传递、短端消去及端点平衡候选输入。$r=\Lambda$，$C_p=p(M^2+p^2)^{-1}U$，$A_p=1/\langle U,C_p\rangle$，$U$ 为翻号偶部应力点源，$\zeta$ 为首项局部代表。采用 dual.md (1) 在远端双迹核恒零时给出的 $m_2=\langle r^2\zeta,C_1\rangle=2$，以及 index.md 的短端上盖。统一下盖另用 even.md (1) 的伴随估计 $\|\mathbf1_{r\le L}\mathbf1_{M\le a}\|\le C\sqrt{aL}$ 于 $aL\le1$，并要求满足能量平衡的不变概率有共同的 $\int b_{\rm tr}dm>0$ 下界。
+  scope: 能量表达逐条成立。尾展开取 $t\to+\infty$，适用于零双迹端点平衡测度或该分支上 $0<d<\infty$ 的不变概率。零双迹指远端双迹核恒零，单个迹场二点 $b_{\rm tr}$ 可非零。一般情形次项由 $\mathcal R'(1)=\int A_1(1-m_2/2)dm$ 控制，不能去权。未证能量两端严格失衡，未排除非固定回归或证明唯一性 C。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/moment.md#质量相关尾的次项与临界能量@eea06bbf20af
+- id: triangular-mass-cosine-counterexample
+  kind: counterexample
+  title: 三分量半轴质量型满足全部零阶和二阶余弦矩等号仍有正投影熵
+  claim: 存在齐次三分量半轴质量型 $H=M^2=D_\epsilon^*D_\epsilon$，无零质量本征向量，满足单位速度二重交换式、速度至多一的余弦传播和 $O(lm)$ 的短端秩一误差。取 $U(z)=z_0(0)$，$\zeta=(1,0,0)$，$C_p=p(H+p^2)^{-1}U$，式 (1) 对全部 $p>0$ 给出 $\langle\zeta,C_p\rangle=1/p$ 和 $\langle r^2\zeta,C_p\rangle=2/p^3$。每个余弦原像光滑紧支的偶 Schwartz 窗也满足相应两矩等号。尽管换向响应次项 $\mathcal R'(1)=0$，$a=\langle U,C_p\rangle>1$ 仍与 $p$ 无关，投影熵为 $\log a=\lim_{p\downarrow0}\log I(p,2-p)>0$，且 $a$ 可任意接近一。故这些输入不足以推出四分之一上界。
+  scope: 抽象半轴模型，式 (2) 的型域为 $H^1\oplus H^1_0\oplus H^1_0$，先固定充分大的 $k$，再取充分小的 $\epsilon>0$ 并调节 $h\in[-1/2,1]$。只实现零阶和二阶矩等号，未令完整双迹表为零。未实现真实 Pauli–Lubanski 算子的二次交换式、完整换轴及三个应力列的联合分布，未构造 Ising 切线，也未反驳唯一性 C。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/triangular.md#实现全部余弦矩等号但仍有投影熵的三分量质量型@f2dca999e95c
+- id: true-length-window-rotation-regularity
+  kind: conclusion
+  title: 真长度光滑窗的超过半阶转动正则性与回归差波的剩余短带
+  claim: 在双迹表为零的实际切线上，令 $J=MS$，$Q=P(x^2)=\Lambda^2$ 为共同谱上居中概率 $P$ 的真长度平方，$v=J_\ell[M^2(1+M^2)^{-j-1}]$ 为逆质量平方迹偏振波。存在 $s_0>1/2$，使任意 $\phi\in C_c^\infty([0,\infty))$ 满足式 (1) $\||J|^{s_0}\phi(Q/l^2)v\|\le C_\phi l^{-1-2s_0}$，$0<l\le1$，长端可换成常数。另有 $s_1>1/2$、$\epsilon>0$，使式 (2) $\|(1+|J|)^{s_1}Q^zv\|$ 在 $\Re z>1-\epsilon$ 的紧子集上一致有界，包括各固定阶对数导数。回归差波的小相位发散只能来自趋零的长度带，式 (11) 进一步限定了待测短带。
+  condition: 采用《转动图》(1)–(6) 的转动壳界、位置矩尾与长度指数尾，《无界矩》(2)–(5) 的截断与质量型，《02 负权》(1) 及 (2) 的宽窗上盖，《多项式图》(1)、(4) 的混合交换子及逐切线版本等候选输入。横频环带估计使用《02 迹列缩窗》(3)–(4) 的消矩逼近、转动分部与真空波谱积分，乘子界使用《中心窗》(2) 后的质量型估计，短带普通范数使用《质心发散》(3) 或全偶首项分带。$j$ 固定充分大。对归一迹波之差 $w=v_1-v_2$ 另需《回归差波》的 (Z+) 下盖及短带增益 $\|\phi(Q/l^2)w\|\le C l^{1/2+\eta}$，$\eta>0$。发散定位采用该下盖给出的不变概率及《长度相位》(1)，固定 $0<\delta<2\eta$。
+  scope: 逐条双迹表为零的实际切线成立。式 (1) 对共同紧支、共同 $C^2$ 上盖一致。式 (11) 中取 $\operatorname{supp}\phi\subset[1/4,4]$，$|t|\le1$，$T\ge2$ 与 $l$ 为二幂，$\Pi_T=\mathbf1_{T\le|J|<2T}$。任取 $0<a<(s_0-1/2)/(1+2s_0)$、$1/(1+2\eta)<b<1$，有 $c>0$ 使 $\sum_{l\notin[T^{-b},T^{-a}]}\|\Pi_T\phi(Q/l^2)Q^{it}w\|\le CT^{-1/2-c}$。长度乘子在转动投影右侧，二者未假定对易。仍缺所留短带与 $|J|>(1+M^2)^{(1+\delta)/2}$ 的低质量高自旋区交叠处的增益。复幂界尚未推进至实部零，不处理双迹谱非零分支，未证唯一性 C。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/rotation.md#真长度光滑窗的转动正则性@0373c5429557
+- id: mantle-conditional-information-bound
+  kind: conclusion
+  title: 完整中盘条件互信息控制贴锥四角模群损失
+  claim: 在临界自由态实际磁切线 $X$ 上，固定锥顶 $(-r,0)$，以 $O_r(b)$ 表示锥边半径为 $rb(n)$ 的方向截止域，$D_r=O_r(1)$。取连续 $1\le b,c\le3/2$，两增量支于不交闭弧。以完整 $\mathcal M(D_r)$ 为条件，式 (1) 两薄窗的条件互信息下降极限 $d_\partial$ 满足式 (7) 的 $0\le\mathcal L_X(r;b,c)\le d_\partial$。式 (4) 的模群损失至多四，且由式 (5)，其为零当且仅当对所有 $t$ 有 $\Delta_{11}^{-it}\Delta_{01}^{it}=\Delta_{10}^{-it}\Delta_{00}^{it}$，四角真空模算子依次对应轮廓 $1,b,c,b+c-1$ 的 $00,10,01,11$ 角。
+  condition: 候选输入为磁网及楔对偶、时间片 (1)、平面与分片补缝和因果传播、方向截止区域、模图及共同域与模尾、三个有限因子的相对熵界 (1)、完整互信息差 (1)–(5) 及平面矩阵逼近。另用式 (6) 时须有直扫传递 (1) 的候选上盖。
+  scope: 固定轮廓的熵上界除至多可数个半径外成立，伸缩协变时无例外，零值等价对所有半径成立。若两弧分别在 $n\cdot e\ge\kappa>0$ 与 $n\cdot e\le-\kappa$，且最大增幅 $\eta<\kappa^2/100$，则在直扫传递适用半径另有 $d_\partial\le(10\eta/\kappa)g(\sigma_{\log r}X)$。先在正厚度作共同矩阵逼近，再送窗厚趋零，允许 $d_\partial$ 无穷，无需假设任意开窗有矩阵穷尽。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/mantle.md#用一枚完整圆盘保住贴光锥的两个读数@425e324d27a0
+- id: fixed-point-cone-subtraction
+  kind: conclusion
+  title: 整场伸缩固定点的锥面模共轭差与四角损失同时为零
+  claim: 实际磁切线 $X$ 已有整场伸缩律时，对任意 $r>0$，取同锥顶、边半径为 $rb(n)$ 的区域 $O_r(b)$，令 $D_r=O_r(1)$，$R_b=(1+\Delta_{O_r(b)})^{-1}$，$J$ 为 $D_r$ 的真空模共轭，$b^\vee=(2-1/b)^{-1}$。式 (1)–(2) 给出 $\mathcal G_X=\|R_{b^\vee}-J(1-R_b)J\|_{\rm op}^2=0$，且不交双弧的四角模群损失 $\mathcal L_X=0$。若该固定点另有有限平面代价 $g(X)$，则以完整中盘为条件的两贴锥薄窗未截断条件互信息极限 $d_\partial(b,c)$ 也为零。
+  condition: 假设同一实际切线已整场伸缩固定。候选输入为 mantle.md (1)–(7)、分离迹及 Möbius 提升、欧氏场反演、实时间磁场能量域与自伴性、楔模共轭、时间片 (1)、同一平直零面上剖面代数 (1)–(2) 及逐切线换元。原始条件互信息零值另需 transfer.md (5) 的 $g(X)<\infty$ 及单位半径平面两臂条件互信息上盖。
+  scope: 连续 $1\le b,c\le3/2$，单增量支于闭真弧，双增量支于不交闭弧。反演仅在分母严格正的开片使用。原始熵项先固定楔推进缩放参数 $\lambda$ 送窗厚趋零，再送 $\lambda\downarrow0$。模量零值无需有限 $g$，不能从模恒等式单独推出原始熵项零值，亦不能跨固定点借用有限代价。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/inversion.md#只在伸缩固定端计算扣除@45b7377f6492
+- id: bidirectional-arc-scale-criterion
+  kind: conclusion
+  title: 双向短弧模等号刻画单条实际切线的整场伸缩固定性
+  claim: 同一实际磁切线 $X$ 整场伸缩固定，当且仅当所有半径及允许轮廓的四角模群损失 $\mathcal L_X$ 与模共轭差 $\mathcal G_X$ 同时为零，见式 (1)。以同锥顶边半径 $ra(n)$ 的区域定义真空模算子 $\Delta_a$，令 $R_a=(1+\Delta_a)^{-1}$，$J$ 为圆盘模共轭。两类等号分别为 $\Delta_{b+c-1}^{-it}\Delta_c^{it}=\Delta_b^{-it}\Delta_1^{it}$ 对所有 $t$ 成立，以及 $R_{(2-1/b)^{-1}}=J(1-R_b)J$。只需有理正半径及断点和值均有理的折线轮廓，亦可对每个可数轮廓用几乎所有半径，可按正可和权合为单个有界非负量。
+  condition: 候选输入为 mantle.md 的四角模群零值等价、inversion.md 的固定点反演零值及其伸缩固定端前提、共同域与模尾及单调性、方向截止区域、上顶平均 (1)–(4) 与波方程向全部快度的推广、时间反射、截锥平均 (A) 与两端拼接 (3)–(5)、局部磁场选择。
+  scope: 连续 $1\le b,c\le3/2$，单增量支于闭真弧，双增量支于不交闭弧。正向由外增与内缩两种加性恢复式 (4) 的旋转平均。未证两量沿反例回归测度的零积分或相应代价的尺度积分为零，未排除全部实际切线上的严格正值，唯一性 C 仍未证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/arc.md#两个方向的短弧等号迫使全场尺度律@4f7385525deb
+- id: outward-arc-minimum-counterexample
+  kind: counterexample
+  title: 仅有外增短弧加性不能恢复角平均
+  claim: 在圆周连续正半径函数上取标量泛函 $H(a)=\min_n a(n)$。它单调连续，任何支于闭真弧的非负凸起以及两段分离闭弧上的凸起之和都不改变常数底高的读数，因而满足式 (2) 的外增加性 $H(l+f+g)-H(l)=H(l+f)-H(l)+H(l+g)-H(l)$。然而它违反式 (4) 的角平均公式 $\bar H(a)=\int_{S^1}H(a(n))\,dn$，其中 $\bar H$ 为轮廓旋转平均，右侧取常数轮廓读数及归一角测度。
+  scope: 仅为有序标量泛函的反例，说明仅凭外增加性、单调性和连续性不足以恢复角平均。未声称该泛函是模生成元，也未反驳双向判据。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/arc.md#两个方向的短弧等号迫使全场尺度律@4f7385525deb
+- id: straight-arm-curvature-summability
+  kind: conclusion
+  title: 直臂条件互信息的曲率测度与贴锥窗可和上盖
+  claim: 固定实际切线与单位中盘，记两侧长 $u,v$ 的直臂在完整中盘条件下的互信息为 $d(u,v)$，$F(u)=d(u,\infty)$。式 (1) 给出唯一有限正测度 $\lambda$ 于 $(0,\infty)$，使 $F(u)=\int\min(u,t)\,d\lambda(t)$，$d(u,v)=F(u)+F(v)-F(u+v)$，总质量 $c_X=F'_+(0)\le G$。任取 $t_j=2^jh$，式 (3) 给出 $\sum_{j\in\mathbb Z}d(t_j,t_j)/(2t_j)=c_X$，故 $d(t,t)=o(t)$。式 (5) 对两侧贴锥开窗的条件互信息给出 $\sum_{j\ge j_0}2^j\sup d_\partial(b,c)\le8c_X$，各档可改变方向与轮廓。
+  condition: 候选连续传递 transfer.md 式 (1) 在该半径给出 $d(u,v)\le G\min(u,v)$，$G<\infty$。使用候选完整条件链式、补缝及贴锥窗包含。式 (4) 要求 $h=2^{-j}<1/32$，两轮廓超出单位半径的部分分别满足 $0<b(n)-1\le h n\cdot e$、$n\cdot e\ge16h$ 及 $0<c(n)-1\le-h n\cdot e$、$-n\cdot e\ge16h$，开窗参数 $0<\epsilon<h^2$。
+  scope: 同一实际切线、同一物理盘的不同伸长量，其他固定半径按半径缩放臂长。非例外档可换成固定点精确抵消的模量 $\mathcal L_X$。在连续传递给出的经验极限满测集上，单位半径对可数预定轮廓的该模量和式上盖为 $8g(X)$，其中 $g(X)$ 为连续传递的单位半径上盖。未得沿尺度流的耗散和式或全格距唯一性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/curvature.md#直臂的全部二阶差与贴锥窗的可和上盖@883ea0296102
+- id: magnetic-window-modular-difference
+  kind: conclusion
+  title: 未归一化圆周磁窗的四分之一模幂绝对差趋零
+  claim: 固定实际切线，令 $M$ 为单位盘代数，$N$ 为向右直扫后的代数，$\xi_u=\phi(f_u)\Omega$ 为左臂内未除标准差的零时磁窗向量。记 $R_D(t)=(1+t\Delta_D)^{-1}$，$\chi(\xi)=\int_0^\infty\langle\xi,(R_N(t)-R_M(t))\xi\rangle\,dt/(1+t)$，$\Gamma_D(\xi)=\|\Delta_D^{-1/4}\xi\|^2$。式 (6) 给出 $\chi(\xi_u)\lesssim u^{1-2\delta_+}\log^3(e/u)$。同一物理空间中，非负差 $\Gamma_N(\xi_u)-\Gamma_M(\xi_u)$ 与 $\|(\Delta_N^{-1/4}-\Delta_M^{-1/4})\xi_u\|^2$ 均至多为 $C_{X,f}u^{1/2-2\delta_+}\log^{3/2}(e/u)$，严格趋零。
+  condition: 候选直扫及连续传递在单位半径给出左臂长 $u$ 时完整条件互信息 $d\le Gu$，$G<\infty$。使用候选条件信息单侧差与内部矩阵逼近、Tomita 图投影收敛、偏心磁点、锐面能量界及非负磁窗 Wick 上盖所给的所属与次高斯谱尾。小距离二点上界 $K_X(s)\lesssim s^{-1-2\delta_+}$，$\delta_+<1/4$。$f_u$ 为左半圆内固定闭弧上的非负光滑涂抹，角向密度有界，离盘缘径向距离在 $[cu,2cu]$，$f_u\le C/u$，$c$ 充分小使整窗位于左臂。
+  scope: 无需切线有伸缩律。右臂长度可随 $u$ 任取，允许半无限臂，亦适用于 $M\subset N_1\subset N$ 的中间代数。仅控制左臂厚度和伸长均趋零的零时涂抹，未控制因果投影占用不缩长臂的外零射线探头或无横向平均的真点，未证全格距唯一性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/responsebound.md#从条件互信息到未归一化磁窗的绝对模差@0e8bc7b7ada4

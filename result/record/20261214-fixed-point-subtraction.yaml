@@ -1,0 +1,89 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction
+extraction:
+  method: semantic_extraction
+  model: gpt-6.2-sol
+  extracted_at: '2026-12-14T21:45:35+08:00'
+result_list:
+- id: central-magnetic-normal-derivative
+  kind: conclusion
+  title: 截锥中心磁点的法向导数判据
+  claim: 在光坐标 $(u,v,y)$ 中取真实截锥 $C_c=\{-1/c<u<0,\ v>cy^2/(1+cu)\}$。令 $\Gamma_X(a,c)=\|\Delta_{C_c}^{1/4}\Psi(-a,1/2,0)\|^2$，其中磁点先用实局域窗定义，再取四分之一模幂后向量的强极限。置 $D(X)=-\partial_a\Gamma_X(a,1/2)|_{a=1}$，即固定截锥、沿 $u$ 正向移动磁点的导数。沿紫外归一化尺度轨道 $X_s=\sigma_{-s/2}X$，有有界连续势 $U$、有共同严格正上下界的 Borel 权 $w$ 和连续非负量 $J_*$，满足 $U(X_b)-U(X_a)=\int_a^b w(X_s)[J_*(X_s)-D(X_s)]\,ds$。$U$ 只用磁二点与中心配对值，$J_*$ 只再用一次截锥形状导数。固定点上 $J_*=D=0$，每个非固定点上 $J_*>0$。若归一化后非零全格距极限在正倍数下唯一这一命题 C 失败，反例端点平衡测度的正测集上有 $D\ge J_*>0$。足以推出 C 的方向是对实际切线证明 $D\le0$，或在相应平衡测度下证明 $D<J_*$ 几乎处处；所需上界仍待证。
+  condition: 采用偏心磁点的截锥模配对公式（cap.md 式 1–3）、单磁质量表示及余弦窗长度支撑（scalar.md 式 1–3）、过去尺度的长度谱尾上盖及投影恒等式（upper.md 式 2–5）、单档长度尾零损失的固定点刚性（anglestop.md 式 2–6）、截锥模算子的强预解连续性（cone.md 式 1），以及这些候选输入所引的上游条件。另用热波尺度换元（slope.md 式 3 前后）、复热延拓（anglegap.md 式 3）或实热流截尾（coneflow.md 第 1 节），以及磁滑动幂 $0<\delta_-\le\delta_+<1/4$。回接 C 采用反例端点平衡的单侧关系（return.md 式 6–7）与原格消漂移（conjugacy.md）。
+  scope: 题定三维最近邻临界 Ising 自由态的实际磁切线，归一化 $K_X(1)=1$。每条轨道的恒等式使用同一个增广网。反例的导数下界只断言于所选端点平衡测度的正测集。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/center.md#一枚真实截锥中心磁点的法向导数@d048841163d9
+- id: spacelike-local-magnetic-windows
+  kind: conclusion
+  title: 类空分离磁窗的固定点精确扣除
+  claim: 在固定真实截锥 $C=C_{1/2}=\{-2<u<0,\ v>y^2/(2+u)\}$ 内，令 $G_X(P,P')=\langle\Delta_C^{1/4}\Psi(P),\Delta_C^{1/4}\Psi(P')\rangle$，$\Box_P=4\partial_u\partial_v-\partial_y^2$。若归一化后非零全格距极限在正倍数下唯一这一命题 C 失败，可在端点平衡测度支撑内选同一条实际切线，使严格类空的 $P_0=(-1,1/2,1/2)$、$P'_0=(-1,1/2,0)$ 同时满足 $\partial_uG_X>0$ 和 $-\Box_PG_X>0$。在两点周围取充分小且闭包类空分离的内菱形，用带多项式系数的微分修正后，对任意两枚非负实光滑概率窗，两项仍严格正，并可写成有限个真实截锥模共轭配对 $\langle\Psi(f_j),\mathcal J_C\Psi(g_j)\rangle$ 的实线性组合。修正算子消去任意光滑的 $F(I)$，其中 $P=(-a,v,y)$、$P'=(-d,w,z)$，$I=(a+d-ad)(v+w)+(1-d)y^2+(1-a)z^2-2yz$。固定切线上 $G_X=K_X(\sqrt I)$，故有限窗读数精确为零。真实网中所需的反向控制仍待证。
+  condition: 采用中心法向导数的补偿恒等式及反例端点平衡正测集上的 $D\ge J_*>0$（center.md 式 1–8）和其中的候选前提，即偏心点截锥公式、单磁质量与长度支撑、过去尺度长度谱尾上盖、单档长度尾等号刚性、截锥强预解连续、热波换元与解析控制、端点平衡及原格消漂移。另用实磁窗两槽的真实截锥模共轭核（mixed.md 式 1 前后）、偏心点完整抛物线荷的点波公式（cap.md 式 3）及端点平衡测度的尺度支撑不变性（return.md）。
+  scope: 题定三维最近邻临界 Ising 自由态的实际磁切线，$K_X(1)=1$，两窗留在同一个真实截锥内。严格正性针对沿所选尺度轨道换单位后的一条实际切线及充分小的有限尺寸。固定点等号适用于带多项式修正的有限宽度实窗；有界自伴谱截断只给配对逼近，固定点等号未必保留。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/mirror.md#两个分离内菱形的局域磁窗@83c1e4dec634
+- id: positive-mass-single-wave-test
+  kind: conclusion
+  title: 固定正质量带的单磁波判据
+  claim: 在磁翻号奇的内部空间，令 $J$ 为真实单磁嵌入，$M$ 为内部质量，$Q=\Lambda^2$ 为内部真长度平方。对实偶 Schwartz 质量测试 $f$ 和 $s\ne0$，定义连续读数 $b_X(s;f)=\lim_{\epsilon\downarrow0}\langle Jf,e^{iQ/s}J[e^{-(\epsilon-is)M^2/4}]\rangle$，先作用质量相位，再作用同号的长度相位。若归一化后非零全格距极限在正倍数下唯一这一命题 C 失败，同一条实际切线上有一枚非负光滑正质量紧带测试 $f$，使 $\frac2\pi\int_0^\infty\Re b_X(s;f)\,ds/(1+s^2)>0$。每个给定的正 $s$ 开区间内，也有一小段及一枚固定正质量紧带测试，使读数模长在该段有严格正下界。固定切线上，只要 $f(0)=0$，所有 $s\ne0$ 的读数均精确为零。足以推出 C 的方向是证明每条实际切线上所有非负正紧带测试的加权实部积分均非正，或证明这些复读数在一个共同的非空开段上全为零。所需控制仍待证。
+  condition: 采用单磁质量谱增长与余弦窗长度支撑（scalar.md 式 1–3）、单向长度支撑及复热波上盖与 Green 公式（anglepoisson.md 式 2–5 及第 3–4 节）、单档零损失刚性（anglegap.md 式 1–5）、质量与长度相位共轭图界（currenttransport.md 式 2）、全锥候选输入（boostcone.md 式 1–2）及反例端点平衡（return.md 式 6–7）。另用复线段波的多项式上盖（boostloss.md 第 2 节）、楔反酉实结构（single.md）、固定切线高斯表示及单磁约化（fixed.md、selection.md），并用原格消漂移（conjugacy.md）把所有实际切线均为固定点回接到 C。
+  scope: 实际磁切线归一化为 $K_X(1)=1$。先取固定非零 $s$ 的去热调节配对极限，再作边界积分。两个反例信号使用同一条切线，质量紧带与测试可随给定开区间而选，模长下界不指定实部符号。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/focus.md#补偿后在固定正质量带内直接读单磁波@6b0c488a0c39
+- id: lattice-disk-sweep-contact-bound
+  kind: conclusion
+  title: 原格圆盘直扫的面积项匹配与接触信息上界
+  claim: 对三维最近邻单位耦合零场临界 Ising 无限体积自由态，在零时面取自旋迹律平方根给出的纯量子态，以一为格距。记 $s(r)$ 为半径 $r$ 的圆盘平均熵，$p(w)$ 为宽 $w$ 的直条带在长度趋于无穷时的单位长度平均熵，$p(\infty)=\lim_{w\to\infty}p(w)$。则 $a=\lim_{r\to\infty}s(r)/r=\pi p(\infty)$，且 $i(w)=p(\infty)-p(w)\asymp 1/w$。将中盘沿同一直线向两端分别扫长 $u,v$，记 $d_r(u,v)$ 为两侧新增格站在给定整枚中盘时的平均量子条件互信息。则 $L(r)=\lim_{u\downarrow0}\lim_{v\to\infty}d_r(u,v)/u=s'(r)/\pi-p(2r)\ge0$，且 $0\le d_r(u,v)\le\min(u,v)L(r)$。余量 $b(r)=s(r)-ar$ 满足 $b'(r)=\pi[L(r)-i(2r)]$、$-C(1+\log r)\le b(r)\le C$，并有 $\int_{r_0}^R L(r)\,dr\le\int_{r_0}^R i(2r)\,dr+C\le C'(1+\log R)$。固定点背景的抵消仍需精确比较 $L(r)$ 与 $i(2r)$。
+  condition: 采用原格平面稿 (1)–(5) 的候选输入，包括有根切盘熵增公式、弯扫公式与闭环上盖、圆盘和同心圆环的分离上盖。采用两壳分解及条带熵稿 (4)–(7) 的候选输入，包括正距互信息上盖、固定比例磁窗的一致信息下盖及以同侧分离估计作链式拼接。
+  scope: 零时面上的原格几何。每条等式中各区域共用一次均匀转角及格胞内均匀平移。含导数的结论按几乎处处理解，条带阶界适用于充分大宽度。$rL(r)$ 的对数时间平均从固定起点算到远端。$i(w)$ 已对格方向平均。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/sweep.md#原格圆盘直扫与一整段接触条件互信息@353e9a9e66a5
+- id: tangent-contact-information-log-average
+  kind: conclusion
+  title: 实际切线的完整接触条件互信息与对数平均上界
+  claim: 令 $Y_t$ 为以 $e^t$ 个格距为长度单位的临界自由态原格磁律，$K$ 为其全部实际切线的紧集，$\sigma_t$ 为伸缩作用。对半径 $r$ 的中盘及沿同一直线两端各扫长 $u,v$ 所得的外侧开臂，记 $d_X(r;u,v)$ 为切线 $X$ 的两臂全开片代数在给定整枚中盘代数时的完整条件互信息。令 $L(r)$ 为原格先把一臂延至无穷、再取另一臂扫长趋零时的单位长度条件互信息，$i(w)$ 为无限宽条带和宽 $w$ 条带的单位长度熵之差。轨道读数 $e^tL(e^t)$ 在 $t\to\infty$、$Y_t\to X$ 时的下极限定义下半连续函数 $g$，并给出 $d_X(r;u,v)\le\min(u,v)g(\sigma_{\log r}X)/r$，一臂可穷尽为半无限带。对从固定起点到 $T_j\to\infty$ 的对数时间经验概率任一弱极限 $\mu$，有 $\int g\,d\mu\le\liminf_j T_j^{-1}\int_{r_0}^{e^{T_j}}L(r)\,dr\le\liminf_j T_j^{-1}\int_{r_0}^{e^{T_j}}i(2r)\,dr\le C$。单位半径的上界使 $c_X=\sup_{u>0}d_X(1;u,\infty)/u$ 在 $\mu$ 下可积。现有条带传递沿收敛至 $X$ 的尺度只给 $\liminf_{R\to\infty}Ri(2R)\ge i_X(2)$，其中 $i_X(2)$ 为切线宽二的条带信息密度，故仍缺 $\int c_X\,d\mu$ 与 $\int i_X(2)\,d\mu$ 的比较。
+  condition: 采用原格直扫稿 (1)–(4) 的候选接触条件互信息上界与积分界，正距传递稿 (1) 的相对熵下极限及在单侧连续点的收敛，完整条件互信息稿 (1)–(5) 的定义与两臂内部矩阵逼近的上确界，平面补缝稿 (1) 的平面开片可加性，以及紧轨道及紧倍率换元稿的候选输入。末尾条带比较使用条带熵稿 (7) 的拼接下界。
+  scope: 同一零时面的一枚中盘与两条直臂，条件包含整枚中盘，允许两臂接触中盘。每个实际切线在仅依赖该切线的一组零测例外半径之外，全部正扫长共用该上界。对 $\mu$ 几乎每个切线可取 $r=1$。若实际切线集为单点，其固定切线的 $g$ 有限，且上界适用于全部半径。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/transfer.md#接触中盘的完整两端和对数平均@d75b727d9ae4
+- id: truncated-cone-derivative-mass-band
+  kind: conclusion
+  title: 截锥模期望的半径导数与正质量紧带下界
+  claim: 在实际切线 $X$ 的内部空间，令 $M$ 为质量算子，$Q=\Lambda^2$ 为长度算子平方，$J$ 为质量空间嵌入，$u(z)=Je^{-zM^2/4}$。设 $n_X(\epsilon)=\sqrt\epsilon K_X(\sqrt\epsilon)$，其中 $K_X$ 为磁二点函数，$W=\sigma_{\frac12\log\epsilon}X$，$V_{\epsilon,s,x}=e^{ixQ/(2s)}u(2(\epsilon-is)/x)$，$d\omega(x)=\sqrt{\pi/x}e^{-x/4}dx$。对增广网在半单位正虚时磁点上的截锥模期望 $k_W^+(R)$，固定 $W$ 求半径导数，得 $(k_W^+)'(s/(2\epsilon))-\epsilon^2/(2s^2)=\epsilon n_X(\epsilon)^{-1}\int_0^\infty\|MV_{\epsilon,s,x}\|^2d\omega(x)/x$。若归一化后非零全格距极限在正倍数下的唯一性失败，选出的同一条反例轨道与同一非负磁读数 $Jf$ 可用 $X$ 中一个固定正质量紧带。对每个固定 $0<a<b<\infty$，该读数在有限正 $x$ 段上的平方积分给能量积分一致的正下界。置 $\epsilon=1/(2T)$，则 $(k^+_{\sigma_{-\frac12\log(2T)}X})'(sT)\ge 1/(8s^2T^2)+c/[2Tn_X(1/(2T))]\ge c'T^{-1-\delta_+}$。该带换到移动切线的质量单位后位于 $T^{-1/2}$ 量级。若 $X$ 为固定点，在任一固定正质量紧带上的投影范数至多 $C\epsilon^{-\delta}e^{-c_1/\epsilon}$，其中 $\delta$ 为磁维数减 $1/2$。仍缺实际非固定场的反向估计。
+  condition: 采用单磁读数稿 (1)–(7)、截锥增量稿 (1)–(5) 及其所引候选前提。导数恒等式使用全锥坐标、相位输运恒等式和截锥稿的线段压力及其导数关系。反例下界使用单磁读数稿在唯一性失败时给出的同一条实际切线和同一非负正质量紧带读数，零调节读数 $b_X(\tau;f)$ 的实部在一个正紧段有严格正下界，紧段上的调节误差为 $O(\epsilon^{(\gamma-\delta_+)/2})$，并使用该稿对 $n_X$ 的上界所用指数 $\delta_+$。固定点余项使用双向长度交织的候选输入。
+  scope: 导数恒等式对 $s,\epsilon>0$ 在固定 $W$ 下取半径偏导。反例下界仅沿选出的同一条实际反例轨道，对每个固定比例段 $a\le s\le b$ 在充分大 $T$ 时逐点一致成立，质量带对所有这些比例段相同。固定点指数估计要求 $x,s$ 各取正紧段，质量带固定在 $X$ 的原单位中。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/band.md#截锥模期望的逐点导数与单磁正质量带@9a32065c5d55
