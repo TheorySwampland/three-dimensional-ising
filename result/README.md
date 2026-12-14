@@ -21,7 +21,8 @@
 | [固定点附近的充分条件](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/wallresult.md) | 用[两倍率面资料](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/walldirection.md)比较磁场律。若存在一个实际固定点，且在它的某个相对邻域内两倍率的费用一致有界，则可推出 C。该上界尚未证明。 |
 | [单磁源伸缩动力学](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/ATTEMPT.md) | [切线集的有限维性](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/work/dimension.md)、[最近邻各向异性](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/work/anisotropy.md)、[降温正相](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/work/ordinary.md)和[磁场与能量谱底](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/work/threshold.md)。 |
 | 热波与回归 | [角向偏移与核心障碍](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md)及[热角恒等式与勘误](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/ATTEMPT.md)。 |
-| 非临界与缺陷 | [独立 CFT 研究](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/ATTEMPT.md)涵盖变温、质量、散射与翻号线。各节的欧氏性、伸缩及共形假设不同。 |
+| [应力迹](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/ATTEMPT.md) | 原格上的[有限正源表](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/mask.md)、[周期底面检验](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/period.md)与[平面压强](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/surface.md)提供不同的检验办法。迹衰减所需的小量仍待证。 |
+| [非临界与缺陷](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/ATTEMPT.md) | 升温零场的[四粒子产生](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/production.md)与[从周期压力反演散射](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/thermo-inverse.md)使用同一子列的欧氏重构等输入。[翻号线的相关态](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/line-relevant.md)另有共形前提。 |
 
 ## Earlier research
 
@@ -53,6 +54,8 @@ uv run script/result/result.py query 截锥 --unit fixed-point-subtraction --lay
 * `source`：原文索引，即各来源全部原文中的 Markdown 标题、带标签的 TeX 定理与 Lean 定理声明；未提炼的条目只指向原文，不是结论。
 
 在网页上只读某一项研究时，可从[覆盖表](COVERAGE.out.md)的“记录”列直接打开对应分表。括号内的数字分别链接到不同文件。一个结果引用多个研究单元时会在多行出现，按 `id` 去重。
+
+用 GitHub 连接器读取长文件时，可在文件链接末尾加 `#L1-L60` 这样的行号范围。先读条目的 `condition`、`scope` 和 `verification`，再按 `source_location_list` 查原文。
 
 ## Reading
 
