@@ -1,0 +1,252 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-15T02:03:18+08:00'
+result_list:
+- id: cold-magnetization-hyperscaling
+  kind: conclusion
+  title: 降温自发磁化与跨温度超标度关系
+  claim: 三维零场最近邻 Ising 模型中，记 $M^+$ 为齐次正相自发磁化，$g_R=\sqrt{q_R}$ 为临界磁尺度，$\mathcal T_R=R^3p_R$ 为临界热尺度。任意固定 $0<t_-<t_+<\infty$ 上一致有 $M^+(\beta_c+t/\mathcal T_R)\asymp g_R$（式 (1)）。结合均匀升温结果，$u\downarrow0$ 时有 $M^+(\beta_c+u)^2\xi(\beta_c-u)^3\asymp\chi(\beta_c-u)$（式 (2)），其中 $\xi$ 和 $\chi$ 分别为无序侧相关长度和未截断二点磁化率，比较常数与 $u$ 无关。
+  condition: 采用 cell.md 的临界单胞热比较及其候选输入，包括允许正负扰动的小复圆盘估计、input.md 的磁滑动上指数 $\beta<3/4$ 与尺度比较。磁化上界另用 thermal-window.md 式 (1) 的真实温度窗。式 (2) 另用 mass.md 的均匀升温相关长度与磁化率尺度估计。
+  scope: 式 (1) 适用于充分大的实尺度 $R$ 和 $t\in[t_-,t_+]$。式 (2) 比较临界点两侧相同逆温偏移的物理量，无须幂律或热场二次可积性，未证明有序侧截断相关长度与无序侧相关长度相等。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/cold.md#均匀降温的自发磁化与同一热长度@f1bc508c90d3
+- id: interface-tension-thermal-length
+  kind: conclusion
+  title: 界面自由能面积律与跨温度面张力量级
+  claim: 三维最近邻 Ising 格盒 $[-N,N]^2\times[0,H]$ 取自由侧壁、全正底板及全正或全负顶板，记 $D_\beta=-\log(Z^{+-}/Z^{++})$。沿原磁列，取热归一化参数 $\lambda_R$，令 $u=t\lambda_R/(3R^3)$，$t\in I\Subset(0,\infty)$。充分大 $R$ 时，对 $N\ge LR$、$R\le H\le N$ 一致有 $D_{\beta_c+u}(N,H)\asymp(N/R)^2$（式 (1)）。按每格点面积计的坐标向面张力满足 $\tau(\beta_c+u)\asymp R^{-2}$，且 $\tau(\beta_c+u)\xi(\beta_c-u)^2\asymp1$（式 (2)），其中 $\xi$ 为无序侧相关长度。
+  condition: 采用 grain.md 式 (1) 的主簇结论及其上游候选，包括任意外部分划下的主簇质量控制和 $\inf_I M_X>0$，另用 magnetic.md 的切面估计。辨认面张力采用 Bodineau 定义 3.1 所述热力学极限，跨温度关系另用 mass.md 式 (1)。推广至全尺度还须 input.md 的全尺度上盖、任意发散原格列可在方差单位抽取磁切线，且其余切线输入对每条所选列成立。
+  scope: 基本结论沿同一原磁列成立。面张力在固定 $\beta$ 下取 $H=2\lfloor\delta N\rfloor$，先令 $N\to\infty$，再令 $\delta\downarrow0$。无面张力存在性时保留有限盒及相应上下极限的同阶界。仅在附加全尺度前提下式 (1) 可独立于磁列、式 (2) 末式可覆盖全部 $u\downarrow0$。未识别振幅极限或任意格距纯幂。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - two_point
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/interface.md#界面自由能与两侧热长度@2f16fce8b580
+- id: hot-isolated-simple-scalar
+  kind: conclusion
+  title: 升温磁场极限的孤立单重标量质量壳
+  claim: 三维零场单位最近邻 Ising 模型沿临界自由态的一条欧氏不变磁切线 $X$，取 $\beta_R(t)=\beta_c-t\lambda_R/(3R^3)$。记 $m=m_X(t)$ 为升温极限质量，$H,\mathbf P$ 为磁场生成的 OS 空间中的正能量时间及横向平移生成元。真空正交补上有 $\operatorname{spec}\sqrt{H^2-|\mathbf P|^2}\subset\{m\}\cup[m+\delta,\infty)$（式 (1)）。质量 $m$ 子空间恰为一份翻号奇的正能量标量单粒子空间，与单磁场配对非零。记 $\rho_t$ 为零动量谱测度，则径向二点函数满足 $C_t(r)=m\rho_t(\{m\})e^{-mr}/(2\pi r)+O(r^{-1}e^{-(m+\delta)r})$（式 (2)）。
+  condition: 采用 field.md 的升温场、OS 条件与增长、矩上盖和指数聚类，hot.md 的全磁矩收敛，mass.md 的原格质量，以及 interior.md 至 isolation.md 的候选输入。关键输入包括有限柱尾界与零时谱质量上盖、柱质量经相继极限收敛至 $m$、逐动量低能投影秩至多一及慢态的单磁谱权一致正下界，另用 plane.md 的径向二点表示与有限零动量谱测度在 $m$ 处的正原子，以及标量 OS 重构的联合平移谱和 Lorentz 协变性。
+  scope: 限同一格距列和临界单位上的升温极限及磁场生成的真空循环空间。固定 $R$ 先令横周期 $b\to\infty$，再沿原列令 $R\to\infty$。$t>0$ 在正紧区间内可统一取 $\delta>0$，式 (2) 适用于 $r\ge1$。未排除更高质量粒子，未断言散射非平凡或不同切线的极限唯一。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - two_point
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/shell.md#升温极限中孤立且单重的标量粒子@a4fac2653506
+- id: velocity-separated-asymptotic-completeness
+  kind: conclusion
+  title: 速度分离比较态的全能量渐近完备性
+  claim: 在实际磁场生成空间中，令 $\mathcal H_{\rm at}$ 为全部非真空本征质量空间的正交和，$\mathcal H_{\rm ph}$ 为实际非真空空间，$\Omega$ 为真空。以远离的独立胞配置作远时合并，采用通常的玻色对称 Fock 内积并补入真空，所得入出映射 $W_\pm:\Gamma_s(\mathcal H_{\rm at})\to\mathbb C\Omega\oplus\mathcal H_{\rm ph}$ 均为满射等距映射，且交织能量、真实空间动量和磁翻号，见式 (1)。在两枚最低标量壳上，这些映射与实际 Haag–Ruelle 入出映射相合。
+  condition: 同一格距列上的实际欧氏临界磁切线及其严格升温零场情形。假定 mass-threshold.md 的能量对易下界 (2)、group-limit.md 的分组极限 (1)、atom-fock.md 的原子入出映射 (1)–(3) 及其全部前提成立。
+  scope: 适用于所取实际磁场生成空间的全部能量。任意嵌入壳采用速度分离的比较态定义，未预设其具有孤立壳的局部插值场，也不要求其它壳的重数有限。未证归一化后非零全格距极限在正倍数下唯一。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/atom-full.md#速度分离意义的全能量渐近完备性@af27d1a0d999
+- id: lowest-particle-two-to-four-production
+  kind: conclusion
+  title: 两枚最低粒子产生恰四枚最低粒子的角动量衰减率
+  claim: 令 $m$ 为最低粒子质量，$v=E_{\rm cm}^2/(4m^2)$。两枚最低标量粒子在正偶角动量 $j$ 上产生恰四枚质量 $m$ 粒子的概率 $P_{4,j}$ 与总吸收 $I_j=\sqrt v(1-\operatorname{Re}S_j)$ 满足式 (1) 的 $\Lambda_{P_4}(8)=\Lambda_I(8)=\operatorname{arcosh}(11/7)$，其中 $\Lambda_U(8)$ 是使 $\sum_{j=2,4,\ldots}e^{\beta j}\int_J U_j(v)\,dv$ 在某开邻域 $J\ni8$ 有限的 $\beta$ 的上确界。故任一此类邻域内均有无穷多个正偶 $j$ 发生 $2\to4$ 产生。式 (3) 进一步给出趋向 $8$ 的小窗，其中四粒子产生占全部入出差平方积分及非弹性概率积分的比例均趋于一。
+  condition: 取同一实际欧氏不变的零场临界磁切线，沿原格距列严格升温、零场。假定 atom-full.md 的全能量渐近完备 (1)、atom-local.md 的 Poincaré 交织 (5)、production-angle.md 的投去四体的复角界 (5) 及 angle-edge.md 的交叉角下盖 (1) 关于总吸收的结论及其全部前提成立。小窗加强另需 angle-edge.md 式 (10) 的有限角动量下盖。
+  scope: 按能量邻域积分读取，不在单点取散射矩阵值。小窗加强仅对某列 $w_j\to8$ 和无穷多个正偶 $j$ 成立，窗为 $|v-w_j|\le1/j$，且 $e^{jb_3(w_j)}\int_{|v-w_j|\le1/j}P_{4,j}(v)\,dv\gtrsim j^{-3}\log^{-4}j$，其中 $b_3(v)=2\operatorname{arsinh}(4/\sqrt{v(v-1)})$。未证所有高角动量或每个实能量点的比例极限，亦未证全格距唯一性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/production.md#两枚最低粒子能产生四枚最低粒子@7bdfeded1b2f
+- id: four-particle-production-away-from-thresholds
+  kind: conclusion
+  title: 避开总偶质量组和的逐能量四粒子产生律
+  claim: 令 $m$ 为最低粒子质量，$w=E_{\rm cm}^2/(4m^2)$，$\mathcal T$ 为使 $2m\sqrt w$ 等于磁翻号总偶的质量原子有限和（允许一项）的 $w>1$ 所成的相对闭可数集。存在开段 $J\ni8$，在任意 $K\Subset J\setminus\mathcal T$ 上，两枚最低粒子产生四枚最低粒子的概率满足式 (2) 的 $j^2\log^4j\,e^{jb(w)}P_{4,j}(w)\to4\pi^2(w-4)^2/w$，收敛于 $L^\infty(K)$，其中 $j$ 取正偶数，$b(w)=\operatorname{arcosh}(1+2w/((w-1)(w-4)))$。式 (1) 还给出加权概率与加权总吸收乘 $2/\sqrt w$ 相对于同一比较首项的指数小误差。
+  condition: 取同一实际欧氏临界磁切线，沿同格距列严格升温、零外场。假定 production-fine.md 的指数窄窗 (1)、production-distance.md 的带位置矩的出态逼近 (1)、absorb.md 的加权极限吸收 (4)、regular-angle.md 的实际角核 (1) 及其全部前提成立。比较首项采用 cross-density.md 的显式积分 (4)–(5) 和高侧密度系数 (5)。
+  scope: 总吸收可用连续代表逐点读取，产生概率只按本质一致读取。开段内几乎每个能量上所有充分大正偶角动量均发生实际产生，离例外集正距离的紧段上门槛一致。任意固定容差的两对指定形状也满足该产生律，允许缩小开段和指数余量。未证 $8\notin\mathcal T$，在该点仍只读指数窄窗。未证全格距唯一性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/production-regular.md#离开质量组和时逐能量的四粒子产生律@10ab6a4ee57a
+- id: hot-film-two-particle-phase-sum
+  kind: conclusion
+  title: 升温薄膜压力的完整双粒子相移项与严格指数余项
+  claim: 最低质量为 $m$ 的升温模型，其周期及反周期薄膜压力满足式（2）$p_t^\zeta(L)=\zeta\sum_{\mu\in\mathcal M^-,\,\mu\le2m}d_\mu b_\mu(L)+\tfrac12 b_m(2L)+\frac1{2\pi}\int_{2m}^{2m+b}Me^{-LM}\vartheta(M)\,dM+O(e^{-(2m+\eta')L})$，其中 $\zeta=\pm1$，$b,\eta'>0$，$b_\mu(L)=(\mu+1/L)e^{-\mu L}/(2\pi L)$。$\mathcal M^-$ 为奇质量集合，重数 $d_m=1$，$\vartheta=\sum_{n\in2\mathbb Z}\delta_n/\pi$ 为静心系总相移，正负频率计重。式（1）的压力组合消去离散项，允许读取阈值的每个固定阶幂次。
+  condition: 取 hot-film.md（1）的实际短周压力、odd-shell.md（1）–（2）的奇扇区质量壳及局部有限性、density-shift.md（1）–（2）的低能谱密度差、trace-end.md（1）的含端点相移公式及各自候选前提。另用 delay.md 的实际总相移、阈值零相移及导数可积性和 second.md（3）的大周首项。
+  scope: 原格精确临界零场先取一条实际欧氏不变磁切线 $X$，再以 $J_R=\beta_c-t\lambda_R/(3R^3)$、固定 $t>0$、零场取同列极限，随后 $L\to\infty$。允许 $2m$ 处有奇壳。只用弹性阈值附近的相移，余项未保证达到三粒子阈值。无须 D、E 或 C，未涉及临界真空本身的热迹。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/phase-sum.md#三维升温-ising-薄膜压力的完整双粒子项@ba65afd7fdb0
+- id: periodic-pressure-scattering-inverse
+  kind: conclusion
+  title: 单份周期压力确定最低粒子的全部二到二散射
+  claim: 共同物理长度单位下，任意列 $L_j\to\infty$ 上的普通周期压力确切值决定最低磁质量 $m$、不超过 $2m$ 的全部奇质量壳及重数、最低磁粒子的整个二到二算子 $W_+^*W_-$，以及第一解析域及置换域上的截肢振幅 $A(s,t,u)$ 和全部升温色散数据。具体地，令 $m_*=\min(m_1,m_2)$，若对每个固定 $N$，两份压力差满足式（1）$e^{2m_*L_j}L_j^N\Delta p^+(L_j)\to0$，则上述数据相同。反之，所列质量、重数及二到二算子相同，则全部大 $L$ 上 $\Delta p^+(L)=O(e^{-(2m+\eta)L})$，某个 $\eta>0$。单用反周期压力亦成立。
+  condition: 采用 phase-sum.md（1）–（2）的完整双粒子压力项、angular-inverse.md（1）–（5）的角通道反演、corner.md（1）–（5）的角域、martin.md（1）–（3）的 Martin 圆盘、angular.md（1）–（3）的实际角核及 froissart.md（1）–（4）的角级数和各自全部候选前提。另用逆振幅、开弹性段解析性、实三角形解析性及物理前向边缘与角吸收的候选结论。
+  scope: 每份场各自取原格临界零场的一条实际欧氏磁切线，再在各自同一原格列上零场均匀严格升温，切线及升温参数可不同。质量单位压力只确定各自归一化至 $m=1$ 的数据。包括高能非酉部分的总非弹性损失，未确定各高重数末态分支振幅。未给出有限精度稳定算法，未反推完整临界磁场律，无须临界伸缩、共形或全极限唯一性。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/thermo-inverse.md#一份普通周期压力已经确定全部最低粒子二到二散射@18b946d5ef75
+- id: spin-parity-microcanonical-count
+  kind: conclusion
+  title: 典型自旋及双符号扇区的初级多重态窄能窗计数
+  claim: 球面能量上限 $E\to\infty$ 时，按自旋 $j$、空间中心反演号 $\chi$ 和磁自旋翻号 $\varepsilon$ 分区的非真空初级多重态计数 $N$ 满足式（1）$N(( -\infty,E])\sim t^{-1}\mathcal D_j(E)$，$N([E+aW,E+bW])\sim(b-a)W\mathcal D_j(E)$。其中 $A=4\pi f_X>0$，$C_X$ 为普通热迹有限常数，$t=(2A/E)^{1/3}$，$x_j=(j+1/2)t^2$，$\mathcal D_j(E)=\frac{(2j+1)t^{11}}{64\sqrt3\,\pi A^2}\exp(3A/t^2+C_X-x_j^2/(4A))$。每份旋转不可约表示只计一次。包含后裔时将 $t^{11}$ 换为 $t^8$。
+  condition: 采用 no-log.md（1）的零转角完整主项、local-spin.md（1）–（2）的初级态局部极限与逐扇区中心极限、cancellation.md（1）的复时间抵消及全部候选前提。特别另需同一条磁切线满足 E，以及周期膜质量隙和分离应力等候选链。
+  scope: 对任意固定 $C<\infty$，在 $j\le CE^{2/3}$ 及四种符号组合上一致，相对误差趋零。$a<b$ 固定，$W=E^\gamma$，固定 $0<\gamma<1/3$，端点开闭无影响。若 $W=1/t$，有限窗公式中将 $b-a$ 换为 $e^b-e^a$。未涵盖固定单位宽度，不排除单级算术效应。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/microcanonical.md#每个典型自旋和符号分区的窄能窗计数@85908d493be7
+- id: magnetic-tangent-line-law-interaction
+  kind: conclusion
+  title: 原磁切线确定翻号线磁律与互离闭链的圈间作用
+  claim: 沿任一实际原磁列 $X_R\to X$，对有限条紧闭曲线组成的模二链 $\Gamma$，按闭路环绕数指定自旋标架的符号 $(-1)^{\mathrm{lk}(\cdot,\Gamma)}$，则原磁单位下的带线场在补集上有唯一同列极限 $X[\Gamma]$，所有联合磁矩收敛。对互离的 $\Gamma,\Theta$，圈间作用式 (1) $\mathcal W_X(\Gamma,\Theta)=\lim_R\log\frac{Z_{\Gamma+\Theta}Z_0}{Z_\Gamma Z_\Theta}$ 存在、有限且非负。两者仅由 $X$、几何与标架确定，允许两线套连及填充面相交。
+  condition: 采用 signed-even.md 的有号偶混合与磁矩比较、rim-heat.md 的强升温区估计、rim-kernel.md 的共同强核极限、rim-cut.md 的多面切图公式及 volume.md 式 (1)–(4) 的体形变极限等候选输入，细管误差要求 $2\alpha>1$。纯符号配分比的非负性采用 disorder-composition.md 式 (2) 的合成结论。
+  scope: 三维最近邻精确临界无限体积零场态，曲线为分片光滑嵌入或有限段相交的网格闭链。磁律允许在 $o(1)$ 管内任意取 $|K|\le\beta_c$，圈间作用要求各线的管内幅度改动在含该线的两项中一致，组合符号相乘。可读固定切口的跨面体窗，不含曲线上取值。网格比较先取 $R\to\infty$，再取 $\delta\downarrow0$、$B\to\infty$、$h\downarrow0$。未证全格距唯一性或各自能单独收敛。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/line-limit.md#原磁切线确定翻号线的磁场和圈间作用@12fe27a2a132
+- id: line-displacement-translation-ward
+  kind: conclusion
+  title: 等幅翻号直线的位移插入与平移 Ward 恒等式
+  claim: 沿每条实际原磁列 $X_R\to X$，以正向移动缺陷为约定，令 $\mathbb D_{R,y}(z)=-aR^2V(\lfloor Rz\rfloor)$，其中 $V$ 为相反凸起的镜奇读数，$a>0$ 为下方整行翻号的单位长系数，另一横向分量由四分之一转动给出。位移有唯一同列分离插入极限，满足式 (1) $\int_{\mathbb R}\langle\mathbb D_y(z)F\rangle_{\mathcal L}\,dz=-\partial_t|_0\langle F^{[t]}\rangle_{\mathcal L}$，积分绝对收敛，$F^{[t]}$ 将各窗与标架沿 $+y$ 平移。二点函数为 $\delta_{ij}C_X(|z-w|)$，且 $C_X(r)\asymp r^{-4}$。
+  condition: 采用 rod-charge.md 式 (1)–(4) 的单位长响应、displacement-power.md 式 (1) 的格上双侧幂界、line-limit.md 的同列带线磁律、displacement-sector.md 的双奇传递与正权、标准消息的比值引理及线点替换估计等候选输入。加入线外热标记另用 line-energy.md 的局部插入替换。
+  scope: 等幅直线，$F$ 为远离轴线的光滑紧支局部磁窗的柱多项式或一阶导数有界的有界光滑柱函数，可加入有限个线外光滑涂抹的分离热标记。只识别总平移响应，未假设任意曲线可微。同列换尺给出 $C_X(sr)=s^{-4}C_{X^{[s]}}(r)$，另有该切线的尺度不变性时才得 $C_X(r)=C_X(1)r^{-4}$。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/displacement-ward.md#从原格相反凸起得到平移-ward-恒等式@985ebfd466bc
+- id: finite-line-shape-derivative
+  kind: conclusion
+  title: 有限轴段双横向真实移位的一阶形状导数
+  claim: 沿任一实际原磁列 $X_R\to X$，将等幅翻号直线在有界轴段 $I$ 上按至多 $K$ 段的二维阶梯函数 $hf$ 真实移位，$\|f\|_\infty\le1$，断点在 $O(|h|)$ 区域内横向连接。对距 $I$ 固定正距离的磁柱测试 $F$，式 (3) 给出 $\langle F\rangle_{hf}-\langle F\rangle_0=h\int_I f(z)\cdot\langle\mathbb D(z)F\rangle_0\,dz+O(C(1+K)^P|h|^{1+\delta}\langle|F|\rangle_0)$，其中 $\delta>0$、$P<\infty$。该式也适用于单侧真移位，端点无额外同阶响应，且对外部磁边际的相对密度在 $L^\infty$ 中成立。
+  condition: 采用 displacement-ward.md 式 (1)–(2) 的位移标定与分离收敛、rod-width.md 的宽带比较、rod-wall.md 的共同壁比较、rod-vector.md 的多段移位、rod-midline.md 与 rod-end.md 的中线和端点误差、有号偶比较、同列带线磁律及无限直线远处闭合等候选输入。
+  scope: 先固定非零 $h$ 取 $R\to\infty$，再考察 $h\to0$，外标架一致，允许体窗跨未动线。格上式 (1) 要求移距分量为 $2m_0$ 的倍数，最大移距与轴段长度上界之比 $t=w/n$ 足够小，任意接路另须 $C_c(1+K)t^{1+\epsilon}\le1$，标准折路免此条件。物理单位沿用相应小量条件，极限 $h$ 无格点限制。未对同一位置的两次形变求导。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/line-shape.md#有限线段的真实形状导数@58e36aa4e598
+- id: cusp-log-convexity
+  kind: conclusion
+  title: 任意折角的对数配分系数为偶凸函数
+  claim: 设 $e,f$ 为不同单位向量，$e\cdot f=-\cos\theta$，$|\theta|<\pi$。在球壳 $1<|u|<H$ 内，将两条完整直线各自正向半空间的升温线外积分密度之和减去两射线组成的折线密度，所得组合积分满足式 (1)–(2) $B_X(e,f;H)=b_X(\theta)\log H$。$b_X$ 偶、凸且非负，$b_X(0)=0$，$b_X(\pi/2)>0$，换最大范数壳不改变斜率。两侧分别倾斜 $a,b$ 的配分与未动配分之积除以两份单侧倾斜配分之积，其对数极限满足式 (3) $L_X(a,b;H)=[b_X(a+b)-b_X(a)-b_X(b)]\log H+O(1)$。
+  condition: 同一临界磁切线 $X$ 满足尺度协变的量子场论条件 D，包括欧氏性。采用 hot-defect.md (2)–(3) 的同列升温线外积分极限与换尺、line-cost.md (3) 的局部比较及 $2\alpha-1>0$、signed-even.md (2) 的有号偶比较、line-tension.md (1) 的全格求和与闭合线尾估计、corner-scale.md (3)、(5) 的直角严格正性与中心改动估计，以及共同微移格化和局部改键比较。
+  scope: 沿指定磁切线，先固定 $H>1$ 送格距零，再取 $H\to\infty$ 读配分斜率。式 (3) 的余项在 $a,b\in(-\pi/2,\pi/2)$ 的固定内紧集上一致。式 (1) 各项分开未必可积，无需单方向微观阶梯的张力极限。未证整列唯一性 C。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/cusp.md#任意折角的对数系数与凸性@cba85d85eb44
+- id: cusp-small-displacement
+  kind: conclusion
+  title: 平直角处的二次系数由真实平移归一的位移二点常数确定
+  claim: 以直线为折角 $\theta=0$，按对数配分取正号，折角对数系数满足式 (1) $b_X(\theta)=C_X(1)\theta^2/12+O(|\theta|^{2+\eta})$，其中 $\eta>0$，$C_X(r)$ 为以真实平移归一、间距为 $r$ 的直线位移二点函数，$C_X(1)>0$。$b_X$ 在正折角上严格递增。更一般地，令 $H=2^N$，$p=\tan\theta$，$t=|p|$ 充分小，两侧反向倾斜的配分交叉比对数极限满足式 (2) $L_X(\theta,-\theta;H)=-p^2\int_1^H\int_1^H ru\,C_X(r+u)\,dr\,du+O(Nt^{2+\eta})$。
+  condition: 采用 cusp.md (1)–(3) 的折角积分、配分交叉比与凸性，cusp-shell.md (1)–(2) 的两臂分尺度估计，以及 displacement-ward.md 的真实平移归一位移二点输入与 $C_X(r)\lesssim r^{-4}$。式 (1) 与严格递增要求同一磁切线满足 D，此时 $C_X(r)=C_X(1)r^{-4}$。
+  scope: 式 (2) 适用于任意原磁列的极限，无 D 时负对数相互作用仍为 $t^2\log H$ 量级。先固定 $N,t$ 送格距零，再固定 $t$ 令 $N\to\infty$，最后取小角极限。自由能扣除直线后的对数项取负号。无需 E 或整列唯一性 C。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/cusp-small.md#平直角处的位移系数@ae5f985e077a
+- id: cusp-fold-parallel-line
+  kind: conclusion
+  title: 接近对折时的折角奇异系数等于平行线相互作用常数
+  claim: 设 $\psi$ 为两条出射线之间的实际夹角，$b_X(\pi-\psi)$ 为扣除直线自能后的折角对数配分系数。接近对折时，式 (1) 给出 $\lim_{\psi\downarrow0}\psi\,b_X(\pi-\psi)=\mathcal J_X>0$，其中 $\mathcal J_X$ 按横向距离为一的两条平行线每单位长度的正相互作用归一。对间距 $d>0$ 的两条完整平行线，令 $I_d(w)$ 为横截面上两份单线升温线外积分密度之和减去双线密度，则式 (2) 为 $\int_{\mathbb R^2}I_d(w)\,d^2w=\mathcal J_X/d$。另有 E 时，$\mathcal J_X$ 也等于两同心圆融合系数除以 $2\pi$。
+  condition: 同一磁切线 $X$ 满足 D。采用 cusp.md (1)–(2) 的折角积分与换尺、parallel-line.md (1)–(3) 的平行线极限、近线管与远尾控制及独立严格正下界、hot-defect.md (2)–(3) 的逐键极限与整线换尺、signed-even.md 的偶比较与细管几何连续性，以及 line-cost.md (3) 的局部比较。与同心圆系数的对应另需 E 和 loop-fusion.md (1)。
+  scope: 在同一切线的连续极限上取 $\psi\downarrow0$。严格正性指积分所得相互作用，密度组合可逐点取负。未证整列唯一性 C。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  - comparison
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/cusp-fold.md#接近对折时的平行线系数@efa0b6c6bb39
+- id: line-unique-relevant-doublet
+  kind: conclusion
+  title: 翻号直线只有一个非恒等相关双态且无维数一的态
+  claim: 原格等幅翻号直线上，分隔层条件期望 $P_{r,l}$ 在折叠两色 $T$ 奇、$S$ 偶空间的前两枚奇异值满足 $s_1s_2\le C(r/l)^2$，$s_2\le C(r/l)^2/k(r,l)\le C'(r/l)^{1+\eta}$，其中 $k=s_1$，$\eta>0$，另一单奇类型相同，见式 (1)。同一实际磁切线上，磁场生成空间中除恒等外，维数低于一的态仅为最低翻号奇双态 $\mathcal H_*$，横向自旋 $\pm1/2$ 各一态，维数 $\Delta_\sigma+\nu\le d_*\le1-\eta$。其余奇态维数至少为 $2-d_*>1$，全空间无维数一的态，见式 (2)。
+  condition: 采用 fold-wedge.md 式 (1)–(3) 的两副本折叠格行列式界、fold-cone.md 的穿线有限磁测试与单奇准乘、fold-sparse.md 式 (1) 的单奇下盖及其全部候选输入。读谱另要求同一实际磁切线满足 E，采用 line-leading.md 式 (2) 的有限磁矩阵极限及最低奇态候选结果，偶扇区采用 line-gap.md 式 (2) 的位移双态外谱隙。
+  scope: 原格界不要求伸缩对称性。谱结论限于同一实际磁切线的真实翻号线磁场生成空间，固定径向时间后先取格距极限。相关仅指一维缺陷维数低于一，未推出具体扰动的长距离流向。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/line-relevant.md#直线上只有一个非恒等的相关双态@1e4d13faa34e
+- id: line-even-displacement-gap
+  kind: conclusion
+  title: 翻号直线非真空偶谱在维数二处仅有两枚位移态
+  claim: 原格翻号直线自旋全翻偶的中心化空间中，令 $P_{r,l}$ 为半径 $r$ 到 $l$ 的分隔层条件期望，$U$ 为横向半周转动。存在 $\eta>0$，使 $\|P_{r,l}|_{U=+1}\|_{2\to2}$ 与 $\inf_{\operatorname{rank}A\le2}\|P_{r,l}-A\|_{2\to2}$ 均至多为 $C(r/l)^{2+\eta}$，见式 (1)。同一磁切线上，非真空偶空间在维数二处仅有两枚位移态，张成 $\mathcal H_{\mathbb D}$。径向生成元满足 $D_{\mathcal L}|_{{\rm even}\ominus(\mathbb C{\bf1}\oplus\mathcal H_{\mathbb D})}\ge2+\eta$，故所有非恒等翻号偶标量缺陷态均严格高于二，见式 (2)。
+  condition: 采用 line-even.md 式 (1)–(2) 的最优偶混合与有限逼近、fold-separate.md 式 (1) 的半周分离及其上游候选，另用 fold-cut.md 式 (2) 的局部截断、displacement-sector.md 式 (2) 的双奇秩一余量和 fold-hit.md 的同侧磁对下盖。读谱要求同一磁切线满足 E，并采用 line-radial.md 式 (1) 的球面反射、line-leading.md 的有限磁矩阵传递和 displacement-primary.md 的两枚维数二位移初级候选。
+  scope: 原格界不假设磁列对称性。谱结论限于同一磁切线，固定径向时间后先送格距趋零。无需假设每枚偶标量态均可由单枚体能量直接检出。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/line-gap.md#非真空偶空间在二处只有两枚位移@9d828941a9ac
+- id: line-strict-odd-gap
+  kind: conclusion
+  title: 翻号直线其余奇态的谱底严格高于二减最低维数
+  claim: 在同一实际磁切线的翻号直线磁场生成空间中，令 $D_{\mathcal L}$ 为缺陷径向生成元，$\mathcal H_*$ 为最低翻号奇双态，$d_*$ 为其维数。去掉该双态后的奇扇区满足 $\inf\operatorname{spec}(D_{\mathcal L}|_{{\rm odd}\ominus\mathcal H_*})>2-d_*>1$，见式 (1)。这排除了其余奇态维数恰为 $2-d_*$ 的情形，并将最低奇态与其余奇态的维数和下界严格提高到二以上。
+  condition: 要求同一磁切线满足 E。采用 line-relevant.md 式 (1)–(3) 的相关双态与行列式界、line-triangle.md 式 (1) 的位移三点、fold-observe.md 式 (1)–(3) 的可观测行列式比较及位移到低奇态首后裔的非零耦合、line-gap.md 式 (2) 的偶谱隙，并用球面条件独立及底以上谱离散且无有限聚点。
+  scope: 严格余量限于所取实际磁切线，未得到跨切线的一致严格余量。固定插入段数 $n$ 和径向空隙 $L$ 后先取磁极限，再令 $L\to\infty$，最后令 $n\to\infty$。原格二阶行列式上盖仍为 $C(r/l)^2$。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/line-strict-gap.md#其余奇态严格高于二减最低维数@b4121b2e971c

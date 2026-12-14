@@ -1,0 +1,236 @@
+unit: research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward
+extraction:
+  method: semantic_extraction
+  model: gpt-6.3-astra
+  extracted_at: '2026-12-15T02:08:12+08:00'
+result_list:
+- id: finite-positive-mask-trace
+  kind: conclusion
+  title: 固定有限正源掩码表与原格迹衰减的双向加权比较
+  claim: 原格面迹反射平方与最近邻键差横面和的归一化平方根 $c_j=2^{3j}\sqrt{C_{\rm tr}(2^j,0)}$、$s_j=2^{2j}\sqrt{\sum_y E[D(0)D(y,2^j)]}$ 可由固定有限正源掩码表控制。令 $R=2^j$，以单位立方内整盒磁化 $B_R$ 满足 $E[\sinh(u_RB_R)/(u_RB_R)]=2$ 定标，记 $H_R(E)=\log E_0\exp(2u_R\sum_{x/R\in E}\sigma_x)$。式(1)取倍率 $2,3$ 中同倍率表内正负最大偏差较小者的最大值 $d_j$。式(2)给 $c_j+s_j\le C(2^{-\rho j}+\sup_{k\ge j_0}2^{-\rho|j-k|}d_k)$。式(4)反向以 $c_k$ 同型控制任一固定表的每个绝对偏差。
+  condition: 采用 cube.md 的单立方判据与硬边恢复、increment.md 的定标及非零一阶变化和二阶核、square.md 的中心化平方变分、area.md 的横面比较及其全部候选前提，另用内极值刚性、整体积分变分单射及 slope.md 的外预测估计。衰减推论沿用 primitive.md 式(6)–(8)和 answer.md 的相应候选前提。由 $d_j\to0$ 推完整唯一性另需固定点选择等排漂移候选输入。
+  scope: '三维最近邻临界零场自由原格。表含空集，掩码为单位立方内有限有理长方盒并，源系数可换成任意固定 $b>1$。紧性只给存在性，未给枚数或有效指数。$d_j\to0$ 给全方向迹二点 $o(|x|^{-6})$，完整唯一性反向使每张固定表各差趋零。$\sum_jd_j<\infty$ 给完整唯一性，$\sum_jj d_j<\infty$ 还给纯幂及 Atlas #13，后二者无需排漂移。表内原格比较与唯一性均未证。'
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/mask.md#一张固定有限的正源掩码表控制迹的衰减@c6a5bc9a86b9
+- id: periodic-plane-single-height
+  kind: conclusion
+  title: 周期底面单高度水平响应与真迹消失等价
+  claim: 原格真迹消失可用周期底面在单一高度的法向最近邻键差响应检验。令 $P$ 为原层核，$m_t=E[D(0,t)\mid\xi]$ 为给定零层图样的连续条件均值，$f=\sum_{t\ge2}t m_t$，$S_D(n)=\sum_y E[D(0)D(y,n)]$。以 $[u]_L$ 表示两向周期 $L$ 图样上一个周期内水平平均绝对值的上确界，$[u]=\sup_L[u]_L$。式(1)给 $n^6C_{\rm tr}(n,0)\to0\iff n^4S_D(n)\to0\iff n^3[m_n]\to0\iff n[P^nf]\to0$。单高度一项只须对每个充分大的固定整数 $K$ 检验 $L=Kn$，式(3)给 $n^4S_D(2n)\le CK n^3[m_n]_{Kn}+CK^{-\gamma}$。
+  condition: 采用 area.md 式(1)–(3)的最近邻横面比较、fisher.md 式(2)–(3)的壁臂与面预测、potential.md 式(1)–(4)的去平移差及其候选前提，另用一侧检出和两端相对混合。识别全部实际切线上的真迹消失沿用 primitive.md 式(2)–(4)，与完整唯一性等价另需固定点选择等候选输入。
+  scope: 临界无限自由态。仅给定底面自旋周期，上半空间保持原格。先送 $n\to\infty$ 再送 $K\to\infty$。不能省略水平平均，单站亦读到无迹应力的自旋二部分。水平剪切有非零三次响应，法向键差能否排除这种周期图样仍待证。四项等价本身无需排漂移，共同小量及唯一性均未证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - comparison
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/period.md#周期底面的单高度检验@4bc1293da78e
+- id: plane-source-extremum-rigidity
+  kind: conclusion
+  title: 实际磁切线上分离外部读数的实面源局部极值刚性
+  claim: 固定任一实际磁切线 $X$，令 $\xi=X|_{\{x_3=0\}}$，$D$ 为面内有界开集，$A$ 为只读距 $\overline D$ 至少固定正距离的体场资料的有界实读数。若 $L(u)=E[Ae^{\xi(u)}]/Ee^{\xi(u)}$ 在有界实面源 $h$ 处沿 $C_c^\infty(D)$ 所有实方向有同向局部极值，则式(1)给 $E[A\mid\xi_D]=EA$，且对每个支在 $D$ 的有界实面源 $u$ 均有 $L(u)=EA$。若该结论失败，则存在两条固定光滑方向，使充分小正参数下的读数分别严格升高和降低。$h$ 在 $D$ 内连续且严格正时，三个源可都取非负。
+  condition: 二点归一化 $K(1)=1$，$g^2=K$。采用严格滑动幂 $c(r/R)^\beta\le g(R)/g(r)\le C(r/R)^\alpha$，其中 $1/2<\alpha\le\beta<3/4$，以及任意图样偶融合的严格增益、一般相对混合、立方壳分隔、面迹强逼近、任意实场比较和局部实源条件估计及其候选前提。
+  scope: 逐份实际磁切线成立，无需尺度律。$h$ 紧支于 $D$ 或其闭包，矩形及有限矩形并允许闭包支撑，一般开集要求 $h$ 为 $\xi_D$ 可读的源。各方向比较邻域可不同。只断言条件均值恒定，未断言 $A$ 本身为常数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/extremum.md#真面上与外端分开的读数没有非平凡的实源局部极值@0f19046a94a3
+- id: gradient-plane-fisher-trace
+  kind: conclusion
+  title: 线性梯度改键的面 Fisher 信息与五次权迹和
+  claim: 记 $P_i(x)=\sigma_x(\sigma_{x+e_i}+\sigma_{x-e_i})/2$，$D=P_3-(P_1+P_2)/2$，$B_R=[0,R)^2\cap\mathbb Z^2$。以 $Y_R=R^{-1}\sum_{x\in B_R}\sum_{t=2}^R tD(x,t)$ 指数改权。式 (1) 给出零参数处完整零层与带宽 $R$ 缓冲方片的得分之差一致有界，两种 Fisher 信息均为 $V_R+O(1)=\frac{\pi l_D^2}{48}\sum_{n_0\le n<R}n^5 C_{\rm tr}(n,0)+O(1)$，其中 $V_R=\sum_{s,t=2}^R stS_D(s+t)$，$S_D(n)=\sum_y E[D(0,0)D(y,n)]$，$C_{\rm tr}$ 为原格真迹相关，$l_D>0$ 为固定单位。方片信息沿一列有界即给全体切线无迹。
+  condition: 采用 unit.md (1) 的最近邻单位、area.md (1)–(4) 的横面估计及 sum.md (1) 的原格有号和候选。方片局部化另用任意实场赔率 (3) 和自由壁严格臂 (1)。由完整唯一性 $C$ 反推信息有界另需 speed.md 第 3 项的选择等候选。
+  scope: 三维最近邻精确临界无限体积零场自由态，有限支撑改键，只在参数零点求导。缓冲可取任意固定正比例。式 (5) 对完整穿镜奇偶面也给 $V_R+O(1)$，需 dual.md (3) 的无限半空间条件独立，尚无奇偶面的方片局部化。未证明信息有界或唯一性 $C$。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/fisher.md#一次线性梯度改键的面信息等于迹和加有界端点@25e655236e0c
+- id: score-brownian-coupling
+  kind: conclusion
+  title: 逐层条件得分按新增信息计时的布朗耦合
+  claim: 取 $R=2^m$，$P_i(x)=\sigma_x(\sigma_{x+e_i}+\sigma_{x-e_i})/2$，$D=P_3-(P_1+P_2)/2$，$Y_R=R^{-1}\sum_{x\in[0,R)^2\cap\mathbb Z^2}\sum_{t=2}^R tD(x,t)$。令 $M_k$ 为给定高度 $\le-k$ 全部自旋时 $Y_R$ 的条件均值。对二幂 $k\le R$，记 $k'=\lfloor k/2\rfloor$，$S_D(n)=\sum_y E[D(0,0)D(y,n)]$，$v_k=\sum_{s,t\ge2}st[S_D(s+t+2k')-S_D(s+t+2k)]$，$A_r=\sum_{k\le r}v_k$。式 (1)–(3) 给出 $0\le v_k\le C$，可耦合标准布朗运动使 $\|\max_{k=R,R/2,\ldots,1,0}|M_k-M_R-W_R(A_R-A_k)|\|_2\le C$。若 $A_R\to\infty$，按 $1-A_k/A_R$ 插值的 $M_k/\sqrt{A_R}$ 在 $C[0,1]$ 中趋于标准布朗运动。
+  condition: 采用 innovation.md (1)–(4) 的逐层新增信息估计、fisher.md (1)–(4) 的面信息公式及其所列候选，包括横面正转移及 $S_D(n)\le Cn^{-4}$。函数极限定理另要求 $A_R\to\infty$。
+  scope: 实际零场精确临界原格，按确定二幂尺度逐个 $R$ 扩充概率空间。布朗增量独立于高度 $\le-R$ 的初始资料，极限与其有界测试渐近独立。不同 $R$ 无须共用正态变量。未假定磁切线收敛或迹和有限，未证明信息发散，计时不能直接换成几何对数时间。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - other
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/brownian.md#靠近观测面的整段得分与布朗运动的共同构造@c2a5c28ddd47
+- id: score-variation-criterion
+  kind: conclusion
+  title: 逐层得分的一次总变化与全律唯一性判据
+  claim: 令 $P_i(x)=\sigma_x(\sigma_{x+e_i}+\sigma_{x-e_i})/2$，$D=P_3-(P_1+P_2)/2$，$M_k$ 为给定高度 $\le-k$ 自旋时 $R^{-1}\sum_{x\in[0,R)^2\cap\mathbb Z^2}\sum_{t=2}^R tD(x,t)$ 的条件均值。式 (4)–(5) 给出二幂 $R$ 上 $\sum_{k=1,2,4,\ldots,R}E|M_{\lfloor k/2\rfloor}-M_k|$ 一致有界等价于 $\sum_j2^{2j}\sqrt{S_D(2^j)}<\infty$，其中 $S_D(n)=\sum_yE[D(0,0)D(y,n)]$。此上界足以推出归一化后非零全格距极限在正倍数下唯一。若各项加权 $1+\log k$ 后仍一致有界，还给出纯幂振幅及原题第 13 号问题的结论。
+  condition: 采用 innovation.md (1)–(4)、fisher.md (1)–(4) 及其上游候选，另用 area.md 的横面与速度候选。由完整唯一性 $C$ 反推总变化一致有界另需 speed.md 第 3 项的选择等候选。
+  scope: 三维最近邻精确临界零场原格，只对二幂分档。加权推论先固定有限段送 $R\to\infty$，再送段长至无穷。未证明总变化有共同上界。正态耦合本身不能区分该方向与信息对数发散的水平剪切方向。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - full_law
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/brownian.md#靠近观测面的整段得分与布朗运动的共同构造@c2a5c28ddd47
+- id: plane-pressure-trace-criterion
+  kind: conclusion
+  title: 固定平面偶函数改权的压强渐近与唯一性判据
+  claim: 记 $P_i(x)=\sigma_x(\sigma_{x+e_i}+\sigma_{x-e_i})/2$，$D=P_3-(P_1+P_2)/2$，$\xi$ 为零层自旋，$f=\sum_{t\ge2}tE[D(0,t)\mid\xi]$。式 (1)–(2) 给出对所有实数 $\lambda$，平面平移 $\tau_x$ 下的压强 $p(\lambda)=\lim_{R\to\infty}R^{-2}\log E\exp(\lambda\sum_{x\in[0,R)^2\cap\mathbb Z^2}\tau_x f)$ 存在。令 $L=\lfloor1/|\lambda|\rfloor$，$V_L=\sum_{s,t=2}^L st\sum_yE[D(0,0)D(y,s+t)]$，则 $p(\lambda)=\lambda^2V_L/2+o(\lambda^2(1+V_L))$，$2p(\lambda)/\lambda^2\to V_\infty\in[0,+\infty]$。任一侧沿一列比值有界即给原格真迹全距 $o(r^{-6})$ 及五次权可和性。
+  condition: 采用 density.md (1)–(5) 的面函数、potential.md (1)–(6) 的去平移差、moment.md (1) 的指数矩及其上游原格候选，使用双向相对密度混合和 normal.md (2) 的发散情形面分布。真迹推论用 fisher.md (1)，与完整唯一性 $C$ 等价另需 speed.md 第 3 项的选择等候选。
+  scope: 三维最近邻临界零场无限体积自由态，改权读取原自由态的固定有界偶函数。先送体积趋于无穷，再令 $\lambda$ 从两侧趋零。无需穿孔区间可微性或选择磁切线。尚未证明二次比值有界或唯一性 $C$。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/surface.md#一次固定平面改权的零场压强@d7eef6f09f88
+- id: shear-pressure-obstruction
+  kind: counterexample
+  title: 水平剪切改权排除不区分方向的压强二次上界
+  claim: 令 $P_i(x)=\sigma_x(\sigma_{x+e_i}+\sigma_{x-e_i})/2$，取水平剪切 $J=P_1-P_2$，以零层自旋 $\xi$ 定义 $f_J=\sum_{t\ge2}tE[J(0,t)\mid\xi]$。将式 (1) 的改权函数换成 $f_J$，所得单位面积压强 $p_J(\lambda)=\lim_{R\to\infty}R^{-2}\log E\exp(\lambda\sum_{x\in[0,R)^2\cap\mathbb Z^2}\tau_x f_J)$ 满足 $p_J(\lambda)\asymp\lambda^2\log(1/|\lambda|)$。因此即使只取实参数的一侧，同时适用于水平剪切与 $P_3-(P_1+P_2)/2$ 两个方向的二次上界也不成立。
+  condition: 采用 normal.md 末节的水平剪切候选 $V_R^J=\sum_{s,t=2}^R st\sum_yE[J(0,0)J(y,s+t)]\asymp\log R$，以及压强发散情形使用的面函数、面分布、指数矩和双向相对密度混合等原格候选。
+  scope: 同一三维最近邻临界零场无限体积自由态，先取面积极限，再令实参数趋零。只排除对两方向通用的二次上界，未排除竖向分量自身的二次上界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/surface.md#一次固定平面改权的零场压强@d7eef6f09f88
+- id: plane-parity-flip-affinity
+  kind: conclusion
+  title: 穿面奇偶律的翻转亲合度与区外恢复
+  claim: 在三维单位耦合最近邻临界零场无限自由态中，令 $\pi$ 为无源电流穿过 $x_3=1/2$ 的竖键奇偶律，$\pi^A$ 为翻转有限集 $A$ 的像律。将各穿面键串联分成两根满足 $\tanh\beta'=\sqrt{\tanh\beta_c}$ 的键，记中间自旋律为 $\mu$。式 (2) 给出 Hellinger 亲合度 $\mathfrak a(\pi,\pi^A)=E_\mu\prod_{x\in A}\tau_x$。偶翻转后两律等价且密度比有正上下界，奇翻转后相互奇异。任意有限区的总奇偶几乎必由全部区外位确定。式 (3) 给出固定 $A$ 的半径 $R$ 圆盘边际亲合度与无限值之差介于 $0$ 与 $C_A R^{-\kappa}$ 之间，某个 $\kappa>0$。
+  condition: 采用候选输入 area.md 的原格平方根态周长证明及半壳分解、posterior.md 式 (3) 的任意实背景赔率界及上游固定内区到远壁的接线幂界。定性亲合度等式的方阵论证只需熵为体积小量。
+  scope: 原格无限自由态。先对固定盘取热力学极限，再增大盘，弱层场估计先固定小场再令其趋零。圆盘取无限律边际，未给出有限外圈精确读出算法。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/affinity.md#穿面奇偶的无限律恢复偶翻转奇翻转奇异@609edd60462f
+- id: magnetic-parity-unitary-duality
+  kind: conclusion
+  title: 磁中间面与奇偶双槽的完整酉对偶
+  claim: 在三维最近邻临界零场无限自由态中，将穿镜键串联分成两根 $\tanh\beta'=\sqrt{\tanh\beta_c}$ 的键，记中间自旋律为 $\mu$，原格无源电流穿镜奇偶律为 $\pi$，翻转有限集 $A$ 的像律为 $\pi^A$。置 $A_0=\varnothing,A_1=\{0\},\pi_j=\pi^{A_j}$。式 (1) 给出酉映射 $U:L^2(\mu)\to L^2(\pi_0)\oplus L^2(\pi_1)$，将 $\tau_A=\prod_{x\in A}\tau_x$ 映为第 $j=|A|\bmod 2$ 槽的 $\sqrt{d\pi^A/d\pi_j}$。磁侧偶奇子空间分别满射到两槽。乘磁单项式对应奇偶翻转拉回乘平方根密度比，因而保正。
+  condition: 采用 affinity.md 式 (1)–(4) 的中间面构造、翻转亲合度与密度比结论及上半图条件赔率界，和 parity.md 式 (4) 的相邻交换共同柱函数逼近，均为候选输入。
+  scope: 原格经典概率空间的平方可积函数。共同柱函数逼近依次取大对称自由盒和增大的柱支撑。一般不保持逐点乘法，未声称任意磁侧非负函数对应的乘法算子经变换后保正。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/dual.md#两个平面间的全部平方可积函数@9076772cc1f0
+- id: current-half-space-conditional-independence
+  kind: conclusion
+  title: 整面穿镜奇偶记录分隔无限半空间电流
+  claim: 在三维最近邻临界零场无限自由态中，令 $N$ 为有限自由盒无源随机电流的热力学极限，$S$ 为全部穿过 $x_3=1/2$ 的竖键重数奇偶表。式 (3) 给出，给定 $S$ 后，分别位于 $x_3\ge1$ 和 $x_3\le0$ 的内部边重族条件独立且镜像同律，穿面键另成独立的定奇偶 Poisson 族。式 (4) 将上侧有限边重函数的条件期望表示为对应磁中间面条件期望经酉映射所得的偶槽函数。特别对上侧边界相邻边 $e$，将其视为两端点集，式 (5) 给出 $E[N_e\mid S]=\beta_c t^{(|S\cap e|-|e\setminus S|)/2}\sqrt{d\pi^e/d\pi}(S)$，其中 $t=\tanh\beta_c$，$\pi$ 为 $S$ 的律，$\pi^e$ 为翻转两端点的像律。
+  condition: 采用 affinity.md 式 (1)–(4) 的中间面与亲合度结论、上半图条件赔率界及 parity.md 式 (4) 的相邻交换共同柱函数逼近，结合本页式 (1) 的酉对偶，均为候选结果。
+  scope: 条件为整张无限奇偶面，涉及原格无源电流。式 (4) 适用于有界有限边重函数及有限边重多项式。未确定条件协方差符号，未给出 parity.md 式 (6) 所需的零频四阶余项上界。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  - full_law
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/dual.md#两个平面间的全部平方可积函数@9076772cc1f0
+- id: folded-current-finite-components
+  kind: conclusion
+  title: 无源折叠电流分量几乎必有限及全深度体积幂尾
+  claim: 将三维最近邻临界零场无限自由态的一份无源电流 $N$ 沿 $x_3=1/2$ 镜折到下半空间，去除穿镜键，不加鬼边，以 $N_e+N_{\theta e}>0$ 的代表边成图，$\theta$ 为镜反射。式 (1) 给出全部分量 $C(z)$ 几乎必有限。若 $g_r^2=E\sigma_0\sigma_{\lfloor r\rfloor e_1}$ 且 $g_r\lesssim r^{-\alpha}$，$\alpha>1/2$，式 (5) 给出贴镜点的体积尾 $\Pr(|C(z)|\ge V)\le C V^{-\alpha/(4+\alpha)}$，固定深度亦成立。式 (6) 进一步给出某个 $\varepsilon'>0$ 使 $\sup_z\Pr(|C(z)|\ge V)\le C V^{-\varepsilon'}$。由此实际无限图的二边割及模四流条件律可逐个有限分量识别。
+  condition: 采用候选输入 disk.md 式 (1) 的单翻盘亲合度上界 $a_L(\{0\})\le Cg_{\sqrt L}$ 及其上游、posterior.md 式 (3) 的任意图样赔率界、upper.md 式 (2) 的严格滑动幂 $\alpha>1/2$、wired.md 的正边界单臂界及 folded-current.md 式 (1)–(2) 的有限图折叠公式与条件奇偶律。全深度统一幂尾另用 arm.md 式 (1) 的严格自由壁臂界及其上游。
+  scope: 限实际无源电流的去鬼边折叠图。固定深度的显式幂尾常数可随深度增加。未声称共同鬼点所在分量有限，也未覆盖带磁标的电流或给出单簇任意阶矩。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - other
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/component.md#实际无源折叠电流的分量有限性@29a0fecdfde1
+- id: lattice-signed-sums-trace-endpoints
+  kind: conclusion
+  title: 原格四种有号累计量与非负迹和相差有界端点
+  claim: 令 $P_i(x)=\sigma_x(\sigma_{x+e_i}+\sigma_{x-e_i})/2$，$J=P_1-P_2$，$D=P_3-(P_1+P_2)/2$，$F_{ij}(x)=\sigma_x\sigma_{x+e_i+e_j}-\sigma_{x+e_i}\sigma_{x+e_j}$。记 $C_i(n)=E[J(0)J(ne_i)]$，$V(n)=E[F_{12}(0)F_{12}(n(e_1+e_3))]$，$G(y)=\sum_{i=1}^2E[F_{i3}(0)F_{i3}((y,0))]$，$S_D(n)=\sum_{y\in\mathbb Z^2}E[D(0)D((y,n))]$。式 (1) 中，$n^5(C_1-C_3),n^5V,|y|^4G,n^3S_D$ 在 $n$ 或 $|y|\in[M,N)$ 的和分别为 $2l_D^2,-l_F^2/48,-2\pi l_F^2/3,\pi l_D^2/8$ 乘非负迹和 $\mathcal S(M,N)=\sum_{M\le n<N}n^5C_{\rm tr}(n,0)$，各加 $O(1)$。其中 $C_{\rm tr}$ 为固定迹面函数的自配对，$l_D,l_F$ 为固定模板的正归一化常数。
+  condition: 采用 rotate.md (7) 的剪切旋转余幂、force.md (5)–(6) 的分离守恒及去窗估计、primitive.md (2)–(4) 的迹原函数比较及其上游候选，另用 unit.md (1) 的固定单位、translation.md (1)、(3) 的平移估计和 area.md (3) 的横面关系。无迹后果使用迹自配对的正转移性及横面平方可和判据。
+  scope: 同一临界原格上所有充分大的整数 $N>M$，端点界与 $N/M$ 无关，无须固定点选择或预设尺度律。固定充分大的 $M$，沿某列 $N\to\infty$ 第一和有上界或第二、三和任一有下界，均足以推出全体实际切线无迹。尚未排除正迹和无界增长。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - screening
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/sum.md#真正原格的有号和与非负迹和相差有界端点@6c556d943409
+- id: lattice-dilation-contact-projection
+  kind: conclusion
+  title: 原格伸缩通量的一阶接触投影与多点伸缩估计
+  claim: 对磁标记 $\sigma$、无迹应力 $B$ 的对角型 $D$ 与交叉型 $F$，伸缩环带通量分别投影到本型的一维方向，得到有界实系数 $\lambda_{Z,j}$。令 $j=\lfloor\log_2R\rfloor$，$b_\sigma(R)=g_R$ 为磁标度单位，$b_D=b_F=R^{-3}$，$h_j=2^{-\rho j}+\sum_{k\ge j_0}2^{-\rho|j-k|}c_k$，其中 $c_k$ 为横面迹尺度读数，$\rho>0$ 充分小。式 (2) 给出 $|\lambda_{Z,j+1}-\lambda_{Z,j}|\le Ch_j$，且 $\left|\sum_i E[(p_i\cdot\nabla_{\rm c}Z_i)(p_i)\prod_{l\ne i}Z_l(p_l)]-(\sum_i\lambda_{Z_i,j})E\prod_iZ_i(p_i)\right|\le Ch_j\prod_i b_{Z_i}(R)$。$\nabla_{\rm c}$ 为单位中心格差。同型两点的余项取任意预定有限阶缩放位置格差后仍有同阶上界，见式 (8)。
+  condition: 采用 translation.md (1)–(4) 的平移估计、unit.md (1)–(2) 的固定单位、pin.md (1)、(5) 的局部磁标及格差估计、background.md (7) 的多磁标 Ward 式、rotate.md (3)–(4) 的两磁球谐、slope.md (4)–(5) 的迹外预测及其上游候选。另用原格奇投影与远近相对混合、area.md (1) 的迹尺度比较及 shell.md (2) 的外壳截断逼近。
+  scope: 精确临界零场原格。插入数固定，种类任意搭配，$|p_i|\le CR$ 且间距至少 $cR$。两点微分在固定分离紧环带内保持尺度参数不变，$\rho$ 可随最高阶减小。未假设伸缩协变性，本页尚未定出两个应力系数。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - conformal
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/dilation.md#原格伸缩通量作用在无迹应力标记上@9162f6bb10da
+- id: stress-dilation-weight-trace-error
+  kind: conclusion
+  title: 无迹应力对角与交叉伸缩系数均为负三加迹误差
+  claim: 原格无迹应力对角型与交叉型的伸缩接触系数满足式 (1) 的 $|\lambda_{D,j}+3|+|\lambda_{F,j}+3|\le Ch_j$。其中 $h_j=2^{-\rho j}+\sum_{k\ge j_0}2^{-\rho|j-k|}c_k$，$c_k$ 为横面迹尺度读数，$\rho>0$ 充分小。由两枚磁点的平移 Ward 式定出系数 $-3$。对任意真无迹应力分量 $B_{ab},B_{cd}$ 及单位方向 $n$，式 (2) 给出 $|\partial_{\log r}\{r^6E[B_{ab}(0)B_{cd}(rn)]\}|\le Ch_j$ 和 $|\partial_{\log r}^2\log E[\sigma_0\sigma_{rn}]|\le Ch_j$。
+  condition: 采用 dilation.md (1)–(8) 的伸缩通量投影、多点伸缩及位置格差估计和全部候选前提，另用 background.md (7) 的原格多磁 Ward 式、rotate.md (1)–(7) 的旋转估计与协变性、分离磁二点的严格径向下降及分离应力磁矩和磁二点向同一实际切线的传递。
+  scope: 精确临界零场原格，充分大的 $j$ 和 $r\asymp2^j$，非整数位置用局部光滑插值。仅适用于 unit.md (1) 的真无迹分量，未推广到任意六个磁单端仿射读数。未假定唯一性 C，也未证明迹误差趋零。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - stress
+  - two_point
+  - conformal
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/weight.md#无迹应力的两个伸缩系数均为负三加迹误差@f539122c035d
+- id: aspect-ratio-trace-summability
+  kind: conclusion
+  title: 两层纵横比的对数累计量与非负迹和双向比较
+  claim: 记 $R_1(n),R_\infty(n)$ 为原格与独立层的纵横比，$\mathcal S(M,N)=\sum_{M\le n<N}n^5C_{\rm tr}(n,0)$ 为固定迹面函数的非负轴向自配对加权和。式 (9) 给出 $c\mathcal S(M,N)-C\le\sum_{M\le n<N}n^{-1}\log[R_1(n)/R_\infty(n)]\le C\mathcal S(M,N)+C$，将对数换成 $\log R_1(n)$ 也成立。固定充分大的 $M$，任一累计量沿某列 $N\to\infty$ 有上界，当且仅当 $\mathcal S(M,\infty)<\infty$。增加速度候选后，两者均等价于归一化非零全格距极限在正倍数下唯一，且唯一性成立时两份对数各自按 $1/n$ 加权绝对可和。
+  condition: 采用 dilation.md (1)–(8) 及全部候选前提、background.md (7) 的多磁 Ward 式、rotate.md (1)–(7) 的旋转估计、本稿 (1)–(2) 的伸缩定权与径向导数界、sum.md (3) 的径向迹比较、迹自配对的转移单调性，以及 log.md (2)、(4)–(7) 的纵横比下界、径向关系和完整端点公式。与唯一性 C 的等价及其绝对可和后果另需 speed.md 第 3 项候选。
+  scope: 同一临界原格上所有充分大的整数 $N>M$。累计量与迹和的比较及有界性判据无须固定点选择。原格所需的累计量上界仍未取得，唯一性 C 未证。
+  verification:
+    status: candidate
+    record_location_list: []
+  topic_list:
+  - comparison
+  - stress
+  - full_law
+  - two_point
+  source_location_list:
+  - research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-trace-ward/weight.md#无迹应力的两个伸缩系数均为负三加迹误差@f539122c035d

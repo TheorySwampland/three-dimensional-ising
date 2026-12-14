@@ -8,7 +8,7 @@
 
 ## #13 的全部同题尝试，含各现任单元
 
-`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：47 个单元，10429 份原文，54134 个可定位条目，1395 条记录；20 个单元尚无记录。
+`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：47 个单元，10433 份原文，54153 个可定位条目，1458 条记录；20 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -52,13 +52,13 @@
 | `20261211-tangent-uniqueness` | 803 | 4066 | 120（[118](record/20261211-tangent-uniqueness.yaml)、[1](record/uniqueness-bilayer-selection.yaml)、[1](record/uniqueness-geometry.yaml)） | 104 | 0 | 0 |
 | `20261212-ising-11-scale-rigidity` | 48 | 316 | [3](record/20261212-ising-11-scale-rigidity.yaml) | 3 | 0 | 0 |
 | `20261212-ising-12-scale-flow` | 104 | 603 | [9](record/20261212-ising-12-scale-flow.yaml) | 2 | 0 | 0 |
-| `20261212-ising-cft-independent` | 460 | 1813 | [24](record/20261212-ising-cft-independent.yaml) | 19 | 0 | 0 |
-| `20261212-ising-trace-ward` | 133 | 784 | 15（[11](record/20261212-ising-trace-ward-gpt-6.2-sol.yaml)、[1](record/20261212-ising-trace-ward.yaml)、[3](record/uniqueness-trace-axis.yaml)） | 6 | 0 | 0 |
+| `20261212-ising-cft-independent` | 460 | 1813 | 42（[18](record/20261212-ising-cft-independent-gpt-6.3-astra.yaml)、[24](record/20261212-ising-cft-independent.yaml)） | 37 | 0 | 0 |
+| `20261212-ising-trace-ward` | 133 | 784 | 31（[11](record/20261212-ising-trace-ward-gpt-6.2-sol.yaml)、[16](record/20261212-ising-trace-ward-gpt-6.3-astra.yaml)、[1](record/20261212-ising-trace-ward.yaml)、[3](record/uniqueness-trace-axis.yaml)） | 18 | 0 | 0 |
 | `20261213-angle-excursions` | 4 | 24 | [10](record/20261213-angle-excursions.yaml) | 4 | 0 | 0 |
-| `20261213-bridge-entropy` | 613 | 3468 | [606](record/20261213-bridge-entropy.yaml) | 410 | 0 | 0 |
+| `20261213-bridge-entropy` | 613 | 3468 | [635](record/20261213-bridge-entropy.yaml) | 433 | 0 | 0 |
 | `20261213-scale-angle-rigidity` | 4 | 17 | [6](record/20261213-scale-angle-rigidity.yaml) | 2 | 0 | 0 |
 | `20261213-single-source-dynamics` | 191 | 1112 | [258](record/20261213-single-source-dynamics.yaml) | 190 | 0 | 0 |
-| `20261214-fixed-point-subtraction` | 37 | 186 | 16（[10](record/20261214-fixed-point-subtraction-gpt-6.3-astra.yaml)、[6](record/20261214-fixed-point-subtraction.yaml)） | 15 | 0 | 0 |
+| `20261214-fixed-point-subtraction` | 41 | 205 | 16（[10](record/20261214-fixed-point-subtraction-gpt-6.3-astra.yaml)、[6](record/20261214-fixed-point-subtraction.yaml)） | 15 | 0 | 0 |
 
 ## ising-model-cache 的研究单元（可复用的前序结果）
 
