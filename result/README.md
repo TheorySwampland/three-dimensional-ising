@@ -1,6 +1,37 @@
-# Result
+# Critical 3D Ising
 
-三维临界 Ising 研究结果的检索入口：一份逐条可查的单一列表，不建依赖图。新会话先在这里查已有结果、适用边界与勘误，再回到原文；列表只做导航，结论以原文为准。
+[按研究单元查看记录与覆盖](COVERAGE.out.md) · [逐条结果](RESULT.out.md) · [机器可读列表](result.json) · [来源配置](../config/result.yaml)
+
+本页汇集三维临界 Ising 的研究原稿、已知结论、缺口与形式化证明。从具体问题进入，先看适用范围、勘误和所依赖的候选输入。结论以原文为准，历史综述中的缺口需与后续研究对照。
+
+## Question
+
+* **已经构造了什么场？** [非高斯性研究综述](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/non-gaussianity/independent/README.md)和 [Ising I](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/non-gaussian-qft/v3/en/paper.tex) 讨论同一格距子列上的非零 OS 极限、分离四点见证与正测试窗的严格四阶累积量。
+* **所有格距都收敛吗？** [Comparator 的 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 要求沿全部正格距取得非零极限，任何正归一化下的非零弱极限只差正常数。该问题仍未解决。[Ising II](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/conformal-invariance/v3/en/paper.tex) 区分唯一性给出的伸缩律、共形协变所需的额外估计和单倍率判据。
+* **固定点、共形性和纯幂振幅各需什么条件？** 先对照 [Atlas 第 13 题](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/problem.md)和[唯一性综述](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)，再看[应力张量](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex)、[解析 EFT](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/analytic-eft/v4/en/paper.tex) 与[受控近似重整化](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/README.md)。
+
+## Current research
+
+下表给出 [Atlas 第 13 题全部尝试](https://github.com/ACACIA0047/research-atlas-cache/tree/main/problem/0013-three-dimensional-ising-limit/attempt)中的专题入口。每个入口汇总当时的进展和未决问题。以下推导均须保留各稿的前提及核验状态。
+
+| 研究方向 | 原文入口与适用边界 |
+| --- | --- |
+| [固定点抵消](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/ATTEMPT.md) | [中心磁点导数](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/center.md)、[分离磁窗](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/mirror.md)、[正质量带](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/focus.md)给出非固定运动必须留下的信号。另见[圆盘条件互信息](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/sweep.md)与[两类短弧等号](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/arc.md)，后者只判定一条切线。 |
+| [临界磁响应与尺度演化](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/ATTEMPT.md) | [热坐标单值性](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/scattergraph.md)在共同短距固定端、有限信息等前提下比较热耦合。[热轴推广](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/wallaxis.md)覆盖迹首能量小于二的分支。另见[体信息分支](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/scatterresult.md)、[原格条件互信息](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/noiseedge.md)和[升温 EFT](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/eft.md)。 |
+| [固定点附近的充分条件](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/wallresult.md) | 用[两倍率面资料](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/walldirection.md)比较磁场律。若存在一个实际固定点，且在它的某个相对邻域内两倍率的费用一致有界，则可推出 C。该上界尚未证明。 |
+| [单磁源伸缩动力学](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/ATTEMPT.md) | [切线集的有限维性](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/work/dimension.md)、[最近邻各向异性](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/work/anisotropy.md)、[降温正相](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/work/ordinary.md)和[磁场与能量谱底](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-single-source-dynamics/work/threshold.md)。 |
+| 热波与回归 | [角向偏移与核心障碍](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-angle-excursions/ATTEMPT.md)及[热角恒等式与勘误](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261213-scale-angle-rigidity/ATTEMPT.md)。 |
+| 非临界与缺陷 | [独立 CFT 研究](https://github.com/ACACIA0047/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/attempt/20261212-ising-cft-independent/ATTEMPT.md)涵盖变温、质量、散射与翻号线。各节的欧氏性、伸缩及共形假设不同。 |
+
+## Earlier research
+
+* **第一期**　[原稿](https://github.com/ACACIA0047/ising-model/tree/main/research)、[Finding DAG](https://github.com/ACACIA0047/ising-model/blob/main/navigation/index/INDEX.md)、[历史缺口](https://github.com/ACACIA0047/ising-model/blob/main/navigation/index/FRONTIER.md)和[全格距收敛](https://github.com/ACACIA0047/ising-model/blob/main/navigation/index/FRONTIER.md#component-convergence)。按主题查[热响应与能量场](https://github.com/ACACIA0047/ising-model/blob/main/navigation/index/topic/thermal.md)、[归一化与矩](https://github.com/ACACIA0047/ising-model/blob/main/navigation/index/topic/moment.md)或[反例与适用边界](https://github.com/ACACIA0047/ising-model/blob/main/navigation/index/topic/obstruction.md)。
+* **第二期**　[原稿](https://github.com/ACACIA0047/ising-model-cache/tree/main/research)及[专题综述](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)。三份标题索引分别收录[尺度演化与比较](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/scale-path.md)、[磁源与压力](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/source-flow.md)和 [FK 几何](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/fk-geometry.md)。
+* **联合研究**　[各单元入口和勘误](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md)、[早期候选清单](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/codex4-index.md)、[研究综述目录](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/README.md)和[调节模型与近似重整化](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/model-tuning-and-rg-gain.zh.md)。
+
+## Lean
+
+[证明工程](https://github.com/ACACIA0047/three-dimensional-ising--lean/tree/main/research)中的 [nonzero-qft](https://github.com/ACACIA0047/three-dimensional-ising--lean/blob/main/research/nonzero-qft/output/NONGAUSSIAN.md) 给出非零 OS 子列与非高斯性。[正窗加强](https://github.com/ACACIA0047/three-dimensional-ising--lean/blob/main/research/positive-fourth-lean/output/README.md)和 [Atlas 适配](https://github.com/ACACIA0047/three-dimensional-ising--lean/blob/main/research/atlas-tangent-lean/output/README.md)保留同一子列。形式核验的范围以对应 Lean 陈述为准。
 
 ## Query
 
@@ -9,7 +40,8 @@
 ```sh
 uv run script/result/result.py query 应力 二点
 uv run script/result/result.py query 四阶 --layer record --status chain_review
-uv run script/result/result.py query entropy --unit 20261211-scale-information --json
+uv run script/result/result.py query 热坐标 --unit bridge-entropy --layer record --json
+uv run script/result/result.py query 截锥 --unit fixed-point-subtraction --layer source
 ```
 
 每个词都须出现，不分大小写。检索只读本机索引 `result/.cache/index.sqlite`，多个会话可同时查询；索引由 `index` 增量更新，只重读改过的原文，`status` 显示索引的时间。首次使用或原文大量更新后，先运行 `uv run script/result/result.py index`。
@@ -20,7 +52,7 @@ uv run script/result/result.py query entropy --unit 20261211-scale-information -
 * `legacy`：Phase 1 Finding DAG 的只读投影，旧版、未复核。
 * `source`：原文索引，即各来源全部原文中的 Markdown 标题、带标签的 TeX 定理与 Lean 定理声明；未提炼的条目只指向原文，不是结论。
 
-各来源与研究单元的原文、条目、记录数及未覆盖的部分见 [COVERAGE.out.md](COVERAGE.out.md)。
+在网页上只读某一项研究时，可从[覆盖表](COVERAGE.out.md)的“记录”列直接打开对应分表。括号内的数字分别链接到不同文件。一个结果引用多个研究单元时会在多行出现，按 `id` 去重。
 
 ## Reading
 
@@ -29,6 +61,6 @@ uv run script/result/result.py query entropy --unit 20261211-scale-information -
 * 撤回、反例与勘误在列表开头单列。
 * 原文位置为 `<仓库>/<仓库内路径>#<锚点>`；`@` 之后是读取时原文的版本，原文此后改过的记录由 `check` 报出。列表中的链接指向原文所在提交的远端页面；尚未提交的原文链接到本机文件并注明。
 
-## Source
+## Maintenance
 
-来源与取值见 [config/result.yaml](../config/result.yaml)：#13 的全部同题尝试（含各现任单元，见[现任表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md#swarm)）、ising-model-cache 与 ising-model 的研究单元、#13 与 #89 的 Lean 工程与 Comparator 题面、讨论与本轮跨端复评。提炼与维护见 [Result](../workflow/result.md)。
+来源由 [config/result.yaml](../config/result.yaml) 列出。抽取与增量更新见 [Result](../workflow/result.md)。各单元原稿可先于抽取入索引，未入表的研究可用 `--layer source` 按标题查找。
