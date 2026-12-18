@@ -1,0 +1,70 @@
+# 结论 DAG 的配置，由 script/dag/dag.py 读取。相对路径以仓库根目录为基准。
+
+# 原文所在的仓库：name 是仓库的名字，path 是本地路径，include_list 是其中统计覆盖、读取标注的目录。
+# 节点的出处写原文在其仓库内的相对路径，所以同一相对路径只能出现在一个仓库中。
+# 重构之前原文分布在下列旧仓库中；迁入本仓库后删去对应的条目。
+source_root_list:
+  - name: three-dimensional-ising
+    path: .
+    include_list:
+      - research
+  - name: ising-model
+    path: ../ising-model
+    include_list:
+      - research
+  - name: ising-model-cache
+    path: ../ising-model-cache
+    include_list:
+      - research
+  - name: research-atlas-cache
+    path: ../../research-atlas-cache
+    include_list:
+      - problem/0013-three-dimensional-ising-limit
+      - problem/0089-ising-subsequential-qft-existence
+
+# 出处目录页的分组：取第一个匹配的模式所覆盖的路径前缀，例如一个单元或一个 attempt。
+group_pattern_list:
+  - research/*
+  - problem/*/attempt/*
+  - problem/*
+
+# 导航的规模上限；note 的长度上限按字符计。
+limit:
+  index_token: 3000
+  page_line: 100
+  note_character: 120
+
+# 覆盖提示：一个出处目录至少有 minimum_file 份原文，且未处理与改过的占比超过 warning_share 时，check 给出提示。
+coverage:
+  warning_share: 0.5
+  minimum_file: 20
+
+# 旧 Finding DAG 的转换：输入的主题文件，旧流程读取的原文版本，执行的模型与时间。
+legacy:
+  input_location: ../ising-model/navigation/dev/input/topic
+  root: ising-model
+  commit: 2507fccc6a31240fa6889daba5fb32802ced5e3b
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'
+
+# 主题：节点的 topic_list 取这里的名字。目前沿用旧 Finding DAG 的 19 个主题。
+topic_title:
+  boundary: 边界场与边界几何
+  conformal: 旋转与共形性质
+  current: 原电流与原态协方差
+  defect: 缺陷与能量乘积
+  deletion: 删域、清除与探索时钟
+  dynamic: 动力学与变形
+  field: 辅助场与场转移
+  information: 信息与原测度费用
+  lee-yang: Lee–Yang 零点与场分布
+  local-projection: 局域投影
+  moment: 归一化、矩与场极限
+  obstruction: 反例与适用边界
+  overlap: 重叠场与簇表示
+  pool: 原池响应与完成选择
+  prediction: 条件观察与预测
+  regularity: 分离点正则性
+  response: 响应与有限差分
+  thermal: 热响应与能量场
+  ward: 局域插入、应力与 Ward
