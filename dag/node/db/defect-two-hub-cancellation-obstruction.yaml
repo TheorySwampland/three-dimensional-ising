@@ -1,0 +1,24 @@
+id: defect-two-hub-cancellation-obstruction
+kind: conclusion
+title: A tree prevents universal two-hub pairing cancellation
+claim: On the six-distinct-mark tree with edges a–w,w–b,b–z,z–c,b–d and tangents α,u,v,γ,δ, put L=αγδ and P=Luv. Then T=P, H=D=0, Q=2P, g=uv and ∑F_ijF_kℓ=2P(1−u²)(1−v²)>0. The bubble plus bond-response term is 2P(u²+v²−u²v²), so its ratio to 2T tends to zero as u=v→0. Thus neither H≥c∑FF nor 2T≤K(g²Q+g∂Q) holds uniformly. The shifted sum is S=2L(u²+v²+6u²v²); with remainder ℛ=∑FF−2H, ℛ/S→1/2 while g→0, excluding every uniform ℛ≤Kg^θS with θ>0. A four-source-leaf extension preserves the obstruction. It does not disprove a homogeneous critical-model-specific cancellation estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-obstruction.md#tree-calculation
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-obstruction.md#bond-response
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-obstruction.md#shifted-deficit
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-review.md
+  note: Independent symbolic and allocation audits cover the tree, shifted correction, source-leaf extension and exact single-current normalization.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md#critical-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/two-hub-cancellation-obstruction.md
+  note: Universal removal of the covariance-product remainder using only the bubble and bond response, including any positive G_zw-power gain on the shifted-deficit correction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

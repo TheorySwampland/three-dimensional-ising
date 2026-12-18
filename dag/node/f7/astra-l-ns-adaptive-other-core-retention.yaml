@@ -1,0 +1,27 @@
+id: astra-l-ns-adaptive-other-core-retention
+kind: conclusion
+title: Adaptive energy retention under the other exploration
+claim: Choose nonnegative finite probes a_β,b_β from the first record and H_1 before the second exploration. SR15 bounds the original far-branch mean of [C_H1(a,b)−C_Hα(a,b)]/√[V_H1(a)V_H1(b)] by √δ. If the second probe satisfies 0≤f_β≤c_fw, SR16 gives c_fδ^(3/4) using denominator √[V_H1(a)V]. The result does not cover a probe chosen after reading the second core or loss from G to the first selected graph. SR18–21 transport an already established first-residual-graph positive-cone approximation and the corresponding two-sided loss tails. They supply neither the first core's own query loss nor initial positive capture.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#5-genuine-adaptive-energy-retention-under-the-other-exploration
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#3-a-bounded-total-variation-transfer-for-the-complete-first-shadow
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#6-positive-cone-approximation-and-the-survival-of-the-first-port-set
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p21-stopping-interfaces.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-sequential-far-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#5-genuine-adaptive-energy-retention-under-the-other-exploration
+  note: SR15 通过 SR6 把 genuine 第二 stop 条件界放回原法。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#5-genuine-adaptive-energy-retention-under-the-other-exploration
+  note: SR14 明确采用有限零场第四阶 raw 累积量删边比较；不采用 normalized Binder 或任意阶序。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

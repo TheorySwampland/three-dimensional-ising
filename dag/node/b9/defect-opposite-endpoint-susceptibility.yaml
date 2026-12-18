@@ -1,0 +1,32 @@
+id: defect-opposite-endpoint-susceptibility
+kind: conclusion
+title: Actual endpoint amplitude window for susceptibility transfer
+claim: |-
+  For the actual reflected finite row source B_N and its slab laws, let m=2N+1, U_N,h,s=Var_{μN,s}(B_N|𝒪_h) and 𝒱_N,s=Var_{μN,s}(B_N). If 0≤h≤γlog m with γ<1/(8βc) and md_N⁴(log m)²→0, where d_N=|t_N−s_N|, then P_N,h,tN|U_N,h,sN/𝒱_N,sN−1|→0 in both endpoint directions, uniformly including saturated amplitudes. If both endpoints stay in a fixed interior interval, md_N⁴log m→0 suffices. This controls the absolute transported error while retaining each susceptibility’s defining background.
+
+  For the complete plane, P_t|U_(N,s)/V_(N,s)−1|≤C_(β,K)log(2N+1)D(P_t‖P_s)+C_(β,K)[1+log(2N)]^(3/2)/√N. U_(N,s) is computed in the actual defining s-state. If s lies in a fixed interior interval [δ,1−δ], only that defining baseline needs to be interior to replace the logarithmic entropy factor by a δ-dependent constant; reversing the susceptibility requires the analogous condition on its own defining amplitude. The fixed-strength homogeneous uniform endpoint remains open.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md#actual-endpoint-amplitude-window
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-parity-intake-and-ordinary-site-gap.md#4-endpoint-transport-and-the-newer-information-theorem
+- research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md
+- research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md#interior-source-amplitude
+- research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md#complete-plane-and-slab
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/endpoint-susceptibility-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-slab-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md
+  note: 采用同一实际endpoint熵窗口。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-fluctuation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md
+  note: 采用matching-law susceptibility L²波动。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

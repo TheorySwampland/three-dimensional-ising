@@ -1,0 +1,21 @@
+id: astra-e-bernoulli-thinned-augmented-collision
+kind: conclusion
+title: Bernoulli thinning preserves bubble-scale geometric collision probability
+claim: For independent Bernoulli-p pins, W=|S_p∩C₁∩C₂| obeys P(W>0)≥pA²/[V²((1−p)A+4p rᵀC_Dr)]≥pA/[V²(1−p+4pB)]. At p=α/B≤1 the lower bound is αR/(1+4α) (9–10). No small p|D| premise is imposed. The parameter is a revelation probability, not squared BSC reliability, and the event is a geometric hit rather than physical source information.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#2-a-source-sensitive-collision-bound
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-cluster-collision.md
+relation_list:
+- type: use
+  target_id: astra-e-source-cluster-bubble-collision
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#2-a-source-sensitive-collision-bound
+  note: Applies independent binomial thinning to the original collision moments.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

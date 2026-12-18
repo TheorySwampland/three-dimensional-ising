@@ -1,0 +1,33 @@
+id: u333-fa-complete-sparse-cubic
+kind: conclusion
+title: Complete sparse cubic projection on one selected actual law
+claim: Assume the original critical free Ising two-point upper bound G∞(x,y)≤C_P(1+|x−y|∞)^{−p}, 1<p<3/2, and the same-sequence Riesz limit SC2-R. Fix one actual joint body/plane law along that sequence, a smooth bulk test with positive normal support gap, and the independent plane mask π_a,z=1−exp(−αc²a^{2−p}ρ(az)), at fixed α>0. For the complete projection onto all linear and distinct cubic observed-spin monomials, allowing arbitrary whole-mask-dependent coefficients, SC8 gives lim_{a↓0}lim_{N→∞}Q^{(3)}_a,N=⟨b_f,Γ_α⁻¹b_f⟩. The right side uses the same-law complete noisy linear/cubic Gram. It is explained variance in that closed polynomial space, not full nonlinear posterior energy. SC34 also identifies the joint weak limit of the actual optimal cubic predictor with the same chosen body/plane/record law. Neither the P/R premises nor actual non-Gaussian amplitude is established by this theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md#1-statement-experiment-and-exact-scope
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-sparse-cubic-projection.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md#1-statement-experiment-and-exact-scope
+  note: CG给完整同law noisy Gram和有界闭feature image。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md#1-statement-experiment-and-exact-scope
+  note: TS给dense smooth trial与随机bad-mask逆Gram passage。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md#1-statement-experiment-and-exact-scope
+  note: CP给选定body/plane共同law和规范适配。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md#3-归一化适配不增加纯幂前提
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md#1-statement-experiment-and-exact-scope
+  note: 具体采用 AS16 同一 law 的全部分离点核一致收敛；不是采用四点比值定理，因此暂保留该准确上游章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

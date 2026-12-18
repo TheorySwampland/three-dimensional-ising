@@ -1,0 +1,28 @@
+id: base-gaussian-energy-second-chaos
+kind: conclusion
+title: Gaussian second-chaos exclusion for microscopic energy
+claim: Assume c₁(1+|x|)^(−p)≤G(x)≤c₂(1+|x|)^(−p), 1<p<3/2. The normalized critical energy average E_a(h) obeys Cov(Φ_a(f)²,E_a(h))²≤C_(f,h)[−κ₄(Φ_a(f))]. A Gaussian critical bulk limit therefore makes its joint energy limit orthogonal to Gaussian second chaos; it cannot equal a nonzero multiple of the Wick square. At p=3/2 the bound has an additional log(2/a), and only logarithmically normalized energy is covered without a further rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#critical-energy-consequence
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#review
+relation_list:
+- type: use
+  target_id: base-weighted-thermal-response
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#critical-energy-consequence
+  note: 采用本稿有限图加权响应界。
+- type: assume
+  target_id: base-weighted-thermal-response
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#critical-energy-consequence
+  note: 双侧幂律以及 Gaussian 自旋矩极限；端点未修正能量另需亏损 log 速率。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/energy-independence.md
+  note: 后续更强独立性结论，保留各自前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

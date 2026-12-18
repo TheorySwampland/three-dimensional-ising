@@ -1,0 +1,58 @@
+id: base-fk-fourth-collision-free
+kind: conclusion
+title: No contact in fourth cluster mass or covariance fluctuation
+claim: |-
+  Equation (10) already gives convergence of \(\mathsf T_j\), without a separate extraction. Denote its limit by \(\mathsf T\), and denote the corresponding fluctuation limits by \(\mathsf V^{ij|kl}\). Their positivity and all dominations in (9) pass to the limit.
+
+  For any collision set \(\{x_i=x_j\}\), choose a pairing putting labels \(i,j\) in different factors. Equations (9) and (13) then give
+
+  \[
+  \mathsf T(\{x_i=x_j\})=0.
+  \tag{15}
+  \]
+
+  The contact moment theorem says that the restriction of \(S_4\) off the collision sets has density \(s_4\). Domination by \(S_4\), together with (15)–(16), therefore proves
+
+  \[
+  \mathsf T=t\,dx_1\cdots dx_4,
+  \qquad
+  \mathsf V^{ij|kl}=v^{ij|kl}\,dx_1\cdots dx_4,
+  \qquad
+  0\le t,\ v^{ij|kl}\le s_4
+  \quad\text{almost everywhere}.
+  \tag{17}
+  \]
+
+  Their densities need not be identified uniquely across different geometry subsequences; no continuity or analyticity of \(t,v\) is asserted. The spin cumulant itself is fixed by the field tangent, and (10) gives
+
+  \[
+  \boxed{\quad
+  -u_4=2t-v^{12|34}-v^{13|24}-v^{14|23}\ge0
+  \quad\text{almost everywhere}.
+  \quad}
+  \tag{18}
+  \]
+
+  Thus neither of the competing FK contributions to the fourth defect can hide at coincident points. For every nonnegative compact smooth h, limsup E R_j(h)≤s₄(h⊗⁴)≤3C₀(h,h)² and limsup Var Q_j(h,h)≤2C₀(h,h)². Only the regular covariance enters these bounds.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#no-contact-in-fourth-cluster-mass-or-covariance-fluctuation
+- research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-bound-using-only-the-regular-covariance
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#remaining-estimate-and-review
+relation_list:
+- type: use
+  target_id: base-fk-deterministic-contact-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-diffuse-marginal-consequence-of-deterministic-contact
+  note: 确定对角部分给路径扩散性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#no-contact-in-fourth-cluster-mass-or-covariance-fluctuation
+  note: 采用分离四阶密度和碰撞结构。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

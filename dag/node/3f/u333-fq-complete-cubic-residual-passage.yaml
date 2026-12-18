@@ -1,0 +1,28 @@
+id: u333-fq-complete-cubic-residual-passage
+kind: conclusion
+title: Conditional passage from fixed trials to the complete cubic optimum
+claim: Under the stricter 1<p<3/2 premise, let F_B=E[X𝒱_B], r_j,B=F_B−Γ_Bv_j,B and Q_B=F_BᵀΓ_B^−1F_B. Then Q_B−J_B(v_j,B)=r_j,BᵀΓ_B^−1r_j,B≥0 (TS21). On a fixed cross-Gram cutoff M, TS22 bounds its mean by C(1+M²)E‖r_j,B‖² plus explicit probability and score-tail errors; after the mesh limsup these errors are O(M^−2)+O(M^−1), uniformly in j. If the same-law residual condition TS24 and fixed-trial score limits are separately supplied, taking j→∞ at fixed M and then M→∞ identifies the complete averaged optimum in outer-box-first order. This is a conditional passage principle, not a proof of those inputs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#5-complete-inverse-comparison-with-the-correct-order-of-cutoffs
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-trial-score-stability.md
+relation_list:
+- type: use
+  target_id: u333-fq-dense-sparse-trial-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#5-complete-inverse-comparison-with-the-correct-order-of-cutoffs
+- type: use
+  target_id: u333-fi-nk-cross-gram-tightness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#6-dependencies-volume-order-and-proof-boundary
+  note: The existing formal relation explicitly names NK28–NK33 as the source of TS19–TS20’s complete cross-Gram tail and inverse bound. The new records separate those two exact statements; no new TS primary reading was added.
+- type: use
+  target_id: u333-fi-nk-normal-cubic-inverse-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#6-dependencies-volume-order-and-proof-boundary
+  note: The existing formal relation explicitly names NK28–NK33 as the source of TS19–TS20’s complete cross-Gram tail and inverse bound. The new records separate those two exact statements; no new TS primary reading was added.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

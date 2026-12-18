@@ -1,0 +1,22 @@
+id: u337-hg-infinite-sparse-line
+kind: conclusion
+title: 整条固定稀疏无限孔线的稳定性
+claim: 在 H2 下，固定足够大的整数间距 ℓ，使 A_ℓ^line={(0,ℓn,0):n∈ℤ} 的 ρ≤ρ₀<1。则 Cap_{a,f}(A_ℓ^line)≤C_{f,ℓ}a^(2Δ)，且 ||(I−Q_A)N_a||₂≤ε_a+C_{f,ℓ}(a^Δ+a^(3/2−Δ))→0。擦除的是整条无限集合，源权重尾支付所有远孔。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#72-一条固定稀疏的无限孔线
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG32–HG33。
+relation_list:
+- type: use
+  target_id: u337-hg-source-weighted-aperture-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#72-一条固定稀疏的无限孔线
+  note: HG33 采用 HG24–HG25 与第5节无限孔极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

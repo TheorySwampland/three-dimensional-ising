@@ -1,0 +1,22 @@
+id: u337-pk-finite-source-experiment-equivalence
+kind: conclusion
+title: 实际条件均值的渐近充分性与 Gaussian shift 试验
+claim: 在原 H2＋G 分支，固定有限离面源族及紧参数立方体 K_T，完整平面源试验 E_a、实际统计量 m_a 的源试验 S_a，以及 Gaussian 试验 {N(Cu,C):u∈K_T} 的双向 Markov 总变差缺陷满足 Δ(E_a,S_a)→0、Δ(E_a,G_C)→0。一个 Markov 核须服务所有参数，允许依赖 a、T；奇异 C 也允许。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#8-有限源充分统计量与紧参数-gaussian-shift-试验
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
+  note: 冻结 v1 的 PK-E；固定有限源族、固定紧参数。
+relation_list:
+- type: use
+  target_id: u337-pk-same-space-likelihood-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#8-有限源充分统计量与紧参数-gaussian-shift-试验
+  note: PK40 的同参数反向核误差由 PK2 控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

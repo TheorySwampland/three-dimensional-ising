@@ -1,0 +1,27 @@
+id: defect-vector-joint-contact-source
+kind: conclusion
+title: 真实 Schwartz 向量源的 Gibbs Gaussian shift 与信息极限
+claim: 固定 mesh 的 Schwartz 向量源绝对可和，exp(S_a(f)−Ψ_a(f)) 定义唯一实际 Gibbs 态，即使部分键向外超过 βc；唯一性由 bounded Hamiltonian 逆倾斜。该律下 contact 场→W+χf，所有混合/指数矩转移。两源 f,g 的 full-configuration 信息限由 v=χ||f−g||² 给 TV→2Φ(√v/2)−1、affinity→e^-v/8、双向 Dα→αv/2。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md#actual-gibbs-law-for-a-schwartz-source
+- research/critical-3d-ising-conformal-limit-defect/msg/vector-energy-bundle-interface.md#four-fixed-bond-types
+- research/critical-3d-ising-conformal-limit-defect/msg/vector-energy-bundle-interface.md#linear-combination-and-variance-limit
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/vector-joint-contact-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md#actual-gibbs-law-for-a-schwartz-source
+  note: 实 log source 控制及指数均匀可积。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md#actual-gibbs-law-for-a-schwartz-source
+  note: 二次 covariance 误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

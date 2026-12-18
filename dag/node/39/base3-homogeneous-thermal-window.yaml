@@ -1,0 +1,27 @@
+id: base3-homogeneous-thermal-window
+kind: conclusion
+title: Homogeneous cooling with the critical normalization
+claim: Assume A_c>0. Uniformly for 0≤β_c−β_N≤Λ/N², the actual homogeneous source variance obeys V_N(β_N)/V_N→1. The ordered FK source-envelope coupling then gives a vanishing squared difference for every fixed finite family of smooth compact classical sources. The homogeneous β_N fields have the same full strong-S′ Gaussian limit and all mixed Schwartz moments as at criticality, along all real N→∞. Assume A_c>0 and fix the original nonzero nonnegative compact smooth source w_(N,x)=f(x/N). For every homogeneous sequence β_N≤β_c with 0≤N²(β_c−β_N)≤Λ<∞, ||Q_(N,β_N)−Q_(N,β_c)||TV→0 along all real source scales. Each complete marked odd-component law keeps the same source coefficients and its own actual variance normalizer. The conclusion concerns that complete native parity record, not all current counts, unmarked background loops or the complete infinite spin configuration. In the prescribed homogeneous free nearest-neighbor model, A_c>0 implies (β_c−β)χ_β→∞ as β↑β_c. Equivalently, a finite subsequential upper bound on this product forces A_c=0. The source first takes the nearcritical lower limit at N=√(λ/(β_c−β)) for each fixed λ>0, and only then sends λ upward. It assumes no uniform growing-λ cooling theorem and gives no susceptibility exponent or quantitative divergence rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md#passage-to-the-homogeneous-infinite-state
+- research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md#the-complete-homogeneous-native-record
+- research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md#strict-susceptibility-amplitude-divergence
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-classical-field-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md#a-fixed-free-box-retains-a-vanishing-defect
+  note: 正振幅分支提供原方差 N⁵ 和消失亏损。
+- type: use
+  target_id: base2-native-capacity-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md#cooling-every-edge-of-the-finite-box
+  note: 有限图第四根 mass 界不需自由边界势下界。
+- type: use
+  target_id: base2-native-attenuation-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md#cooling-every-edge-of-the-finite-box
+  note: 原准确 attenuation normalizer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: u337-m-plane-likelihood
+kind: conclusion
+title: 原 q 平方源的完整平面似然及有界预算
+claim: 对实际非零非负有限上半源，完整平面似然 R=v/(2z)，v=Var(U|plane)、2z=E v。DSS 有符号场比较经有限硬 pins 和完整平面极限给逐点 conditional covariance 0≤Cov(sigma_x,sigma_y|plane)≤G(x,y)，从而 ell≤R≤kappa，ell=sech²(6beta_c)Σw²/(2z)>0、kappa=Var U/(2z)。E R^p≤kappa^(p−1) 且 E exp(tR)≤1+(exp(t kappa)−1)/kappa；这是平面边缘，非完整几何或自旋密度界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#3-finite-signed-fields-hard-pins-and-the-full-plane-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#4-all-moments-and-exponential-budgets
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-plane-source-bayes-score.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#3-finite-signed-fields-hard-pins-and-the-full-plane-bound
+  note: WC12–14 的 signed-field DSS 比较与固定源 passage。
+- type: use
+  target_id: u337-m-folded-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#2-one-physical-source-and-its-exact-plane-law
+  note: FCS4–5 原 q 源规范。
+- type: use
+  target_id: u337-e-plane-conditional-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#2-one-physical-source-and-its-exact-plane-law
+  note: 原两半空间给定完整平面条件 iid。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

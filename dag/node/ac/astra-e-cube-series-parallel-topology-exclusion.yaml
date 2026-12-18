@@ -1,0 +1,22 @@
+id: astra-e-cube-series-parallel-topology-exclusion
+kind: conclusion
+title: The cube lies outside the edge-built series-parallel topology
+claim: The source gives four disjoint connected branch sets in {0,1}³ with every pair adjacent, an explicit K4 minor. Thus any cubic box containing that cube is not an edge-built two-terminal series-parallel network for any terminal choice. This excludes application of the topology proof; it is not a counterexample to the modulus inequality on cubic boxes. Overlapping child interiors also cannot use the independent-interior product formula.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#5-two-precise-boundaries-of-the-method
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#6-research-verdict-and-verification
+  note: Source reports integer complex transfer and rational phase checks against independent finite spin sums, exact zeros, larger recursive ladders, cactus pairs, certified child modules and phase/addition/cube guards. Numerical unrestricted searches are excluded; no independent review or lattice-wide certification.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#5-two-precise-boundaries-of-the-method
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#5-two-precise-boundaries-of-the-method
+  note: Excludes applying the stated edge-built two-terminal series-parallel proof directly to cubic boxes; the unrestricted inequality remains undecided.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

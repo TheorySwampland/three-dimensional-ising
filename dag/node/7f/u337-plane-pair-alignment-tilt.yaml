@@ -1,0 +1,21 @@
+id: u337-plane-pair-alignment-tilt
+kind: conclusion
+title: pair 对齐条件矩阵及精确有限倾斜公式
+claim: PO18–27：g_e=Eσ_iσ_j，K_± 为同一真实条件 covariance 在 pair 对齐/反齐事件下的平均，则 B_e=(1−g_e²)(K_-−K_+)/2，0≼B_e≼(1+g_e)K≼2K。单 pair 倾斜 e^{sσ_iσ_j} 给 K(s)−K(0)=−tanh(s)B_e/[1+g_e tanh(s)]；有限能量保持两事件正概率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-response-order.md#5-pair-alignment-and-an-intrinsic-matrix-bound
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-plane-response-order.md
+relation_list:
+- type: use
+  target_id: u337-signed-plane-source-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-response-order.md#5-pair-alignment-and-an-intrinsic-matrix-bound
+  note: PSD 次序给 K_-≽K_+，有限 pair tilt 采用同一响应。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

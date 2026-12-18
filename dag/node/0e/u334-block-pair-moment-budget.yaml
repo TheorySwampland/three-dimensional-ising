@@ -1,0 +1,18 @@
+id: u334-block-pair-moment-budget
+kind: conclusion
+title: 非负块对的二阶校准与真实坏边界预算
+claim: 任意有限零外场二体铁磁自由图上，非负权重自旋和 M_i，V_i=Var M_i、C₁₂=E[M₁M₂]，其中心化块对 A₁₂=M₁M₂−C₁₂ 满足 ||A₁₂||₂²≤V₁V₂+C₁₂²≤2V₁V₂；对任意 sigma 代数 F，||E[A₁₂|F]||₂≤√(V₁V₂+C₁₂²)。固定有限支撑的结论传到指定的无限体积自由边界极限。 对真实边界坏事件 B∈F、P(B)≤ε 及 p>2，E[(E[A₁₂|F])²1_B]≤D_p²V₁V₂ ε^{1−2/p}；所有概率取实际平衡态诱导的边界边缘。 For every p≥1, both A₁₂ and its conditional mean with respect to any sigma-field have Lᵖ norm at most D_p√(V₁V₂).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-amplitude.md#2-中心化块对的二阶校准
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-amplitude.md#31-明确的高矩常数
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-block-moment.md
+  note: Complete independent bridge review of block-amplitude and moment-transfer; law convergence implies all fixed mixed Schwartz moments for this Ising class. Preserve the nonzero variance condition for transferring a normalized non-Gaussian deficit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

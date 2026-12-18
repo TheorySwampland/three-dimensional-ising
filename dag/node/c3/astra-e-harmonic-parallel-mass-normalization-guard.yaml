@@ -1,0 +1,25 @@
+id: astra-e-harmonic-parallel-mass-normalization-guard
+kind: conclusion
+title: Vanishing finite-order captured mass does not defeat the rearranged bound
+claim: For m optional parallel edges with fixed p∈(0,1) between two frozen cores, θ_m=1−(1−p)^m and E[1_disW_k]=binom(m,k)p^k(1−p)^(m−k). Every fixed-order captured mass tends to zero although θ_m→1. Yet c₁/(1+c₁)=ms/(1+ms)→1, s=p/(1−p). A bounded-degree cubic parity-conditioned realization exists but its base probability is not bounded below. Thus finite-order captured-mass failure does not imply failure of the normalized comparator or a critical source average.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#1-parallel-interfaces-lose-captured-mass-but-not-the-normalized-lower-bound
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#3-consequence-for-the-present-research-choice
+  note: Exact binomial sums verify the parallel-bank and gate identities, including rational m-dependent resistance; limiting claims use the written bounds, not numerical extrapolation. The experiments are conditional networks/parities, not full source-averaged critical counterexamples.
+relation_list:
+- type: refer
+  target_id: astra-e-harmonic-cut-rearranged-truncation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#1-parallel-interfaces-lose-captured-mass-but-not-the-normalized-lower-bound
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#1-parallel-interfaces-lose-captured-mass-but-not-the-normalized-lower-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#1-parallel-interfaces-lose-captured-mass-but-not-the-normalized-lower-bound
+  note: Inferring that the rearranged lower bound is small merely because its unnormalized fixed-order captured mass vanishes.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

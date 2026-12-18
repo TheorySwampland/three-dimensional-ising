@@ -1,0 +1,30 @@
+id: u337-component-partial-saturation
+kind: conclusion
+title: 无限活动分量上的实际部分饱和补偿界
+claim: CCF22–29：给定实际 C 和非负平面 ℓ¹ 源，在含平面的无限分量上按有限反射边标签族作部分饱和，保留条件真分母 d_F+τ_F，可得到补偿 c≤min_F V_F≤完整饱和 U_C；可再并入同一公共修复选项。CCF36–38 与完整 GR 删除证书及不变 π_w 组合为有符号响应接口。它不证明完整图所有标签族最优值被严格改善或响应为正。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/component-cavity-factorization.md#5-partial-saturation-on-the-actual-infinite-component-finite-proof
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/component-cavity-factorization.md#8-the-unchanged-deletion-law-and-the-actual-signed-average
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-component-cavity-factorization.md
+relation_list:
+- type: use
+  target_id: u337-component-cavity-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/component-cavity-factorization.md#5-partial-saturation-on-the-actual-infinite-component-finite-proof
+  note: 先作实际物理无限块归约，外层先验不变。
+- type: use
+  target_id: u3310-partial-parity-saturation-finite-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/component-cavity-factorization.md#5-partial-saturation-on-the-actual-infinite-component-finite-proof
+  note: §1、§5 明确采用 PPS40 的真奇偶分子、条件分母及有限族优化。
+- type: use
+  target_id: u337-physical-rung-signed-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/component-cavity-factorization.md#8-the-unchanged-deletion-law-and-the-actual-signed-average
+  note: §8 保留既有全删除标签及有符号平均接口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

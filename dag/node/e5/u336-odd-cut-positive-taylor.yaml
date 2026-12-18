@@ -1,0 +1,25 @@
+id: u336-odd-cut-positive-taylor
+kind: conclusion
+title: 奇源切口的非负奇阶能量 Taylor 矩
+claim: 有限完整 1|3 源切口的原 parity-fiber Gram 展开在共同切口耦合 j 下具有非负系数，奇切口对称消去偶次，给零切口真空中 E(X E_B^(2m+1)|p)≥0、E(X E_B^(2m)|p)=0。固定尺度有限切口可按原有界局域 passage 延至临界支配无限真空；零耦合处不归一化源律。它是已信用 Gram 展开的推论，不能修复物理能量 Laplace 正性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/odd-cut-energy.md#credited-positive-odd-moment-consequence
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/odd-cut-energy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/odd-cut-energy.md#credited-positive-odd-moment-consequence
+  note: 原稿明言这是 frozen Gram expansion 的直接推论，不主张新的正表示。
+- type: refer
+  target_id: u336-odd-cut-energy-negative
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/odd-cut-energy.md#credited-positive-odd-moment-consequence
+  note: 非负奇 Taylor 矩与负能量层可同时存在。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

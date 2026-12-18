@@ -1,0 +1,25 @@
+id: base3-energy-observation-response-prediction
+kind: conclusion
+title: Native bulk prediction at polynomially growing strength
+claim: For the actual Gaussian bulk record at site precision t/N² and the unchanged classical spin source U_N, whose support may lie outside the observed region, the optimal full linear predictor satisfies sup_{0≤t≤T} E|E[U_N|Y_{N,t}]−Û^G_{N,t}|² ≤ CT²(1+T)³d_N^{2/3}. In particular T_N=o(d_N^{−2/15}) is allowed. The complete independently revealed-spin posterior and native mean current-clearing gap obey the same bound, with the current gap defined by a limsup over finite free outer boxes at fixed N and strength. The estimate is uniform through the actual cooling crossover with each cooled law’s exact covariance. It does not establish convergence of the random conditional covariance or full conditional law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-critical-passage-and-polynomial-window
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-critical-passage-and-polynomial-window
+  note: 采用 complete-component covariance flow、profile bracket 与 backward ridge 身份，换成三维空间预算
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-critical-passage-and-polynomial-window
+  note: 采用实际 current-hit 对完整 revealed posterior 的上界
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-critical-passage-and-polynomial-window
+  note: 采用任意相关 binary prior 的 erasure explained-variance 比较
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

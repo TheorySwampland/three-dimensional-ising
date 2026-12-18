@@ -1,0 +1,85 @@
+id: base2-native-slab-growth
+kind: conclusion
+title: Native component growth in a prescribed slab
+claim: |-
+  Use nearest-neighbor Ising on \(\mathbb Z^3\), with coupling \(\beta\) on each unordered edge, in its infinite-volume free zero-field state. Write
+  \[
+  G_\beta(x)=\langle\sigma_0\sigma_x\rangle_\beta,
+  \qquad \chi_\beta=\sum_xG_\beta(x).
+  \]
+  Assume
+  \[
+  G_{\beta_c}(x)\le C(1+|x|)^{-p},
+  \qquad \chi_{\beta_c}=\infty,
+  \qquad \frac54<p\le\frac32.
+  \tag{1}
+  \]
+  Fix \(0<a<b\) and nonzero nonnegative smooth compactly supported functions \(f_-,f_+\). Their supports lie in a fixed box \(\Lambda_{R_*}\), with
+  \[
+  \operatorname{supp} f_-\subset\{x_1<-b\},
+  \qquad
+  \operatorname{supp} f_+\subset\{x_1>b\}.
+  \tag{2}
+  \]
+  Set \(w_{N,x}^{\pm}=f_\pm(x/N)\) and require the cross-source lower bound
+  \[
+  V_N^\times
+  :=\sum_{x,y}w_{N,x}^-w_{N,y}^+G_{\beta_c}(y-x)
+  \ge v_*N^{6-p}.
+  \tag{3}
+  \]
+  The exploration's two-sided pure power implies (1) and (3) for these sources. The assumptions on the profiles imply \(\|w_N^\pm\|_\infty\le C\), support size \(O(N^3)\), and total weight \(O(N^3)\).
+
+  Let \(Q_N^\times\) be the following original critical law. Choose ordered source marks \((x,y)\) with probability
+  \[
+  \frac{w_{N,x}^-w_{N,y}^+G_{\beta_c}(y-x)}{V_N^\times},
+  \]
+  then sample the parity graph of the critical current with sources \(\{x,y\}\). Let \(C\) retain the whole occupied component containing both marks, including its occupied edges. The disjoint source supports preclude coincident marks.
+
+  For the prescribed infinite slab, set
+  \[
+  S_N=\{z\in\mathbb Z^3:|z_1|\le a_N\},
+  \qquad a_N=\lfloor aN\rfloor,
+  \qquad M_N=|E(C)\cap E(S_N)|.
+  \tag{4}
+  \]
+  Here \(E(S_N)\) consists of nearest-neighbor edges with both endpoints in \(S_N\); \(M_N\) counts occupied parity edges of the native component.
+
+  There is a constant \(c_*>0\), independent of \(N\), such that
+  \[
+  \boxed{\quad
+  Q_N^\times(M_N\ge c_*m_N)\longrightarrow1,
+  \qquad
+  m_N=
+  \begin{cases}
+  \displaystyle\frac{N^{\alpha_p}}{(\log N)^{\alpha_p-1}},
+  &\frac54<p<\frac32,\quad
+  \alpha_p=\frac{2p}{5-2p},\\[6pt]
+  \displaystyle\frac{N^{3/2}}{(\log N)^{3/2}},
+  &p=\frac32.
+  \end{cases}
+  \quad}
+  \tag{5}
+  \]
+  The same statement for \(|C\cap S_N|\) holds with constant \(c_*/3\), because a cubic-lattice induced graph has at most three times as many edges as vertices. Any augmented component obtained by adding a sourceless companion contains this native component, so it inherits this particular lower bound without a transfer argument. High probability in (5) is specifically under the cross-source law. For the ordinary source \(w_N^-+w_N^+\), retaining the oriented cross-source mark event gives a fixed positive probability conclusion, as quantified in (26).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md#statement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/current-local-growth-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md#statement
+  note: 采用原生 Laplace 比较
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md#localization-input
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md#statement
+  note: 采用完整分量局域化作原律极限
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

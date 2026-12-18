@@ -1,0 +1,21 @@
+id: u337-e-thermal-configuration-distance
+kind: conclusion
+title: 正耦合扰动的完整配置 law 距离与源矩
+claim: 同一有限模型 dμ_s∝exp(sE_R)dμ0，2bs<1 时 χ²≤exp(Ts²/(1−2bs))−1，TV≤其平方根/2；TG15–16 另给 Hellinger 与双向熵界。共同正 envelope 规范下任意固定阶实有符号源混合矩和标准四阶亏损由同一 likelihood 误差控制，不能以有符号源自身小方差任意替代分母。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-geometry.md#4-tg-b整个配置律的距离与相对熵
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-geometry.md
+relation_list:
+- type: use
+  target_id: u337-e-positive-energy-determinant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-geometry.md#4-tg-b整个配置律的距离与相对熵
+  note: 用中心 MGF 的实际 likelihood 公式，不对上界求导。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

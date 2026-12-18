@@ -1,0 +1,22 @@
+id: astra-e-all-plus-slack-reverse-obstruction
+kind: conclusion
+title: Positive all-plus Schur slack need not give nonlinear prediction
+claim: On the three-site path with tanh K=1/2, observing both endpoints makes the middle-spin conditional mean exactly (2/5)(σ₀+σ₂), so R=0, although the all-plus Schur slack is 6/25. The opposite pin pattern has variance 1, exceeding the Schur residual 3/5. Thus the slack is only an upper bound on nonlinear posterior improvement and is not a per-pattern Gaussian-Schur upper comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#4-exact-domain-guards-and-the-missing-direction
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#6-verification-boundary
+  note: Finite ghost-conditioned laws, all selected pin patterns, regression orthogonality and both PSD slack differences, spin-product and independent phase-sign sums, with exact domain guards.
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-critical-posterior-slack
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#4-exact-domain-guards-and-the-missing-direction
+  note: Rules out reversing the all-plus slack upper bound to infer positive nonlinear prediction from a positive special-sector covariance response.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

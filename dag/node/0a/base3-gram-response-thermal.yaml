@@ -1,0 +1,21 @@
+id: base3-gram-response-thermal
+kind: conclusion
+title: Native critical thermal-response tradeoff
+claim: For a fixed nonzero nonnegative smooth source f(x/N), let T_N be the actual variance response to increasing nearest-neighbor couplings inside a fixed positive plateau. There are c_f,d_f>0 such that δ_N≤d_f implies T_N≥c_fNχ_N²δ_N^(−2/3); equivalently δ_N≥c_f(1+T_N/(Nχ_N²))^(−3/2). No power law is used. This is a tradeoff with the native thermal response, not an improved unconditional defect floor or a restoration-ratio bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/gram-response.md#native-critical-consequence
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-gram-response-cube
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/gram-response.md#native-critical-consequence
+  note: 有限 Neumann cube Gram energy 界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/gram-response.md#native-critical-consequence
+  note: 明确采用 DSS 导出的 positive-semidefinite fourth-cumulant matrix。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

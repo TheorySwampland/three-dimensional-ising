@@ -1,0 +1,33 @@
+id: base-thermal-ratio-sign-obstruction
+kind: conclusion
+title: A finite Ising obstruction to a thermal-ratio sign
+claim: |-
+  Even a proposed thermal monotonicity of normalized geometric variance ratios requires additional structure. Consider the nearest-neighbor three-site chain at positions \(e_1,e_1+e_2,e_2\), with \(\rho=\tanh\beta\). Gaussian smearing gives weights proportional to \((1,q,1)\), with \(0<q<1\), so its variance after removing the common weight is
+
+  \[
+  V_\rho(q)=q^2+4\rho q+2+2\rho^2.
+  \]
+
+  Increasing the spatial scale by \(\sqrt2\) replaces \(q\) by \(\sqrt q\). The removed common weights have zero thermal derivative. Consequently the thermal logarithmic derivative of the variance ratio is
+
+  \[
+  (1-\rho^2)\left[
+  \frac{4(\sqrt q+\rho)}{V_\rho(\sqrt q)}
+  -\frac{4(q+\rho)}{V_\rho(q)}
+  \right].
+  \tag{16}
+  \]
+
+  At \(\rho=1/2\), this equals \(16/245>0\) for \(q=1/4\), and \(-3240/3486553<0\) for \(q=81/100\). Thus GKS positivity of each unnormalized variance derivative does not fix the derivative of their ratio. This finite example does not rule out a theorem specific to the infinite critical cubic model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md#a-finite-ising-check-on-a-thermal-ratio-sign
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md#scope-and-review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

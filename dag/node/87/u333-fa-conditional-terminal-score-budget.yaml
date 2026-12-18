@@ -1,0 +1,17 @@
+id: u333-fa-conditional-terminal-score-budget
+kind: conclusion
+title: A bounded completed-weight budget for the conditional terminal score
+claim: For the original generating law P, let q_τ be the fresh terminal prediction score and Z_k=E_P[q_τ|F_k], stopped at ordinary completion. On an initial sector ξ≤K, for arbitrary completed-record weights 0≤a_k≤h̄_k with Σ_kh̄_k≤K, C3–C4 give E_P sup_k Z_k≤Φ(min{1,δ/p}) and E_PΣ_k a_kZ_k≤KΦ(min{1,δ/p}), where Φ(e)=e[1+log(1/e)], Φ(0)=0 and p=tanh²J. Z_k is conditional expected terminal prediction, not prediction on the earlier fresh graph H_k.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md#conditioning-a-terminal-quantity-does-not-change-its-graph
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-completion-and-unpaid-prediction-contrast.md
+  note: C1–C8 as an unresolved bounded checkpoint; no payment of the original late source-hit mean.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

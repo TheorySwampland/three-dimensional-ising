@@ -1,0 +1,25 @@
+id: defect-extreme-mask-boundary
+kind: conclusion
+title: The exact hole-fugacity approach to the full interval
+claim: Every mask makes full coupling flips and returns to the complete original exterior sign field. The hole-fugacity sum obeys \(Z_n(z)=D(z)^nF_n(\theta(z))\); its softened parameter represents the exact sum of full-strength masks. After subtracting the actual pressure, \(0\le\log[Z_n(z)e^{-ng(z)}/H_n]\le8\beta\sinh(2\beta)K^2zL_n\). Therefore the normalized ratio tends to one whenever \(z_n\log(n+1)\to0\). The bulk-subtracted boundary cost approaches the actual \(c_n\) with vanishing additive error, irrespective of whether \(c_n\) has a finite limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/extreme-mask-boundary.md#exact-endpoint-fugacity
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/extreme-mask-boundary-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md#state-and-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/extreme-mask-boundary.md
+  note: 使用actual softened pressure。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/extreme-mask-boundary.md
+  note: boundary derivative比较使用 inverse-square energy envelope。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

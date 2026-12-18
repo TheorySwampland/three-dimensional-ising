@@ -1,0 +1,22 @@
+id: astra-e-phase-transfer-positive-addition-obstruction
+kind: conclusion
+title: Calibrated phase transfer is not closed under positive addition
+claim: The displayed matrices M1=[[5,3],[3,5]] and M2=[[3+4i,3],[3,3−4i]] each satisfy the calibrated transfer bound against the same zero-phase comparator with g=1/4. Their sum has positive determinant but ratio squared 9/20>9/25 for the summed comparator, giving normalized J=−45/1024. Thus arbitrary positive addition cannot replace series/parallel composition. The pair is an algebraic witness, not asserted compatible deletion/contraction branches of one Ising model. Separately the stated four-site path phase increment decreases positive J, rejecting monotone addition of phase gains.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#5-two-precise-boundaries-of-the-method
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#6-research-verdict-and-verification
+  note: Source reports integer complex transfer and rational phase checks against independent finite spin sums, exact zeros, larger recursive ladders, cactus pairs, certified child modules and phase/addition/cube guards. Numerical unrestricted searches are excluded; no independent review or lattice-wide certification.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#5-two-precise-boundaries-of-the-method
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#5-two-precise-boundaries-of-the-method
+  note: Excludes closure under arbitrary positive addition and independent nonnegative phase gains; it does not refute the calibrated inequality on a physical unrestricted graph.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

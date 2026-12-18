@@ -1,0 +1,23 @@
+id: u332-e-separated-zero-cluster-response
+kind: conclusion
+title: Stable signed response of a separated zero cluster
+claim: For a fixed contour Γ in the open right half-plane, zero-free on its boundary, and holomorphic h, the enclosed zero sum obeys $\dot C_h=-(2\pi i)^{-1}\oint_\Gamma h\prime(z)\partial_t\varphi_t(z)/\varphi_t(z)\,dz$ (6.2). This is valid through mergers inside Γ. Under common boundary modulus at least δ and a bound B on the first family’s time derivative, (6.3) bounds the response difference by the boundary derivative error divided by δ plus B times the function error divided by δ². The fixed-local entire-jet result therefore transfers signed cluster responses; it does not make those responses converge or vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#6-a-stable-bridge-for-separated-zero-clusters
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-iic-lee-yang-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/block-shape-adoption-review.md#separated-cluster-and-adoption-scope
+  note: Explicitly checks contour cluster response; transfer of a normalized spin cluster retains nonzero projection amplitude.
+relation_list:
+- type: use
+  target_id: u332-e-local-odd-entire-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#6-a-stable-bridge-for-separated-zero-clusters
+  note: The section explicitly applies Proposition 3.1 to the contour response bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

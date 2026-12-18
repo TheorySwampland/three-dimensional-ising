@@ -1,0 +1,27 @@
+id: u338-fresh-parity-rank-zero-cost
+kind: conclusion
+title: The exact fresh-FK parity rank controls zero global repair cost
+claim: For fixed finite K, the rank on feasible vacuum labels is r_K(ω)=n_K(ω)−k_K(ω)−(c_H−1), with deterministic retained-component correction (QF7). If w is positive on V(K), feasible global repair cost is zero exactly when every lower cluster has even label parity, so its conditional q_K probability lies in [α^r,(1−α)^r] (QF10–11). Actual nonempty histories have connected K_h and r=n_K−c_H; the unchanged Gaussian history/fresh-FK average retains both bounds, including its empty diagonal (QF12). The explicit positive-cost amplitude carries 2 min_{V(K)}w²; it is not uniform. For sources with zeros, including far masks, the zero-cost equivalence need not hold.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md#6-exact-zero-cost-event-and-the-unremoved-amplitude
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md#5-the-fresh-fk-parity-map-and-the-deterministic-correction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md#7-original-joint-law-and-scope-calibration
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-parity-rank-batch-45.md
+relation_list:
+- type: use
+  target_id: u338-true-vacuum-affine-fiber-probability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md#6-exact-zero-cost-event-and-the-unremoved-amplitude
+  note: QF11 applies the true-law affine-fiber bound to the zero parity fiber.
+- type: use
+  target_id: u338-geometric-parity-repair-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md#6-exact-zero-cost-event-and-the-unremoved-amplitude
+  note: QF9–10 use the GR42 unrestricted global repair cost and its finite feasible repairs.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

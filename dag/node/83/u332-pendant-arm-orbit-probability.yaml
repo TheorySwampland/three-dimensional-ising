@@ -1,0 +1,29 @@
+id: u332-pendant-arm-orbit-probability
+kind: conclusion
+title: A uniform core-independent probability bound for two pendant arms
+claim: Fix 0<beta<beta_c and the original endpoint-mixture law Q of RRT143. Let H be a finite connected induced core with distinct vertices a,b, and attach two disjoint induced pendant paths of length L>=1, with exactly the stated core/path adjacencies and no edges between the paths, to obtain S_L. For complete-component translation-orbit probabilities, PAT5 gives p_beta([S_L])/p_beta([H]) <= 2(cosh beta)^4(tanh beta)^(2L)/(1-tanh beta)^2. Thus PAT6 gives p_beta([S_L])<=C_*q_c^(2L)p_beta([H]), uniformly in the core, its size and beta<beta_c, where q_c=tanh(beta_c)<1 and C_*=2(cosh beta_c)^4/(1-q_c)^2. The actual original law, its external partition factor and the whole ordered source sum are retained; the partition limits are taken only for fixed beta,H,L.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pendant-arm-orbit-probability-bound.md#3-a-uniform-core-independent-probability-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pendant-arm-orbit-probability-bound.md#1-translation-orbit-probabilities-retain-the-original-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pendant-arm-orbit-probability-bound.md#2-the-external-partition-ratio-pays-for-the-paths
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pendant-arm-orbit-probability-bound.md#complete-actual-independent-report
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pendant-arm-orbit-probability-bound.md#actual-author-reception
+  note: Complete PAT1–7 and all unnumbered mathematical consequences received conditional independent PASS with zero required changes. The explicit RRT143/ARM143 premises were assumed; this is not an additional independent review of either premise. Canonicalization changed only status/source/reception prose.
+relation_list:
+- type: use
+  target_id: u332-l-original-component-connected-root-weight
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pendant-arm-orbit-probability-bound.md#1-translation-orbit-probabilities-retain-the-original-law
+  note: PAT1 explicitly uses RRT6 to obtain p_beta([H])=alpha(H)R_H/chi_beta; PAT3 uses the fixed-finite-set limits defining alpha in RRT5.
+- type: use
+  target_id: u332-l-pendant-arm-source-root-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pendant-arm-orbit-probability-bound.md#3-a-uniform-core-independent-probability-bound
+  note: PAT4 explicitly adopts the exact ordered source sum of ARM2, retaining all four source sectors.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u338-geometric-repair-matching-separation
+kind: conclusion
+title: Actual NN cycles separate geometric repair from matching
+claim: Take the NN rectangle cycle with an L-edge retained path and one deleted closing edge, L=2r+1, and unit source weights at its first two vertices. Its true geometric certificate equals R_K=2(1−t)t^{L+1}/(1+t^{L+1}), while Mcal_K=t^{L−1}P_K (GR20–22). Thus matching/response tends to zero at fixed β, with the true label weight retained. Separately, on an n-vertex retained path with unit weights and endpoint marks, E g_A=n²−E S and E S≤n(1+t)/(1−t) (GR23). Geometric repair cannot inherit a general g_A≤S bound or a uniform unweighted-label budget from matching.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md#6-an-exact-nn-cycle-separates-repair-from-matching
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-geometric-parity-repair-response-batch-42.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md#7-original-histories-source-envelopes-and-the-remaining-estimate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md#6-an-exact-nn-cycle-separates-repair-from-matching
+  note: Transferring unrestricted-matching collapse or its pointwise m_A≤S bound to geometric retained-edge repair without controlling the true repair cost and label weights.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

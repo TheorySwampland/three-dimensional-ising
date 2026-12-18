@@ -1,0 +1,17 @@
+id: u334-n5-gaussian-full-noisy-record-singularity
+kind: conclusion
+title: A planar Riesz Gaussian calibration is singular to complete white noise
+claim: For nonzero nonnegative smooth compact ρ on R² and 1≤p<2, the weighted Riesz kernel K(x,y)=√ρ(x)|x−y|^(−p)√ρ(y) is positive, bounded and compact but not Hilbert–Schmidt. A deliberately Gaussian signal T of covariance K plus independent α^(−1/2) white noise is mutually singular to pure α^(−1/2) white noise for every α>0 on any fixed countable dense full test record. The finite eigenmode affinities tend to zero because Σλ_j²=∞, giving an explicit separating event. Thus no full-record L¹ white-reference density follows from finite-coordinate likelihoods, despite regular finite-test small-strength limits and bounded resolvents. No singularity of the actual Ising output/posterior is asserted; this argument covers neither 0<p<1 nor the unsmoothed p≥2 case.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/noisy-record-singularity.md#4-the-exact-failure-range
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-noisy-record-singularity.md
+  note: Recorded NS1–10 nonauthor PASS binds mathematical SHA-256 326eb9ef4c681635dc9518ca63e08cceafa83ca6b562a857325fe1cb863b6b61. input/batch-10-sources.json status_only_adoption[4] explicitly maps it to current SHA-256 0685cf80253772a1cf26fabcf4edff932bb3f2b2131c7db526a07bac27131f0c by a status-line-only change; extraction checks that metadata, not an independent historical byte diff.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

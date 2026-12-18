@@ -1,0 +1,26 @@
+id: u333-fi-signed-response-time-tail
+kind: conclusion
+title: A uniform exponential observation-time tail from finite energy
+claim: If $J_* =\max_{z\in B}\sum_{i:iz\in E}K_{iz}<\infty$, then $\mathbf E v_z(Y(s))^2\le C_{J_*}e^{-s/8}$; one may use $C_{J_*}=18e^{J_*/2}$. Combining this with the GF11 response budget gives $\int_T^\infty\mathbf E\sum_z\operatorname{Cov}_{Y(s)}(R,\sigma_z)^2\,ds\le8C_{J_*}e^{-T/8}K_\Gamma(R)$ and the short-time bound $s_0K_\Gamma(R)$. These are finite-model results and do not assert that the signed response decreases with field or time. For $R=\sum_i a_i\sigma_i$, the DSS normalized-jump estimate used here is $|\operatorname{Cov}_h(R,\sigma_z)|\le v_z(h)\sum_i|a_i|G_0(i,z)$, with $K_\Gamma(R)$ the squared absolute-envelope sum. Under the explicitly additional power upper bound $1<p<2$, a fixed smooth residual has a logarithmic-cutoff error $O(a^\varepsilon)$; signed zero-field cancellation alone supplies no such random-field smallness.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#4-uniform-exponential-time-tail-from-finite-energy
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#3-dss-supplies-a-single-site-variance-factor
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#6-a-logarithmic-cutoff-under-an-explicitly-additional-power-bound
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-gaussian-observation.md
+relation_list:
+- type: use
+  target_id: u333-fi-signed-response-integral
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#4-uniform-exponential-time-tail-from-finite-energy
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#3-dss-supplies-a-single-site-variance-factor
+  note: DSS 只用于实际 normalized pin jump，保留单点 variance factor。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

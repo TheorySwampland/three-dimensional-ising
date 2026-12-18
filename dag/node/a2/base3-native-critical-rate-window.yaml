@@ -1,0 +1,22 @@
+id: base3-native-critical-rate-window
+kind: conclusion
+title: Homogeneous window with the original critical normalization
+claim: Fix a nonzero nonnegative smooth compact source and its original critical variance V_N and deficit δ_N. Put B_N=∑_{|x|∞≤N}G_c(x)² and κ_N=√(δ_NB_N/N)→0. For β_c/2≤β≤β_c and ε=β_c−β, the source variance loss and complete native-record TV distance are at most C_f min{1,√(εχ_N),(εN²κ_N)^{1/3}}. No A_c>0 hypothesis is needed; each endpoint native law keeps its own actual variance normalizer. Fix a nonzero nonnegative compact smooth reference f, its original critical variance V_N, and the cooling bound W2 of native-critical-rate. Normalize both critical and homogeneous cooled fields by the same V_N^(−1/2). Whenever the right side of W2 tends to zero, the two fields have identical subsequential strong-S′ limits and all corresponding mixed Schwartz moments. The source states an ordered FK L² coupling bound for every finite compact-test family by the reference variance loss, then a common Schwartz-envelope moment bound. Every critical limit is nonzero because the f marginal has variance one and uniformly bounded fourth moments. No A_c>0 premise, Gaussian identification on A_c=0, pure-power normalization or full-sequence uniqueness is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#homogeneous-window-with-the-original-critical-normalization
+- research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#unconditional-vanishing-and-field-transport
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-native-spectral-rate-window
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#relative-free-box-capture-without-a-classical-lower-amplitude
+  note: 保持原 bubble 并移除 Ac>0。
+- type: use
+  target_id: astra-e-native-critical-free-box-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#relative-free-box-capture-without-a-classical-lower-amplitude
+  note: 无指数前提的 relative free-box capture。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-folded-bulk-fourpoint
+kind: conclusion
+title: folded 四点 gap 的正确 cumulant 方向
+claim: 真实空间 fold、四个独立 nonnegative test legs 保留原规范，κ(X_f,X_g,X′_u,X′_v)=κ(X_f,X_g,X_u,X_v)+2Δ，Δ≥0。homogeneous ferromagnet 给 same-side negative cumulant≥2Δ，而 reflected rectangle 的 mixed deficit 是减少负亏损的项；conditional same-color cumulant 的 allocation correction 必须保留。h=0 时 strict allocation gaps 与 reflected cumulant 精确为零并存，不给原 critical continuum 幅度。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/folded-bulk-fourpoint.md#product-gap-with-four-distinct-tests
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/folded-bulk-fourpoint.md#review-and-scope
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/folded-bulk-fourpoint.md#product-gap-with-four-distinct-tests
+  note: 使用 exact allocation normalization、FGK 与 conditional independent colors。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

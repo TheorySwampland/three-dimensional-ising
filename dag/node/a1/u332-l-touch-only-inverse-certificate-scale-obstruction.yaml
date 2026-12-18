@@ -1,0 +1,25 @@
+id: u332-l-touch-only-inverse-certificate-scale-obstruction
+kind: conclusion
+title: The touch-only upper certificate diverges on every fixed-s real-scale tail
+claim: For the original full Gaussian at β_R(s), let F_u=Σ_zw_R(z)G_β(u,z), A_R=Σ_ug_β(u)w_R(u)F_u and T_S=2Σ_(u∈S)w_R(u)F_u−Σ_(u,v∈S)w_R(u)w_R(v)G_β(u,v), with ordered diagonals. The original endpoint probability gives E_QT_S=2A_R−E_QV_β(w_R1_S), hence A_R≤E_QT_S≤2A_R≤2F_0² (OT16). With ν=D_χQ and λ=C_R/W_R, J_touch=ν√(C_R/T_S)≥D_χ√C_R/(√2F_0)≥(D_χ/4)√(W_R/λ) (OT18). The finite-free susceptibility argument gives χ_β≥[6(β_c−β)]⁻¹ and D_χ≥1/s. Thus W_R≈R³ and λ≤LR² imply J_touch≥c_s√R→∞ (OT22). The true inverse row only satisfies J≤J_touch; this is not its lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-occupation-moments-and-matching-certificate-window.md#5-gaussian-occupation-and-the-exact-touch-mean
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-occupation-moments-and-matching-certificate-window.md#6-the-elementary-susceptibility-lower-mass-bound
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-occupation-moments-and-matching-certificate-window.md
+relation_list:
+- type: use
+  target_id: u332-l-original-endpoint-occupation-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-occupation-moments-and-matching-certificate-window.md#5-gaussian-occupation-and-the-exact-touch-mean
+- type: rule_out
+  target_id: u332-l-gap-logarithmic-magnetic-upper-row
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-occupation-moments-and-matching-certificate-window.md#6-the-elementary-susceptibility-lower-mass-bound
+  note: The touch-only upper certificate cannot itself be uniformly bounded on the stated tail.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

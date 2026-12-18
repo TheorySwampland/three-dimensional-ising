@@ -1,0 +1,61 @@
+id: base2-visit-conditioned-loss
+kind: conclusion
+title: Visit-conditioned loss
+claim: |-
+  For \(F_x>0\), define the original endpoint profile
+  \[
+  m_x=\frac{U_x}{2VF_x},\qquad r_x(A)=F_A(x)/F_x,
+  \qquad L_x=E_Q[\ell\mid x\in K].
+  \tag{6}
+  \]
+  Here \(p_x>0\). Equations (3)--(4) imply
+  \[
+  \boxed{E_Qr_x=1-m_x,\qquad L_x=1-E_Qr_x^2.}
+  \tag{7}
+  \]
+  Since \(0\le r_x\le\mathbf1_{\{x\notin K\}}\), one has \(p_x\le m_x\le1\). The inequalities \(r_x^2\le r_x\), Jensen, and Cauchy--Schwarz on \(\{x\notin K\}\) give
+  \[
+  \boxed{
+  p_x\le m_x\le L_x\le
+  \Phi(p_x,m_x)\le2m_x-m_x^2,
+  \qquad
+  \Phi(p,m)=1-\frac{(1-m)^2}{1-p}\quad(p<1).
+  }
+  \tag{8}
+  \]
+  If \(p_x=1\), then \(F_A(x)=0\) and (4) forces \(V_A=0\) almost surely; hence \(L_x=m_x=1\). Set \(\Phi(1,1)=1\). If \(F_x=0\), the visit has probability zero and only the unconditioned identity (4) is asserted. The function \(\Phi\) is continuous at \((1,1)\) on \(0\le p\le m\le1\), since \((1-m)^2/(1-p)\le1-p\).
+
+  Thus this result conditions on an actual component visit while retaining the earlier profile and original source normalizer.
+
+  The earlier endpoint interpretation also has a deletion form. In the marked version of \(Q\), let \(a\) be the first ordered source mark. For \(w_x>0\), inherited fixed-pair switching gives
+  \[
+  \boxed{E_Q[\ell\mid a=x]=m_x.}
+  \tag{8a}
+
+  The exact exchange identity is E_Q[1_(x∈K)V_A]=E_Q F_A(x)². For Z(K)=Σ_(x∈K)w_x/F_x, weighted visitation gives δ≤E_Q[ℓZ]≤2δ−δ² and the exact fourth-defect decomposition (10). It does not prove Eℓ²=O(δ²) or a longer relative-history horizon.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#conditional-loss
+- research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#weighted-visitation
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md
+relation_list:
+- type: use
+  target_id: base2-annealed-deletion-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#finite-model-and-exchange
+  note: 未归一化两分量对称性用于式 (4)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#finite-model-and-exchange
+  note: 原 singleton 访问恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#conditional-loss
+  note: 原 cubic 端点 m_x 的同一规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

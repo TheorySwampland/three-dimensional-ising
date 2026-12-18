@@ -1,0 +1,22 @@
+id: astra-e-cyclic-punctured-field-covariance-guard
+kind: conclusion
+title: Arbitrarily weak punctured fields can increase cyclic overlap covariance
+claim: On a four-cycle with tanh K=1/4, observe sites 2,3 at equal squared reliability q and condition both outputs plus. The actual latent Cov_h(X₀,X₁)>C₀₁ for every 0<q<1; at q=1/16 the excess is 15021273236/72665957971489>0. Thus sharp forest-style conditional covariance domination fails at arbitrarily small channel strength, while the loop-corrected complete gap theorem still applies. No bounded enlargement or critical model is refuted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#4-why-sharp-forest-covariance-domination-cannot-be-used-instead
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#6-exact-checks-and-evidence
+  note: Separate spin-pair and even-edge-subset enumeration checks complete overlap/output densities and covariance/form inequalities on whole even/odd Walsh spaces. Fixtures include overlapping squares, trees, a cubic-cell marginal and zero couplings; the punctured-field guard uses the actual output law.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/tree-binary-even-gap.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#4-why-sharp-forest-covariance-domination-cannot-be-used-instead
+  note: Applying the sharp pairwise/forest punctured-field covariance upper bound unchanged to cyclic replica-overlap laws.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

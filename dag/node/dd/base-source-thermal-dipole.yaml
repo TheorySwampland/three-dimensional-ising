@@ -1,0 +1,21 @@
+id: base-source-thermal-dipole
+kind: conclusion
+title: True coupling dipole in the weak Ward formula
+claim: Under the separated full-law and all-moment scaling hypothesis, 1/2<Δ<1, the active source response satisfies q_(i,e)=T_e+R_(i,e), with T_e=β_c∂_(J_e)log(g_A/W_A) and 0≤R_(i,e)≤C_Ka^(2Δ). Thus q_v^a=T_v^a+O_K(a^(2Δ)) on all separated compact sets, and the weak special-conformal Ward formula may use the true coupling dipole. Its weak limit exists; the formula does not say it vanishes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/source-bond-defect.md#coupling-response
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/source-bond-defect.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-source-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/source-bond-defect.md#coupling-response
+  note: 采用已有弱 Ward 源运输公式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

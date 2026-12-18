@@ -1,0 +1,26 @@
+id: base3-crossover-energy-response-response-budget
+kind: conclusion
+title: Absolute fourth-response budget
+claim: For the exact regression response R_T=4K_T−B_T−ρC_T under the actual Q_θ and fixed Gaussian observation noise ε>0, the positive-amplitude branch satisfies ∫₀^{θ_N*}(R_T)_+dθ≤C_ε(1−b_*)(N^{−1}+D₀)→0. The absolute response, including its negative part, has the finite budget |R_T|≤C_εC_T and ∫₀^{θ_N*}|R_T|dθ≤C_ε(1−b_*). For the unchanged original probe X and its actual cooling law, retain the complete boundary-star insertion T_θ and C_T=Cov_θ(T_θ,X²). At sufficiently small θ, C_T≤C A_N(θ), where A_N(θ)=Cov_θ(X²,E_B)=−b′(θ). Through b(θ_N*)=b_* this gives c(1−b_*)−Cθ_N*≤∫₀^(θ_N*)C_Tdθ≤C(1−b_*), with all boundary stars retained. The upper comparison is the new statement; the lower comparison is explicitly inherited. This quadratic budget uses no classical-amplitude premise beyond later applications that require D₀→0, and supplies no nonquadratic lower response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#absolute-fourth-response-budget
+- research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#quadratic-response-budget-of-the-all-boundary-insertion
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: base3-boundary-local-response-shell
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#quadratic-response-budget-of-the-all-boundary-insertion
+  note: 原两色局部 completion 支付额外边界壳。
+- type: use
+  target_id: base3-native-energy-curvature-positive-curvature
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#absolute-fourth-response-budget
+  note: 采用点态正部比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#absolute-fourth-response-budget
+  note: 有序 raw Wick increment 支付绝对响应，不采用一般高阶 cumulant sign。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

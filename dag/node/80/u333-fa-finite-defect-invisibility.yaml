@@ -1,0 +1,26 @@
+id: u333-fa-finite-defect-invisibility
+kind: conclusion
+title: Fixed local even spin insertion and finite bond defect invisibility
+claim: For a fixed finite even vertex set A and a finite edge set F with ∂F=A, S6 bounds |⟨σ_Aσ_sσ_t⟩/G_st−⟨σ_A⟩| by osc(Ψ_F)Q(C_s∩V(F)≠∅). At criticality the error is O_F(m^{−1/191}), uniformly over the remote endpoints. The same holds for any fixed local even observable. For a fixed finite bond perturbation W, S7 gives |G_st^def/G_st−1|≤osc(Ψ_W)Q(C_s∩V(E₀)≠∅)/⟨W⟩=O_W(m^{−1/191}). It gives no estimate uniform in a growing defect, its strength, or the number of deleted bonds.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md#fixed-local-even-spin-insertions-and-finite-bond-defects
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-annealed-local-response.md
+  note: 既有审阅 §8 覆盖新增有界插入、有限键缺陷及 S7 的分母和支持限制。
+relation_list:
+- type: use
+  target_id: u333-fa-remote-current-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md#fixed-local-even-spin-insertions-and-finite-bond-defects
+  note: 有限支撑 parity 插入的期待差由完整计数 TV 控制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md#fixed-local-even-spin-insertions-and-finite-bond-defects
+  note: 仅采用原 unit 式(5)–(6) 的有限有界 parity 插入恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

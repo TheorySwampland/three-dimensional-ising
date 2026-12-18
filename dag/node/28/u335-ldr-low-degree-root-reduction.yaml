@@ -1,0 +1,25 @@
+id: u335-ldr-low-degree-root-reduction
+kind: conclusion
+title: 同一原图的全率符号等价于高度数根块符号
+claim: 对任意有限简单零场铁磁图，在正耦合图中令L={deg≤2}、H={deg≥3}。原K(q)对全部有限q≥0及全部根逐项非负，当且仅当同一原图的H×H块对全部q≥0逐项非负。H不是删去L后的诱导模型。若每个正耦合连通分量至多一个高度数顶点，该条件自动成立，覆盖任意不均匀有限环及单顶点相交的环/尾路径；适配完整源逐根保留三阶费用≤6。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six.md#1-原图完整三槽矩阵与主结论
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-low-degree-root-reduction-cubic-six.md
+relation_list:
+- type: use
+  target_id: u335-ldr-single-root-all-rate-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six.md#4-严格次随机行恒等式的有限最大值原理
+  note: 固定有限模型的严格次随机行身份与全率归纳支付低度根。
+- type: refer
+  target_id: u335-rsc-general-rate-deletion-kernel-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six.md#1-原图完整三槽矩阵与主结论
+  note: 将同一原图的全率总K符号等价归约到高度数根块；该块一般仍未付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u332-l-distinct-component-restoration
+kind: conclusion
+title: A joint restoration bound for distinct complement components
+claim: Let H be finite, zero-field and ferromagnetic, S a nonempty deterministic vertex set, and D its full induced complement. Choose distinct D-components D_i and one actual cut edge p_i–a_i per component, allowing coincident p_i. In the jointly restored graph H_*, the complete D_i marginal remains its original free law, and conditional on σ_S the selected components have normalized densities 1+t_iσ_(p_i)σ_(a_i). For f≥0 and F_i=E_(D_i)[σ_(a_i)Σ_(x∈D_i)f_xσ_x], V_(H_*)(f1_D)−V_D(f_D)=Σ_(i≠j)t_it_jG_S(p_i,p_j)F_iF_j (CS4). Thus the true surviving-pair loss d_(H,S)(f) is at least that sum (CS5). Additivity is established only for this distinct-component geometry. For a fixed finite hole and nonnegative ℓ¹ source, the identity and inequality pass to the actual subcritical free state. Maximizing over the lawful joint choices gives c_S and the touch-plus-c_S inverse-loss upper certificate. Its required small-value tail is unpaid, and multiple ports in the same complement component cannot be summed by this argument.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md#1-a-joint-comparison-whose-contributions-really-can-be-added
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md#2-the-original-fixed-hole-and-full-source-passage
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md#3-what-is-and-is-not-paid-for-the-original-component-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-distinct-complement-components-collective-restoration.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md#1-a-joint-comparison-whose-contributions-really-can-be-added
+  note: CS7 原行 passage 采用 EFNR20 完整分量 total variation 与原端点规范。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md#1-a-joint-comparison-whose-contributions-really-can-be-added
+  note: 仅 CS8–9 的受限证书下界采用 ORX 原 one-visit 与 Gaussian maximum。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

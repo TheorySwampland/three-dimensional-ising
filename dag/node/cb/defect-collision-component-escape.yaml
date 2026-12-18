@@ -1,0 +1,33 @@
+id: defect-collision-component-escape
+kind: conclusion
+title: Critical escape estimate for the collision component
+claim: |-
+  Keep nonzero nonnegative smooth profiles f_i with pairwise disjoint supports and weights w_i,R=b_R f_i(·/R). Choose C₀ containing their physical supports and m_R=min_{|v|∞≤2C₀R}Gcrit(v). For L≥2C₀R+1, the original collision component satisfies limsup_N ν_R,ΛN(K⊄Λ_L)≤min{1,24K_IR/(Lm_R²)}≤min{1,CR⁴/L}. Thus L_R=R^(4+ε) gives escape probability O(R^(−ε)), without an assumed fourth-cumulant scaling amplitude. The source scale and profiles are unchanged.
+
+  At each fixed R, the component-set atoms converge to a_w(K)r_crit(K)²/Q_R and define a probability on finite connected vertex sets, with ν_(R,Λ_N)→ν_(R,crit) in total variation. This is a law of component sets; it makes no assertion about convergence of internal two-current color records. The endpoint-summed weights retain all four independent source sums, and the conclusion does not improve the growing-window spatial estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md#critical-escape-estimate
+- research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md#a-critical-component-set-law
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/collision-component-escape-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md#collision-component-measure
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md
+  note: 采用完整分量 activity 和原四源归一化。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-localization.md#statement
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md
+  note: 采用 source-star 下界消去两配对相关。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#a-free-graph-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md
+  note: 采用 reflected one-pair screen。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

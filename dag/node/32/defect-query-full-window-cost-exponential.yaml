@@ -1,0 +1,61 @@
+id: defect-query-full-window-cost-exponential
+kind: conclusion
+title: Full-window exponential query-boundary bound
+claim: |-
+  Keep the four original fixed nonnegative smooth profiles, their product endpoint weights and common normalization, the prescribed homogeneous critical free state, and the complete adaptive charge-stopping rule. The policy may be any fixed nonanticipating function of exposed history and an independent random seed; each query starts at a vertex with nonzero exposed residual charge. It stops when those charges vanish. All queried zero residues remain in its edge set \(F\).
+
+  Retain the [original collar](fourth-monotone-response.md#fixed-source-excluding-geometry) \(\Omega\) and thermal window
+
+  \[
+  W_R=\{e:m(e)/R\in\Omega\}.
+  \tag{F1}
+  \]
+
+  The accepted cubical construction writes \(\Omega\) as a finite union of open axis-parallel product boxes, with closures a positive distance from every source support. Fix a deterministic order on these constituent boxes.
+
+  For
+
+  \[
+  a_\lambda^*=-\log(1-\kappa_*+\kappa_*e^{-\lambda}),\qquad\lambda>0,
+  \]
+
+  the bounded stopped exponential supermartingale therefore gives the class moment, and Hölder over the 600 classes gives
+
+  \[
+  \boxed{
+  \mathbb E_{\zeta_0}
+  \exp\left[\frac{a_\lambda^*}{600}N_W
+  -\lambda B_{W_R}^\square(F)\right]\le1.}
+  \tag{F12}
+  \]
+
+  The fixed-window exponential is bounded, so the same complete-record passage proves this actual-law statement. There is no conditioning on the final number of entered domains and no assertion of a binomial law conditional on that number.
+
+  For example, with \(\theta_*=a_1^*/1200>0\),
+
+  \[
+  \boxed{
+  \mathbb P_{\zeta_0}
+  \left(B_{W_R}^\square(F)\le\theta_*N_W,\ N_W\ge n\right)
+  \le e^{-\theta_* n},\qquad n\ge0.}
+  \tag{F13}
+  \]
+
+  Unlike the earlier centered-box version, both the moment and this joint tail use the full original-window query count.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md#stronger-exponential-corollary
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/full-window-retained-cost-independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/query-boundary-concentration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md#stronger-exponential-corollary
+  note: 沿用有界停止指数超鞅与分域揭示方法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

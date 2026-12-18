@@ -1,0 +1,23 @@
+id: astra-e-nonzero-fifth-cubic-correction
+kind: conclusion
+title: A five-leaf Ising star has a nonzero cubic correction
+claim: For a free five-leaf star with common tangent 0<t<1, observe all leaves and target the center. Every cubic response is −2t³(1−t²)/(1+4t²), while each cubic/fifth cross entry is −2t⁴(1−t²)(4t⁴+9t²+3)/(1+4t²)<0. The complete correction H₃₅ᵀS₃^(−1)r₃ is strictly positive, so r₅ differs from the sixth cumulant after linear regression. This rejects an identity shortcut; it neither refutes ||r₅||≤||t₅|| nor gives a critical uniform-tail counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#7-a-finite-calibration-the-cubic-correction-is-actually-nonzero
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md#5-finite-calibration-and-boundaries
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-residual-six-point-budget.md#10-final-scope-decision
+  note: FS1–FS24 at frozen SHA256 61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0, matching current bytes; finite normal ordering, signed-source contraction, complete-mask bookkeeping, and direct-term budget.
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-general-fifth-cubic-correction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#7-a-finite-calibration-the-cubic-correction-is-actually-nonzero
+  note: Rules out identifying the complete fifth response with the direct sixth-cumulant term after only linear regression.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

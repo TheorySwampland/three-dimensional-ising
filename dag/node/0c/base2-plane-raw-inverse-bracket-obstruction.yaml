@@ -1,0 +1,51 @@
+id: base2-plane-raw-inverse-bracket-obstruction
+kind: conclusion
+title: Obstruction to a small raw inverse-metric bracket
+claim: |-
+  The raw profile increment has a different inverse-metric behavior. If an alive root \(z\) is queried at time \(t\), then
+  \((K_{t-})_{zz}=a\), while the query removes \(z\) and hence \((\Delta f_t)_z=-(f_{t-})_z\). The vector \(\Delta f_t\) is supported on the old alive plane, so it lies in \(\operatorname{Ran}K_{t-}\). Weighted Cauchy--Schwarz gives
+  \[
+  \boxed{
+  (\Delta f_t)^{\mathsf T}K_{t-}^+\Delta f_t
+  \ge\frac{|(\Delta f_t)_z|^2}{(K_{t-})_{zz}}
+  =\frac{F_{A_{t-}}(z)^2}{V}.
+  }
+  \tag{48}
+  \]
+  This inverse is the covariance **before** the query. Conditional root rates are \(a\); therefore
+  \[
+  \boxed{
+  E\sum_{0<t\le T}(\Delta f_t)^{\mathsf T}K_{t-}^+\Delta f_t
+  \ge E\int_0^T\|f_t\|_2^2\,dt
+  =E\Lambda_T=E\ell_T.
+  }
+  \tag{49}
+  \]
+  The identity and inequality hold in every finite graph, without a spatial hypothesis. For the two-block sources of the inherited positive clearing certificate, the right side has a positive lower bound at each fixed positive strength on the selected critical scales, after the stipulated free-box exhaustion. Thus the raw inverse-metric bracket cannot vanish in that actual experiment, even though its unweighted counterpart in (32) does vanish on a small-defect branch.
+
+  Equation (49) does not bound the compensated quantity in (47). Its numerator is \(\Delta f\), whereas (47) has \(\Delta f-\Delta K K^+f\); its inverse is \(K_{t-}^+\), whereas (47) uses \(K_t^+\). Neither substitution is justified.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#schur-residual-and-inverse-metric-jump-2026-10-08
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#schur-residual-supplement-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-marked-clearing-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#schur-residual-and-inverse-metric-jump-2026-10-08
+  note: 正 Eℓ_T 下界用于 actual-law obstruction。
+- type: use
+  target_id: base2-plane-schur-leakage-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#schur-residual-and-inverse-metric-jump-2026-10-08
+  note: 式 (48)–(50) 明确对照 post-inverse compensated quantity 的不同。
+- type: rule_out
+  target_id: base2-gap-unregularized-innovation
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#next-investigation
+  note: 'Next investigation, paragraph 6: using the raw inverse-weighted bracket as a vanishing error for the all-strength comparison is excluded. The total unregularized compensated innovation energy is a separate target.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

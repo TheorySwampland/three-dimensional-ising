@@ -1,0 +1,29 @@
+id: u337-e-radial-explicit-phase-window
+kind: conclusion
+title: 径向磁相界的显式 O(t^−1) 温度窗口
+claim: 原 GC radial family 用 κ=tβ/(t+6β)、r=6κ/(t tanhκ)<1、θ=κ[2/(1−r)²−1]。其 Gaussian-mediated latent Ising K_H 的所有非负场单项式被同 H 的 θ 最近邻模型控制；得 RS7 磁化 sandwich 与显式 β_−(t)≤β_sp(t)≤β_+(t)，β_sp(t)=β_c+O(t^(−1))。不识别径向相界处唯一性或临界性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md#1-actual-model-and-principal-conclusions
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-radial-spatial.md
+relation_list:
+- type: use
+  target_id: u337-e-fk-path-response-routing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md#1-actual-model-and-principal-conclusions
+  note: routing Schur walk 系列的全部长键费用。
+- type: use
+  target_id: u337-e-gaussian-bernoulli-wells
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md#1-actual-model-and-principal-conclusions
+  note: 采用 GW 上比较及精确 Gaussian integration。
+- type: use
+  target_id: u337-e-radial-bernoulli-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md#1-actual-model-and-principal-conclusions
+  note: 下比较为 RP40。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

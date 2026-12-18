@@ -1,0 +1,26 @@
+id: u3310-isolated-ri-trajectory-leading-event
+kind: conclusion
+title: 承载原方差量级主项的单条原 RI 轨迹
+claim: 设 D 是由整个过去确定的真实存活域，完整 Gaussian 方差为 V_R，损失 L_D≤ε₀V_R；独立新增量 I 的 level 为 θ/R。对每个实数 R≥R₀，存在条件概率至少 δ_θ=e^(−56θ)/(8B_θ)>0 的事件，恰有一条完整 RI 轨迹进入原尺度盒 J_floor(R)，且其在加入 I 前真实 D 上的 leading 标记 X_D≥κ_θV_R。轨迹可反复出入盒，盒内迹未必连通，指定邻点 b_v 未必在轨迹上，盒外云仍存在；没有替换原 RI 轨迹律。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#1-新的已证概率事件
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#2-有限强度-poisson-抽取
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/isolated-ri-trajectory-leading-witness.md#4-the-isolated-original-ri-trajectory-theorem
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#4-进展的准确边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/continuation-after-batch-55.md#本次已发布的自然研究批次
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/isolated-ri-trajectory-leading-witness-independent-review.md
+  note: 第54批新 Poisson 提取；审阅者是已证第51批输入的作者，但未参与第54批新对象形成，其新票不回填第51批。 T1–T18 of the exact 290-line object; the reviewer authored the separate B51 input and supplied no B54 formation.
+relation_list:
+- type: use
+  target_id: u3310-actual-domain-fresh-ri-leading-event
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#2-有限强度-poisson-抽取
+  note: 第51批并集标记事件作为 Campbell 提取的 p₀ 与 k_θ 输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

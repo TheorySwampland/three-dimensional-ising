@@ -1,0 +1,17 @@
+id: astra-l-ising-first-arrival-transport
+kind: conclusion
+title: First arrival gives a positive Ising response transport with its own deletions
+claim: In a finite free zero-field ferromagnet and nonempty deterministic D, the parity exploration from x outside D queries each edge at most once and stops on first arrival z_γ∈D. FT4–5 give G_H(x,y)=Σ_(γ:x→D)c_H(γ)G_(H−Fγ)(z_γ,y) for y∈D, with c_H(γ)=∏_(e∈Fγ)t_e^ηγ(e)·Z_(H−Fγ)(∅)/Z_H(∅)≥0. The target-independent coefficients a_H^D(x,z)=Σ_(γ:zγ=z)c_H(γ) obey 0≤a_H^D(x,z)≤G_H(x,z). They are not transition probabilities, and the continuation covariance is evaluated after the history’s own edge deletions. Zero source correlations retain the unnormalized zero identity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md#2-a-finite-first-arrival-identity-without-a-gaussian-assumption
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p41-first-arrival-and-source-flow.md
+  note: FT1–FT20 only; the separate RI source-flow result is not included.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u335-slow-atom-boundary-density
+kind: conclusion
+title: 零谱原子等于大块外部预测密度
+claim: 原临界共同中心键场的 q∞ 精确等于 R⁻³ Var(E[Σ_(x∈B_R)u·Q(x)|σ_(B_R^c)]) 的大块极限。每个固定块创新 v_R 给 q∞≤κ−v_R/(R+1)³，τ∞≥sech⁴(6β_c)。未证明该边界预测密度为零，也不能把不同块预算相加。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md#6-零谱质量就是边界预测的密度
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-spectral-coercivity-response.md
+relation_list:
+- type: use
+  target_id: u335-local-score-spectral-completeness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md#1-已批准输入与量词
+  note: 采用局部 score 最大预算刻画。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md#6-零谱质量就是边界预测的密度
+  note: 采用 HQ 与边界壳层误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: defect-nonoverlap-hessian-response
+kind: conclusion
+title: 非重叠真实 source 的 C² Hessian 识别
+claim: 实际固定向量、点态非重叠实 Schwartz f,g（可触边界），ε_a log(e/a)→0 时 J_a=ε_a^-2 mixed log partition 与 st Cov(Y_a(f),Y_a(g)) 的 C² 实矩形误差≤C ε_a log(e/a)/√a。后者趋零窗口 ε_a log(e/a)=o(√a) 下，谱子序列给对应 bilinear kernel；不覆盖 contact 幅度 √a。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/nonoverlap-hessian-response.md#actual-source-and-statement
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/nonoverlap-hessian-response-review.md
+  note: The full-file audit passed; the reviewer disclosed participation in developing the logarithmic-difference estimate.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/nonoverlap-hessian-response.md#actual-source-and-statement
+  note: 实际 source rectangle 的 signed covariance 控制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response.md#inherited-logarithmic-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/nonoverlap-hessian-response.md#actual-source-and-statement
+  note: 采用 spatial third response 的 logarithmic slice 控制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/nonoverlap-hessian-response.md#a-single-positive-pair-detects-the-zero-case
+  note: 核 compactness 和精确 mesh scaling 用于实际两源观测判据。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

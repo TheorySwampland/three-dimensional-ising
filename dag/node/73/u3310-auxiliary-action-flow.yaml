@@ -1,0 +1,25 @@
+id: u3310-auxiliary-action-flow
+kind: conclusion
+title: Finite full-action auxiliary flow is macroscopically trivial
+claim: The full-action Hamiltonian flow φ̇=M(Cφ−tanh φ) preserves the exact auxiliary Gibbs law. Its macroscopic field changes by at most C T|b_a|a⁻³ᐟ² in every fixed finite Lᵖ, uniformly for |s|≤T. Coupling endpoints back to the original Ising marginal gives C(1+T)|b_a|a⁻³ᐟ². These bounds require no field moment premise and supply no nontrivial geometric field action. The auxiliary path also obeys a uniform-time negative-Hilbert bound of order T|b_a|a⁻³ᐟ². For finitely supported motion, the induced physical spin kernel has a finite nearest-neighbor collar, preserves μ and satisfies K_s*=K_{−s}; (K_s+K_{−s})/2 is reversible. Resampling the auxiliary variable prevents a semigroup assertion. The thresholded physical-spin comparison is for finite time lists, not a uniform-time spin-path bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-chain-response.md
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-auxiliary-chain-response.md
+relation_list:
+- type: use
+  target_id: exact-auxiliary-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-chain-response.md
+  note: §1采用精确原态联合表示和无限柱函数IBP。
+- type: use
+  target_id: u3310-loop-gaussian-contact-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-chain-response.md
+  note: 采用前批真实M及光滑外腿预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

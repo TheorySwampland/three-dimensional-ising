@@ -1,0 +1,22 @@
+id: astra-e-source-cluster-bubble-collision
+kind: conclusion
+title: Independent augmented components have a source-sensitive bubble collision bound
+claim: For independent Q components, set Z=|C₁∩C₂∩D|, C_D=(G_ij²), B=||C_D||, r_i=F_i², A=Σ_DF_i⁴ and R=A/(BV²). Then EZ=A/V² and EZ²≤4rᵀC_Dr/V²≤4BA/V². If A>0, P(Z>0)≥R/4 and P(Z≥θA/V²)≥(1−θ)²R/4 for0≤θ<1. For nonnegative h, P(Z_h>0)≥a_h²/(4V²vᵀC_Dv), where a_h=Σh_iF_i⁴, v_i=h_iF_i² (6–8). An arbitrary signed inverse-matrix trial is not licensed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#2-a-source-sensitive-collision-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#1-exact-finite-source-averaging
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-cluster-collision.md
+relation_list:
+- type: use
+  target_id: astra-e-source-averaged-subtractive-two-visit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#2-a-source-sensitive-collision-bound
+  note: Uses the original two-visit law; the two components together use four currents.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u333-c-proper-q-power-weighted-terminal
+kind: conclusion
+title: Fixed root powers and strictly sublinear terminal-loss bounds
+claim: On the same original Q record with any genuine conditional extension, for $0\le U\le1$, $q=E_QU$, every fixed $s>0$ and $0<\alpha<1$ satisfy $E_Q[Z_w^sU]\le C_{A,s,\alpha}q^{1-\alpha}$ (CMT23). For either actual CQT terminal queried-edge deletion or complete four-root vertex deletion, $E_Q[Z_w^s\ell_J]\le C_{A,s,\alpha}\delta_R^{1-\alpha}$ for $R\in\mathcal H_A$ (CMT24). At $s=2$ this equals the corresponding root-weighted normalized fresh-spin source cost (CMT25). The endpoint $C\delta_R$ is not claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-order-proper-q-root-moments-from-separated-cycles.md#6-genuine-critical-limits-and-useful-same-law-consequences
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md#6-fixed-critical-construction-applications-and-limitations
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-order-proper-q-root-moments-from-separated-cycles.md
+relation_list:
+- type: use
+  target_id: u333-c-proper-q-all-fixed-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-order-proper-q-root-moments-from-separated-cycles.md#6-genuine-critical-limits-and-useful-same-law-consequences
+- type: use
+  target_id: u333-c-proper-q-complete-record-terminal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-order-proper-q-root-moments-from-separated-cycles.md#6-genuine-critical-limits-and-useful-same-law-consequences
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

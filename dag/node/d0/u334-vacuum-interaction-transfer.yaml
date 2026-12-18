@@ -1,0 +1,22 @@
+id: u334-vacuum-interaction-transfer
+kind: conclusion
+title: The exact interaction-weighted disjoint law
+claim: For disjoint K,L⊂H, define W_H(K,L)=Z₀(H)Z₀(H∖(K∪L))/[Z₀(H∖K)Z₀(H∖L)]. The original augmented component laws satisfy 1−R_w,H(x,y)=E_{Q^x⊗Q^y}[1_{K∩L=∅}W_H(K,L)²], and their original-root average gives 1−δ_w,H=E_{Q⊗Q}[1_{K∩L=∅}W_H(K,L)²]. The exact correction is H_w,H(x,y)−R_w,H(x,y)=E[1_{K∩L=∅}(W_H²−1)]≥0. A positive augmented intersection probability alone does not control this correction on disjoint configurations. AT10 represents log W_H by a nonnegative bond integral, proving W_H≥1 for these disjoint sets.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/augmentation-transfer.md#3-the-exact-interaction-weighted-disjoint-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/augmentation-transfer.md#4-finite-graph-positivity-and-an-explicit-bond-integral
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-augmentation-transfer.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-port-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/augmentation-transfer.md#3-the-exact-interaction-weighted-disjoint-law
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

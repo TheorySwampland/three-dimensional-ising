@@ -1,0 +1,22 @@
+id: astra-e-electrical-access-contact-certificate
+kind: conclusion
+title: Access resistance removes the conditional bridge-count loss
+claim: Fix positive auxiliary resistances from the frozen parity base. For a disconnected physical source record, the single-edge electrical mass is c₁=E_tildeΠΣ_{e∈E(S,T)}s_e r_e/[R_S(A,i)+r_e+R_T(j,D)]. With unit auxiliary resistances, c₁≥C₀²/(C₀+C_R). If a_L is contact weight reachable from both parity cores using at most L optional edges in total, then δ≥[(1+L)θ₀+a_L]/(1+L+a_L). The connected-side identity normalizes separating-bridge resistance by effective resistance, with contribution at most one, and is exact at first order on forests.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/electrical-source-contact.md#3-a-single-edge-comparator-and-finite-decoration-neighborhoods
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/electrical-source-contact.md#4-relation-to-the-bridge-and-frozen-parity-response-formulas
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/electrical-source-contact.md#verification
+  note: Finite order-by-order harmonic-cut/insertion checks, access-resistance solves, original source-parity and spin-moment comparisons. Cubic-cell checks are pure Bernoulli support checks, not enumeration of all Ising parities.
+relation_list:
+- type: use
+  target_id: astra-e-electrical-contact-truncation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/electrical-source-contact.md#3-a-single-edge-comparator-and-finite-decoration-neighborhoods
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: defect-four-charge-current-law
+kind: conclusion
+title: Four-charge flow and the actual current component
+claim: |-
+  On a finite free graph with nonnegative couplings and four distinct marks, give oriented integer flows n⁺,n⁻ weight ∏e J_e^(n_e⁺+n_e⁻)/(n_e⁺!n_e⁻!) subject to div(n⁺−n⁻)=−∑i1_xi mod 4. Their total multiplicity has exactly the law of two pair currents conditioned on joining, also jointly with the original independently weighted endpoints. The residue field has positive weight ∏e t_e^h(r_e); conditional on that complete field, the occupied support is {e:r_e≠0}∪B with independent Bernoulli decorations of probabilities t_e². At each fixed source scale this lifts to an actual critical joint internal-flow law. The decoration independence is finite full-graph and is not retained after conditioning on the filled component K.
+
+  At each fixed source scale, the critical component-set law lifts through the intrinsic endpoint-and-flow kernel of each finite K, which is independent of the outer box. Total-variation convergence of K therefore constructs the actual joint law of K, its endpoints, its internal charged flow and K_sk. No infinite exterior flow law is required. The independent Bernoulli decoration assertion remains a finite full-graph statement; that independence is not retained after conditioning on the filled K.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md#flow-and-component
+- research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow.md#coefficientwise-current-coupling
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  note: 使用实际finite component-set law的TV极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-o-positive-tail-regression-cancellation
+kind: conclusion
+title: The actual positive-tail normal equations isolate negative-coefficient energy
+claim: For the actual original Gaussian least-squares projection D=P_lin(Z_I)X_o of the nonnegative omitted source, split its output coefficients into P and M so D=P−M, and write U=EP², J=EM², C=EPM, v=ED² and f_±=E[X_o(P,M)]. The checkpoint records U−C=f_+, C−J=f_−, v=f_+−f_−, C=J+f_−, U=J+v+2f_− and 0≤f_−≤√(vJ). LFR’s signed moment bound then gives ED⁴/V²≤6r²+12rj+12r^(3/2)√j, r=EX_o²/V and j=J/V. Thus bounded j, or rj→0, suffices for the corresponding near-complete class, but neither is proved here. The necessary sign/Gram conditions alone do not upper-bound J; the displayed large-J algebra is explicitly not an Ising counterexample. The note retains its fixed-R countable closed-span passage and does not claim an all-strength theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/post-lfr-regression-2026-10-09/positive-tail-normal-equations.md
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_id: u333-c-signed-spin-gaussian-fourth-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/post-lfr-regression-2026-10-09/positive-tail-normal-equations.md
+  note: The checkpoint explicitly applies LFR’s signed moment inequality.
+- type: refer
+  target_id: u333-o-linear-strength-omission-fourth-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/post-lfr-regression-2026-10-09/positive-tail-normal-equations.md
+  note: The separate finite-dose min{1+t,Theta_I} statement in LF49–60 is already registered as LI and is not duplicated here.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

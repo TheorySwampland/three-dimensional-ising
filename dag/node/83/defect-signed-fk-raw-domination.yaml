@@ -1,0 +1,17 @@
+id: defect-signed-fk-raw-domination
+kind: conclusion
+title: FK domination of normalized signed raw moments
+claim: |-
+  For a finite free zero-field Ising graph with arbitrary signs and finite nonnegative magnitudes, the signed FK law is the ordinary ferromagnetic FK law conditioned on no occupied frustrated cycle. Every increasing bond function satisfies φ_η(F)≤φ₊(F). Consequently every spin product satisfies |⟨σ_S⟩_η|≤φ_η(ℰ_S)≤φ₊(ℰ_S)=⟨σ_S⟩₊, where ℰ_S requires every occupied component to meet S in an even number of vertices. Repeated labels reduce modulo two and odd products vanish. The normalized bound has no inverse-disorder-ratio factor; no positive association of the signed law is asserted.
+
+  Absolute source coefficients give |〈∏_jΣ_xh_j(x)σ_x〉_η|≤〈∏_jΣ_x|h_j(x)|σ_x〉_+ and 〈e^(X_h)〉_η≤〈e^(X_|h|)〉_+. At fixed mesh, Schwartz truncation passes these bounds to local weak limits of finite free signed laws, compared with the corresponding ferromagnetic free limit. Critical uniqueness identifies the canonical signed state; at lower temperatures this is not a theorem for every Gibbs state. Raw-moment domination is not domination of truncated even correlations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/fk-domination.md#domination-theorem
+- research/critical-3d-ising-conformal-limit-defect/work/fk-domination.md#smeared-field-consequence
+- research/critical-3d-ising-conformal-limit-defect/work/fk-domination.md#connected-correlation-obstruction
+topic_list:
+- defect
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

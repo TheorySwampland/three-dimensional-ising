@@ -1,0 +1,25 @@
+id: u3310-native-cardinality-iid-probe
+kind: conclusion
+title: The iid probe bounds cardinality in the unchanged native current law
+claim: For NCO's original critical Gaussian ordered-mark law Q_R and complete marked odd-edge component S, E_QR e^{−u|S|}≤A_R^iid(u). Consequently A_R^iid(u)≤θ<1 at u>0 implies Q_R{|S|>log(1/θ)/(2u)}≥1−√θ. The probe is sampled independently and leaves the native prior, current and repeated physical marks unchanged. This is a cardinality conclusion, not a positive source-weighted native-capacity level.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#6-original-native-cardinality-without-changing-its-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch28-iid-dilution-review.md
+relation_list:
+- type: use
+  target_id: u3310-native-deterministic-domain-confinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#6-original-native-cardinality-without-changing-its-law
+  note: IID17 is the adopted NCO22 deterministic-domain containment inequality.
+- type: use
+  target_id: u3310-iid-fourth-deficit-response-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#6-original-native-cardinality-without-changing-its-law
+  note: IID15 supplies one conditional intensity at which the stated cardinality quantile applies.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

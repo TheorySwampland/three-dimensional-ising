@@ -1,0 +1,34 @@
+id: base2-anisotropic-variance
+kind: conclusion
+title: Uniform variance bound for directional bond differences
+claim: |-
+  Write the coordinate axes as \(e_0,e_1,e_2\), and set
+  \[
+   B_i(x)=\sigma_x\sigma_{x+e_i},\qquad
+   d_{ij}(x)=B_i(x)-B_j(x),\qquad
+   D_{ij}(h)=\sum_xh_xd_{ij}(x).
+   \tag{1}
+  \]
+  All expectations and covariances below are in the fixed infinite-volume free critical state \(\mu_c\). Translation and coordinate-permutation invariance give \(E d_{ij}(x)=0\). Every coefficient array in the proof of (2) has finite support; its entries may have either sign.
+
+  **Theorem.** There is a finite model-dependent constant \(C\) such that, for every real finitely supported \(h\) and every \(i\ne j\),
+  \[
+   \boxed{\operatorname{Var}_{\mu_c}D_{ij}(h)
+   \le C\sum_xh_x^2.}
+   \tag{2}
+  \]
+  The constant is independent of the diameter, position, shape, and coefficients of the source. In particular, this is a statement directly in the specified infinite state, not a translation-invariant estimate asserted for finite free boxes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md#theorem
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md
+  note: 'Fixed ebb004c version: contact (1)–(60), core variance proof, specified auxiliary and N4–N9 transfer inputs; no thermal module or later fiber refinements certified.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

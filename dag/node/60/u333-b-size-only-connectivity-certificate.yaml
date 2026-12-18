@@ -1,0 +1,29 @@
+id: u333-b-size-only-connectivity-certificate
+kind: conclusion
+title: The size-only internal spanning-tree lower certificate always decays
+claim: Keep the original complete-root distribution $P_{K,R}$, RPC’s marked parity reference $\nu_{D,R}$, the reconstructed actual pool factor $X_R^\Lambda$, and $p=\tanh^2\beta_c$. The size-only lower certificate is $\mathcal C_{R,\mathrm{size}}^{\Lambda,t}=E_{P_{K,R}}[g_{R,t}(K)p^{|K|-1}E_{\nu_{K,R}}X_R^\Lambda]$. RCE19 gives $0\le\mathcal C_{R,\mathrm{size}}^{\Lambda,t}\le126BS_p/(c_G\lambda_R)$, where $S_p=\sup_{n\ge1}n^3p^{n-1}<\infty$, uniformly over all stipulated deterministic pool gates and exterior cut thresholds. On one fixed IRM corridor this is $O_{D_0}(BR^{-3/2})$. RCE21 gives the same bound with $S_p$ replaced by $A=\sup_{R,n}n^3f_R(n)<\infty$ for the corresponding reference integral; its being a lower certificate requires a separate $f_R(|D|)\le r_D^{\rm conn}$ comparison. The finer forced-odd-component fee, exact conditional response and whole-pool coefficient are not upper-bounded by this decaying certificate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#6-why-the-coarsest-internal-spanning-tree-certificate-always-decays
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/rce/reviewer/complete-independent-review.md#1-verdict-and-exact-object
+relation_list:
+- type: use
+  target_id: u333-b-exterior-kernel-cardinality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#6-why-the-coarsest-internal-spanning-tree-certificate-always-decays
+  note: RCE19 explicitly combines RCE14 with the reconstructed pool bound RCE16.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/root-parity-connectivity-conditioning-of-selected-boundary-weights.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#6-why-the-coarsest-internal-spanning-tree-certificate-always-decays
+  note: RCE15 and RCE17–18 retain RPC’s exact connectivity tilt, original reference and lower fees.
+- type: rule_out
+  target_id: u333-b-joint-surviving-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#7-the-remaining-actual-interface-credited-to-the-old-sources
+  note: Finite-root atomwise positivity together with the coarsest p^{|K|−1} internal spanning-tree fee cannot supply the required nondecaying joint response.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-pk-smooth-response-recovery-gap
+kind: question
+title: 指定光滑观察恢复完整有限源响应的桥梁
+claim: 实际充分统计量 m_a=E[U_a|B] 使用全部微观平面的、随网格变化的非线性响应。如何由指定光滑观察恢复这个完整有限源响应，仍需新的原模型估计；PK39 没有给出网格依赖的对角光滑观察恢复率，也没有移除旧 RO 的固定正噪声与网格先取极限限制。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#10-对旧恢复障碍的作用与没有闭合的接口
+topic_list:
+- information
+relation_list:
+- type: refer
+  target_id: u337-pk-finite-source-experiment-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#10-对旧恢复障碍的作用与没有闭合的接口
+  note: 完整平面上的 m_a 已渐近充分，但尚未成为指定光滑观察可获得的统计量。
+- type: refer
+  target_id: u337-e-finite-source-recovery-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#10-对旧恢复障碍的作用与没有闭合的接口
+  note: 旧 RO 对固定有限光滑 trace 加固定正噪声的恢复障碍仍成立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

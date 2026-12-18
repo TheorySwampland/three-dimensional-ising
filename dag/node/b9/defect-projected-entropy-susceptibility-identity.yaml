@@ -1,0 +1,17 @@
+id: defect-projected-entropy-susceptibility-identity
+kind: conclusion
+title: Projected endpoint entropy retains an opposite-law susceptibility correction
+claim: For the actual bounded finite row-source tilt μ_u∝e^(uB)μ₀ observed on the complete physical slab, let U_u=Var_μu(B|observation), P_u its observed law and I_u its observed Fisher information. For s<t, D(P_t||P_s)=∫_s^t(u−s)[I_u+E_PuU_u−E_PtU_u]du, while D(P_s||P_t)=∫_s^t(t−u)[I_u+E_PuU_u−E_PsU_u]du. These are canonical probability-space identities because the source is bounded; no infinite-plane Markov or half-space factorization is required. Each U_u retains its defining u-law when averaged at another endpoint. The Fisher term has the existing logarithmic slab budget, but matching-law moment bounds alone do not remove the transported correction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/slab-entropy-transfer.md#exact-projected-entropy-identity
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/slab-entropy-score.md#final-canonical-review
+  note: The later mixed-slab canonical review expressly read this conditional-susceptibility identity at its point of use; no separate complete-source review is claimed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

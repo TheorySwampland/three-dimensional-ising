@@ -1,0 +1,29 @@
+id: u336-all-real-thinned-response
+kind: conclusion
+title: 次线性 likelihood 选择的全实弱剂量与 nonlinear 上界
+claim: ATR4、ATR12–25：固定 B<∞、0≤θ<1，实际 pre-color density 0≤j≤Bξ^θ，整个原 Gaussian 池的 WD 弱剂量 coefficient/energy/bounded-response 误差均为全实 R≥1 一致 O(α)，且 positive liminf 条件等价。ATR22 对任意有限强度给依赖原 s=deficit+colored variance 的 nonlinear 上界，κ<min(1/2,1−θ)。全源、真 hidden posterior 与原剂量保留；未支付 θ=1 endpoint 或正响应。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-response/all-real-thinned-original-pool-response.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch36-all-real-response/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-response/all-real-thinned-original-pool-response.md
+  note: ATR9–14 用 GRM17–18 支付所有全实 fixed sublinear moments/tails。
+- type: use
+  target_id: u336-whole-pool-weak-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-response/all-real-thinned-original-pool-response.md
+  note: ATR12–15 应用 WD 点态原观察展开和实际 matrix 定义。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/whole-pool-optimal-prediction-at-finite-density-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-response/all-real-thinned-original-pool-response.md
+  note: ATR23–25 使用 LQE entire-target upper reveal 与 cutoff。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

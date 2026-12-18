@@ -1,0 +1,21 @@
+id: u338-deterministic-covariance-nonlinear-flow-obstruction
+kind: conclusion
+title: Constant conditional covariance does not make the physical-scale law stationary
+claim: Two independent spins at 0,e₁ with Gaussian physical source weights 1 and p(L)=e^(−1/L²), normalized by √(1+p²), have deterministic conditional variance q=1 and covariance velocity B=0. Nevertheless κ₄=−2(1+p⁴)/(1+p²)² and dκ₄/dp=8p(1−p²)/(1+p²)³>0 for 0<p<1 (FT36–37). Thus constant conditional covariance does not remove the nonlinear retained-color response. This finite zero-coupling example tests the intermediate implication and is not a critical-cubic counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fk-transport-batch-02.md#8-a-covariance-only-shortcut-fails-even-with-an-exact-physical-dilation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-fk-transport-batch-02.md
+relation_list:
+- type: rule_out
+  target_id: u338-retained-fk-joint-scale-data-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fk-transport-batch-02.md#8-a-covariance-only-shortcut-fails-even-with-an-exact-physical-dilation
+  note: Inferring stationary physical characteristic flow solely from deterministic constant conditional covariance, without controlling nonlinear color response.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: defect-finite-bundle-gaussian
+kind: conclusion
+title: Diffuse Gaussian response on a fixed finite bond bundle
+claim: Fix finitely many distinct nearest-neighbor bond orbits under one nonzero lattice translation, allowing shared endpoints. For any critically dominated signed baseline and ℓ² coefficients d, let X_d be the centered bond-energy score, R=‖d‖₂ and ε=‖d‖∞. Its log Laplace transform differs from λ²Var(X_d)/2 by at most C₃(m,2B)|λ|³εR²/6 whenever 4B𝔞(d)|λ|≤1/2. Every fixed ℓ² score has all real exponential moments and an entire moment generating function. If sup_N‖d_N‖₂<∞, ‖d_N‖∞→0 and Var(X_dN)→V≥0, then X_dN⇒N(0,V), with moment generating functions converging locally uniformly on ℂ and convergence of all fixed exponentially weighted polynomial moments. Constants depend on the fixed bundle.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/finite-bundle-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md
+  note: copied endpoint的有限signed energy比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md
+  note: 有限complex interpolation与weighted line响应输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

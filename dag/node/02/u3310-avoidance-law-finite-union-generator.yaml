@@ -1,0 +1,16 @@
+id: u3310-avoidance-law-finite-union-generator
+kind: conclusion
+title: Avoidance marginals determine a finite correlated union generator
+claim: Assume the ORM probe marginals exist with avoidance exp[−u cap_k(E)] for every finite E. In a finite window J, inclusion–exclusion gives p_(J,u)(T)=Σ_(B⊂T)(−1)^|B| exp[−u cap_k((J\T)∪B)]. The nonempty-trace derivatives ν_J(T)=p′_(J,0)(T) are nonnegative, sum to cap_k(J), and have hitting sum cap_k(E) for each E⊂J. Independent levels compose by union, with generator L_Jf(D)=Σ_(T≠∅)ν_J(T)[f(D\T)−f(D)]. No common infinite trajectory process is assumed, and these are correlated trace jumps, not independent site deletions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md#2-finite-window-union-semigroup-from-avoidance-alone
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch27-obstacle-response-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

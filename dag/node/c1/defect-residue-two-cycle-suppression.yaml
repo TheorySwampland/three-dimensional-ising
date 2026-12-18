@@ -1,0 +1,22 @@
+id: defect-residue-two-cycle-suppression
+kind: conclusion
+title: Suppression of residue-two cycles
+claim: For every prescribed simple cycle γ, the four-charge residue law satisfies P_p(r_e=2 for all e∈γ)≤∏e∈γ t_e², uniformly under the original endpoint mixture. At cubic criticality, ρ=5tanh²βc<1 and the probability that the source skeleton has an all-residue-two cycle through a fixed z of length at least ℓ is at most Cρ^ℓ. For sufficiently large fixed A, the probability of any such cycle of length at least A log R is at most C/R. This controls this cycle type only; odd-residue cycles remain and can support long excursions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md#cycle-suppression
+- research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow.md#cycles-carrying-residue-two
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/collision-component-escape.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  note: global版本使用R⁵盒外escape≤C/R。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

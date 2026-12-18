@@ -1,0 +1,29 @@
+id: u333-c-proper-q-all-fixed-moment
+kind: conclusion
+title: All fixed root-mass moments on one fixed envelope family
+claim: Keep the original Gaussian proper-Q four-mark/two-current law and one fixed $A>0$. On $\mathcal H_A$, the covariance envelope is $G(d)\le A\lambda_RR^{-3/2}(1+|d|_\infty)^{-3/2}$ for $|d|_\infty\le R$, and $G(d)\le A\lambda_RR^{-3}$ otherwise (CMT3). For every fixed odd $n\ge3$, $E[Z_a^2 1_{Z_a>L}]+E[Z_w^2 1_{Z_w>L}]\le C_{A,n}[\log(eL)]^{(n-1)/2}/L^{n-2}$ for all $R\in\mathcal H_A,L\ge1$ (CMT4). Consequently every fixed real $p\ge1$ has $\sup_{R\in\mathcal H_A}E Z_w^p<\infty$ (CMT5). Constants are not uniform as $p\to\infty$, and no intersection with an independently specified collapse family is inferred. The corresponding weighted query-clock moments of every fixed finite order are uniformly bounded on the same family. The original marks, physical repetitions and coincident-root multiplicities are retained; the family is not asserted to contain all real scales.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-order-proper-q-root-moments-from-separated-cycles.md#1-the-original-objects-and-precise-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md#1-original-probability-scale-family-and-conclusion
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-order-proper-q-root-moments-from-separated-cycles.md
+relation_list:
+- type: use
+  target_id: u333-c-proper-q-second-root-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-order-proper-q-root-moments-from-separated-cycles.md#2-the-inherited-two-visit-estimate-and-off-diagonal-close-pairs
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-order-proper-q-root-moments-from-separated-cycles.md#2-the-inherited-two-visit-estimate-and-off-diagonal-close-pairs
+  note: 继承 fixed-H 的 close-pair/separated-triple 和截断 bubble；不重标旧 subcubic UI。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/colored-root-bubble-third-moment-batch42.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-order-proper-q-root-moments-from-separated-cycles.md#4-each-separated-even-cycle-costs-only-a-truncated-bubble
+  note: 继承开放路径/偶 cycle 组织，新的任意奇 n 分离 cycle 与 diagonal absorption 在 CMT14–19。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

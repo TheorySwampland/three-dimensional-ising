@@ -1,0 +1,21 @@
+id: astra-e-serial-refinement-sharp-contact-supremum
+kind: conclusion
+title: Each base-edge contact saturates at an explicit sharp serial-refinement supremum
+claim: At fixed q∈(0,1), γ≤γ_*(q)=q[−log q−1+q]/(1−q)²<1/2. With m subedges its sharp value is q[m(1−q^(1/m))−1+q]/(1−q)², attained by equal subedge probabilities; these approach γ_*. Refining a subedge ab to a,b increases γ by q(1−a)(1−b)/(1−q)². Therefore the finite-base-graph supremum is the exact contact product with every γ_e replaced by γ_*(t_e²). Repeated subdivision does not give unbounded independent opportunities on one base edge.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/serial-refinement-current-contact.md#4-sharp-bounds-and-the-supremum-over-all-serial-refinements
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/serial-refinement-current-contact.md#verification
+  note: Source reports independently computed original-spin/refined-current laws, projection/contact formulas, separate five-state and Bernoulli-prefix enumeration, overlapping-cycle/subdivided-cube products and one-terminal guards. All-size and sharp-supremum statements are written arguments; no independent review.
+relation_list:
+- type: use
+  target_id: astra-e-serial-refinement-exact-augmented-contact
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/serial-refinement-current-contact.md#4-sharp-bounds-and-the-supremum-over-all-serial-refinements
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

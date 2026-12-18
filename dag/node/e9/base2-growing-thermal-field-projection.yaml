@@ -1,0 +1,58 @@
+id: base2-growing-thermal-field-projection
+kind: conclusion
+title: Growing field corollary
+claim: |-
+  Retain the notation \(D_R=\sigma_0Z_R-\lambda_R\sigma_0\) and
+  \[
+   \mathcal D_{N,R}(f)=N^{-3+p/2}\sum_xf(x/N)\tau_xD_R
+  \]
+  from [growing-energy-odd-projection.md](growing-energy-odd-projection.md). Its original uniform centered-current moments, exact factorial treatment of overlapping blocks, and all-distance estimate
+  \[
+   |E_c[D_R\,\tau_zD_R]|\le C_BG_c(z)
+   \tag{16}
+  \]
+  remain unchanged.
+
+  The directly imported exponent \(1/600\) gives the following extension:
+  \[
+   \boxed{
+   E_c|\mathcal D_{N,R}(f)|^2
+   \le C_{B,f}\left[
+   \left(\frac{R^{600}}N\right)^{3-p}
+   +N^{-(3-p)/2}
+   +\frac{(1+\log\log N)^2}{\sqrt{\log N}}
+   \right].
+   }
+   \tag{17}
+  \]
+  Here \(f\) is Schwartz, \(N\) is sufficiently large and real, and \(R\ge1\) is an integer with \(R^{600}=o(N)\) along the family under consideration. Coefficients may be arbitrary bounded signed arrays depending on \(R,N\). No limit for \(\lambda_R\) is used.
+
+  Consequently, every family
+  \[
+   R_N=o(N^{1/600})
+   \tag{18}
+  \]
+  has vanishing residual in every finite \(L^q\) on each Schwartz test, all fixed mixed moments with residual and spin smears vanish when at least one factor is a residual, and the residual fields converge in law to zero in strong \(\mathcal S'\). These passages use the already proved uniform moments and Schwartz-seminorm bound. In particular, every fixed exponent \(R_N\le N^\alpha\), \(\alpha<1/600\), is allowed. This corollary uses the published (PM2)–(PM3) quantifiers directly; it makes no claim that \(1/600\) is optimal for their proof.
+
+  The conclusions concern finitely many original sources and separated submacroscopic blocks. They do not supply macroscopic fusion, a limit of \(\lambda_R\), energy-variance vanishing, or Gaussian exclusion. The averaged conditional statement controls the actual current exterior law and does not extend uniformly to arbitrary imposed boundary data.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization.md#growing-field-corollary
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization-review.md#growing-derivative-field
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quantitative-current-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization.md#growing-field-corollary
+  note: 直接采用 1/600 的完整计数混合量词。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization.md#growing-field-corollary
+  note: 采用原重叠安全协方差、计数指数矩及 Schwartz 高矩界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

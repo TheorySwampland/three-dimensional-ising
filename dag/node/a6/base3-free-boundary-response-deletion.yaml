@@ -1,0 +1,13 @@
+id: base3-free-boundary-response-deletion
+kind: conclusion
+title: Exact free-boundary deletion
+claim: For a finite induced graph V at β=β_c, fix λ>6β and the exact joint law σ∼μ_V^f, φ=Bσ+ξ with B=λI+βA_V and ξ∼N(0,B). For S⊂V, C=V\S and W_S=∏_{s∈S}sech φ_s, tilting by W_S/EW_S gives EW_S=e^{−λ|S|/2}2^{|S|}Z_C/Z_V, σ_C∼μ_C^f, and φ|σ_C=τ∼N(B_{·,C}τ,B). This is actual vertex deletion at the original coupling, with no residual boundary field or signed interaction. For the exact auxiliary deletion law q=(W_S/EW_S)ν and a finite spin source U supported in the retained interior I, keep Z(t)=E_Pe^(tU) and the original boundary likelihood L_t^S=E_P[e^(tU)|φ_S]/Z(t). Then z_I^f(t)=Z(t)E_qL_t^S, so log z_I^f−log Z=log E_qL_t^S. The identity holds for vector sources and every finite real parameter vector. For odd U, Var_(μ_I^f)(U)=E_q[v_S+h_S²], while Var_P(U)=E_ν[v_S+h_S²], with h_S=E_P[U|φ_S] and v_S=Var_P(U|φ_S). Thus the free covariance requires the deletion-weighted expectation, not its ordinary-boundary counterpart. For fixed finite S and retained finite I, genuine outer free exhaustion preserves this identity on every finite record and gives the original infinite-state free deletion. No infinite product over a whole plane is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/free-boundary-response.md#exact-deletion
+- research/critical-3d-ising-conformal-limit-3/work/free-boundary-response.md#magnetic-response-with-the-original-normalizer
+topic_list:
+- boundary
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

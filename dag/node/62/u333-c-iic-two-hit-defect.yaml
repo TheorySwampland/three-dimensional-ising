@@ -1,0 +1,25 @@
+id: u333-c-iic-two-hit-defect
+kind: conclusion
+title: Complete two-hit events and their IIC limit
+claim: The complete two-hit probabilities satisfy $p_s(y,z)\to p_\infty(y,z)=\mathsf I(y,z\in C_0^\infty)$ (GM9). They obey $p_\infty(y,z)\le\min\{G(y),G(z),G(y-z)[G(y)+G(z)]\}$ (GM10), and $D_s(y,z)\to G(y-z)[G(y)+G(z)]-p_\infty(y,z)\ge0$ (GM11). GM11 does not identify this limit with $E_{\mathsf I}B_{C_0^\infty}(y,z)^2$. Before this limit, the original Gaussian generating pair plus vacuum, translated relative to its generating root, retains the exact identity $p_s(y,z)+D_s(y,z)=G(y-z)[G(y)K_s(z)/V_s+G(z)K_s(y)/V_s]$ (GM7).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#3-complete-two-hit-events-and-their-iic-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#2-the-old-polarized-identity-in-the-original-relative-root-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-root-mass-in-the-original-current-iic.md
+relation_list:
+- type: use
+  target_id: u333-c-iic-one-point-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#3-complete-two-hit-events-and-their-iic-limit
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#2-the-old-polarized-identity-in-the-original-relative-root-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#3-complete-two-hit-events-and-their-iic-limit
+  note: 采用旧 CT14/RP6 极化恒等式，物理源碰撞与对角项均保留。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

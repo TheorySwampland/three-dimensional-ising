@@ -1,0 +1,23 @@
+id: astra-e-deletion-lifetime-variance-clock
+kind: conclusion
+title: The actual deletion lifetime has a predictable variance-loss clock
+claim: For the finite original sourced-plus-vacuum deletion chain, retain all surviving coefficients and normalize by its initial variance V. Let J_j=(V_j−V_{j+1})/V, ℓ_k=1−V_k/V, C_k=Σ_{j<k}D_j/(2VV_j), and Z_k=ℓ_k−C_k, with zero increments after extinction. Over the entire lifetime, EΣJ_j² and EZ_ext² are at most 2c₀√δ, c₀=5√2/(3√3), and each maximal clock-error or jump event has probability at most 2c₀√δ/ε². The clipped inverse clock obeys E sup_{0≤t≤1}|ℓ_{ρ(t)}−t|≤min{1,√(8c₀)δ^(1/4)+2√δ}.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deletion-variance-clock.md#3-lifetime-clock-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deletion-variance-clock.md#4-mean-control-and-a-time-change
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-deletion-variance-clock.md#1-verdict-and-scope
+  note: Complete final lifetime manuscript, including (21)–(23), source extinction, displayed constants, and clipped inverse clock; the sufficiently-large sampled-source correction was rechecked.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deletion-variance-clock.md#1-result-and-attribution
+  note: The annealed contraction and actual drift budget are explicitly inherited; the new estimate integrates the second moment over the whole lifetime.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

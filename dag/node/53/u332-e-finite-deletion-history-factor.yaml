@@ -1,0 +1,17 @@
+id: u332-e-finite-deletion-history-factor
+kind: conclusion
+title: Single-edge deletion after an existing history
+claim: For e={u,v}∉K, with original coupling J and t=tanh J, a_{K∪{e}}(v)=[a_K(v)−ta_K(u)]/[1−tG^K(u,v)] (DP17). If a_K(v)>0, then t≤a_K(u)/a_K(v)≤t^{−1} (DP18), strictly when both endpoint components remain infinite after deleting e. At empty history this is the homogeneous last-edge factor; after nonempty history it depends on the full amplitude ratio and deleted-graph correlation, so repeating the homogeneous constant is not the exact recursion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-deletion-potential.md#4-single-edge-deletion-after-an-existing-history
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: u332-e-finite-deletion-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-deletion-potential.md#4-single-edge-deletion-after-an-existing-history
+  note: 正性与固定删边极限用于 DP17–18。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

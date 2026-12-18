@@ -1,0 +1,22 @@
+id: defect-cylinder-arbitrary-local-affinity
+kind: conclusion
+title: Local cylinder affinity permits arbitrary signed transverse fields and unequal pressure
+claim: In one finite free cylinder W×Z with positive longitudinal coupling β_c, let two transverse fields κ₀,κ₁ satisfy |κ_i|≤β_c, b=∑_e|κ₁,e−κ₀,e|, p=log(Λ₁/Λ₀), L=⌈2K_IR|W|⌉ and M_W=K_IR²[H_(L−1)+28/9]. The normalized physical and bond-centered Perron overlaps satisfy a_χ≥e^(−b²M_W) and a_ψ≥[cosh(p/2)/cosh(b/2)]e^(−b²M_W). For a one-bond increment δ, cosh(δ/2)a_ψ=cosh(p/2)a_χ exactly. A full bond flip therefore has polynomial overlap uniformly over the background signs, changed bond and transverse shape. No reflection symmetry or equal plateau pressures is required; no infinite-width overlap is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity.md#general-local-comparison
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity-review.md
+  note: The independent complete-file review covers unequal pressures, both transfer conventions, the exact one-bond bridge and arbitrary-positive-boundary entrywise products.
+relation_list:
+- type: use
+  target_id: defect-free-cylinder-spin-cutoff
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity.md#general-local-comparison
+  note: The same positive-cylinder logarithmic weighted moment fixes M_W.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

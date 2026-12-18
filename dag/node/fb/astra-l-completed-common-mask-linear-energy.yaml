@@ -1,0 +1,21 @@
+id: astra-l-completed-common-mask-linear-energy
+kind: conclusion
+title: The completed linear source response keeps its jump-square correction
+claim: With original actual losses h_k=1_Ek(L_k−L_(k+1)), Q=R−κ and the unchanged finite CR cap Λ, FP8 gives H_E(Q)=P_E+E_E^down+K_E. Here P_E=EΣ1_Ek[L_kQ_k−L_(k+1)Q_(k+1)], E_E^down=EΣh_k(R_k−R_(k+1))≥0 and K_E=EΣ1_EkL_(k+1)Δκ_k≥0. All three are finite at fixed Λ; only the full unselected P sum telescopes, as an integrable paired difference rather than subtraction of possibly infinite endpoints. On IP-H, K_E≤B_pℓ_R^(1−1/p). The signed potential and downward energy are not proved small.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-mask-potential-budget.md#2-actual-losses-and-the-exact-linear-response-energy
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p44-bounded-response-and-common-potential.md
+  note: FP5–FP8 and the paired-endpoint integrability scope.
+relation_list:
+- type: use
+  target_id: astra-l-common-prefix-finite-disagreement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-mask-potential-budget.md#2-actual-losses-and-the-exact-linear-response-energy
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

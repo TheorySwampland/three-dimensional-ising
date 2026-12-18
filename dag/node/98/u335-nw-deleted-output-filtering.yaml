@@ -1,0 +1,17 @@
+id: u335-nw-deleted-output-filtering
+kind: conclusion
+title: 原删除输出 likelihood 与 filtering 补偿
+claim: 有限原 Ising Gaussian 输出 P_t 的删除参照在 C 内使用纯噪声、C 外使用真实删域自旋。准确 likelihood D_C=dP_(C,t)^0/dP_t=e^(tq(C)/2)r_C(h)/a_C，满足 dD_C=D_C∑_i√q_i( m̃_i^C−m_i )dW_i。原 current 权重 ρ_C=W_X(C)r_C² 的漂移为 ρ_C[∑q_i(m̃_i^C−m_i)²−q(C)]；真实 χ² 的增长须由该补偿支付。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md#2-完整-gaussian-记录及正确的删除输出律
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-15.md#6-独立复核实际计算与错误记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

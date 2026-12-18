@@ -1,0 +1,33 @@
+id: u335-rotation-general-normalization
+kind: conclusion
+title: 任意正规范 law 极限的 Euclidean 与反射正性转移
+claim: 原临界零场最近邻自由态的块方差规范族在强 S′ 中紧，每个 law 子极限非零、有全部 Schwartz 矩且矩确定，规律 Euclidean 不变并对每个仿射平面满足完整多项式反射正性。更一般，任意 a_j↓0、b_j>0，若 b_jΣₓσₓf(a_jx) 已有强 S′ law 极限，则同样 Euclidean 不变且具有全部仿射平面的多项式 RP，允许零极限。固定测试旋转矩缺陷在指定范围内对 SO(3) 一致趋零。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/rotation-transfer.md#1-结论条件与来源边界
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-rotation-transfer.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/rotation-transfer.md#1-结论条件与来源边界
+  note: 原稿 §1.1 明确重建并采用 peer 旋转链。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/rotation-transfer.md#1-结论条件与来源边界
+  note: 原稿 §1.1 所采用的完整多项式坐标谱锥。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/rotation-transfer.md#1-结论条件与来源边界
+  note: 原稿 §1.1 所采用的有界截止与角增长。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#9-正规-os-空间与严格分离插入
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/rotation-transfer.md#1-结论条件与来源边界
+  note: 采用正规 OS 酉接口与严格分离插入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

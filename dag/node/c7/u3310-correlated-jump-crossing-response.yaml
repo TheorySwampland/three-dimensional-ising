@@ -1,0 +1,20 @@
+id: u3310-correlated-jump-crossing-response
+kind: conclusion
+title: Each correlated deletion jump has an exact crossing-edge covariance integral
+claim: In a finite actual retained graph D and trace jump T, put C=D\T and B=D∩T. Keep bonds internal to C and B at β_c, and multiply only crossing bonds by t∈[0,1]. For retained a,b, G_D(a,b)−G_C(a,b)=β_c∫₀¹Σ_(xy crossing)Cov_(D,t)(σ_aσ_b,σ_xσ_y)dt. Summing against w1_C gives the exact nonnegative retained response for the true jump generator. The source and inhomogeneous graph depend on the jump; original full-domain or homogeneous-temperature covariances cannot be substituted without a further comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md#6-the-exact-local-covariance-response-inside-each-correlated-jump
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch27-obstacle-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-avoidance-law-finite-union-generator
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md#6-the-exact-local-covariance-response-inside-each-correlated-jump
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

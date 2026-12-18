@@ -1,0 +1,29 @@
+id: defect-stopping-query-response
+kind: conclusion
+title: Bounded charge-query response martingale
+claim: Keep the original four smooth disjoint source weights, a fixed finite cooling window W of size m, and the deterministic charge-stopping query rule. The process Z_j=T_j+m_(q_j)(H_j,u)−M(G,u)=S_j+δ_(q_j)(H_j,u) is a martingale in an interval of length 2m. Any almost surely finite adapted prefix σ≤N satisfies δ(u)=E[S_σ+δ_(q_σ)(H_σ,u)]≥ES_σ. The residual response is nonnegative, while the immediate query reward need not have positive mean; no expected query-count bound is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/stopping-query-response.md#bounded-query-martingale
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/stopping-query-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-query-response.md#bounded-query-martingale
+  note: 采用保持顶点的删边规则与带荷 prefix fiber。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-query-response.md#bounded-query-martingale
+  note: 四态 clock positivity 使 residual response 非负。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-query-response.md#bounded-query-martingale
+  note: 固定窗口临界完整记录 passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

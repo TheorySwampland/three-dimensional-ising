@@ -1,0 +1,29 @@
+id: defect-cavity-compensation-cap
+kind: conclusion
+title: The closed affine cavity envelope
+claim: |-
+  Put \(\alpha_\tau=d_c(\tau)/v_c\), \(\rho_e=\epsilon_e-d_c(\tau)\ge0\), and \(\varphi_{e,\tau}(z)=\alpha_\tau z+\min\{(1-\alpha_\tau)z,\rho_e\}\). Then \(0\le\alpha_\tau\le\tau/2\) and \(0\le\widehat\psi_{e,\tau}(z)\le\varphi_{e,\tau}(z)\le\min\{z,\epsilon_e\}\) for \(0\le z\le v_c\). The recordwise refinement is \(\mathcal C_\tau(F)\le\alpha_\tau\mathcal M_0(F)+\sum_{e\in W}\min\{(1-\alpha_\tau)\ell_e(F),\rho_e\}\le\sum_{e\in W}\min\{\ell_e(F),\epsilon_e\}\). Both outer bounds contain the exact queried contribution.
+
+  Exact single-edge cooling is b_u(v)=ve^(−u)/[1−v/2+(v/2)e^(−u)]. The recordwise cavity cap is no larger than the old time-resolved cap or the new affine cap. Averaging under the original stopping law gives E_(ζ₀)C_τ(F)≤τ E_(ζ₀)N+E_(ζ₀)Σ_(e∈W)min{ℓ_e(F),ρ_e}; this is an unconditional upper bound for the actual signed compensation. It does not give a source-scale bound for the remaining clipped sum relative to the actual entropy term.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md#closed-affine-envelope
+- research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md#exact-single-edge-cooling
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cavity-retained-compensation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/retained-cost-compensation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md
+  note: 采用 RC 原停止律与时间分辨补偿公式。
+- type: use
+  target_id: defect-nonlinear-deletion-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md
+  note: CV16–20 观察器使用基线非线性预测核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

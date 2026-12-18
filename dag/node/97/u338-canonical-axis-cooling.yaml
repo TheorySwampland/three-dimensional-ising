@@ -1,0 +1,21 @@
+id: u338-canonical-axis-cooling
+kind: conclusion
+title: Canonical axis stability in the actual cooling window
+claim: For the original homogeneous free states β∈[β_*,β_c], let S_β be the canonical Stieltjes axis transform. Uniformly for sufficiently large real N and 0≤h≤β_c−β_*, |S_{β_c−h}(N^{−2})/S_c(N^{−2})−1|≤C[(hS_c(N^{−2}))^{1/8}+S_c(N^{−2})^{−1}] (AX17). If h_NS_c(N^{−2})→0, the same relative comparison is uniform over q in each fixed compact subinterval of (0,∞) at qN^{−2} (AX21). It uses neither Fourier temperature order nor a classical-residue branch.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/axis-cooling-batch-15.md#3-thermal-error-of-the-resolving-gaussian
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-axis-cooling-batch-15.md
+relation_list:
+- type: use
+  target_id: u338-actual-susceptibility-cooling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/axis-cooling-batch-15.md#1-model-and-adopted-input
+  note: Uses HC1–18, particularly the actual axis representation and homogeneous variance stability; the all-moment extension is not adopted here.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

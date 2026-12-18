@@ -1,0 +1,21 @@
+id: astra-e-ns-full-source-fixed-scale-passage
+kind: conclusion
+title: 完整可和 source 的 NS 法律与损失函数同时通过 cutoff
+claim: 对固定非负可和 w、m=||w||₁ 与 source tail r_M，任意删边或删点图 D 一致满足 |V_w(D)−V_wM(D)|≤2mr_M，原始归一化损失差≤4mr_M/V_w。一次与两次原始 pair law 的 cutoff TV 分别为 1−V_wM/V_w 与 1−(V_wM/V_w)²；给定 marks 的 current、NS、padding kernels 不变。结合实际 fixed-source localization，可先固定源取真实 free outer limit，再在固定 Gaussian real scale 移除 cutoff，通过 RC4、RC13；最后才增长尺度，不交换这些极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#8-有限源真实外盒与完整-gaussian-source
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-residual-covariance-budget.md
+  note: 独立非作者复核绑定当前 396 行 RC1–RC22（含 RC15a/b、RC20a），通过有限模型与明确继承的 fixed-source localization 范围。精确有限诊断分别重放原始 ordered-source/full-support 与 NS parity/padding，未用 occupation 截断。
+relation_list:
+- type: use
+  target_id: astra-e-ns-actual-residual-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#8-有限源真实外盒与完整-gaussian-source
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

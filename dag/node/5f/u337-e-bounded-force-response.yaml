@@ -1,0 +1,29 @@
+id: u337-e-bounded-force-response
+kind: conclusion
+title: 正交局域力在消失耦合尺度的有界磁响应
+claim: 原 Gaussian 源的正交方差一力 R_N，α_N=d_N/√(u_N−d_N²)∈[cN^(−1),CN^(−1/2)]。CA6 给 (force,source) 联合整个变换的一阶展开，保留一般不能忽略的偶力项 C_N(z)=O(N^(−1))；CA7 的 E_h sin(sR_N)/α_N=s e^(−s²/2)(h−m_N(h))+O(N^(−1/2)) 将有界磁响应与原亏损双边比较。未给其正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md#1-outcome-and-precise-model
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/cubic-amplitude-review.md
+relation_list:
+- type: use
+  target_id: u337-e-even-local-two-crossing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md#1-outcome-and-precise-model
+  note: 用 CA21 的 N^−1 局部平均控制展开系数。
+- type: use
+  target_id: u337-e-diffuse-force-clt
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md#1-outcome-and-precise-model
+  note: 使用 diffuse-force 变量和零偏微分框架。
+- type: use
+  target_id: u337-e-finite-pulse-deficit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md#1-outcome-and-precise-model
+  note: 采用既有 Lee–Yang h−m(h) 与 D 比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

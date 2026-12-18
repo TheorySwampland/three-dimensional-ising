@@ -1,0 +1,27 @@
+id: u337-m-local-even-covariance
+kind: conclusion
+title: Covariance decay for fixed local even observables
+claim: Assume the original two-point envelope G(x)<=C(1+|x|)^(-2Delta), 1/2<Delta<1. For a fixed real globally even local F, its plane or bulk translated covariance satisfies |C_(F,k)(y)|<=C_F(1+|y|)^(-4Delta). Enlarging the constant covers contacts, coincident centers and overlapping supports. The plane covariance is absolutely summable; in dimension three this argument gives summability only when 4Delta>3. Covariances of the signed Walsh combination are not asserted nonnegative.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md#4-fixed-even-walsh-expansions-contacts-and-the-two-geometries
+topic_list:
+- local-projection
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-local-even-spin-scale.md
+relation_list:
+- type: use
+  target_id: u337-m-even-two-cross
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md#4-fixed-even-walsh-expansions-contacts-and-the-two-geometries
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md#1-original-model-hypotheses-and-complete-statement
+  note: H2 使用 BS7–8/16 取得包络；定理本身仅需包络。
+- type: assume
+  target_id: u337-critical-two-point-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md#1-original-model-hypotheses-and-complete-statement
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

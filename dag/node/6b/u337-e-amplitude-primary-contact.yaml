@@ -1,0 +1,21 @@
+id: u337-e-amplitude-primary-contact
+kind: conclusion
+title: 局域振幅得分实现任意指定权的 primary 接触
+claim: τ_x=m_x(σ_x−m_x)/(1−m_x²) 满足精确单点得分。固定 Δ<3/2 的振幅接触误差 O(a^(3−2Δ))；与位移得分合成 Q_a^(ϑ)(v)=Q_a(v)+(ϑ/3)T_a(divv)，在1/2<Δ<1 有 AC15 的权 ϑ primary 接触误差 O(a^(2−2Δ))。ϑ 任意，不能由此确定实际维数或共形对称。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/amplitude-contact.md#3-the-primary-contact-for-an-arbitrary-chosen-weight
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/amplitude-contact-review.md
+relation_list:
+- type: use
+  target_id: u337-e-lattice-contact-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/amplitude-contact.md#3-the-primary-contact-for-an-arbitrary-chosen-weight
+  note: 采用 LW2/LW31–33 的位移接触。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

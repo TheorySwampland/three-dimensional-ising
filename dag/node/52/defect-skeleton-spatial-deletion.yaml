@@ -1,0 +1,29 @@
+id: defect-skeleton-spatial-deletion
+kind: conclusion
+title: Spatial envelope for skeleton deletion cost
+claim: |-
+  At a critical-dominated cubic background, let G_c(x,y)≤K_IR/(1+‖x−y‖∞) and d(e,z)=min_{x∈e}‖x−z‖∞. The mean deletion cost satisfies 0≤ℳ_W(0,K)≤min{M_G(0),C∑z∈K∑e∈W[1+d(e,z)]⁻²}, where K is the nonzero-residue source skeleton and M_G(0) is the vacuum window-degree mean.
+
+  The window-degree variance difference is bounded above by Z_W(u,K)=M_W(u,K)+2Σ_(e≠f∈W)a_ea_f C_u(K;e,f)≥0, with an ordered pair sum and C_u the loss of the two crossing-propagator products in (14). The comparison does not assume domain monotonicity of energy covariance. Integrating gives the finite endpoint certificate (18) with the actual deletion footprint; it asserts no macroscopic size for its positive part.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md#spatial-mean-cost
+- research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md#a-quadratic-deletion-bound
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-response-localization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md
+  note: 空间 envelope 使用能量 product bound。
+- type: use
+  target_id: defect-vacuum-cavity-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md#a-quadratic-deletion-bound
+  note: 二次 envelope 使用精确 parity covariance。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: astra-l-count-filtered-half-record-gluing-obstruction
+kind: conclusion
+title: Count and dense-bin filters destroy positive half-record gluing
+claim: At fixed original R,L and reflection-matched bulk sources, RG5–6 construct compatible half-current records with positive original critical cylinders and the same exterior factor. Exact count k≥2 and any bin starting at k give filter [[0,1],[1,1]], determinant −1; a first bin 1,…,m with m≥2 and m+1≤|Π| gives [[1,1,0],[1,1,1],[0,1,1]], determinant −1. Positive diagonal gluing weights preserve the negative forms. Common finite dense additions satisfy the original branch threshold without changing footprints. All nontrivial CB bins, including overflow, are covered eventually. This rules out a positive half-record factorization, while fully aggregated endpoint-kernel positivity and the entropy target remain undecided.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-reflection-gluing-audit.md#1-exact-interface-with-its-two-different-positivity-questions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-reflection-gluing-audit.md#4-the-dense-filter-does-not-repair-this-recordwise-obstruction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-reflection-gluing-audit.md#5-explicit-negative-gluing-kernels-for-count-and-bin-filters
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-reflection-gluing-audit.md#6-what-has-and-has-not-been-excluded
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p28-query-information-payments.md
+  note: 'P28 RP/RG5–6: actual positive cylinders, dense modification and negative half-record kernels only.'
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-reflection-gluing-audit.md#1-exact-interface-with-its-two-different-positivity-questions
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-reflection-gluing-audit.md#6-what-has-and-has-not-been-excluded
+  note: Only the stronger recordwise positive gluing/Gram route for count-filtered compatible half-current records is excluded; RG1 endpoint aggregation is not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

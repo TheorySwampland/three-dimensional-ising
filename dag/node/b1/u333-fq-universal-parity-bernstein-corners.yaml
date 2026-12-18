@@ -1,0 +1,25 @@
+id: u333-fq-universal-parity-bernstein-corners
+kind: conclusion
+title: All transport Taylor coefficients and parity Bernstein corners are nonnegative
+claim: For the transport numerator ℱ, every coupling Taylor coefficient [J^m]ℱ is nonnegative (TC18). Write ℱ(J)=∏_e cosh³J_e 𝒫(tanh J), and decompose 𝒫(t)=Σ_p t^p H_p(t²), where H_p is multiaffine. Every corner H_p(1_A) is nonnegative and TC22 gives the corresponding positive Bernstein expansion. The extension covers odd port-occurrence lists with repetitions and root coincidences, finite disconnected graphs, zero couplings, individually labeled parallel edges and loops; u=w has zero slack. This is not nonnegativity of all ordinary monomial coefficients of 𝒫. The source expressly closes the all-graph parity-corner sign beyond the peer six-vertex screen, without asserting critical-limit exchange of these finite polynomials.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-current-transport-and-universal-corners.md#6-taylor-coefficients-and-every-parity-bernstein-corner
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/transport-intake-batch20.md#1-the-finite-sign-question-has-already-been-closed
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-three-current-transport-and-universal-corners.md
+relation_list:
+- type: use
+  target_id: u333-fq-three-current-transport-numerator
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-current-transport-and-universal-corners.md#6-taylor-coefficients-and-every-parity-bernstein-corner
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-six-core-batch18.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-current-transport-and-universal-corners.md#9-what-this-closes-and-what-it-leaves-open
+  note: The source explicitly declares closure of the general finite sign question; its registered gap identity is not yet matched.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

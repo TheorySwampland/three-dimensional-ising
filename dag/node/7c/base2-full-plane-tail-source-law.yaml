@@ -1,0 +1,70 @@
+id: base2-full-plane-tail-source-law
+kind: conclusion
+title: Full natural plane record
+claim: |-
+  Now take the actual nearest-neighbor critical free state, with the existing power-envelope premise
+
+  \[
+  G(x,y)\le C_0(1+|x-y|)^{-2\Delta},
+  \qquad \frac12<\Delta<1.
+  \tag{13}
+  \]
+
+  Let \(U_{j,a}=c a^{3-\Delta}\sum_x f_j(ax)\sigma_x\), with fixed compactly supported tests separated from the plane. Choose a compact nonnegative \(h\ge\sum_j|f_j|\), also separated from the plane, and use \(M_a=c a^{3-\Delta}\sum_xh(ax)\sigma_x\), \(c>0\). Its variance is uniformly bounded. For \(i=(0,z)\), the established separated-source estimate is
+
+  At natural precision \(s_{a,i}=\lambda_i c^2a^{2-2\Delta}\), allow any deterministic profile \(0\le\lambda_i\le A<\infty\). Keep any other complete native baseline \(\mathcal R_a\), independent of the added plane noises given the spins. Let \(\mathcal F_{a,R}\) contain this baseline and the plane record on \(|az|\le R\); let \(\mathcal F_{a,\infty}\) contain the baseline and the full countable plane record. These are nested restrictions of the same realization.
+
+  The additional plane tail has
+
+  \[
+  \begin{aligned}
+  D_{a,R}
+  &=\sum_{|az|>R}s_{a,(0,z)}F_{a,(0,z)}^2\\
+  &\le C_h A a^2\sum_{|az|>R}(1+|az|)^{-4\Delta}\\
+  &\le C_h A(1+R)^{2-4\Delta},
+  \qquad 0<a\le1,\ R\ge1.
+  \end{aligned}
+  \tag{15}
+  \]
+
+  The last exponent is strictly negative because \(\Delta>1/2\). Thus
+
+  \[
+  \boxed{\quad
+  \sup_{\substack{0<a\le1,\ 0\le\lambda_i\le A\\
+                    \text{native baselines }\mathcal R_a}}
+  \mathbb E W_r\!\left(
+  \mathcal L(U_a\mid\mathcal F_{a,\infty}),
+  \mathcal L(U_a\mid\mathcal F_{a,R})
+  \right)^r
+  \le \Omega_{k,r,C}\!\left(C_h A(1+R)^{2-4\Delta}\right)
+  \longrightarrow0.
+  \quad}
+  \tag{16}
+  \]
+
+  All source tests, \(k,r,A\), and the source-variance bound are fixed before this limit. Independent erasures with probabilities \(p_{a,i}=\min(1,\lambda_i c^2a^{2-2\Delta})\) satisfy the same conclusion because (6a) has \(p_{a,i}\le\lambda_i c^2a^{2-2\Delta}\).
+
+  The common-channel coupling gives strength and bounded-profile continuity uniformly in mesh and on compact strength intervals. For a fixed slab |ai₁|<ε≤ε₀, with all sources separated from the larger slab |x₁|<ε₀, the natural volume precision is λ_i c²a^(3−2Δ), and the transverse tail dose is at most C_h A(ε+a)(1+R)^(2−4Δ). The result does not replace the microscopic patch by finitely many smooth trace coordinates or give saturation at infinite strength.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#full-natural-plane-record
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#slab-and-exhaustion
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/product-record-stability-review.md
+relation_list:
+- type: use
+  target_id: base2-native-record-increment-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#full-natural-plane-record
+  note: 式 (15) 用新增记录剂量。
+- type: use
+  target_id: base2-product-record-increment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#full-natural-plane-record
+  note: 式 (16) 用源法律增量模。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

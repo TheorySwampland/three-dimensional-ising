@@ -1,0 +1,25 @@
+id: u337-disagreement-reveal-decomposition
+kind: conclusion
+title: Exact membership-reveal exhaustion with a residual
+claim: For the original critical fold, a finite nonnegative upper source product F and a nonnegative-coefficient even plane polynomial W, each membership reveal has nonnegative response differences delta a_k and delta c_k. The response decomposes as B_W=2sum_(k>=1)E[p_k(1-p_k)delta a_k delta c_k]+R_D, where R_D=-2E Cov(F,W|D)>=0. The captured series is independent of exhaustive order and equals all of B_W exactly when the conditional covariance vanishes almost surely. Finite-energy bounds keep each p_k between epsilon_beta and 1-epsilon_beta; admissible adaptive and stopped reveals retain the corresponding identities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#2-exact-exhaustion-with-a-possible-residual
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-reveal.md
+  note: 独立完整审稿覆盖两项修订后的 author v2。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#2-exact-exhaustion-with-a-possible-residual
+  note: 采用 CC 的物理有限折叠、membership FKG、有限历史符号及原平面响应。
+- type: refer
+  target_id: u337-complete-disagreement-exhaustion
+  note: 后续原模型壳场论证支付完整残差，未付增长源统一尺度费用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

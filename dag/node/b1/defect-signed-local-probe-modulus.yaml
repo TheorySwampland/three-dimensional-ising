@@ -1,0 +1,31 @@
+id: defect-signed-local-probe-modulus
+kind: conclusion
+title: Signed local-observable covariance bound
+claim: |-
+  For real observables F,G supported on finite sets A,B, define w_F(x)=∑S∋x |F̂(S)| and W(F)=∑S |S||F̂(S)| from the finite Walsh expansion. In any canonical cubic Ising state with |κ_e|≤βc, |Covμκ(F,G)|≤∑x∈A,y∈B w_F(x)w_G(y)G_c(x−y). If dist∞(A,B)=R≥1, this is at most K_IR W(F)W(G)/R, uniformly over deterministic sign backgrounds, coupling weakenings and placements. The same finite free bound holds on cubic subgraphs; arbitrary prescribed-boundary data and a bound uniform in remote support size are not asserted.
+
+  For any fixed real one-slice probe, the positive line spectrum obeys ρ([1−ε,1])≤8K_Fε and its energy measure obeys ν([0,ε])≤2eK_Fε in the stated ranges. The resulting inverse moments are ∫(1−λ)^(−α)dρ<∞ and ∫E^(−α)dν<∞ for 0<α<1. No α=1 endpoint estimate follows. This fixed-probe control does not quantify plus-boundary magnetization on a growing prescribed remote boundary.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md#transfer-to-a-local-observable
+- research/critical-3d-ising-conformal-limit-defect/msg/spectral-rate-check.md#local-observable
+- research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md#line-spectral-consequence
+- research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md#logical-boundary
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/spectral-rate-check.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md
+  note: 使用 absolute-coupling 唯一性与 canonical signed state。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md
+  note: 仅谱推论采用 longitudinal positivity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

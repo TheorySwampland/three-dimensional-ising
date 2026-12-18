@@ -1,0 +1,27 @@
+id: u332-l-square-root-defect-loss
+kind: conclusion
+title: A dimension-free square-root defect comparison
+claim: For ordered actual finite ferromagnetic/source models, write K_j=−κ₄(X_j), δK=K₁−K₀ and Δ=V₁−V₀. Then 0≤δK≤√(12π)√K₁ Δ (CK11), including K₁=0 without division. Along a genuine ordered coupling-and-source path, 0≤√K₁−√K₀≤√(3π)(V₁−V₀) (CK12). Equivalently, K₀≥(√K₁−√(3π)Δ)_+² and δK≤K₁−(√K₁−√(3π)Δ)_+² (CK13). The comparison is not obtained by interpolating arbitrary moment tuples or zero products. No optimality of √(3π) for actual Ising models is asserted. When only the nonnegative source changes on a fixed graph, the optimal constant is √2. A genuine two-spin coupling variation requires any universal constant to be at least two. The finite-field estimates CK15–16 retain an erfc positive correction, whose upper bound cannot be substituted as a stronger lower bound or an inverse-moment estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-spectrum-and-square-root-defect-deletion-bound.md#4-a-dimension-free-square-root-defect-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-spectrum-and-square-root-defect-deletion-bound.md#5-a-finite-field-quantitative-refinement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-spectrum-and-square-root-defect-deletion-bound.md#6-source-only-comparison-and-actual-constant-limits
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-spectrum-and-square-root-defect-deletion-bound.md#8-the-literal-original-gaussian-loss-and-susceptibility-row
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-clock-spectrum-and-square-root-defect-deletion-bound.md
+relation_list:
+- type: use
+  target_id: u332-l-positive-clock-spectrum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-spectrum-and-square-root-defect-deletion-bound.md#4-a-dimension-free-square-root-defect-comparison
+- type: use
+  target_id: u332-l-original-sixth-row-relative-variance-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-spectrum-and-square-root-defect-deletion-bound.md#4-a-dimension-free-square-root-defect-comparison
+  note: 仅 CK23 行应用采用 DL28–29 的原六阶损失预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

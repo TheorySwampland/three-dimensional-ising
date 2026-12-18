@@ -1,0 +1,21 @@
+id: u332-e-surplus-defect-size
+kind: conclusion
+title: The same-scale surplus–defect comparison
+claim: For the retained scalar Lee–Yang masses, D_N(z)=(z⁴/2)∑_j p_j²/(1+p_jz²/2) and B_N=3∑_jp_j², so B_Nz⁴/[6(1+z²/2)]≤D_N(z)≤B_Nz⁴/6 (ES24). The actual selected radial mean satisfies 0≤q̄_N(z)≤3+C_Ze^{−cN}/B_N (ES26), and |∂_{log N}log M_N(z)|≤z⁴B_N/2+C_Zz⁴e^{−cN} for 0<z≤Z (ES28). This supplies no integrable upper bound for B_N over logarithmic scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-taylor-surplus-radial-flow.md#8-size-of-the-residual-and-the-energy-interpretation
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-taylor-surplus-radial-flow.md#8-size-of-the-residual-and-the-energy-interpretation
+  note: ES24 使用同尺度已保留的 canonical product。
+- type: use
+  target_id: u332-e-even-taylor-surplus-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-taylor-surplus-radial-flow.md#8-size-of-the-residual-and-the-energy-interpretation
+  note: ES25–29 将真实 surplus 表达代入原径向流。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

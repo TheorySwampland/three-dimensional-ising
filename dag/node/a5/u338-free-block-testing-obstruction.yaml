@@ -1,0 +1,28 @@
+id: u338-free-block-testing-obstruction
+kind: conclusion
+title: No sign-independent postprocessing repairs the free-block experiment
+claim: Let Q_L be any Markov kernel from the independent free-block experiment to the actual grid or scalar predictor record, using the same kernel for both source signs. Its maximum total-variation error e_L satisfies e_L ≥ |θ|(c_A−2sqrt(B_{L,r}))/2 and liminf e_L ≥ |θ|c_A/2 > 0 for 0 < |θ| ≤ A in the stated vanishing-budget regime. The bound is uniform over kernels, including nonlocal ones. It rules out repair by source-sign-independent randomization. For the original normalized Gaussian source with variance v_L∈[v_*,v^*], TV(μ_θ,μ_{−θ})=E|sinh(θX_L)|/F_L(θ)≥c_A|θ| for |θ|≤A, c_A=√v_* exp(−v^*A²/2)/4. The actual grid or nonlinear predictor record satisfies TV(π_θ,π_{−θ})≥|θ|(c_A−√B_{L,r}). No non-Gaussian lower bound enters; B_{L,r}≤Cχ_r/χ_floor L is the actual residual budget. For the independent free-block experiment with the same original source coefficients and normalizer, TV(λ_{L,θ},λ_{L,−θ})≤|θ|√B_{L,r}. Thus the complete block record loses this fixed source-sign distinction when B_{L,r}→0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md#4-no-parameter-independent-postprocessing-can-repair-the-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md#2-the-original-experiment-distinguishes-opposite-source-signs
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md#3-independent-free-blocks-lose-that-testing-information
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-free-block-testing-batch-07.md
+  note: FB1–FB7.
+relation_list:
+- type: use
+  target_id: u338-retained-magnetic-experiment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md#5-evidence
+  note: 采用 RE19 与 RE21–RE24 的真实实验恢复核。
+- type: use
+  target_id: u338-field-weighted-cut-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md#5-evidence
+  note: 采用 FW27–FW31 自由块压力/方差预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

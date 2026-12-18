@@ -1,0 +1,21 @@
+id: u335-separated-auxiliary-contact
+kind: conclusion
+title: 分离耦合源的辅助二阶接触衰减
+claim: 原态的有限局部耦合 tilt 精确表达跨反射 susceptibility 和二次包响应。对固定正物理间隙、至多多项式源规范，辅助 Q_hk 的每个有限 Lp 范数及第二物理响应中的接触项均小于任意固定格距幂；重叠源不适用，此估计不提供物理反射范数上界或非零融合幅度。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/separated-source-response.md#4-mesh-and-observable-dependence
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-separated-source-response.md
+relation_list:
+- type: use
+  target_id: bond-coupling-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/separated-source-response.md#4-mesh-and-observable-dependence
+  note: 采用精确辅助条件响应与逆核尾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

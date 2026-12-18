@@ -1,0 +1,21 @@
+id: u333-c-finite-nonbridge-reciprocal-payment
+kind: conclusion
+title: An original-Q payment for the first N retained nonbridge queries
+claim: Before LB’s unchanged first exit, with prequery likelihood $Z_k<M$, let $\theta_j$ be the j-th retained nonbridge prefix, $s_k$ its local nominal source correlation, $\alpha_w=W_0^2/V$ and $t=\tanh J$. DH12 gives $E_Q[s_{\theta_j}^{-1};\theta_j<\sigma]\le M\alpha_w(1+t)^{j-1}$, with the corresponding power bound for $0<p\le1$. For $d_k=|q_k-p_k|$, the first-N sum obeys $J_N\le\min\{N,(\delta/c)^{1/3}[M\alpha_w((1+t)^N-1)/t]^{2/3}\}$ (DH13), using SFN’s paid source-square budget. The last allowed overshoot remains counted. This is TV occupation with an explicit exponential count cost and original-source factor; it does not bound the KL entropy secant or all-history occupation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reciprocal-source-potentials-and-history-cost.md#4-what-the-likelihood-band-actually-pays
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reciprocal-source-potentials-and-history-cost.md#5-why-this-does-not-close-the-original-occupation-problem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reciprocal-source-potentials-and-history-cost.md
+relation_list:
+- type: use
+  target_id: u333-c-compensated-reciprocal-source
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reciprocal-source-potentials-and-history-cost.md#4-what-the-likelihood-band-actually-pays
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

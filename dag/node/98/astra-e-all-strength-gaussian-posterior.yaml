@@ -1,0 +1,27 @@
+id: astra-e-all-strength-gaussian-posterior
+kind: conclusion
+title: Complete Gaussian likelihood convergence at every finite intensity
+claim: Assume the critical free-state kernels converge strongly in L²(E×E), including diagonal cells, and a fixed nonnegative smooth envelope covering the observation region and source supports has fourth defect tending to zero. For every fixed α∈(0,∞), the complete likelihood f_{N,α} and every fixed polynomially marked g_{U_N,N,α} converge strongly in some L^{p_α}(γ), p_α>1, to the Gaussian observation likelihood and its Gaussian source marks. At every fixed positive α under the stated branch hypotheses, the complete posterior has the stated asymptotic linear-sufficiency and centered Gaussian-law conclusions, and Gaussian-record entropy converges to −(1/2)log det₂(I+αK_D). The single-spin independent-channel comparison also transfers the stated posterior consequences to the complete independent Bernoulli record, with its own fixed-coefficient linear predictor; it supplies no Bernoulli entropy identity, arbitrary-mask conclusion, or uniformity as α→∞.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#5-lifting-the-complete-likelihood-to-every-finite-intensity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#6-full-posterior-finite-spatial-statistics-and-exact-gaussian-record-entropy
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#rare-exact-records-posterior-transfer-without-an-entropy-identification
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md
+relation_list:
+- type: use
+  target_id: astra-e-ou-backward-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#5-lifting-the-complete-likelihood-to-every-finite-intensity
+  note: 固定小强度锚点通过 OU 稳定性提升到每个有限强度。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#5-lifting-the-complete-likelihood-to-every-finite-intensity
+  note: §6 的 Bernoulli 记录后验推论单独采用 native risk comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

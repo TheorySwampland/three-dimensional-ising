@@ -1,0 +1,24 @@
+id: u332-l-completed-edge-variance-contrast
+kind: conclusion
+title: An exact completed-edge conditional-variance increment
+claim: For j<τ, let H=H_j, A=E_j, e={u,v}, D=H without e and B=A∪{v}. With g=E_Dσ_uσ_v, d=1+tg, v_B(η)=Var_D(M|σ_B=η), and v̄_±=E_D[v_B(σ_B)|σ_uσ_v=±1], define C_j=t(1−g²)(v̄_-−v̄_+)/(2dV) and I_j=Q_H(B)−Q_H(A)=V^(−1)E_H Var_H(E_H[M|σ_B]|σ_A)≥0 (CEV2). The exact one-step identity is Vcal_(j+1)−Vcal_j=C_j−I_j (CEV3). Both pin events have positive probability; no sign of C_j is assumed. The observation gain I_j has the exact binary conditional-covariance formula CEV4, and a true remaining-graph bridge has C_j=0. The complete future positive contrast is bounded by the capped original mean of positive cycle-step increments, whose vanishing is not proved. The fresh free-spin kernels are not current-conditioned spin laws.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/completed-edge-variance-increments.md#2-an-exact-single-edge-increment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/completed-edge-variance-increments.md#3-the-observation-gain-has-an-explicit-binary-formula
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/completed-edge-variance-increments.md#4-bridge-edges-cannot-create-the-positive-contrast
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/completed-edge-variance-increments.md#5-keep-the-positive-part-and-the-original-completed-average
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-completed-edge-variance-increments.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/completed-edge-variance-increments.md#2-an-exact-single-edge-increment
+  note: 采用 CC 真正完成权、终端预测对比与未支付余项定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u335-score-residual-tilt-interface
+kind: conclusion
+title: 真实键源实倾斜的残余指数尾接口
+claim: 固定 score+残余分拆中，截断残余 M_N=o(log N) 给无条件有限实压强因子化。若另有 sup E exp((S+η)|R_N|)<∞，可去截断并以 N^−η/(2S+η) 误差分离 Gaussian 压强；同参数 tD+tR=tF 才是原键源。该残余指数尾未由二阶预算或平方 UI 证明。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md#52-残余指数尾是可明确检验的额外输入
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md#51-无附加假设的截断残余
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md#52-残余指数尾是可明确检验的额外输入
+  note: 先使用增长截断 Laplace 接口。
+- type: assume
+  target_id: u335-gap-residual-exponential-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md#52-残余指数尾是可明确检验的额外输入
+  note: ST29 统一残余指数尾是额外假设。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

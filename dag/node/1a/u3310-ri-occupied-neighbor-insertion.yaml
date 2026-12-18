@@ -1,0 +1,17 @@
+id: u3310-ri-occupied-neighbor-insertion
+kind: conclusion
+title: 真实 RI 的 occupied 邻点给 1/36 条件插入率
+claim: 对普通 rate-one-per-directed-edge RI 和格点 v，仅条件于 v 之外的 occupation，有 P(v∈O^u|F_(≠v))≥(1/36)1_{存在 occupied 最近邻}，几乎处处成立。固定已有 occupied 邻点 a 后，在最低 label 的 hit-a 整条轨迹未来前插入闭步 a,v,a，像集合概率恰乘 6⁻²并保持全部 outside occupation。该结论不保持更强的边遍历、局部时间或轨迹时序条件；若六邻点全 vacant，v 的条件占据率反而为零。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp8-ri-的-occupied-邻点插入完整概率证明
+source_label: TP8
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch46-star-thermal-ri-positive-budget-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

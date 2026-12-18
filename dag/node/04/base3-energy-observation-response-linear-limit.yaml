@@ -1,0 +1,21 @@
+id: base3-energy-observation-response-linear-limit
+kind: conclusion
+title: The critical Gaussian comparator at diverging strength
+claim: For the original translation-invariant critical law and every deterministic sequence t_N→∞, without a rate restriction, q_N(∞)→q_D(f) and q_N(t_N)→q_D(f), where q_D(f)=E|E[𝒢(f)|ℱ_D^𝒢]|² and 𝒢=𝒢_{A_c}. These quantities are zero when A_c=0. Here q_N(∞) is the explained variance of the best linear predictor from all actual spins in I_N, or the complete-data Gaussian Schur prediction for their matched covariance; it is not the explained variance of their full nonlinear spin posterior. The cooled comparison continues to retain its own exact covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#the-critical-gaussian-comparator-at-diverging-strength
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#the-critical-gaussian-comparator-at-diverging-strength
+  note: 采用实际 Fourier 轴零原子、小动量下界及 finite-energy 下界
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#the-critical-gaussian-comparator-at-diverging-strength
+  note: 采用完整 Schwartz covariance 收敛
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: base3-native-current-transfer-mesoscopic
+kind: conclusion
+title: Mesoscopic implementation in the actual critical law
+claim: Place fixed smooth nonnegative probes on an r-spaced grid inside a positive plateau of w_N with bounded support overlap. Their simultaneous budget satisfies Δ_{N,r}≤C_{f,g}δ_N N³χ_N/(r³χ_r)≤C_{f,g}δ_N(N/r)⁵. Along any hypothetical δ_N→0 sequence, r_N=⌊c₀Nδ_N^α⌋ with 0<α<1/5 has r_N→∞, r_N/N→0 and Δ_{N,r_N}=O(δ_N^{1−5α})→0. An increasing number of independent copies is allowed when k_NΔ_{N,r_N}→0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-current-transfer.md#mesoscopic-implementation-in-the-actual-critical-law
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: base3-native-current-transfer-family
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-transfer.md#mesoscopic-implementation-in-the-actual-critical-law
+  note: 采用整族 mixed/full/deleted identity
+- type: use
+  target_location: https://arxiv.org/html/1912.07973v4#S5.SS3
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-transfer.md#mesoscopic-implementation-in-the-actual-critical-law
+  note: 采用 Theorem5.6 真实 susceptibility relative exponent-two bound
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u333-fq-regular-annulus-abundance
+kind: conclusion
+title: Critical regular-annulus abundance
+claim: In the prescribed infinite-volume free-box, zero-field nearest-neighbor Ising state on ℤ³ at its fixed critical inverse temperature, for every fixed γ>3/2 there are r_γ,c_γ,C_γ such that all real radii r≥r_γ and M≥r^γ have at least c_γ log₂(M/r) dyadic radii in [r,M/2] satisfying P1–P4 with the same constants. For any fixed Q≥2, at least c_(γ,Q) log₂(M/r) can be retained with successive ratio at least Q. This is a fixed-critical-state statement and supplies no uniform near-critical extension.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md#1-model-regularity-and-conclusions
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-regular-annuli-susceptibility-upgrade.md
+  - research/critical-3d-ising-conformal-limit-2/msg/conformal-frontier-review.md
+  note: The review explicitly names and checks this pinned finite-cap/pair/annular/three-port statement in its complete-input table and accompanying scope discussion. It does not certify every result or later supplement in those peer files.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md#2-established-inputs-and-their-attribution
+  note: 旧 unit 的全尺度 χ_R≥cR^(4/3) 输入；只用较弱下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

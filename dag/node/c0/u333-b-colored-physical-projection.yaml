@@ -1,0 +1,25 @@
+id: u333-b-colored-physical-projection
+kind: conclusion
+title: Nonmaximal projection compares the colored and physical source variances
+claim: On the original joint law, with $v=\operatorname{Var}\rho$, $a=\operatorname{Var}m$ and $v_{\rm spin}=\operatorname{Var}h$, FEP12 gives $v^2/(1-\delta)\le v_{\rm spin}\le v$ and $(v-a)^2/(1-\delta-a)\le v_{\rm spin}-a\le v-a$. Quotients are used only for positive denominators; the zero-denominator branches have zero numerators and are assigned zero without division. On any one family of original sources, $v\to0$ iff $v_{\rm spin}\to0$, and $v-a\to0$ iff $v_{\rm spin}-a\to0$. The physical statistic $H$ has exact mean differences $v$ and $v-a$ against $\eta$ and the q-matched reference $m\eta$. Moreover $\|h\eta-\eta\|_{\rm TV}\ge v^2/16$ and $\|h\eta-m\eta\|_{\rm TV}\ge(v-a)^2/24$. The larger fields need not be nested.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#3-nonmaximal-projection-onto-the-physical-spins
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-energy-coercivity-and-original-physical-source-projection.md#1-what-is-established-and-the-scope-of-this-vote
+relation_list:
+- type: use
+  target_id: u333-b-full-colored-field-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#1-original-joint-law-old-contracts-and-notation
+  note: 完整字段和双副本阶乘矩。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#1-the-same-base-output-density-and-three-fields
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#1-original-joint-law-old-contracts-and-notation
+  note: 采用 LTS1–5 所列真实三字段与输出密度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

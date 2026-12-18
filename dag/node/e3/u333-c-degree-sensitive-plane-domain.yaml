@@ -1,0 +1,26 @@
+id: u333-c-degree-sensitive-plane-domain
+kind: conclusion
+title: The complete-plane envelope domain and its independent radius cap
+claim: For the DP9 envelopes, put $\mathfrak b=R\ell/L^2$ and $\mathfrak D_R=R^4\ell/L^4$. Subject separately to $q_R\le q_0$, simultaneous vanishing is exactly $2A_0x_R+\log x_R-\log\mathfrak D_R\to-\infty$ on nonzero budgets (DP10). The strict-interior condition $x_R=o(\log R)$, equivalently $S_2=o(L^2\sqrt{\log R/\ell})$, pays the cap and gives $J_o\le(S_2/R^2)R^{o(1)}$, $J_e\le[S_2^2/(R^{5/2}L)]R^{o(1)}$ (DP12–DP13). The endpoint DP16 retains the separate cap and the full $\log\mathfrak D_R-\log\log\mathfrak D_R-\omega_R$ margin. If the actual parameters satisfy $L\asymp\sqrt R$, the theorem permits $S_2=o(R)$ and sufficiently small fixed multiples of $R$; it does not prove that parameter asymptotic. Failure of the upper-envelope test is not a physical counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/degree-sensitive-complete-plane-budget.md#3-the-exact-new-envelope-domain-and-its-matrix-cap
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/degree-sensitive-complete-plane-budget.md#4-fixed-endpoint-and-logarithmic-margin
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/degree-sensitive-complete-plane-budget.md#5-comparison-with-the-existing-budget-and-actual-parameter-cases
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-degree-sensitive-complete-plane-budget.md
+relation_list:
+- type: use
+  target_id: u333-c-degree-sensitive-plane-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/degree-sensitive-complete-plane-budget.md#3-the-exact-new-envelope-domain-and-its-matrix-cap
+- type: refer
+  target_id: u333-o-complete-quotient-envelope-domain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/degree-sensitive-complete-plane-budget.md#5-comparison-with-the-existing-budget-and-actual-parameter-cases
+  note: DP explicitly compares its sigma_R q_R prefactor and separate matrix cap with BQ’s older q_R envelope; both sufficient bounds remain available.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

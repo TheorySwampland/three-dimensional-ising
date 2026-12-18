@@ -1,0 +1,22 @@
+id: u337-cc-antisymmetric-fourth-cancellation
+kind: conclusion
+title: A vanishing antisymmetric fourth cumulant need not concentrate conditional variance
+claim: For bounded upper U, conditional iid gives κ₄(U−θU)=2Eκ₄(U|B)+12Var(Var(U|B)). A six-vertex induced free nearest-neighbor ladder has a finite β>0, specified by a root r=e^(2β)∈(2,3) of r⁷−6r⁵−3r⁴−3r³−6r²+1=0, for which κ₄(U−θU)=0 while Var(Var(U|B))>0. This finite-NN example does not satisfy the original infinite critical H2+G hypotheses.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#8-an-exact-cancellation-obstruction-for-the-antisymmetric-fourth-cumulant
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-cumulant.md
+  note: Corrected author v2, CC33–CC39; analytic six-spin finite-domain example.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#7-a-normalized-original-model-target-for-conditional-fluctuations
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#8-an-exact-cancellation-obstruction-for-the-antisymmetric-fourth-cumulant
+  note: Rules out inferring conditional-variance concentration from vanishing of the single antisymmetric fourth cumulant; the two conditional terms can cancel exactly.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

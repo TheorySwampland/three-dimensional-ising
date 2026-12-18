@@ -1,0 +1,27 @@
+id: u332-e-taylor-iic-divergence
+kind: conclusion
+title: Both divergence orientations on logarithmic windows
+claim: Let π be the local IIC law, q^far the complete-source far-list subprobability with its original normalizer, q̃=q^far+(1−q^far(1))π and q^cond=q^far/q^far(1). At R=max{1,⌊(log N)^ζ⌋}, 0<ζ<1/70, both χ² orientations between π and each of q̃,q^cond tend to zero, with leading bound C(log N)^(35ζ−1/2). Both relative-entropy orientations also converge. The divergence assertions apply to these repaired and far-conditioned laws. The unrepaired, unconditioned Taylor law still contains a positive-mass parity-singular component and has only the stated TV conclusion, not these two-way divergence bounds.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-ghost-annulus.md#9-both-divergence-orientations-on-logarithmic-windows
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-full-taylor-ghost-annulus.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-frontier-review.md#complete-source-law
+  note: Checks complete Taylor counts, source occurrence weights, growing-window TV and the narrower logarithmic-window likelihood/divergence comparison. No rare-history or macroscopic first-derivative extension is inferred.
+relation_list:
+- type: use
+  target_id: u332-e-taylor-iic-rate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-ghost-annulus.md#9-both-divergence-orientations-on-logarithmic-windows
+  note: GA36使用GA1的TV率。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-polynomial-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-ghost-annulus.md#9-both-divergence-orientations-on-logarithmic-windows
+  note: GA35/38使用R^±35双向density界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

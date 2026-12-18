@@ -1,0 +1,24 @@
+id: u333-fq-native-monotone-envelope
+kind: conclusion
+title: Monotone-envelope bounds for the added native prediction gain
+claim: Let F° and C≥0 satisfy that CX+F° and CX−F° are coordinatewise increasing. Under the actual Gaussian output and hard-record laws, J_F°,𝓗(t)≤C²J_X,𝓗(t)≤C²[J_X,𝓗(0)+ρ²t²V/(1+ρt)] (NG14). For the displayed one-Lipschitz target with bounded profiles, J_F_R°,nat(t)≤B₀[2δ_R−δ_R²+t²/(1+t)] (NG15). The target need not be increasing or centered; this bounds the gain from the added native record and does not say that the record is sufficient.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md#6-existing-monotone-envelope-mechanism-for-other-targets
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md
+relation_list:
+- type: use
+  target_id: u333-fq-native-quadratic-gain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md#6-existing-monotone-envelope-mechanism-for-other-targets
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md#6-existing-monotone-envelope-mechanism-for-other-targets
+  note: 使用既有 FKG 单调包络机制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

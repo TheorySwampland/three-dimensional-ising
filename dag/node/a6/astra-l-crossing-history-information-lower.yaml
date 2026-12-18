@@ -1,0 +1,25 @@
+id: astra-l-crossing-history-information-lower
+kind: conclusion
+title: Retained crossing forces logarithmic conditional history information
+claim: For Q_A^C=N₁|_(A∩crossing)/n_A, CR’s exact IP-H initial bound gives density at most 1_Aξ/n_A and I_A^C≥logΛ−log n_A−[p/(p−1)]log(B_p/n_A), 1<p<2. The actual predictable cost is C_A^ν=E_P1_AΣ_(k<ν)R_k d_Ber(q_k||p_k)=∫_A D(K̂_ν^u||K_ν^u)dΓ(u). Its binary success/failure chain yields C_A^ν≥n_AI_A^C−Γ(A)log2, hence θn_A log(1/δ_R)−O(1) for retained n_A and Λ=δ_R^(−θ). The failure term includes censored histories and is not UF’s ordinary-completion remainder; no uniform upper cost is obtained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md#4-a-fresh-crossing-history-entropy-lower-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md#5-the-actual-predictable-kl-of-this-phase
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p31-amplification-and-crossing.md
+  note: 'P31 CR: crossing-selected entropy and actual predictable chain; same IP-H family.'
+relation_list:
+- type: use
+  target_id: astra-l-likelihood-crossing-retained-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md#4-a-fresh-crossing-history-entropy-lower-bound
+- type: use
+  target_id: astra-l-response-selected-four-mark-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md#4-a-fresh-crossing-history-entropy-lower-bound
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

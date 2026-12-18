@@ -1,0 +1,30 @@
+id: base3-classical-field-limit
+kind: conclusion
+title: Classical field limit
+claim: 'For spins in the exact critical infinite-volume free state, X_N(f)=N^{−5/2}∑σ_xf(x/N) converges along all real N→∞ in strong S′(R³) to G_{A_c}, the Gaussian field with covariance Q_c(f,g)=A_c∬f(u)g(v)/|u−v| du dv. Every mixed Schwartz moment converges to its Wick value. For A_c=0, G₀ is the deterministic zero distribution; for A_c>0 it is the massless Gaussian field. If A_c>0, then for every c>0, every Δσ>1/2 and every fixed nonzero nonnegative compact smooth f, the original problem''s Φ_(1/N)(f)=cN^(Δσ−1/2)X_N(f) escapes every bounded interval: P(|Φ_(1/N)(f)|≤M)→0 for each finite M. Thus this branch would refute the requested tightness at every allowed exponent. The positivity of A_c is not established; the result is conditional and does not refute the fixed problem unconditionally.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md#statement
+- research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md#relation-to-the-target-exponent
+topic_list:
+- moment
+relation_list:
+- type: use
+  target_id: base3-native-momentum-response-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md#statement
+  note: 实际全尺度协方差振幅。
+- type: use
+  target_id: base-coulomb-covariance-gaussian-rigidity
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md#native-null-state-identification
+  note: 继承 native Coulomb Gaussian 刚性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md#corrected-all-order-step-and-full-convergence
+  note: 采用修正 Lee–Yang 有符号 envelope 和重复标签范围。
+- type: use
+  target_id: base-one-test-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md#compactness-and-inherited-native-property
+  note: 原一测试 compactness 给强 S′ 紧性；原稿在此明确采用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

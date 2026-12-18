@@ -1,0 +1,21 @@
+id: u337-m-even-two-cross
+kind: conclusion
+title: Two-cross bounds for separated even monomials
+claim: For disjoint nonempty even sets A and B in a finite free box, 0<=Cov(sigma_A,sigma_B)<=sum_(i in A,j in B,k in A minus i,l in B minus j) G_(i,j)G_(k,l)<=(sum_(i in A,j in B)G_(i,j))^2. With A and B fixed, the bound passes to the prescribed critical canonical free state by free exhaustion. No infinite-current law or simultaneous growth of supports is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md#3-two-cross-correlations-for-separated-even-monomials
+topic_list:
+- local-projection
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-local-even-spin-scale.md
+relation_list:
+- type: use
+  target_location: https://arxiv.org/html/1912.07973v4#S3.SS1
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md#2-finite-currents-normalization-and-the-switching-identity
+  note: ADC Definitions 3.2/Lemma 3.3 与有限 switching；本稿 §2 重给有限证明，未采用 4D triviality。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

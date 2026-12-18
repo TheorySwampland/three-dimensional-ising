@@ -1,0 +1,24 @@
+id: u333-c-iic-one-point-identity
+kind: conclusion
+title: One-point connectivity of the original current IIC
+claim: For the original current IIC $\mathsf I=P^{0\infty,\varnothing}$ and $E_L(y)=\{0\leftrightarrow_{\Lambda_L}y\}$, $\mathsf I(0\leftrightarrow y)=G(y)$ and $0\le G(y)-\mathsf I(E_L(y))\le2S_L(y)\le C/L$ when $L\ge2|y|_\infty+2$ (AR17). The $R$-limit exists along all real $R\to\infty$. This concerns one-point connectivity and makes no assertion about the number of ends.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md#5-consequence-for-the-local-current-iic-limit-in-dimension-three
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-short-source-switching-and-gaussian-return.md
+relation_list:
+- type: use
+  target_id: u333-c-source-averaged-return
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md#5-consequence-for-the-local-current-iic-limit-in-dimension-three
+- type: use
+  target_location: https://arxiv.org/html/2406.15243v2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md#5-consequence-for-the-local-current-iic-limit-in-dimension-three
+  note: 采用原文列明的 Theorem 3.1 局部事件、方向无关的 IIC 极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

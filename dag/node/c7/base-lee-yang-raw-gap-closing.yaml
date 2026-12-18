@@ -1,0 +1,55 @@
+id: base-lee-yang-raw-gap-closing
+kind: conclusion
+title: Unconditional closing of the raw Lee–Yang gap
+claim: |-
+  On the other hand, \(F'(R)\) is the mean of \(X\) under its real exponential tilt and cannot exceed \(B\). Hence
+
+  \[
+  \sqrt2\leq R\leq\frac{2W}{\sqrt V}.
+  \tag{8}
+  \]
+
+  If \(\rho\) is the first positive imaginary zero distance for the unnormalized mgf \(\mathbb E e^{zS}\), then \(\rho=R/\sqrt V\), so
+
+  \[
+  \sqrt{\frac2V}\leq\rho\leq\frac{2W}{V}.
+  \tag{9}
+  \]
+
+  For a fixed smooth compact nonnegative test \(f\not\equiv0\), take \(w_x=f(x/N)\). Positivity on some cube, translation invariance, and a containing cube imply
+
+  \[
+  W_N\asymp N^3,\qquad V_N\asymp N^3\chi_N,
+  \quad\chi_N=\sum_{|x|_\infty\leq N}G(x).
+  \]
+
+  The variance comparison and the unconditional \(\chi_N\geq cN^{4/3}\) are proved in [the susceptibility note](susceptibility-bound.md). Thus (8)–(9) give, for this precise infinite-state observable,
+
+  \[
+  \rho_N\leq C\chi_N^{-1}\leq CN^{-4/3},
+  \qquad R_N\leq CN^{5/6}.
+  \tag{10}
+  \]
+
+  Unnormalized zeros approach the origin at a quantitative rate, but this estimate allows the normalized zeros to escape. The distinction is essential. For example, independent symmetric spins have \(M_N(z)=\cosh(z/\sqrt N)^N\), \(R_N=\pi\sqrt N/2\), and \(\kappa_4=-2/N\). They obey Lee–Yang and finite-range ferromagnetic assumptions, while their normalized sums become Gaussian. This example does not refute the critical three-dimensional target; it shows why those general properties alone do not prove the requested zero bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#unconditional-gap-closing
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#review-and-remaining-input
+relation_list:
+- type: use
+  target_id: base-lee-yang-defect-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#unconditional-gap-closing
+  note: 采用 Lee–Yang 乘积与实场对数导数。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#unconditional-gap-closing
+  note: 采用 V_N≍N³χ_N 与 χ_N≥cN^{4/3}。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

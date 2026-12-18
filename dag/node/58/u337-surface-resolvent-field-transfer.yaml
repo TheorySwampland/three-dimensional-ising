@@ -1,0 +1,31 @@
+id: u337-surface-resolvent-field-transfer
+kind: conclusion
+title: Surface resolvent strengthening preserves field limits
+claim: Assume the original two-point envelope with 1/2<Delta<1. For any finite nonnegative plane strengthening r with q_r=2sqrt(2)S_P||r||_2<=q_0<1, every fixed finite Schwartz-family complex transform has uniform compact-parameter difference at most C a^(2Delta-1)||r||_2, and fixed mixed moments have the same order. Both field families are uniformly tight in the strong tempered-distribution topology and share all subsequential limit laws. The normalization keeps the original fixed c and Delta.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#1-statement-and-contribution
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-surface-resolvent-window.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#1-statement-and-contribution
+  note: TSc17–18 Riccati 比较供给 inherited 矩阵估计。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#1-statement-and-contribution
+  note: WC23–28 给全 Schwartz 附着包络。
+- type: refer
+  target_id: u337-plane-weakening-transform-transfer
+  note: 原稿明确承认共用正源变换/系数支配思路；本条强化定理不以弱化定理作为直接证明前提。
+- type: assume
+  target_id: u337-critical-two-point-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#1-statement-and-contribution
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u335-native-posterior-law-budget
+kind: conclusion
+title: 原 native 记录的完整非线性 posterior 预算
+claim: 原完整 Gaussian 源按实际方差规范，独立于自旋抽取原带 marks odd-current native 记录，θ_N=2δ_N−δ_N² 控制所有 L-Lipschitz 磁化条件均值能量≤L²θ_N，并给平均 W₁≤C[θ_N log(e/θ_N)]^(1/4) 及全部固定 posterior 矩/声明可数 probe law 信息消失。δ→0 为分支条件，不把 native 改成增强正支撑记录。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md#3-原-native-记录与四阶缺陷
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-prediction-response.md
+relation_list:
+- type: use
+  target_id: u335-nested-nonlinear-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md#3-原-native-记录与四阶缺陷
+  note: 采用同一记录非线性收缩。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md#3-原-native-记录与四阶缺陷
+  note: 采用完整 native 条件均值的 θ_N 预测界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

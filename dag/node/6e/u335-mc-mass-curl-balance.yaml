@@ -1,0 +1,26 @@
+id: u335-mc-mass-curl-balance
+kind: conclusion
+title: Exact mass–curl balance for the original Gram likelihood
+claim: For the unchanged original component law, fixed initial deletion matrices and one shared actual output, ∇U_k has ‖∇U_k‖²=(1/2)‖W_k‖²+4J_k. The exact likelihood balance is L′(t)=R_curl(t)+4J(t), with |J(t)|≤[tρ²/(1−4tρ)]L(t) for 0<tρ<1/4. If the separately unproved MC9 sign R_curl(u)≤0 holds almost everywhere on (0,t), then L(t)≤e^{−ρt}(1−4ρt)^−1/4. This still leaves the moving-Hessian comparison unpaid.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-curl-likelihood-interface.md#4-actual-pair-covariance-and-the-paid-swapped-contraction
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mass-curl-likelihood-interface.md
+  note: MC-author-v1, MC1–MC8; MC9 unproved and MC10 conditional
+relation_list:
+- type: use
+  target_id: u335-ac-pair-output-curvature
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-curl-likelihood-interface.md#4-actual-pair-covariance-and-the-paid-swapped-contraction
+  note: Explicit adoption of frozen AC15 covariance estimate.
+- type: assume
+  target_id: u335-mc-mass-curl-sign-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-curl-likelihood-interface.md#5-unproved-cancellation-hypothesis-and-a-conditional-consequence
+  note: Only MC10 is conditional on this additional sign; MC8 is unconditional within its finite scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

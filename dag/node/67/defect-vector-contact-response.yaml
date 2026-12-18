@@ -1,0 +1,21 @@
+id: defect-vector-contact-response
+kind: conclusion
+title: 向量二次 contact 的精确减除与半导数包络
+claim: 实际直 twist 一分量、χ=∑C>0，任意 ℓ² 源 h 的 Q=χ∑h²−Var∑hV=∑_{n≥1}C(n)∑(h_{k+n}−h_k)²≥0。Schwartz 采样 h(ak) 的 Q 统一 O(||h||²+||h′||²)，Fourier symbol≤πA|θ|；这是 source free-energy 二次局域减除，未控制更高 remainder 或产生 displacement 场。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md#result-and-role
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md#result-and-role
+  note: 采用实际 n^-2 covariance 与 susceptibility 可和性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md#result-and-role
+  note: 固定原向量定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

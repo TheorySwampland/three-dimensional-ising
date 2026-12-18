@@ -1,0 +1,33 @@
+id: defect-pair-critical-bridge-floor
+kind: conclusion
+title: A polynomial floor on the original critical collar
+claim: Retain the four nonnegative nonzero smooth profiles with pairwise disjoint compact supports, the already chosen cubical union \(P\), and its original thick source-excluding collar \(W_R\). Uniformly over every original pair, \(\mathcal L_R(a,b)=\sum_{e\in W_R}\partial_{J_e}\log G_J(a,b)|_{J\equiv\beta_c}\ge cR^{-8}\), and \(\sum_{e\in W_R}\Lambda_{R,e}\ge cR^{-8}\). The actual sourced-plus-vacuum support-bridge expectation has the same floor, and the charged critical tangent floor is \(cR^{-27}\). Auxiliary reflected points estimate homogeneous critical correlations without replacing any original source, window, or staircase. These vanishing powers do not prove a nonvanishing continuum fourth amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md#original-quantity-and-input
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/pair-critical-bridge-floor-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/collective-response-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md#original-quantity-and-input
+  note: 采用 homogeneous critical propagator 上下包络。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md#original-quantity-and-input
+  note: 采用 allocation FKG 构造 reflected difference。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md#original-quantity-and-input
+  note: 采用 actual current-law support-bridge 恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md#original-quantity-and-input
+  note: 通过该稿式 (14) 得 charged endpoint floor。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

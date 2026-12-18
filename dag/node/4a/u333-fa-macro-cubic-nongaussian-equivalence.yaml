@@ -1,0 +1,26 @@
+id: u333-fa-macro-cubic-nongaussian-equivalence
+kind: conclusion
+title: Non-Gaussianity is equivalent to a fixed macroscopic cubic improvement
+claim: 'Within the same conditional actual-law class (P)+(R), p∈(1,2), Theorem §6 identifies three equivalent statements: the body-field law μ is non-Gaussian; some nonnegative separated product bulk packet f and nonzero nonnegative compact smooth plane h have b_f,h≠0; and some fixed odd cubic CP13 with those tests and finite cutoff strictly improves complete microscopic linear prediction along that same actual-law subsequence. This uses the actual same-law analytic fourth kernel and trace. It supplies neither a positive numerical critical amplitude nor existence of a non-Gaussian actual law.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md#6-a-proposed-completeness-theorem-for-cubic-detection
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md#2-exact-inherited-setup
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cubic-boundary-extension.md
+relation_list:
+- type: use
+  target_id: u333-fa-macro-cubic-extension-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md#6-a-proposed-completeness-theorem-for-cubic-detection
+  note: CP17 is the finite-certificate equivalence in this cubic manuscript, not the peer retained-boundary condition also named CP17.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md#61-actual-connected-kernel-bounds-on-a-fixed-plane
+  note: The same-law separated analytic fourth kernel is explicitly adopted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

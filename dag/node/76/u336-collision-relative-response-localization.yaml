@@ -1,0 +1,25 @@
+id: u336-collision-relative-response-localization
+kind: conclusion
+title: Relative cutoff recovery of the collision-supported response
+claim: For the same j≡1 original response coefficient and any 0<ε<1, the explicit first-crossing cutoffs APR27, with T_{R,ε}=O(log R) and fixed u_ε, retain J_{T,u}≥(1−ε)J_R. The associated marked response laws satisfy TV(Phat_{T,u},Phat)≤ε (APR28–30), including the terminal infinity mark. These are specified analytic response laws, not the original unweighted experiment or a spatial confinement event.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-collision-positive-pool-response.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch31-review-collision-response.md
+relation_list:
+- type: use
+  target_id: u336-collision-pool-positive-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-collision-positive-pool-response.md
+  note: APR27–28 使用 APR18/20 的正全尺度衰减下界支付相对误差。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-q-prefix-feedback-and-whole-pool-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-collision-positive-pool-response.md
+  note: §7 APR25–26 明确采用 QPF20/22/27–30 的原 cutoff 与误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u335-nm-hard-gain-nonmonotonicity
+kind: conclusion
+title: 固定 hard 记录的 Gaussian 额外增益可以回升
+claim: 三点零场树的 tanh J_(0A)=9/10、tanh J_(0H)=1/2，目标 X_M=σ₀+Mσ_A，hard 记录 σ_H，完整比例率 q=(1,M,0)/(M+9/10)。取 M=10⁷、t₁=500.000045、t₂=1000.00009，则 J_M(t₂)−J_M(t₁)>10⁻⁶−2·10⁻⁶⁰>0。此例否定一般 hard 记录增益全时间非增，不是否定原 ordered-source native 平均的特殊符号或 NW14 命中曲率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/hard-record-gain-nonmonotonicity.md#1-实际实验和明确有限参数
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-17.md#2-主稿与复核
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-hard-record-gain-nonmonotonicity.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md#3-新的双侧演化预算
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/hard-record-gain-nonmonotonicity.md#5-研究边界与失败记录
+  note: 排除把 GN 双侧演化进一步扩为所有有限铁磁 hard 记录的 J(t) 全时间非增；不否定 GN12、GN14。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

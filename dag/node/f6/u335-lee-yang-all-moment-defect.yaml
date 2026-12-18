@@ -1,0 +1,25 @@
+id: u335-lee-yang-all-moment-defect
+kind: conclusion
+title: 正包络四阶缺陷控制混合 Wick 缺陷
+claim: 沿已有实际 Ising 场极限，任意实 f₁,…,f₂ₙ∈S 及非负共同 Schwartz 包络 g≥maxⱼ|fⱼ| 满足 |W₂ₙ(f₁,…,f₂ₙ)−S₂ₙ(f₁,…,f₂ₙ)|≤binom(2n,4)(2n−5)!! V_g^(n−2)D_g。完整场为中心 Gaussian、每个非负紧支光滑 g 均有 D_g=0、四阶 cumulant 分布恒零三者等价。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md#4-从一个正探针到完整随机场
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-lee-yang-certificate.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md#2-因子分解四阶缺陷与零点
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md#4-从一个正探针到完整随机场
+  note: Lee–Yang 规范乘积和正系数比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md#2-有限-ising-图上的-gaussian-上界
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md#4-从一个正探针到完整随机场
+  note: 仅用有限标签 Gaussian 支配，不需 Riesz 核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

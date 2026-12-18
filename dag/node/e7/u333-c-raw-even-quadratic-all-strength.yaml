@@ -1,0 +1,25 @@
+id: u333-c-raw-even-quadratic-all-strength
+kind: conclusion
+title: The raw even posterior as a centered quadratic linear prediction
+claim: Keep the original full Gaussian source $X$, variance $V$, and complete bulk record $Z_t=\sqrt t\,S+N$. Let $Q_t=E[X^2\mid Z_t]-V$, let $\mathcal L_t$ be the actual best linear predictor of $X$ from the same outputs, and put $p_t=E\mathcal L_t^2$. With the inherited all-strength errors $n_R$ and $h_R$ in AE6, $a_R:=\sup_{0\le t<\infty}E|Q_t-(\mathcal L_t^2-p_t)|^2/V^2\le2h_R+C_{\ell_*}\sqrt{n_R}$ (AE8). On the same stipulated SQ branch with $\delta_R\to0$, $a_R\to0$ and $\sup_{t<\infty}|EQ_t^2/V^2-2(p_t/V)^2|\to0$ (AE9). These are deterministic expected-error suprema over finite strengths, for the complete bulk record; they do not make raw even information vanish or define an infinite-strength channel.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md#1-original-experiment-paid-inputs-and-precise-claim
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-even-quadratic-prediction.md
+relation_list:
+- type: use
+  target_id: u333-c-gaussian-envelope-target-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md#1-original-experiment-paid-inputs-and-precise-claim
+  note: AE6 adopts UT5 for the same full-bulk source and same stipulated SQ branch.
+- type: use
+  target_id: u333-o-all-strength-centered-hessian
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md#1-original-experiment-paid-inputs-and-precise-claim
+  note: AE6 explicitly adopts AH18, the full-bulk centered source-Hessian variance error on the same stipulated SQ branch.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

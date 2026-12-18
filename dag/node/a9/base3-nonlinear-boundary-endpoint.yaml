@@ -1,0 +1,22 @@
+id: base3-nonlinear-boundary-endpoint
+kind: conclusion
+title: Full defect strength window
+claim: For every fixed c>0 and every r_N→∞ with r_N≤N, the entire microscopic strictness correction satisfies sup_{η,|s|≤c/√δ_N}D_η^max(s)→0. On a vanishing-defect branch the window diverges, and uniformly at its positive strengths ∫₀ᵗ(t−s)D_η^max(s)ds=o(t²). For growing t this is a relative quadratic-scale statement; the integral need not tend to zero absolutely. The theorem does not assert that the full conditional susceptibility loss vanishes. For 1≤ℓ≤r≤N under the stated diffuse-source and cubic-interior hypotheses, the finite bound is sup_{η,|s|≤T}D_η^max(s)≤C[(ℓ+1)/(r+1)+m_ℓ²+T²χ_N/N³]. It is uniform in the signed exterior; choosing ℓ=⌊√r⌋ yields fixed-strength disappearance before the stronger defect-strength window.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/nonlinear-boundary.md#full-defect-strength-window
+- research/critical-3d-ising-conformal-limit-3/work/nonlinear-boundary.md#uniform-disappearance-in-growing-cubes
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: base3-current-route-amplification
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/nonlinear-boundary.md#full-defect-strength-window
+  note: 采用 δ_NW_N²/V_N→∞ 扩大 strength 窗口
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/boundary-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/nonlinear-boundary.md#full-defect-strength-window
+  note: 采用实际 signed exterior conditional MGF 框架
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

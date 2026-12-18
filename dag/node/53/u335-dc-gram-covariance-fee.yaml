@@ -1,0 +1,23 @@
+id: u335-dc-gram-covariance-fee
+kind: conclusion
+title: The fourth field derivative also pays initial deletion-covariance fees
+claim: With the same original Π₀ and adapted finite model, let M_C=q(C), τ_C=||B_C||²_HS, K₂=⟨B_C²,B_D⟩/g and K₃=⟨B_C³,B_D⟩/g. The retained fee obeys E[M_C²+τ_C+3M_CK₂+4K₃]≤2+4ρ+8ρ²≤14, and E[(M_C+M_D)²+τ_C+τ_D]≤6+12ρ+18ρ²≤36. The deletion matrices need not be positive semidefinite; no moving-Hessian or exponential-moment conclusion is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md#4-the-retained-original-gram-fee
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction.md#5-rechecking-the-already-paid-dcpt-zero-time-anchor
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-deletion-covariance-fee.md
+  note: DC1–7及复用GM/HM/RP、CJN k=2范围。
+relation_list:
+- type: use
+  target_id: u335-hm-gram-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md#4-the-retained-original-gram-fee
+  note: DC保留HM完整四次导数中更多非负矩阵项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

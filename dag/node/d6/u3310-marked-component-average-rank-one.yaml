@@ -1,0 +1,26 @@
+id: u3310-marked-component-average-rank-one
+kind: conclusion
+title: Increasing component marks retain an averaged deletion-matrix rank-one floor
+claim: In the finite FC class of edge, triangle and chordless-four-cycle blocks joined at single vertices, keep the original fixed-endpoint source-plus-vacuum component law Q_xk with G_xk>0, retaining root k when the endpoints repeat and any nonnegative increasing mark φ. With D_C=G−G̃_(V∖C) and m=E_Qφ, SI6–7 give E_Q[φD_C]⪰m G_·k G_k·, including m=0. Positivity concerns the average, not each D_C; the root k remains fixed. The unmarked version is explicitly credited to PR22/RV10 and the separate nonisolated-root mark is not the whole class.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-intake.md#4-场二阶导数的真实推论和已有归属
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-review.md#3-平均矩阵二阶推论
+  note: Complete independent noncontributor review passes SI6–7 at frozen source blob c8fdb4930ea9cf09ed9be73800077e4991bb9133; subsequent source update is status-only.
+relation_list:
+- type: use
+  target_id: u335-fc-four-cycle-component-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-intake.md#4-场二阶导数的真实推论和已有归属
+  note: SI6 explicitly differentiates the adopted arbitrary increasing-mark FC theorem at zero field; exact FC blob 738ebd9e701914d40cd3644722b098d3dcb59938 at commit 19160e9dede421565ba20ad4490b228bbfda5ea0.
+- type: refer
+  target_id: u335-rv-root-variance-rank-one
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-intake.md#4-场二阶导数的真实推论和已有归属
+  note: Source explicitly credits the unmarked special case; the arbitrary increasing mark is an additional FC-class statement.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

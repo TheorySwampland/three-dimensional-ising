@@ -1,0 +1,22 @@
+id: u337-hg-macroscopic-sparse-array
+kind: conclusion
+title: 固定宏观区域内 a^(−2Δ) 个稀疏孔的稳定性
+claim: 在 H2 下，固定宏观方块及足够大的固定 L，取格点间距 ℓ_a=⌈L a^(−(1−Δ))⌉ 的完整孔阵列。则 ρ(A_a)≤ρ₀<1、|A_a|≈a^(−2Δ)，Cap_{a,f}(A_a)≤C_f a，且 ||(I−Q_{A_a})N_a||₂≤ε_a+C_f(a^(1/2)+a^(2−2Δ))→0，对全部充分小实网格成立。该结论依赖间距，不覆盖同孔数的任意聚集形状。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#7-可核验的几何类尺度及常数
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG28–HG31。
+relation_list:
+- type: use
+  target_id: u337-hg-source-weighted-aperture-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#7-可核验的几何类尺度及常数
+  note: HG31 明确应用 HG24–HG25。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

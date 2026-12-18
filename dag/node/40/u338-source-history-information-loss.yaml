@@ -1,0 +1,25 @@
+id: u338-source-history-information-loss
+kind: conclusion
+title: Non-Gaussian information and genuine source-history variance loss
+claim: For the original variance-one Gaussian probe X_N at every real N≥4, let ν_N be the original ordered source-pair law followed by its genuine terminal parity history, including zero queries and an empty diagonal history. If L_N=E_{ν_N}[1−E_{μ_c^{K_h}}X_N²], the adopted identity is 3−EX_N⁴=3L_N+ε_N with 0≤ε_N≤C(q_a²+a³). Then c_vL_N²≤E_v^±(X_N)≤C_v(L_N+q_a²+a³)²≤C_vL_N²+C_vN^{−2} (NI60). This concerns the original noisy law, not a mixture of deleted spin laws, and proves neither a positive liminf nor convergence of L_N.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md#8-genuine-source-history-loss-in-the-original-gaussian-normalization
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-information-response-batch-14.md
+relation_list:
+- type: use
+  target_id: u338-positive-observed-source-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md#8-genuine-source-history-loss-in-the-original-gaussian-normalization
+  note: Combine NI54 with the separately attributed original SP21 identity.
+- type: use
+  target_id: u3310-pair-history-fourth-deficit-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md#8-genuine-source-history-loss-in-the-original-gaussian-normalization
+  note: NI59 explicitly adopts SP21 with all queried-edge deletions and the fixed-source completion at its cited immutable pin.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

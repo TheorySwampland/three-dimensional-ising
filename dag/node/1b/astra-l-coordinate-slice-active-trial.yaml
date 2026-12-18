@@ -1,0 +1,23 @@
+id: astra-l-coordinate-slice-active-trial
+kind: conclusion
+title: An actual queried slice supplies a legal active endpoint with an unqueried ray
+claim: Choose the coordinate of maximal original endpoint separation and, in each queried-trace slice, the vertex maximal in another coordinate. ST3–6 give an actual active vertex z_β(n), an entire unqueried outward ray and |z_β(n)−z_β(l)|∞≥|n−l|. Map each actual query root to its own slice and retain p_β(n)=j_β^(−1)Σ_xy,kπ(x,y)h_β(x,y,k)1_((u_k)_i=n). The legal odd trial a(z_n)=√V p_β(n)/m_H(z_n) has overlap √V and exact covariance cost C_β=VΣ_np_np_lG_H(z_n,z_l)/(m_nm_l). The available slice count does not imply that these conditional labels are spread out.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md#1-same-original-completion-and-conditional-labels
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md#2-a-coordinate-preserving-active-endpoint-map-on-the-actual-trace
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md#3-the-legal-normalized-block-and-its-exact-cost
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p40-original-trial-and-source-costs.md
+  note: 'P40 ST1–9: coordinate-preserving actual endpoint map and conditional-label trial.'
+relation_list:
+- type: use
+  target_id: astra-l-completed-mismatch-odd-trial
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md#3-the-legal-normalized-block-and-its-exact-cost
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

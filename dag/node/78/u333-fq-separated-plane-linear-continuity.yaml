@@ -1,0 +1,25 @@
+id: u333-fq-separated-plane-linear-continuity
+kind: conclusion
+title: Linear prediction from finitely many separated microscopic planes
+claim: In the actual critical free Ising state on ℤ³, retain the original full Gaussian normalizer λ_R and the prescribed SQ list. Fix a Schwartz profile φ and M integer plane heights h_j,R with h_j,R/R→s_j, |s_j|≤A and |s_j−s_k|≥d>0. Along any actual NKO kernel subsequence, projection onto the closed real linear span of all spins on these planes satisfies ‖Π_h,R X_R,φ‖₂²/(R³λ_R)→J_s,φ=∫b_s* A_s†b_s and the residual tends to v_φ−J_s,φ (MPC3–MPC4). For the original Gaussian, c≤‖X_R−Π_h,RX_R‖₂²/V_R≤1−c uniformly at every sufficiently large SQ radius and every bounded separated configuration (MPC5). Coalescing planes, growing M, varying orientations and nonlinear records are not covered.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-microscopic-plane-linear-continuity.md#1-statement-and-exact-original-normalization
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-microscopic-plane-linear-continuity.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-plane-conditional-gaussian-rigidity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-microscopic-plane-linear-continuity.md#2-inputs-actually-used-from-hpc-and-fpg
+  note: HPC完整谱/真实plane marginal与tails。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-parallel-plane-projection-gap.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-microscopic-plane-linear-continuity.md#6-gaussian-floor-quantifiers-and-the-remaining-gap
+  note: FPG连续极限residual floor。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

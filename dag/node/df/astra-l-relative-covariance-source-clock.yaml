@@ -1,0 +1,22 @@
+id: astra-l-relative-covariance-source-clock
+kind: conclusion
+title: A relative-covariance clock has a proper source-weighted budget
+claim: For any legitimate original observation σ≤T, let κ_k=G_Hk(x,y)/G₀(x,y), Δκ_k=κ_k−κ_(k+1), and 0<ρ<1. AC5 gives the pathwise clock Σ_(k<σ)1_(κ_k≥ρ)Δκ_k/κ_k≤1+log(1/ρ), including one possible downward overshoot. The proper finite first-shift density transfers this to E_PΣR₁,k1_(κ_k≥ρ)Δκ_k/κ_k≤c[1+log(1/ρ)], c=3−2δ. A predictable [0,1] mask is allowed; an initial event A replaces c by Γ(A). No first-likelihood band, Gaussian query-count interpretation or expected lifetime is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-retained-amplification-clock.md#1-original-law-normalization-and-existing-proper-measure
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-retained-amplification-clock.md#2-deterministic-relative-covariance-clock-including-its-overshoot
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p31-amplification-and-crossing.md
+  note: 'P31 AC4–6: original relative covariance and its explicit +1 overshoot.'
+relation_list:
+- type: use
+  target_id: astra-l-proper-prefix-entropy-chain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-retained-amplification-clock.md#1-original-law-normalization-and-existing-proper-measure
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

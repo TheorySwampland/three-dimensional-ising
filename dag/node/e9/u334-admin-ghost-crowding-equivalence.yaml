@@ -1,0 +1,26 @@
+id: u334-admin-ghost-crowding-equivalence
+kind: conclusion
+title: 固定强度的真实 ghost 拥挤与原第四亏损双向可比
+claim: 有限零场铁磁图上保持非零非负源，V=EM_w²、D=−κ₄(M_w)、δ=D/(2V²)、t=Vh²。实际 ghost 记录在完整组件拥挤时输出 cemetery，否则均匀排序两腿组件并保留真实有序端点；与没有 cemetery、端点律为原 p_H 的 MarkedPoisson(t,p_H) 比较，有 δt²e^(−t)/3≤P_h(E_≥4)≤TV(actual ghost record,MarkedPoisson(t,p_H))≤min{1,δt²/2}（I10.1）。任意固定 t>0 时两种偏离量与 δ 双向线性可比；真实拥挤概率的统一正下界等价于原亏损统一正下界，但这里没有取得该绝对正下界。固定实尺度完整 Gaussian 源先取有限外盒极限；不构造额外无限组件过程，也不比较另一 retained-cover 量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-10.md#一个直接推论拥挤记录与原亏损双向可比
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-10.md#一个直接推论拥挤记录与原亏损双向可比
+  note: I10.1 由 root 提出，green 独立复算全部系数、外部权及事件后通过；不改变五个冻结主稿。
+relation_list:
+- type: use
+  target_id: u334-n4-positive-ghost-component-expansion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-10.md#一个直接推论拥挤记录与原亏损双向可比
+  note: I10.1 explicitly keeps the single four-leg positive activity with its full vacuum complement.
+- type: use
+  target_id: u334-n4-actual-marked-ghost-poisson-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-10.md#一个直接推论拥挤记录与原亏损双向可比
+  note: The same complete marked-record TV upper bound is retained; only the lower side and fixed-strength equivalence are added.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

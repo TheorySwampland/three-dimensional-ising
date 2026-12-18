@@ -1,0 +1,26 @@
+id: u337-e-optimal-microscopic-plane
+kind: conclusion
+title: H2 下完整微观平面的最优线性预测极限
+claim: 仅假设 H2，任意实 Schwartz bulk f 对完整微观平面自旋线性闭包的投影能量 L_a(f)→LS5 的 Riesz 投影 L_Δ(f)。严格上半空间 compact smooth f 的已知 fractional Poisson decoder 还在 L² 中渐近最优；该 decoder 本身非新结果，新增的是完整平面上确界的上界通过。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md#1-model-and-main-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#1-original-objects-weights-and-imported-statements
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-linear-screening.md
+relation_list:
+- type: use
+  target_id: u337-e-bulk-to-directional-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md#1-model-and-main-theorem
+  note: 采用 BS 的点态/谱 envelope 与 trace covariance。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md#1-model-and-main-theorem
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

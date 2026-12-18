@@ -1,0 +1,25 @@
+id: defect-endpoint-diffusion
+kind: conclusion
+title: Diffuse conditional endpoint law
+claim: |-
+  For the original four-source current mixture with weights w_i,R=b_R f_i(·/R), conditioned on joining of its two source pairs, define each endpoint marginal by the normalized sum of the original weights times Q(x₁,x₂,x₃,x₄)=−U₄≥0. For every ε>0, max_i sup_x π_i,R(x)≤C_εR^(−3+ε) for sufficiently large R, independently of b_R. Consequently π_i,R(B(z,r))≤C_ε(r+1)³R^(−3+ε), and balls of radius R^(1−δ) have probability at most C_δR^(−2δ). These estimates do not assert a bounded macroscopic limiting density or independence of endpoints in the same current configuration; no positive normalized fourth-cumulant limit is assumed.
+
+  For each conditioned endpoint marginal, sup_xπ_(i,R)(x)=R^(−3+o(1)) and Σ_xπ_(i,R)(x)²=R^(−3+o(1)); its Shannon entropy is 3 log R+o(log R). These statements concern the normalized source endpoint conditioned on joining and do not imply that any macroscopic weak limit is nonatomic.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/endpoint-diffusion.md#result
+- research/critical-3d-ising-conformal-limit-defect/work/endpoint-diffusion.md#size-and-entropy-of-the-endpoint-law
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/endpoint-ballmass-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-localization.md#statement
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/endpoint-diffusion.md
+  note: 采用固定尺度 polynomial source-star lower bound。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

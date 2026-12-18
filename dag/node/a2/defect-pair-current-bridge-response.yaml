@@ -1,0 +1,25 @@
+id: defect-pair-current-bridge-response
+kind: conclusion
+title: 原 two-point log response 等于 current support-bridge 数
+claim: 有限原 sourced current 加独立 vacuum current，∂_{J_e}logG(a,b)=(1−t_e²)/t_e·P(e 为 source-separating physical support bridge)，保留 vacuum 偶 multiplicity 的 cosh 因子。原 tangent cooling 中 −∂_u logG=E N_W。固定 R 的实际 cooled current law 和完整 finite-root-record TV 极限识别临界原权和；critical 外盒近似误差 CR⁵/L。源路径跨 collar 本身不保证 union support bridge。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md#the-support-bridge-numerator
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/pair-current-bridge-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md#the-support-bridge-numerator
+  note: 使用原 normalized pair weights 和不变 cooling coordinate。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md#the-support-bridge-numerator
+  note: 原 thermal barrier 经同路径积分给 CB18 的 logR 质量，未移到初始点。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

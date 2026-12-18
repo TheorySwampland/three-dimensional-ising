@@ -1,0 +1,25 @@
+id: u334-white-noise-exclusion-equivalence
+kind: conclusion
+title: 白噪声排除与全尺度增长的等价条件
+claim: 针对同一实际临界模型，下列条件等价且仍待证明：单位白噪声 W∉K；每个 P∈K 的 c_P=0；至少一对（等价每一对）固定非零非负紧支光滑分离探针满足全尺度协方差 liminf>0；至少一个（等价每个）b>1 满足 liminf Γ_{⌊bL⌋}²/(b³Γ_L²)>1；lim_{ε↓0}limsup_{L→∞}χ_{⌊εL⌋}/χ_L=0。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md#5-白噪声排除与全尺度增长的等价条件
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-tangent-constraint.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md#5-白噪声排除与全尺度增长的等价条件
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-point-kernel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md#5-白噪声排除与全尺度增长的等价条件
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

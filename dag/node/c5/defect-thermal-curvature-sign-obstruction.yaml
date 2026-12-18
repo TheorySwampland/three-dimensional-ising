@@ -1,0 +1,21 @@
+id: defect-thermal-curvature-sign-obstruction
+kind: conclusion
+title: Finite thermal paths have no universal curvature sign
+claim: Finite cubic subgraphs with four distinct source leaves and varied edges away from those leaves give both signs of Q'' and both signs of (log Q)'' in the physical coupling. For a four-cycle cooled by t=t₀e^{−τ}, Q_τ=8ct₀⁴e^{−4τ}/(1+t₀⁴e^{−4τ})² and (log Q_τ)''=−32p_τ(1−p_τ)<0. This path is not log-convex or completely monotone. These finite calibrations do not assert a curvature sign for the homogeneous critical shell.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#curvature-calibration
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response-review.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#exact-endpoint-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#curvature-calibration
+  note: Removing the vacuum correction by a universal convexity, logarithmic-curvature, or complete-monotonicity assertion for the thermal four-point-deficit path.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u339-fourth-order-variance-transfer
+kind: conclusion
+title: 二阶变化支付线性四阶转移
+claim: 有限零场铁磁有序耦合与有序正源，v>0、q=v/V，采用已审第四 Ursell 单调性得 q²K_-≤K_+≤q²K_-+3(1-q²)，|K_+-K_-|≤min{2,6(1-q)}。有共同正包络的有符号四混合矩/累积量亦可控；不宣称分别规范 K 或首零点单调。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/fourth-order-transfer.md#2-a-fourth-order-interval-controlled-only-by-the-second-order-change
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-fourth-order-transfer.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/fourth-order-transfer.md#2-a-fourth-order-interval-controlled-only-by-the-second-order-change
+  note: FT1 明确采用有限第四 Ursell 耦合单调性，保留重复标记。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

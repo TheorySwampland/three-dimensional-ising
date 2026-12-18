@@ -1,0 +1,28 @@
+id: u336-fk-fourth-geometry
+kind: conclusion
+title: Conditional fourth moments of the FK source geometry
+claim: 'Given (q,Ω), independent fair FK-component signs give the conditional moments (FG6), retaining the fourth cluster-mass correction H. With V=Var_Bρ, R=E_B r̂² and h=E_BH, averaging gives δ=R−V=h−3V/2, h=R+V/2, and 1−E(ρ₊ρ₋)=δ. Also Varρ₊=Varρ₋=δ+2V. The positive statistic h is the original augmented-source expectation of W_{D_*}²/C, and Varρ≤Kδ is equivalent to h≤(1+3K/2)δ; a lower bound on h alone has the wrong direction. The extra conditional FK variances agree: Var(rho|q)=Var(rhat|q) (FG12). Writing v(q)=Var(rho|q), the sector deficit satisfies D_sect(q)=2E(H|q)−3v(q)>=0 and E D_sect=2delta+3Var(m) (FG15). Sector positivity therefore retains the common even fluctuation.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md#2-conditional-fourth-moments
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md#3-the-added-fk-variance-cancels-from-the-deficit
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-fourth-geometry-review.md
+relation_list:
+- type: use
+  target_id: u336-hidden-mark-current-fk-output
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md#1-original-law-source-normalization-and-observed-record
+- type: use
+  target_id: u336-fk-two-square-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md#2-conditional-fourth-moments
+- type: use
+  target_id: u336-fk-conditional-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md#3-the-added-fk-variance-cancels-from-the-deficit
+  note: 只用于实际临界条件独立与点态扇区延拓；有限恒等式自足。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

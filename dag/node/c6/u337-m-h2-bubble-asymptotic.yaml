@@ -1,0 +1,29 @@
+id: u337-m-h2-bubble-asymptotic
+kind: conclusion
+title: Conditional full-tail and bubble asymptotics
+claim: For the original critical nearest-neighbor free state, assume H2 at fixed c>0 and 1/2<Delta<1 for every compact smooth test pair along all positive real meshes. Then sup_(|x|>=M)|c^2 |x|^(2Delta)G(x)-1|->0, and necessarily Delta<=3/4. The raw Euclidean bubble sum_(|x|<=R)G(x)^2 is [4pi c^-4/(3-4Delta)] R^(3-4Delta)(1+o(1)) for Delta<3/4, and 4pi c^-4 log R (1+o(1)) at Delta=3/4, along every real R->infinity. An O(1) error is not asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/h2-critical-bubble-window.md#3-conditional-theorem
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-h2-critical-bubble-window.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/h2-critical-bubble-window.md#2-the-two-adopted-inputs-and-their-scope
+  note: BS7–8 的 compact off-origin 全方向格点两点收敛。
+- type: use
+  target_location: https://arxiv.org/html/2404.05700v2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/h2-critical-bubble-window.md#2-the-two-adopted-inputs-and-their-scope
+  note: Duminil-Copin–Panis Theorem 1.8 的原 d=3 critical free bubble 无穷。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/h2-critical-bubble-window.md#1-original-law-normalization-and-the-bubble-being-measured
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

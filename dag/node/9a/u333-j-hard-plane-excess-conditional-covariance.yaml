@@ -1,0 +1,26 @@
+id: u333-j-hard-plane-excess-conditional-covariance
+kind: conclusion
+title: Whole-plane excess as a conditional covariance
+claim: For the whole Gaussian plane and a fixed real Lipschitz function F_R of finitely many normalized Schwartz-field tests supported in the strict positive half-space, retain PC/QT's already chosen joint bulk/trace limit and the same target class. PD's actual microscopic conditional product gives P_H(R)=E[F_R theta F_R]; the uniform fourth moments pass this to E[F_infinity theta F_infinity]. Reflection fixes the trace, so the two reflected conditional means given that trace agree. Thus PC's excess is X=E[F_infinity theta F_infinity]−E[E(F_infinity|T)^2]=E Cov(F_infinity,theta F_infinity|T)≥0, and 0≤D_G=D_E≤X. The lattice product does not prove conditional independence given the macroscopic trace. PD's fixed-local-set half-space limit supplies no uniform finite-trace approximation as R changes; a compact observed patch must retain the unrevealed rest of the plane.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-2026-10-08-cavity-and-plane-interface.json
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-2026-10-08-cavity-and-plane-interface.json
+  note: JSON pointer /posted/body, section 2, records the PD–PC integration after the author's bounded complete reading of the peer FH/PC author and review texts. It is a communication-archive application, with no separate independent review of this combined statement.
+relation_list:
+- type: use
+  target_id: u333-fq-plane-deletion-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-2026-10-08-cavity-and-plane-interface.json
+  note: /posted/body §2 explicitly uses PD's actual microscopic whole-plane conditional-product identity.
+- type: use
+  target_id: u334-b-hard-to-trace-excess
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-2026-10-08-cavity-and-plane-interface.json
+  note: /posted/body §2 explicitly identifies PC's excess on PC/QT's already chosen common bulk/trace limit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

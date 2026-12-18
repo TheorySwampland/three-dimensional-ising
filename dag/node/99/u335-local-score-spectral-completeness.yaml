@@ -1,0 +1,25 @@
+id: u335-local-score-spectral-completeness
+kind: conclusion
+title: 局部 score 矩层次穷尽最大动态接触
+claim: 实际正谱矩由有限局部 Gibbs 期望给出且有阶乘界；正幂 Gram 投影预算 τ_d 单调趋于 τ∞=κ−ν({0})，所有固定局部 score 也不超过此量。可选足够慢的局部次数在原配置全实尺度抽出 τ∞ 白噪声及全部固定矩，紧支正间隙 OS-null 可逐尺度精确保持；零谱原子仍未排除。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#5-层次恰好穷尽最大动态-gaussian-预算
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-slow-spectrum-response.md
+relation_list:
+- type: use
+  target_id: u335-local-score-gaussian
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#5-层次恰好穷尽最大动态-gaussian-预算
+  note: 有限 Gram 分拆。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#5-一个实际慢谱测度
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#5-层次恰好穷尽最大动态-gaussian-预算
+  note: 同一 τ∞/q∞ 定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

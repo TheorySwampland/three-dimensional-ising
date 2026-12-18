@@ -1,0 +1,66 @@
+id: base2-native-local-mass
+kind: conclusion
+title: Local quantile
+claim: |-
+  Retain assumptions (1) and (3) of [the offcritical mass theorem](native-offcritical-mass.md#assumption-and-conclusion), in addition to the support condition above. That theorem gives a constant \(c>0\) such that, for sufficiently large \(N\),
+
+  \[
+  Q_N(|\xi|\ge c m_N)\ge\frac12,
+  \qquad
+  m_N=
+  \begin{cases}
+  N^p,&1<p<3/2,\\
+  N^{3/2}/\log N,&p=3/2.
+  \end{cases}
+  \tag{3}
+  \]
+
+  Here \(|\xi|\) counts occupied parity edges of the marked component, not all induced lattice edges on its vertices. Combining (1) and (3) by a union bound proves
+
+  \[
+  \boxed{Q_N(C\subset D_{LN},\ |\xi|\ge c m_N)
+  \ge\frac12-\rho_L.}
+  \tag{4}
+  \]
+
+  Summing (2) over these records also gives
+
+  \[
+  \boxed{Q_{N,L}(|\xi|\ge c m_N)
+  \ge\frac{V_N}{V_{N,L}}\left(\frac12-\rho_L\right)
+  \ge\frac12-\rho_L}
+  \tag{5}
+  \]
+
+  whenever \(\rho_L\le1/2\). Choose one fixed integer \(L\) with \(\rho_L\le1/4\), before taking \(N\to\infty\). The infinite law and the correctly normalized free-box law then both have local mass at least \(c m_N\) with probability at least \(1/4\). In the infinite law the event in (4) also requires the *entire* marked component to stay in the box. No conditioning on that event changes the source law in (4) or (5).
+
+  Since the lattice degree is six, \(|\xi|\le3|C|\). Both conclusions imply vertex-mass quantiles with threshold \(c m_N/3\), and local first-moment lower bounds of the same order. Thus the earlier lack of fixed-scale localization below \(p=3/2\) is removed for these mass estimates. The endpoint logarithm remains.
+
+  The source is supported in Λ_N and retains the offcritical theorem’s critical power-envelope, divergent-susceptibility, ||w_N||₂²≤CN³ and V_c(w_N)≥cN^(6−p) assumptions. Separately, for w_N(x)=f(x/N) with fixed nonzero nonnegative smooth f supported in [−1,1]³ and two-sided critical powers, conditional decoration proves the same-order localized vertex-mass quantile directly at the original critical coupling. It uses no offcritical attenuation, and its positive probability constant need not be one quarter.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md#local-quantile
+- research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#direct-mass-quantile-at-the-original-coupling
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass-review.md
+  - research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity-review.md
+  note: 主来源复核范围为质量局域化；直接临界替代证明另见 native-decoration-capacity-review.md 的 Convolution and quantile。
+relation_list:
+- type: use
+  target_id: base2-native-global-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md#local-quantile
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md#localization-input
+  note: 原稿精确完整记录局域化输入。
+- type: use
+  target_id: base2-decoration-upper
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#direct-mass-quantile-at-the-original-coupling
+  note: 补充来源的直接临界证明采用条件装饰上界；不是较早次临界证明的前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

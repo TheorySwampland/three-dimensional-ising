@@ -1,0 +1,25 @@
+id: defect-critical-parity-decoder-separation
+kind: conclusion
+title: Separation of the fixed critical parity decoder on the original staircase
+claim: On the unchanged source-excluding collar, \(|W_R|\asymp R^3\) and \(s_R\ge\beta_c/(2R)\). Reconstructing the original endpoint source law through the fixed critical vacuum conditional kernel \(K_0\) gives total-variation error at least \(1-e^{-\kappa_\Omega R}\to1\); both reconstruction KL divergences and both source entropy gaps are at least \(4\kappa_\Omega R\). The normalized-coordinate Fisher gap is at least order \(R\), and the physical-cooling-coordinate gap is at least order \(R^3\). The weak initial interval remains compatible with this endpoint obstruction. These bounds do not exclude arbitrary parameter-adapting reconstruction kernels.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-conditional-information-floor.md#original-cooling-staircase
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-conditional-information-floor-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-conditional-information-floor.md#original-cooling-staircase
+  note: 采用原 collar、staircase 及其 s_R 下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-conditional-information-floor.md#original-cooling-staircase
+  note: 使用原 source family 和同 endpoint law 的 reconstruction identities。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

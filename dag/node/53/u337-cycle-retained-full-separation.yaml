@@ -1,0 +1,25 @@
+id: u337-cycle-retained-full-separation
+kind: conclusion
+title: 固定正耦合简单环区分真空修复与全响应
+claim: VCC9–22：长度 m 的固定正耦合路径添固定正 chord，两个固定端点源，真实真空修复均值=保留边响应且规范后→0；全插入补偿和完整饱和预算规范后保持正极限。所有 0≤χ≤1 的 VC selector 联合 witness 同时→0，尖锐系数尾最优预算恰等于全补偿。故有限图类中全响应不受修复均值的趋零模量控制；不是原 FCS 完整分量删除的反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-cost-retained-response-cycle-calibration.md#3-exact-repair-retained-response-and-full-response
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-vacuum-cost-retained-response-cycle-calibration.md
+relation_list:
+- type: use
+  target_id: u337-coefficient-tail-saturation-boundary
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-cost-retained-response-cycle-calibration.md#3-exact-repair-retained-response-and-full-response
+  note: §4 采用 PPS/CTS 两种实际系数尾预算定义并精确优化。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-cost-retained-response-cycle-calibration.md#3-exact-repair-retained-response-and-full-response
+  note: §3 使用 GR 真奇偶修复观测量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

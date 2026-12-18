@@ -1,0 +1,23 @@
+id: u338-quadratic-low-parity-exploration
+kind: conclusion
+title: The exploratory quadratic low-parity budget
+claim: For fixed even A in the fresh free graph, the complete minimum matching of all A-odd clusters satisfies E_Hm_A≤2∑_{a<b∈A}F_H^w(a)F_H^w(b)≤|A|(|A|−1)F_{*,E}(w)² (LC2). Keeping the actual vacuum marginal, its sector |∂B|≤m has Mcal_K^{≤m}≤m(m−1)F_{*,E}(w)² (LC3), uniformly in finite K. Under the original Gaussian history this sector tends to zero for m_N=o(√N) (LC4). This author exploration proves no positive unweighted large-boundary probability or upper bound on the true response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/exploration-low-parity-cost-after-batch-36.md#2-the-entire-bounded-parity-sector-of-the-actual-pm-mixture
+topic_list:
+- current
+verification:
+  status: no_check
+relation_list:
+- type: use
+  target_id: u338-fresh-two-cluster-product-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/exploration-low-parity-cost-after-batch-36.md#2-the-entire-bounded-parity-sector-of-the-actual-pm-mixture
+  note: LC2 explicitly applies the earlier LC1 finite fresh two-cluster inequality, now also represented by its PMB8 rederivation.
+- type: use
+  target_id: u338-vacuum-parity-conditioned-outside-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/exploration-low-parity-cost-after-batch-36.md#2-the-entire-bounded-parity-sector-of-the-actual-pm-mixture
+  note: The low-parity sum retains PM’s actual q_K normalizer and original history law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

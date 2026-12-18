@@ -1,0 +1,27 @@
+id: u338-original-vacuum-count-lower-tail
+kind: conclusion
+title: Original Gaussian histories and vacuum labels have quantitative lower tails
+claim: For the unchanged Gaussian history prior ν_N and joint vacuum-label law Q_N, all real N≥4 satisfy ν_N(b(K_h)≤B)≤min{1,C_b(1+B)²/Γ_N} and Q_N(k≤m)≤min{1,C_k(1+m)²/Γ_N} (VI27,32). The genuine empty diagonal has mass Θ(Γ_N^{−1}), and Q_N(k=0) has the same order without being the same event (VI29,34). For X=b or k, E(1+X)^{−α} is O(Γ_N^{−α/2}) for α<2, O((1+logΓ_N)/Γ_N) for α=2, and Θ(Γ_N^{−1}) for α>2 (VI36). Both counts tend to infinity in their actual unweighted probabilities; no history-size moment is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#8-actual-joint-label-lower-tails-and-negative-moments
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#6-what-the-original-completed-history-forces-geometrically
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#7-gaussian-source-displacement-and-the-actual-diagonal-mass
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-vacuum-parity-interface-batch-39.md
+relation_list:
+- type: use
+  target_id: u338-vacuum-parity-interface-count
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#8-actual-joint-label-lower-tails-and-negative-moments
+  note: VI32–36 use the actual conditional vacuum count bound and the original geometric displacement bound.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#7-gaussian-source-displacement-and-the-actual-diagonal-mass
+  note: VI23 adopts PB28–31’s unchanged Gaussian field/variance estimates.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

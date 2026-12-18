@@ -1,0 +1,63 @@
+id: base-current-conditioned-mass-rarity
+kind: conclusion
+title: Conditional current mass and event rarity
+claim: |-
+  Equation (5) immediately gives the all-graph form of the tree appendix's conditional-mass bound:
+
+  \[
+  \boxed{
+  Q^{\mathcal E}(v\in C)\le\frac{4F_vD_v}{U},\qquad
+  E_{Q^{\mathcal E}}
+  \sum_{v:f_v>0}\frac{f_v}{F_v}\mathbf1_{\{v\in C\}}
+  \le4.
+  }
+  \tag{11}
+  \]
+
+  Here \(F_v\ge f_v>0\) wherever it appears in a denominator, and multilinearity gives \(\sum_vf_vD_v=U\). For any set \(B\subseteq\{f>0\}\), this implies
+
+  \[
+  E_{Q^{\mathcal E}}|C\cap B|
+  \le4\sup_{v\in B}\frac{F_v}{f_v}.
+  \tag{12}
+  \]
+
+  For example, suppose the graph is a free box in \(\mathbb Z^3\), \(G(x,y)\le C(1+|x-y|)^{-p}\) for \(0<p<3\), and \(f\le C_1b_N\) is supported in a box of side \(O(N)\). If \(f\ge c_1b_N\) on \(B_N\), then \(F_v\le C_2b_NN^{3-p}\) and
+
+  \[
+  E_{Q^{\mathcal E}}|C\cap B_N|\le C_3N^{3-p}.
+  \tag{13}
+  \]
+
+  The constant is independent of the exhaustion box. This controls the mass inside the region where the test has a positive lower bound. It does not control excursions outside its support.
+
+  The second inequality is weighted Jensen, using \(\sum_vf_vF_v=\chi\). Let \(m=|\{f>0\}|\), and let \(p_{\mathcal E}=U/(2\chi^2)\) be the weighted source-current connection probability. GKS and Cauchy–Schwarz give \(\chi\ge\sum_vf_v^2\ge(\sum_vf_v)^2/m\), hence
+
+  \[
+  \boxed{
+  p_{\mathcal E}\ge
+  \frac{3\chi}{4(\sum_vf_v)^2}\ge\frac{3}{4m},
+  \qquad
+  -\log p_{\mathcal E}\le\log\frac{4m}{3}.
+  }
+  \tag{15}
+  \]
+
+  For \(m\ge2\), this improves the elementary \(3\log m\) rarity bound used in the earlier full-current and parity budget arguments; the two bounds can always be combined by taking their minimum. Those obstruction conclusions remain valid with the stronger bound. For a broad positive smear satisfying \(\chi/(\sum f)^2\asymp N^{-p}\), as follows from a two-sided macroscopic power-law covariance, (15) gives \(p_{\mathcal E}\ge cN^{-p}\). It does not give a positive scale-independent lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md#conditional-mass-and-event-rarity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md#review
+relation_list:
+- type: use
+  target_id: base-all-graph-current-visitation
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md#conditional-mass-and-event-rarity
+  note: 直接用访问质量非负性及加权求和。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

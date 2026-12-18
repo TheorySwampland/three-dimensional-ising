@@ -1,0 +1,25 @@
+id: defect-slab-boundary-score-entropy
+kind: conclusion
+title: Weighted slab likelihood and entropy bounds
+claim: Let two deterministic zero-field nearest-neighbor coupling fields on Z³ satisfy |κ_e^i|≤β_c and differ only on a transverse row, by increments d_j. For the complete physical slab |z|≤h, set Ω_h(d)=2∑|d_j|w_h(j), with w_h(j)=1 inside the slab and m_c(|j|−h−1) outside. If Ω_h(d)<∞, the canonical slab laws are equivalent with log-density oscillation and absolute value at most Ω_h(d); each directed entropy is at most min{Ω_h(d),Ω_h(d)²/8}.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/slab-boundary-score-entropy.md#weighted-statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/slab-boundary-score-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/even-response-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-boundary-score-entropy.md#finite-region-conditional-bound
+  note: 有限 DLR 条件证明采用 even-boundary common-mixture 引理。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-boundary-score-entropy.md#weighted-statement
+  note: 无限允许 profile 用 canonical 局域稳定性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-fa-capacity-record-obstruction
+kind: conclusion
+title: Conditional capacity loss on the actual snake records
+claim: On the complete snake records E_R^s, s=0,1, AC12 gives Cap_R^F(C)=Cap_R^F(K_R)≥c₀ and E[Cap_R^F(T) | E_R^s]≤3τ_R≤C/R, with constants independent of real R≥1. No fixed c>0 can make E[Cap_R^F(T) | C,N]≥c Cap_R^F(C) hold almost surely at every sufficiently large scale under the original law, even with the complete feasible marked-pair sum inside the conditioning. This is a conditional, not an averaged, assertion. AC15 also gives Q_R(Cap_R^F(T)≥η | E_R^s)≤C exp(−cηR). The experiment retains the original critical three-dimensional free covariance and full Gaussian source. Each specified snake-record event has strictly positive probability at fixed scale but at most C exp(−cR³). The rare conditional obstruction therefore does not rule out an original-law averaged capacity comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-cubic-allocation-capacity-obstruction.md#3-exact-conditional-allocation-and-source-contraction
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-cubic-allocation-capacity-obstruction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-cubic-allocation-capacity-obstruction.md#3-exact-conditional-allocation-and-source-contraction
+  note: AC8 明确采用旧 CI18 的固定完整记录分配核；未将两种原颜色识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: defect-hadamard-local-ginibre-obstruction
+kind: conclusion
+title: The Hadamard replica base lacks the needed local Ginibre positivity
+claim: The one-site Hadamard four-replica base is half the uniform law on the eight points ±2e_i and half the uniform law on the eight unit-cube points whose coordinate product is positive. Its raw monomial moments are nonnegative and the actual diagonal graph interaction gives E_κ[a_xb_yc_uD_v]=−U_κ/4. Yet for M=abcD, Cov(M,a⁴)=−3/4 and Cov(M,a^(2r))=1/4−2^(2r−4)<0 for r≥2; also Cov(a²,b²)=−1/2. Thus raw-moment positivity does not justify a generic monomialwise local Ginibre normalization argument. The offending isolated tilt lies outside the grouped diagonal graph interaction, so this obstruction does not refute the signed Ursell comparison; direct unnormalized numerator domination alone retains the partition loss R_κ^(−4).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface.md#exact-local-obstruction-in-the-hadamard-representation
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface-review.md
+  note: The independent review certifies the algebraic interface and local obstruction; it does not certify the general comparisons, which this source explicitly attributes to the later clock theorem.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface.md#a-fourth-ursell-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface.md#exact-local-obstruction-in-the-hadamard-representation
+  note: Normalizing the Hadamard positive-numerator expansion by asserting unrestricted local Ginibre covariance positivity of every positive monomial.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

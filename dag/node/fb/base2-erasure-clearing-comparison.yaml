@@ -1,0 +1,61 @@
+id: base2-erasure-clearing-comparison
+kind: conclusion
+title: Finite source comparison
+claim: |-
+  Let \(G_H(x,y)=\langle\sigma_x\sigma_y\rangle_H\) on a finite zero-field ferromagnetic Ising graph \(H\), and take a nonnegative source \(U=\sum_xw_x\sigma_x\). Let \(\Pi\subset H\) be nonempty and finite. Independently of the spins, reveal each vertex of \(\Pi\) with probability \(p\in[0,1]\). The observation is the complete record \((B,\sigma_B)\), including its random mask. Write
+
+  \[
+  F_z=\mathbb E_H[U\sigma_z],\qquad
+  A_U=\sum_{z\in\Pi}F_z^2,\qquad
+  \kappa_\Pi=\max_{z\in\Pi}\sum_{\substack{v\in\Pi\\v\ne z}}G_H(z,v).
+  \tag{1}
+  \]
+
+  For a deterministic observed set \(B\), use the exact quantities inherited from [current-hit-prediction.md, (12)–(15)](../../critical-3d-ising-conformal-limit/work/current-hit-prediction.md#nonnegative-linear-target-and-union):
+
+  \[
+  P_U(B)=\mathbb E_H[\mathbb E_H(U\mid\sigma_B)^2],\qquad
+  H_U(B)=w^{\mathsf T}\bigl(G_H-\mathbb E_H^{0,0}G_{D(B)}\bigr)w,
+  \qquad S_U(B)=H_U(B)-P_U(B)\ge0.
+  \tag{2}
+  \]
+
+  Here \(D(B)\) is obtained by clearing every component of two independent full sourceless currents that touches \(B\), as in the companion note; missing source coefficients are zeroed. The current expectation defining \(H_U(B)\) is separate from the actual spin observation defining \(P_U(B)\). A bar denotes averaging over the independent mask, for example \(\overline P_U=\mathbb E_B P_U(B)\). The inverse-partition remainder in the inherited identity is retained in \(S_U\); it is not set to zero.
+
+  The finite comparison is
+
+  \[
+  \boxed{
+  \frac{pA_U}{1+p\kappa_\Pi}
+  \le\overline P_U\le\overline H_U\le pA_U,
+  \qquad
+  0\le\overline S_U
+  \le\frac{p\kappa_\Pi}{1+p\kappa_\Pi}\,\overline H_U
+  \le\frac{p^2\kappa_\Pi A_U}{1+p\kappa_\Pi}.
+  }
+  \tag{3}
+  \]
+
+  In particular, \(\overline P_U\ge\overline H_U/(1+p\kappa_\Pi)\). All statements concern averages of masses; no bound on a random ratio or on every realized mask is asserted.
+
+  For two positive sources, the corresponding averaged cross remainder is at most p²κ_Π A_(U⁺+U⁻)/[2(1+pκ_Π)]. This is again an average of original masses, not a per-mask or random-ratio comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#finite-source-comparison
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#cross-source-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-batch-9-refresh.md#2-exact-spin-erasure-now-has-a-quantitative-reverse-comparison
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md
+  note: Main review covers (1)–(16); later supplements have their own dated reviews.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#nonnegative-linear-target-and-union
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#finite-source-comparison
+  note: 采用实际 P≤H、非负 partition-ratio remainder 及 singleton/union 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

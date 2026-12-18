@@ -1,0 +1,25 @@
+id: astra-e-integrated-defect-contrast-match
+kind: conclusion
+title: The normalized contrast curves agree after strength integration
+claim: Let B=||(G_ij²)|| on the observed set, F_B(α)=Δ(B_{α/B})/V², and G_B(α)=Δ(√(α/B)X+Z)/V². For 0<T<B/6, ∫₀ᵀ|G_B−F_B|dα≤(7T²/B)D₄/(2V²). Along B_N→∞ the two monotone families have the same Helly subsequential limits at continuity points and in local L¹. Full critical cubic windows give O_T((log N)^(−1/2)) integrated discrepancy; no pointwise discrepancy or unique field limit is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-preserving-channel-order.md#5-integrated-scale-matching-without-an-information-continuity-hypothesis
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-preserving-channel-order.md#6-evidence-and-remaining-work
+  note: Finite complete-BMS output tables, conditional gain signs, same-coordinate derivatives, two-site derivatives, and integrated shift algebra. Gaussian constants and all-size strength integration use the stated analytic argument.
+relation_list:
+- type: use
+  target_id: astra-e-defect-contrast-channel-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-preserving-channel-order.md#5-integrated-scale-matching-without-an-information-continuity-hypothesis
+- type: use
+  target_id: astra-e-critical-bubble-channel-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-preserving-channel-order.md#5-integrated-scale-matching-without-an-information-continuity-hypothesis
+  note: The critical application explicitly adopts the bubble-divergence/Rayleigh lower bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

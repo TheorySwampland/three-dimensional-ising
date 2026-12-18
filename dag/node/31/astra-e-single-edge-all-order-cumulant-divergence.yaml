@@ -1,0 +1,22 @@
+id: astra-e-single-edge-all-order-cumulant-divergence
+kind: conclusion
+title: The unresummed cumulant majorant diverges on a single Ising edge
+claim: For two spins with 0<t=tanh K<1, matched overlaps and H=(σ₁+σ₂)²−E(σ₁+σ₂)², repeated-index cumulants obey Γ_(2m)(1,…,1,2)=2t(1−t²)tanh^(2m−1)(0). Hence Σ_(k≥1)s^k||Γ_k||F²/k!=∞ for every s>0, while actual explained variance remains finite. This excludes closing the full estimate by unmodified summation of the finite-degree bound; it does not invalidate finite cutoffs or prove divergence of the actual information Taylor series.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#3-the-all-order-cumulant-majorant-diverges-on-one-ising-edge
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#5-dependency-audit-and-checks
+  note: Exact full polynomial Gram matrices, mixed-cumulant source identities and simultaneous regressions, independent Gaussian-Hermite leading residuals, repeated-index tanh coefficients, and direct BMS resummation/tail checks; no all-order convergence is inferred.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#3-the-all-order-cumulant-majorant-diverges-on-one-ising-edge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#3-the-all-order-cumulant-majorant-diverges-on-one-ising-edge
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

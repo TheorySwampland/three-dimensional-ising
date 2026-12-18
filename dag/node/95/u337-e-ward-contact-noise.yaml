@@ -1,0 +1,21 @@
+id: u337-e-ward-contact-noise
+kind: conclusion
+title: 平移接触得分的强制正谱与发散 Gaussian 部分
+claim: 有限正 β 的任意立方最近邻 Gibbs 态，VarΣh_xρ_j(x)≥κ_ρΣh_x² 且有对应有限程协方差上界。原临界态中 a^(3/2)Σg(ax)ρ_j 趋非退化 Gaussian、与慢自旋极限解耦；故原 Ward 规范 a^(−1)Σgρ_j 不紧，非紧性由 CLT 而非仅方差发散。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lattice-ward.md#5-a-strictly-positive-contact-spectrum
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/lattice-ward-review.md
+relation_list:
+- type: use
+  target_id: u337-e-lattice-contact-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lattice-ward.md#5-a-strictly-positive-contact-spectrum
+  note: 使用条件得分与局域支持。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

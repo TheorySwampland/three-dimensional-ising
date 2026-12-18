@@ -1,0 +1,21 @@
+id: u335-thermal-trace-equivalence
+kind: conclusion
+title: 红外尺度 Gibbs 变形只保留标量迹
+claim: 对任意固定 Schwartz 方向源，N⁻² 实际键耦合 tilt 与只保留其标量迹的 tilt，在充分小固定实参数下全微观 law 总变差为 O(N⁻¹/²)，且全部固定阶响应有相同误差预算。沿全部实 N≥1，以 IR 与 signed 各向异性方差为输入；不适用于 O(1) 应力源或任意大参数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/thermal-trace-response.md#1-定义与结论
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-thermal-trace-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/thermal-trace-response.md#1-定义与结论
+  note: 采用实际 signed 键差方差界与加权能量指数矩方法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

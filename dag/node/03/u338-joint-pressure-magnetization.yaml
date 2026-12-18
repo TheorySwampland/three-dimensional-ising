@@ -1,0 +1,22 @@
+id: u338-joint-pressure-magnetization
+kind: conclusion
+title: Quantitative transfer of pressure to magnetization
+claim: For the joint pressure error ε_R(L,u,b) defined in (MR32), if ε_R ≤ 1/4 then |u∂_u p_{L,c}(u)/(L³P(u))−uP′(u)/P(u)| ≤ 8 sqrt(ε_R). For every u(L) > 0 with χ_eff(u(L))/L → 0, ∂_u p_{L,c}(u(L))/(L³P′(u(L))) → 1 along all real L, uniformly in the center. The same statements hold after center averaging. The derivative is the actual magnetization response. Assume the actual uniform-field pressure φ is regularly varying at zero with index 1<r<2. Then P(u)/φ(u)→(π/r)^{3/2} and uM(u)/φ(u)→r (MR37). If u(L)→0 and χ_eff(u(L))/L→0, the normalized integrated-response root weights at x=u²λ/(1+u²λ) converge to Beta(1−r/2,r/2), uniformly in center (MR38–39). This does not prove regular variation and uses integrated response, not individual p″ root contributions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#5-quantitative-transfer-to-actual-magnetization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#6-conditional-small-field-spectral-shape
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-root-measure-batch-07.md
+relation_list:
+- type: use
+  target_id: u338-field-weighted-cut-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#5-quantitative-transfer-to-actual-magnetization
+  note: 明确采用 FW 联合压力估计 MR31。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

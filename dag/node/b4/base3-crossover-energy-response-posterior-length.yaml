@@ -1,0 +1,20 @@
+id: base3-crossover-energy-response-posterior-length
+kind: conclusion
+title: A finite posterior length for the local insertion
+claim: For every fixed ε>1, the actual local insertion satisfies ∫₀^{θ_N*}||E_θ[T_θ−E_θT_θ|X+εG]||₂dθ≤C_ε(1−b_*). Orthogonal projection away from constants and Z² can only decrease the norm, so the full regression residual has the same finite length. After s=θ/θ_N*, the bound applies to θ_N*T_{sθ_N*}. This is an L¹ time budget of actual posterior L² norms; it proves neither full-spin tightness nor a vanishing residual.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#a-finite-posterior-length-for-the-local-insertion
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: base3-crossover-energy-response-response-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#a-finite-posterior-length-for-the-local-insertion
+  note: 采用 T8 二次积分预算和 T12–T15 normalized Wick increment。
+- type: refer
+  target_id: base3-renormalized-thermal-response-heat-bath
+  note: T22 沿用真实 density 下界的 Hermite/heat-bath projection 论证方法；不声称采用该稿关于 J 的单独结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: defect-concentrated-reflected-source-obstruction
+kind: conclusion
+title: Concentration and matching moments do not control opposite-endpoint susceptibility
+claim: There are positive finite reflected two-half source models with n observed spins, a=2log n and M=⌈a³n⌉, for which cM≤V_θ≤6M, E exp[(B−EB)²/(24M)]≤√2, and the source third response is O(M). The actual matching susceptibility obeys ||U_θ−V_θ||_{Lᵖ(Pθ)}≤12p²a^(2−2/p), or constant 28 for any observed subset. Observed one-site probabilities stay in [1/4,3/4], spin-flip symmetry holds, F_st≤1, Fisher information≤4, and both outgoing mixed-law Rényi divergences equal −2log affinity≤|t−s|². Nevertheless some u_n→1/2 satisfies P₀(U_un/V_un)≥c√n/a³→∞ and D(P₀||P_un)≥cn/a²−C, of order M/(log M)⁵. These are abstract reflected models, not nearest-neighbor cubic models with the physical spatial covariance bounds.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/concentrated-half-source-obstruction.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/concentrated-half-source-obstruction-review.md
+  note: Complete independent actual-file review covers all 34 equations, fixed-endpoint rescaling and abstract-model scope.
+relation_list:
+- type: refer
+  target_id: defect-finite-energy-reflected-source-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/concentrated-half-source-obstruction.md
+  note: This source explicitly strengthens the earlier obstruction with extensive variance, Gaussian source concentration and matching susceptibility moments; the different assumptions and transport conclusion remain separate.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/concentrated-half-source-obstruction.md#statement
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/concentrated-half-source-obstruction.md#scope
+  note: Deducing uniform opposite-endpoint susceptibility transport or a logarithmic reverse-entropy budget from the listed scalar and matching-law inputs alone.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

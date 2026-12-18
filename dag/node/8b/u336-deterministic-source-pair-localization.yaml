@@ -1,0 +1,29 @@
+id: u336-deterministic-source-pair-localization
+kind: conclusion
+title: 确定性源对屏蔽及任意后续 allocation 观察误差
+claim: 固定原方差 C，对对称 0≤K≤1 的源对 mask，MC12–17 给非负长对亏损及 0≤δ−δ_{1−K}≤Θ(K)+4√Θ(K)；任意共同 q-Markov 观察的亏损差绝对值同界。原临界完整 Gaussian 源每行至多 v 个非零 mask 有 Θ≤min(1,C₀v/R³)，故 r=o(R) 的近对可全实尺度移除。随机 mask 或携额外原自旋信息的源依赖 FK 记录不在范围内。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-source-pair-localization.md#4-a-nonnegative-long-pair-deficit-and-a-quantitative-error
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-source-pair-localization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-source-pair-localization.md#6-full-gaussian-source-the-adopted-weighted-estimate
+  note: MC19–20 明确采用 peer cluster-flow.md CF7–CF13 加权二次迹机制；原稿首段与完整 intake 记录同一主来源。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-source-pair-localization.md#3-the-pair-filtered-physical-source-retains-its-order-properties
+  note: MC9–14 采用原 allocation 源单调性，扩展至非负源对 mask。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-source-pair-localization.md#3-the-pair-filtered-physical-source-retains-its-order-properties
+  note: MC10 后的接受源对解释采用原 current-color 识别，不更改给定 marks 的整数 current 律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

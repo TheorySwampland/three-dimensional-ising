@@ -1,0 +1,33 @@
+id: u337-plane-weakening-transform-transfer
+kind: conclusion
+title: 小似然费用平面弱化保持全部固定矩与有限源变换
+claim: LPR9、26、37–38：点态包络 E_Δ、1/2<Δ<1 和原固定纯幂规范下，任意支撑位置/规模的有限平面弱化使固定 Schwartz 混合矩及复参数紧集源变换差≤C a^{2Δ−1}||t||₂≤C a^{2Δ−1}√D；a^{4Δ−2}D→0 即差趋零。该稿只给这些有限源结论，不以矩转移代替强 S′ 全场转移。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-plane-response.md#6-every-fixed-mixed-moment-and-the-complex-finite-source-transform
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-local-plane-response.md
+relation_list:
+- type: use
+  target_id: u337-finite-plane-weakening-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-plane-response.md#6-every-fixed-mixed-moment-and-the-complex-finite-source-transform
+  note: 用实际费用控制 ||t||₂。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-plane-response.md#6-every-fixed-mixed-moment-and-the-complex-finite-source-transform
+  note: 采用 WC 全 Schwartz 附着卷积界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-plane-response.md#6-every-fixed-mixed-moment-and-the-complex-finite-source-transform
+  note: 采用 TSc13 正场 GHS 比较；复参数结果由系数支配。
+- type: assume
+  target_id: u337-critical-two-point-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-plane-response.md#6-every-fixed-mixed-moment-and-the-complex-finite-source-transform
+  note: 未证明的原两点幂包络 E_Δ，原固定 c、Δ 规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

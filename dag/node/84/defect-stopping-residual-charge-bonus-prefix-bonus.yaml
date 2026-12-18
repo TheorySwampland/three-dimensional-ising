@@ -1,0 +1,21 @@
+id: defect-stopping-residual-charge-bonus-prefix-bonus
+kind: conclusion
+title: 残余 star packing 强化查询前缀证书
+claim: 合法适应前缀的剩余带荷顶点若完整剩余 star 在 W 内，则式(5)局域正权可按邻点 λu+λv≤1 打包，B_W≤δ_res 且≥(ε0/2)∑eligible h(qv)。因此 δ≥[ESσ+EB_W]_+，含首次四源 joining；二端口有限例子将负 raw prefix 证书提高到趋近完整响应。必须保留有符号 Sσ，不可把中性 excursion bonus 单取作源运输。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/stopping-residual-charge-bonus.md#strengthened-prefix-certificate
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/stopping-residual-charge-bonus-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-query-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-residual-charge-bonus.md#strengthened-prefix-certificate
+  note: 显式使用 bounded query martingale。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-e-positive-gap-overlap
+kind: conclusion
+title: Strict positive-source overlap with the finite spectral gap
+claim: On a finite zero-field Ising graph with finite nonnegative couplings whose positive-coupling graph is connected, the smallest nonzero eigenvalue λ₁ of −L is simple. Its normalized eigenfunction ψ can be chosen with δ_iψ > 0 at every marked configuration; it is odd and invariant under coupling-preserving automorphisms. Every nonzero nonnegative variance-one source Y has E[Yψ] > 0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/quantum-response.md#3-strict-source-overlap-on-every-connected-finite-graph
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/quantum-response-review.md
+relation_list:
+- type: use
+  target_id: u337-e-marked-intertwining
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/quantum-response.md#3-strict-source-overlap-on-every-connected-finite-graph
+  note: 使用 exact marked derivative operator 及其正性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

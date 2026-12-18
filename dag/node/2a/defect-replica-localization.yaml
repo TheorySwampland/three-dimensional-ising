@@ -1,0 +1,21 @@
+id: defect-replica-localization
+kind: conclusion
+title: 真实直线向量的可和衰减及谱尾
+claim: 对实际临界直 twist 的向量协方差，0≤C(n)≤v²[G_c(0,0,n)²+G_c(0,1,n)²]=O(n^-2)，故 susceptibility 有限、谱端质量 O(ε²)、所有低于二阶逆 gap 矩有限。平面闭 twist 的反射奇法向响应还有式(21)统一二点乘积界；不建立 n^-4、非零幅度或形变 Ward 规范。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md#susceptibility-and-spectral-consequence
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md#susceptibility-and-spectral-consequence
+  note: 实际向量与正 bulge 归一化来自该定义。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-energy-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md#susceptibility-and-spectral-consequence
+  note: 采用 C(0)=v²/2 的精确 contact 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

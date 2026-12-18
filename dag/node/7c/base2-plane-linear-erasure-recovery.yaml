@@ -1,0 +1,79 @@
+id: base2-plane-linear-erasure-recovery
+kind: conclusion
+title: Complete-plane linear recovery
+claim: |-
+  Work in the original translation-invariant critical free state. Write a site as \((n,z)\in\mathbb Z\times\mathbb Z^2\), and let \(P=\{0\}\times\mathbb Z^2\) be the complete plane. Take a finitely supported nonnegative source \(U=\sum_{n,z}w_n(z)\sigma_{(n,z)}\) strictly on its positive side, and let \(U^-\) be its reflection. Set
+
+  \[
+  \mathcal H_P=\overline{\operatorname{span}\{\sigma_{(0,z)}:z\in\mathbb Z^2\}}^{L^2},
+  \quad L=\operatorname{Proj}_{\mathcal H_P}U,
+  \quad \Phi=\mathbb E L^2,
+  \quad C=\mathbb E[UU^-],
+  \quad B_w=\sum_n\|w_n\|_{\ell^2(\mathbb Z^2)}.
+  \tag{32}
+  \]
+
+  For a finite real plane coefficient array \(b\), write \(L_b=\sum_zb_z\sigma_{(0,z)}\). The key assertion is that there exist such arrays \(b^{(j)}\) with
+
+  \[
+  \boxed{
+  L_{b^{(j)}}\longrightarrow L\quad\text{in }L^2,
+  \qquad
+  \lim_{j\to\infty}\|b^{(j)}\|_2^2\le B_w^2.
+  }
+  \tag{33}
+  \]
+
+  Reveal every site of the complete plane independently with probability \(p\in(0,1]\), retaining all flags and revealed spins in \(Y_p\). Let \(\mathcal P^{P}_{+-}(p)=\mathbb E[\mathbb E(U\mid Y_p)\mathbb E(U^-\mid Y_p)]\). For each finite array \(b\), the record-measurable unbiased statistic
+  \(T_b=p^{-1}\sum_z\mathbf1_{\{z\text{ revealed}\}}b_z\sigma_{(0,z)}\)
+  satisfies
+
+  \[
+  \begin{aligned}
+  \mathbb E|L-T_b|^2
+  &=\mathbb E|L-L_b|^2+\frac{1-p}{p}\|b\|_2^2,\\
+  2\mathbb E[UT_b]-\mathbb E T_b^2
+  &=\Phi-\mathbb E|L-L_b|^2-\frac{1-p}{p}\|b\|_2^2,\\
+  \boxed{\quad
+  \mathbb E\operatorname{Var}(L\mid Y_p)\le\frac{1-p}{p}B_w^2,
+  \qquad
+  0\le C-\mathcal P^{P}_{+-}(p)
+  \le C-\Phi+\frac{1-p}{p}B_w^2.
+  \quad}
+  \end{aligned}
+  \tag{36}
+  \]
+
+  Put \(p_\lambda=1-e^{-a_R\lambda}\), and define the nonnegative complete-plane linear cross deficit \(N_R=(C_R-\Phi_R)/V_R\). Since \((1-p_\lambda)/p_\lambda=1/(e^{a_R\lambda}-1)\le1/(a_R\lambda)\), (36) becomes
+
+  \[
+  \boxed{
+  \frac{\mathbb E\operatorname{Var}(L_R\mid Y_{p_\lambda})}{V_R}
+  \le\frac{C_f}{\lambda},
+  \qquad
+  0\le\frac{C_R-\mathcal P^{P}_{+-}(p_\lambda)}{V_R}
+  \le N_R+\frac{C_f}{\lambda}
+  \quad(\lambda>0).
+  }
+  \tag{38}
+  \]
+
+  The constants are independent of the selected radius and strength. The first statement recovers the entire plane-linear component; the second bounds the actual cross residual by its original linear deficit plus this explicit error. It does not bound \(N_R\). In a true finite box with its full separating plane, the analogous deficit is the variance of the nonlinear regression residual by reflection and conditional independence. No such identification is required for (38) in the infinite state.
+
+  The supports of the approximants are finite but may grow with the source scale and desired error. No uniform observation patch of radius \(O(R)\), coefficient localization, or finite mark budget is supplied. The spectral comparison belongs to the original translation-invariant law, not to an individual pinned posterior. The uncontrolled nonlinear deficit remains the obstacle to residual screening, full boundary saturation and a Gaussian contradiction. This dated supplement preserves the preceding text through (31); its dependency checkpoint is d0b5edf84505528d7f834175029911a9065673c9.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#complete-plane-linear-recovery-2026-10-08
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md#complete-plane-linear-recovery-review-2026-10-08
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md
+  note: 原稿归属 LP11/LP23 的 density-case multiplier，新增无谱密度的双范数近似与 erasure 结论。 本条保留来源归属比较；新稿给出自足推导，不凭“延伸”字样登记证明依赖。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

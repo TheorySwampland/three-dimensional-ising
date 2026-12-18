@@ -1,0 +1,25 @@
+id: u3310-local-parameter-history-tail
+kind: conclusion
+title: Fixed local coupling parameters have differentiated history-tail control
+claim: Fix a finite nearest-neighbor edge set F and positive couplings in a compact parameter set. Relative to the original critical source parity law, the exact density is a bounded positive local cylinder. Completion tails and the absolute history-weight derivative tails of orders at most two are bounded uniformly by C_{F,K,α}q_{B,N}→0, so normalization and bounded parameter-independent history observables can be differentiated termwise. The assertion is for fixed F. For fixed F and compact parameter set K, C_{F,K,α} is independent of B, but the displayed q_{B,N} remains. This does not give a moving-source uniform tail or cover a growing perturbation set F.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md#6-fixed-local-coupling-parameters-and-differentiated-history-tails
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-critical-source-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md
+  note: HC21–22以已构造的原临界完整history概率law为基准。
+- type: refer
+  target_id: u3310-exact-history-score-contact
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md
+  note: HC22补付HS1–8固定局域导数的无限历史尾，不删signed contact。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

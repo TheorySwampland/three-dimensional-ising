@@ -1,0 +1,29 @@
+id: base-ordered-reveal-remainder
+kind: conclusion
+title: 顺序揭示上界的损失与非负余项分解
+claim: 有限自由铁磁图、非负目标权重、与支撑分离的观测集，逐点揭示平方协方差和恰等于自由删点方差损失加非负余项和。余项等于钉扎邻域外场的方差抑制，也等于删去完整无源双电流根簇的额外损失；其平方由原稿(12b)的混合四阶亏损控制。白噪声切线下自由损失趋零并不自动控制余项总和。 Uniform random reveal order gives EπRπ=χ_w(H)−χ_w(H∖B)+∫₀¹Σ_b E_{S_p}K_b(H∖S_p)dp, where S_p excludes b. The Bernoulli-deletion derivative integrates only the first term. For a reflection-fixed observation plane, Rπ=C₀−C_m+Σ_j(C_j−C_j⁺), with nonnegative field-suppression terms. Along a white covariance tangent C₀=o(1), so this plane majorant vanishes exactly when its accumulated suppression vanishes. The deterministic/random-order criterion passes to the infinite critical lattice with fixed observed set and support; it is not a converse about actual prediction variance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#ordered-decomposition
+- research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#fourth-defect-control
+- research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#random-order
+- research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#reflected-plane-identity
+- research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#critical-lattice-passage
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#ordered-decomposition
+  note: 采用源分量分解及访问估计。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/boundary-reveal-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#ordered-decomposition
+  note: 沿用顺序揭示上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

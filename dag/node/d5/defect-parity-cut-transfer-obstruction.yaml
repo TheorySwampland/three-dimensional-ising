@@ -1,0 +1,21 @@
+id: defect-parity-cut-transfer-obstruction
+kind: conclusion
+title: 实际 positive source law 的非 cubic cut transfer 障碍
+claim: two hubs 以 m 条 length-two paths 相连、四 distinct source leaves、uniform任意 J>0 的 exact finite graph，source marked parity excess 与 KL 保持正量级，但 separating cut 的全部 bond excess∼32b⁴m e^{−2ma}。source tree 长度6、source-to-cut 距离有界仍不能补救 generic polynomial cut-only transfer；hub degree 无界，非原 cubic smooth-profile geometry，亦不排除完整 source tree 边和。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/parity-cut-transfer-obstruction.md#exact-bond-excess-on-the-cut
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-cut-transfer-obstruction-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/parity-cut-transfer-obstruction.md#exact-bond-excess-on-the-cut
+  note: 使用 actual common parity source moment identity 和原 normalization，非 comparison law。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

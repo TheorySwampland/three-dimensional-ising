@@ -1,0 +1,21 @@
+id: u337-e-massive-fourier-crossover
+kind: conclusion
+title: Fourier crossover and its positive spectral structure
+claim: For each finite R, sup_{|ξ|≤R}|ψ_m(mξ)−a_βI(|ξ|)|≤C_{β,R}m for sufficiently small m>0, where I(u)=½log(1+u²/9)−1+(3/u)arctan(u/3) and I(0)=0. F(s)=I(√s) has the positive representation ∫_9^∞[s/(s+t)](1−3/√t)/(2t)dt and is a complete Bernstein function. At every fixed nonzero torus momentum k, ψ_m(k)=a_βlog(1/m)+b(k)+o(1); no scalar η_m keeps both P^(2)_{m,η_m}(0) and P^(2)_{m,η_m}(k) bounded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/massive-curvature.md#2-definitions-and-main-statements
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-massive-curvature.md
+relation_list:
+- type: use
+  target_id: u337-e-massive-yukawa-finite-part
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/massive-curvature.md#2-definitions-and-main-statements
+  note: 以可和空间误差支付 crossover 率与 finite part。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

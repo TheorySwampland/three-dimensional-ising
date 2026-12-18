@@ -1,0 +1,55 @@
+id: base-boundary-cumulant-regression
+kind: conclusion
+title: Conditional fourth-cumulant bound
+claim: |-
+  Work first in a finite free box \(\Lambda\) symmetric about the plane \(\{x_1=0\}\), set \(B=\Lambda\cap\{x_1=0\}\), and let \(H\) be its strictly positive half. Every \(z\in B\) has exactly one neighbor \(v_z=z+e_1\) in \(H\). Fix a real linear observable \(X=\sum_{x\in H}w_x\sigma_x\), and write \(b_z=\sigma_z\). Conditioning on all boundary spins gives the half-box Ising model with field \(\beta b_z\) at \(v_z\), and no other external field. Edges internal to \(B\) affect the marginal law of \(b\), but not this conditional law.
+
+  For each boundary configuration, introduce the deterministic interpolation
+  \[
+  F_b(t)=\langle X\rangle_{H,t\beta b},\qquad 0\le t\le1.
+  \]
+  The subscript denotes a free half-box with the displayed fields on its first layer. At zero field, spin-flip symmetry gives \(F_b(0)=F_b''(0)=0\). Differentiation of the finite partition function gives
+  \[
+  L(b):=F_b'(0)=\beta\sum_{z\in B}b_z
+  \langle X\sigma_{v_z}\rangle_{H,0},
+  \]
+  and
+  \[
+  F_b'''(t)=\beta^3 K_t(b),\qquad
+  K_t(b)=\sum_{z_1,z_2,z_3\in B}b_{z_1}b_{z_2}b_{z_3}
+  \operatorname{cum}_{H,t\beta b}
+  (X,\sigma_{v_{z_1}},\sigma_{v_{z_2}},\sigma_{v_{z_3}}).
+  \tag{1}
+  \]
+  The joint cumulant in (1) is the general fourth cumulant in a possibly nonzero, mixed-sign field. It is not the zero-field expression obtained by subtracting three pairings from a fourth moment. Repeated boundary indices are included in the sum.
+
+  Taylor's integral formula therefore yields the exact decomposition
+  \[
+  m(b):=\mathbb E[X\mid b]=L(b)+R(b),\qquad
+  R(b)=\frac{\beta^3}{2}\int_0^1(1-t)^2K_t(b)\,dt.
+  \tag{2}
+  \]
+  Let \(P_B\) denote orthogonal projection, in the full box's \(L^2\) space, onto the linear span of all individual boundary spins. Since \(L\) belongs to this span,
+  \[
+  N(X):=\|m-P_Bm\|_2^2
+  =\|(I-P_B)R\|_2^2
+  \le\frac{\beta^6}{12}
+  \int_0^1(1-t)^2\mathbb E_B[K_t(b)^2]\,dt.
+  \tag{3}
+  \]
+
+  Consequently (3), together with control of the second term in (4) for spans of finitely many smooth boundary averages, would prove the boundary approximation needed in the Markov route. Polynomial projection only decreases this error. The right side of (3) may be much larger than its left side: the correction \(R\) can contain a large linear component that merely changes the coefficients of \(L\). No claim is made that the displayed upper bound tends to zero at criticality.
+
+  All these identities are finite-volume statements. One may select growing symmetric free boxes diagonally as in the Markov note to approximate any specified finite list of infinite-volume spin moments. A successful use of (3) would require its bound to be uniform along those boxes; finite-volume conditional independence alone does not provide that uniformity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/boundary-regression-bound.md#conditional-fourth-cumulant-bound
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/boundary-regression-bound.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

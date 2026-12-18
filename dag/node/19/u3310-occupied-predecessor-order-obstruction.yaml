@@ -1,0 +1,23 @@
+id: u3310-occupied-predecessor-order-obstruction
+kind: conclusion
+title: 随机排列不能修复 occupied-predecessor 热预算的盲点
+claim: 原格点诱导四点路径 x−a−b−y、cut={a,b} 和两端非负源满足 d_H=2z_xz_y tanh³β>0；但每个删除顺序的 occupied-predecessor thermal sum 都为零，独立均匀随机排列也为零。第一次删除没有已删 occupied 邻点，第二次度数为一而真实响应为零。该例排除一般有限诱导图上从无权频率推出加权 frontier 比例，不否定完整三维格点与真实 RI 的宏观目标。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/boundary-bfs-critical-thermal.md#be1-随机排列不能修复的真实有限反例
+source_label: BE1
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch47-boundary-bfs-critical-thermal-recovery-review.md
+  note: BE0–BE19、BE1–BE29及附录A/B的完整恢复审查；同一审阅者的恢复票不计第二位独审。
+relation_list:
+- type: rule_out
+  target_id: u3310-bfs-positive-proposal-event-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/boundary-bfs-critical-thermal.md#be1-随机排列不能修复的真实有限反例
+  note: 仅随机化删除顺序、将一般有限图上的 occupied 邻点频率转成正加权热预算的路线。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

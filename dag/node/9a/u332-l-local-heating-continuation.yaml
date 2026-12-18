@@ -1,0 +1,23 @@
+id: u332-l-local-heating-continuation
+kind: conclusion
+title: Local heating continuation of the full original spin law
+claim: For the original infinite-volume free critical state, let H_R=R^(−2)Σ_(e∈F_R)a_(R,e)σ_e with |a_(R,e)|≤K and endpoints in a translated cube of diameter at most LR. Adopt the critical energy-collapse input R^(−4)Var_(μ_c)(Σ_(e∈F_B_R)σ_e)→0 and the usual infrared pointwise bound. Theorem LHC gives sup_(|s|≤S)|log μ_c exp{s(H_R−μ_cH_R)}|→0 for every fixed S, uniformly over the stated profiles, translated cubes and all real scales. Both χ² directions, both relative entropies and full-configuration TV tend to zero; every fixed positive or negative likelihood moment tends to one. The perturbation is the finite local coupling β_c+s a_(R,e)/R². The abstract positive-heating continuation used here needs only initial energy convergence in probability and a bounded Gaussian quadratic trace, without requiring the interaction matrix A to be positive semidefinite. It does not define an infinite homogeneous supercritical perturbation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md#1-exact-original-model-statement-and-inherited-input
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md#2-an-abstract-positive-heating-theorem
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-energy-heating-continuation.md
+  note: Independent review covers the continuation with the explicitly adopted critical energy-collapse input.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md#1-exact-original-model-statement-and-inherited-input
+  note: 采用原临界能量塌缩式 (25) 零 cooling；正 A_c 分支还保留其 Gaussian/DSS/native-energy ancestry。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

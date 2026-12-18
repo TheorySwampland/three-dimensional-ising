@@ -1,0 +1,30 @@
+id: base-white-source-atomization
+kind: conclusion
+title: Source-component atomization on a white sequence
+claim: Assume χ_N^(−1)Σ_zG(z)δ_(z/N)→δ₀. For a fixed nonnegative broad source f compactly supported in D and finite free graphs containing a fixed larger cube Q, the full sourced-plus-sourceless component has diameter/N→0 in probability, uniformly over these graphs. Every limit of its χ_N-normalized occupation measure is Zδ_X, with X-density f²/∫f², E[Z|X]=1 and EZ²≤2. The macroscopic potential exceeds every fixed finite threshold with liminf probability at least 1/2. The macroscopic Green-potential non-tightness survives deletion of the diagonal term u=z. In contrast, imposing any fixed macroscopic distance cutoff |u−z|∞≥δN makes that potential tend to zero in L², uniformly over the allowed outer free graphs. The obstruction is therefore at distances vanishing on the macroscopic scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#setting-and-conclusion
+- research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#actual-potential-non-tightness
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-source-occupation.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#setting-and-conclusion
+  note: 采用正源律、分量分解和占据估计。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#setting-and-conclusion
+  note: 将公共环面筛选转移到有限自由外图。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#setting-and-conclusion
+  note: 采用白序列逐点自由域损失。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

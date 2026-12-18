@@ -1,0 +1,20 @@
+id: u338-ellipsoid-pressure-order
+kind: conclusion
+title: Center-averaged virial and ellipsoid pressure order
+claim: At fixed positive Q and symmetric shape tangent Qdot = 2Q^(1/2) A Q^(1/2), hold the strength and lattice center fixed. The center-averaged pressure satisfies (D_A−tr A) pbar_Q(u) = ∫₀^u Wbar_{A,Q}(s) ds/s. Consequently pbar_Q(u)/sqrt(det Q) is increasing in the Loewner order for u > 0, including noncommuting Q₀ ⪯ Q₁. In particular L⁻³ pbar_L(u) is nondecreasing for every real L > 0 at fixed bare strength.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md#2-exact-tensor-virial-and-ellipsoid-order
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-pressure-mellin-flow-batch-06.md
+relation_list:
+- type: refer
+  target_id: u338-finite-strength-magnetic-virial
+  note: 推广中心 virial 的对象与强度约定，具体来源角色见原稿。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

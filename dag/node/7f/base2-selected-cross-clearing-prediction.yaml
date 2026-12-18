@@ -1,0 +1,46 @@
+id: base2-selected-cross-clearing-prediction
+kind: conclusion
+title: Uniform cross fraction at every strength
+claim: |-
+  Fix \(\lambda_0=\lambda_f>0\). For \(\lambda\ge\lambda_0\), (13) and this monotonicity give \(\overline P_{+-}(\lambda)\ge d_f\lambda_0V_R/2\). Nonnegative free correlations on the remaining graph imply \(\overline H_{+-}(\lambda)\le C_R\le V_R/2\). Combining this with (13) for \(0\le\lambda\le\lambda_0\), choose \(\eta_f=\min\{1/2,d_f\lambda_0\}>0\) to obtain
+
+  \[
+  \boxed{
+  \overline P_{+-}(\lambda)\ge\eta_f\overline H_{+-}(\lambda),
+  \qquad
+  0\le\overline S_{+-}(\lambda)
+  \le(1-\eta_f)\overline H_{+-}(\lambda)
+  \qquad(\lambda\ge0).
+  }
+  \tag{15}
+  \]
+
+  One constant works for every strength and every sufficiently large selected radius, for the stated fixed block or smooth source shapes. This is an annealed comparison, with both sources retaining their original coefficients. It does not imply that the relative correction tends to zero at large strength, or that the remaining conditional covariance tends to zero.
+
+  The experiment uses selected square-root-contact radii and p_R(λ)=1−exp[−λ(R+1)/χ_R], with fixed positive opposite block or smooth bulk sources. At small λ the sharper bound is Pbar_(+−)≥(1−K_fλ)Hbar_(+−)≥c_fλV_R. No power-law or Gaussian premise is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#uniform-cross-fraction-at-every-strength
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#selected-critical-scale
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md
+relation_list:
+- type: use
+  target_id: base2-erasure-clearing-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#selected-critical-scale
+  note: 比较纠正 O(λ²V_R) 与 clearing 下界。
+- type: use
+  target_id: base2-plane-marked-clearing-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#selected-critical-scale
+  note: 采用原 clearing contact 下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#selected-critical-scale
+  note: 采用 SQ13–SQ15 的选定尺度行和与来源几何。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

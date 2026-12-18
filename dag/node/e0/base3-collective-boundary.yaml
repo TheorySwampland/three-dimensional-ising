@@ -1,0 +1,22 @@
+id: base3-collective-boundary
+kind: conclusion
+title: Critical ceiling for quadratic allocation
+claim: For every deterministic restoration order, Σ_{e∈E_N}(L_e/V_N)²≤Cχ_N/N³, with C independent of the order. Here χ_N=Σ_{x∈Λ_N}G(x) is the original infinite critical susceptibility; no new power-law assumption is used. For every deterministic restoration order, with C_N=Σ_eε_eC_e and ρ_N=χ_N/N³, 0≤1−C_N/K_N≤Cρ_N/δ_N→0. Thus connected four-leg linear derivatives asymptotically exhaust the original enhanced fourth deficit, uniformly in the order, without an exponent or Gaussian-limit premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-boundary.md#critical-ceiling-for-the-quadratic-allocation
+- research/critical-3d-ising-conformal-limit-3/work/collective-boundary.md#exhaustion-by-the-collective-linear-response
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md#deletion-response
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-boundary.md#critical-ceiling-for-the-quadratic-allocation
+  note: 明确采用原 one-edge 二次恢复恒等式与 fourth-only sign。
+- type: use
+  target_id: base3-current-route-amplification
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-boundary.md#critical-ceiling-for-the-quadratic-allocation
+  note: 耗尽结论使用 δ_NN³/χ_N→∞。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

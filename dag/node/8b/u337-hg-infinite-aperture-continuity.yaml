@@ -1,0 +1,26 @@
+id: u337-hg-infinite-aperture-continuity
+kind: conclusion
+title: 无限确定孔的条件投影连续性
+claim: 任意确定 A⊆P 及有限穷竭 A_n↑A，对每个 Y∈L²(B)，Q_{A_n}Y→Q_AY 于 L²，且 e_{A_n}(Y)↑e_A(Y)。此结论不需 H2 或 ρ(A)<1。若无限 A 另有 ρ(A)<1，则同样有 e_A(Y)≤[1−ρ(A)]⁻¹Σ_{i∈A}e_{ {i} }(Y)；先固定网格完成无限孔极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#5-无限孔的条件投影极限先固定网格完成
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG21–HG22。
+relation_list:
+- type: use
+  target_id: u337-e-aperture-exact-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#5-无限孔的条件投影极限先固定网格完成
+  note: HG4 明确采用 AP AR1 的任意孔条件 Gibbs 唯一性以支付条件尾。
+- type: use
+  target_id: u337-hg-aperture-variance-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#5-无限孔的条件投影极限先固定网格完成
+  note: HG22 采用 HG17 与 HG21。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

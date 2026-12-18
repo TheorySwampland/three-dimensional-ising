@@ -1,0 +1,25 @@
+id: u335-full-separated-analytic-limit
+kind: conclusion
+title: 已有纯幂 law 子列的全离对角实解析核
+claim: 原三维临界自由态、固定 c,Δ 下沿任一已有 S′ law 子序列，全部阶 Schwinger 核在整个 Conf_n 上有唯一实解析代表，实际归一化格点点核沿同一序列在每个离对角紧集局部一致收敛。无需全尺度幂上界或另取点态子列；不由此证明场存在、子列唯一或共形性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md#8-全域几何从每个退化点走向-generic-chamber
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-normal-extension.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/two-point-upgrade.md#7-稀疏子序列的局部版本
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md#8-全域几何从每个退化点走向-generic-chamber
+  note: 采用同 law 子序列的分离环带二点控制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md#1-输入定量结论及适用几何
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md#8-全域几何从每个退化点走向-generic-chamber
+  note: 实际正转移/原生 cut 估计的延伸。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

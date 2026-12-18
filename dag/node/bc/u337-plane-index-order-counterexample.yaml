@@ -1,0 +1,20 @@
+id: u337-plane-index-order-counterexample
+kind: conclusion
+title: The source-index order does not extend to plane indices
+claim: The source-index order gives |B_e(U,V)|^2<=B_e(U,U)B_e(V,V), but no general Loewner inequality holds for T_ij=Cov_pi(v_U,sigma_i sigma_j) in the plane indices. In the four-edge reflection graph with upper x, reflected x-prime and plane i,j at coupling J>0, U=sigma_x has conditional variance sech^2(2J) when the plane pair aligns and 1 otherwise. Thus T_ij<0 and its two-by-two plane-index matrix has eigenvalues plus and minus |T_ij|.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-response-order.md#4-where-the-matrix-order-acts
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-plane-response-order.md
+relation_list:
+- type: refer
+  target_id: u337-signed-plane-source-order
+  note: 明确该结果的指标与方向边界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

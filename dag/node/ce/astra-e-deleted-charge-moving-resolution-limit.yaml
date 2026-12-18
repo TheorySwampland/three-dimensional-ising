@@ -1,0 +1,25 @@
+id: astra-e-deleted-charge-moving-resolution-limit
+kind: conclusion
+title: Deleted traces converge at an explicitly allowed moving resolution
+claim: Assume δ_N→0, the companion off-diagonal covariance/source-potential tangent hypotheses, an identified original local field limit Φ, and μ_N⇒μ along a subsequence. If ε_N↓0 and ε_N^(−6)δ_N[log(e/δ_N)]²→0, then (μ_N,W_N^{ε_N})⇒(μ,Φ(μ)) with convergent second moments. The joint localized H^(−s) field/charge/trace limit holds for s>(3−a)/2, with Φ independent of μ. The pairing is an annealed L² extension, not a continuous deterministic bilinear map in those topologies.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md#2-joint-limit-at-an-explicitly-allowed-moving-resolution
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md#5-verification-publication-and-original-target
+  note: Finite original-spin/current-support enumeration with fresh deleted-graph resampling, zero unsmoothed traces, finite smoothing onset, weighted-loss cutoffs, and the signed one-edge deletion guard.
+relation_list:
+- type: use
+  target_id: astra-e-deleted-charge-loss-weighted-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md#2-joint-limit-at-an-explicitly-allowed-moving-resolution
+- type: use
+  target_id: astra-e-independent-current-charge-pairing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md#2-joint-limit-at-an-explicitly-allowed-moving-resolution
+  note: The companion independent-pairing theorem supplies removal of smoothing.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

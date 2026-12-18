@@ -1,0 +1,85 @@
+id: defect-planar-free-energy-fold
+kind: conclusion
+title: Submodularity and rectangle concavity
+claim: |-
+  Rotate the convention of [planar-area-bound.md](planar-area-bound.md) so the dual sheet lies in \(x=1/2\). For a finite planar set \(S\subset\mathbb Z^2\), flip the primal bonds
+
+  \[
+  \{(0,y,z),(1,y,z)\},\qquad (y,z)\in S.
+  \]
+
+  Let \(F(S)=-\log(Z^S/Z^+)\), with the ratio defined first for a finite patch in the prescribed infinite-volume critical free state, equivalently by the finite free-box limit. This is precisely the original bare twist free energy, with no change of model or critical coupling.
+
+  In a finite box symmetric about \(x=1/2\), fold its two halves. The two intralayer models are identical ferromagnets with coupling \(\beta_c\). On the finite interface \(\Gamma\), the rung couplings are
+
+  \[
+  h_p(S)=\beta_c(1-2\mathbf1_S(p)).
+  \]
+
+  The finite-interface defect cost is a symmetric submodular set function:
+
+  \[
+  \boxed{\quad
+  F_\Gamma(S)+F_\Gamma(T)
+  \ge F_\Gamma(S\cup T)+F_\Gamma(S\cap T),
+  \qquad F_\Gamma(S)=F_\Gamma(\Gamma\setminus S).
+  \quad}
+  \tag{2}
+  \]
+
+  For any fixed finite \(S,T\), all four local partition ratios have their specified free-box limits. Consequently
+
+  \[
+  F(S)+F(T)\ge F(S\cup T)+F(S\cap T).
+  \tag{3}
+  \]
+
+  The complement identity in (2) is stated only on a finite interface. No free energy for an infinite-complement insertion is being defined by (3).
+
+  For the rectangle \(S_{N,M}=\{1,\ldots,N\}\times\{1,\ldots,M\}\), write \(F(N,M)=F(S_{N,M})\) and \(F(0,M)=0\). Apply (3) to two width-\(N\) rectangles shifted by one unit. Translation invariance of the critical reference identifies their costs, while their union and intersection have widths \(N+1\) and \(N-1\). Thus
+
+  \[
+  2F(N,M)\ge F(N+1,M)+F(N-1,M).
+  \tag{4}
+  \]
+
+  The same holds in the other side length. These concave width sequences are nondecreasing: a negative increment would, by concavity, force \(F(N,M)\to-\infty\), contradicting the proved nonnegativity of every defect cost.
+
+  In particular the strip pressure
+
+  \[
+  \tau(M)=\lim_{N\to\infty}\frac{F(N,M)}N
+  =\inf_{N\ge1}\frac{F(N,M)}N
+  \tag{5}
+  \]
+
+  exists. The cycle lower bound and the elementary area upper bound give
+
+  \[
+  \frac{\kappa(\beta_c)}2\le\tau(M)\le2\beta_cM,
+  \qquad
+  \kappa(\beta)=\log\frac{1+\tanh^4\beta}{1-\tanh^4\beta}.
+  \]
+
+  The established square subarea theorem also implies \(\tau(M)/M\to0\), because \(\tau(M)/M\le F(M,M)/M^2\). These statements do not bound \(\tau(M)\) uniformly in its width.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/planar-free-energy-fold.md#submodularity-and-rectangle-concavity
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/planar-free-energy-fold.md#review-and-next-estimate
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/planar-free-energy-fold.md#submodularity-and-rectangle-concavity
+  note: 使用任意 signed rung field 的 allocation FKG。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/planar-area-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/planar-free-energy-fold.md#submodularity-and-rectangle-concavity
+  note: 使用 square subarea bound。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,47 @@
+id: base2-plane-trace-defect-transfer
+kind: conclusion
+title: Sharpened positive-source trace comparison
+claim: |-
+  First sharpen the positive-source trace comparison. Retain \(P\) and \(S_\varepsilon=M_s\) from the proof of (12). Their coefficients satisfy
+  \[
+  \|s\|_\infty\le\frac C{\varepsilon R\sqrt{V_p}},\qquad
+  \sum_xs_x\le\frac{CR^2}{\sqrt{V_p}}.
+  \]
+  Let \(u\) be the indicator of a fixed bulk box of side \(O(R)\) containing the support of \(S_\varepsilon\). The compact-response argument also gives
+  \(\sup_{x\in\operatorname{supp}u}\mathcal D(u,u,u,e_x)\le CD/R^3\).
+
+  Apply the positive-source angle comparison [endpoint corrector, (25)](endpoint-schur-corrector.md#positive-source-angle), with \(Y_\varepsilon\) and \(P\) as its two unit-variance variables. It yields
+  \[
+  \boxed{
+  \delta_p\le C\left(\delta_R\varepsilon^{-3}+\varepsilon^{1/2}\right),
+  \qquad
+  \delta_p\le C\delta_R^{1/7}
+  \quad\text{at }\varepsilon=\delta_R^{2/7}.
+  }
+  \tag{53}
+  \]
+  The coefficient bound includes \(\varepsilon R<1\), as in the original trace proof. Constants absorb defects bounded away from zero. All comparisons in this paragraph use the same ordered free-box passage as (12); no translation invariance of a random remainder is assumed.
+
+  The earlier quantitative-plane-trace estimate was δ_p≤Cδ_R^(1/17); the displayed positive-source-angle argument improves it to exponent 1/7. Both use the original source and plane variance normalizations and ordered free-box passage, without a field limit or pure-power premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#quantitative-plane-trace
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#adapted-ridge-supplement-review-2026-10-08
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#3-a-native-spatial-condition-that-supplies-strong-hilbert--schmidt-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#quantitative-plane-trace
+  note: 原 additive gradient 与 selected envelope 支付 plane translation L² modulus。
+- type: use
+  target_id: base2-positive-source-angle
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  note: 式 (53) 明确采用 endpoint corrector (25) 的 positive-source angle。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

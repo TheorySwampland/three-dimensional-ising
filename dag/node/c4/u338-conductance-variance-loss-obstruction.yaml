@@ -1,0 +1,21 @@
+id: u338-conductance-variance-loss-obstruction
+kind: conclusion
+title: Ordinary conductance cannot lower-bound source variance loss uniformly
+claim: On a nearest-neighbor path of n edges, all with coupling β_c, the source σ₀+σ_{ne₁} loses exactly ℓ_n=tⁿ/(1+tⁿ) of its original variance after one edge is deleted, t=tanh β_c (ER18). Any fixed uniformly elliptic deterministic conductances have effective endpoint conductance comparable to 1/n (ER19), so ℓ_n/C_eff^α→0 for every fixed α>0. Strictly positive internal source coefficients do not repair the example. This excludes ordinary conductance and the stated bounded local reweightings, not every capacity or exponential reliability cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/edge-response-obstruction-batch-15.md#5-a-finite-path-check-for-ordinary-conductance
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-edge-response-obstruction-batch-15.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/edge-response-obstruction-batch-15.md#6-implication-and-remaining-original-law-question
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/edge-response-obstruction-batch-15.md#5-a-finite-path-check-for-ordinary-conductance
+  note: A graph-uniform source variance-loss lower bound based only on ordinary uniformly elliptic conductance or a fixed positive power of it.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

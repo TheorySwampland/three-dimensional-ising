@@ -1,0 +1,25 @@
+id: u336-cactus-mass-ceiling
+kind: conclusion
+title: cactus 协方差上界与临界 Gaussian 保留量消失
+claim: CB2–3：有限自由零场 cactus，0≤J_e≤J_*，相关≤tanh(2J_*)^图距离；Z^d 最近邻 cactus 的任意实源方差≤exp(4dJ_*)Σf²，同样适用于指定可数自由穷竭态。CB19–21 对实际临界普通双副本 disagreement 域中任意可测选择 cactus 给逐样本 native 上界，故沿所有实 R 其完整 Gaussian 方差保留比例→0，非负 cactus 组合若保留正比例则总系数质量必须发散。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-cactus-native-mass-ceiling.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch30-review-cactus-mass.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-susceptibility-amplitude.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-cactus-native-mass-ceiling.md
+  note: §5 CB12–14 采用 SL5 导出的 susceptibility 发散，不假定全尺度纯幂。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-cactus-native-mass-ceiling.md
+  note: §6 CB17 采用实际临界 native 条件态与总方差 C_R/2。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

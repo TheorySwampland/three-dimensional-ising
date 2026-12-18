@@ -1,0 +1,26 @@
+id: u336-nr-retained-affine-cost
+kind: conclusion
+title: The retained-domain affine certificate cost
+claim: For every sufficiently large real R, nonempty finite induced free domain S and integer L≥1, with r=C_{S,R}/C_R, the realized-domain affine certificate obeys D_{S,R}(L)≤Cr⁻³χ(R)²R⁻³ min{1,R/(rL)} (NR2). At each common radius, D_{S,R}(L)≤r⁻³(W_R/W_{S,R})²D_R(L), and 1−W_{S,R}/W_R≤C_α(1−r)^α for 0<α<1/2. On the original current domain with n/R→∞, the optimized certificate is at most 1+o_P(1) times the optimized full-source affine certificate. These are upper bounds on lower certificates, not actual Binder deficits.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch18-nonlinear-domain-response.md#1-result-and-scope
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch18-review-nonlinear-domain.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-bc-radius-certificate-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch18-nonlinear-domain-response.md
+  note: §3–5 延伸 BC 的全源仿射比较到实际域源质量和斜率。
+- type: use
+  target_id: u336-mc-crossover-radius
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch18-nonlinear-domain-response.md
+  note: NR1 的证书有效性采用 MC18–20。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

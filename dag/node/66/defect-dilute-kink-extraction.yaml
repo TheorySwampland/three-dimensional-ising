@@ -1,0 +1,31 @@
+id: defect-dilute-kink-extraction
+kind: conclusion
+title: Monotone dilute extraction of the actual excursion cost
+claim: |-
+  With \(\theta=n/(n+m)\), the gap-to-isolation error satisfies \(0\le c_n^{(0)}-C(n,m)\le2b^2K^2\log[\pi\theta/\sin(\pi\theta)]\le2b^2K^2\zeta(2)n^2/[m(2n+m)]\). The reverse bound exchanges \(n,m\) and the plateaus. Consequently \(C(n,m)\) approaches each specified-length isolated excursion cost monotonically as the opposite gap tends to infinity. If \(n_R/m_R\to0\), even with growing \(n_R\), the per-period value normalized by the actual \(H_{n_R}^{(0)}\) tends to one.
+
+  Retain the actual plateau pressure p in C(n,m)=np−P(n,m) and in the isolated two-corner self-costs c_n^(0),c_m^(1). Canonically and at each finite free width, 0≤C(n,m)≤min{c_n^(0),c_m^(1)}, C is nondecreasing in both lengths, and C(n,m)≤2b²K²(H_min(n,m)^harm+1). The dilute comparison extracts the specified-length excursion self-cost; no finite individual-corner counterterm or infinite-width Perron overlap is presumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md#dilute-extraction
+- research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md#canonical-self-cost
+- research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md#monotone-two-block-pressure
+- research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md#growing-canonical-geometry
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/dilute-kink-normalization-review.md
+relation_list:
+- type: use
+  target_id: defect-junction-relocation
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md#canonical-self-cost
+  note: 实际 pressure与self-cost的canonical定义。
+- type: use
+  target_id: defect-periodic-shape-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md
+  note: 采用 packet inverse-square interaction估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

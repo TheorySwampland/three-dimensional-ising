@@ -1,0 +1,24 @@
+id: astra-l-four-vertex-observed-transfer-obstruction
+kind: conclusion
+title: A fixed four-vertex Ising path refutes two general observed-core transfers
+claim: On the path a,u,v,b at any fixed t=tanhJ∈(0,1), observe A={a,b}, take M_ε=σ_u+σ_v+ε(σ_a+σ_b), and delete au,vb only. DG6–8 give P_H−P_K=(V_H−V_K)+2(t+t²)²/(1+t³), while Cov_H(M_ε²,σ_aσ_b)→2t²(1−t²)>0 as ε→0. At ε=0, P_K=V_H−V_K=0; positive ε preserves failure of any constant uniform over source coefficients. Thus neither P_H≤P_K+C(V_H−V_K) nor the analogous even-source covariance bound follows in general. The prior one-edge guard remains credited; this is not an actual NS/full-Gaussian counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#1-the-two-precise-tests-and-the-prior-screening-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#2-a-connected-four-vertex-counterexample-with-exact-positive-weight-formulas
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#4-exact-scope-and-stopping-decision
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p42-terminal-square-response-and-transfer.md
+  note: 'P42 DG3–8: normalized four-vertex calculation, positive-source perturbation and exact tested generality.'
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#1-the-two-precise-tests-and-the-prior-screening-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#2-a-connected-four-vertex-counterexample-with-exact-positive-weight-formulas
+  note: The two proposed arbitrary-core/free-edge-deletion implications DG1? and DG2? are refuted, not the valid terminal NS padding budget.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u332-l-ordered-cavity-root-mass-sufficient-condition
+kind: conclusion
+title: An averaged cavity cost is a sufficient condition for root-mass confinement
+claim: Let T≥R≥1 be real, t=floor T≥2, and K the free FK-Ising root cluster in B_t, sampled under ν_(R,T)^f with density |K∩B_R|/χ_(R,T)^f. Independent actual infinite double-vacuum currents define q_T(K)=P(K⁺↮Z³∖B_(t−1)). Put b_T(K)=1 when K⁺ meets the target; otherwise cap at one the infimum of OCB17’s cavity flux over the finite family of admissible seed orderings and sets. Then q_T(K)≥1−b_T(K) and Q_(R,T)≥1−E_νb_T (OCB22). If one fixed c≥16, θ<1 and R₀ satisfy E_(ν_(R,cR)^f)b_(cR)≤θ for every real R≥R₀, then Q_(R,cR)≥1−θ. With the separately retained VCB comparison and FBR boundary budget, root-mass confinement is ≥(1−C_B/c)(1−θ), at least (1−θ)/2 when that same c≥2C_B. The averaged hypothesis is unproved and cannot be assumed to survive enlarging c.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/ordered-seed-vacuum-cavity-bound.md#7-a-direct-root-mass-sufficient-condition
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-ordered-seed-vacuum-cavity-bound.md
+relation_list:
+- type: use
+  target_id: u332-l-ordered-seed-cavity-first-exit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/ordered-seed-vacuum-cavity-bound.md#7-a-direct-root-mass-sufficient-condition
+- type: use
+  target_id: u332-l-vacuum-set-completion-lower-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/ordered-seed-vacuum-cavity-bound.md#7-a-direct-root-mass-sufficient-condition
+  note: Uses VCB’s separately supplied pointwise exp(−L_T(K))≥q_T(K) comparison.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

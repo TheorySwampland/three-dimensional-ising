@@ -1,0 +1,25 @@
+id: u333-fq-noisy-plane-posterior-budget
+kind: conclusion
+title: The actual noisy-plane posterior and its weak-strength budget
+claim: For X=Φ(f), f≥0 smooth and separated from the plane, let m_α=E[X|Z_α], v_f its Riesz cross-potential, H=L²(ρ), I_f=∫ρv_f² and J_f=⟨v_f,C_ρv_f⟩. The complete linear predictor has energy Q_α=α⟨v_f,(I+αC_ρ)^−1v_f⟩ and 0≤E|m_α−ℓ_α|²≤α²⟨v_f,C_ρ(I+αC_ρ)^−1v_f⟩≤α²J_f (SL22–SL25). The actual microscopic posterior obeys SL20–SL21, including limsup E|M_a−L_Ba|²≤α²I_fJ_f/(I_f+αJ_f). Both posterior energies have first-order weak-strength coefficient I_f after the mesh limit, but equality of their complete posterior limits is not established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md#5-the-true-continuum-noisy-plane-posterior-a-bound-without-likelihood-convergence
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md#4-the-original-target-and-the-explicit-approximation-have-a-joint-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-sparse-observation-refresh.md#3-the-posterior-bound-survives-without-posterior-convergence
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-plane-linear-observation.md
+relation_list:
+- type: use
+  target_id: u333-fq-sparse-plane-record-noise-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md#5-the-true-continuum-noisy-plane-posterior-a-bound-without-likelihood-convergence
+- type: use
+  target_id: u333-fq-sparse-reveal-linear-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md#5-the-true-continuum-noisy-plane-posterior-a-bound-without-likelihood-convergence
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

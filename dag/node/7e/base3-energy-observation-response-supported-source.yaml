@@ -1,0 +1,17 @@
+id: base3-energy-observation-response-supported-source
+kind: conclusion
+title: Uniform all-strength prediction for a supported source
+claim: For a source supported entirely inside the observed set, sup_{t≥0} E|E[U_N|Y_{N,t}]−Û^G_{N,t}|² ≤ C_f d_N^{2/15}. The corresponding erasure and mean current-gap bounds hold as well. The large-strength tail is elementary linear reconstruction with error at most C_f/t; the current estimate pays the small and moderate strengths. For sources outside D, that tail argument is unavailable.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-critical-passage-and-polynomial-window
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#exact-backward-ridge-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-critical-passage-and-polynomial-window
+  note: 采用 rooted current 小中强度预算，再拼接式39的 C/t 尾界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

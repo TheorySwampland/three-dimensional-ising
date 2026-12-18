@@ -1,0 +1,25 @@
+id: defect-two-source-exploration-entropy
+kind: conclusion
+title: A coupled prediction law on complete coexistence transcripts
+claim: The auxiliary law \(\mathbb Q\) draws marks from the product of the two original pair-source mark marginals and combines two predictions on one shared legal allocation-and-edge history. For ordinary completed coexistence transcripts, \(d\mathbb P^\cap/d\mathbb Q=(1-\delta)^{-1}\prod_{t<T}z_t\le(1-\delta)^{-1}\); the derivative is zero on cemetery and nonterminating outcomes. Consequently \(\operatorname{TV}(\mathbb P^\cap,\mathbb Q)\le\delta\) and \(\mathbb Q(\text{cemetery or nontermination})\le\delta\). This is not a product law of colored configurations or clusters.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md#a-coupled-prediction-law
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/two-source-exploration-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md#a-coupled-prediction-law
+  note: 保留原标记、pair 规范和合法单色接口，原稿证明两色扩展。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md#a-coupled-prediction-law
+  note: 实际共存下两根探索 a.s.终止及局域历史 passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: ward-normalization-obstruction
+kind: conclusion
+title: The normalization of the translation-Ward residual
+claim: The dimension-two finite-star theorem does not show that the old translation-Ward residual vanishes. A virial insertion uses $a\sum_x$; a divergence of a dimension-three stress tensor uses $a^{-1}\sum_x$. The latter is larger by $a^{-2}$. Equality of cubic representation and local support does not identify the required normalization or the Ward role. The old pure-contact score's dimension-four integral produces the spin translation contact that a Ward identity is supposed to retain; dropping it because its separated local correlations vanish would erase the required Ward action.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/ward-normalization-audit.md#conclusion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ward-bridge.md
+topic_list:
+- ward
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-virial-transfer.md#6-最终增加的周期一点评与归一化审查
+relation_list:
+- type: use
+  target_id: u335-dlr-translation-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/ward-normalization-audit.md#conclusion
+  note: 旧得分与残差定义；本稿给一般归一化接触估计。
+- type: refer
+  target_id: finite-star-insertion-decay
+  note: 对照七点星结果的适用范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

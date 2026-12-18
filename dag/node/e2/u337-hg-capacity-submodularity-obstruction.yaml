@@ -1,0 +1,22 @@
+id: u337-hg-capacity-submodularity-obstruction
+kind: conclusion
+title: 正孔势次模性不能转为预测容量次模性
+claim: 原 Z³ 的六点诱导自由最近邻梯子、任意有限 β>0 中，取正上源 U 为两个上自旋之和，则 M=b_β(τ₁+τ₂)，b_β>0，平面相关 r_β∈(0,1)。孔损失满足 e_{1,2}(M)−e_1(M)−e_2(M)=2b_β²r_β(1+r_β)>0，严格违反次模性；两孔与单孔和之比恰为 (1−r_β)⁻¹。该例排除一般铁磁结构的次模转移，不反驳原无限临界目标。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#8-正孔势的次模性不能直接转移到预测容量
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG38–HG40；六点诱导自由域。
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#2-真正正孔势的饱和成立的部分与它的限度
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#8-正孔势的次模性不能直接转移到预测容量
+  note: 排除仅由正场势 V 的 GHS 次模性及 Cap(A)≤V(A)²，推出预测容量次模或无常数单孔相加的路线。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

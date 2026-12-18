@@ -1,0 +1,25 @@
+id: u336-mr-fixed-binder-condition
+kind: conclusion
+title: A sufficient condition for a fixed Binder floor
+claim: Suppose fixed u₀≥2, 0≤θ<η<1 and R₀<∞ satisfy E_R(u₀)=W_R m_c(u₀/√C_R)/(u₀√C_R)≤θ for every real R≥R₀. Then P^∅(δ_{S_n,R}≥3(η−θ)/u₀²)≥1−KR/((1−η)n) and δ_R≥3(1−θ)/u₀² (MR23). These are implications, not established bounds for the model. Qualitative continuity alone does not control the required relative response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md#6-a-precise-sufficient-condition-for-a-fixed-binder-floor
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-spatial-magnetic-response-review.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-mr-all-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md
+  note: MR23 直接采用 MR14 及已登记域概率界。
+- type: assume
+  target_id: u336-fixed-amplitude-magnetic-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md#6-a-precise-sufficient-condition-for-a-fixed-binder-floor
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

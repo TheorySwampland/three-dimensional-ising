@@ -1,0 +1,31 @@
+id: base-collapsed-fourth-cumulant-bound
+kind: conclusion
+title: Exact collapsed-cumulant lower bound
+claim: |-
+  There is a direct obstruction even before introducing a boundary field. Let \(G_\Lambda\) and \(U_{4,\Lambda}\) denote the zero-field correlations in a finite free nearest-neighbor box, at any \(\beta>0\). Choose four distinct sites \(x,y,z,w\), and a nearest-neighbor path \(\pi\) from \(y\) to \(z\) contained in the box. Set
+  \[
+  p_\beta=\tanh^2\beta>0.
+  \]
+  Then
+  \[
+  2p_\beta^{|\pi|}G_\Lambda(x,y)G_\Lambda(z,w)
+  \le -U_{4,\Lambda}(x,y,z,w)
+  \le 2G_\Lambda(x,y)G_\Lambda(z,w).
+  \tag{7}
+  \]
+
+  now proves (7). The identity is Aizenman, Theorem 5.4, equation (5.13). The lower bound is the finite-energy deduction above; the upper bound only uses that the probability is at most one. Free-box moment convergence passes (7) to the infinite-volume free state. No infinite-volume current construction, scaling hypothesis, or exponent estimate is needed.
+
+  In particular, when \(y,z,w\) stay a bounded distance apart, the collapsed fourth cumulant has the same order as \(G(x,y)\), uniformly as \(x\) recedes. Translation invariance and microscopic locality preserve this contribution rather than making it small.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/boundary-regression-bound.md#exact-collapsed-cumulant-lower-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/boundary-regression-bound.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: astra-l-native-row-capacity-quantile
+kind: conclusion
+title: Native row-energy and capacity quantiles
+claim: For the original critical Gaussian marked-current law, fixed c,p>0 and finite M give Q_R{T⊂Q_MR, |S|≥cλ_R/b_R, Cap_R^F(S)≥cλ_R²/(R³b_R²log(2+R))}≥p at every sufficiently large real R. Consequently E Cap_R^F(S) and δ_R have the same displayed lower bound. No small-deficit or scale-selection hypothesis is needed. On the same pre-existing SQ list only, NRE6 evaluates this as δ_R≥cR^−1/3[log(2+R)]^−5/3.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-row-energy-and-capacity-quantiles.md#1-original-law-quantities-and-theorem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p88-native-row-energy-and-capacity-quantiles.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-real-native-capacity-and-ns-stop.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-row-energy-and-capacity-quantiles.md#1-original-law-quantities-and-theorem
+  note: NRE 的 AN 输入明确采用原 native 质量分位、整簇 containment 和同尺度 passage。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-row-energy-and-capacity-quantiles.md#1-original-law-quantities-and-theorem
+  note: NRE §3–4 采用 SW13–14 的两标记 occupation 指数 majorant；不换成四源 survival-weighted 律。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-row-energy-and-capacity-quantiles.md#1-original-law-quantities-and-theorem
+  note: NRE6、§6 仅沿 SMC 原有同 SQ list 使用 mixed-envelope bubble 与 IB 径向路径证书。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

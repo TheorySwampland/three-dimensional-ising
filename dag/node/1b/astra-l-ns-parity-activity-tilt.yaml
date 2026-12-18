@@ -1,0 +1,24 @@
+id: astra-l-ns-parity-activity-tilt
+kind: conclusion
+title: 原始宏观源法的活动恒等式与低活动尾
+claim: AT13 给原始 stopping-record 法的精确恒等式 E_Qt[Λ_s,tρ_s,t²|E_*]=C_12(s)C_34(s)/(C_12(t)C_34(t))，无条件版本为 E_Qt[Λ_s,tρ_s,t²]=(V_s/V_t)²。对实验前固定 a_e≥0、有限 u≥0 及 s_e=t_e e^(−ua_e)，原始端点条件概率满足 Q_t(N_a≤q|E_*)≤min{1,e^(uq)R_E*(s,t)}。双 odd 边计两次，double-zero padding 不计入；不把大活动事件当成正容量事件。 有限图允许任意有限正耦合；原临界无限图的采用只在固定实尺度、确定有限扰动边集及有限 u 后进行。完整 padding 记录仍有额外 likelihood，不能把该原 stopping-record 恒等式直接用于任意 port 事件。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#5-原始宏观源法中的精确恒等式与低活动尾
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#原始-ns-parity-活动的局部降耦合恒等式与低活动尾界
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#83-完整-gaussian-和原始端点事件
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#6-完整-padding-record-的额外-likelihood-不能丢掉
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-parity-activity-tilt.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#5-原始宏观源法中的精确恒等式与低活动尾
+  note: AT8、13 明确采用 NS6 同一 stopping cylinder 的原源权重消去。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

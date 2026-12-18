@@ -1,0 +1,19 @@
+id: u333-fq-running-bilinear-bubble
+kind: conclusion
+title: 任意运行支持双线性差插入的 bubble 界
+claim: 原临界态，V_a=Σγ_j(I−τ_(−t_j))(σ_rjσ_sj)、L_a=Σ|γ_j||t_j|，允许每mesh有限但任意增长支持/系数。维数二 smear aΣf(ax)τ_xV_a 的方差≤C_f aL_a²B_(R/a)，Schwartz版L²≤Cρ4(f)L_a√(aB_(2/a))。反演奇双线性量都可如此表示；这是逐测试L²及有界外腿混合消失判据，不提供随机分布紧性或应力构造。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/running-bilinear-vector-bound.md#2-the-universal-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/running-bilinear-vector-bound.md#6-schwartz-tests
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-running-bilinear.md
+  - research/critical-3d-ising-conformal-limit-2/msg/running-bilinear-adoption-review.md#bound-and-premise
+  note: 覆盖 §5 的 Δ>3/4 实际模型分支修正。 Explicitly checks the running-support bilinear budget, actual bubble/susceptibility/axis equivalence and Schwartz bound; the additional smallness premise stays unproved.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

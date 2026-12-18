@@ -1,0 +1,25 @@
+id: defect-clock-higher-response
+kind: conclusion
+title: Higher connected response from clock comparison
+claim: For a finite free zero-field Ising graph with J≥|κ|, fix n≥0 response edges e₁,…,e_n, allowing repetitions, and require J_{e_r}>0. With A_m=∑k=1ᵐ S(m,k)(k−1)!, where S(m,k) is a Stirling number of the second kind, the normalized four-leg response obeys |D_{e₁}⋯D_{e_n}Q_κ|≤2ⁿA_{n+1}Q_J∏r coth J_{e_r}. The full higher energy cumulant is bounded by 2ⁿA_{n+1}∏r coth J_{e_r} times [G_J(x,u)G_J(y,v)+G_J(x,v)G_J(y,u)]. Probe pairs and response edges may overlap or repeat. These bounds retain the two propagator products without a graph-volume or partition-ratio factor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md#higher-connected-response
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/clock-response-comparison-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md
+  note: 采用 normalized character comparison 及有限 cumulant 展开。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md
+  note: 固定局部 tilt 的 moment passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

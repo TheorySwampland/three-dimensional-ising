@@ -1,0 +1,21 @@
+id: u335-auxiliary-nonlinear-ward-defect
+kind: conclusion
+title: An explicit nonlinear auxiliary Ward defect
+claim: On the four-site periodic line with central derivative, take L=(log 2)/2 and φ=(0,L,2L,0). Then Σₓtanh(φₓ)(Dφ)ₓ=L/30, so the quadratic kernel commuting with D still gives W_D=−L/30. This disproves exact invariance under the continuous linear lattice derivative. In the true auxiliary law, neighboring bulk vertices satisfy E(φₓ−φᵧ)²≥2(b−β)>0, so a smooth-field Taylor expansion has no vanishing-increment justification.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-ward.md#explicit-nonlinear-defect
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-auxiliary-ward.md
+relation_list:
+- type: use
+  target_id: exact-auxiliary-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-ward.md#explicit-nonlinear-defect
+  note: 采用独立 Gaussian 增广的增量下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

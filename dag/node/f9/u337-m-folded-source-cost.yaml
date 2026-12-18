@@ -1,0 +1,28 @@
+id: u337-m-folded-source-cost
+kind: conclusion
+title: Source-density costs and two-point marked geometry
+claim: For fixed nonzero nonnegative compact smooth upper and plane sources scaled with fixed c and 1/2<Δ<1, assume H2 and the envelope E_Δ. The two source variances have positive limits, and the densities A_w/z_w, M_w/z_w and H_{T_ℓ²}/z_ℓ have uniform bounds of every fixed finite L^p order. Mark separation and complete q-component small-diameter probabilities are bounded by C(ε+a)^{3−2Δ}/z_w; the plane mark bound is C(ε+a)^{2−2Δ}/z_ℓ. These do not control lost plane connections. On the additional Gaussian branch G, the normalized response in FCS37 tends to zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md#7-source-costs-and-the-geometry-already-paid-by-two-point-input
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-folded-cluster-source-law.md
+relation_list:
+- type: use
+  target_id: u337-m-folded-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md#7-source-costs-and-the-geometry-already-paid-by-two-point-input
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md#7-source-costs-and-the-geometry-already-paid-by-two-point-input
+  note: 有符号源指数矩界。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md#7-source-costs-and-the-geometry-already-paid-by-two-point-input
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

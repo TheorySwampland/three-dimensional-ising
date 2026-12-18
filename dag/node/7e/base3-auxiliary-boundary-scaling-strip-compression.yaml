@@ -1,0 +1,25 @@
+id: base3-auxiliary-boundary-scaling-strip-compression
+kind: conclusion
+title: Fixed-kernel compression of a thin boundary strip
+claim: Assume A_c>0, fix the auxiliary lift and finitely many smooth magnetic sources in H_+, and take strip width k_N=o(N). The zero-field conditional kernel reconstructs each complete spin, auxiliary or joint record from a finite smooth trace vector, independently of the magnetic parameter. Uniformly on compact parameter sets, reconstruction errors vanish in both chi-squared directions, both relative entropies and total variation, with N→∞ before the number of trace tests tends to infinity. No rate for a growing decoder dimension is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md#fixed-kernel-reconstruction-in-both-information-directions
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md#fixed-kernel-reconstruction-in-both-information-directions
+  note: 采用全尺度经典场及矩极限
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md#continuum-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md#fixed-kernel-reconstruction-in-both-information-directions
+  note: 采用 Coulomb 反射饱和与 Dirichlet 条件分解
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#trace-passage
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md#fixed-kernel-reconstruction-in-both-information-directions
+  note: 采用平面迹联合极限
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

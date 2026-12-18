@@ -1,0 +1,19 @@
+id: u334-final-direct-excess-raw-budget
+kind: conclusion
+title: 有界的直接超额预算
+claim: 保持同一完整原 raw partition、原双 prior 与物理补边核。令 u_i=min{1,S₀i}，L₀ij 为连接互异端点0,i,j的有限最小树权重和，v_ij=min{u_i,u_j,L₀ij}。DE5–9 的 B₀=Σ_{i≠0}(2x₀x_i+x_i²)u_i+2Σ_{0<i<j}x_ix_jv_ij 满足0≤B₀≤W²−x₀²<∞，且 E[A_Ω²−x₀²|原数据]≤B₀≤min{𝒯₀−x₀²,W²−x₀²}，即使未截断路径级数无穷也成立。两 raw 分量时 B₀=r(2x₀x₁+x₁²) 精确取等。原概率积分给 A_gap≤E_PB₀/V；门内 B₀≤ε_RV_R 时保留门外费用(W_R²/V_R)P(G_Rᶜ)，控制 t_R 还需原 raw 项2λ_B,R²/V_R。后置澄清将 selected 左端明确为 E_barP[j(A_Ω²−W_K²)]，右端仍为 E_P[jB₀]。没有支付临界尺度费用。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess/direct-excess-mass-budget.md#3-有界的直接超额预算
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess/direct-excess-mass-budget.md#4-两分量校准与保留的费用
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess/direct-excess-mass-budget.md#2-直接控制不同端点的连接概率
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess-check/postfreeze-paper-check.md#5-实际发现的后置记号澄清
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess-check/postfreeze-paper-check.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

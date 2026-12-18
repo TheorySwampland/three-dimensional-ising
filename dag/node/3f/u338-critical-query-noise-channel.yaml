@@ -1,0 +1,21 @@
+id: u338-critical-query-noise-channel
+kind: conclusion
+title: Finite sampling-noise channel at the critical query scale
+claim: For the optimized positive reference sampler, X = X_L(ψ), B = Γ_L⁻¹Σ_xψ(x/L) and Z = (B/N)Σ_jσ_{J_j}. If deterministic integers satisfy N/B_L² → t ∈ (0,∞), then along every subsequence with X_L ⇒ X_∞, (X_L,Z_L−X_L) ⇒ (X_∞,t^(−1/2)G), with G independent standard Gaussian. All fixed mixed moments converge. The scalar laws of Z_L converge along the full real-scale family if and only if those of X_L do; no unique original limit is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/random-query-reconstruction-batch-08.md#6-the-actual-finite-noise-channel-at-the-critical-query-scale
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-random-query-reconstruction-batch-08.md
+relation_list:
+- type: use
+  target_id: u338-random-query-field-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/random-query-reconstruction-batch-08.md#6-the-actual-finite-noise-channel-at-the-critical-query-scale
+  note: 采用原稿条件独立随机查询的精确二项通道。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

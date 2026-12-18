@@ -1,0 +1,29 @@
+id: u3310-retained-finite-volume-transport
+kind: conclusion
+title: 保留自旋的有限保体积几何输运
+claim: 对紧集外恒等的光滑保体积微分同胚F，每个实网格可由有限Hall匹配构造原奇子格及两色自旋置换，一致位置误差O(a)，固定场各有限Lp和负阶空间误差O(|b_a|a⁻³ᐟ²)。完整两色RN的奇边缘精确等于log-cosh RN，正确变形条件均值Ψ^π在改变后律下有同阶Ξ比较（RF23–28）；RN响应未证消失。任何全局一致o(1)等权格点置换逼近都强迫保体积。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-finite-transport.md
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-retained-finite-transport.md
+relation_list:
+- type: use
+  target_id: u3310-odd-field-linearization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-finite-transport.md
+  note: RF25–28采用RT13已有原场/条件均值/Ξ比较。
+- type: use
+  target_id: u3310-local-averaging-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-finite-transport.md
+  note: RF11采用SD6/8/11–12 rough signed源预算。
+- type: refer
+  target_id: u3310-finite-box-permutation-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-finite-transport.md
+  note: RF30–33延伸等密度计数限制到全局一致无限格双射。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

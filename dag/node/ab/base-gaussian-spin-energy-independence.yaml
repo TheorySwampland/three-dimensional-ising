@@ -1,0 +1,85 @@
+id: base-gaussian-spin-energy-independence
+kind: conclusion
+title: Gaussian spin and energy-field independence
+claim: |-
+  Assume the critical upper bound
+
+  \[
+  G_c(x)\leq C(1+|x|)^{-p},\qquad1\leq p\leq3/2,
+  \tag{1}
+  \]
+
+  and put
+
+  \[
+  A_p(N)=
+  \begin{cases}
+  N^{3-p},&p<3/2,\\
+  N^{3/2}\sqrt{\log(2+N)},&p=3/2.
+  \end{cases}
+  \tag{2}
+  \]
+
+  The case \(p=1\) is supplied by the infrared bound; larger \(p\) is an additional hypothesis. Let
+
+  \[
+  X_N(f)=b_N\sum_xf(x/N)\sigma_x,\qquad b_N>0.
+  \tag{3}
+  \]
+
+  Suppose \(X_N\) converges in law in strong \(\mathcal S'(\mathbb R^3)\), with all mixed Schwartz moments, to a centered Gaussian field \(\Phi\). The same argument applies along a subsequence with these properties. The normalization \(b_N\) is fixed across all spin tests; no relation between \(b_N\) and (2) is imposed.
+
+  For each positive coordinate direction \(i\in\{1,2,3\}\), define the centered bond field
+
+  \[
+  \mathcal E_{N,i}(h)=
+  \frac1{A_p(N)}
+  \sum_{x\in\mathbb Z^3}
+  h\!\left(\frac{x+e_i/2}{N}\right)
+  \bigl[\sigma_x\sigma_{x+e_i}-G_c(e_i)\bigr].
+  \tag{4}
+  \]
+
+  Then the joint family
+
+  \[
+  \bigl(X_N,\mathcal E_{N,1},\mathcal E_{N,2},\mathcal E_{N,3}\bigr)
+  \tag{5}
+  \]
+
+  is tight in the product of four strong Schwartz duals. Every subsequential limit
+
+  \[
+  \bigl(\Phi,\mathcal E_1,\mathcal E_2,\mathcal E_3\bigr)
+  \tag{6}
+  \]
+
+  has \(\Phi\) independent of the complete vector \((\mathcal E_1,\mathcal E_2,\mathcal E_3)\).
+
+  There is also a finite-vector formulation which does not require discussing energy fields as random distributions. For any finite collection of compact smooth directional profiles \(\mathbf h^j=(h^j_1,h^j_2,h^j_3)\), every joint limit of
+
+  \[
+  \left(X_N,H_{N,1},\ldots,H_{N,m}\right),\qquad
+  H_{N,j}=\sum_{i=1}^3\mathcal E_{N,i}(h_i^j),
+  \tag{7}
+  \]
+
+  factors as the Gaussian spin law times the energy-vector law. For 1<p<3/2, directional energy-field differences additionally vanish in L² on each fixed test, so every joint limit has one common scalar energy field independent of the Gaussian spin field. The endpoint p=3/2 isotropization is not imported, and the result does not ensure convergence of energy second moments or force the energy field to vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/energy-independence.md#setting
+- research/critical-3d-ising-conformal-limit/work/energy-independence.md#consequence-and-limitation
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/energy-independence.md#review
+relation_list:
+- type: use
+  target_id: base-bounded-thermal-gaussian-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit/work/energy-independence.md#positive-energy-tilt
+  note: 有限支持能量倾斜保持 Gaussian 自旋律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

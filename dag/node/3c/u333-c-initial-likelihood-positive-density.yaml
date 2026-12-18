@@ -1,0 +1,25 @@
+id: u333-c-initial-likelihood-positive-density
+kind: conclusion
+title: Initial Gaussian likelihood moments on the existing positive-density scales
+claim: For fixed $0<\eta<1$, use exactly SD's strict-record real-scale set $E_\eta$, of lower logarithmic density at least $(1-\eta)/(3-\eta)$. Keep the full Gaussian pair law $\pi_R$, its marginal product $\nu_R$, $T_R=d\nu_R/d\pi_R=F_R(a)F_R(b)/(V_RG_{ab})$, $r_R=T_R^{-1}$, $Z_R=E(\sigma_a\sigma_bX_R^2)/(G_{ab}V_R)$, and the original four-mark density $\xi_R=g_4/(G_{ab}G_{xy})$ under $P_{U,R}=\pi_R^{\otimes2}$, with every ordered physical repetition retained. On this same set, $E_{\pi_R}T_R^p$ and $E_{\pi_R}Z_R^p$ are uniformly bounded for every fixed finite $p\ge1$; $E_{\nu_R}r_R^p$ and $E_{P_U}\xi_R^p$ are uniformly bounded for $1\le p<3/(3-\eta)$ (SUI4–SUI5). Endpoint upper bounds are $C_\eta\log(2+R)$ and $C_\eta\log^2(2+R)$ (SUI6). No endpoint divergence, one fixed set for all $p<3/2$, arbitrary subsequence intersection, or late-source inverse-moment bound is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md#1-original-definitions-and-theorem
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-initial-gaussian-likelihood-moments-on-positive-density-scales.md
+relation_list:
+- type: use
+  target_id: u337-e-positive-density-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md#1-original-definitions-and-theorem
+  note: SUI2 explicitly retains SD’s original strict-record set and its lower logarithmic density; no new selector is chosen.
+- type: refer
+  target_id: u333-fq-source-pair-reverse-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md#7-exact-common-kernel-consequence-and-the-remaining-gap
+  note: SUI explicitly compares this positive-density/no-H composition with the earlier H-family moments; the scale family and reverse/four-mark exponent range differ.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

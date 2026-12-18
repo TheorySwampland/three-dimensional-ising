@@ -1,0 +1,26 @@
+id: u336-nb-native-boundary-budget
+kind: conclusion
+title: 自由符号外部压缩的平方边界与全振幅误差
+claim: NB1–3、NB12–17：原 Gaussian 源外部压缩成一个未固定符号 spin，并保留全部外源质量时，0≤Ĉ−C≤(A+T)²，0≤M̂(h)−M(h)≤h(Ĉ−C)e^{Ĉh²/2}。因此原 C 规范的有限 reciprocal-response 证书具有明确恢复误差；适用于统一方差保留 native 域。平方边界率的固定尺度精确校准见§9。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-native-nonlinear-response.md#1-result-and-exact-scope
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch19-review-native-response.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-native-nonlinear-response.md
+  note: NB6 明确采用原 nonnegative-source ordered Wick increment。
+- type: use
+  target_id: u336-nr-nonlinear-recovery
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-native-nonlinear-response.md
+  note: NB24 采用 NR27 reciprocal-response 证书，改为定量 finite 压缩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

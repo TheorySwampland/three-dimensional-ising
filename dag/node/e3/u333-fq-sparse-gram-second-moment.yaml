@@ -1,0 +1,33 @@
+id: u333-fq-sparse-gram-second-moment
+kind: conclusion
+title: Second moment of the complete sparse linear-cubic Gram norm
+claim: Under TS’s actual planar upper bound, fixed exponential Bernoulli mask, 0<a≤1/2 and 1<p<5/3, let Γ_B be the same-law Gram of all observed spins and normal-ordered unordered distinct triples. The complete cubic block obeys ‖H_B^ζ‖≤4g_B³+‖U₆,B^off‖HS+24s₂g_B (TS7). Combining the disjoint sixth-cumulant sum, the overlap operator bound and covariance positivity gives sup_(a,N)E_B‖Γ_B‖²≤C (TS8). The overlap part is controlled as an operator, not through its full Hilbert–Schmidt norm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#2-a-uniform-second-moment-for-the-complete-gram-norm
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#1-finite-model-and-coefficient-convention
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-trial-score-stability.md
+  note: Revised TS1 includes the required small-mesh range 0<a≤1/2.
+relation_list:
+- type: use
+  target_id: u333-fq-sparse-row-moment-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#2-a-uniform-second-moment-for-the-complete-gram-norm
+- type: use
+  target_id: u333-fq-sparse-cubic-cross-pairing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#2-a-uniform-second-moment-for-the-complete-gram-norm
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/overlapping-sixth-cumulants.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#6-dependencies-volume-order-and-proof-boundary
+  note: TS7 adopts CO4–CO8 for all repeated-label overlaps.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#6-dependencies-volume-order-and-proof-boundary
+  note: TS8 uses the disjoint sixth-cumulant squared-norm bound NK12–NK22.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

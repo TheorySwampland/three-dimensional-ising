@@ -1,0 +1,17 @@
+id: u337-wc-ancillary-binary-quotient
+kind: conclusion
+title: The noisy-spin experiment has an exact ancillary reliability quotient
+claim: For any prior on finitely many ±1 spins, write R_i=|Y_i| and ε_i=sign Y_i. The R_i are iid with density φ(r−√t)+φ(r+√t), independent of the entire input sample and source parameter. Conditional on R, the signs form independent binary symmetric channels with reliabilities α_i=tanh(√tR_i). Relative to the independent-input reference, the actual density is D_q=E_μqΠ_i(1+ε_iα_iX_i), and the posterior keeps D_q in its denominator. The radii are ancillary but specify observed reliabilities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#8-exact-ancillary-quotient-a-random-reliability-binary-experiment
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC39–WC43; arbitrary finite spin prior, no Ising or scaling assumption.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

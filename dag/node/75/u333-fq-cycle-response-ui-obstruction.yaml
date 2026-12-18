@@ -1,0 +1,23 @@
+id: u333-fq-cycle-response-ui-obstruction
+kind: conclusion
+title: Bounded initial height and localized complete components do not ensure response UI
+claim: For fixed 0<t<1, use induced cubic cycles C_N, two adjacent supported vertices a,b, source w=1_a+1_b and the declared fixed query order. The original source mixture has z₀≤1/t. On a rare legal event E_N, A=2/[V_Nt^(N−1)] and E[A;E_N]→(1+t)^−2 while P(E_N)→0 (RHC17–18). Every p>1 has EA^p→∞; A→0 in probability and E[A;A≤K]→0 for fixed K, despite positive liminf EA. Yet the complete original integer-current component has P(|K_N|≥m)≤4t^(m−2) and a uniform exponential size moment (RHC20–21). This rules out inferring response UI from bounded initial height and component localization. The source is two-site, the deficit limit is positive, and these domains are not a full-lattice free-box exhaustion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md#4-an-exact-induced-cycle-family-with-bounded-initial-height
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md#5-even-the-original-complete-component-is-uniformly-localized
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md#6-what-this-closes-and-what-it-does-not
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-response-height-and-cycle-obstruction.md
+relation_list:
+- type: rule_out
+  target_id: u333-fq-critical-clock-height-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md#6-what-this-closes-and-what-it-does-not
+  note: A general implication from bounded initial response, local clock marks, or strong complete-component moments to response-amplitude UI, without the additional critical-Gaussian hypotheses.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

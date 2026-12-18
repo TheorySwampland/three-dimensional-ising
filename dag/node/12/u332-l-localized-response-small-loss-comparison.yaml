@@ -1,0 +1,23 @@
+id: u332-l-localized-response-small-loss-comparison
+kind: conclusion
+title: The original small-loss event is bounded by the actual localized covariance row
+claim: Keep LR’s original Gaussian source, critical C_R and λ_R, β=βc−s/(6λ_R)∈(0,βc), unchanged current measure ν of mass D_χ, and r=Δ_β,C(w_R)/C_R. At the actual localized field uw_R/√C_R, S_loc(u)=λ_R⁻¹Σ_yCov_(β,uw_R/√C_R)(σ₀,σ_y)=ν(R_u²). For η,u>0, F_R(η)=ν(r≤η)≤exp[u²η exp(εu⁴/12)]S_loc(u) (LR28). For fixed T>0, η≥e^(−T)√[ε/(12T)] and u_η=e^(−T/2)η⁻¹ᐟ² give F_R(η)≤eS_loc(u_η) (LR30). The unchanged-law layer cake gives J_R≤D_χ+(1/2)∫_(C_R⁻¹)^1η⁻³ᐟ²min{D_χ,exp[u(η)²η exp(εu(η)⁴/12)]S_loc(u(η))}dη (LR31). The localized covariance row is not the integrated homogeneous response; the unresolved lower interval and fourth-order cost cannot be dropped.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/loss-relative-full-source-laplace-comparison.md#7-paid-response-and-small-loss-comparisons-and-the-remaining-premise
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/loss-relative-full-source-laplace-comparison.md#6-the-original-full-gaussian-source-and-original-row
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-loss-relative-and-dyadic-full-source-laplace-comparisons.md
+  note: LR has its own complete-manuscript verdict; DY is a separate scope in the same preserved report.
+relation_list:
+- type: use
+  target_id: u332-l-loss-relative-full-source-laplace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/loss-relative-full-source-laplace-comparison.md#6-the-original-full-gaussian-source-and-original-row
+  note: Averages the pointwise full-ratio lower bound under the unchanged original current row.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

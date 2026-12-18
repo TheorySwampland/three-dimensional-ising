@@ -1,0 +1,25 @@
+id: u337-m-marked-mean-energy-threshold
+kind: conclusion
+title: Exact expected-energy threshold for every marked-measure limit
+claim: Under H2 alone, every subsequential law of the marked probability measures satisfies E I_s(ν)=∫∫|u−v|^−s M(du,dv) for every s>0, with infinity allowed. This expectation is finite and strictly positive for 0<s<d_*=3−2Δ and infinite for s≥d_*. Almost surely ν has no atoms, all energies below d_* are finite, and dim_H(suppν)≥d_*. Infinite expectation above the threshold does not assert almost-sure infinite energy, an upper dimension bound, or uniqueness of the full law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md#6-the-exact-expected-energy-threshold-and-the-same-law-geometry
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-marked-source-limit-intensity.md
+relation_list:
+- type: use
+  target_id: u337-m-marked-intensity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md#6-the-exact-expected-energy-threshold-and-the-same-law-geometry
+  note: 使用 MSIL16 的 Borel 二阶矩测度。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-capacity.md#6-the-complete-energy-to-dimension-argument
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md#6-the-exact-expected-energy-threshold-and-the-same-law-geometry
+  note: 仅采用 MSC26–28 deterministic covering 推维数方向。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

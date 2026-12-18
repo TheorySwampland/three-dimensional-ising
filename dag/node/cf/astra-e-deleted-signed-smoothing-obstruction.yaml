@@ -1,0 +1,22 @@
+id: astra-e-deleted-signed-smoothing-obstruction
+kind: conclusion
+title: Entrywise covariance order does not control the signed deletion test
+claim: For one Ising edge with G=[[1,t],[t,1]], delete vertex 0 and take a=(1,−1). Then aᵀG^Sa=1 while aᵀGa=2(1−t)<1 for t>1/2. Thus entrywise G^S≤G cannot transfer independent-field smoothing control to the signed test φ_ε*μ_N−μ_N in the fresh deleted model. This is not a counterexample to the desired critical boundary-regularization estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md#4-a-precise-sufficient-boundary-estimate-and-a-failed-route
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md#5-verification-publication-and-original-target
+  note: Finite original-spin/current-support enumeration with fresh deleted-graph resampling, zero unsmoothed traces, finite smoothing onset, weighted-loss cutoffs, and the signed one-edge deletion guard.
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-deleted-charge-boundary-regularization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deleted-charge-trace-boundary-layer.md#4-a-precise-sufficient-boundary-estimate-and-a-failed-route
+  note: Rules out replacing the fresh deleted-field signed smoothing error by the independent-field error solely through entrywise GKS covariance comparison.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

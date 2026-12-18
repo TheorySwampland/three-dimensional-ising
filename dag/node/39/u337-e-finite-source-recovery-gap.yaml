@@ -1,0 +1,33 @@
+id: u337-e-finite-source-recovery-gap
+kind: conclusion
+title: Gaussian 分支下有限磁源试验的统一恢复缺陷
+claim: H2+Gaussian bulk law 分支、固定有限线性独立离面smooth源族，在δ≤|u|≤T的紧参数窗，完整平面likelihood对任意固定有限smooth trace加固定正Gaussian噪声的最优可变Borel恢复L²风险，紧参数一致趋 exp(uᵀC_refu)−exp(uᵀI_obsu)>0。任意随机反向Markov核的两点参数试验TV误差亦有RO28–29显式正下界，常数独立所选固定观察族/窗/噪声；不允许在网格liminf内选择变化观察参数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/recovery-obstruction.md#6-有限源最优可变解码的恢复余量
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-recovery-obstruction.md
+relation_list:
+- type: use
+  target_id: u337-e-joint-bulk-plane-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/recovery-obstruction.md#6-有限源最优可变解码的恢复余量
+  note: 由 BS4 支付Gaussian bulk/trace联合法与矩。
+- type: use
+  target_id: u337-e-macroscopic-nonlinear-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/recovery-obstruction.md#6-有限源最优可变解码的恢复余量
+  note: 使用 R=C_ref−L 正定与实际平面条件乘积。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/recovery-obstruction.md#6-有限源最优可变解码的恢复余量
+  note: 原稿 §5.1 采用并扩展 CP12–14 的固定有限 Gaussian 平滑接口；§12 来源表定位该文件。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/recovery-obstruction.md#6-有限源最优可变解码的恢复余量
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

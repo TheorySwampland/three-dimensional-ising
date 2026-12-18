@@ -1,0 +1,24 @@
+id: u332-e-green-dirichlet-flux-obstruction
+kind: conclusion
+title: Critical flux obstructs uniformly comparable masswise Dirichlet localization
+claim: For a finite nonzero positive mass measure, let $Q_D^{\Lambda_n}$ be its masswise killed-walk Green mixture, $D$ its full-space diagonal, and $H_*(n)$ the bulk Gaussian sum. DF18 gives $\sum_{\partial_E\Lambda_n}Q_D^{\Lambda_n}(0,u)/D\le(15/2)H_*(n)/n^2$. The actual critical free-box flux is at least $1/t_c$, so its boundary domination factor satisfies $A_n\ge2n^2/[15t_cH_*(n)]$; sitewise unit-variance normalization retains the analogous DF25 lower bound. For the specified oscillating mixture both factors are at least $n^{1/2+o(1)}$. This obstructs this particular finite-domain comparison, not every possible realization of the bulk covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md#5-critical-boundary-enhancement-cannot-be-uniformly-bounded
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md#4-a-quantitative-bound-in-terms-of-the-bulk-gaussian-sum
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md#6-site-by-site-variance-normalization-leaves-the-obstruction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md#7-application-to-the-retained-oscillating-covariance
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-green-localization-critical-flux.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md#1-the-actual-critical-finite-domain-requirement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md#5-critical-boundary-enhancement-cannot-be-uniformly-bounded
+  note: The excluded route is automatic uniformly bounded domination of actual free-box boundary correlations by the specified masswise Dirichlet localization when H_*(n)=o(n²).
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u337-m-smooth-intensity-realization
+kind: conclusion
+title: 精确源簇强度可由每样本光滑三维测度实现
+claim: 显式 continuum heat-latent 构造在 1/2<Delta<1 和固定非负上半光滑紧支源下，给随机概率测度，其完整一二阶 Borel 强度恰为 k_±、m_±，但每个样本均为光滑紧支正密度、支撑维数 3、能量有限恰为 0<s<3；平均能量有限阈值却为 3−2Delta。它是比较模型，不是已构造的 Ising/FK 子列，说明前两阶强度及平均能量不能强迫对应样本高能量发散或维数上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#3-a-genuine-latent-probability-law-and-smooth-samples
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#4-exact-ordinary-borel-intensities
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#5-sample-energy-and-the-different-threshold-in-expectation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-marked-intensity-smooth-realization.md
+relation_list:
+- type: refer
+  target_id: u337-m-marked-intensity
+  note: 匹配该条的完整强度数据，不识别原 law。
+- type: refer
+  target_id: u337-m-marked-mean-energy-threshold
+  note: 平均能量与样本能量严格分开。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

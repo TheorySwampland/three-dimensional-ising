@@ -1,0 +1,26 @@
+id: base2-product-record-even-response
+kind: conclusion
+title: The odd-to-even bound for actual product observation records
+claim: 'In a finite zero-field ferromagnet, retain two nonnegative linear sources with V_i=E M_i²>0 and C=E M₁M₂. For an actual finite site-product likelihood record Y, put m_i=E[M_i|Y], r_i=E m_i², θ=√(r₁r₂/(V₁V₂)) and Q=E[E(M₁M₂−C|Y)²]. Then Q/(V₁V₂)≤min{1+C²/(V₁V₂), θ[√(6log(4/θ)+8)+1]²}, with Q=0 when θ=0. The posterior covariance satisfies 0≤c(Y)≤C and E[C−c(Y)]=E m₁m₂ exactly. Zero-likelihood pins are included by limits; zero Bayes normalizers are null. Fixed finite sources and records pass through free exhaustion, without a growing-support or growing-strength rate. Arbitrary processed records are excluded: observing the product of two independent fair spins has both m_i=0 but Q=1.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/even-response-adoption-review.md#product-observation-corollary
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/even-response-adoption-review.md#source-and-verification
+  note: The final paragraph explicitly records independent reading and PASS of this corollary, its infinite-state extension and scope counterexample. This audit only transcribes that existing review.
+relation_list:
+- type: use
+  target_id: u334-boundary-odd-even-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/even-response-adoption-review.md#product-observation-corollary
+  note: The author explicitly reapplies the audited loss decomposition, conditional-Jensen and tail argument with c₀=C.
+- type: refer
+  target_id: base2-product-record-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/even-response-adoption-review.md#product-observation-corollary
+  note: The two-source even-response bound is distinct from the monotone-envelope finite-record comparison.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

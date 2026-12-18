@@ -1,0 +1,39 @@
+id: defect-allocation-endpoint-distance-obstruction
+kind: conclusion
+title: Exact obstruction to an endpoint-only distance factor
+claim: |-
+  Fix \(J>0\) and \(h>0\). Let \(H_n\) have two longitudinal chains \(p_0,\ldots,p_n\) and \(q_0,\ldots,q_n\), with coupling \(J\) on their chain edges and only two transverse edges, \(p_0q_0\) and \(p_nq_n\), also of coupling \(J\). Put the on-site interlayer fields \(h_{p_k}=h\), \(h_{q_k}=-h\) for every \(k\). This is a bounded-degree nearest-neighbor subgraph with the same fixed field step and adjacent endpoint pairs. It deliberately lacks the intermediate transverse edges of the full cubic model.
+
+  The Perron vectors are \(\psi_h=xe_++ye_-\), \(\psi_{-h}=ye_++xe_-\), where \(x,y>0\), \(x^2+y^2=1\). Set \(c=\cosh(2J)\) and
+
+  \[
+  \alpha=\langle b,\psi_h\otimes\psi_{-h}\rangle
+  =2[2cxy+e^hx^2+e^{-h}y^2],
+  \]
+
+  \[
+  A=\langle s_pb,e_s\otimes\psi_{-h}\rangle
+  =\langle d_qb,\psi_h\otimes e_d\rangle
+  =2(cy+e^hx).
+  \tag{14}
+  \]
+
+  \[
+  \boxed{\lim_{n\to\infty}
+  \frac{\mathbb E[f_{p_0p_n}g_{q_0q_n}]}
+  {\mathbb E f_{p_0p_n}\,\mathbb E g_{q_0q_n}}
+  =\frac{4e^{2h}\alpha^2}{A^4}>0.}
+  \tag{16}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/allocation-deficit.md#exact-obstruction-to-an-endpoint-only-distance-factor
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/allocation-deficit.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

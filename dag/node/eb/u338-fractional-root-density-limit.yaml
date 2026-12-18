@@ -1,0 +1,21 @@
+id: u338-fractional-root-density-limit
+kind: conclusion
+title: Full-sequence fractional root density and the equation of state
+claim: For each fixed 1 < p < 2, as the smallest eigenvalue of Q tends to infinity, M_p(Q) tends to [p sin(πp/2)/π](π/p)^(3/2)∫₀^∞ φ(h)h^(−p−1)dh. The equality is in (0,∞] and covers all real isotropic scales and every ellipsoid sequence whose principal lengths all diverge. Finiteness holds exactly when ∫₀¹ φ(h)h^(−p−1)dh is finite. This condition is not asserted at a guessed critical exponent.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md#5-full-sequence-density-limit-and-the-equation-of-state-endpoint
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-pressure-mellin-flow-batch-06.md
+relation_list:
+- type: use
+  target_id: u338-ellipsoid-pressure-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md#5-full-sequence-density-limit-and-the-equation-of-state-endpoint
+  note: PL27 采用椭球单调性及固定强度热力学识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

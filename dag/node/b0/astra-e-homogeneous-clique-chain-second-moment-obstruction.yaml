@@ -1,0 +1,25 @@
+id: astra-e-homogeneous-clique-chain-second-moment-obstruction
+kind: conclusion
+title: Untruncated interaction moments diverge while both contacts vanish
+claim: For a chain of m connected n-cliques, even n≥64, with every edge coupling log 2 and every source coefficient one, δ≤6250/(3m), Θ≤1600/m and H₂≥9 binom(n,n/2)/(62500m), capped by one for the probabilities. Choosing m=2^(n/2) gives δ,Θ→0 but H₂→∞. This refutes any graph/source-uniform constant bound on the untruncated moment, not a contact modulus. Degree grows with n; this is not critical cubic geometry.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md#4-a-connected-uniformly-coupled-uniformly-sourced-family
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md#7-evidence-and-maintenance
+  note: Exact induced spin partitions, complete-component recurrence and independent small full-current laws check Q, H₂, submeasure marginals and truncated inequalities. Clique-chain factors and the all-size percolation bound are analytic; large examples evaluate proved bounds only.
+relation_list:
+- type: use
+  target_id: astra-e-disjoint-component-interaction-submeasure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md#4-a-connected-uniformly-coupled-uniformly-sourced-family
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md#6-consequence-for-the-original-research-route
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md#4-a-connected-uniformly-coupled-uniformly-sourced-family
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

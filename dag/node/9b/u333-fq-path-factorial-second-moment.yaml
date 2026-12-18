@@ -1,0 +1,24 @@
+id: u333-fq-path-factorial-second-moment
+kind: conclusion
+title: Exact subset moments and a long-path lower bound at all positive couplings
+claim: For a finite simple path or simple cycle γ, W_γ=∏_(e∈γ)n_e/J_e satisfies E_μA W_γ²=Σ_(S⊆γ)(∏_(e∈S)J_e^−1)g_(A△∂S)/g_A (24), and E_μA W_γ²≥∏_(e={a,b}∈γ)(1+G_ab/J_e) at every positive coupling (26). In the critical IIC rooted at the initial endpoint, EW_γ=1 and Var W_γ≥(1+g_nn/J)^|γ|−1 (28). Each path or cycle is finite before a limiting step. This rules out an unproved uniform L² bound for individual long-path weights, while leaving controlled signed combinations and event-specific covariance cancellation open.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-source-palm-and-spatial-obstruction.md#5-exact-subset-moments-and-a-long-path-lower-bound-at-all-positive-couplings
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-root-source-palm-and-spatial-obstruction.md
+relation_list:
+- type: use
+  target_id: u333-fq-iic-edge-palm
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-source-palm-and-spatial-obstruction.md#5-exact-subset-moments-and-a-long-path-lower-bound-at-all-positive-couplings
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-source-palm-and-spatial-obstruction.md#5-exact-subset-moments-and-a-long-path-lower-bound-at-all-positive-couplings
+  note: 既有factorial walk及long-path障碍，新增精确subset与全正J范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: u337-m-positive-envelope-bayes
+kind: conclusion
+title: A positive-envelope deficit gives a uniform Bayes criterion
+claim: For all finite nonzero nonnegative upper sources with kappa<=K, let b_w=-kappa_4(U+theta U)/(2z)^2. The two-page transform discrepancy from N(0,Gamma_kappa) is at most exp(T^2(4K-2)/2) T^4 b_w/24. If b_(w_n)->0, then R_(w_n)->1 in every fixed finite L^p and d_(w_n), J_(w_n), H_(w_n)->0. Equivalently, omega_K(epsilon)=sup{d_w:kappa_w<=K,b_w<=epsilon} decreases to zero. This criterion requires neither H2 nor a full Gaussian-branch assumption and gives no explicit rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#9-a-single-positive-envelope-deficit-gives-a-uniform-criterion
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-plane-source-bayes-score.md
+relation_list:
+- type: use
+  target_id: u337-m-lower-gaussian-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#9-a-single-positive-envelope-deficit-gives-a-uniform-criterion
+  note: CDG5/11/13 取两耦合端点均原态，用正 envelope U+theta U。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#9-a-single-positive-envelope-deficit-gives-a-uniform-criterion
+  note: 只采用 PK §§3–4 抽象 positive probability-kernel rigidity；不是假设 H2/G 专门结论。
+- type: use
+  target_id: u337-m-plane-bayes-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#9-a-single-positive-envelope-deficit-gives-a-uniform-criterion
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u334-n5-native-parallel-gate-criterion
+kind: conclusion
+title: Aggregated native gates give a source-preserving connection criterion
+claim: 'Under two independent original sourced currents, expose both full parities and the first even-support layer B=O∪B₀, leaving independent reserve q_e=p_e/(2−p_e), p_e=tanh²J_e. Contract every base component. For a base-measurable simple chain of contracted vertices, aggregate all parallel reserve edges in each gate: s_B(u,v)=1−∏_(e in gate)(1−q_e). The conditional physical connection is at least exp(−Λ_B), Λ_B=Σ_gates−log s_B. On an original base event A of probability η, δ≥ηexp(−E[Λ_B|A]); gate failure maximum≤ρ<1 and summed failures≤K suffice for δ≥ηe^(−K/(1−ρ)). A growing number of gates is allowed, with no reserve-conditioned path choice or altered current law.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md#2-aggregate-each-parallel-gate-before-multiplying-along-a-chain
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-capacity-progress.md
+relation_list:
+- type: use
+  target_id: u334-n4-native-reserved-padding-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md#2-aggregate-each-parallel-gate-before-multiplying-along-a-chain
+  note: Uses the same original parity-conditioned two-layer law; the new gate union is aggregated before the chain product.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-signed-target-double-current-comparison-obstruction
+kind: conclusion
+title: Squared pair connectivity does not supply an arbitrary-target current comparator
+claim: On the stated four-vertex ferromagnet with edges(10,20,32,12,13) and tanh couplings(1/10,4/5,3/100,3/100,1/5), matched input/noise, S={0,2,3} and H=(X₀+X₂−20X₃)², exact enumeration gives J−K_double-current>1/50 (11). The independent vacuum double-current support has the correct squared two-point connectivities, yet its relative-product partition fails the arbitrary-target comparison. The source weights are signed, so the original nonnegative-source restriction is not refuted. The effective three-terminal star comparator still succeeds on this same example.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/terminal-compression-comparison.md#5-a-double-current-replacement-needs-more-than-matched-replicas
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-terminal-compression.md
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-nonnegative-double-current-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/terminal-compression-comparison.md#5-a-double-current-replacement-needs-more-than-matched-replicas
+  note: Excludes extending the desired nonnegative-source route to arbitrary matched square targets merely from squared pair connectivity; it does not refute the stated positive-source target.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

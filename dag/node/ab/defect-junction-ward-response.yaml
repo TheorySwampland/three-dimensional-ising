@@ -1,0 +1,25 @@
+id: defect-junction-ward-response
+kind: conclusion
+title: unit junction 的精确平移响应和 susceptibility
+claim: 原始 unit sharp junction 对所有有界局域 F 满足 s Cov_J(X_1,F)=μ_JF−μ_J(t_-F)。其实际 energy profile 单调，K_j≥0、Σ_jK_j=2a/s、Σ_{j≥1}K_j=(1−q)/s²，且 K_j≤2K_IR²/j²；整 energy column 平移 h 的最优 Hamming 费用为 a|h|。式 (6)、(9)–(18b) 保留 elementary q。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md#a-finite-relocation-identity
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-ward-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-relocation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md#a-finite-relocation-identity
+  note: 使用零压力有限 relocation density。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md#a-finite-relocation-identity
+  note: 使用 signed rung allocation FKG。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

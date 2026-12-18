@@ -1,0 +1,17 @@
+id: u332-e-dlr-contact-scale-response
+kind: conclusion
+title: Exact contact response in the scalar scale equation
+claim: With t=log N, j=½∂_t log A_N and k=½∂_t log V_N, the exact response is E[T_t Ẏ_t]=j(t)−k(t) ((6.1)). Hence log(b_{λN}/b_N)=−½log(A_{λN}/A_N)+∫_{log N}^{log N+log λ}E[T_tẎ_t]dt ((6.3)). The accumulated response equals −½log[(V/A)_{e^T}/(V/A)_{e^{t₀}}]→−∞ ((6.4)); treating it as an absolutely integrable error or replacing it by E[Y_tẎ_t]=0 contradicts native susceptibility growth.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md#6-exact-contact-response-in-the-scalar-scale-equation
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: u332-e-dlr-score-coercivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md#6-exact-contact-response-in-the-scalar-scale-equation
+  note: 使用原 DLR contact 正交与方差规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

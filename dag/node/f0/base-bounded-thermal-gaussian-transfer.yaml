@@ -1,0 +1,29 @@
+id: base-bounded-thermal-gaussian-transfer
+kind: conclusion
+title: 有界热尺度保留假设的 Gaussian 场与全矩
+claim: 若原临界 G≤C(1+|x|)^{-p}、1≤p≤3/2，且共同确定规范场已有强 S′ Gaussian 全矩极限，则固定宏观盒局部减弱 t_N、t_NA_p(N) 有界时保留同一 Gaussian 极限及全部 Schwartz 混合矩；A=N^{3−p}（p<3/2），端点 N^{3/2}√log(2+N)。不需要四阶亏损单调，未覆盖现有方差坍缩所需的更大时间。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md#gaussian-field-transfer
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md#limitation-and-review
+relation_list:
+- type: use
+  target_id: base-current-holder-defect-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md#gaussian-field-transfer
+  note: 以 current Hölder 控制亏损。
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md#gaussian-field-transfer
+  note: 用 FK 包络耦合转移有限向量。
+- type: use
+  target_id: base-one-test-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md#gaussian-field-transfer
+  note: 获得弱化非平移态的强 S′ 紧性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

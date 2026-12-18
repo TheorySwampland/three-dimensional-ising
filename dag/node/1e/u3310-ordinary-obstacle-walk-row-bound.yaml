@@ -1,0 +1,17 @@
+id: u3310-ordinary-obstacle-walk-row-bound
+kind: conclusion
+title: The ordinary obstacle-killed Green kernel has a uniform annealed row bound
+claim: Let g=(−Δ)⁻¹ for the rate-one-per-directed-edge walk and let an independent ordinary obstacle have avoidance exp[−u cap_g(A)]. Its actual killed Green kernel has annealed form K_u(x,y)=∫₀∞E_x[1_(X_t=y)e^(−u cap_g(range X_[0,t]))]dt. For every u>0, Σ_yK_u(x,y)≤Cu⁻², and every finite real source f obeys |fᵀK_uf|≤Cu⁻²‖f‖₂². This is a whole-row and same-source bound with the ambient killing diagonal retained, not a diagonal-trace estimate or an Ising comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#3-occupation-energy-capacity-and-annealed-lifetime
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#41-exact-annealed-path-formula-and-the-row-sum
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch23-walk-obstacle-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

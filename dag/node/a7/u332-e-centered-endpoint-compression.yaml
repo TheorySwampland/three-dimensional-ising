@@ -1,0 +1,23 @@
+id: u332-e-centered-endpoint-compression
+kind: conclusion
+title: Exact centered endpoint compression
+claim: The orthogonal compression T_f=Q_fP_f|_{H_f} is self-adjoint and satisfies 0≤T_f≤½I (Theorem 1, AC16), for every finite free zero-field ferromagnet and, under the stated ℓ¹ source hypothesis, the actual infinite critical state. It is uniform in source scale and uses no power law, regular variation or positive Binder anchor. Every g∈H_f has the unique compressed Poisson solution u=(I−T_f)^{−1}g with ‖u‖≤2‖g‖ (AC17). Invariance of H_f under P_f is not asserted. The constant 1/2 is sharp in the finite model class, while the compression norm is strictly below 1/2 at each fixed original critical Gaussian source scale. Neither assertion makes the original operator preserve the centered additive subspace.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/centered-endpoint-contraction.md#3-exact-compression-and-the-uniform-factor
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-centered-endpoint-contraction.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-frontier-review.md#endpoint-compression
+  note: The review explicitly checks the centered additive compression, endpoint resolvent/forcing and signed radial equation, and keeps the full-pair negative direction outside the protected additive subspace.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-dipole-translation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/centered-endpoint-contraction.md#3-exact-compression-and-the-uniform-factor
+  note: AC3 采用同伴四标记与重复源的实际 contact 核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

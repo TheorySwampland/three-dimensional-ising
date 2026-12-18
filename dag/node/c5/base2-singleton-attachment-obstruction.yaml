@@ -1,0 +1,25 @@
+id: base2-singleton-attachment-obstruction
+kind: conclusion
+title: Singleton attachment cannot obey a uniform pointwise loss bound
+claim: |-
+  A pointwise replacement for the missing averaged estimate is false even on a cyclic graph with uniform source and a fixed coupling. Let H be the complete graph on N vertices, every coupling equal to one, and every source weight equal to one. Let `v_N` be its source variance and choose `S={u}`. Exchangeability and the augmented one-visit formula give
+
+  \[
+  Q_w(C\cap S\ne\varnothing)=\frac{v_N}{N^2},\qquad
+  \ell(S)=1-\frac{v_{N-1}}{v_N},
+  \tag{10}
+  \]
+
+  where the induced `(N-1)`-vertex graph still has coupling one. Every nonconstant spin configuration has at least `N-1` disagreeing edges, so its weight relative to a constant configuration is at most `e^{-2(N-1)}`. Summing over at most `2^N` configurations shows `v_N=N^2(1+O(e^{-cN}))` for some `c>0`. Therefore the hit probability in (10) tends to one, whereas `ell(S)` is asymptotic to `2/N`. This S is admissible under `Q_w`: its singleton component mass is `W(H\u)/(W(H)v_N)>0`. Thus no graph-uniform pointwise inequality `hit_Q(S)<=C ell(S)` can prove the desired averaged comparison, even when restricted to possible first-cluster values. Here `delta_w->1`, so this is not an integrated-ratio counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/cyclic-augmentation.md#why-the-remaining-correction-needs-averaging
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/cyclic-augmentation-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

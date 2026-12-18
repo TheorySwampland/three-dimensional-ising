@@ -1,0 +1,23 @@
+id: u334-n7-original-pin-fk-comparison-cost
+kind: conclusion
+title: The root/FK comparison has exact divergence costs and a strict conditional-positive-part gap
+claim: For the same retained root/FK records, PN16–18 give chi²(Q^aug||P^pin)=v^(-1)sum_x w_x Var_phi(T_x)/F_x≤W²/v−1; chi²(P^pin||Q^aug)=sum_x pi_x[F_x E_phi(1/T_x)−1], and TV=(2v)^(-1)sum_xw_x E_phi|T_x−F_x|. The full reverse root sum is allowed to be infinite, although each fixed root has a finite bound F_x/w_x−1. On a genuine single edge with tanh J=1/3 and source weights 2,1, PN19 gives Y_x=16/399 but E_Qx(Z_x)_+=40/399. This is a finite strict Jensen gap, not a critical Gaussian-source frequency or amplitude counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/positive-pin-native-root-law-batch32.md#5-explicit-comparison-costs-and-a-finite-warning-about-positive-parts
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-positive-pin-native-root-law-batch32.md
+relation_list:
+- type: use
+  target_id: u334-n7-original-root-fk-density
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/positive-pin-native-root-law-batch32.md#5-explicit-comparison-costs-and-a-finite-warning-about-positive-parts
+- type: use
+  target_id: u334-n7-signed-original-fk-pin-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/positive-pin-native-root-law-batch32.md#5-explicit-comparison-costs-and-a-finite-warning-about-positive-parts
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

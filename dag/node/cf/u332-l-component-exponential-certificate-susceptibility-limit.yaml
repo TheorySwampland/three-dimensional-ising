@@ -1,0 +1,21 @@
+id: u332-l-component-exponential-certificate-susceptibility-limit
+kind: conclusion
+title: A bounded susceptibility ratio makes the exponential component relaxation asymptotically unchanged
+claim: For β<β_c define K_(β,i)(k)=Σ_yG_β(0,y)E e^(−k|C₀^i|), i=12 or 2, in each displayed original zero-field source law. The one-visit bound gives χe^(−kχ)≤K_(β,12)(k)≤K_(β,2)(k)≤χ and 0≤χ−K_(β,i)(k)≤kχ² (ZCC20). At original β_R=β_c−s/(6λ_R), h_R=u/√C_R, k=2log cosh h_R+p_(βR,hR), assume additionally χ_(βR)≤B_*λ_R on an all-real tail. Then kχ≤C_(u,B_*)(1+λ_R)/W_R→0 and K_(βR,i)(k)/χ_(βR)→1 (ZCC25). This is conditional failure of that exponential upper relaxation to provide a fixed relative reduction, not a lower bound for the actual covariance. The stronger outside-field ratio may still supply a loss. The susceptibility assumption is unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md#5-an-actual-susceptibility-weighted-mass-bound-for-the-retained-kernel
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md#6-original-scale-a-conditional-limitation-and-the-remaining-spatial-cost
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-zero-field-complete-component-response.md
+relation_list:
+- type: use
+  target_id: u332-l-zero-field-component-odd-exponential-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md#5-an-actual-susceptibility-weighted-mass-bound-for-the-retained-kernel
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

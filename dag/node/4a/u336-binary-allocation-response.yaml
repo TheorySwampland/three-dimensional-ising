@@ -1,0 +1,21 @@
+id: u336-binary-allocation-response
+kind: conclusion
+title: Exact coordinate response for binary allocation observation
+claim: The binary channel changes the allocation posterior only by linear fields, preserving FKG and giving 0≤D_I(t)≤δ. For separate squared strengths r_i∈[0,1), (WA7) gives D_I(r)−D_{I\{i}}(r_{−i})=r_i E[A_iB_i/(1−r_ix_i²)], with A_i=Cov(f,q_i|ξ_{−i})≥0 and B_i=−Cov(g,q_i|ξ_{−i})≥0. Consequently ∂D_I/∂r_i=E[A_iB_i/(1−r_ix_i²)²]≥0. These are actual posterior covariance products; a lower bound for their integrals remains open. Under D_u(G∘G)D_u<=I, the nonperturbative odd bound is E d_t²>=tA/(1+t), 0<=t<1 (WA17). The source-adapted choice u_i²=s_i/(cs)_i on positive-response coordinates is feasible and obeys WA20. The formulas pass to the actual critical state at fixed observation window and fixed nonnegative summable source, without a uniform growing-window remainder; the even-mode estimate WA0 remains open.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md#2-fkg-signs-and-the-exact-coordinate-increment
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/weak-allocation-observation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md
+  note: WA1 采用原 allocation 源密度及单调性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

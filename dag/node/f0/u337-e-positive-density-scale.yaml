@@ -1,0 +1,25 @@
+id: u337-e-positive-density-scale
+kind: conclusion
+title: 正对数密度实尺度上的联合响应定位
+claim: 任意 η∈(0,1)，原 Gaussian 源有确定实尺度集合 E_η，下对数密度≥(1−η)/(3−η)，在其上早时质量≤C(ceil√(1+t)/N)^η、近源对质量≤C(r/N)^η；所有实尺度有 Gaussian 空间尾。SD7–8 将四阶亏损定位到晚时、远源对且宏观有界位置，局部误差趋零但保留项无负下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md#theorem-sd
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md
+relation_list:
+- type: use
+  target_id: u337-e-diffusive-record-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md#theorem-sd
+  note: 采用响应时间比与临界壳下界。
+- type: use
+  target_id: u337-e-positive-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md#theorem-sd
+  note: 采用真实源标记与亏损恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

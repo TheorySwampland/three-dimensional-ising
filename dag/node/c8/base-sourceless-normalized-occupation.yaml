@@ -1,0 +1,32 @@
+id: base-sourceless-normalized-occupation
+kind: conclusion
+title: Sourceless occupation bound
+claim: |-
+  Work first on any finite free zero-field ferromagnetic Ising graph. Write \(G(x,y)=\langle\sigma_x\sigma_y\rangle\), choose \(f\ge0\), \(f\not\equiv0\), and define
+
+  \[
+  F_x=\sum_yG(x,y)f_y,\qquad
+  a_x=\begin{cases}f_x/F_x,&f_x>0,\\0,&f_x=0.\end{cases}
+  \tag{1}
+  \]
+
+  Let \(C_r^0\) be the component of \(r\) in two independent sourceless currents, and put \(S_r=\sum_xa_x\mathbf1_{\{x\in C_r^0\}}\). Then
+
+  \[
+  \boxed{E_0S_r\le1,\qquad E_0S_r^2\le2.}
+  \tag{2}
+  \]
+
+  The constants do not depend on the graph, couplings, root, or positive test.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-occupation-restart.md#sourceless-occupation-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-occupation-restart.md#verification
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

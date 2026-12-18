@@ -1,0 +1,26 @@
+id: u333-spl-moving-weighted-tail
+kind: conclusion
+title: Actual first-power weighted tails are paid at moving logarithmic thresholds
+claim: Put $p=\tanh^2\beta_c$, $Y=\sqrt{pX_R}+\rho_R$ and $T_R=4\log(K\mathfrak L_R)$, where the fixed finite $K>1$ is the actual-joint exponential constant of SPL19. For every $s\ge0$, SPL24 gives $E_{\bar P_R}[\xi_R1_{\{Y>T_R+s\}}]\le3e^{-s/8}$. For each fixed real $b,c\ge0$, SPL25 gives $E[\xi_RX_R^b\rho_R^c1_{\{Y>T_R+s\}}]\le C_{b,c}(1+T_R+s)^{2b+c}e^{-s/8}$. A deterministic $U_R=C_0+4\log R\ge T_R$ can replace $T_R$; the same bound controls the cost outside $X_R\le p^{-1}(U_R+s)^2,\ \rho_R\le U_R+s$. It also applies by domination to original precolor $j_R\le\xi_R$. Moving-threshold bounds do not prove fixed-threshold uniform integrability or a tail bound on $\xi_R$ itself.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#7-actual-weighted-tails-at-moving-thresholds
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-response-2026-10-13/all-real-logarithmic-original-likelihood-costs.md#4-target-summation-converts-this-growth-into-a-logarithmic-joint-scale
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-review/complete-independent-review.md#1-整篇结论与准确对象
+relation_list:
+- type: use
+  target_id: u333-spl-all-real-static-pair
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#7-actual-weighted-tails-at-moving-thresholds
+  note: The deterministic logarithmic threshold uses SPL1.
+- type: use
+  target_id: u333-fpm-target-mark-collapse
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#7-actual-weighted-tails-at-moving-thresholds
+  note: SPL24 uses the exact target-blind comparison restated in SPL6.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

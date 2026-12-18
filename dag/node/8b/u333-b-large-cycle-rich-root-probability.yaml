@@ -1,0 +1,25 @@
+id: u333-b-large-cycle-rich-root-probability
+kind: conclusion
+title: The unselected original law has positive probability of large cycle-rich roots
+claim: For the unchanged critical Gaussian prior, the old root-mass identities and BLC13 give, for sufficiently large real $R$, $P_R(|K|\ge c_G\lambda_R/2,\ L_\square>a_\square|K|)\ge c_G^2/8-C_\vartheta\exp(-c_\vartheta c_G\lambda_R/2)$ (BLC19). Both original ordered priors remain unchanged. This is positive unselected probability of raw geometry; it is not positive selected geometry under arbitrary $j$, a lower bound on the Gaussian weight of the plaquettes, or a physical-response lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#5-the-full-gaussian-prior-pays-the-small-root-event
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/blc/reviewer/complete-independent-review.md#1-裁决与严格采用范围
+relation_list:
+- type: use
+  target_id: u333-b-low-plaquette-root-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#5-the-full-gaussian-prior-pays-the-small-root-event
+  note: BLC19 applies the low-plaquette tail at the original root-mass threshold.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#5-the-full-gaussian-prior-pays-the-small-root-event
+  note: 'BLC19 explicitly adopts PPD17–18: E W_K≥c_G λ_R and E W_K²≤2λ_R².'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

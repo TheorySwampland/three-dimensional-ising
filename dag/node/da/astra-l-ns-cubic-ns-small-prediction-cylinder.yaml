@@ -1,0 +1,18 @@
+id: astra-l-ns-cubic-ns-small-prediction-cylinder
+kind: conclusion
+title: 保留全部孤立 port spins 的完整预测
+claim: 在合法 cylinder C_L 上，实际残图两个完整 ports 的 Gram 均为单位阵，唯一可能非零的跨端口协方差为 u_L=G_HL(b,d)。对非负 target v，E_HL[M_v|σ_P−]=v_du_Lσ_b，因此 NC28 给 η_pred=η_lin=r_+=u_L²，conditional hit 亦为 h=u_L²。NC29 给 0<u_L≤g(3L)≤C_IR/(3L)，故这些量≤C/L²→0；这是该具体记录的完整条件律结论。 该 cylinder 在原临界 cubic NS 法下合法且有严格正概率，但其原质量随尺度指数趋零。因此这里只排除逐记录几何推断，不给原 NS 平均预测的小量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-critical-transversal-obstruction.md#7-所有孤立-port-spins-保留时的精确完整预测
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-critical-transversal-obstruction.md#3-宏观端点在原始概率律下确有正概率
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-critical-transversal-obstruction.md#63-padding-与原始严格正的-cylinder-质量
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-critical-transversal-obstruction.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u338-nonlinear-boundary-interface
+kind: conclusion
+title: A full-boundary cubic Gram budget
+claim: Project each distinct cubic boundary monomial against the entire linear boundary space, giving residual vector Z, its actual Gram matrix V = E[ZZᵀ], and A = E[XZᵀ]. The matrix V is positive definite and A V⁻¹ Aᵀ ⪯ N, Q ⪯ T−A V⁻¹ Aᵀ. Its entries use the original moments through degree six. The finite-energy lower bound for V deteriorates exponentially with boundary size and is not a scale-uniform bound. The full Gram matrix accounts for correlations between cubic observables. For boundary triple B, the residual response is A_{·B}=U_{C,B}−G_{C,O}M^{-1}U_{O,B} (IG10), including coincident-label contact terms. Taking all odd boundary monomials of degree at least three exhausts the nonlinear odd sector and turns the Gram lower bound into equality. Cubics suffice for three or four boundary spins, while six require cubics and quintics. No fixed degree is asserted to exhaust a growing boundary. For every real summable source S_a in the original critical state, ||P₂S_a−Π₂S_a||₂²≥c_{β_c}∑_{x∈(2Z+1)³}a_x² with explicit c_β>0 (IG18–19), where Π₂ uses the entire infinite observed-grid linear span. For sources on the hidden sublattice, the conditional variance equals q_β∑a_x² (IG24). Gaussian normalization makes this lower bound order χ_L^{-1}; no positive macroscopic excess or growing-grid version follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-gain-batch-06.md#2-a-full-boundary-cubic-gram-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-gain-batch-06.md#21-the-connected-four-point-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-gain-batch-06.md#5-a-strict-original-model-nonlinear-response-on-the-spacing-two-grid
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-interface-gain-batch-06.md
+relation_list:
+- type: use
+  target_id: u338-pivotal-precision-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-gain-batch-06.md#4-the-corrected-original-fk-precision-and-a-joint-budget
+  note: 把非线性预测修正代入原内部 FK 精度上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

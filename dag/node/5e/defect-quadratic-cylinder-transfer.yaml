@@ -1,0 +1,25 @@
+id: defect-quadratic-cylinder-transfer
+kind: conclusion
+title: transport–Hellinger bridge 的 quadratic canonical entropy 转移
+claim: 有限空间 log(P/Q) 有界 M 且 Lipschitz L 时，J(P,Q)≤4L[W₁(P,R)+W₁(Q,S)]+2(M+2)H²(R,S)。用于 homogeneous canonical line 的 k-spin buffered observation，得到 J≤192βk m_c(b)+(24βk+4)|t−s|²F_W，F_W=O(log|W|)；保留线性 boundary error。幅差≤1/n 时允许 radius min(n/log(en),m_c(n)^{-1/4})，仍依赖 magnetization cutoff。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/quadratic-cylinder-transfer.md#mixed-metric-bridge
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/quadratic-cylinder-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/quadratic-cylinder-transfer.md#mixed-metric-bridge
+  note: 使用 local-agreement Hamming transport。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md#softened-physical-fidelity-susceptibility
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/quadratic-cylinder-transfer.md#canonical-amplitude-estimate
+  note: 使用实际 finite free-cylinder physical fidelity susceptibility。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

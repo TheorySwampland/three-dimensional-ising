@@ -1,0 +1,87 @@
+id: base-local-even-orbit-contact-dichotomy
+kind: conclusion
+title: Local even-orbit contact dichotomy
+claim: |-
+  Work in the prescribed translation-invariant critical free state on \(\mathbb Z^3\). For a finite vertex set \(A\), write \(\sigma_A=\prod_{x\in A}\sigma_x\), with \(\sigma_\varnothing=1\). Let \(V\) be a fixed real local observable invariant under global spin reversal. Its unique multilinear expansion is
+
+  \[
+  V=\sum_{A\subseteq K}c_A\sigma_A,
+  \qquad c_A=0\quad\text{if }|A|\text{ is odd},
+  \tag{1}
+  \]
+
+  for one fixed finite \(K\). The coefficients do not depend on the mesh. Put \(V_x=\tau_xV\), where \(\tau_x\sigma_A=\sigma_{A+x}\), and center the observable by \(\overline V_x=V_x-\mathbb EV\).
+
+  For each nonempty translation orbit \(\mathcal O\) represented in (1), choose a representative \(A_\mathcal O\). There are unique finitely supported coefficients \(c_\mathcal O(z)\) such that
+
+  \[
+  V=c_\varnothing+
+  \sum_\mathcal O\sum_zc_\mathcal O(z)\sigma_{A_\mathcal O+z},
+  \qquad d_\mathcal O=\sum_zc_\mathcal O(z).
+  \tag{2}
+  \]
+
+  A finite nonempty set has no nonzero translation period, so this notation is unambiguous once its representative is chosen. The sum \(d_\mathcal O\) does not depend on that choice. Empty monomials are kept separate: a constant has no effect on variance.
+
+  For real \(f\in C_c^\infty(\mathbb R^3)\), define the centered dimension-two smear
+
+  \[
+  \mathcal V_a(f)=a\sum_{x\in\mathbb Z^3}f(ax)\overline V_x.
+  \tag{3}
+  \]
+
+  The sum is finite at each mesh. There are two alternatives.
+
+  * If \(d_\mathcal O\ne0\) for some nonempty orbit, then for every nonzero \(f\) there are constants \(c_f>0\) and \(a_f>0\) such that
+
+      \[
+      \operatorname{Var}\mathcal V_a(f)\ge c_fa^{-1}
+      \qquad(0<a<a_f).
+      \tag{4}
+      \]
+
+      More strongly, for each fixed \(t\ne0\) and all sufficiently small \(a\),
+
+      \[
+      \left|\mathbb E e^{it\mathcal V_a(f)}\right|
+      \le\exp(-c_ft^2/a)\longrightarrow0.
+      \tag{4a}
+      \]
+
+      Consequently the scalar laws have no tight subsequence as \(a\downarrow0\). These conclusions use only the finite-temperature Gibbs specification. They need neither a critical exponent nor the covariance assumption below.
+
+  * If every nonempty orbit has \(d_\mathcal O=0\), then \(\overline V\) is a finite sum of differences of fixed local even observables. Assume, for the quantitative vanishing conclusion, that
+
+      \[
+      G(x)=\mathbb E[\sigma_0\sigma_x]
+      \le C(1+|x|_\infty)^{-2\Delta},
+      \qquad \frac12<\Delta<1.
+      \tag{H}
+      \]
+
+      With \(\gamma=4\Delta\),
+
+      \[
+      \operatorname{Var}\mathcal V_a(f)
+      \le C_f
+      \begin{cases}
+      a^{\gamma-2},&2<\gamma<3,\\
+      a\log(e/a),&\gamma=3,\\
+      a,&3<\gamma<4.
+      \end{cases}
+      \tag{5}
+      \]
+
+      In particular \(\mathcal V_a(f)\to0\) in \(L^2\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/local-vector-contact.md#statement
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/local-vector-contact.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

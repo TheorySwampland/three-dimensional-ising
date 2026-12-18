@@ -1,0 +1,25 @@
+id: u335-inverse-os-variance-obstruction
+kind: conclusion
+title: 实际逆二阶截断的普通方差发散
+claim: 对实际有限键截断 a_M=∑_(n=0)^M(n+1)Tⁿq，q=k₁−k₂，有 c(M+1)³≤Var(a_M)≤C(M+1)³；同时 a_M 在 OS 完成空间收敛到 (1−T)⁻²q，尾误差 O(M⁻¹/²)。因此不能将这个完成空间向量直接认作该截断的普通 L² 极限；此结论没有排除其他普通随机变量代表同一个 OS 向量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md#6-实际逆二阶向量的普通方差发散
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-tensor-spectral-response.md
+relation_list:
+- type: use
+  target_id: u335-dirichlet-fusion-decay
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md#6-实际逆二阶向量的普通方差发散
+  note: 采用 r⁻⁵ OS 衰减。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/bulk-improvement.md#命题-11统一条件特征函数界
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md#6-实际逆二阶向量的普通方差发散
+  note: 普通 finite-energy 方差下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

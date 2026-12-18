@@ -1,0 +1,22 @@
+id: u333-fa-small-dose-native-gain
+kind: conclusion
+title: Original native gain at fixed small bulk strength
+claim: Use the prescribed critical free Ising state, original Gaussian source X_w, V_R=E X_w² and bulk rates q_i=w_i/λ_R. The native hard record samples the original ordered positive source pair and one sourced current, retaining its complete marked odd component and metadata, independently of fresh target spins/noises and of the original sourced-plus-vacuum comparison component C. For the complete bulk Gaussian background Y_t, DX22 gives J_nat,G,R(t)/V_R≤2δ_R−δ_R²+t²ε_R for 0<t≤t_*, where J is the added prediction energy and ε_R→0 on the prescribed same-SQ branch δ_R→0. Thus sup_(0<t≤t_*)J/V_R→0. FNC8–10 explicitly reconstruct this result, including the separately established t=0 hard-record bound and κ_R(T)=min{1,2δ_R−δ_R²+ε_RT²} for fixed T≤t_*. The homogeneous o(t²) concerns only the likelihood error; the full gain cannot be divided by t² uniformly down to zero. No positive native lower bound is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md#8-the-actual-damped-excess-and-native-after-gaussian-consequence
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md#2-fixed-positive-dose-removes-the-old-additive-floor
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-original-current-output-chi-square.md
+relation_list:
+- type: use
+  target_id: u333-fa-actual-output-chi-square
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md#8-the-actual-damped-excess-and-native-after-gaussian-consequence
+  note: DX21 uses the complete actual-output χ² budget to bound the damped likelihood excess; DX22 combines it with the separately adopted original native hitting comparison.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

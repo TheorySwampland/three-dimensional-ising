@@ -1,0 +1,70 @@
+id: base2-anisotropic-finite-window
+kind: conclusion
+title: Smooth finite tangential window
+claim: |-
+  Fix a real bounded vector profile \(h\), supported in \([\delta,M]\) for \(0<\delta<M<\infty\), and a real \(g\in C_c^1(\mathbb R^2)\). Let \(N,L\ge1\) be real scales. On the same lattice and with the same site reflection \(\theta_j\), define
+  \[
+   \begin{aligned}
+   b_L(z)&=L^{-1}g(z/L),\qquad h_n=h(n/N),\\
+   A_{N,L}
+   &=\sum_{z\in H_j}\sum_{n\in\mathbb Z}
+   b_L(z)h_n^{\mathsf T}Q(z+ne_j),\\
+   m_{N,L}^2&=\|A_{N,L}\|_{\theta_j}^2.
+   \end{aligned}
+   \tag{84}
+  \]
+  The factor \(L^{-1}\) is the square-root area normalization in two tangential dimensions. Every sum is finite. All contributing centers have normal coordinate at least \(\delta N\), while every bond endpoint is at normal distance at most one from its center. Thus the full source is strictly in the positive half-space once \(\delta N>1\), for every \(L\). Its expectation is zero because \(EQ=0\). No regularity of \(h\) beyond boundedness and this support condition is needed.
+
+  Indeed each coefficient difference is \(O_g(L^{-2})\), and only \(O_g(L^2)\) sites can contribute. Combining (85)–(87) proves the quantitative finite-width comparison
+  \[
+   \boxed{
+   \left|m_{N,L}^2-\|b_L\|_{\ell^2}^2J_N(0)\right|
+   \le C_{h,g}\frac{N}{L^2}.
+   }
+   \tag{88}
+  \]
+  The constants are independent of both real scales, once \(N\) is large enough for the fixed normal support gap.
+
+  For completeness, the weighted axial tail from (51) makes the first term explicit. For each prescribed integer \(r=n+m\), at most \(C_hN\) pairs contribute. Hence (60) gives
+  \[
+   \begin{aligned}
+   0\le J_N(0)
+   &\le\frac{C_h}{N}
+     \sum_{\substack{r\ge2\\r\ge2\delta N}}
+          r^2\|C_r^{(j)}\|
+   =:\frac{\varepsilon_h(N)}{N},
+   \qquad \varepsilon_h(N)\longrightarrow0,\\
+   0\le m_{N,L}^2
+   &\le\frac{C_g\varepsilon_h(N)}{N}
+         +C_{h,g}\frac{N}{L^2},\\
+   \boxed{\quad
+   N m_{N,L_N}^2\longrightarrow0
+   \quad\hbox{for every }L_N/N\longrightarrow\infty.
+   \quad}
+   \end{aligned}
+   \tag{89}
+  \]
+  The lower cutoff is the displayed condition on integer \(r\), equivalently a ceiling. This proves a simultaneous limit of finite positive-half observables, with no mesh-dependent infinite-plane conditioning.
+
+  The stated N/L² error is for these smooth tangential windows; it is not proved for a hard indicator window. At fixed aspect ratio L≍N, restoring the original tangential amplitude leaves only the O(N) compact-source bound, not a uniformly bounded stress norm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#smooth-finite-tangential-window
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md#dated-supplement-uniform-fiber-moment-and-finite-window
+relation_list:
+- type: use
+  target_id: base2-anisotropic-axial-jet
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#smooth-finite-tangential-window
+  note: 原零模加权尾给式 (89) 的 ε_h(N)→0。
+- type: use
+  target_id: base2-anisotropic-fiber-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#smooth-finite-tangential-window
+  note: 使用本 supplement 的 Fourier代表和式 (77) 切向二阶差界；不以统一矩有界推一致可积。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: base3-cyclic-response-gaussian-condition
+kind: conclusion
+title: Conditional small-defect consequence
+claim: Uniformly over restoration steps, |V_{e,±}−V_before|≤Cχ_N² and |K_{e,−}|≤K_{e,+}≤t^(−2)K_N. For V_before≥θV_N, X=M_N/√V_N, v=V_before/V_N, and ρ_N=χ_N/N³, |E(e^(zX)|E_e=±1)−e^(vz²/2)|≤C(δ_N|z|⁴+ρ_N|z|²)e^(C|z|²). A hypothetical δ_N→0 gives a single-source Gaussian approximation under either bond condition, without lower control of the contrast quotient or full-field convergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#conditional-small-defect-consequence
+topic_list:
+- moment
+relation_list:
+- type: use
+  target_id: base3-cyclic-response-conditioning
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#conditional-small-defect-consequence
+  note: 使用正反对齐亏损比较及准确混合律。
+- type: use
+  target_id: defect-clock-local-response
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#conditional-small-defect-consequence
+  note: 采用 finite weakening 式(9) 支付 K_+≤t^{−2}K_N。
+- type: use
+  target_id: base3-spherical-response-rooted
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#conditional-small-defect-consequence
+  note: 采用正源复 MGF 亏损界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

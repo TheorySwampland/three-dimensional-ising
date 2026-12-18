@@ -1,0 +1,20 @@
+id: base-closed-boundary-response-criterion
+kind: conclusion
+title: Closed-boundary criterion retaining the free-domain response
+claim: For a finite cube D, external vertex boundary B and actual infinite-critical boundary marginal, define c_z=tanh β_c·bΣ_xw_xG_D(x,u_z), w_x≥0, and E_D(w)=Σ_(z,z′)c_zc_z′G(z−z′). Then Var(E[bΣw_xσ_x|σ_B])≤E_D(w), with the same bound for Lipschitz functions of signed smears through their nonnegative envelope. Vanishing E_D would give conditional white-law concentration, but is not established. Replacing the free response by the full-space majorant yields a divergent numerical bound on a white sequence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#an-explicit-closed-boundary-criterion
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#review
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md
+  note: 后续六面联合筛选已用另一方法给内部固定探针的条件白律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

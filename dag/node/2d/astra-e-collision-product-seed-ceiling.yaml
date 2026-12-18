@@ -1,0 +1,26 @@
+id: astra-e-collision-product-seed-ceiling
+kind: conclusion
+title: The product seed vanishes even with the exact occupation divisor
+claim: In the same physical collision experiment, let S_{n,R}=Σ_{z∈Ω_R}F_{n,R}(z)⁴. The valid product-seed certificate 2S_{n,R}/C_{n,R}, normalized by the original V_R², has outer limsup at most C_fχ_R/R³≤C_f/R→0. Replacing C_{n,R} by any valid occupation upper bound only weakens this certificate. The conclusion does not upper-bound the true fourth defect or the complete localized occupation mass.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md#6-a-ceiling-even-with-the-exact-occupation-divisor
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-critical-collision-occupation-budget.md
+  note: OC1–OC15 in the specified source class.
+relation_list:
+- type: use
+  target_id: astra-e-critical-collision-occupation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md#6-a-ceiling-even-with-the-exact-occupation-divisor
+  note: 下界 occupation 配合 positive-core source/variance estimates。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md#6-a-ceiling-even-with-the-exact-occupation-divisor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md#6-a-ceiling-even-with-the-exact-occupation-divisor
+  note: Rules out making this localized product seed a nonvanishing standardized certificate merely by improving an upper bound on conditional occupation; it already vanishes with the exact divisor. The true fourth defect is not upper-bounded.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

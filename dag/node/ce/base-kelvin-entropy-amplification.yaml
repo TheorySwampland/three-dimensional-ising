@@ -1,0 +1,26 @@
+id: base-kelvin-entropy-amplification
+kind: conclusion
+title: Kelvin asymmetry gives noisy entropy and affinity bounds
+claim: Assume an existing centered, spin-flip-symmetric, Euclidean-invariant, fully scale-covariant Ising field law μ with covariance A|x−y|^(−2Δ), A>0, 1/2<Δ<1, and association of nonnegative compact smooth smearings. Let ν=K_*μ be its Kelvin law on the punctured space. If μ≠ν, some fixed real punctured compact smooth probe f and fixed independent Gaussian noise ξ_j∼N(0,σ²) give record laws P_n,Q_n of Z_j=(T_(2^j)Φ)(f)+ξ_j, 0≤j<n, satisfying D(P_n||Q_n),D(Q_n||P_n)≥c n/log(n+1)−C and Aff(P_n,Q_n)≤C exp(−c n/log(n+1)) (19–20). An o(n/log n) entropy upper bound in either direction for every fixed single probe would force equality and the inherited Möbius extension. That upper bound remains unproved; the automatic estimate is only n E_μΦ(f)²/σ². Full-law scale covariance is an explicit hypothesis, not a consequence of covariance scaling alone.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md#entropy-consequence-and-remaining-gap
+- research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md#hypothesis-and-separating-observable
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md#review
+relation_list:
+- type: use
+  target_id: base-kelvin-law-dichotomy
+  evidence_location: research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md#entropy-consequence-and-remaining-gap
+  note: 采用同协方差关联性、dilation 平稳及 Kelvin 域延拓。
+- type: assume
+  target_id: base-gap-kelvin-logarithmic-entropy-improvement
+  evidence_location: research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md#entropy-consequence-and-remaining-gap
+  note: The full-law symmetry/scale assumptions remain in the statement; the separately missing target is the stated o(n/log n) noisy entropy bound for every fixed probe.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u333-fq-native-occupation-laplace-specialization
+kind: conclusion
+title: 原增广分量 occupation 的普通下尾与负矩
+claim: 在有限零场自由铁磁图、有限非负耦合和非零非负源 w 下，Q_w 先按 w_xw_yG_xy/V 选有序 marks，再取一条 sourced current 与独立 vacuum，K 为含第一 mark 的完整正并分量。令 F=Gw，取固定原态 rates ρ_x=w_x/F_x（w_x=0 时取0），则 Z(K)=Σ_{x∈K,w_x>0}w_x/F_x 满足 E_QZ=1、E_Q exp(−tZ)≤(1+t)^−1、P_Q(Z≤ε)≤ε exp(1−ε)（0<ε≤1）及 E_QZ^(−r)≤Γ(1−r)（0<r<1），RW5–RW6。固定实尺度完整 Gaussian 源通过先有限源外盒、再恢复源的次序进入实际临界单步 law；rates 在辅助 clearing 中不随余图更新。这里 K 仍含 attached vacuum，不是第一 current occupation、逐分量 capacity 或无限自适应时钟；普通下尾没有控制按删除损失换权的下尾。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-76bb137f-weighted-clocks.md#5-本次新增的-native-occupation-推论
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-76bb137f-weighted-clocks.md
+  note: 原接入稿明确标为审查者提出的直接 specialization；旧 WC 一般 rates 定理归原作者，不为该新推论增加非作者审稿票。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-76bb137f-weighted-clocks.md#5-本次新增的-native-occupation-推论
+  note: RW5 fixes the original-state rates and applies the explicitly credited arbitrary-rate WC theorem; no ancestor body was opened in this extraction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

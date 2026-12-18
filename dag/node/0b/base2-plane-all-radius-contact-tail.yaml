@@ -1,0 +1,47 @@
+id: base2-plane-all-radius-contact-tail
+kind: conclusion
+title: Plane-source contact at every radius
+claim: |-
+  The plane-source part of (69) does not in fact require selected radii. In the original infinite-volume critical free state, fix any integer \(R\ge1\), retain
+  \[
+  \Pi_R=\{0\}\times[-R,R]^2,\qquad
+  p_R=\mathbf1_{\Pi_R},\qquad
+  \chi_R=\sum_{|z|_\infty\le R}G(z),\qquad
+  a_R=\frac{R+1}{\chi_R},
+  \]
+
+  No correlation power, field limit, fourth defect, or selected-scale envelope enters this estimate.
+
+  Apply (69) with the original plane-source ordered-pair law \(Q_{p_R}\), including its marked diagonal sector, and write \(X_R=a_RM_{\Pi_R}\). For every integer \(R\ge1\), \(t\ge0\), and \(\varepsilon>0\),
+  \[
+  \boxed{
+  E_{Q_{p_R}}e^{-tX_R}\le\frac{16}{16+t},\qquad
+  Q_{p_R}(X_R\le\varepsilon)\le\frac{16e\varepsilon}{1+16\varepsilon},
+  \qquad
+  E_{Q_{p_R}}X_R^{-r}\le16^r\Gamma(1-r)
+  \quad(0<r<1).
+  }
+  \tag{78}
+  \]
+  For the finite-to-infinite passage, fix \(R\) and \(a_R\) first. The finite-box constant \(|\Pi_R|/(a_RV_{p_R,H})\) converges to \(c_{p_R}\); translation invariance is used only for the original infinite-state proof of (77). The arbitrary-endpoint screen and closed-component convergence after (73) pass the finite bounds and the contact law, including diagonal roots. Thus the constant in (78) is 16, with no need for a finite-box translation-invariance assertion. The uniform lower tail excludes a zero atom in any weak probability limit of these plane-source contact laws along arbitrary radii. No tightness or upper-moment assertion is needed for that implication.
+
+  Here \(\chi_S\ge\chi_R\) follows from positivity. In particular, if \(S=\lceil LR\rceil\) with \(L\ge1\), then \(c_{R,S}\le16L+16\le32L\). In [component likelihood, (57)--(59)](plane-vacuum-clearing.md#plane-source-likelihood-and-bulk-contact-transfer), the plane lower-tail contribution at this larger patch can therefore be bounded by \(C L B\varepsilon\) after the likelihood cutoff \(B\), improving the earlier \(C L^2B\varepsilon\). The bulk localization error and the unproved likelihood uniform-integrability condition retain their existing selected-scale scope.
+
+  Equations (77)--(79) strengthen only the plane-source contact estimate and its patch constant. They do not remove the selected-scale covariance comparison in the mixed theorem (75), bound the plane profile at time zero, give reciprocal moment order one, or transfer the tail to an opposite-bulk-source law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-contact-at-every-radius-2026-10-08
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#all-radius-plane-contact-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-source-contact-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-contact-at-every-radius-2026-10-08
+  note: 将 finite/general source (69) 与全半径 c_p≤16 合并。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

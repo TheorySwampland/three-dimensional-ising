@@ -1,0 +1,26 @@
+id: u333-fq-fixed-three-test-noisy-cubic
+kind: conclusion
+title: A three-test noisy cubic has an explicit third-order score gain
+claim: In WN’s same-law experiment, let n=‖h‖²_H,ν=EY² and C_α=Z_α(h)³−3(ν+n/α)Z_α(h). Its exact variance is S_α=6(n/α)³+18ν(n/α)²+9(EY⁴−ν²)n/α+EY⁶−6νEY⁴+9ν³. For b̃_α=E[(X−ℓ̃_α)C_α] and P_α=ℓ̃_α+(b̃_α/S_α)C_α, the score gain above the complete continuous linear space is b̃_α²/S_α−E|ℓ−ℓ̃|², and divided byα³ it tends to A²/(6n³) (WN18–WN21). The three fixed tests have an actual independent sparse-mask realization with all needed fixed moments and the same finite-score limit, in the order free volume, selected mesh, thenα↓0 (WN23–WN24). No full posterior convergence or microscopic mask-adaptive linear comparison is asserted by WN.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md#5-strict-gain-over-the-complete-continuous-linear-space
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weak-noise-cubic-certificate.md
+relation_list:
+- type: use
+  target_id: u333-fq-fixed-positive-mixed-probe-detection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md#5-strict-gain-over-the-complete-continuous-linear-space
+- type: use
+  target_id: u333-fq-two-term-noisy-linear-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md#5-strict-gain-over-the-complete-continuous-linear-space
+- type: use
+  target_id: u333-fq-sparse-plane-record-noise-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md#6-exact-interpretation-in-the-actual-sparse-lattice-record
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: defect-plane-susceptibility-fluctuation
+kind: conclusion
+title: 完整 plane conditional susceptibility 的次广延 L² 波动
+claim: actual reflected finite row source B_N 在任意 reflection-symmetric |κ|≤β_c 背景，U_N=Var(B_N|完整 physical plane) 相对 unconditional variance 的 matching-law L²误差≤T_N=O(√N[1+log(2N)]^{3/2})；任意有限 observation 也同界，无 cardinality cost。配合 actual outgoing mixed-law D₂ 可运到 Q_{u,t}，fixed d 满足 8β²K²d²<1 时 normalized mean error→0；不自动替换为 opposite uniform endpoint law。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-fluctuation.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/plane-susceptibility-fluctuation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-fluctuation.md#statement
+  note: 使用 complex covariance/row moment estimate。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-slab-entropy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-fluctuation.md#statement
+  note: mixed-law transport 使用实际 outgoing order-two Rényi bound。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-coupling-equivalence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-fluctuation.md#statement
+  note: 使用 unconditional variance 的 uniform linear lower bound。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

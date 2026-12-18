@@ -1,0 +1,29 @@
+id: u337-m-signed-fold-obstruction
+kind: conclusion
+title: 原临界物理折叠的常数一有符号乘积支配反例
+claim: 在实际原临界态中，两个足够高的上半切向近邻及固定实 2×2 矩阵 H，使 E(qᵀHr)²>tr(HᵀKq H Kr)。q、r 来自同一配置，故 q_x r_x=0；这是常数一、任意有符号矩阵 covariance domination 的严格反例。原稿同时保留逐项四点上界及同号 H 的有效比较；未排除更大常数或特殊碰撞核。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-product-domination-obstruction.md#1-the-precise-comparison-that-fails
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-folded-product-domination-obstruction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-product-domination-obstruction.md#2-the-valid-positive-coefficient-statement
+  note: CC 的物理折叠与正系数比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-boundary-exhaustion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-product-domination-obstruction.md#3-qualitative-separation-of-two-fixed-physical-cylinders
+  note: 原临界 plus 磁化趋零支付固定柱的远离独立极限。
+- type: rule_out
+  target_id: u337-uniform-signed-fold-domination-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-product-domination-obstruction.md#1-the-precise-comparison-that-fails
+  note: Rules out U(1), the constant-one product-covariance domination for every finite physical q/r list and every real signed matrix. It does not rule out a larger finite constant, a restricted matrix class or another norm.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

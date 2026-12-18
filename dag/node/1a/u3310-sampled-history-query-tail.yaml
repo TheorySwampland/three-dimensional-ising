@@ -1,0 +1,25 @@
+id: u3310-sampled-history-query-tail
+kind: conclusion
+title: Sampled-mesh completion and stronger query tails
+claim: Under the original-mesh bump premise and a^{5/2}/|b_a|→0, the source-completing history satisfies G_Bq_{B,Ca⁻³}≤CM²a¹⁰/b_a⁴ and terminates almost surely for each fixed finite B. Separately, pointwise G≤C(1+r)⁻α with 1<α<2 gives all-integer tails N^{−(2α−2)}, log(2+N)/N, or 1/N according as α is below, equal to, or above 3/2; the last regime also gives finite mean. These stronger premises and source-containment restrictions remain explicit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-stress-response.md#4-infinite-completion-from-the-original-sampled-mesh-set
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-stress-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-history-four-attachment-locality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-stress-response.md
+  note: HS22–25使用真实访问两附件及原G预算。
+- type: use
+  target_id: bump-bubble-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-stress-response.md
+  note: HS24额外full-mesh纯幂版本采用bubble稿定理4.1 pointwise加强。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

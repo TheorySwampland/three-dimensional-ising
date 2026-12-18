@@ -1,0 +1,21 @@
+id: u336-directional-allocation-laplace
+kind: conclusion
+title: Directional allocation Laplace bounds
+claim: For a finite free zero-field ferromagnet with nonzero nonnegative source, let M=D_ucD_u satisfy ‖M‖_op≤1, A=Σ_i u_i²s_i², T_v=Σ_i u_iv_iq_i and κ=‖v‖₂. For |θ|κ<1, (DL4) gives E exp(θT_v)≤(1−θ²κ²)^(−1/2), |E[(m−1)exp(θT_v)]|≤θ²√Aκ²/(1−θ²κ²)^(3/2), and |E[d exp(θT_v)]|≤|θ|√Aκ/(1−θ²κ²)^(3/2). Constants are independent of graph, window and source size. The aligned deterministic tilt has the odd and even shifts (DL6); these are not the posterior variance after a noisy vector observation. The same theorem gives E T_v^(2k)<=[(2k−1)!!]² kappa^(2k), k>=1 (DL5), and all displayed estimates pass to the actual critical allocation at fixed finite window and then to a fixed nonnegative summable source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md#1-setup-and-theorem
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/allocation-directional-laplace-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md
+  note: DL1 采用原源函数及实际临界识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

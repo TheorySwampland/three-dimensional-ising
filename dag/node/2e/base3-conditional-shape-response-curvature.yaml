@@ -1,0 +1,18 @@
+id: base3-conditional-shape-response-curvature
+kind: conclusion
+title: Conditional covariance concentration under deletion
+claim: For the zero-source deletion law, put κ=θ_λB and V̄=Σ_{u,v}|w_u||w_v|G_Iᶠ(u,v). If 0<κ≤V̄/e, then ‖Var_Q(U|Y)−Var_Q(U)‖_{L²(q₀)}≤4e√(3/2)√(κV̄ log(V̄/κ))+4κ. The conclusion concerns the actual zero-source deletion law and assumes neither a Gaussian limit nor a small fourth cumulant. With the original boundary likelihood L_t and actual free/full ratio a_t=z(t)/Z(t), E_{q₀}|L_t−a_t|²≤a_t²(exp(t²κ)−1), κ=θ_λB. The covariance bound also polarizes to each fixed finite conditional covariance matrix under bounded source envelopes. Concentration is around the actual free covariance and a_t, not an asserted a_t=1.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md#conditional-curvature
+- research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md#original-normalization
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-conditional-shape-response-renyi
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md#conditional-curvature
+  note: 采用全实 Rényi 界与 score subGaussian 界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

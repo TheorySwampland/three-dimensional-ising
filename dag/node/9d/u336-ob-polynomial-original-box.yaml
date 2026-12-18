@@ -1,0 +1,30 @@
+id: u336-ob-polynomial-original-box
+kind: conclusion
+title: Polynomial deterministic-box Binder recovery
+claim: For the original critical full Gaussian source and the ordinary free model on B_{n−1}, the existing comparison gives |δ_R−δ_f|≤3K₀R/n. Choosing n(R,λ)=ceil(max{8R,3K₀R/λ}) pays Binder error λ; λ_R=(2+R)^(−3) therefore permits n(R)=O(R⁴). The choice n_R=ceil(max{8R,R³}) gives relative Binder recovery by δ_RR²→∞ (OB9–14). These are old-comparison consequences and do not prove uniform positivity. The same-envelope spin coupling also gives the corresponding finite-cylinder approximation of the actual two-replica law, using identical conditional local coin kernels.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-old-bridge-audit.md#5-explicit-deterministic-box-consequences
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-old-bridge-audit.md#6-the-old-spin-coupling-already-controls-distributional-approximation
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch27-review-old-bridge.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-spatial-current-domain.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-old-bridge-audit.md
+  note: OB §3 采用 SD 原普通域的方差 retention。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-old-bridge-audit.md
+  note: OB §4、§6 采用 SF 的 Wick与同 envelope spin coupling。
+- type: use
+  target_id: u336-mr-relative-binder-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-old-bridge-audit.md
+  note: OB14 采用 MR20 的相对亏损增长。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

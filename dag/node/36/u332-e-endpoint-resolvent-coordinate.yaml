@@ -1,0 +1,26 @@
+id: u332-e-endpoint-resolvent-coordinate
+kind: conclusion
+title: Physical endpoint coordinates of the compressed resolvent
+claim: For a nonnegative variance-one source, with ℓ¹ summability in the infinite case, use the actual endpoint probability ν and partner operator K, and define W by ⟨r,Ws⟩_ν=E[X²Y_rY_s]. With J r(u,v)=r(u)+r(v), T=QP|_H and centered compressions K₀,W₀, J^{−1}(I−T)^{−1}J=(I+W₀)^{−1}(I+K₀) (ER14). The factors must remain in this order; the pulled-back metric is 2⟨r,(I+K₀)s⟩_ν (ER11). This is a fixed-source resolvent identity, not an observation-scale transition. The actual partner kernel K is a positive Markov contraction and 0≤W≤K+2Π. For the original corrector v=(I+W₀)^(−1)h, the static energy is at most δ(1−δ). This bound is not a scale-transfer estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md#2-pulling-the-actual-pair-compression-back-to-endpoints
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md#1-native-endpoint-space-and-two-spin-operators
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md#3-the-forcing-is-an-actual-cubic-endpoint-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md#4-insert-the-actual-gaussian-scale-velocity
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-endpoint-resolvent-interface.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-frontier-review.md#endpoint-compression
+  note: The review explicitly checks the centered additive compression, endpoint resolvent/forcing and signed radial equation, and keeps the full-pair negative direction outside the protected additive subspace.
+relation_list:
+- type: use
+  target_id: u332-e-centered-endpoint-compression
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md#2-pulling-the-actual-pair-compression-back-to-endpoints
+  note: ER9–14 对原 pair compression 作坐标拉回。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

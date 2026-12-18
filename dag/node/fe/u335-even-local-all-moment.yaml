@@ -1,0 +1,25 @@
+id: u335-even-local-all-moment
+kind: conclusion
+title: The bulk weighted-average theorem
+claim: Let T₁,…,T_q be fixed bounded spin-flip-even cylinders with nonconstant Walsh degree at most an even d≥2. For deterministic coefficients |a_(N,z,α)|≤LN⁻³(1+|z|∞/N)⁻⁸, the weighted sum Y_N satisfies ||Y_N−EY_N||_p≤C_TL[p/N+p^(d/2)/N^(3/2)] for every real N≥1 and 2≤p<∞. The constant is independent of p, N and the finite index set; the result also holds for the absolutely convergent infinite weighted sum.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md#3-the-bulk-weighted-average-theorem
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-moment-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md#3-the-bulk-weighted-average-theorem
+  note: 采用原稿 §1 列明的有限双副本 allocation/FKG/marginal Wick，仅有限代数，不含 defect 全链。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md#3-the-bulk-weighted-average-theorem
+  note: 采用有限 two-layer 比较至式 (9)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

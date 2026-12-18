@@ -1,0 +1,22 @@
+id: u337-e-weak-force-stein
+kind: conclusion
+title: A weak Stein identity for the microscopic force
+claim: For the Gaussian source Y_N at every real scale, put B_N=HY_N/d_N, γ_N=||Γ_N/d_N−1||₂, and r_N=Σ_xa_N,x⁴/Σ_xa_N,x². Then γ_N→0 and 0≤r_N≤max_xa_N,x²→0. Every g∈C³(R) with bounded third derivative and g′(Y_N)∈L² satisfies |E[B_Ng(Y_N)]−E[g′(Y_N)]| ≤ γ_N||g′(Y_N)||₂+(r_N/3)||g'''||∞. The bound also covers the cubic polynomial.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spectral-bridge.md#proposition-sb3
+source_label: SB3
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/spectral-bridge-review.md
+relation_list:
+- type: use
+  target_id: u337-e-microscopic-force-spectrum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spectral-bridge.md#proposition-sb3
+  note: 使用 SB1 的原力与能量规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

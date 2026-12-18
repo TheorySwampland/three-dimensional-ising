@@ -1,0 +1,36 @@
+id: base2-wick-pair-diagonal
+kind: conclusion
+title: Pair-diagonal theorem
+claim: |-
+  Under (1)–(2) and the matched theorem just stated, for every fixed \(N\ge2\),
+
+  \[
+  \boxed{\quad
+  \lim_{\varepsilon\downarrow0}\ \sup_{0<a\le a_0}
+  \int_{\{|z_1-z_2|\le\varepsilon\}}
+  |t_{a,N}(z_1,\ldots,z_N)|^2\,dz_1\cdots dz_N=0.
+  \quad}
+  \tag{P1}
+  \]
+
+  The same statement holds for any chosen pair of label positions, by symmetry. It includes all repeated-site cells. The proof below needs the native posterior and the output log-Sobolev bound, in addition to the matched \(L^q\) theorem. It is stronger than the separate triple-collision estimate for unmarked tensors.
+
+  The retained setting is the actual diagonal plane readout with complete cell-area normalization and covariance envelope 1<p<4/3. The theorem is for fixed unmarked covariance-Wick degree, including repeated-site cells; it proves neither a pointwise cycle-cover bound nor a marked-pair theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md#pair-diagonal-theorem
+- research/critical-3d-ising-conformal-limit-2/msg/wick-cycle-review.md#hessian-and-tensor-recovery
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md#pair-diagonal-theorem
+  note: 采用 matched L^q 和输出 log-Sobolev；两者均需原对角 Ising 读出。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,45 @@
+id: base-fk-deterministic-contact-covariance
+kind: conclusion
+title: Deterministic contact in the FK conditional covariance
+claim: |-
+  This section does not assume (4). Along any of the field sequences above, define the positive random Radon measure
+
+  \[
+  \mathsf Q_j(dx_1,dx_2)
+  =b_j^2\sum_{x,y\in\mathbb Z^3}
+  \mathbf1_{\{x\leftrightarrow y\}}
+  \delta_{x/N_j}(dx_1)\delta_{y/N_j}(dx_2).
+  \tag{24}
+  \]
+
+  It is the lattice field's conditional covariance measure given the FK geometry: \(\mathsf Q_j(f\otimes g)=\mathbb E[X_j(f)X_j(g)\mid\omega]\). The following conclusion concerns random-measure limits of (24); it does not require constructing a continuum FK sigma-field.
+
+  A countable determining family of such tests gives, on one event of probability one, \(D=c\,dx\). Thus every extracted limit satisfies the unconditional identity
+
+  \[
+  \boxed{
+  \mathsf Q\big|_{\{x_1=x_2\}}
+  =c\,dx_1\delta_{x_1}(dx_2)
+  \quad\text{almost surely}.
+  }
+  \tag{29}
+  \]
+
+  The diagonal part is deterministic, even though the rest of \(\mathsf Q\) may remain random. This does not establish that \(\mathsf Q-c\delta\) is positive semidefinite as a covariance form. Removing the diagonal leaves a nonnegative measure, but nonnegativity of a measure on the product space is different from nonnegativity of its quadratic form on signed tests. Nor does (29) show that the limiting signed cluster contribution is Gaussian. Therefore (29) does not by itself prove the independent splitting (5); the diameter-capture argument supplies additional information.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-contact-splitting.md#deterministic-contact-in-the-conditional-covariance
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-contact-splitting.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-contact-splitting.md#deterministic-contact-in-the-conditional-covariance
+  note: 采用四阶双接触限制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

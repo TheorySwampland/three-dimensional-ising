@@ -1,0 +1,25 @@
+id: u332-l-scalar-loss-response-certificate
+kind: conclusion
+title: Full-Gaussian component comparison at every amplitude
+claim: Retain w_R(x)=exp(−|x|²/(2R²)), critical C_R, λ_R=C_R/W_R and β=β_R(s)=β_c−s/(6λ_R)>0. Under the original measure ν(F)=λ_R^(−1)Σ_yG_β(0,y)E_β^(empty,{0}△{y})F(C), use the complete positive-union root component and r(C)=Δ_(β,C)(w_R)/C_R. For every u>0, exp(−u²r(C))≤R_(β,uw_R/√C_R)(C)²≤1 (CP18), and the actual localized-field row S_loc(u)=ν(R²), 0<S_loc(u)≤D_χ (CP19). There is no fourth-error budget or amplitude restriction; a larger homogeneous field cannot replace the Gaussian field in the lower bound with the same loss. The same original row therefore satisfies ν(r≤η)≤e^(u²η)S_loc(u) and (√π/2)ν(r^(−1/2))≤∫₀^∞S_loc(u)du. No uniform response-integral or inverse-moment bound is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#6-original-full-gaussian-component-and-all-amplitude-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#7-consequences-for-the-actual-small-loss-and-inverse-rows
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-clock-positive-integral-scalar-deletion-bound.md
+relation_list:
+- type: use
+  target_id: u332-l-positive-clock-laplace-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#6-original-full-gaussian-component-and-all-amplitude-comparison
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#6-original-full-gaussian-component-and-all-amplitude-comparison
+  note: 采用 EFNR14 与固定次临界完整分量 passage，保留原 χ/λ 行质量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

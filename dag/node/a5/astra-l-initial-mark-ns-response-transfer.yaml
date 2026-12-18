@@ -1,0 +1,25 @@
+id: astra-l-initial-mark-ns-response-transfer
+kind: conclusion
+title: Initial mark tails transfer to original NS response and extinction
+claim: Under the original sourced-plus-vacuum NS law, let z_k=R_(1,k)/V_L be frozen after τ and A₁=𝓧₁/V_L. The adopted killed-tail identity gives E[A₁+V_Hτ(w_L)/V_L|F₀]=Z_L. For E∈F₀, IM23 gives E[A₁1_E]≤C_pπ_L(E)^(1−1/p); the same bound holds for E[z_T1_E] at any stopping time T on the same H family. This is an initial-mark transfer, with no corresponding control for later-history events. Initial L^p bounds cannot replace terminal L^p control of a nonnegative supermartingale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md#6-what-the-estimate-transfers-under-the-original-ns-law
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p25-source-localization.md
+  note: IM22–IM23 concern initial-mark events only.
+relation_list:
+- type: use
+  target_id: astra-l-h-family-all-initial-response-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md#6-what-the-estimate-transfers-under-the-original-ns-law
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md#6-what-the-estimate-transfers-under-the-original-ns-law
+  note: IM22 explicitly adopts the original source-by-source KS9 killed-tail identity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

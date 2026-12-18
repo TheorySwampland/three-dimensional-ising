@@ -1,0 +1,16 @@
+id: u338-stieltjes-fixed-moment-stability
+kind: conclusion
+title: Quantitative stability of fixed Stieltjes moments
+claim: Let μ,ν be probabilities on [0,1] with transforms R_μ(q)=∫[1+(q−1)x]^{−1}μ(dx). If sup_{1≤q≤2}|R_μ(q)−R_ν(q)|≤δ, 0<δ≤e^{−1}, then for every fixed integer n≥1, |∫xⁿd(μ−ν)|≤C_nδ[1+log(1/δ)]^{2n} (Theorem 1, SJ3). Exact transform equality gives zero difference. No density assumption or exclusion of endpoint atoms is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-jet-transfer-batch-15.md#1-a-quantitative-moment-lemma
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spectral-jet-transfer-batch-15.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

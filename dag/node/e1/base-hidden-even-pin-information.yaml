@@ -1,0 +1,34 @@
+id: base-hidden-even-pin-information
+kind: conclusion
+title: Hidden even source-geometry information
+claim: On the selected Coulomb sequence, the microscopic pin likelihood ratio Λ_N=q^0_(S_N)(ρ_(S_N))/p_(S_N)(ρ_(S_N)) is even under inversion of all observed overlap colors. After projection onto the fixed coarsened noisy observation C_N, liminf v_(f,N)² E|Λ_N−E[Λ_N|C_N]|²≥4q_τ=4d²τ/v+o(τ)>0. Thus the hidden information includes an even source-geometry likelihood fluctuation; the conclusion uses projection from full microscopic pin data. For fixed nonzero nonnegative probes and sufficiently small fixed τ, the full microscopic predictors of both plus- and minus-square targets differ from the fixed externally Gaussian-smoothed scalar-overlap predictors by squared L² residual at least q_τ=d²τ/||h||₂²+o(τ)>0. The order is first the selected lattice limit at fixed τ, then τ↓0. The even likelihood lower bound is a further identification of necessary hidden information.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#the-hidden-even-source-statistic
+- research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#a-necessary-residual-in-microscopic-prediction
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#the-hidden-even-source-statistic
+  note: 仅对完整钉扎记录使用条件 Ginibre。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#the-hidden-even-source-statistic
+  note: 采用源颜色/几何信息恒等式。
+- type: use
+  target_id: base-replica-overlap-limit
+  evidence_location: research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#the-hidden-even-source-statistic
+  note: 采用本稿产品与 mask 条件有限探针极限。
+- type: assume
+  target_id: base-replica-overlap-limit
+  evidence_location: research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#the-hidden-even-source-statistic
+  note: 指定库仑分支、固定外加噪声与足够小固定 τ。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

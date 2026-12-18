@@ -1,0 +1,25 @@
+id: u336-quadratic-cutoff-response
+kind: conclusion
+title: A quadratic susceptibility cutoff improves original noncollision response bounds
+claim: For every given original pre-color family with 0≤j_R≤B₀ and Ej_R≥m₀>0, the same record and observed Gaussian coordinates admit J_R≥C_J/V_R, bounded response ≥C_F α_R√λ_R/V_R, and prediction energy ≥C_E α_R²λ_R/V_R² (QC1). These hold for all sufficiently large real radii in the family and 0<α_R≤α₀, including j≡1. They are decaying certificates on the stated family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-quadratic-cutoff/quadratic-cutoff-native-response-checkpoint.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch33-quadratic-cutoff/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-noncollision-bounded-pool-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-quadratic-cutoff/quadratic-cutoff-native-response-checkpoint.md
+  note: QC18–20 直接采用 NPR15–17 的实际 unit-noise tanh response 公式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-path-growth-and-native-gaussian-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-quadratic-cutoff/quadratic-cutoff-native-response-checkpoint.md
+  note: QC15–21 采用 PGR 路径保留、参数化 coefficient/energy 下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

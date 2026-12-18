@@ -1,0 +1,23 @@
+id: astra-e-native-fusion-local-obstruction
+kind: conclusion
+title: No uniform conditional collision-to-deletion-loss comparison holds
+claim: For one Ising edge with tangent t and positive endpoint source weights p,q, the original full-component law has ℓ({u})=(p²+2tpq)/V and h({u})=(p+tq)²/V. At fixed t∈(0,1), p=ε and q=1 give h/ℓ→∞ while the singleton event has positive probability. Thus no finite uniform pointwise constant bounds h(S) by ℓ(S). This does not contradict the same-source averaged forest inequality A_w<2δ_w. A separate four-vertex path excludes the intrinsic cover-fusion inequality obtained by dropping the ambient partition ratios. The original common source and repeated marks are retained; neither example refutes the averaged A≤2δ interface.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md#3-first-obstruction-no-uniform-conditional-loss-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md#42-an-exact-four-vertex-path-counterexample
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md
+  note: Exact current/spin implementations.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md#3-first-obstruction-no-uniform-conditional-loss-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md#3-first-obstruction-no-uniform-conditional-loss-comparison
+  note: Rules out every finite graph-uniform pointwise bound h(S)≤Cℓ(S) for full augmented components. It does not refute the common-source averaged A≤2δ question.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-minimum-cut-allocation-optimality
+kind: conclusion
+title: One minimum-cut policy maximizes every finite-order allocation
+claim: Within normalized terminal-bond allocations, choose κ* supported on minimum optional cuts of the contracted connected support. For each m, E[1_disW_m*]=P(A≠D,1≤λ(Ω)≤m)≥E[1_disW_m^κ]. The omitted mass is exactly r_m=P(A≠D,λ≥m+1), and θ=θ₀+(1−θ)c_m*+r_m for θ<1, c_m*=E[W_m*|disconnection]. Here λ is optional edge connectivity, not a Taylor order; the unnormalized identity remains valid at θ=1.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#2-the-simultaneously-optimal-finite-order-policy
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#verification-and-scope
+  note: Independent connected-cut/disconnected-insertion enumeration, integer max-flow, harmonic solves and bridge lists verify the cut identities. Nine physical models compare source-parity, total-current and spin cumulants. Conditional BK is an attributed theorem, not certified by these finite examples.
+relation_list:
+- type: use
+  target_id: astra-e-connected-support-cut-allocation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#2-the-simultaneously-optimal-finite-order-policy
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

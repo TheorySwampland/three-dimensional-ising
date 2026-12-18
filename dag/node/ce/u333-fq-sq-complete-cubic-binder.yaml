@@ -1,0 +1,32 @@
+id: u333-fq-sq-complete-cubic-binder
+kind: conclusion
+title: Complete cubic Binder control on the original SQ list
+claim: For the actual critical free Ising state, unchanged full Gaussian target X and rational independent mask π_x=(αw_x/λ)/(1+αw_x/λ), let Δ_R,α be the gain of the complete raw degree-≤3 projection over the complete linear projection, allowing whole-mask-dependent coefficients and deleting no feature. On the existing SQ radii, 0≤Δ_R,α/(α³V_R)≤C(δ_R^(2/3)+R^−1) for R≥R₀ and every 0<α≤α₀ (SB4). Constants and R₀ do not depend on α, so strength may decrease arbitrarily fast. This uses SQ, not BCU’s different strict susceptibility records, and gives no positive gain or full-posterior degree tail.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md#1-exact-objects-and-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md
+relation_list:
+- type: use
+  target_id: u333-fq-sq-fourth-tensor-square-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md#1-exact-objects-and-statement
+- type: refer
+  target_id: u333-fa-binder-full-cubic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md#8-exact-source-attribution-inspection-and-scope
+  note: BCU’s distinct strict-record selector and restricted strength range are retained; the SQ theorem is not merged with it.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md#8-exact-source-attribution-inspection-and-scope
+  note: The d=3 no-pin full-marginal Schur bound is an explicitly retained input.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md#8-exact-source-attribution-inspection-and-scope
+  note: FC supplies the full-mask/current and ordered-limit conventions retained by SB.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

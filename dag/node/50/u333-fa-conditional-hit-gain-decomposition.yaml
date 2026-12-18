@@ -1,0 +1,22 @@
+id: u333-fa-conditional-hit-gain-decomposition
+kind: conclusion
+title: 共同 hard 背景后的精确条件预测增益
+claim: 在原有限零场 free 铁磁 Ising law、非负线性目标 Z 下，对互不相交的 A,T，原删除比值满足 r_C^A=E_μ[L_C|σ_A]。CL7 给 P_Z(A∪T)−P_Z(A)=Σ_{C∩A=∅,C∩T≠∅}W_Z(C)E[(r_C^A)²]−Σ_{C∩(A∪T)=∅}W_Z(C)E[(r_C^{A∪T}−r_C^A)²]。第二项非负，第一项保留真实 pins 放大的命中质量。对受同一正线性 Z 的单调增量包络控制的实目标 F，CL10 给其新增预测能量不超过 Z 的新增能量；F 的支持可以完全在观察域外。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md#2-真实共同-hard-背景后的新增能量
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md#1-同一原法与-partition-ratio-martingale
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-current-likelihood-and-erasure-budget.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md#1-同一原法与-partition-ratio-martingale
+  note: HP (6) supplies the signed-field component identity with its exact remainder; no source-law substitution.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

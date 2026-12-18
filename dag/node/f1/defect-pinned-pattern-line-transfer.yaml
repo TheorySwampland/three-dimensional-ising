@@ -1,0 +1,67 @@
+id: defect-pinned-pattern-line-transfer
+kind: conclusion
+title: Finite-pattern transport along the homogeneous softened line
+claim: |-
+  Let \(\mu_\theta\), \(0\le\theta\le1\), be the canonical straight-twist state with homogeneous softened row coupling \(-\beta+2\beta\theta\), where \(\beta=\beta_c\). Use a common fixed gauge and coordinates in which the changed row consists of bonds
+
+  \[
+  e_j=\{x_j,y_j\},\qquad x_j=(0,0,j),\quad y_j=(1,0,j),
+  \qquad X_j=\sigma_{x_j}\sigma_{y_j},\qquad E_j=2\beta X_j.
+  \]
+
+  All off-row couplings retain the straight background. Let \(D\subset\{z=0\}\) be a nonempty finite set of \(k\) physical spins, and write \(P_\theta^D=\mu_\theta|_D\). Its transverse location and diameter are unrestricted. Define
+
+  In particular \(\mathcal I_k=O_{\beta,K}(\log(k+1))\). Every finite-pattern probability is continuously differentiable along the homogeneous path, with one-sided derivatives at its endpoints. Its actual observed Fisher information obeys
+
+  \[
+  \boxed{\quad
+  I_D(\theta)=\sum_{\xi\in\{-1,1\}^D}
+  P_\theta^D(\xi)
+  \left(\partial_\theta\log P_\theta^D(\xi)\right)^2
+  \le\mathcal I_k,
+  \qquad 0\le\theta\le1.
+  \quad}
+  \tag{3}
+  \]
+
+  For \(s,t\in[0,1]\), put \(d=|t-s|\). With unnormalized squared Hellinger distance \(H^2(P,Q)=\sum_\xi(\sqrt{P(\xi)}-\sqrt{Q(\xi)})^2\), affinity \(\mathcal A(P,Q)=\sum_\xi\sqrt{P(\xi)Q(\xi)}\), and Jeffreys divergence \(J(P,Q)=D(P\Vert Q)+D(Q\Vert P)\),
+
+  \[
+  \boxed{\quad
+  H^2(P_s^D,P_t^D)\le\frac14\mathcal I_kd^2,
+  \qquad
+  -\log\mathcal A(P_s^D,P_t^D)\le\frac14\mathcal I_kd^2,
+  \quad}
+  \tag{4}
+  \]
+
+  \[
+  \boxed{\quad
+  J(P_s^D,P_t^D)\le(1+3\beta k)\mathcal I_kd^2
+  \le C_{\beta,K}k\log(k+1)d^2.
+  \quad}
+  \tag{5}
+  \]
+
+  The affinity conclusion holds at every admissible strength. A separate direct consequence below retains the explicit full-strength power \(k^{-12\beta^2K^2}\). These are statements about actual homogeneous infinite-line states restricted to \(D\), not stationary free-cylinder slice laws.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/pinned-pattern-line-transfer.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/pinned-pattern-line-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-pattern-line-transfer.md#statement
+  note: 用 ghost pinning 的 normalized signed comparison，仅对 positive reference 使用 field covariance。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-plane-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-pattern-line-transfer.md#statement
+  note: 采用 reflected finite-segment plane Fisher/affinity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u332-l-affinity-completion-lp
+kind: conclusion
+title: An Lp bound for the predictable accumulated affinity loss
+claim: For 1<p<2, a_k=M_kh_k, D_m=Σ_(k<m)a_k, D_∞=Σ_(k<ν_ε)M_kh_k and M*=sup_k M_k, the compensator bound is ||D_∞||_(L^p(P))≤p||M*||_(L^p(P))≤K_p B_(p,A₀) (ACT12), with E_P(M*)^p≤[2/(2−p)]B_(p,A₀)^p (ACT8). No continuous-time theorem, martingale representation, finite expected lifetime or uniform bound on the number of queries is used. Predictability is of the next compensator value, not of a future current answer. The completed density J obtained by continuing with the original P law to the ordinary terminal record has the same L^p bound K_pB_p. Hence for 0≤Y≤1 its completed integral is at most K_pB_p(E_PY)^(1−1/p). The completion is selected before the next answer and is distinct from answered-mismatch completion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-completion-terminal-response.md#2-an-lp-bound-for-the-predictable-accumulated-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-completion-terminal-response.md#3-specify-the-completion-instead-of-changing-a-terminal-density
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-affinity-completion-terminal-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/late-source-hellinger-energy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-completion-terminal-response.md#2-an-lp-bound-for-the-predictable-accumulated-loss
+  note: 采用 HLE 的实际停止似然、affinity 测度及终端通量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,86 @@
+id: base2-cooled-block-augmentation
+kind: conclusion
+title: Cooled-block augmentation
+claim: |-
+  Let \(H\) be a finite weighted vertex-transitive zero-field ferromagnetic Ising graph with \(m\) vertices and finite nonnegative pair couplings. Put
+
+  \[
+  M_H=\sum_{i\in H}\sigma_i,\qquad
+  V=\mathbb E_H M_H^2,\qquad
+  \kappa=\frac{3V^2-\mathbb E_HM_H^4}{2}>0,
+  \qquad d=\frac\kappa{V^2}.
+  \tag{1}
+  \]
+
+  The augmented cluster law \(Q_H\) is the following original source average. Draw ordered endpoints \((a,b)\), including \(a=b\), with probability \(G_H(a,b)/V\). Given them, draw an independent current with sources \(a\mathbin\triangle b\) and a sourceless current, and retain the full component \(C\) of the marked vertex \(a\) in their union. Define
+
+  \[
+  p=p(H)=\mathbb P_{Q_H\otimes Q_H}(C\cap C'\ne\varnothing),
+  \qquad r(H)=\frac{p(H)}{d(H)}.
+  \tag{2}
+  \]
+
+  In particular the two clusters use the same uniform positive source. The mark is retained when the source set cancels.
+
+  For fixed \(A\ge0\), form \(T_{n,A}(H)\) from \(n\) copies of \(H\) by the spin tilt
+
+  \[
+  \exp\!\left(\frac{J_{n,A}}{2n}M^2\right),
+  \qquad
+  J_{n,A}=\frac1{V+A\sqrt\kappa/\sqrt n},
+  \qquad M=\sum_{\alpha=1}^n\sum_{i\in H}\sigma_{\alpha i}.
+  \tag{3}
+  \]
+
+  As before, every distinct pair of spins receives additional coupling \(J_{n,A}/n\), including pairs within one block. Write \(p_n,d_n\) for (1)–(2) in this new graph. Define
+
+  \[
+  \nu_A(dx)=\frac{e^{-x^4/12-Ax^2/2}}{\int_{\mathbb R}e^{-y^4/12-Ay^2/2}\,dy}\,dx,
+  \qquad
+  q_A=\mathbb E_{\nu_A}X^2,
+  \qquad
+  k_A=\frac{3q_A^2-\mathbb E_{\nu_A}X^4}{2},
+  \qquad b_A=\frac{k_A}{q_A^2}.
+  \tag{4}
+  \]
+
+  **Theorem.** For every fixed base satisfying (1) and every fixed \(A\ge0\),
+
+  \[
+  \boxed{
+  \limsup_{n\to\infty}p_n
+  \le1-\exp\!\left(-q_A^2\frac{p}{d}\right),
+  \qquad
+  d_n\longrightarrow b_A>0.}
+  \tag{5}
+  \]
+
+  Moreover, for every finite \(A\ge0\),
+
+  \[
+  \boxed{1-e^{-6q_A^2}<6b_A.}
+  \tag{6}
+  \]
+
+  Consequently if \(r(H)\le6\), then \(r(T_{n,A}(H))<6\) for every sufficiently large finite \(n\). Starting from one spin, where \(r=1\), any prescribed finite number of stages, with finite cooling parameters, can be carried out with sufficiently large finite block counts while keeping \(r<6\).
+
+  The same finite hierarchy can simultaneously keep the augmented/physical ratio below six and make the nonlinear overlap-prediction ratio arbitrarily large. This is a statement about the specified cooled finite hierarchy, not a universal sixfold comparison on every finite ferromagnet.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/critical-block-augmentation.md#model-and-statement
+- research/critical-3d-ising-conformal-limit-2/msg/critical-block-augmentation.md#simultaneous-overlap-separation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-overlap-versus-augmented-meeting.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/critical-block-augmentation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/critical-block-augmentation.md#model-and-statement
+  note: 采用块磁化矩与 row bubble 极限
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u336-current-color-overlap-compensation
+kind: conclusion
+title: Current-color likelihood overlap and compensation
+claim: The finite current-color identity decomposes f=E_{Q_w}F_K⁺ and g=E_{Q_w}F_K⁻ into forced-component likelihoods. Their opposite-color overlap is Λ(S,T)=1_{S∩T=∅}R(S,T), and for disjoint sets 0≤Γ(S,T)≤R(S,T). With B_col=E[1_{K₁∩K₂≠∅}Γ(K₁,K₂)] and J_col=E[1_{K₁∩K₂=∅}(R−Γ)]≥0, (NC18) gives 2[δ+Var(m)]=B_col−J_col. Unweighted collision, the disjoint partition correction and the same-color collision weight are distinct quantities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md#3-a-coloring-kernel-that-separates-the-quantities
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md#2-the-retained-partition-relation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-cluster-comparison-review.md
+relation_list:
+- type: use
+  target_id: u336-current-color-source
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md#3-a-coloring-kernel-that-separates-the-quantities
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md#2-the-retained-partition-relation
+  note: 原稿明确采用该同源稿的 induced-partition log-supermodularity 与原有标记正规化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

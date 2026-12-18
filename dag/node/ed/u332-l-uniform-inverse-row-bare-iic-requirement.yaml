@@ -1,0 +1,25 @@
+id: u332-l-uniform-inverse-row-bare-iic-requirement
+kind: conclusion
+title: A uniform original inverse-loss bound would force positive bare-IIC avoidance
+claim: For the exact LNR schedule β_R=β_c−s/(6λ_R), J_R(s)≥D_R(s)=χ_(βR)/λ_R=(6/s)(β_c−β_R)χ_(βR). Therefore a uniform J_R(s)≤J_* at one fixed s>0 and all sufficiently large real R would imply (β_c−β_R)χ_(βR)≤sJ_*/6 and θ≥1/(sJ_*)>0, using A3 along that same sequence (A4–A5). No monotonicity of λ_R or coverage of every subcritical temperature is assumed. The audited sources establish divergence of (β_c−β)χ_β only on their Coulomb-amplitude branch; this does not retire the uniform-J route unconditionally. The physical FK/current cardinality separation supplies neither this bare-current geometry nor its opposite.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/subcritical-susceptibility-current-audit.md#3-concrete-consequence-for-the-proposed-uniform-j
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-monotone-magnetic-loss-envelope.md
+  note: The shared independent review explicitly accepts all A1–A5 at the bounded audit scope, including the one-sided d≥3 IIC passage and the unavailable d>4 reverse step.
+relation_list:
+- type: use
+  target_id: u332-l-bare-current-iic-susceptibility-passage
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/subcritical-susceptibility-current-audit.md#3-concrete-consequence-for-the-proposed-uniform-j
+- type: refer
+  target_id: u332-l-susceptibility-row-fk-current-mass-separation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/subcritical-susceptibility-current-audit.md#3-concrete-consequence-for-the-proposed-uniform-j
+  note: The cardinality experiment includes a vacuum and is not A1’s two-bare-current law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

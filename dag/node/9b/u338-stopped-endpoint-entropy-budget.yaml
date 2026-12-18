@@ -1,0 +1,16 @@
+id: u338-stopped-endpoint-entropy-budget
+kind: conclusion
+title: A bounded-stop response budget with a deterministic endpoint cap
+claim: For a common prefix stopping time τ≤m, suppose every compatible stopped prefix obeys ∑_{z∈T_τ}F_K(z)²≤a for a deterministic a>0, counting each queried endpoint once. Then E_ψ∑_{j<τ}q_j≤4a[D(P_τ‖Q_τ)+½log2]/s² (EP29). Using the original F instead of F_K suffices for a common history-uniform cap. An expected cap alone does not give this estimate; history-dependent caps must remain multiplied by their own entropies inside the original average.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/entropy-paid-early-response-batch-20.md#6-a-deterministic-response-square-budget-at-a-bounded-stop
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-entropy-paid-early-response-batch-20.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u338-local-plaquette-feasible-repair
+kind: conclusion
+title: Every feasible vacuum label has one uniformly local repair graph
+claim: For finite K⊂E(ℤ³), let Q(K) be the plaquettes touching K and P(K) their boundary edges outside K. Then |P(K)|≤12|K| and V(P(K))⊂V(K)+B₁. Every feasible B⊂K has a repair F⊂P(K) with ∂F=∂B (Theorem 2, LP3). The complete feasible label space is im d_K, d_K(S)=(∂₂S)∩K; a deterministic linear right inverse supplies simultaneous selectors F_K(B) before FK or source sampling (LP5–7). It equals supp q_K (LP9). This localizes feasibility, not the global minimum cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#3-one-fixed-local-repair-graph-for-every-feasible-label
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#31-finite-linear-description-and-a-simultaneous-selector
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#4-the-original-finite-deletion-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-plaquette-parity-repair-batch-43.md
+relation_list:
+- type: use
+  target_id: u338-geometric-parity-repair-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#4-the-original-finite-deletion-law
+  note: LP8 adopts GR42’s actual finite-deletion vacuum law; feasibility/support is the new deterministic deduction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

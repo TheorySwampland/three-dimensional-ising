@@ -1,0 +1,22 @@
+id: u333-c-gaussian-envelope-target-prediction
+kind: conclusion
+title: Uniform Gaussian-enveloped target prediction
+claim: Keep the original Gaussian w calibration, $q_i=w_i/\lambda$, $V_w$, and a stipulated branch of the same SQ list with $\delta_R\to0$. For every fixed finite B,M, all deterministic signed arrays $|b_i|\le Bw_i$ and diagonal $0\le D\le MI$ satisfy $\sup\Delta_{b,R}(D)\to0$, where $\Delta$ is the actual nonlinear-minus-linear prediction energy divided by $V_w$ (UT4). The positive-target original-current likelihood excess $\mathcal E_{b,R}$ also tends uniformly to zero. For the full bulk $D=tI$, UT5 allows every finite strength, with both $\sup_{b,t}\Delta\to0$ and $\sup_{b,t>0}t^{-3}\Delta\to0$, and the positive-target excess has the corresponding unweighted and $t^{-2}$ suprema. Targets may vary deterministically with scale, but not with sampled geometry or outputs. No division by their own variance, signed current law, infinite-strength channel, or existence of the collapse branch is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md#1-fixed-original-normalization-and-target-classes
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md#1-original-experiment-paid-inputs-and-precise-claim
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md
+relation_list:
+- type: use
+  target_id: u333-fa-actual-output-chi-square
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md#3-published-dx-actual-data-processing-and-full-output-likelihoods
+  note: The manuscript explicitly obtains its actual-channel anisotropic likelihood input by data processing the published DX complete-output theorem; FP/AS adoption is not required.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

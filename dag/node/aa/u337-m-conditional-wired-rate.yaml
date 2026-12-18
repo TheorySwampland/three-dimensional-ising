@@ -1,0 +1,24 @@
+id: u337-m-conditional-wired-rate
+kind: conclusion
+title: Conditional wired-boundary rate from a critical two-point envelope
+claim: Assume the original critical envelope 0≤G_{β_c}(x)≤C_E(1+||x||_∞)^−2Δ with 1/2<Δ<3/4. Near β_c from below, χ(β)≤C(β_c−β)^−(3−2Δ)/(2Δ) and B(β)≤C(β_c−β)^−(3−4Δ)/(2Δ). If the available envelope exponent lies in (9/14,3/4), then m(β_c,u)≤Cu^{e_Δ} for small dimensionless u>0 and M(R)≤C(logR/R)^{κ_Δ} for integer R≥2, where e_Δ=(14Δ−9)/(18Δ−9) and κ_Δ=e_Δ/2. No uniformity as Δ↓9/14 is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-wired-boundary-rate.md#1-original-model-field-convention-and-conditional-statement
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-wired-boundary-rate.md
+relation_list:
+- type: assume
+  target_id: u337-critical-two-point-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-wired-boundary-rate.md#1-original-model-field-convention-and-conditional-statement
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-wired-boundary-rate.md#4-afs-exact-ising-differential-inequality-and-reverse-integration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-wired-boundary-rate.md#7-choice-of-the-positive-field-and-the-wired-power
+  note: AF 微分/正场输入及原稿 §6 的 GHS/Ott 有限边界比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

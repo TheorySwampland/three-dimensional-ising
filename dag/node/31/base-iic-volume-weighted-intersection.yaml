@@ -1,0 +1,60 @@
+id: base-iic-volume-weighted-intersection
+kind: conclusion
+title: Original intersection after volume division
+claim: |-
+  Let \(C_n,C_m\) be the original infinite root components of the two constituents, and put \(I=|C_n\cap C_m|\). For \(v,z\in C\), let \(\ell(v,z)\) be the number of separating bridges between their blocks. Set
+
+  \[
+  r=1-\operatorname{sech}K\in(0,1).
+  \]
+
+  The incoming sum at the root is \(|S(0)|^{-1}\sum_{z\in C}r^{\ell(0,z)}\). Combining (5) and (11) proves
+
+  \[
+  \boxed{
+  \mathbb E_{\mu_{0,0}}\frac{I}{|S(0)|}
+  \le\frac{1+r}{1-r}=2\cosh K-1.}
+  \tag{12}
+  \]
+
+  By (8), the inverse-volume tilt
+
+  \[
+  d\mu^\circ=\frac{2}{b|S(0)|}\,d\mu_{0,0}
+  \]
+
+  is a probability law. Under this law,
+
+  \[
+  \mathbb E_{\mu^\circ}I
+  \le\frac{2(2\cosh K-1)}b
+  =\frac{2\cosh K-1}{3\sinh(2K)\theta}.
+  \tag{13}
+  \]
+
+  The original intersection need not be contained in the root block: a minor current can cross a separating bridge with a positive even count. Equation (11), rather than such a containment assertion, is what proves (12).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#original-intersection-after-volume-division
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#verification
+relation_list:
+- type: use
+  target_id: base-iic-bridge-block-volume
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#original-intersection-after-volume-division
+  note: 桥块链及精确体积偏置。
+- type: use
+  target_id: base-iic-support-mass-transport
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#original-intersection-after-volume-division
+  note: 桥距离加权质量传输。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#original-intersection-after-volume-division
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#original-intersection-after-volume-division
+  note: 双侧幂律 (H) 与两端替代。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

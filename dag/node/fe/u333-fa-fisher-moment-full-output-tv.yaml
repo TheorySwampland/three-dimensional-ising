@@ -1,0 +1,26 @@
+id: u333-fa-fisher-moment-full-output-tv
+kind: conclusion
+title: Complete Gaussian output TV convergence on every bounded strength interval
+claim: For the original critical bulk diagonal Gaussian experiment s_i=αw_i/λ on the same SQ, let Q_(R,α) be Gaussian with the actual output covariance I+√SG√S. For every fixed M<∞ and m≥2, the complete countable-record bound is ‖p_(R,α)−Q_(R,α)‖_TV≤C_Mα^(3/2)/√(m+1)+C_(m,M)αδ_R^[1/(4(m+1))], uniformly in 0<α≤M (FA20–21). Thus sup_(0<α≤M)TV→0 on every same-SQ subsequence with δ_R→0, taking R first and m second (FA22). This neither establishes such a subsequence nor gives large-strength χ²/entropy convergence, unsmoothed latent TV, erasure TV, or arbitrary α_R→∞.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md#fa4-complete-record-theorem-and-exact-limiting-order
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md#fa5-scope-source-identities-and-remaining-interfaces
+source_label: FA4
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fisher-moment-complete-density.md
+relation_list:
+- type: use
+  target_id: u333-fa-fisher-moment-tv-lemma
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md#fa4-complete-record-theorem-and-exact-limiting-order
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-output-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md#fa3-same-sq-binder-sensitive-moments-for-any-bounded-strength-interval
+  note: FA17 explicitly adopts BD unrooted absolute-mass interpolation; the earlier FO chain remains credited through BD.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

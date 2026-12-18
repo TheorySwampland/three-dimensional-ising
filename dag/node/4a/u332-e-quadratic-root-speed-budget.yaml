@@ -1,0 +1,19 @@
+id: u332-e-quadratic-root-speed-budget
+kind: conclusion
+title: A quadratic root-speed budget controls the whole scalar shape
+claim: For each fixed nonzero nonnegative compact smooth probe on its sufficiently large sampled-source tail, t=log N gives dot p_j=2p_j(ell_j−k_f), k_f=Σp_jell_j and uniformly bounded L_f. With J_f=Σp_j²|ell_j−k_f|, Σ|∂_t(p_j²)|=4J_f, |∂_tM(z)|≤|z|⁴exp(|z|²/2)J_f/2 and W₁(ν_t,ν_s)≤4∫_s^tJ_f. The tail after J roots is at most 2L_f/(J+1); J(t)=ceil((1+t)^(1+ε)) makes that tail integrable. Integrability of the remaining low-root budget is sufficient for full scalar convergence, but is not proved and is not necessary when signed cancellation is available.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md#4-exact-geometric-response-with-a-quadratic-spectral-weight
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lee-yang-coordinates.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lee-yang-addenda.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-shape-adoption-review.md#scalar-coordinate-and-response
+  note: The reviews include the general positive-probe tail, the squared-mass speed identity and the probe-specific lower time threshold. Checks squared-coordinate compactification, finite-root/tail comparison and quadratic response budget; actual low-root convergence remains unproved.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

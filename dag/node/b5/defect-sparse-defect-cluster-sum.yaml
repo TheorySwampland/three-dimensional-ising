@@ -1,0 +1,21 @@
+id: defect-sparse-defect-cluster-sum
+kind: conclusion
+title: 完整诱导彩色簇的稀疏分枝环扇区指数小
+claim: 有限自由均匀正耦合立方图，完整 plus 簇支持 S 的 ambient induced branch 数加 cycle excess≤(|S|−1)/4096，且完整边界存在时，所有这类大小 n+1 支持总概率≤2^15(99/100)^n，统一 β。固定原四源临界尺度的有限簇扇区质量、签名贡献及相对贡献分别 O(R²θ^(ρR))、O(R⁴θ^(ρR))、O(R⁶θ^(ρR))；并非任意大簇含稀疏子图就受控。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/sparse-defect-cluster-sum.md#cluster-class-and-statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/sparse-defect-cluster-sum-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-defect-cluster-sum.md#cluster-class-and-statement
+  note: 采用原配分函数保留的完整域边界规范比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

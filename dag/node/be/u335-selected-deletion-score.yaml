@@ -1,0 +1,16 @@
+id: u335-selected-deletion-score
+kind: conclusion
+title: 随机删域重新选择的 score 修正
+claim: 在基准 K 下抽取源簇后，可保持其分布不变，对给定簇的删边集合逐个应用软删插值。若沿确定可微正耦合 K(t) 重新抽取 current，ν_t=P_{K(t)}^ab，则 dE_νt A_t(C)/dt=E_νt∂_tA_t(C)+Cov_νt(A_t(C),Σ_e K̇_e n_e/K_e)。零耦合端点须另以配分函数连续性取极限；桥图例中该选择 score 项贡献全部严格正导数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-response.md#6-随机删除集合冻结与重新选择是不同导数
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-deletion-response.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

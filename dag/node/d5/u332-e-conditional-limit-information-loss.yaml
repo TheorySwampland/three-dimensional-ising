@@ -1,0 +1,21 @@
+id: u332-e-conditional-limit-information-loss
+kind: conclusion
+title: A Gaussian diagnostic for information loss in the limit
+claim: Let X,U,V be independent standard Gaussians, A=X+U, D=X+V, Z_n=a_nX with a_n↓0 and F_n=σ(X)=σ(Z_n). Then A⊥D|F_n and (A,D,Z_n)⇒(A,D,0). For f(a)=sin a, m_n=e^{−1/2}sin X has energy e^{−1}(1−e^{−2})/2>0, while the limiting conditional projection given zero vanishes (CP16). Even identical original and retained records have zero discrepancy while this projection information disappears. This is an abstract diagnostic, not an Ising counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md#6-the-gaussian-diagnostic-in-the-exact-criterion
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md
+relation_list:
+- type: refer
+  target_id: u332-e-conditional-projection-continuity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md#6-the-gaussian-diagnostic-in-the-exact-criterion
+  note: 反例说明精确保留前极限后验仍不能替代 CP6。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

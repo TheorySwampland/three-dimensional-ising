@@ -1,0 +1,25 @@
+id: u332-e-gaussian-fixed-time-heat-criterion
+kind: conclusion
+title: A fixed-time Gaussian heat criterion
+claim: For the original-variance-normalized heat quantities, δ_N≥ct³ᐟ²[m_N−C_χt−ℱ_N^χ(t)/2]_+² for 0<t≤1. One fixed time and a uniformly positive bracket suffice for a positive lower criterion. If δ_{N_j}→0, the iterated small-time normalized heat response tends to 2, whereas lim_{t↓0}ℱ_N^χ(t)/m_N=0 at every fixed N.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#5-a-fixed-physical-heat-time-and-the-same-noncommuting-limits
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-observation-heat-criterion.md
+relation_list:
+- type: use
+  target_id: u332-e-gaussian-hessian-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#5-a-fixed-physical-heat-time-and-the-same-noncommuting-limits
+  note: GH21使用正trace mass与HS界。
+- type: assume
+  target_id: gaussian-fixed-time-positive-heat-bracket
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#5-a-fixed-physical-heat-time-and-the-same-noncommuting-limits
+  note: 应用为统一正下界需固定t的括号严格正；原稿未支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u332-e-single-even-remainder-square-root-growth
+kind: conclusion
+title: The original single-even remainder grows at least like the square root of susceptibility
+claim: Let L_R(g)=E_evenΣ_DW_a(D)[1−V_(f_R)(ℤ³∖D)/V_R], with a_uv=(g_u+g_v)/2, under one original sourceless parity graph and the full unchanged source f_R. For the positive-core observer g_R, NR11 gives L_R(g_R)≥(c_f/χ_floor(R))Σ_(|z|∞≤floor(ρR))(1+|z|∞)G(z)≥c_f√χ_floor(R). Nonnegative observer linearity gives the same bound for L_R(f_R). The newly used step composes the credited intrinsic path lower bound with the fixed-cycle mean comparison. It gives a growing expectation, not a positive-probability quantile for the even integrand or a susceptibility-scale lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-lower-bound-for-even-remainder.md#4-the-resulting-proved-lower-bound-for-the-original-even-remainder
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-path-lower-bound-for-even-remainder.md
+  note: The final review passes NR1–NR11, distinguishing native quantiles from the different original-even mean experiment.
+relation_list:
+- type: use
+  target_id: u332-e-fixed-cycle-native-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-lower-bound-for-even-remainder.md#1-original-law-observer-and-retained-inputs
+  note: NR3 is the credited original fixed-cycle comparison.
+- type: use
+  target_id: u332-e-native-core-square-root-quantile
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-lower-bound-for-even-remainder.md#4-the-resulting-proved-lower-bound-for-the-original-even-remainder
+  note: The radial-annulus bound is stated directly; it is not inferred merely from two unrelated lower estimates.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u333-p-fresh-full-gaussian-baseline
+kind: conclusion
+title: Full Gaussian response in the fresh terminal reference
+claim: On the same actual completed base with a density ceiling $j\le B$, append the fresh terminal spins and then the unchanged Gaussian observation $s_z=\alpha w(z)/\lambda$ at all original sites. The bounded test $F_\psi=[1+\psi(T_1)\psi(T_2)]/2$, for $\psi=\tanh$ or $\operatorname{sign}$, observes no record, source label, FK partition, hard spin or root color. FFB10 retains the actual fresh moments, and the original homogeneous-graph comparison $V\ge c_GW\lambda$ gives $r_{\rm fr,full}\ge[c_\psi^2c_G\alpha/(1+3c_G\alpha)]m(1-B\delta/m)_+^2$ for $m>0$ (FFB11). Thus the fresh reference also has positive full-channel response whenever its actual remaining variance is sufficiently retained. The actual fresh moments are $u_2^{\rm fr}=\int(V_\beta/V)^2d\Lambda\ge m(1-B\delta/m)_+^2$ and $u_6^{\rm fr}\le3u_2^{\rm fr}$. On a fixed density ceiling, positive-mass collapse family with bounded positive intensity, the response is uniformly at least a constant times intensity and the prediction energy at least a constant times intensity squared. This fresh reference remains distinct from the natural physical kernel.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-gaussian-baseline-of-the-fresh-terminal-reference.md#3-the-unchanged-full-gaussian-observation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-gaussian-baseline-of-the-fresh-terminal-reference.md#2-fresh-moments-retain-the-actual-remaining-variance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-gaussian-baseline-of-the-fresh-terminal-reference.md#4-prediction-energy-vanishing-intensity-and-the-comparison-boundary
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fresh-full-and-terminal-pool-gaussian/review/ffb/complete-independent-review.md#0-exact-review-object-independence-and-disposition
+relation_list:
+- type: use
+  target_id: u333-p-original-gaussian-profile-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-gaussian-baseline-of-the-fresh-terminal-reference.md#3-the-unchanged-full-gaussian-observation
+  note: 只采用原未删齐次图的 SSG31 Gaussian 噪声成本。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-gaussian-baseline-of-the-fresh-terminal-reference.md#1-the-common-record-base-and-the-explicitly-fresh-extension
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-gaussian-baseline-of-the-fresh-terminal-reference.md#2-fresh-moments-retain-the-actual-remaining-variance
+  note: NPF 未选择损失先经真实密度支配，未改变终端 V。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

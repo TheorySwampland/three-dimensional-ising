@@ -1,0 +1,23 @@
+id: u338-retained-fk-positive-relaxation
+kind: conclusion
+title: Finite retained-FK relaxation gives a positive full-response integral
+claim: For actual deleted FK law φ_H, increasing restriction density d_K and rate-one finite-edge generator L_J=∑_{e∈J}(P_e−I), B_{K,J,T}=ψ_K S_H−ψ_{K,J,T}S_H is the nonnegative integral 2t(1−t)∑_e∫₀ᵀφ_H[M_w(C_u^e)M_w(C_v^e)1_{u≠v off e}∇_e(P_s^Jd_K)]ds (HB10). The cluster masses are complete. Exactly R_K=B+Cov(S_H,P_T^Jd_K), with 0≤B≤R_K≤V (HB11). Censoring makes B increase in J,T (HB13). At fixed K,J, its time limit is the conditional-covariance block response, with temporal error ≤V_H[(1+t)^|K|−1]Z_K⁻¹(1−[e⁻¹(1−p)]^|J|)^⌊T⌋ (HB16–17). That exponential K factor is not averaged as an integrability claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#3-positive-response-integral-with-full-cluster-masses
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#4-censoring-and-monotonicity-in-both-finite-parameters
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#5-infinite-time-at-fixed-finite-j-and-a-paid-finite-block-error
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-fk-relaxation-response-batch-46.md
+relation_list:
+- type: use
+  target_id: u338-vacuum-parity-conditioned-outside-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#1-fixed-original-laws-and-observable
+  note: HB3 adopts PM36/GR42’s exact actual upper restriction density, including the true q mixture.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

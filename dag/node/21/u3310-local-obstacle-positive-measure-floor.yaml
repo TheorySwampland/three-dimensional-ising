@@ -1,0 +1,22 @@
+id: u3310-local-obstacle-positive-measure-floor
+kind: conclusion
+title: A local positive component of the actual retained-response measure
+claim: In the original critical NN model, fix w≥0 summable and an independent probe with avoidance exp[−u cap_k(E)], where k satisfies ORM's positive-kernel assumptions. For e=e₁, L_e(w)=Σ_b w_(b−e)w_(b+e), c₃=cap_k{−e,0,e}, κ_k=c₃−cap_k{−e,e}, and c_β=2t²e^(−12β)/(1+t²), the actual loss measure obeys dI_w(u)≥c_βκ_kL_e(w)e^(−uc₃)du. Its integrated normalized lower expression is ≤c_βκ_ku and vanishes at u_R→0. This does not assert absolute continuity of the whole measure or an upper bound on actual loss.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md#1-the-model-probe-and-proved-local-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md#8-what-the-local-bound-pays-at-gaussian-scale
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch31-local-obstacle-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-obstacle-retained-response-measure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md#1-the-model-probe-and-proved-local-statement
+  note: LOR4 adopts ORM's actual cumulative retained response; the lower component uses its unchanged normalization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

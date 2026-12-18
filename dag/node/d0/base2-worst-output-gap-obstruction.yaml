@@ -1,0 +1,51 @@
+id: base2-worst-output-gap-obstruction
+kind: conclusion
+title: Worst-output inverse gap
+claim: |-
+  Fix the finite plane, the observed set \(I\), and a heat-bath generator that updates every plane coordinate at a fixed positive rate independent of the precision. For unit rates, its Dirichlet form is \(\mathcal D^Y=\sum_iD_i^Y\). Let
+
+  \[
+  C_{\rm P}(\pi)=\sup_{F\ {\rm nonconstant}}
+  \frac{\operatorname{Var}_\pi(F)}
+       {\sum_i\mathbb E_\pi\operatorname{Var}_\pi(F\mid B_{-i})}
+  \tag{16}
+  \]
+
+  be its inverse spectral gap. It is finite for every strictly positive finite-state \(\pi\).
+
+  \[
+  \boxed{\quad
+  \operatorname*{ess\,sup}_{Y}C_{\rm P}(\pi_Y)
+  =\sup_{h\in\mathbb R^I}C_{\rm P}(\pi_h),
+  \quad s_i>0\ (i\in I).
+  \quad}
+  \tag{18}
+  \]
+
+  There is a quantitative obstruction to the resulting majorant. Put \(C_*=\sup_h C_{\rm P}(\pi_h)\). The zero-added-field prior belongs to the common posterior family, so (13) and the prior Poincaré inequality give
+
+  \[
+  C_*\,\mathbb E_Y\mathcal D^Y(m)
+  \ge e^{-s_*}C_{\rm P}(\pi_0)\mathcal D^0(m)
+  \ge e^{-s_*}\operatorname{Var}_{\pi_0}(m).
+  \tag{18a}
+  \]
+
+  For reflected sources, finite-box locality identifies \(\operatorname{Var}(m_a)=\mathbb E[U_aU_a^-]\). If the target's nondegenerate second-moment scaling gives a positive limit \(c_f\), then the worst-output Poincaré majorant on the left of (18a) has \(\liminf_{a\downarrow0}\ge c_f\) for every fixed \(\alpha\). Increasing \(\alpha\) afterward cannot make this majorant vanish. This is a lower bound on a proposed upper-bound expression, not a lower bound on the actual saturation error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/averaged-boundary-response.md#worst-output-inverse-gap
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/averaged-boundary-response-review.md
+relation_list:
+- type: use
+  target_id: base2-local-boundary-energy-invariance
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/averaged-boundary-response.md#worst-output-inverse-gap
+  note: 采用 (13) 的退火局域能量界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

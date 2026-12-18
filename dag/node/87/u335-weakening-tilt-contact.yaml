@@ -1,0 +1,25 @@
+id: u335-weakening-tilt-contact
+kind: conclusion
+title: 有限弱化锥内的实际倾斜接触闭合
+claim: 实际源 tilt 整段满足 |β_c+Σt_jb_j(e)|≤β_c 且参数有界时，原条件 log action 在真实倾斜律下方差 O(N⁻²)。物理外部边缘与纯条件均值 tilt 的双向 KL 为 O(N⁻²)、TV 为 O(N⁻¹)；创新有带漂移 Gaussian 条件近似及所有固定矩。非零纯无迹源不能从齐次临界点进入此弱化锥，故非任意张量 tilt 结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md#6-exterior-entropy-and-pressure
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dominated-contact-response.md
+relation_list:
+- type: use
+  target_id: u335-dominated-even-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md#6-exterior-entropy-and-pressure
+  note: 采用实际 tilted-law 偶局部矩界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md#3-the-actual-finite-tilt-exterior-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md#6-exterior-entropy-and-pressure
+  note: 采用完整随机条件 action。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

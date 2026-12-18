@@ -1,0 +1,25 @@
+id: defect-mixed-slab-entropy
+kind: conclusion
+title: 实际 mixed slab 的 outgoing Rényi 和 orientation entropy
+claim: 实际 sH_-+tH_++(s+t)B_c/2 物理 mixed law Q 向任一 uniform endpoint P_s/P_t 的 D₂≤16βmax(s,t)h+L_{N−h}(t−s)²，因而 α∈[1,2] 同界；任意 admissible central amplitude 另有式 (5) quadratic 代价。两 orientation KL 相等且有式 (19) 的 O(h+d²logN) 界。有限 strip 及 canonical complete slab 都成立；不推出 uniform endpoint 双向 logarithmic entropy。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/mixed-slab-entropy.md#physical-source-and-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/mixed-slab-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/slab-affinity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-slab-entropy.md#physical-source-and-theorem
+  note: 使用已有 mixed partition/affinity 估计。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-slab-entropy.md#physical-source-and-theorem
+  note: 使用 uniform row covariance 及 central energy response。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

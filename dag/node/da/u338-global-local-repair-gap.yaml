@@ -1,0 +1,21 @@
+id: u338-global-local-repair-gap
+kind: conclusion
+title: Local feasibility does not localize the minimum repair cost
+claim: For one deleted cubic edge and the source supported on the eight internal vertices of its four plaquette bypasses, the stated positive-probability full-lattice FK cylinder has global repair cost zero, P(K)-restricted cost two and full local wiring cost 56 (LP16). The nonempty label has its actual positive q_K weight, so the true averaged local certificate is strictly larger than the global one. Thus the local restricted cost need not lower-bound every actual conditional upper increment. This finitely supported source calibrates localization; it does not replace the original Gaussian source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#7-strict-locality-gap-under-the-actual-full-lattice-fk-measure
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-plaquette-parity-repair-batch-43.md
+relation_list:
+- type: rule_out
+  target_id: u338-geometric-repair-positive-average-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#7-strict-locality-gap-under-the-actual-full-lattice-fk-measure
+  note: Replacing the global repair infimum by the cost restricted to its guaranteed finite plaquette neighborhood in a response lower bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

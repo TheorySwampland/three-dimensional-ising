@@ -1,0 +1,21 @@
+id: defect-stopping-core-cost-critical-entropy
+kind: conclusion
+title: 实际临界停止记录的熵恒等式和围隔证书
+claim: 固定源尺度 R、有限窗口 W、有限冷却下，完整记录律在 TV 收敛，密度介于 e^(-2|W|u) 与 e^(2|W|u)，KL 也收敛；L=τδ0+E(B_vac−B_deleted)−KL，差为 τM(0)−∫M(u)du，全部期望用原记录律。由此 δ0≥[(L+KL)/τ−E C_W(V(F))]_+，不构造无限余流 KL。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md#actual-critical-stopping-entropy
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/stopping-core-cost-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md#actual-critical-stopping-entropy
+  note: 采用完整查询记录的真空纤维与基线 TV 极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

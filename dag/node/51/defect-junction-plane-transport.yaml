@@ -1,0 +1,21 @@
+id: defect-junction-plane-transport
+kind: conclusion
+title: junction 整平面 allocation 的最优搬运
+claim: junction 平移 h 的整 allocation 配置存在有序耦合，任意非负深度权 w_r 的最优期望 Hamming 费用等于 |h|Σ_rw_r g_r；条件锚点 ± 的每层最优失配数均值为 g_r/tanhβ，几乎处处有限。式 (10)–(15) 还给条件远端 TV 与协方差差恒等式；不声称物理自旋有序耦合。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-plane-response.md#exact-allocation-transport
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-plane-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-plane-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-plane-response.md#exact-allocation-transport
+  note: 依赖同稿式 (5) 的平面质量与 allocation order。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

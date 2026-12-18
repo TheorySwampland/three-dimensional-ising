@@ -1,0 +1,24 @@
+id: u333-o-joint-query-cost-tightness
+kind: conclusion
+title: The original discounted query cost has joint spatial, clock and core tails
+claim: Normalize the actual finite time-labelled cost $w_R(z_k)\mathcal D_k/(1+C_k)$ by $\lambda_R\ell_R$ and map each query to $(z_k/R,C_k/(\kappa_{\max}\Delta\lambda_R),A_k/\lambda_R)$. LG13–17 give uniform total mass and tail bound $C_{J,\eta}e^{-\eta M^2/2}+C_J[(\delta_R+C_*L^{-1/2})/c_R]^{1/2}+C_J/B$ outside the corresponding M,L,B box. Here LG uses $\delta_R=3-c_R$, twice the usual collision deficit. On a stipulated δ_R→0 family these finite measures are asymptotically tight; their limiting mass may vanish, and no undiscounted information or field limit follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-target-cost-and-joint-root-tails.md#5-spatial-clock-and-high-core-tails-on-the-same-record
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-logarithmic-target-cost-and-joint-root-tails.md
+relation_list:
+- type: use
+  target_id: u333-o-joint-log-target-root-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-target-cost-and-joint-root-tails.md#5-spatial-clock-and-high-core-tails-on-the-same-record
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-mass-second-moment.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-target-cost-and-joint-root-tails.md#5-spatial-clock-and-high-core-tails-on-the-same-record
+  note: LG15 specifically adopts RM23’s original root-size tail with the relaxed delta=3-c convention; this is distinct from RM12’s second moment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

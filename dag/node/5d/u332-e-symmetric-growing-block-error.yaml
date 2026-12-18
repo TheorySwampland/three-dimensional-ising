@@ -1,0 +1,24 @@
+id: u332-e-symmetric-growing-block-error
+kind: conclusion
+title: Sharp symmetric-block projection error at the original spin scale
+claim: For the symmetric cube average $F_R=|B_R|^{-1}\sum_{z\in B_R}\sigma_z$, the residual is exactly $X_N(T_{R,N}f-f)$. With the fixed positive reference-probe variance normalization, its $L^p$ norm is at most $C_{p,s}(R/N)^2p_{s,2}(f)$ for $1\le R\le N$ and every fixed Schwartz test. On the normalized reference probe $\psi$, the $L^2$ norm is comparable to $\min\{1,(R/N)^2\}$ uniformly for integer $R\ge1$ and large real $N$; the same order holds in every fixed finite $L^p$. Microscopic $R=o(N)$ residuals vanish, whereas macroscopic blocks retain their convolution error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-block-normalization.md#3-linear-symmetric-blocks-exact-convolution-and-a-microscopic-rate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-block-normalization.md#a-direct-finite-scale-strengthening-matching-upper-and-lower-radius-dependence
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-block-full-sequence.md
+  - research/critical-3d-ising-conformal-limit-2/msg/block-shape-adoption-review.md#linear-block-range
+  note: The review supplement explicitly includes (4.6)–(4.11), including the finite-Lp strengthening. The adoption explicitly checks the linear upper/lower radius scale, large-block variance and qualitative all-Schwartz diagonal; it excludes later majority-moment improvements.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-block-normalization.md#7-consequence-for-the-scalar-normalization-route
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-block-normalization.md#7-consequence-for-the-scalar-normalization-route
+  note: The excluded route replaces a macroscopic block transformation by the identity using only fixed-local spin projection.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

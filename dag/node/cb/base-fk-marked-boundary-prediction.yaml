@@ -1,0 +1,48 @@
+id: base-fk-marked-boundary-prediction
+kind: conclusion
+title: FK marked-boundary prediction identity and bound
+claim: |-
+  Let a finite graph carry the zero-field ferromagnetic Ising measure with free boundary condition. In its Edwards–Sokal coupling, write \(\omega\) for the FK configuration and \(\mathcal C(\omega)\) for its open clusters. For disjoint vertex sets \(D,B\), real weights \(w_x\), and
+
+  \[
+  M=\sum_{x\in D}w_x\sigma_x,
+  \qquad
+  m_C=\sum_{x\in C\cap D}w_x,
+  \]
+
+  one has
+
+  \[
+  \begin{aligned}
+  \operatorname{Var}\bigl(\mathbb E[M\mid\sigma_B]\bigr)
+  &\leq
+  \operatorname{Var}\bigl(\mathbb E[M\mid\omega,\sigma_B]\bigr)\\
+  &=
+  \mathbb E_{\rm FK}
+  \sum_{C\in\mathcal C(\omega):\,C\cap B\ne\varnothing}m_C^2.
+  \tag{1}
+  \end{aligned}
+  \]
+
+  For nonnegative weights, the last expression is the nonnegative marked connectivity sum
+
+  \[
+  \mathcal A_D(w;B)
+  :=\sum_{x,y\in D}w_xw_y\,
+  \phi\bigl(x\leftrightarrow y,\ C(x)\cap B\ne\varnothing\bigr).
+  \tag{3}
+  \]
+
+  For signed weights, (1) also gives an upper bound by \(\mathcal A_D(|w|;B)\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-boundary-prediction.md#finite-volume-identity-and-bound
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-boundary-prediction.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-e-upward-free-box-window
+kind: conclusion
+title: 原三维最近邻自由盒的临界上侧温度窗口
+claim: 取整数 L≥1、Λ_L=[−L,L]³∩Z³、0≤β_0≤β_c、s=β_1−β_0≥0，在原最近邻自由盒中取 J=β_0A_L、R=A_L；不要求 β_1≤β_c。此时 b≤474C_IRL²、T≤51516C_IR²L⁴。只要 sL²→0，完整有限配置律的 TV、Hellinger、正向 L² 似然误差均为 O(sL²) 并趋零。不能直接把 s 改为负数并保留本系数正性证明。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-geometry.md#6-tg-d原三维最近邻自由盒含临界点上侧
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-geometry.md
+relation_list:
+- type: use
+  target_id: u337-e-thermal-configuration-distance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-geometry.md#6-tg-d原三维最近邻自由盒含临界点上侧
+  note: 采用 TG-B，结合基准临界 IR/MMS。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

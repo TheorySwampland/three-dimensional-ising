@@ -1,0 +1,30 @@
+id: defect-cylinder-observation-transfer
+kind: conclusion
+title: Finite energy converts physical transport to entropy
+claim: |-
+  Let two zero-field nearest-neighbor cubic Gibbs laws have coupling magnitudes at most β=βc, agree on a finite region U including every touching interaction, and let P_D,Q_D be their marginals on finite D⊂U. Then their Jeffreys divergence satisfies J(P_D,Q_D)≤24β W₁,D(P_D,Q_D)≤24β∑x∈D m_U⁺(x). If every radius-b ℓ¹ ball around D lies in U, this is at most 24β|D|m_c(b). Either law may be a free-cylinder law extended by independent exterior spins. Each directed entropy has the same bound, with no exponential penalty in the number of observed spins.
+
+  For the canonical homogeneous softened-line family and a finite interior observation D of k sites with the stated buffer b inside a free cylinder W, J(μ_s^D,μ_t^D)≤24βk[2m_c(b)+|t−s|√F_W], where F_W is the finite-width fidelity-susceptibility bound (9). The triangle step is in Hamming transport, not entropy. This does not compare the entire unbuffered cylinder cross-section with its canonical restriction or transfer a fixed unit-amplitude affinity bound to arbitrary growing canonical observations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md#finite-energy-converts-transport-to-entropy
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md#cylinder-and-canonical-slice
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md#scope-and-review
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cylinder-observation-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md#common-mixture-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md
+  note: 采用 simultaneous common-mixture coupling。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md#softened-physical-fidelity-susceptibility
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md
+  note: amplitude transfer 采用 finite-cylinder logarithmic fidelity susceptibility。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

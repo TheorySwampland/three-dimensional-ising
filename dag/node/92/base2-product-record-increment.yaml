@@ -1,0 +1,63 @@
+id: base2-product-record-increment
+kind: conclusion
+title: Increment after a native baseline
+claim: |-
+  Start with a finite Ising law with nonnegative pair couplings. A baseline record \(Y\) is complete and sitewise: given the spins, its site outputs are independent, with an arbitrary channel at each site. Output spaces are standard Borel. Let \(Z\) be another such complete record, whose channel noises are independent of those of \(Y\) given the spins. Both records can include exact reveals or unobserved sites. Write
+
+  \[
+  \mathcal F=\sigma(Y),\qquad \mathcal H=\sigma(Y,Z),
+  \qquad m_{\mathcal A}(F)=\mathbb E[F\mid\mathcal A].
+  \]
+
+  If \(M=\sum_xw_x\sigma_x\), \(w_x\ge0\), and \(M+F,M-F\) are increasing spin observables, then
+
+  \[
+  \boxed{\quad
+  \mathbb E|m_{\mathcal H}(F)-m_{\mathcal F}(F)|^2
+  \le
+  \mathbb E|m_{\mathcal H}(M)-m_{\mathcal F}(M)|^2
+  =:\rho_M.
+  \quad}
+  \tag{1}
+  \]
+
+  For signed linear sources \(U_j=\sum_xb_{j,x}\sigma_x\), choose one positive envelope
+
+  \[
+  w_x\ge\sum_{j=1}^k|b_{j,x}|.
+  \tag{2}
+  \]
+
+  If \(\varphi\) has coordinate Lipschitz constants at most \(L\), then \(LM\pm\varphi(U)\) are increasing. Therefore
+
+  \[
+  \mathbb E|m_{\mathcal H}(\varphi(U))-m_{\mathcal F}(\varphi(U))|^2
+  \le L^2\rho_M.
+  \tag{3}
+  \]
+
+  With distinct coordinate constants \(L_j\), the sharper envelope is \(\sum_x(\sum_jL_j|b_{j,x}|)\sigma_x\). No assumption about independence of the sources is made.
+
+  With a zero-field original prior, fixed source dimension and positive envelope E M²≤C, the increment bound gives E W_r(L(U|Y,Z),L(U|Y))^r≤Ω_(k,r,C)(ρ_M)→0 for every fixed finite r≥1. A degree-d≥1 polynomial increment has squared L² norm at most C_(P,k,C)ω_d(ρ_M), where ω_d(u)=u[log(e/u)]^(d−1) for 0<u≤1, ω_d(0)=0 and ω_d(u)=1 for u>1. The estimate averages over the original experiment and is uniform over complete sitewise baselines, including pins; it is not uniform conditional on each baseline value and does not cover arbitrary coarse processing.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#increment-after-a-native-baseline
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#integrated-conditional-law-estimate
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/product-record-stability-review.md
+relation_list:
+- type: use
+  target_id: base2-product-record-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#increment-after-a-native-baseline
+  note: 条件于完整 baseline 后仍是铁磁模型，应用 arbitrary-field 版本。
+- type: use
+  target_id: base2-product-source-law-independence
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#integrated-conditional-law-estimate
+  note: 采用 compact-net 与无条件源尾论证控制两个条件律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

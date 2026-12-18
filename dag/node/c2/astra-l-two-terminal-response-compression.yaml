@@ -1,0 +1,28 @@
+id: astra-l-two-terminal-response-compression
+kind: conclusion
+title: The gate cost of erased two-terminal interiors
+claim: At fixed response record and plane forest Y=(σ,T), the full original record has the same unselected conditional law under P and Q. Any original indicator selection ν=ξP in a fixed finite positive-contact box therefore has conditional record KL equal to Σ_YP(Y)a_Ylog(1/a_Y)≤m log(1/m). Forgetting the forest as well gives L_σ(ν)≤m log(C_β/m), without a factor for block, edge or vertex count. Each forgotten source-free positive-support block attaches at exactly two retained vertices and is encoded by its exact even/odd activity ratio; arbitrary cycles and parallel blocks with the same ports are allowed. All possible source sites and plane contacts remain. The ratio can lie on either side of one, so this statistical record is not a physical effective Ising coupling.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-terminal-response-and-original-information.md#5-the-erased-interior-information-has-its-original-gate-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-terminal-response-and-original-information.md#exact-two-terminal-response-compression-of-the-original-retained-hull
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-terminal-response-and-original-information.md#1-exact-old-inputs-and-the-fixed-positive-support-activity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-terminal-response-and-original-information.md#3-the-exact-response-of-a-completely-occupied-block
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p74-two-terminal-response-and-original-information.md
+relation_list:
+- type: use
+  target_id: astra-l-source-free-articulation-core-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-terminal-response-and-original-information.md#5-the-erased-interior-information-has-its-original-gate-cost
+  note: R2C 采用 SAC 的 source-preserving hull、common forest alphabet 与真实 exterior 权重求和。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-spin-potentials-on-the-actual-current-support.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-terminal-response-and-original-information.md#5-the-erased-interior-information-has-its-original-gate-cost
+  note: R2C3 明确采用 SV4 的 fixed-positive-support 完整 integer parity 活动公式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

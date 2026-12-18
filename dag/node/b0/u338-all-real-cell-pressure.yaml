@@ -1,0 +1,24 @@
+id: u338-all-real-cell-pressure
+kind: conclusion
+title: All-real-source conditional cell-pressure estimate
+claim: In the original critical free state, let X_L(f) be a fixed-reference-normalized signed Schwartz source and condition on the grid F_r, 2 ≤ r ≤ floor L. Its conditional log pressure is K_r(t) = tM_r+t²Q_r/2+ρ_r(t), where |ρ_r(t)| ≤ (2/3)S_r|t|³, |ρ_r′(t)| ≤ 2S_r t² and |ρ_r″(t)| ≤ 4S_r|t| for all real t. Here S_r ≤ C_f q_{L,r}^(3/2)(r/L)^(3/2). The constants have no hidden exponential dependence on t; the estimate does not control an L derivative. For the same grid sigma-field, let π_t be the genuine source-tilted grid marginal and πhat_t the marginal from tilting its conditional Gaussian replacement. With δ_r=(2/3)S_r|t|³, their density ratio lies in [e^{-2δ_r},e^{2δ_r}] and both directed relative entropies are ≤δ_r²/2=2S_r²|t|⁶/9 (SR10–11); TV≤min(1,δ_r/2). The exact true susceptibility retains E_πK_r″+Var_πK_r′ (SR12). No full discrete/Gaussian-source entropy comparison is asserted. For r|s and every real t, E[e^{K_r(t)}|F_s]=e^{K_s(t)}. The quadratic pressures A_r=tM_r+t²Q_r/2 satisfy |log E[e^{A_r}|F_s]−A_s|≤δ_r+δ_s (SR13–14), with no intermediate-level factor. Their exact tower identities retain Q_s=E[Q_r|F_s]+Var(M_r|F_s), including matrix-valued signed probes. This permits variance plateaux and does not compare physical scales. Reset each original conditional cell independently at rate one, retaining the grid. For U=X−M_r, N_T=U(T)−U(0)+∫₀ᵀU(u)du is a martingale with bracket ∫₀ᵀ(Q_r+∑_CU_C(u)²)du (SR17–18). Its conditional squared deviation from 2TQ_r equals 2(T−1+e^{-T})∑_CVar(U_C²|F_r)≤C_f(T∧T²)q²(r/L)³ (SR19); the conditional Dirichlet form is exactly Q_r. This is auxiliary whole-cell reset time, and Q_r remains random.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-response-batch-03.md#1-setup-and-the-new-control
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-response-batch-03.md#3-the-true-magnetic-grid-law-and-its-relative-entropy
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-response-batch-03.md#4-an-exact-nested-identity-and-its-endpoint-only-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-response-batch-03.md#5-a-native-block-heat-bath-bracket-with-a-smaller-error-scale
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-source-response-batch-03.md
+relation_list:
+- type: use
+  target_id: u338-cell-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-response-batch-03.md#1-setup-and-the-new-control
+  note: 采用格胞条件压力与矩代理。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,55 @@
+id: base2-selected-gaussian-cubic-gain
+kind: conclusion
+title: The gain from all cubic Gaussian-record predictors
+claim: |-
+  Let \(w_R(x)=f(x/R)\) be one fixed nonzero nonnegative compact smooth bulk source, or one of the fixed block sources already covered above. Use the original critical state, the finite patch \(\Pi_R\), and the selected scales. In this section normalize by the variance of this source itself:
+  \[
+  X=\frac{U_R}{\sqrt{V}},\quad V=E U_R^2,\quad
+  \delta=\frac{\mathcal D(U_R,U_R,U_R,U_R)}{2V^2},\qquad
+  P=\frac{\sum_{i\in\Pi_R}\sigma_i}{\sqrt{V_p}},\quad
+  V_p=E\left(\sum_{i\in\Pi_R}\sigma_i\right)^2.
+  \]
+  Write \(\mathcal D=-\kappa_4\), \(h=h_R\), and \(a=a_R\). The retained selected-scale comparisons and the sharpened trace estimate [covariance flow, (53)](plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08) give
+
+  There is a consequence for a whole polynomial space, not just fixed smooth tests. Set \(\xi_i=\sqrt a\,\sigma_i\), \(K=E[\xi\xi^{\mathsf T}]\), \(f_0=E[X\xi]\), and observe
+  \(Y=\eta+\sqrt\alpha\,\xi\), where \(\eta\) is an independent standard Gaussian vector and \(\alpha>0\). These are diagonal site observations, with their actual Ising posterior. Put
+  \[
+  \begin{gathered}
+  u_\alpha=(I+\alpha K)^{-1}f_0,\quad
+  \ell_\alpha=\sqrt\alpha\,u_\alpha^{\mathsf T}Y,\quad
+  Q_R(\alpha)=E\ell_\alpha^2
+  =\alpha f_0^{\mathsf T}(I+\alpha K)^{-1}f_0,\\
+  \mathcal G_3(R,\alpha)
+  =\sup_{\deg H\le3}\{2E[XH(Y)]-E H(Y)^2\}-Q_R(\alpha),\\
+  \boxed{\quad
+  0\le\mathcal G_3(R,\alpha)
+  \le C\alpha^3\left[
+  \delta^{1/7}+\alpha^2(1+\alpha)^4\delta^{2/35}\right].
+  \quad}
+  \end{gathered}
+  \tag{43}
+  \]
+  The supremum includes all polynomial coefficients on the growing microscopic patch; they may depend on \(R,\alpha\). Spin-flip symmetry of \((X,Y)\) makes its even polynomial part orthogonal to the target and odd part, so only linear and cubic terms can improve the score.
+
+  Along δ_R→0, the estimate gives vanishing optimized cubic gain for α_R=o(δ_R^(−2/315)). It controls every microscopic polynomial of degree at most three in this initial finite-patch experiment, not higher degrees, later conditional tensors, the full infinite plane or the complete nonlinear posterior.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#initial-cubic-plane-response-2026-10-08
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md#initial-cubic-response-and-native-restart-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-selected-initial-cubic-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#initial-cubic-plane-response-2026-10-08
+  note: 式 (40) 代入精确 Gaussian degree-three 剩余界 (44)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#initial-cubic-plane-response-2026-10-08
+  note: 采用 (54)–(55) 的 resolvent 平滑 bound，保留 signed regression coefficients。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

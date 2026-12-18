@@ -1,0 +1,27 @@
+id: astra-l-arbitrary-source-positive-kl-payment
+kind: conclusion
+title: Ordinary deletion pays a nonnegative part of every actual source KL
+claim: For the actual local cost I=rD_Ber, TK defines I_del=min(I,α_kJ⁰), I_perp=[I−α_kJ⁰]₊, with α_k=min{2ℓ_elog(1/t),C(p_k)}. Then I=I_del+I_perp, I_del≤α_kt^(−2)Δ and I_perp≤α_kU. In the original Gaussian law, α_k≤K gives mean deletion cost ≤Kt^(−2)ℓ; the detour-only version costs 2Dlog(1/t)t^(−2)ℓ. The remaining coefficient tail requires both ℓ_e>K/[2log(1/t)] and min(p,1−p)<e^(−K/2). On MC’s unchanged observation, the old paid union plus this deletion piece leaves an actual transverse/tail lower obligation m′_AJ−O(1) at the stated O(1) cutoffs. Neither remaining upper mean is paid.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md#3-an-actual-nonnegative-kl-split-using-a-surviving-detour
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md#4-payment-in-the-unchanged-original-gaussian-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md#5-a-second-coefficient-and-the-intersection-of-the-two-tails
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md#7-combination-with-the-unchanged-mc-observation
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p30-source-information.md
+  note: 'P30 TK12–28 and TK32–35: actual nonnegative KL pieces and joint-tail scope.'
+relation_list:
+- type: use
+  target_id: astra-l-arbitrary-source-canonical-variation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md#3-an-actual-nonnegative-kl-split-using-a-surviving-detour
+- type: use
+  target_id: astra-l-matched-censor-information-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md#7-combination-with-the-unchanged-mc-observation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

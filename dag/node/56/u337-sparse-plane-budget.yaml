@@ -1,0 +1,21 @@
+id: u337-sparse-plane-budget
+kind: conclusion
+title: A sparse-plane nonlinear prediction budget
+claim: In the original critical free state, for a real deterministic ell^1 source U and deterministic finite plane set A, let b_i(U)=sum_x |u_x|G(x,i) and C_A(U)=sum_(i in A)b_i(U)^2. The optimal predictor m_A(U)=E(U|F_A) satisfies E m_A(U)^2<=C_A(U), E exp(t m_A(U))<=exp(t^2 C_A(U)/2), fixed-Lp bounds of order sqrt(C_A), and |E exp(z m_A(U))-1|<=exp(|z|^2 C_A(U)/2)-1. No scaling hypothesis is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#1-actual-model-observations-and-the-two-assertions
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-sparse-plane-information.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#2-the-finite-dss-comparison-and-actual-hard-pattern-passage
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#1-actual-model-observations-and-the-two-assertions
+  note: 完整 DSS 边界影响比较经过有限硬 pin 和原自由体积极限；不能仅由弱协方差推论去掉有限能量分母。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

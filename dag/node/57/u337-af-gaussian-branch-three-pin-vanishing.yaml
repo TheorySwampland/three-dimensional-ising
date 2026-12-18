@@ -1,0 +1,28 @@
+id: u337-af-gaussian-branch-three-pin-vanishing
+kind: conclusion
+title: H2＋Gaussian bulk 分支使分离三 pin 平均趋零
+claim: 固定原 c>0、1/2<Δ<1，假设完整 H2 以及每个固定有限实 Schwartz bulk 测试族沿全部实网格联合趋于 Gaussian。旧 BS 定理 BS4 给固定 bulk/trace 联合法则和全部固定混合矩，故对 AF 的非零正离面源与三个分离正平面探针，K_a=−κ(U_a,T_a1,T_a2,T_a3)→0；AF17 再给 E_a→0。原 E_a 的正 liminf 因而可在 H2 下排除 G；该组合不证明正下界或场存在。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-013.md#非线性预测能量与有号原四源的两向比较
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch013-formation.md#new-synthesis-interface-and-source-boundary
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch013-audit-handoff.md#root-新综合bs-定理-bs4-与-af17
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md#10-综合接口核对root-提出的-bs-定理-bs4--af17
+  note: root 提议、AF 非贡献者审者独立核验的 BS4＋AF17 综合接口；不重发旧 BS 审票。
+relation_list:
+- type: use
+  target_id: u337-e-joint-bulk-plane-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-013.md#非线性预测能量与有号原四源的两向比较
+  note: 明确采用 BS 第7节定理 BS4 的联合 law 与矩。
+- type: use
+  target_id: u337-af-three-pin-amplitude-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-013.md#非线性预测能量与有号原四源的两向比较
+  note: 明确采用 AF17 的上侧。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

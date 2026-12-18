@@ -1,0 +1,32 @@
+id: u336-cm-two-source-compensation
+kind: conclusion
+title: M-matrix overlap precision 下任意双源补偿
+claim: CM1、CM16–22：有限零场自由铁磁图若完整 overlap precision 为 M-matrix，则任意最多两位置非负源和任意观察集有 E_I+D₀≤2K。实际 cycle 满足结构条件且无互补弧平衡要求；每 cycle block 实际有效源至多两位置的有限 cactus 可准确拼接。原 cubic 图的 M-matrix 性不在结论内。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-cactus-endpoint-margin.md#3-exact-two-source-compensation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch17-review-cactus-two-source.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-cycle-positive-charge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-cactus-endpoint-margin.md
+  note: CM3 采用 CQ 对有限 cactus overlap precision 的符号结论。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-cactus-endpoint-margin.md
+  note: CM20 使用准确源 block 补偿加法。
+- type: refer
+  target_id: u336-cb-balanced-two-source
+  note: 移除此前双源弧平衡限制。
+- type: refer
+  target_id: u336-cf-cycle-coefficient-two-failure
+  note: 多源反例仍有效，不与双源定理冲突。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

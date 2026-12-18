@@ -1,0 +1,22 @@
+id: u333-fa-pointwise-partition-ladder-obstruction
+kind: conclusion
+title: A fixed-coupling ladder defeats a bounded partition-interaction shortcut
+claim: Let S,T be the two connected rows of an m-rung finite ladder, every edge having fixed coupling K>0. The induced-partition interaction satisfies R_H(S,T)≥(cosh K)^{2m} (LCN15), and for strictly positive sources both exact component events have positive probability. Thus a pointwise graph-size-independent bound on this interaction fails. The events can be rare, so this does not disprove the averaged LCN13 target; even K=β_c gives a finite ladder free law, not a marginal of the full critical cubic state.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#why-pointwise-partition-bounds-cannot-substitute-for-lcn13
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#publication-adoption-and-reading-record
+  note: Root readback of the complete frozen 650-line source memo and its exact finite counterexamples.
+relation_list:
+- type: rule_out
+  target_id: u333-fa-critical-loop-compensation-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#why-pointwise-partition-bounds-cannot-substitute-for-lcn13
+  note: Paying LCN13 by a uniform pointwise upper bound on R_H(S,T); rare events leave the averaged target open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

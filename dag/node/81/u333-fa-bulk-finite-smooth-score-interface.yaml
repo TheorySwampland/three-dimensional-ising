@@ -1,0 +1,33 @@
+id: u333-fa-bulk-finite-smooth-score-interface
+kind: conclusion
+title: A finite-smooth coarsening bound for the matched bulk posterior
+claim: Keep the original Gaussian bulk target, same SQ sequence, fixed small α>0 and either the complete Gaussian or original rational-erasure record. Let q_R/V_R be the complete common linear score and q_R,k the same-record finite smooth score from CI3–4. Under the uniform Galerkin condition CI7, the exact bound CI9 gives 0≤E|M_R−E[U_R|Z_R^(k)+εη]|²≤(EM_R²−q_R/V_R)+(q_R/V_R−q_R,k)+ε²α/c_k. On a same-SQ branch with δ_R→0, scale limsup, then ε↓0, then k→∞ yields the bulk linear-target residual condition. The adoption banner records CI7 later supplied by LC for this positive bulk target; the original retained-boundary/all-BL CP17 is distinct.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md#ci4-the-exact-remaining-score-approximation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md#ci2-what-accepted-mp-actually-supplies
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md#ci3-matching-finite-smooth-coordinates-exactly
+source_label: CI4
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cp17-and-matched-posterior-interface.md
+  note: CI1–CI13 in the historical conditional scope; CI7 fulfillment is a later coordinating composition.
+relation_list:
+- type: use
+  target_id: u333-fi-complete-posterior-binder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md#ci2-what-accepted-mp-actually-supplies
+  note: The accepted MP theorem pays complete posterior minus exact common linear score on the same SQ branch.
+- type: refer
+  target_id: u333-fq-smooth-common-linear-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md
+  note: The adoption paragraph says LC later supplies exactly CI7 for the original positive bulk linear target.
+- type: refer
+  target_id: u333-fq-bulk-linear-finite-noisy-record
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md
+  note: The adopted LC composition is the existing bulk consequence; this new record isolates CI9’s finite coarsening bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

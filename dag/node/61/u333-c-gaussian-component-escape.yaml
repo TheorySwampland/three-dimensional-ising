@@ -1,0 +1,25 @@
+id: u333-c-gaussian-component-escape
+kind: conclusion
+title: Complete-component escape in a containing free graph
+claim: There are model constants $C,c>0$ such that, for every real $R\ge R_0$, $M\ge4$ and every source CT5, $\sum_{C\not\subset Q_{MR}}W_{b_R}(C)a_C^2\le CB^2(M^{-1}+e^{-cM^2})\le CB^2/M$ (CT6). The same bound holds in every finite induced free subgraph containing $Q_{\lfloor MR\rfloor}$ and its external vertex boundary, with no holes inside that cube. For the canonical source, $\mathcal Q_{w_R}(C\not\subset Q_{MR})\le C/M$ (CT9); for a general nonzero CT5 source the probability bound is $CB^2/[MV(b_R)]$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#3-complete-component-escape-uniformly-in-a-containing-free-graph
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#3-complete-component-escape-uniformly-in-a-containing-free-graph
+  note: 旧 FE11/WSO 反射屏。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#3-complete-component-escape-uniformly-in-a-containing-free-graph
+  note: 旧 ID10 完整记录 TV，通过固定 R 的外盒极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

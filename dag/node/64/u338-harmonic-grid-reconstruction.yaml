@@ -1,0 +1,27 @@
+id: u338-harmonic-grid-reconstruction
+kind: conclusion
+title: Harmonic reconstruction controls the full nonlinear excess
+claim: For the harmonic reconstruction residual D_r(a) = S(a)−S(R_ra), E exp(tD_r(a)) ≤ exp(t²E_r(a)/(2β_c)). With conditional projection P_r and projection Π_r onto the entire closed linear span of grid spins, Q_r(a)+N_r(a) = T_r(a) ≤ β_c⁻¹ E_r(a) ≤ κ_r β_c⁻¹||a_I||₂² for arbitrary real signed sources. For one cell and its finite outer boundary, 0 ⪯ Q_C+N_C = T_C ⪯ β_c⁻¹ L_C⁻¹. The full-grid linear span and finite boundary linear space are distinguished. For same-phase r|s, R_sR_r=R_rR_s=R_s and E_s−E_r is the Dirichlet energy of u_s−u_r (HG17–19). Along any nested hierarchy, the actual spin increments have joint Laplace bound exp[(2β_c)^{-1}∑e_jt_j²] and total variance at most β_c^{-1}E_terminal (HG21–22). The nonlinear prediction generated from each successively reconstructed source obeys the same terminal budget (HG22a); original spin increments need not be independent or orthogonal. Retaining the Laplacian flux gives |Cov(S(a),S(Lu))|≤β_c^{-1}||a||₂||u||₂ (HG30), hence same-grid covariance error ≤3κ_rβ_c^{-1}||a||₂||b||₂. Normalized covariance and squared normalizer errors are O(ε), ε=r²/χ_L, and log-normalizer cocycle error is bounded by the sum of the two endpoint ε values under their small-error assumptions (HG31–33). Dyadic spacings L^{2/3}/(1+log L)^p give summable covariance errors for p>1/2; no slowly varying factor is removed. For ε=r²/χ_⌊L⌋, harmonic reconstruction has O(√ε) error in every fixed L^q, and the complete normalized nonlinear prediction excess is O(ε). In particular r=o(√χ_L), including r=o(L^{2/3}), makes that entire excess vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md#3-laplace-control-and-the-full-nonlinear-excess
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md#4-exact-composition-and-a-native-cross-grid-energy-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md#6-a-stronger-covariance-error-and-the-original-normalizer-cocycle
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md#5-every-real-observation-scale-and-the-nonlinear-exclusion-window
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-harmonic-grid-response-batch-07.md
+relation_list:
+- type: use
+  target_id: u338-grid-field-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md#5-every-real-observation-scale-and-the-nonlinear-exclusion-window
+  note: 采用原参考 Γ_L²≈L³χ_floor(L)。
+- type: refer
+  target_id: u338-nonlinear-boundary-interface
+  note: 将旧间距二下界与新上界比较得到匹配阶。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

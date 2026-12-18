@@ -1,0 +1,18 @@
+id: astra-e-common-posterior-bochner
+kind: conclusion
+title: An exact common-posterior Bochner identity
+claim: For any finite sign input and independent binary channels with 0≤q_i<1, let Σ(U)=Cov(X|U), D=diag(√q_i/(1−q_i)), R=diag(1/(1−q_i)), g_i=∂_if, and A be the arithmetic bit-flip operator. Every real output function satisfies ||Af||²=E[gᵀ(R−DΣ(U)D)g]+Σ_{i≠j}E(∂_i∂_jf)². The last sum uses ordered pairs, and every covariance is conditioned on the same complete output. If the retained same-output gradient form is at least ρE(f), the complete gap is at least ρ and, for sign-symmetric input, the complete even gap is at least 2ρ. The sufficient operator criterion retains the channel strengths and denominators; the corresponding uniform critical-overlap condition is not proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-posterior-bochner.md#1-general-sign-input-and-the-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-posterior-bochner.md#2-operator-and-averaged-gradient-criteria-for-the-full-even-gap
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-common-posterior-bochner.md
+  note: Finite exact regressions.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

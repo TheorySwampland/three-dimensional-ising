@@ -1,0 +1,27 @@
+id: u333-fa-odd-divergence-derivative-matching
+kind: conclusion
+title: Zero odd orbit sums give an exact divergence and derivative matching
+claim: If every translation-orbit sum of the fixed local odd V vanishes, V=Σ_j(τ_(e_j)−I)F_j for fixed local odd F_j. Assume the single target variance bound sup_(0<a≤a₀)EΦ_a(ψ)²<∞ with Φ_a=c a^(3−Δ)Σσ_xδ_(ax), 1/2<Δ<1 and the specified nonnegative reference ψ. Then ‖V_a(f)+Σ_jM_j(V)Φ_a(∂_jf)‖_p→0 for every fixed Schwartz f and finite p, and the error tends to zero in law in strong S′ (10). The intrinsic coefficients M_j(V)=Σ_OL(σ_(A_O))Σ_zz_jc_O(z) are independent of orbit representatives and divergence primitives. Joint limits and all fixed mixed smeared moments are the corresponding spin-field derivatives, without a rate for the odd projection or uniqueness of the spin limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-derivative-matching.md#2-translation-orbit-data-and-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-derivative-matching.md#1-model-normalization-and-the-exact-additional-assumption
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-derivative-matching.md#5-intrinsic-coefficient-and-cubic-symmetry
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-derivative-matching.md
+relation_list:
+- type: use
+  target_id: base-local-odd-bulk-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-derivative-matching.md#1-model-normalization-and-the-exact-additional-assumption
+  note: Equations (3)–(5) use the established fixed local odd projection and its uniform test seminorm.
+- type: use
+  target_id: base-local-odd-correlation-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-derivative-matching.md#1-model-normalization-and-the-exact-additional-assumption
+  note: The actual-model amplitude L enters the intrinsic coefficient.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

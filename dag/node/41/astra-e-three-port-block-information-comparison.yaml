@@ -1,0 +1,25 @@
+id: astra-e-three-port-block-information-comparison
+kind: conclusion
+title: Three-active-terminal blocks admit coefficient-one noise compression
+claim: Let independent ferromagnetic noise τ multiply arbitrary first-spin inputs X with any square-integrable target H. For at most three selected terminals, replace only the noise by the exact latent tree, open each effective edge with squared reliability, and observe the independent bond flag plus all relative X_iX_j within its components. Then J_G(H;S)≤E_B Var E[H|P_B,S], with P_B(i↔j)=G_G(i,j)² (6–7). The same coefficient-one comparison glues through a block-articulation tree after pruning unobserved leaves, provided every retained block has at most three active terminals (8–9). It is uniform in block number/size and internal cycles; original input/target and outside-core sources are not replaced. Random masks qualify only realization by realization.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/terminal-compression-comparison.md#3-exact-gluing-through-a-block-tree
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-terminal-compression.md
+relation_list:
+- type: use
+  target_id: astra-e-three-terminal-latent-star
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/terminal-compression-comparison.md#3-exact-gluing-through-a-block-tree
+  note: Exact terminal marginals glue with their fair-articulation normalization.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-syndrome-information-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/terminal-compression-comparison.md#2-the-coefficient-one-comparison-on-three-terminals
+  note: Uses the arbitrary-prior involution interpolation convex in squared reliability.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

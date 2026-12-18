@@ -1,0 +1,50 @@
+id: base-coulomb-growth-exclusion
+kind: conclusion
+title: Strict upper growth is equivalent to absence of a Coulomb tangent
+claim: |-
+  The following statements are equivalent:
+
+  * \(\mathsf G\notin\mathcal K\).
+  * For some \(\delta>0\) and all sufficiently large integers \(N\),
+      \[
+      \chi_{2N}\le(4-\delta)\chi_N.
+      \tag{22}
+      \]
+  * For some \(A<\infty\), \(\varepsilon>0\), and \(N_0\),
+      \[
+      \frac{\chi_M}{\chi_N}\le
+      A(M/N)^{2-\varepsilon}
+      \qquad(M\ge N\ge N_0).
+      \tag{23}
+      \]
+
+  For every fixed \(\lambda>1\), this also gives
+
+  \[
+  \mathsf G\in\mathcal K
+  \quad\Longleftrightarrow\quad
+  \limsup_{N\to\infty}
+  \frac{\chi_{\lfloor\lambda N\rfloor}}{\chi_N}=\lambda^2.
+  \tag{24}
+  \]
+
+  The strict relative estimate (23) implies \(\limsup\log\chi_N/\log N<2\). The converse is not asserted: an absolute upper growth exponent does not by itself control ratios between all sufficiently large pairs of scales. Equation (24) can detect near-quadratic relative windows without an a priori exponent.
+
+  The lower counterpart is the white-noise criterion: absence of \(\mathsf W\) is equivalent to eventual \(\chi_{2N}\ge(1+\delta)\chi_N\). Together with (22), exclusion of both Gaussian endpoints is therefore exactly an eventual two-sided strict doubling bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#remaining-normalization-problem-and-review
+relation_list:
+- type: use
+  target_id: base-gaussian-endpoint-saturation
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent
+  note: 采用式 (18) 的饱和识别端点。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

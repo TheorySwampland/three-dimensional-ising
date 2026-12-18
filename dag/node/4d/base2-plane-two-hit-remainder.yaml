@@ -1,0 +1,56 @@
+id: base2-plane-two-hit-remainder
+kind: conclusion
+title: Exact finite two-hit identity and its remainder
+claim: |-
+  Work first in a finite free zero-field Ising graph \(H\). For an alive vertex \(z\), let \(P_{z,H}\) delete its complete component \(K_z\) in two independent sourceless full currents. Put \(G'=G_{H\setminus K_z}\), extended by zero at deleted vertices, and \(\Delta G_{ab}=G_H(a,b)-G'(a,b)\). For distinct \(x,y\) with \(G_H(x,y)>0\), the original sourced-plus-vacuum component obeys
+  \[
+  \boxed{
+  G_H(x,y)P_H^{xy,0}(z,z'\in C_x)
+  =G_H(z,z')\bigl[G_H(x,z)G_H(y,z')
+                   +G_H(x,z')G_H(y,z)\bigr]
+  -E_{z,H}[\Delta G_{xz'}\Delta G_{yz'}].
+  }
+  \tag{43}
+  \]
+  The observation labels \(z,z'\) may coincide or equal source labels.
+
+  For nonnegative observing sources \(u,v\), let \(C_H(u,v)=E_H[M_uM_v]\), \(F_u(z)=E_H[M_u\sigma_z]\), and
+  \(\mathcal D_H(u,v,e_z,e_{z'})=-\kappa_{4,H}(M_u,M_v,\sigma_z,\sigma_{z'})\).
+  The coefficients remain fixed and are zeroed on deleted vertices. Polarizing the [rooted profile identity, (3)](plane-clearing-covariance-flow.md#finite-rooted-coefficient), gives
+
+  Suppose \(u,v\) have disjoint supports and \(C_H=C_H(u,v)>0\), and retain exactly the endpoint mixture \(Q_H\) in (4). Summing (43) with weights \(u_xv_y\) proves
+  \[
+  \boxed{
+  \begin{aligned}
+  C_H Q_H(z,z'\in C_x)
+  &=G_H(z,z')\bigl[F_u(z)F_v(z')+F_u(z')F_v(z)\bigr]
+    -\mathcal R_H(z,z'),\\
+  \mathcal R_H(z,z')
+  &=E_{z,H}[\Delta F_u(z')\Delta F_v(z')],\\
+  0\le\mathcal R_H(z,z')
+  &\le G_H(z,z')\mathcal D_H(u,v,e_z,e_{z'}).
+  \end{aligned}}
+  \tag{45}
+  \]
+  This is an identity for the original fixed-weight source mixture. The auxiliary rooted deletion expresses its two-hit probability; it does not replace that mixture by a rooted or contact-size-biased law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#exact-finite-identity
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md#translated-plane-modulus-supplement-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-rooted-profile-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#exact-finite-identity
+  note: 采用 flow (1),(3) 的 rooted quadratic/profile identities 与 polarization。
+- type: use
+  target_id: base-current-clearing-gram
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#exact-finite-identity
+  note: single/two deterministic mark clearing 与 inclusion-exclusion。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: astra-e-rooted-finite-boundary-certificate
+kind: conclusion
+title: Trapping cylinders give finite boundary certificates
+claim: For fixed source and connector seeds, let E_r certify that every relevant restricted component avoids the buffer boundary. The lower and upper cylinder observables satisfy 0≤Ψ_r^−↑Ψ and 1≥Ψ_r^+↓Ψ. With a_{R,r}=EΨ_r^−, b_{R,r}=P(E_r^c), and the stated two-replica local comparison error ε_{R,r}, max(0,a−ε)≤C_{k,J,∞}≤min(1,a+b+ε). These brackets become arbitrarily tight by first choosing r and then R at fixed source; no uniform growing-source radius is provided. A source-endpoint separation mask loses at most min(δ,6B_r) of the defect. This is a defect-weighted loss bound, not the probability of discarded samples.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md#5-monotone-cylinder-envelopes-give-finite-boundary-certificates
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md#6-a-sharper-separation-budget-controls-the-lost-defect-not-the-discarded-samples
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md
+  note: Finite exact parity, total-variation, and envelope checks.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md#4-a-full-rooted-geometry-limit-stronger-than-cylinder-convergence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md#5-monotone-cylinder-envelopes-give-finite-boundary-certificates
+  note: fixed-source rooted finiteness 支付 trapping error。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

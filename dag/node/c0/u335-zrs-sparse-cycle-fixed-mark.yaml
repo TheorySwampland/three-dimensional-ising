@@ -1,0 +1,33 @@
+id: u335-zrs-sparse-cycle-fixed-mark
+kind: conclusion
+title: Longer cycles with at most four positive observation rates inherit fixed-mark domination
+claim: A simple cycle of length at least five with at most four positive observation rates reduces through zero-rate chains to a triangle or chordless four-cycle. The previously paid core comparison then gives Xi_ℓ(h)≤Xi_ℓ(0), the associated local marked-matrix PSD consequence and Ubar(t)≤1 for every finite t, with the full original nonnegative source. The same transport holds for zero-rate subdivisions of the stated block cores. It covers neither five positive rates nor the strictly positive original Gaussian observation array.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-zero-rate-series-subdivision.md#5-exact-fixed-mark-consequence-and-genuinely-longer-cycles
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-current-zero-rate-series-subdivision.md
+relation_list:
+- type: use
+  target_id: u335-zrs-fixed-mark-process-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-zero-rate-series-subdivision.md#5-exact-fixed-mark-consequence-and-genuinely-longer-cycles
+  note: 只在确切zero内部率下传递旧TG/FC固定mark比较。
+- type: refer
+  target_id: u335-fixed-mark-global-domination-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-zero-rate-series-subdivision.md#5-exact-fixed-mark-consequence-and-genuinely-longer-cycles
+  note: 支付受限cycle/zero-rate-subdivision类，明确排除一般五正率环和原Gaussian正率；不关闭一般gap。
+- type: use
+  target_id: u335-fc-four-cycle-component-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-zero-rate-series-subdivision.md#5-exact-fixed-mark-consequence-and-genuinely-longer-cycles
+  note: 明确复用FC50–52含full source固定B比较及其TG一顶点闭包；不重新提取祖先。
+- type: refer
+  target_id: u335-fc-larger-block-component-domination-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-zero-rate-series-subdivision.md#5-exact-fixed-mark-consequence-and-genuinely-longer-cycles
+  note: ZS只传递确切零内部率下的fixed-B标记与原观察；不关闭FC对任意signed场及每个increasing component mark的一般大块缺口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

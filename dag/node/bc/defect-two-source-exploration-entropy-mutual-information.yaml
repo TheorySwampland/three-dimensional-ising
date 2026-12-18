@@ -1,0 +1,21 @@
+id: defect-two-source-exploration-entropy-mutual-information
+kind: conclusion
+title: 双源共存的非负熵分解与互响应证书
+claim: L=−log(1−δ) 精确等于 D(Pcap||Q)+Ecap∑−log z_t，mark KL 与条件 query KL 分别保留。任意 predictable selector χ∈[0,1] 有 4Ecap∑χα_Aα_B≤L，等价给原 δ 的指数下证书。若原临界 δ≤δ*<1，两 separate squared-bias 总预算均∼log R，但归一化同查询 overlap 仅有 O(L/log R) 上界，正下界仍缺失。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md#positive-entropy-decomposition
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/two-source-exploration-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md#positive-entropy-decomposition
+  note: 使用原查询 finite-energy 与信息链接口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

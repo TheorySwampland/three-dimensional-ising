@@ -1,0 +1,23 @@
+id: u333-fa-cubic-marked-total-modulus-obstruction
+kind: conclusion
+title: No vanishing modulus on every marked-total cubic branch
+claim: For finite free induced cubic graphs of maximum degree four at one fixed J>0, retain MC1’s three-current law, four distinct physical marks and complete total N. On the rail/square-chain family, with p_m=(2/3)^m and L_m=floor(1/(mp_m)), the conditional physical meeting probability d_m,Lm tends to zero, while the excess intersection probability e_m,Lm tends to 1−e^(−1/2)>0 (MC7). Thus no graph-independent f(x)→0 bounds P(E|marks,N) by f(P(D|marks,N)) on every feasible branch. The result does not refute an unconditioned original-law average.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-rail-marked-total-modulus-obstruction.md#5-a-nonvanishing-excess-with-vanishing-meeting-probability
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-rail-marked-total-modulus-obstruction.md#1-the-exact-original-experiment
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cubic-rail-marked-total-modulus-obstruction.md
+  note: MC1–MC7 finite conditional obstruction; the later AMT branch-probability treatment is a separate result.
+relation_list:
+- type: rule_out
+  target_id: u333-fa-original-spc-excess-modulus-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-rail-marked-total-modulus-obstruction.md#5-a-nonvanishing-excess-with-vanishing-meeting-probability
+  note: A vanishing modulus separately on every conditioned marked-total branch; the original average is not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

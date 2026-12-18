@@ -1,0 +1,24 @@
+id: astra-e-frozen-parity-endpoint-boundary-energy
+kind: conclusion
+title: The frozen-parity endpoint derivative equals deleted-potential boundary energy
+claim: At λ=1 in the frozen-parity response, Θ′(1)=V^(−1)E_qΣ_{e={i,j}}sinh²K_e[1_{i∈S}(F_j^S)²+1_{j∈S}(F_i^S)²], where F^S is the genuine source potential in the free induced complement, padded by zero. This uses the original source law and its deleted potential; it supplies no scale-uniform lower estimate or efficient critical algorithm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#2-the-positive-connection-response
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#evidence
+  note: Independent spin/subset-convolution, parity/Bernoulli and total-2K-current constructions verify the response polynomial, pivotal counts, integral and finite guards exactly; all multiplicities are summed by parity classes, without cutoffs.
+relation_list:
+- type: use
+  target_id: astra-e-frozen-parity-positive-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#2-the-positive-connection-response
+- type: use
+  target_id: astra-e-deleted-potential-bridge-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#2-the-positive-connection-response
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

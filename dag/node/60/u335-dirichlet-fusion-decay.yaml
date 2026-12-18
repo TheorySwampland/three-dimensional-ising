@@ -1,0 +1,26 @@
+id: u335-dirichlet-fusion-decay
+kind: conclusion
+title: Dirichlet 接触界到融合点响应
+claim: 若中心对称无迹键场 Q 满足任意有限双源的普通协方差接触余项界 (HQ)，则对任意固定 m,n≥0 及固定格点方向 w,ω，||∇_(w,x)^m∇_(ω,y)^n C_Q(x,y)||≤C(1+|x−y|∞)^(−5−m−n)，且 |∇_(w,x)^m Cov(Q_i(x),B_j(y))|≤C(1+|x−y|∞)^(−7/2−m)。第九批接续明确：symmetric-contact 已重建并独立复核实际 (HQ)，DF1 及全固定差分结论现已接通实际格点输入。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md#1-明确输入和条件结论
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dirichlet-fusion-transfer.md
+  note: 条件性传递；实际 HQ 的后续接入见 symmetric-contact 及 review-symmetric-contact。
+relation_list:
+- type: use
+  target_id: u335-symmetric-contact-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md#1-明确输入和条件结论
+  note: 第九批页首明确采用实际 HQ；保留旧正文的历史条件表述。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fusion-response.md#2-同时分隔两小盒的原生整数基
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md#1-明确输入和条件结论
+  note: 采用两盒几何与普通有界算子方法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,51 @@
+id: base-bounded-point-insertion
+kind: conclusion
+title: Bounded heat-sandwiched point insertion and ordered round tubes
+claim: |-
+  Let \(\Phi\) be a real stationary random tempered distribution with continuous tempered moment distributions of every order. Assume cubic invariance, spin-flip symmetry, full polynomial reflection positivity for the coordinate and diagonal mirrors, and the Ising pairing inequality. Suppose its covariance is contact-free and has a representative continuous away from zero and satisfying the global bound
+
+  \[
+  0\le C(x)\le A|x|^{-p},\qquad x\ne0,
+  \qquad A>0,\quad 1<p<2.
+  \tag{1}
+  \]
+
+  The pairing inequality means that, on nonnegative test functions, every even moment measure is nonnegative and bounded by the sum over products of its paired covariance measures. In the present contact-free setting the latter have locally integrable densities: each variable belongs to just one pair and \(p<3\). Thus all even moment measures have locally integrable densities, with no contribution on a collision diagonal. On the configuration space of distinct points their representatives \(S_n\) are real analytic by [finite-mirror analyticity](higher-point-analyticity.md). We use that already proved result, but assume no continuous rotation symmetry of \(S_n\).
+
+  For any coordinate time, let \(\mathcal H\) be the polynomial OS Hilbert space, \(\Omega=[1]\) its vacuum, and
+
+  \[
+  \tau_{sn}=e^{-sH},\qquad
+  U_y=e^{iy\cdot P},\qquad s\ge0,
+  \tag{2}
+  \]
+
+  its forward time and transverse translation operators. The [round cone theorem](polynomial-round-cone.md) gives joint spectral support \(E\ge|k|\) on this entire space. Consequently \(e^{-zH+iy\cdot P}\), defined as a combined joint spectral multiplier, is a bounded holomorphic operator with norm at most one whenever \(\Re z>|\Im y|\).
+
+  The conclusions are:
+
+  * For every \(t>0\), there is a bounded self-adjoint heat-sandwiched point insertion \(T_t\), with \(\|T_t\|\le B t^{-p/2}\), where \(B\) depends only on \(A,p\). It satisfies \(e^{-sH}T_te^{-sH}=T_{t+2s}\).
+  * Every strictly time-ordered \(n\)-point function has a joint continuation to its full ordered round tube, with bound \(B_n d^{-np/2}\), where \(d\) is its minimum tube margin.
+
+  The construction produces \(T_t\) directly. It makes no assertion that an unsandwiched point-field operator exists. The global tail in (1), rather than only its short-distance singularity, is essential to the proof below.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md#statement-and-retained-input
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md#statement-and-retained-input
+  note: 采用有限镜面分离解析性。
+- type: use
+  target_id: base-polynomial-round-cone
+  evidence_location: research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md#statement-and-retained-input
+  note: 采用全多项式 round cone。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

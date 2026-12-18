@@ -1,0 +1,22 @@
+id: u3310-even-plane-monomial-two-attachments
+kind: conclusion
+title: An even plane monomial response costs two bulk attachments
+claim: In the original critical free state, for any finite even plane set A with |A|≥2 and off-plane x,y, 0≤Cov(σ_xσ_y,σ_A)≤Σ_(i≠j∈A)G(x,i)G(y,j)G_(A\{i,j}), including x=y. For signed upper sources U,V, the reflected cylinder B_UV satisfies |Cov(B_UV,σ_A)|≤Σ_(i≠j∈A)F_U(i)F_V(j)G_(A\{i,j}); odd A and constants have zero response. This is a two-attachment bound for the literal cylinder, with no infinite half-space conditional-law premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#3-exact-monomial-covariance-bound-from-the-existing-m12
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#4-the-literal-reflected-source-cylinder-and-signed-coefficients
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch18-local-polynomial-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-ferromagnetic-pairing-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#3-exact-monomial-covariance-bound-from-the-existing-m12
+  note: PL14 explicitly applies M12 twice, retaining repeated labels and the original free state.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

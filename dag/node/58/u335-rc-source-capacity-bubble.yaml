@@ -1,0 +1,22 @@
+id: u335-rc-source-capacity-bubble
+kind: conclusion
+title: 原 complete 分量的实际源核 bubble 接口
+claim: 实际源容量使用 K_R^F(i,j)=VG(i−j)/(F_iF_j)。同一原占据试测度的平均能量≤𝔅_R=(2/λ²)∑_(i,j∈B_R)w_iw_jG(i−j)²≤C log(2+R)，故同 SQ 有 P{Cap_R^F(C∩B_R)≥c/log(2+R)}≥p₀/2。该核的正变分类由原条件预测能量控制；C 的下界不能借 S⊆C 下传到 odd native S。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md#5-换回实际二点核准确的目标势与-bubble-成本
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-18.md#7-证明来源与实际计算
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-component-riesz-capacity.md
+relation_list:
+- type: use
+  target_id: u335-nw-two-visit-square-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md#5-换回实际二点核准确的目标势与-bubble-成本
+  note: RC19 采用原两次访问上界，保留源势抵消。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

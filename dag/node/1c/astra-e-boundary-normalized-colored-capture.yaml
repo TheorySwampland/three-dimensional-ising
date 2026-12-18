@@ -1,0 +1,31 @@
+id: astra-e-boundary-normalized-colored-capture
+kind: conclusion
+title: The original boundary mean controls missed colored variance
+claim: For a finite free zero-field ferromagnet and a nonnegative source supported in B, put b=⟨M⟩^+_B/√v using original couplings, and ε_B=1−E Q_B/v for colored-FK fragments retained inside B. Then 0≤ε_B≤1 and ε_B≤min{1,2[b(b+u)+e^(−u²)]} for every u≥b. In particular ε_B≤Φ(b)=O(b√log(1/b)) as b↓0, uniformly in volume and exterior geometry. This is a sufficient capture condition, not a universal bound on b. The coordinate-certificate residual satisfies δ−c_B=O(b[log(1/b)]^(3/2)), and each fixed finite critical experiment passes to the infinite free state. Growing-source capture still requires b_N→0. The separate free-buffer spin variance loss bound v−v₀≤m_B² is stronger in its own experiment and is not the colored-fragment capture identity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md#1-setting-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md#4-a-mean-sensitive-one-sided-gaussian-tail-calculation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md#5-actual-critical-state-consequences-and-the-remaining-scale-question
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-buffer-saturation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md#1-setting-and-statement
+  note: §2 明确采用并重建 color-selective comparison。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md#1-setting-and-statement
+  note: 真实 colored geometry 与 ε_B 定义。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md#1-setting-and-statement
+  note: §5 transport 推论使用已有 fragment coupling，误差代入 Φ(b)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

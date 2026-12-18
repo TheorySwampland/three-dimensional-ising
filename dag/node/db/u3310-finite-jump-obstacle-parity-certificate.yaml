@@ -1,0 +1,27 @@
+id: u3310-finite-jump-obstacle-parity-certificate
+kind: conclusion
+title: Current-domain finite jumps give a cumulative parity certificate
+claim: For a finite free cube J_N, integrate the matching cost over actual correlated trace jumps and intensity, using each current retained graph's own vacuum and fresh post-jump FK law; call it B_(w,N)(u). Then 0≤B_(w,N)≤I_(w,J_N) and I_w(u)≥B_(w,N)(u)−(2+2u/γ)E_N(w), where E_N is ORM's uniform fixed-source domain error. Hence 1−A_w(u) is at least the positive part of this expression divided by V_w. No monotonicity of B in N, limiting matching density or polynomial growing-source cutoff is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-parity-response.md#4-the-finite-jump-certificate-for-the-cumulative-response
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch29-obstacle-parity-review.md
+relation_list:
+- type: use
+  target_id: u3310-obstacle-retained-response-measure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-parity-response.md#4-the-finite-jump-certificate-for-the-cumulative-response
+- type: use
+  target_id: u3310-critical-uniform-induced-domain-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-parity-response.md#4-the-finite-jump-certificate-for-the-cumulative-response
+- type: use
+  target_id: u338-parity-cluster-matching-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-parity-response.md#2-the-precise-finite-parity-theorem-being-used
+  note: OP adopts PM1–17 with every odd cluster, original vacuum coefficients, and the genuine fresh fully deleted FK law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

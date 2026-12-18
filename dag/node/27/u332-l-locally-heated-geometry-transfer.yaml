@@ -1,0 +1,24 @@
+id: u332-l-locally-heated-geometry-transfer
+kind: conclusion
+title: Transfer of current/FK mass separation to the locally heated law
+claim: For the original Gaussian, use critical λ_R=V_J/W_R and m_R=m_c(1/λ_R)→0. In the common k=2 current/FK experiment let A be the Gaussian root-union current mass and S the physical FK root mass. Under the actual locally perturbed law, P_(J+d)(A≥ηS)≤(1+coth 1)√(K₀m_R/η)+ε_R^joint→0 for fixed 0<η≤1 (CT21). The separate unweighted FK comparison gives liminf φ_(J+d)(S_max>aλ_R/m_R)≥(1−a)²/3 for 0<a<1 (CT22). Thresholds retain the established critical quantities. The marked and unweighted FK laws are distinct; λ_R/m_R is not known comparable to √V_J.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-full-current-transport.md#7-actual-locally-heated-geometry-supplied-by-fm
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-energy-full-current-transport.md
+relation_list:
+- type: use
+  target_id: u332-l-full-current-fk-thermal-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-full-current-transport.md#7-actual-locally-heated-geometry-supplied-by-fm
+- type: use
+  target_id: u332-l-physical-fk-current-gaussian-mass-separation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-full-current-transport.md#7-actual-locally-heated-geometry-supplied-by-fm
+  note: 采用 FM18–21 既有原临界 marked 与 unweighted 几何界，保持两律区分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

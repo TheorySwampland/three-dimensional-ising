@@ -1,0 +1,21 @@
+id: astra-e-signed-source-contrast-integral-comparison
+kind: conclusion
+title: A common positive envelope controls signed mixed contrast and integrated channel error
+claim: For four real sources |w^(j)|≤v, the symmetrized four-label kernel obeys |K_Y[w¹,w²,w³,w⁴]|≤Δ_v(Y)≤D₄(v)/2, and the same domination applies to an ordered kernel difference. With B=||G_D∘G_D||>6T, ∫₀ᵀ|K_Gauss,α/B[w¹,…,w⁴]−K_bin,α/B[w¹,…,w⁴]|dα≤(7T²/B)D₄(v)/2 (9–11). No positivity of the signed contraction or PSD pair-kernel is assumed. Finite sources pass through free-box exhaustion; B_N→∞ gives the stated normalized discrepancy limit for source families with a common positive envelope, not a nonzero field limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#4-polarization-and-signed-smearing
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-resolved-response.md
+relation_list:
+- type: use
+  target_id: astra-e-source-resolved-gaussian-binary-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#4-polarization-and-signed-smearing
+  note: Uses entrywise nonnegative kernel differences and scalar monotone translation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

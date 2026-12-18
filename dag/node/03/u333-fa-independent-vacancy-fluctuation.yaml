@@ -1,0 +1,25 @@
+id: u333-fa-independent-vacancy-fluctuation
+kind: conclusion
+title: Fluctuation transfer to the original independent vacancy mask
+claim: Let v_B=V_B(w_R)/V_R∈[0,1]. For each fixed M<∞, on the sufficiently large original SQ tail, CA17 gives sup_{0≤s≤M}√Var_Πs,R(v_B)≤√(2δ_R/3)+√η_R(M/ρ). Thus, on any hypothesized same-list subsequence with δ_R→0, normalized deleted-domain variance concentrates under the original independent rational mask, uniformly on bounded dose intervals. CA18 gives the corresponding reflected covariance bound. The centers are the actual means, so a nonzero limiting mean is compatible; these are suprema of individual variances, not expectations of a pathwise supremum. CA19 extends this concentration to the covariance matrix of every fixed Gaussian-envelope signed-source family, entry by entry around its own actual means. CA20 also gives vanishing of all corresponding fourth mixed cumulants of the genuine deleted-domain spin mixture. It gives neither a zero mean tail nor an all-order Gaussian law, and does not replace the original spin conditional law after observing outputs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md#6-transfer-of-the-fluctuation-bound-to-the-original-independent-mask
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cavity-calibrated-independent-vacancies.md
+relation_list:
+- type: use
+  target_id: u333-fa-cavity-dose-calibration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md#6-transfer-of-the-fluctuation-bound-to-the-original-independent-mask
+  note: 有序耦合的带权 L² discrepancy 转移波动。
+- type: use
+  target_id: u333-fa-annealed-variance-collapse
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md#6-transfer-of-the-fluctuation-bound-to-the-original-independent-mask
+  note: AV15/19/21 的退火方差预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

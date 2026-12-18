@@ -1,0 +1,25 @@
+id: u333-o-single-ray-envelope-divergence
+kind: conclusion
+title: The specified single-ray dominating cost has a divergent original mean
+claim: Keep P40 ST’s actual conditional slice weights $p_\beta(n)$ and its ray upper envelope $U_\beta$ for the genuine cost $C_\beta\le U_\beta$. On CGP’s same original completed measure, CGP11 gives $\int j_\beta U_\beta\,d\mu_R\ge(1-t)^2V_R(2MR+3)^{-1}[M_R-B_p(C_{\rm CT}/M)^r]_+$. Uniform positive actual mass and the stated initial moment imply a lower bound of order $R^2\lambda_R\to\infty$. This rules out uniform mean payment by that particular envelope; it gives no lower bound on the genuine cost or obstruction to another legal odd trial.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md#3-a-true-mean-obstruction-for-p40s-particular-ray-envelope
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-completed-geometry-and-pinned-response-interface.md
+  note: Complete CGP-v2 review; the positive-coupling support clarification resolves the v1 scope wording.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md#3-a-true-mean-obstruction-for-p40s-particular-ray-envelope
+  note: Rules out uniform original mean payment using ST14’s specified single-ray dominating envelope on the stated positive-mass family; it does not rule out payment of the true odd-trial covariance.
+- type: use
+  target_id: u333-o-completed-trace-geometry
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md#3-a-true-mean-obstruction-for-p40s-particular-ray-envelope
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

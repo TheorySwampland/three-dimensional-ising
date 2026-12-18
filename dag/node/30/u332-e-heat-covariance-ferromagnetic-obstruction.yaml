@@ -1,0 +1,17 @@
+id: u332-e-heat-covariance-ferromagnetic-obstruction
+kind: conclusion
+title: A standard heat covariance creates an antiferromagnetic effective edge
+claim: For a fixed finite nearest-neighbor graph let A=λI−JAdj be positive definite with J>0 and C̃_t=A⁻¹(I−e^(−tA)). If u,v have distance two, (C̃_t⁻¹)uv=tJ²(Adj²)uv/12+O(t³)>0 for small t>0. The Gaussian-convolution conditional spin law has effective pair coupling −(C̃_t⁻¹)uv<0, so the ferromagnetic hypothesis in the inspected affine-inverse Polchinski argument fails for this specific heat path. A scalar diagonal shift does not change the leading distance-two sign. This is a fixed-graph obstruction, not an impossibility theorem for all spatial interpolations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/spatial-polchinski-source-checkpoint.md#2-a-heat-covariance-creates-a-positive-off-diagonal-precision
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-spatial-polchinski-checkpoint.md
+  note: Independent complete checkpoint review passes the finite-matrix obstruction and the displayed Glauber convention; it explicitly excludes a same-size-box susceptibility rate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

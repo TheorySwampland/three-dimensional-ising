@@ -1,0 +1,26 @@
+id: defect-rational-word-counterterm
+kind: conclusion
+title: A width-independent microscopic word counterterm
+claim: Fix nearest-neighbor words P,P′ with the same nonzero displacement v and a transverse displacement w independent of v. For the actual rational-ribbon strip tensions, there is a real s(P,P′), independent of w, such that |τ_M^{P′}(w)−τ_M^P(w)−s(P,P′)|≤C₁m_c(c₀M−O(1))+C₂/M for all sufficiently large M. The counterterms obey s(P,P″)=s(P,P′)+s(P′,P″) and s(P′,P)=−s(P,P′). The fixed-word result neither compares different longitudinal directions nor supplies uniform constants for a growing word filling.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-mixed-response.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/ribbon-word-response-review.md
+  note: The review covers the pressure and word interface (1)–(20); the adjacent-response and scalar-obstruction portions have separate reviews.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-mixed-response.md
+  note: The source explicitly retains canonical signed uniqueness and local boundary comparison.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-mixed-response.md
+  note: The source explicitly retains the periodic packet pressure estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

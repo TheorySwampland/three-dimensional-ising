@@ -1,0 +1,24 @@
+id: defect-clock-deletion-budget
+kind: conclusion
+title: Deletion response and sequential budget
+claim: |-
+  For four fixed nonnegative smearings in a finite free zero-field ferromagnetic graph, let Q_J be the negative fourth cumulant and Δ_e⁻C_ij=⟨M_iM_j⟩_J−⟨M_iM_j⟩_{J^{e,−}}. Deleting e gives Q_J−Q_{J^{e,0}}≥(sech²J_e/4)∑pairings Δ_e⁻C_ij Δ_e⁻C_kl. For a finite sequence of distinct deleted edges and 0≤J_e≤βc, ∑k∑pairings Δ_{e_k}^{−,(k−1)}C_ij Δ_{e_k}^{−,(k−1)}C_kl≤4cosh²βc Q_J. Every response is measured in the current depleted background; there is no replacement by original-graph responses or assertion that a response survives a growing deletion sequence.
+
+  Before the lower-bound consequence, the exact identity is Q_J−Q_(J^(e,0))=γ_e[Q_J−Q_(J^(e,−))]+γ_e(1−γ_e)Σ_{three pairings}{Δ_e^-C_ij Δ_e^-C_kl}, where Δ_e^-C_ij is the normalized two-leg flip response and γ_e=p_e/R_e is defined in (13).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md#deletion-response
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/clock-response-comparison-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md
+  note: 采用 normalized signed comparison 保证 flip 差非负。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

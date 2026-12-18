@@ -1,0 +1,22 @@
+id: u332-l-endpoint-inverse-loss-bound
+kind: conclusion
+title: Complete-component geometry pays the small-loss endpoint weight
+claim: The source-touch estimate gives Δ_(β,C)(f)≥Σ_(x∈C)f_x(G_βf)_x (EG12). For the Gaussian, F_x≥w_R(x)F₀. Set q_m=3m²/(2R²) and θ_m=(m+1)e^(−2q_m)F₀/C_R. Every sampled complete component contains both 0 and y, so y outside B_m implies Δ_(β,C)(w_R)≥(m+1)e^(−2q_m)F₀ and r(C)≥θ_m (EG15). Hence for every nonnegative H supported on r<θ_m, ν(H)≤e^(q_m)ν_w(H) (EG16). This pays the endpoint density only on the stated event; it is not a uniform change of measure. EG17–18 give the corresponding small-loss tail and original inverse-half-loss upper bounds with the strict threshold retained. At m=⌊R⌋, EG21 retains the growing costs W_R/√C_R and D_χ√[W_R/(Rρ)]. No scale-uniform inverse moment is obtained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md#3-complete-component-geometry-pays-the-endpoint-weight
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md#4-the-original-small-loss-and-inverse-moment-upper-bounds
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md#5-explicit-scale-cost-without-an-assumed-susceptibility-exponent
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-endpoint-confinement-and-original-inverse-loss-bound.md
+relation_list:
+- type: use
+  target_id: u332-l-weighted-inverse-loss-magnetic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md#3-complete-component-geometry-pays-the-endpoint-weight
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

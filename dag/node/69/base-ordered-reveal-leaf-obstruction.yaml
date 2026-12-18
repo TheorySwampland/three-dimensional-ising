@@ -1,0 +1,50 @@
+id: base-ordered-reveal-leaf-obstruction
+kind: conclusion
+title: Fixed-coupling leaf obstruction
+claim: |-
+  The need to control the remainder persists on a nearest-neighbor subgraph of \(\mathbb Z^3\) with degree at most six and every retained edge coupling equal to \(\beta_c\). Take an integer cube \(D\) and its external vertex boundary \(B\). Each \(b\in B\) has a unique inward neighbor \(u_b\in D\). Let \(H\) retain every edge inside \(D\) and the edges \((b,u_b)\), with no other edges incident to \(B\). Thus every vertex of \(B\) is a leaf. Let \(M\) be supported in \(D\).
+
+  Summing over a leaf multiplies the partition function by \(2\cosh\beta_c\), independently of the bulk configuration. The bulk marginal on \(H\setminus S\) is therefore exactly the free critical law on \(D\) for every \(S\subseteq B\). In particular,
+
+  \[
+  \chi_w(H)-\chi_w(H\setminus B)=0,
+  \qquad
+  \delta_b(H\setminus S)=0\quad(b\in B\setminus S).
+  \tag{22}
+  \]
+
+  With \(t=\tanh\beta_c\), the leaf conditional mean gives, whenever \(b\notin S\),
+
+  \[
+  F_b(H\setminus S)
+  =t\sum_{x\in D}w_xG_D(x,u_b).
+  \tag{23}
+  \]
+
+  Thus every reveal order has
+
+  \[
+  \boxed{
+  R_\pi=t^2\sum_{b\in B}
+  \left(\sum_{x\in D}w_xG_D(x,u_b)\right)^2,
+  \qquad
+  \mathcal K_b(H\setminus S)=F_b(H\setminus S)^2.
+  }
+  \tag{24}
+  \]
+
+  Deleting the other leaves produces no screening at all. The whole reveal sum is remainder, despite the exact preservation of the critical bulk law and its susceptibility. Consequently an upper bound for \(R_\pi\) in terms of the covariance deficit alone, with any modulus vanishing at zero, fails even in this fixed-coupling bounded-degree lattice-subgraph class.
+
+  This construction omits the exterior edges present in the full lattice. It is not a counterexample for the specified critical Gibbs state. It shows that a successful use of the decomposition requires additional control of the accumulated suppression term. The actual exterior geometry is one possible source of that control; a vanishing covariance deficit alone does not supply it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#fixed-coupling-leaf-obstruction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/ordered-reveal-decomposition.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

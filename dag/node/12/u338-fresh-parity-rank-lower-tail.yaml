@@ -1,0 +1,26 @@
+id: u338-fresh-parity-rank-lower-tail
+kind: conclusion
+title: Exact feasible parity rank grows under the unchanged history and fresh FK law
+claim: For every finite K, Eφ_H z^r≤exp[−δb(K)(1−z)/27], 0≤z≤1, where δ=(1−p)⁵, and φ_H(r≤δb/54)≤exp[−δ(1−log2)b/54] (FI12–13). Consequently under the unchanged Gaussian history/fresh-FK law U_N, U_N(r≤m)≤min{1,C_r(1+m)²/Γ_N}; r diverges along all real N and beats every deterministic m_N=o(√Γ_N) (FI19–20). The zero-rank atom has order Γ_N⁻¹, without equality to the empty diagonal (FI21). The exact deterministic-component correction is retained and no count moment is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#6-exact-rank-growth-in-the-original-fresh-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#3-a-pointwise-identity-submatrix-in-the-feasible-label-rank
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-fresh-parity-rank-and-tail-calibration-batch-47.md
+relation_list:
+- type: use
+  target_id: u338-fresh-parity-rank-zero-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#1-exact-finite-k-experiment-and-adopted-inputs
+  note: FI3 adopts QF45’s exact feasible rank including its c_H−1 correction.
+- type: use
+  target_id: u338-original-vacuum-count-lower-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#5-the-unchanged-original-history-family
+  note: FI17 adopts VI39’s original interface lower-tail and diagonal bounds.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

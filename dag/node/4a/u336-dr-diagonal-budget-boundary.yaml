@@ -1,0 +1,25 @@
+id: u336-dr-diagonal-budget-boundary
+kind: conclusion
+title: The diagonal response lower bound and its limited size
+claim: In the actual homogeneous positive-field model, D_β(h)≥M_β(h)[1−B_β(h)/((1−M_β(h)²)χ_β(h))]≥0 (DR31). Along h_j↓0 with χ_{β_j}(h_j)→∞, the bracket tends to one. The integrated diagonal contribution is nevertheless at most P_β(h)≤hM_β(h)≤h (DR33), so this certified contribution vanishes with the upper field. This bounds the displayed lower certificate, not the full integrated response budget.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md#7-a-paid-diagonal-lower-bound-and-its-limited-size
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch24-review-disagreement-response.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-dr-nonnegative-reveal-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md
+  note: §7 从完整双和保留 y=z 非负项。
+- type: refer
+  target_id: u336-tf-response-budget-obstruction
+  note: TF35–37 的必要规模仍未由 diagonal 项支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

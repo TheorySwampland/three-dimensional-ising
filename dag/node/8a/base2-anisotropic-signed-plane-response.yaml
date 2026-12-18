@@ -1,0 +1,56 @@
+id: base2-anisotropic-signed-plane-response
+kind: conclusion
+title: Optimized signed response bound
+claim: |-
+  For large \(N\) with \(0<d_N\le e^{-4}\), choose \(R=d_N^{-1/4}\). Then (94) gives
+  \[
+   \|A_{N,d_N^{-1/4}}^{\rm cap}\|_{\theta_j}^2
+   \le \frac{C_{h,a}N}{1+\log(1/d_N)}.
+   \tag{101}
+  \]
+  The terms \(d_N\) and \(d_N^{1/2}/(\log(1/d_N))^2\) in (94) are bounded by a constant times \((1+\log(1/d_N))^{-1}\). Reflection Cauchy–Schwarz, (96), and (100) consequently yield
+  \[
+   \boxed{
+   |\mathcal B_N|
+   \le C_{h,K,a}\nu_N
+         \sqrt{\frac{N}{1+\log(1/d_N)}}
+   \quad(0<d_N\le e^{-4}).
+   }
+   \tag{102}
+  \]
+  Here the cutoff error is \(O(\nu_N\sqrt N/\log(1/d_N))\), which is no larger than the displayed bound. If \(d_N=0\) at a sufficiently large fixed \(N\), (94) gives \(\|A_{N,R}^{\rm cap}\|_{\theta_j}^2\le C_{h,a}N/\log R\). Letting \(R\to\infty\) in Cauchy–Schwarz and (100) then proves \(\mathcal B_N=0\). This is a limit of finite-source estimates for the already absolutely convergent scalar sum, without introducing an infinite-source reflection vector.
+
+  Thus, whenever \(\nu_N>0\),
+  \[
+   \frac{|\mathcal B_N|}{\nu_N\sqrt N}\longrightarrow0.
+   \tag{103}
+  \]
+  Zero values of \(\nu_N\) give \(\mathcal B_N=0\) separately. The bound is unconditional with the displayed susceptibility normalization. In particular, along the fixed-power law subsequence (70)–(71), a centered packet \(\Phi_N(\varphi)\Phi_N(\psi)-E[\Phi_N(\varphi)\Phi_N(\psi)]\), with fixed smooth tests supported in \(K\), has \(M_N\le C N^{2\Delta}\) and \(\nu_N\le C\). The same holds for any fixed finite real linear combination of such packets. Therefore \(\mathcal B_N=o(\sqrt N)\) there. Only the susceptibility consequence of the stated tightness assumption is needed; no pointwise two-point power envelope or four-point limit is added.
+
+  Here the finite centered quadratic packet has every scaled endpoint in a fixed positive-half compact set K, displayed absolute coefficient mass M_N and ν_N=χ_NM_N/N³. Its whole tangential-plane sum is an absolutely convergent scalar response, with tail outside |z|≥TN at most Cν_N√N T^(−1/2) for T≥a and logarithmic-cutoff error at most Cν_N√N/log R for R≥e. It does not construct an infinite-source reflection vector or preserve a prescribed compact response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#optimized-signed-response-bound
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#absolute-plane-sum-and-cutoff-error
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md#dated-supplement-logarithmic-cutoff-and-signed-plane-response
+relation_list:
+- type: use
+  target_id: base2-anisotropic-log-cap
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#optimized-signed-response-bound
+  note: 式 (94)、(101) 的有限源 norm 与 cutoff 误差合用。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#actual-quadratic-packet-and-its-far-response
+  note: 采用 §7 单侧 DF24–DF28，将外部 pair 换为完整有限 signed packet，保留所有 cut 下其范数。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#susceptibility-and-bubble-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#actual-quadratic-packet-and-its-far-response
+  note: 仅采用本稿式 (65) susceptibility 远相关界用于 packet norm；子序列应用另用式 (71)，不采用 midpoint 等价结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

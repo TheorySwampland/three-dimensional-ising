@@ -1,0 +1,23 @@
+id: astra-l-guarded-scale-dependent-late-moments
+kind: conclusion
+title: Late guarded likelihood moments keep an explicit scale loss
+claim: For every p>1, GI26 gives E_P[1_AZ_σ^p]≤∫_AB_xy^(p−1)dΓ, finite at each fixed real scale. On exactly the H family, GI27 gives E_PZ_σ^p≤C_H,pρ^(1−p)(R³/Θ_R)^(2(p−1)); at p=1 the exact mass is c. These are late stopped moments under the actual covariance guard, including the crossing overshoot, without a deterministic time cutoff or finite expected query count. They do not give an all-scale uniform moment bound for the unscaled likelihood or any control of an uncensored low-covariance phase.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#6-explicit-late-moments-on-the-guarded-observation
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p32-guarded-information.md
+relation_list:
+- type: use
+  target_id: astra-l-guarded-marked-likelihood-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#6-explicit-late-moments-on-the-guarded-observation
+- type: use
+  target_id: astra-l-h-envelope-relative-lower-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#6-explicit-late-moments-on-the-guarded-observation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

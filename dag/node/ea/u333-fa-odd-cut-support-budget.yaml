@@ -1,0 +1,26 @@
+id: u333-fa-odd-cut-support-budget
+kind: conclusion
+title: Every odd cube-boundary parity has positive mass
+claim: For W=Λ_R centered at u=0 and neighboring w, let B_R={x:‖x‖∞=R}, with |B_R|=24R²+2. Both under μ_Aᵤ with P∩W=∅ and under μ_u∞, every odd T⊂B_R satisfies P(T_W=T)≥t^{148R²}/2^{|B_R|−1}≥exp(−C_tR²)>0 (38), where C_t=148|log t|+25 log 2 is allowed. This is a finite boundary-sector budget and asserts no comparable likelihood bound on the full infinite exterior. On the finite odd boundary-parity space, (40)–(43) give r_P−1=⟨H_W,L_W^P−1⟩ and |r_P−1|²≤(t⁻¹−t)d(W)χ²(q_W^P‖π_W). For each fixed R, χ² tends to zero uniformly over a fixed odd number of escaping ports; for growing R only the stated coarse e^(C_tR²)−1 bound is supplied. Complete finite-source and IIC exterior laws remain mutually singular because they retain the remote source parity, so these finite densities cannot be replaced by a full-exterior density.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#7-every-odd-cube-boundary-parity-has-positive-mass
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-parity-source-martingale.md
+  note: 覆盖完整 595 行；审者参与冻结前条件 law、L² 常数、TV 及曲面构造检查。
+relation_list:
+- type: use
+  target_id: u333-fa-boundary-source-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#7-every-odd-cube-boundary-parity-has-positive-mass
+  note: 同一 H_W 的精确源配对。
+- type: use
+  target_id: u333-fa-iic-spatial-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#7-every-odd-cube-boundary-parity-has-positive-mass
+  note: IIC 居中、两根外部 TV 与 L² 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

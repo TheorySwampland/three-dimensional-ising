@@ -1,0 +1,81 @@
+id: defect-rational-ribbon-fixed-width
+kind: conclusion
+title: Generic rational ribbons of fixed width
+claim: |-
+  The packet theorem also applies to closed loops built by repeating an arbitrary finite ribbon cell, including generic directions.
+
+  Let \(B\) be a finite dual plaquette chain and \(v\ne0\). Define the repeated sheet
+
+  \[
+  B_N=\bigoplus_{j=0}^{N-1}(B+jv).
+  \tag{23}
+  \]
+
+  A finite translation-orbit normal form writes
+
+  \[
+  B=D\oplus C\oplus(C+v),
+  \tag{24}
+  \]
+
+  The primal edges crossing \(D\) form a packet with disjoint translates. In the unfrustrated critical background its full-flip pressure is nonpositive. Put \(\tau_B=-p\ge0\). Equations (13) and (26) give the actual ribbon asymptotic
+
+  \[
+  \boxed{\quad
+  |F(\partial B_N)-N\tau_B|
+  \le Q_N+4\beta_c|C|
+  =O_B(\log(N+1)).
+  \quad}
+  \tag{27}
+  \]
+
+  All quantities refer to the original nearest-neighbor cubic model. A different finite sheet for the same ribbon-cell boundary gives the same repeated-loop free energy by gauge invariance.
+
+  For an explicit generic example, let \(W=XY^2Z^3\), \(v=(1,2,3)\), and fix an integer width \(M\ge1\). A vertical curtain of \(3M\) plaquettes spans the cell commutator \([W,Z^M]\). It consists of the rectangles obtained by extending the one \(X\)-step and two \(Y\)-steps of \(W\) through height \(M\); its \(Z\)-steps require no plaquettes. Distinct translates by \(v\) have disjoint plaquette sets. Their sum has boundary
+
+  \[
+  \gamma_{N,M}=[W^N,Z^M].
+  \]
+
+  Thus there is a genuine generic-direction strip tension \(\tau_M\ge0\) such that
+
+  \[
+  F(\gamma_{N,M})=N\tau_M+O_M(\log(N+1)).
+  \tag{28}
+  \]
+
+  For this disjoint-packet example the sharper form is \(0\le F(\gamma_{N,M})-N\tau_M\le Q_{N,M}\), with \(Q_{N,M}\) defined by its actual \(3M\)-bond kernel.
+
+  The earlier global bounds also locate its width dependence:
+
+  \[
+  \frac{\kappa(\beta_c)}2\le\tau_M
+  \le C\log^2(2+M),
+  \qquad
+  \kappa(\beta)=
+  \log\frac{1+\tanh^4\beta}{1-\tanh^4\beta}.
+  \tag{29}
+  \]
+
+  The constants depend on the fixed ribbon cell and width. Equation (28) does not permit setting \(M=N\) while retaining a uniform logarithmic remainder, and does not remove the extra logarithm from the general square-sized oblique-loop upper bound. It supplies controlled subextensive endpoint cost in a geometry where summing positive patch bounds would discard the interaction information used in (10).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#generic-rational-ribbons-of-fixed-width
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#generic-rational-ribbons-of-fixed-width
+  note: 使用 bounded endpoint sheet correction。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#generic-rational-ribbons-of-fixed-width
+  note: 使用一般 loop 上界控制 width dependence。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

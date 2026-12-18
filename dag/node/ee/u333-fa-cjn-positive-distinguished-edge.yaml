@@ -1,0 +1,23 @@
+id: u333-fa-cjn-positive-distinguished-edge
+kind: conclusion
+title: The restricted obstruction persists with positive distinguished-edge current
+claim: For the seven-edge example, without the two constraints the complete four-partition sum is R=−2, with signed version +2. Giving physical edge 04 current 2 instead of 0, while retaining the same two constraints, produces nine labelled current edges and still has restricted sum R=+1. Thus an additional positive-current condition on the distinguished edge would not repair the general restricted assertion. RJC6 presents this as supplementary verification beyond the author’s seven-edge proof.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cjn-full-proof-audit.md#rjc6-unrestricted-count-and-a-positive-current-variant
+source_label: RJC6
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cjn-full-proof-audit.md
+  note: 新增九边正 distinguished-current 例的手工与整数校准；采用说明记录 root 对九边扩展的另一次重构。
+relation_list:
+- type: use
+  target_id: u333-fa-cjn-restricted-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cjn-full-proof-audit.md#rjc6-unrestricted-count-and-a-positive-current-variant
+  note: 沿用七边 source/parity 与 p=1/p=2 排除，新增正计数路径。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

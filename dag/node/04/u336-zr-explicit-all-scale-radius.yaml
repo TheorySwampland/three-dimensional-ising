@@ -1,0 +1,29 @@
+id: u336-zr-explicit-all-scale-radius
+kind: conclusion
+title: 显式单指数观察半径相对恢复原四阶亏损
+claim: ZR25–31：原全 Gaussian 源每实R可指定 finite membership半径L_{R,k}，k=2或3，使δ_R−δ_{R,L}≤16kq_R/ell_R^(k−2)，ell=1+log(1/q_R)；δ_{R,L}/δ_R→1，log(2+L)≤KR⁸log^(2k+2)(2+R)。有限条件均值仍保留真实无限外部，不是有限 partition algorithm，也未给δ_R正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-zero-field-finite-domain-capture.md#5-specified-all-real-scale-observation-radii
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch27-review-zero-field-reveal.md
+relation_list:
+- type: use
+  target_id: u336-zr-zero-field-entropy-error
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-zero-field-finite-domain-capture.md
+  note: §5 用 ZR17 将 source/native loss 转为亏损误差。
+- type: use
+  target_id: u336-bt-ordinary-blue-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-zero-field-finite-domain-capture.md
+  note: ZR24 直接使用 BT13 构造半径。
+- type: use
+  target_id: u336-mr-relative-binder-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-zero-field-finite-domain-capture.md
+  note: ZR27 使用δ_R/q_R→∞。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

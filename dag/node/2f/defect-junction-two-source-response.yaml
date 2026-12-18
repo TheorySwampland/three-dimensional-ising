@@ -1,0 +1,29 @@
+id: defect-junction-two-source-response
+kind: conclusion
+title: junction 两个半线源的精确非线性极限
+claim: 对原 junction 两侧有限 raw coupling 增量 (t,u)∈[−2β,0]×[0,2β]，锚点 ± 条件 log-MGF 差 Q_N 收敛到由 homogeneous pressure P 决定的式 (3)–(4)，包含相同与逆序 plateau。函数误差 O((|t|+|u|)/N)，完整 C² 误差 O(N⁻¹⁄⁵(1+logN)⁴⁄⁵)；导数给整个 quadrant 条件 covariance 和，不能替代固定 lag 半对角或原生尾界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-two-source-response.md#physical-source-and-boundary-formula
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-two-source-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-relocation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-two-source-response.md#physical-source-and-boundary-formula
+  note: 使用 unequal-pressure relocation identity。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-two-source-response.md#physical-source-and-boundary-formula
+  note: 使用绝对三阶尾与 P 的 C³ 正则性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-two-source-response.md#physical-source-and-boundary-formula
+  note: 使用原 homogeneous pressure。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

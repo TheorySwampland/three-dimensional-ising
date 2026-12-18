@@ -1,0 +1,57 @@
+id: base2-native-pairing
+kind: conclusion
+title: Finite fiber theorem
+claim: |-
+  Let `M` be a finite undirected multigraph of distinguishable links. Let `a,b,c,d` be four distinct marked vertices. Assume that
+
+  \[
+  \partial M=\{a,b,c,d\}
+  \]
+
+  and that all four marks lie in one component of M. Components containing no marks are allowed. For each `i in {b,c,d}`, color every link red or blue, subject to red boundary `{a,i}` and blue boundary the complementary pair. Write `F_i` for that coloring fiber.
+
+  Fix a grouping of parallel links into original edges, as when M is formed by distinguishing the copies of each edge in a total current. For a coloring, collapse copies belonging to the same original edge to their red and blue multiplicities. Write `eta_R` and `eta_B` for the original edges with odd red and odd blue multiplicity. The marked components are
+
+  \[
+  R_i=C_{\eta_R}(a),\qquad
+  B_i=C_{\eta_B}(j),
+  \]
+
+  where `{j,k}={b,c,d}\setminus\{i\}`. Each contains both marks of its own color by the even-number-of-odd-vertices property of a connected component. The definition of `B_i` is independent of the choice between j and k. All components include their marked vertex even when no edge is incident.
+
+  Every fiber has the same cardinality
+
+  \[
+  N=2^{|E(M)|-|V(M)|+k(M)},
+  \tag{1}
+  \]
+
+  **Theorem 1.** Under these assumptions,
+
+  \[
+  \boxed{
+  \sum_{i\in\{b,c,d\}}
+   \#\{\omega\in F_i:R_i\cap B_i\ne\varnothing\}
+   \ge 2N.
+  }
+  \tag{2}
+  \]
+
+  Consequently the same lower bound holds when odd components are replaced by components of the full red and blue supports. Both sums are at most `3N`.
+
+  Multiplying by the original current partition weights, summing totals and contracting with the nonnegative physical source, including repeated marks, gives (2/3)δ_w≤θ_odd≤δ_w, where δ_w=−κ₄(M_w)/(2V_w²). The doubled-corridor example proves sharpness of 2/3 at the fixed-total-current fiber level. At each fixed source scale, free-box exhaustion gives the actual critical infinite-current witness and the same comparison. No positive critical-scale meeting lower bound is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md#finite-fiber-theorem
+- research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md#one-physical-source
+- research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md#passage-to-actual-infinite-currents
+- research/critical-3d-ising-conformal-limit-2/msg/native-pairing-counterexample.md#statement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-pairing-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

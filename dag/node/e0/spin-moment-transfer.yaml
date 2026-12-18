@@ -1,0 +1,22 @@
+id: spin-moment-transfer
+kind: conclusion
+title: 单个二阶界控制全部 Schwartz 矩
+claim: 若一个固定非负、在某立方体上严格为正的 Schwartz 测试具有统一二阶矩界，则在同一集合中充分小的网格上，全部固定阶 Schwartz 绝对矩和混合矩一致有界。网格可任意稀疏；该二阶界仍是前提，不推出未观察网格或一般 bump 未被采样的较大网格上的界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md#1-定理与可直接采用的常数
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md#任意非负非零测试的精确推广
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-virial-transfer.md#7-同批后续单个归一化二阶矩已经支付上述预算
+relation_list:
+- type: use
+  target_id: u3310-finite-ferromagnetic-pairing-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md#1-定理与可直接采用的常数
+  note: 原稿的有限图 Ising 配对界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u337-e-plane-average-influence
+kind: conclusion
+title: 完整平面平均翻转影响的尺度增益
+claim: 原完整临界态、固定实 smooth compact 源严格离平面，H2 下完整条件预测 M_a 满足 E_πΣ_z|D_zM_a|²≤C_f a^(2Δ−1)→0，覆盖全部切向尾。平方和只需 H2 导出的 G≤C(1+|x|)^(−2Δ)；非负源的平均单点影响另以 full H2 得 a^(Δ+1) 阶双边界。增益是实际平面边缘平均，不是所有边界图样一致。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-influence.md#1-model-differences-and-the-hypotheses-actually-used
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-surface-influence.md
+relation_list:
+- type: use
+  target_id: u337-e-bulk-to-directional-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-influence.md#1-model-differences-and-the-hypotheses-actually-used
+  note: 使用 BS16 上包络、精确平均响应另用 BS7–8。
+- type: use
+  target_id: u337-e-plane-conditional-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-influence.md#1-model-differences-and-the-hypotheses-actually-used
+  note: 使用 IF 真正无限平面条件乘积。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-influence.md#1-model-differences-and-the-hypotheses-actually-used
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,80 @@
+id: base2-normalized-mixed-deletion
+kind: conclusion
+title: Mixed observing source along a history
+claim: |-
+  Keep the actual process driven by \(w\), and fix a nonnegative observing source \(h\), with both initial variances positive. For \(s\in\{w,h\}\), write
+  \[
+  V_{s,0}=V_s(H),\qquad
+  \delta_s=q_s(H),\qquad
+  v_{s,j}=\frac{V_s(A_j)}{V_{s,0}},\qquad
+  q_{s,j}=q_s(A_j),\qquad
+  y_{s,j}=\frac{D_s(A_j)}{2V_{s,0}^2}
+         =v_{s,j}^2q_{s,j}.
+  \tag{14}
+  \]
+  Both \(y_{w,j}\) and \(y_{h,j}\) are nonnegative supermartingales by the arbitrary-observing-source annealed theorem. If \(w\) becomes extinct, the actual process is absorbing, even if \(h\) survives. These supermartingale statements remain valid there.
+
+  Fix \(0<a<1\), and set
+  \[
+  \tau_a=\inf\{j\ge0:v_{w,j}<1-a\},
+  \qquad
+  \Delta_{h,j}=V_h(A_j)-V_h(A_{j+1})\ge0,
+  \tag{15}
+  \]
+  with \(\inf\varnothing=\infty\). The event \(j<\tau_a\) is determined by the history through \(A_j\); on it \(v_{w,j}\ge1-a>0\). The inherited mixed switching identity and fourth-cumulant Cauchy–Schwarz inequality on the actual current domain give
+
+  Consequently
+  \[
+  \boxed{
+  E(1-v_{h,m})
+  \le\min\left\{1,\,
+  \frac{m\sqrt{\delta_w\delta_h}}{1-a}
+  +\frac{2m\delta_w}{2a-a^2}\right\}.
+  }
+  \tag{18}
+  \]
+
+  Define \(H_m(d)=d[1+\min\{m,\log(1/d)\}]\) for \(0<d\le1\), and \(H_m(0)=0\). Applying the same maximal argument to \(y_{h,j}\), and using \(1-v_{h,m}^2\le2(1-v_{h,m})\), yields
+  \[
+  \boxed{
+  E\max_{0\le j\le m}q_{h,j}
+  \le\min\left\{1,\,
+  H_m(\delta_h)
+  +\frac{2m\sqrt{\delta_w\delta_h}}{1-a}
+  +\frac{4m\delta_w}{2a-a^2}\right\}.
+  }
+  \tag{19}
+  \]
+  If \(\delta_h=0\), annealed contraction makes every \(D_h(A_j)=0\) almost surely. With the extinction convention, every \(q_{h,j}\) is therefore zero; this exact statement is stronger than retaining the last term on the right of (19).
+
+  For fixed \(a\), the joint conditions
+  \[
+  \delta_{h,N}\longrightarrow0,\qquad
+  m_N\delta_{w,N}\longrightarrow0,\qquad
+  m_N\sqrt{\delta_{w,N}\delta_{h,N}}\longrightarrow0
+  \tag{20}
+  \]
+  make the largest observing defect along the entire history tend to zero in mean and probability. In particular, if \(\delta_{h,N}\le C\delta_{w,N}\) and \(\delta_{w,N}\to0\), the original horizon \(m_N\delta_{w,N}\to0\) suffices for both sources. For unrelated defect rates, the third condition in (20) must be retained.
+
+  The scalar bound is min{1,Ω(d,e)}, Ω(d,e)=(d+2e+√(d²+4de))/2. Sharpness is asserted in its stated nontrivial range under the scalar constraints, not for an Ising realization or optimal actual deletion. The stopped sum includes the deletion that first crosses the threshold, and extinct sources retain the zero convention.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#mixed-observing-source-along-a-history
+- research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#scalar-optimization
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect-review.md
+relation_list:
+- type: use
+  target_id: base2-normalized-deletion
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#mixed-observing-source-along-a-history
+  note: 采用原规范超鞅和方差预算，而非迭代单步常数。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#mixed-observing-source-along-a-history
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

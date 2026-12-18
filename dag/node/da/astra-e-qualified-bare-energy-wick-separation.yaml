@@ -1,0 +1,27 @@
+id: astra-e-qualified-bare-energy-wick-separation
+kind: conclusion
+title: The qualified response estimate forces a bare-energy renormalization cost
+claim: Under the qualified zero conditional-mean statement and the Gaussian candidate, E|E_ν(g)−:Φ²:(g)|²=E|E_ν(g)|²+Var(:Φ²:(g))≥Var(:Φ²:(g))>0. For bounded bond coefficients, any claimed nonzero limit of Cov(M_N²,z_NE_N(b)) requires |z_N|≥cD₄,N^(−1/2)≥c′δ_N^(−1/2), with original V_N bounded. This is a necessary form-factor cost, not existence of such renormalization; centering constants cannot remove it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#5-a-nonzero-form-factor-and-the-required-renormalization-gap
+topic_list:
+- thermal
+verification:
+  status: open_issue
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#1-scales-and-an-audited-finite-input
+  note: The author explicitly derives the response bound from sparse-bond inequality (4) with its CJN Ursell-monotonicity input. That input retains the previously recorded unresolved qualification; finite replay of the archived checker is not a repair. Independent variance and Wick-construction statements are recorded separately.
+relation_list:
+- type: use
+  target_id: astra-e-qualified-energy-gaussian-conditional-mean
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#5-a-nonzero-form-factor-and-the-required-renormalization-gap
+- type: use
+  target_id: astra-e-qualified-bare-energy-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#5-a-nonzero-form-factor-and-the-required-renormalization-gap
+- type: use
+  target_id: astra-e-wick-square-positive-form-factor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#5-a-nonzero-form-factor-and-the-required-renormalization-gap
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

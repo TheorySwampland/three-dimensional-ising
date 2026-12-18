@@ -1,0 +1,34 @@
+id: base2-decoration-upper
+kind: conclusion
+title: Upper hitting comparison
+claim: |-
+  Let \(\widehat n,\widehat m\) be independent sourceless full currents on \(H\), independent of the original experiment. Connectivity in their union includes reflexive connectivity.
+
+  **Proposition 1.** For every deterministic query set \(T\subset V(H)\),
+
+  \[
+   \boxed{
+   \mathbb P(\mathcal A\cap T\ne\varnothing\mid r)
+   \le \mathbb P_H^{\varnothing,\varnothing}
+         (S\longleftrightarrow T).
+   }
+   \tag{3}
+  \]
+
+  This is a hitting comparison for every query set. No stochastic domination for arbitrary increasing events is asserted.
+
+  Averaging the conditional comparison gives F_u²/V≤Σ_vG_H(u,v)²q_v. Conditional first-moment control and the augmented second-moment bound also give the direct native-mass quantile (9a). The full original record keeps the deleted-domain first vacuum, independent even crossing counts and the second full-domain vacuum; no arbitrary increasing-event domination is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#upper-hitting-comparison
+- research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#native-bubble-convolution
+- research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#direct-mass-quantile-at-the-original-coupling
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-positive-gaussian-completion-rank-trace
+kind: conclusion
+title: Retaining a positive Gaussian source strengthens the completion rank bound
+claim: If a PSD matrix A has nonpositive off-diagonal entries and A⪰uuᵀ with u strictly positive, then A is positive definite and tr A≥(Σu_i)². For a posterior-FKG Gaussian completion Q⪰vvᵀ of a positive overlap readout on a finite induced cubic graph, rank Q≥max{|V₀|,|V₁|} and tr Q≥(Σ_V₀v_i)²+(Σ_V₁v_i)². Every independent set also lower-bounds rank. Zero-weight sites are excluded; the two principal ranks are not added.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-gaussian-completion.md#2-a-positive-source-removes-the-singular-m-matrix-exception
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-gaussian-completion.md#5-checks-and-self-review
+  note: Exact rational matrices check Gaussian completion dominance, ranks, trace, matching contrasts and zero-source support conventions on finite cubic boxes. This is author self-review with finite regression, not independent review.
+relation_list:
+- type: use
+  target_id: astra-e-cubic-posterior-fkg-rank-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-gaussian-completion.md#1-information-preserving-gaussian-completion
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

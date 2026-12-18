@@ -1,0 +1,23 @@
+id: u332-l-balanced-radial-classification
+kind: conclusion
+title: Bounded balanced radial response and its thermodynamic coefficient
+claim: Theorem 3 assumes NRC1–NRC3 and sup_(L≥L_b) sup_(x∈Λ_L)|η_(L,x)|≤K<∞. If m_b=0, then sup_(L≥L_b)|K_L(b)|<∞. If in addition η_(L,x)→η(x) for every fixed x, the limit is K_∞(b;η)=Σ_(x≠y)u_∞(x)u_∞(y)w(x−y)+Σ_x u_∞(x)²{m₀−η(x)} (NRC14), where w(z)=(2/g)B(G_∞(z)/g) and m₀=−(2/g)Σ_(z≠0)(G_∞(z)/g)B(G_∞(z)/g). Both quadratic sums and the scalar defining m₀ are absolutely convergent. Bounded jets without a pointwise limit give the uniform bound, without an asserted coefficient limit. Under the uniformly bounded second-jet hypothesis, a fixed finite source has a uniformly bounded second variance response if and only if its total mass is zero. For nonzero mass the source retains the single-site L log L leading term multiplied by (Σb)². This is the specified killed-Gaussian radial path, not the Ising two-point function, and the source support is fixed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/balanced-source-radial-curvature.md#4-absolute-summability-and-the-balanced-thermodynamic-coefficient
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/balanced-source-radial-curvature.md#5-nonzero-total-source-mass-retains-the-llog-l-term
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/balanced-source-radial-curvature.md#1-result-relation-to-p337-and-the-exact-model
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-balanced-source-radial-curvature.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-curvature.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/balanced-source-radial-curvature.md#4-absolute-summability-and-the-balanced-thermodynamic-coefficient
+  note: 采用 RC6 完整二阶协方差系数及 RC19–25 killed Gaussian Green 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

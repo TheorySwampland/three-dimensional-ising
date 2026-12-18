@@ -1,0 +1,21 @@
+id: u3310-gaussian-gram-buffered-spectrum
+kind: conclusion
+title: The Gaussian Gram comparison gives buffered spectral counts
+claim: With δ_a=‖K_a−K_a^G‖op and N_A(t) counting eigenvalues strictly above t, N_{K_a}(t+δ_a)≤N_{K_a^G}(t)≤N_{K_a}(t−δ_a) for t>δ_a. The retained count is bounded by products of the original one-particle reflection eigenvalues with that buffer. At the moving GT threshold aζ_a², ε_a(g)=o(a²ζ_a⁴) suffices for δ_a=o(aζ_a²), but neither a vanishing deficit alone nor that small norm difference controls an unbuffered sharp projector or the actual signed stress vector.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response.md#4-what-the-comparison-does-and-does-not-say-about-the-spectrum
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-gaussian-pair-gram-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response.md#4-what-the-comparison-does-and-does-not-say-about-the-spectrum
+  note: GG15–17 use the operator discrepancy controlled by GG13.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

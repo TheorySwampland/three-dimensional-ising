@@ -1,0 +1,46 @@
+id: base-marked-bridge-susceptibility
+kind: conclusion
+title: Susceptibility response as marked-bridge density
+claim: |-
+  There is an exact version of the support mass transport before the critical limit. For \(\beta<\beta_c\), write \(\chi_\beta=\sum_xG_\beta(x)\). Let \(\rho_{\beta,u}\) sample a partner \(X\) with probability \(G_\beta(u,X)/\chi_\beta\), then sample an original current with sources \(\{u,X\}\). Repeated labels mean the empty source set. The source correlation factors cancel in the Palm identity, so
+
+  Let \(\mathcal B_{X,Y}\) be the support bridges whose deletion separates \(X\) from \(Y\), put \(L=|\mathcal B_{X,Y}|\), and let \(b_\beta\) be their expected number incident to the root under \(\widehat\mu_{\beta,0}\). Finite-component mass transport gives
+
+  The exact susceptibility derivative formula in [Panis, Section 4.1, equation (4.4)](https://arxiv.org/abs/2406.15243v2) states \(-d\chi_\beta^{-1}/d\beta=6q_\beta\). Its switching proof applies here in dimension three; the later localization lemma is the step that assumes \(d>4\). Consequently
+
+  \[
+  \boxed{
+  -\frac{d\chi_\beta^{-1}}{d\beta}
+  =\frac{b_\beta}{\sinh(2\beta)}
+  =\frac{2}{\sinh(2\beta)}
+   \mathbb E_{\widehat\mu_{\beta,0}}\frac{L}{|C|}.}
+  \tag{17}
+  \]
+
+  This identifies the susceptibility response with an actual marked-bridge density, rather than with the unweighted number of bridges in a large component.
+
+  Panis's near-critical local IIC convergence, Theorem 3.1, still gives only
+
+  \[
+  \limsup_{\beta\uparrow\beta_c}q_\beta\le\theta.
+  \tag{18}
+  \]
+
+  Indeed, global avoidance is contained in avoidance using any fixed box. Pass to the IIC for that local event and then increase the box. In particular, \(\theta=0\) implies \((\beta_c-\beta)\chi_\beta\to\infty\), by integrating (17). To deduce the mean-field asymptotic from \(\theta>0\), one would need the additional lower control on \(b_\beta\); if \(b_\beta\to b=6\sinh(2K)\theta\), the integration would give \(\chi_\beta\sim[6\theta(\beta_c-\beta)]^{-1}\). That convergence is not proved here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#exact-susceptibility-reformulation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#verification
+relation_list:
+- type: use
+  target_id: base-iic-support-mass-transport
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#exact-susceptibility-reformulation
+  note: 把支持换根推广到保留搭档标记的次临界有限质量律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

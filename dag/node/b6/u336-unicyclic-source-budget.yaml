@@ -1,0 +1,25 @@
+id: u336-unicyclic-source-budget
+kind: conclusion
+title: 异质单环图的统一源预算
+claim: 有限自由零场铁磁图每个正边连通分量至多一环，任意非负原源及观察子集，UC3 给障碍/非负线性/对角最优量 O_I≤32δ；单环乘积 P 时可用32/(1+P)^4，树保留2。θ=1/6 的规范 logistic 位有 Cov(f,g|Y)≤−δ/9，并捕获固定比例最优线性信号；未证明 O 下界 δ、旧 θ=1/3 或多环临界推广。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-linear-unicyclic-budget.md#1-original-model-and-result
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-linear-unicyclic-review.md
+relation_list:
+- type: use
+  target_id: u336-forest-linear-source-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-linear-unicyclic-budget.md
+  note: UC6 采用未规范化森林源预算。
+- type: use
+  target_id: u336-positive-linear-diagonal-duality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-linear-unicyclic-budget.md
+  note: UC2–4 与 UC20–23 采用 VO 等价和尾界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

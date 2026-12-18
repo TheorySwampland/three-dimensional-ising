@@ -1,0 +1,25 @@
+id: u335-accepted-variable-cost-truncation
+kind: conclusion
+title: 保留 W² 接受权的可变阈值成本截断
+claim: 原接受记录的非负成本 f≤C(K)，用依第一历史及空间位置的对数阈值约束第二内部偶分量，可使坏事件未归一费用≤ε(1−r)，无需 E|K| 有界或逆接受率。适用于 log W/逐点域费用；梯形图即使偶分量全单点仍有 log W≥m log coshβ，故剩余奇路径/短桥平均费用未消失。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-cost-response.md#4-原-w²-平均中的成本截断
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-cost-review.md
+relation_list:
+- type: use
+  target_id: u335-accepted-even-component-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-cost-response.md#4-原-w²-平均中的成本截断
+  note: 采用逐空间点指数尾和可和阈值。
+- type: use
+  target_id: u335-same-domain-deletion-fourth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-cost-response.md#4-原-w²-平均中的成本截断
+  note: 保留 AD45 的部分域 W² 换律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u334-n9-dimension-free-gaussian-gain-certificate
+kind: conclusion
+title: A positive mixed fourth defect gives a dimension-free microscopic gain
+claim: 'For positive spin coefficients X,h, ||C||≤1, EX²≤V, and 0<||h||²≤n_+, assume A=−kappa_4(X,T(h),T(h),T(h))≥a0>0. WT17 gives an explicit score gain over the complete microscopic Gaussian linear predictor at least a0²alpha³/(480 n_+³) for 0<alpha≤min(1,a0/(32sqrt(V)n_+^(3/2))). Constants are independent of the number of observed sites. The estimate uses the actual finite cubic variance and retains the signed −alpha²A1 contribution; no such positive critical amplitude is established. Under the same assumptions, the credited positive-source fourth-defect inequality gives WT20: −kappa_4(X⁴)≥a0^4/(8n_+^6).'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md#4-a-dimension-free-sufficient-lower-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md#5-a-mixed-defect-forces-a-pure-magnetic-fourth-defect
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-weak-noise-transfer.md
+relation_list:
+- type: use
+  target_id: u334-n9-microscopic-gaussian-cubic-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md#4-a-dimension-free-sufficient-lower-bound
+- type: use
+  target_id: u332-e-positive-source-fourth-holder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md#5-a-mixed-defect-forces-a-pure-magnetic-fourth-defect
+  note: WT19 is the one-positive-source/three-equal-positive-sources specialization of the existing fourth-cumulant Holder object; WT20 is the normalization consequence recorded here.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

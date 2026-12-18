@@ -1,0 +1,32 @@
+id: defect-hub-occupation-divisor
+kind: conclusion
+title: Occupation normalization
+claim: |-
+  Positive averaging in (6) has unit mass at each source tuple. Replacing it by an unnormalized hub sum changes the required inequality. The exact tree calculation in [hub-current-bound.md](../msg/hub-current-bound.md) shows why a universal local bubble divisor cannot justify that change.
+
+  Take a length-\(L\) core path, two source leaves attached at each end, and a fixed edge parameter \(t=\tanh K\in(0,1)\). Its four-point deficit satisfies
+
+  \[
+  \frac{Q}{2}=t^{2L+4},
+  \qquad
+  \prod_{i=1}^4G(x_i,u_k)=\frac Q2
+  \quad(0\le k\le L).
+  \tag{21}
+  \]
+
+  Every one of the \(L+1\) core hubs saturates the lower seed. Thus a universal bound \(Q\ge(2/B)\sum_k\prod_iG(x_i,u_k)\) must pay \(B\ge L+1\), although \(\sup_z\sum_wG(z,w)^2\) stays bounded at this fixed coupling.
+
+  For the actual two sourced currents the joining probability is \(t^{2L}\). Adding an independent vacuum current to each source current changes the component-intersection probability to \(t^{2L}[1+L(1-t^2)]\), and their expected overlap count on the core is \((L+1)t^{2L}\). These exact factors retain the distinction between physical joining, augmented intersection, and occupation. The analogous augmented-current obstruction is already recorded in the neighboring [scale-transfer note, Section 4](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md); the new use here is the simultaneous saturation of all hub seeds. This finite tree does not model the full critical cubic state. It rules out a graph-uniform shortcut to escaping (6).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/packet-amplification-budget.md#occupation-normalization
+- research/critical-3d-ising-conformal-limit-defect/msg/hub-current-bound.md
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/packet-amplification-budget.md#scope-and-verification
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

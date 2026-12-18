@@ -1,0 +1,25 @@
+id: defect-line-response-continuity
+kind: conclusion
+title: 行 covariance 连续性和中心化无限插入
+claim: 固定行外背景、任意 admissible 行 profiles k,k′，energy covariance ℓ² 算子有统一 O(δ log(e/δ)) modulus，δ=||k′−k||∞。平方可和 admissible 增量 d 的 mean response 是式 (14) 的 norm-convergent 积分，实际 Gibbs density 为 exp(X_d−Ψ_k(d)) 的中心化无限插入；式 (16)、(20) 给定量线性/二次误差。后续三阶定理加强 modulus，原构造仍有效。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-response-continuity.md#covariance-operator-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/line-response-continuity-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-coupling-equivalence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-response-continuity.md#covariance-operator-theorem
+  note: 使用 ℓ² coercivity、等价性及有限 density 极限。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-response-continuity.md#covariance-operator-theorem
+  note: 使用固定阶 clock response 的第三 cumulant 估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: astra-l-gaussian-query-root-resummation
+kind: conclusion
+title: The actual source-hit majorant has a two-query-root Gaussian resummation
+claim: For each actual post-query graph D, QP15 samples a single sourced current from q by Q^w_D,q(dz,dn)=[w_zG_D(q,z)/F_D,w(q)]P_D^(q△z)(dn), F_D,w(q)=Σ_zw_zG_D(q,z). QP16 expresses X_hit exactly using two independent such laws at u and v, with factor F_D,w(u)F_D,w(v), the original prefix weight w_aw_bt^(n+1)ζ²s₂/V², and E[H_D,S{c_k(X₁,X₂)+c_k(X₂,X₁)}]. Both ordered coefficients remain because the original target-dependent mask and r₀ differ under exchange. The auxiliary four-source normalizer cancels, while G₀Lr₀/s′, the actual second source and the exterior feasibility square remain. Each fixed-prefix term is finite; the outer nonnegative sum may be infinite.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md#3-the-four-source-split-into-the-two-cross-pairings
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md#4-critical-passage-and-the-full-gaussian-target-sum
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p47-capped-localization-and-source-hit.md
+  note: 'P47 QP15–16: exact original coefficients and two ordered pairings, not a vanishing upper estimate.'
+relation_list:
+- type: use
+  target_id: astra-l-query-root-no-hit-loss-split
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md#4-critical-passage-and-the-full-gaussian-target-sum
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

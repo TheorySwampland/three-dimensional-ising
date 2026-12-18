@@ -1,0 +1,29 @@
+id: defect-parity-charged-leg-response
+kind: conclusion
+title: 完整 Gram charged-trial 响应与多项式积分捕获
+claim: 原四源独立权、完整 positive Gram norm 的三个辅助 charge shifts 给 (D_b s_R)²≤3(D_b c̄_R)(D_b a_R)，适用所有有限非负 physical edge field b，保留零导数情形及原 normalizer。原 cooling staircase 的明确 z_R≤δ_R 满足 ∫z_R≥cR⁻⁶，捕获实际 integrated response 的比例≥cR⁻⁷；不将捕获移到 u=0 或证明 continuum 正幅度。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md#original-weighted-response-inequality
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-charged-leg-certificate-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md#original-weighted-response-inequality
+  note: 采用实际 common parity Gram construction。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md#original-weighted-response-inequality
+  note: 采用原 source normalization。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md#original-weighted-response-inequality
+  note: 采用原固定窗口与不变 thermal staircase barrier。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: u332-e-local-odd-polynomial-moment-budget
+kind: conclusion
+title: Signed local odd fields have oscillation-based moment and amplitude bounds
+claim: In the prescribed free infinite state, a fixed local odd O with A_O equal to the sum of its half coordinate oscillations satisfies E|Σ_xw_xτ_xO|^(2m)≤(2m−1)!!A_O^(2m)[Σ_(x,y)|w_x||w_y|G(x−y)]^m for signed summable weights, with the corresponding Gaussian mgf bound. At the reference spin normalization every fixed finite Lp norm is bounded by C_p A_O times a common Schwartz seminorm. Also |L(O)|≤A_O and A_(O−L(O)σ_0)≤2A_O. For majority on m spins, A=m and 1/m≤L≤m give polynomial normalized-observable and residual costs m² and m²+1. These are moment bounds, not a growing-support IIC cancellation rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md#4-passage-to-the-free-infinite-state-and-weighted-local-fields
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md#5-projection-amplitudes-and-block-majority
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lipschitz-moments-source-audit.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lipschitz-moments-full-sequence.md
+  note: The final signed-weight, infinite-free-state, amplitude and majority consequences were reviewed.
+relation_list:
+- type: refer
+  target_id: u332-e-majority-absolute-coefficient-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md#5-projection-amplitudes-and-block-majority
+  note: The earlier exponential absolute-coefficient calculation remains valid; this is the explicit alternative polynomial bound, not a retraction.
+- type: refer
+  target_id: u332-e-symmetric-growing-block-error
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md#5-projection-amplitudes-and-block-majority
+  note: The source retains the macroscopic convolution obstruction even when oscillation constants are uniformly bounded.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

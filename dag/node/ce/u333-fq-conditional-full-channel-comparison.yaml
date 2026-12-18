@@ -1,0 +1,21 @@
+id: u333-fq-conditional-full-channel-comparison
+kind: conclusion
+title: Complete erasure and Gaussian gains compare after the same initial record
+claim: Under NI’s admissible initial O, let deterministic real Φ satisfy|Φ(σ)−Φ(τ)|≤Σ_xb_x|σ_x−τ_x|, b≥0, and put A_i=Σ_xb_xG_xi. Additional independent complete erasure flags have0≤π_i≤1/2 and matched Gaussian precisions s_i=π_i/(1−π_i). Their increments beyond O obey −Σ_iπ_is_iA_i²≤J_E(Φ|O)−J_G(Φ|O)≤Σ_iπ_iA_i²r_i+2Σ_iπ_iA_i²β_i, β_i=Σ_(j≠i)π_jG_ij² (NI10). Both experiments retain the same O and all failure flags, and the initial energy cancels exactly. No centered-target assumption or independence among the conditional half-jump, background and magnetization is imposed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-native-initial-magnetization.md#ni3-full-erasuregaussian-comparison-after-an-initial-observation
+source_label: NI3
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weighted-native-initial-magnetization.md
+relation_list:
+- type: use
+  target_id: u333-fq-weighted-initial-observation-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-native-initial-magnetization.md#ni3-full-erasuregaussian-comparison-after-an-initial-observation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

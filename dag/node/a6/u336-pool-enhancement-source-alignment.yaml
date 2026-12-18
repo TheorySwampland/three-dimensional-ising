@@ -1,0 +1,34 @@
+id: u336-pool-enhancement-source-alignment
+kind: conclusion
+title: The PE enhancement aligns with the earlier terminal and survivor terms
+claim: At the same original λVh denominator, 0≤P_QPF−P_PE≤2L_j. The PE11 expression consists of FCC's four-distinct term plus nonnegative three-label collision contributions. For the complete enhancement and PCR's augmented diagonal D and four-distinct coefficient F, −L_j≤E_j−(D+F)≤ε_R, hence |E_j−(D+F)|≤L_j+ε_R, which vanishes under the intersecting hypotheses. These source-comparison deductions supply no positive response or new IRM family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-pool-enhancement/postfreeze-peer-comparison.md
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-pool-enhancement/postfreeze-peer-comparison.md
+  note: 独审过程中的N1来源比较；不覆盖作者另写PC文件。
+relation_list:
+- type: use
+  target_id: u336-raw-product-pool-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-pool-enhancement/postfreeze-peer-comparison.md
+  note: N1 §3–4 使用PE9/11/15及其same-family rawbaseline上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-unit-pool-collisions-and-two-surviving-responses.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-pool-enhancement/postfreeze-peer-comparison.md
+  note: N1 §2–4直接读取PCR完整原分母两survivor误差。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-certificate-decay-and-four-component-pool-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-pool-enhancement/postfreeze-peer-comparison.md
+  note: N1 §3读取FCC17并逐项区别four-distinct与three-label collision。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-q-prefix-feedback-and-whole-pool-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-pool-enhancement/postfreeze-peer-comparison.md
+  note: N1 §3采用QPF terminal pair term，保留其既有归一化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

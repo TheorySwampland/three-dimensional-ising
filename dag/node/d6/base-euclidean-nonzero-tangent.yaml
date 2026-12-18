@@ -1,0 +1,90 @@
+id: base-euclidean-nonzero-tangent
+kind: conclusion
+title: A nonzero Euclidean Ising tangent
+claim: |-
+  Use the fixed model in the problem, and write
+
+  \[
+  G(x)=\langle\sigma_0\sigma_x\rangle_{\beta_c}^{\mathrm f},
+  \qquad
+  \chi_N=\sum_{|x|_\infty\le N}G(x),
+  \qquad Q=[-1,1]^3.
+  \tag{1}
+  \]
+
+  There are integers \(N_j\to\infty\) for which
+
+  \[
+  Y_j(f)=\frac{1}{\sqrt{N_j^3\chi_{N_j}}}
+  \sum_{x\in\mathbb Z^3}\sigma_xf(x/N_j)
+  \tag{2}
+  \]
+
+  converges in law in strong \(\mathcal S'(\mathbb R^3)\), and every mixed Schwartz moment converges along the same sequence. Its limit \(Y\) is centered, nonzero, and Euclidean invariant. Its covariance has no contact term and is a continuous function away from zero, with
+
+  \[
+  \mathbb E[Y(f)Y(g)]
+  =\iint f(x)g(y)C(y-x)\,dx\,dy,
+  \qquad
+  \int_Q C(x)\,dx=1.
+  \tag{3}
+  \]
+
+  The law is reflection positive for every affine plane, and all polynomial Schwartz moments cluster under large translations. The following dichotomy is sufficient for the construction. Define only the upper growth rate
+
+  * If \(\rho<2\), the selected covariance can be chosen with
+      \[
+      C(x)\le A
+      \begin{cases}
+      |x|^{-3/2},&0<|x|\le1,\\
+      |x|^{-v},&|x|\ge1,
+      \end{cases}
+      \qquad 1<v<3/2.
+      \tag{5}
+      \]
+      Its integrable radial tail permits bounded point insertions and the all-order rotation bootstrap.
+  * If \(\rho=2\), a selected field is exactly the massless Gaussian field with covariance
+      \[
+      C(x)=\frac{1}{I_Q|x|},
+      \qquad
+      I_Q=\int_Q\frac{du}{|u|}.
+      \tag{6}
+      \]
+      In particular, for real \(f\in\mathcal S\), its characteristic functional is
+      \[
+      \mathbb E e^{iY(f)}
+      =\exp\left[-\frac{1}{2I_Q}
+      \iint\frac{f(x)f(y)}{|x-y|}\,dx\,dy\right].
+      \tag{7}
+      \]
+
+  The infrared bound gives \(\rho\le2\), so these cases exhaust the possibilities. The second statement is conditional on the equality in (4); the proof does not assert that this equality occurs in the three-dimensional Ising model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#retained-exact-model-input
+  note: 使用强 S′ 紧性与全矩。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#retained-exact-model-input
+  note: 使用径向正质量表示。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#the-strictly-subquadratic-branch
+  note: 可积尾部支使用全阶旋转归纳。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#retained-exact-model-input
+  note: 采用完整多项式 OS 圆谱锥。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

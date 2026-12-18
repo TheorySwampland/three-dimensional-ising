@@ -1,0 +1,24 @@
+id: u333-fi2-co-bounded-trial-overlap-residual
+kind: conclusion
+title: Overlapping sixth cumulants vanish on bounded sparse cubic trials
+claim: Assume the actual planar power upper bound(P) with1<p<2 and independent masks π_(a,z)≤Cπa^(2−p) on a fixed window. Every possibly mask-dependent, spin-independent cubic trial satisfying |t_(a,B,S)|≤C_ta^(3p/2) has E_B||U_ov t||²≤Ca^p, uniformly in the free outer box and all real meshes. The overlap operator has every fixed mask moment bounded. The coefficient condition is not known for the optimized predictor, and disjoint triples remain outside this theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/overlapping-sixth-cumulants.md#1-same-law-variables-source-records-and-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-overlapping-sixth-cumulants.md
+relation_list:
+- type: use
+  target_id: u333-fi2-co-overlap-sixth-majorant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/overlapping-sixth-cumulants.md#6-from-the-actual-sparse-row-tail-to-an-annealed-squared-residual
+- type: refer
+  target_id: u333-fq-complete-sixth-overlap-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/overlapping-sixth-cumulants.md#7-volume-order-and-remaining-scope
+  note: This pays the nonempty-overlap strata and bounded-trial residuals; the registered full U₆ matrix gap also contains the disjoint part across the whole1<p<2 range.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

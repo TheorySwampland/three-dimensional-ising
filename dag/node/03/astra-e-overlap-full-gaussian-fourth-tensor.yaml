@@ -1,0 +1,21 @@
+id: astra-e-overlap-full-gaussian-fourth-tensor
+kind: conclusion
+title: The complete noisy overlap has the same fourth-cycle budget
+claim: For the full coordinate output Y_s=√sX+Z, κ₄(Y_s)=s²U and ||κ₄(Y_s)||F²≤36s⁴tr(C⁴). Whitening by (I+sC)^−1/2 or any deterministic contraction retains this bound. It controls neither arbitrary nonlinear predictors nor the mixed cumulant with the extra M²−V source insertion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-fourth-cycle-control.md#2-the-complete-gaussian-output-without-selecting-finitely-many-probes
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-fourth-cycle-control.md#4-verification-and-scope
+  note: Exact finite spin/replica checks cover all ordered fourth cumulants, Frobenius trace and signed operator certificates, full Gaussian outputs, and finite lattice-kernel formulas; the all-size lattice estimate is analytic.
+relation_list:
+- type: use
+  target_id: astra-e-overlap-fourth-cumulant-cycle-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-fourth-cycle-control.md#2-the-complete-gaussian-output-without-selecting-finitely-many-probes
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

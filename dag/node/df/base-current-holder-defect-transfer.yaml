@@ -1,0 +1,68 @@
+id: base-current-holder-defect-transfer
+kind: conclusion
+title: Finite Hölder comparison of fourth defects
+claim: |-
+  Let \(V\) be a finite graph with free boundary, zero field, and ferromagnetic couplings \(K_e\). Fix
+
+  \[
+  M=\sum_x f_x\sigma_x,\qquad f_x\geq0,\qquad f\not\equiv0,
+  \qquad \chi_J=\mathbb E_JM^2,\qquad U_J=-\kappa_{4,J}(M).
+  \]
+
+  Compare \(K\) with \(L\leq K\). Require \(L_e>0\) on every changed edge; unchanged zero edges are allowed. Put
+
+  \[
+  \lambda_e=\log(K_e/L_e),\qquad K_e(t)=K_e e^{-t\lambda_e},\qquad t\geq0,
+  \tag{1}
+  \]
+
+  and set \(\lambda_e=0\) on unchanged zero edges. Thus \(K(0)=K\), \(K(1)=L\), and every \(K(t)\leq K\). Write \(G_K(a,b)=\mathbb E_K\sigma_a\sigma_b\), and define
+
+  \[
+  \begin{split}
+  D_K(\lambda)={}&\sum_e\lambda_e^2K_e\\
+  &+\sum_{e=\{a,b\},\,d=\{c,d'\}}
+  \lambda_e\lambda_dK_eK_d
+  \bigl[G_K(a,c)G_K(b,d')+G_K(a,d')G_K(b,c)\bigr].
+  \end{split}
+  \tag{2}
+  \]
+
+  The double sum is over ordered edge pairs, including the diagonal. The letter \(d'\) is a vertex label, distinct from the edge index \(d\). All terms are nonnegative.
+
+  Normalize every fourth defect by the same upper-coupling variance:
+
+  \[
+  u_J=\frac{U_J}{\chi_K^2}.
+  \]
+
+  Then, for every real \(q>1\),
+
+  \[
+  \boxed{u_L\leq2^{1/q}u_K^{1-1/q}
+  \exp\bigl((q-1)D_K(\lambda)\bigr).}
+  \tag{3}
+  \]
+
+  In particular,
+
+  \[
+  \boxed{u_L\leq
+  2\exp\!\left[-\left(\sqrt{\log(2/u_K)}
+  -\sqrt{D_K(\lambda)}\right)_+^2\right].}
+  \tag{4}
+  \]
+
+  When \(u_K=0\), equation (3) directly gives \(u_L=0\). Formula (4) is interpreted by this limit. When \(D_K(\lambda)=0\), take \(q\to\infty\) in (3).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md#finite-comparison
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md#limitation-and-review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

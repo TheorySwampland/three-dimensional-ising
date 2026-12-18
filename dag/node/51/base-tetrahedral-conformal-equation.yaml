@@ -1,0 +1,75 @@
+id: base-tetrahedral-conformal-equation
+kind: conclusion
+title: Tetrahedral vertex equation
+claim: |-
+  Consider four points forming a nondegenerate tetrahedron, and put
+
+  \[
+  s_{ij}=|x_i-x_j|^2\qquad(i<j).
+  \tag{23}
+
+  Nondegeneracy means \(G(s)>0\), an open condition on six independent variables. A smooth local choice of a Gram square root reconstructs a representative. Orthogonal invariance, including reflections, therefore gives a single-valued analytic function \(F\) on this open tetrahedral length domain with \(S_4(x)=F(s)\).
+
+  Define four commuting vertex Euler operators and their weighted versions by
+
+  \[
+  \mathcal L_i=\sum_{j\ne i}s_{ij}\partial_{s_{ij}},
+  \qquad E_i=\mathcal L_i+\Delta,
+  \qquad i=1,\ldots,4,
+  \tag{25}
+  \]
+
+  where \(s_{ij}=s_{ji}\) denotes the same coordinate. Scale covariance gives
+
+  \[
+  \sum_i E_iF
+  =4\Delta F+2\sum_{i<j}s_{ij}\partial_{s_{ij}}F=0.
+  \tag{26}
+  \]
+
+  \[
+  \boxed{\quad (K_\mu S_4)(x)
+  =2\sum_{i=1}^4x_{i\mu}E_iF(s).\quad}
+  \tag{28}
+  \]
+
+  The four columns \((1,x_i)\in\mathbb R^4\) are independent for a nondegenerate tetrahedron. Equations (26) and (28) prove
+
+  \[
+  \boxed{\quad KS_4=0
+  \quad\Longleftrightarrow\quad
+  E_iF=0\quad(i=1,\ldots,4).\quad}
+  \tag{29}
+  \]
+
+  Thus similarity covariance supplies one linear combination of four vertex equations; three independent equations remain. This is a statement on a dense open set of separated configurations. If the equations are proved there, the smoothness of \(KS_4\) extends its vanishing to every separated four-point configuration, including planar ones. Equation (22) then extends the Ward identity distributionally through collisions.
+
+  the local solution of all four vertex equations has the form
+
+  \[
+  F(s)=(s_{12}s_{34})^{-\Delta}\mathcal G(u,w).
+  \tag{32}
+  \]
+
+  This local characterization does not assume that arbitrary vertex rescalings remain inside the tetrahedral domain. Only small rescalings in its open interior enter the differential statement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#tetrahedral-vertex-equation
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#setting
+  note: 采用分离配置解析性。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#setting
+  evidence_location: research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#setting
+  note: 欧氏及完整尺度协变的既存场。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

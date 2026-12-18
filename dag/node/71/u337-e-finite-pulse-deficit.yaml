@@ -1,0 +1,25 @@
+id: u337-e-finite-pulse-deficit
+kind: conclusion
+title: A finite magnetic pulse measures the fourth deficit
+claim: For a positive variance-one Ising source, change the initial law by e^(hY)/Z(h) and then evolve with the original zero-field heat bath. With m(h,t), ρ(t), p(t)=1−ρ(t), and D as in MR1, D/[6(1+h²/2)]−2√p(t) ≤ [hρ(t)−m(h,t)]/h³ ≤ D/6+2√p(t) for 0 < h ≤ 1 and t ≥ 0. The constants are uniform, and the same statement holds for each fixed nonnegative ℓ¹ source in the prescribed infinite critical free state. The pulse relaxation curve is the survival function of the zero-bias-chord tilted time law in MR4.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mixed-response.md#1-outcome
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/mixed-response-review.md
+relation_list:
+- type: use
+  target_id: u337-e-positive-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mixed-response.md#1-outcome
+  note: 采用原正源律与均匀 chord，MR4 不以配置端点替代 chord。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/zero-spectrum.md#exact-ising-object
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mixed-response.md#1-outcome
+  note: MR11、MR21 使用 Lee–Yang canonical product。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: base3-boundary-record
+kind: conclusion
+title: Positive defect on record scales
+claim: If H_*<∞, then for each fixed 1<η<3/2, liminf_{N→∞, N∈E_η}δ_N≥c_{η,a₀,κ}/(1+H_*)>0. The positive lower-density conclusion is available when 1<η<4/3. No exponent for G, regular variation, or constant pure-power amplitude is assumed. Under H_*<∞, these same record scales yield a non-Gaussian variance-normalized field subsequential limit. This requires no prescribed critical exponent and does not establish a fixed pure-power normalization, uniqueness or conformal covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/boundary-record.md#conditional-positive-defect
+- research/critical-3d-ising-conformal-limit-3/work/boundary-record.md#field-consequence-and-unresolved-input
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: base3-current-route-block
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-record.md#conditional-positive-defect
+  note: 原稿式 (13) 使用分块证书。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-record.md#conditional-positive-defect
+  note: 明确继承 GRC3、GRC6–8 的纪录尺度族及密度。
+- type: refer
+  target_id: astra-gap-boundary-window-boundedness
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-record.md#field-consequence-and-unresolved-input
+  note: The non-Gaussian tangent consequence remains conditional on this exact wired-response estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

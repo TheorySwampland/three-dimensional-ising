@@ -1,0 +1,26 @@
+id: u335-b26-adapted-star-response
+kind: conclusion
+title: 有限适配星图的完整及累计响应预算
+claim: 对非负原源、qF≤w、ρ≤1 的有限铁磁星图及任意观测子集，B26.10 给每个终点移动源 Q₄^eff(T,u;I)≤4024J_(3,I) 和累计预算≤4024J_(3,I)。于是 N_I(T)/(T³V)≤4024e^{T²/2}(1−T)⁻²J_(3,I)，也可用 PP 得4024(1−T)⁻³J_(3,I)。原方差与原实验保留；该有限星图结论不关闭原格点PF18、PM22或CV28。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-26.md#5-共同叶率的1030以及有限适配族的响应结论
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-26.md#7-独审来源与本unit写入安全
+  note: B26.10–11及原方差、源顺序与PM/PP系数的完整独立短推论核查。
+relation_list:
+- type: use
+  target_id: u335-sw-weighted-star-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-26.md#5-共同叶率的1030以及有限适配族的响应结论
+  note: B26.10将SW未归一化定理用于PM确定性有效源，原方差保留。
+- type: use
+  target_id: u335-pm-integrated-fourth-conversion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-26.md#5-共同叶率的1030以及有限适配族的响应结论
+  note: B26.11使用已付PM有限窗转换。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,33 @@
+id: defect-finite-cylinder-kink-gluing
+kind: conclusion
+title: Periodic kink pressure in a finite free cylinder
+claim: |-
+  For an ordinary periodic word of actual slice fields with r blocks, let every cyclic overlap b_i=⟨χ_{j_i},χ_{j_{i+1}}⟩ be at least a>0, and require ρ^N_i≤a²/8. For the normalized period product 𝕄, |log r(𝕄)−∑i log b_i|≤(3/a²)∑iρ^N_i. The actual pressure per superperiod is ∑iN_i log Λ_{j_i}+log r(𝕄); its excess cost after subtracting plateau pressures is nonnegative and differs from the cyclic interface-cost sum by the displayed error. This is a finite-free-width statement and makes no self-adjoint gap claim for the nonsymmetric period product.
+
+  Sharp physical interfaces use S_i=B^(1/2)D_iB^(1/2) with the same positive vertical B, retaining each plateau pressure and actual closing sign field. At fixed transverse W, adjacent Perron overlaps≥a>0 and ρ^(N_i)≤a²/8 give |−log Z_W−Σ_interfaces[−log overlap]|≤(3/a²)Σ_iρ^(N_i). If the dwell errors are summable, the sparse interaction remainder converges with tail at most (3/a²)Σ_(i≥k)ρ^(N_i). This is not an arbitrary dense-word formula or an infinite-width limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md#periodic-kink-pressure
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md#cylinder-and-local-affinity
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md#actual-sharp-product
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md#controlled-gluing
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md#sparse-interaction-remainder
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md#scope-and-review
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cylinder-kink-response-review.md
+relation_list:
+- type: use
+  target_id: defect-finite-cylinder-signed-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md
+  note: 采用 full signed norm gap。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity.md#general-local-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md
+  note: 采用不同压力也有效的局部 Perron affinity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

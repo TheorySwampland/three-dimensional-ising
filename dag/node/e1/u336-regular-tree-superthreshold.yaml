@@ -1,0 +1,20 @@
+id: u336-regular-tree-superthreshold
+kind: conclusion
+title: Fixed-parameter regular-tree depth asymptotics
+claim: For the regular-tree leaf source with b^(−3/4)<t<b^(−1/2), set λ=bt, α=bt² and γ=b³t⁴. Equations (T28)–(T32) give δ_h∼[k_*/(2c²)]α^(2h)→0 and Var(f_h)/δ_h→1+4N_V/N_K. At b=2,t=3/5 the limit is exactly 108509/26973. The moment-growth threshold is not a thermodynamic phase-boundary claim. The fixed-parameter calculation alone does not cover arbitrary coupled limits t=t_h or the subthreshold regime. The V_h/K_h calculation also applies for gamma>1 without alpha<1; alpha<1 is the separate condition used to conclude delta_h→0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md#6-fixed-parameter-depth-asymptotic
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-even-mode-review.md
+relation_list:
+- type: use
+  target_id: u336-tree-source-moment-recursion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md#6-fixed-parameter-depth-asymptotic
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

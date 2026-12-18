@@ -1,0 +1,22 @@
+id: u334-n5-fine-path-capacity-parallel-gate-gap
+kind: conclusion
+title: Optimal fine-path capacity can vanish while native connection remains positive
+claim: For a contracted chain of k gates with m parallel reserve edges each and parameter q, the exact globally optimized certificate capacity is [mq/(1+(m−1)q)]^k, while connection probability is [1−(1−q)^m]^k. After the actual two-layer average, logarithmic m_n gives conditional connection≥1/4 but mean optimal capacity≤exp[−c_p n^(1−γ)/(1+logn)]→0, γ=−log(1−p/2)/[−log(1−p)]. Most base records in the specified parity fiber simultaneously have h(B)≥e^(−4) and vanishing capacity. The fiber has an induced cubic cycle-chain realization at any fixed positive coupling but probability≤2^[−(m/2)floor(n/2)], and its end-pair separations are not macroscopic. It refutes a universal reverse comparison to this sufficient capacity, not the unconditioned critical collision claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md#4-the-discrepancy-persists-through-the-original-two-layer-average
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-capacity-progress.md
+  note: 'Recorded complete PC review independently reran the checker: three induced graph fixtures, 4,144 equal-edge-count toggles and 256 conditional Bernoulli support cases. Global capacity optimality is analytic; the checker only evaluates its uniform optimizer. No integer-current enumeration or critical probability test is claimed.'
+relation_list:
+- type: use
+  target_id: u334-n5-native-reserve-intersection-capacity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md#4-the-discrepancy-persists-through-the-original-two-layer-average
+  note: PC optimizes the existing NB intersection-energy certificate on its explicit chain.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

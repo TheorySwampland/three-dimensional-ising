@@ -1,0 +1,25 @@
+id: u333-b-root-boundary-pair
+kind: conclusion
+title: Exact boundary-cluster representation of the complete-root response
+claim: Fix $K$ and sample $(q,\Omega)$ under the joint exterior law $\mathcal B_{H_K}$. For each complete exterior augmented component $D$, put $h_D=1-e^{-2Jn_D^\partial}$. Averaging the common root sign gives $E[I_D\mid q,\Omega]=h_D/2$ and $E[I_DI_{D\prime}\mid q,\Omega]=h_Dh_{D\prime}1_{\{q_D=q_{D\prime}\}}/2$ for distinct components. With $b_K=E\sum_Dh_DW_D$ and $q_K^\partial=E\sum_{D<D\prime,q_D=q_{D\prime}}h_Dh_{D\prime}W_DW_{D\prime}$, BCR13 states $V\bar r(K)=a_K^2+a_Kb_K+q_K^\partial$, where $a_K=W_K$. Every term is nonnegative. This is the same natural kernel conditioned on its complete raw root; the pair probability is not the product of its marginals. The finite-graph decomposition BCR24–BCR25 integrates with the original completed weight while retaining all ordered marks and both internal integer records.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#4-exact-boundary-cluster-averaging-including-the-common-colors
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#7-the-original-completed-weight-before-hiding-marks-and-counts
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md#1-完整结论与对象
+relation_list:
+- type: use
+  target_id: u333-b-complete-root-vacuum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#3-the-original-physical-kernel-and-a-geometry-only-conditional-mean
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#3-the-original-physical-kernel-and-a-geometry-only-conditional-mean
+  note: 采用 root-flip 总簇平方删除恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,19 @@
+id: u333-fa-gaussian-likelihood-square-cost
+kind: conclusion
+title: Gaussian likelihood moments have a covariance-square cost
+claim: For a finite zero-field pair ferromagnet and actual output Y=√Sσ+Z, let γ be pure Gaussian noise, l=dp/dγ, κ=‖√SG√S‖<1 and T=‖√SG√S‖_HS². With J(κ)=[−log(1−κ)−κ]/κ² and J(0)=1/2, Eγl^(−r)≤exp{T[rJ(κ)+r²/2]} for every r≥0, with no rκ<1 restriction (GLM5). For q≥1 and qκ<1, Eγl^q≤exp{Tq(q−1)/[2(1−qκ)²]} (GLM6). Moreover D(γ||p)≤TJ(κ) and D(p||γ)≤T/[2(1−κ)²] (GLM7). The cost is the covariance square, not Σs_i; γ is an output-noise reference, not a Gaussian spin prior.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md#3-inverse-moments-positive-moments-and-both-entropies
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md#1-finite-likelihood-and-covariance-square-budget
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md
+  note: 'Complete independent GLM1–GLM12 review; finite likelihood claims retain κ<1 and the original zero-field parity. Scoped review (research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md): New complete independent review of EG1–EG16 and GLM1–GLM12 at the stated published versions. Frozen archive-to-publication transformations are explicitly only navigation/status changes. Upstream SQ/SB/GHSC/AL and DSS retain the stated bounded read depths; PT’s new OU tail is separate.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

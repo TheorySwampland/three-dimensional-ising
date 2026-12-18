@@ -1,0 +1,24 @@
+id: u336-pre-exterior-cut-edge-coalescence-bound
+kind: conclusion
+title: A pre-exterior cut-edge budget bounds the actual retained coalescence
+claim: In the original critical free cubic experiment with the full Gaussian source, fix a supported complete root record 𝒦 and choose I_K⊆∂_E K measurably before exposing the exterior, with |I_K|≤m_R. Keep the same full hole augmentation, root color and original boundary coins on I_K. For its retained sub-coalescence 𝔐_(K,I), OCP19 gives E[𝔐_(K,I)|𝒦]≤(η²/4)Σ_(e<f in I_K)F_H(u_e)F_H(u_f)≤(η²/8)m_R(m_R−1)λ_R², where η=1−e^(−2β_c). For the original bounded weights 0≤j≤B and E_P X≤1/p, p=tanh²β_c, OCP20 gives 2V_R^(−1)E_overlineP[jX𝔐_(K,I)]≤η²Bκ_R²m_R(m_R−1)/(4p), κ_R²=λ_R²/V_R. This vanishes if δ_Rm_R²→0 on the stipulated collapse family. Both sides vanish for m_R=0 or 1. Choices made after observing exterior currents, colors, component masses or attachment outcomes are excluded; the result does not bound the whole scalar J_R.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md#6-a-fixed-cut-edge-budget-cannot-carry-this-coalescence-floor
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md#1-the-experiment-complete-root-and-source-field
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md#7-countable-construction-cutoffs-and-zero-cases
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-boundary-load/independent-review.md
+  note: Existing complete independent review explicitly passes OCP5–20, including §7’s OCP19–20 information restriction and constants.
+relation_list:
+- type: use
+  target_id: u336-same-color-boundary-load
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md#6-a-fixed-cut-edge-budget-cannot-carry-this-coalescence-floor
+  note: The source expressly applies OCP9's same-color averaged contact bound after restricting the pre-exterior cut incidences.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

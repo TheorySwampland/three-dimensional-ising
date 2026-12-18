@@ -1,0 +1,26 @@
+id: u333-pn-finite-pool-collision-estimate
+kind: conclusion
+title: The finite collision estimate pays the actual pool denominator
+claim: For fixed original N and pre-color 0≤v≤w, retain the pool diagonal D_N=E_N[Q_aD_b]=VΣ_i b_i²r_i(N), with the full augmented root-color coefficients, and FCC’s four-distinct remainder R_N⁽⁴⁾. PCR10 gives 0≤T_N−D_N−R_N⁽⁴⁾≤b_Σ²(C_N+8√(C_N A_N)). For v=w1_E and any bounded pre-color j, all three coefficients use the same λVW_E denominator. PCR16 bounds the error by BL_E[(EX_N²)^(1/2)+8(EX_N² EY_N²)^(1/4)]. With the original paid moments it is ε_R→0 on all real critical Gaussian scales, optionally O(BR⁻¹/¹⁸). This resolves the reciprocal-pool error left after PPD25; it retains the nonvanishing diagonal and gives no optimal-prediction upper bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-unit-pool-collisions-and-two-surviving-responses.md#4-finite-collision-estimate-in-pool-units
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-unit-pool-collisions-and-two-surviving-responses.md#3-the-old-nonnegative-mixed-expansion-with-a-different-retained-part
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-unit-pool-collisions-and-two-surviving-responses.md#5-paid-error-under-the-original-completed-probability
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-unit-pool-collisions-and-two-surviving-responses.md
+  note: Complete independent review of PCR1–27, pool-unit collision estimate and genuine-padding scope; PASS. Positive surviving response is excluded from the verdict.
+relation_list:
+- type: use
+  target_id: u333-pn-four-component-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-unit-pool-collisions-and-two-surviving-responses.md#4-finite-collision-estimate-in-pool-units
+- type: refer
+  target_id: u333-pn-unit-noise-pool-energy-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-unit-pool-collisions-and-two-surviving-responses.md#5-paid-error-under-the-original-completed-probability
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: astra-e-native-inverse-defect-quantile
+kind: conclusion
+title: An exact query-quantile criterion for inverse-defect saturation
+claim: For the retained native saturation experiments with δ_N→0, put k_N=ceil(s/δ_N) and R_N=r_N(C)/δ_N. For fixed s>0, |b_{k_N,N}−E(1−e^(−sR_N))|≤2δ_N/s. Thus b_{k_N,N}→0 for one, equivalently every, s>0 exactly when R_N→0 in probability. A positive liminf is equivalent to liminf Q_N(r_N≥εδ_N)≥p for some ε,p>0; the mean Er_N≍δ_N alone is insufficient. For δ_N→0 with δ_N>0, the stronger condition q₂,N≤Cδ_N² is sufficient for the stated nondegenerate inverse-defect query tail; it gives b_{ceil(s/δ)}≥4s/[9(1+sC)]. The first moment alone does not give that tail. Neither this second-moment condition nor the needed uniform integrability is proved for the prescribed critical source sequence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md#2-exact-inverse-defect-quantile-criterion
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md
+  note: Written quantifier/limit arguments and finite exact checks.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-parity-saturation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md#2-exact-inverse-defect-quantile-criterion
+  note: 采用同源、同独立背景 exact transform。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

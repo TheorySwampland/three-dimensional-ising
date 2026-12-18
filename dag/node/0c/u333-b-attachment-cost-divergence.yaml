@@ -1,0 +1,20 @@
+id: u333-b-attachment-cost-divergence
+kind: conclusion
+title: Variance collapse forces normalized attachment cost to diverge
+claim: Fix $\eta=13/10$, $\ell=3/2$, $r=8$ on the same exact family $E_{13/10}$, whose lower and upper logarithmic densities are at least $1/51$ and $2/17$. ACW23 gives $|\mathcal J_R|\le\sqrt{\kappa_f(R)}\min\{C_0\Psi_{24}(s_R),C_1\sqrt{\Lambda_R}\Psi_{8/3}(s_R)\}$. On a specified unbounded subfamily, if $s_R\to0$ and $\liminf |\mathcal J_R|/m_F(R)>0$, then $\kappa_f/m_F^2\to\infty$; uniformly positive actual masses additionally force $\kappa_f\to\infty$. These are necessary estimates, not existence claims. Either $\kappa_f\Psi_{24}(s_R)^2\to0$ or $\Lambda_R\kappa_f\Psi_{8/3}(s_R)^2\to0$ suffices for the unnormalized coefficient to vanish; normalized conclusions retain $m_F^{-2}$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#5-a-completely-fixed-family-and-quantitative-necessary-costs
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-attachment-cost-and-whole-pool-variance.md#1-verdict-and-exact-scope
+relation_list:
+- type: use
+  target_id: u333-b-attachment-cost-whole-pool
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#5-a-completely-fixed-family-and-quantitative-necessary-costs
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

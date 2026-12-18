@@ -1,0 +1,19 @@
+id: u3310-thermal-repeated-debit-gap
+kind: question
+title: Control of the repeated debit in the macroscopic BFS response
+claim: Summing TC2 over actual finite BFS queries still charges the cumulative prior loss repeatedly. With nonnegative weights a_i, the debit is bounded by 12 coth(β/2)(Σ_i a_i)ℒ_final. Setting Σ_i a_i≤1 avoids multiplicity, but the established Gaussian single-site diffuseness makes a unit-total-weight average o(V_R), so it does not create a macroscopic certificate. No control of this repeated debit is proved here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/thermal-response-loss-compensation.md#t4-comparison-with-the-established-compensation-and-its-remaining-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch55-scope.md
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md#61-第五十五批有限热补偿与重复费用
+source_label: T4
+topic_list:
+- thermal
+relation_list:
+- type: refer
+  target_id: u3310-thermal-response-loss-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/thermal-response-loss-compensation.md#t4-comparison-with-the-established-compensation-and-its-remaining-limit
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

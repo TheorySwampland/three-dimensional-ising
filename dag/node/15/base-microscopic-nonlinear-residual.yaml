@@ -1,0 +1,37 @@
+id: base-microscopic-nonlinear-residual
+kind: conclusion
+title: Optimal microscopic residual
+claim: |-
+  The local nonlinearity remains quantitatively positive even after its best projection onto every individual spin. Let \(\mathscr L_\sigma\) be their closed linear span in \(L^2\), and let \(r\) be any finitely supported real weight family. With the innovation constants \(v=\mathbb E\eta_0^2\), \(b=-\mathbb E[\eta_0\eta_{e_1}]>0\), and the positive degree-five Walsh coefficient \(a_5\) from the composite calculation,
+
+  \[
+  \boxed{
+  \begin{aligned}
+  c_{\beta_c}\sum_xr_x^2
+  &\le\operatorname{dist}_{L^2}\!\left(\sum_xr_xM_x,\mathscr L_\sigma\right)^2\\
+  &=\operatorname{dist}_{L^2}\!\left(\sum_xr_x\eta_x,\mathscr L_\sigma\right)^2
+  \le(v+6b)\sum_xr_x^2,\\
+  c_{\beta_c}&=3a_5^2\operatorname{sech}^{10}(6\beta_c)>0.
+  \end{aligned}
+  }
+  \tag{17}
+  \]
+
+  For \(r_x=(N^3\chi_N)^{-1/2}f(x/N)\) with fixed nonzero compact smooth \(f\), (17) identifies the optimal squared residual order as \(\chi_N^{-1}\), since \(\sum_xr_x^2\sim\chi_N^{-1}\int f^2\). Thus the nonlinearity is present microscopically but vanishes at this macroscopic normalization. Equation (16) additionally annihilates its original innovation's opposite-half-space predictor exactly; (17) is not a lower bound on the boundary regression defect in (10).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#optimal-microscopic-residual
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#review
+relation_list:
+- type: use
+  target_id: base-dlr-innovation-coercivity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#optimal-microscopic-residual
+  note: 使用创新协方差与正五阶 Walsh 系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

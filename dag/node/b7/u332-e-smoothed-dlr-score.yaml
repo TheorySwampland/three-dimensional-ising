@@ -1,0 +1,18 @@
+id: u332-e-smoothed-dlr-score
+kind: conclusion
+title: Global conditional approximation of the smoothed DLR score
+claim: For the prescribed nonnegative compactly supported plateau probe, keep the variance-one Y_N, contact score T_N and U_{N,ε}=Y_N+εZ. If S_{N,ε}=−p′_{N,ε}/p_{N,ε}, then ‖E[T_N|U_{N,ε}]−S_{N,ε}(U_{N,ε})‖₂≤C_ψ[(Nε)^{−1}+b_Nε^{−2}exp(C_ψb_N²/ε²)(1+b_N²/ε²)] (S.16). This whole-real-line bound tends to zero for fixed ε>0, and also whenever ε_N↓0 with Nε_N→∞ (S.17); it does not itself imply compact-uniform pointwise convergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md#5-global-conditional-score-approximation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md#7-coarse-conditioning-admits-a-global-approximation
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md#5-global-conditional-score-approximation
+  note: 同一 DLR identity 与固定偶局域 covariance 预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u333-fa-retained-profile-smooth
+kind: conclusion
+title: 真实一遍 retained mask 的有限光滑记录充分性
+claim: 在 RP 原有理独立 mask 上保留 T={i∈B:Σ_(j≠i)B_jG_ij≤1/2}，仅0<α≤α₀且α₀L≤1/4。RP37–42 控制 full→retained 后验损失及同原系数有限记录差，固定噪声后原完整擦除与 retained finite 记录能量差趋零；合并 RP8 得 RP11，顺序 R→∞、ε↓0、J→∞。不把依赖 retained flags 当独立，未恢复完整分离边界自旋或允许同时收缩 strip。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md#7-the-same-original-retained-mask-exact-deletion-budgets
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-profile-retained-smooth-sufficiency.md
+relation_list:
+- type: use
+  target_id: u333-fa-bounded-profile-smooth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md#7-the-same-original-retained-mask-exact-deletion-budgets
+  note: RP8 处理完整 profile→有限光滑记录部分。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md#7-the-same-original-retained-mask-exact-deletion-budgets
+  note: CR 正 margin 原 mask 删除预算，须保留 αL≤1/4。
+- type: use
+  target_id: u333-fa-lipschitz-pruning
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md#7-the-same-original-retained-mask-exact-deletion-budgets
+  note: BL5 的非线性目标完整→retained 后验预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

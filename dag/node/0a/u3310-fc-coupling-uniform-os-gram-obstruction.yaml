@@ -1,0 +1,24 @@
+id: u3310-fc-coupling-uniform-os-gram-obstruction
+kind: conclusion
+title: Full current comparison can coexist with an unbounded Gaussian OS Gram ratio
+claim: For the reflection-positive four-cycle with one leaf at each root, use the three actual distinct centered unordered pairs {0,ℓ₀},{0,1},{1,ℓ₁}. With cycle tanh τ∈(0,1), leaf tanh s∈(0,1), g=(τ+τ³)/(1+τ⁴), h=2τ²/(1+τ⁴), k=h−g²=g²−h²>0, the Ising Gram is diag(0,k,0). SI13 gives a vector ratio (vᵀKv)/(vᵀKᴳv)=(g²+h²)/k→∞ as τ↑1 at fixed s. Thus no coupling-uniform C makes K⪯CKᴳ throughout this finite FC graph class, although the same graph with w_i=1,q_i=1/8 satisfies FC’s actual current-output Gram bound ℒ(t)≤1. At τ=s=1/2, v=(1,−1,1) gives 36/289 versus 8/289. This does not refute a model-dependent fixed-coupling bound or any fixed critical infinite-lattice estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-intake.md#5-fc-图类内部的-os-比较测试已审有限结论
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-intake.md#53-与-fc-已付量共存以及和旧-gg-的重合
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-review.md#4-四环与四叶的实际-os-空间
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-review.md#5-优化无界比值与确切否定范围
+  note: Independent review passes SI8–14 and the stated finite-coupling-family scope.
+relation_list:
+- type: refer
+  target_id: u335-fc-four-cycle-component-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-stress-intake.md#53-与-fc-已付量共存以及和旧-gg-的重合
+  note: The source explicitly places the obstruction graph inside FC’s proved class. Its Gaussian OS inequality failure is computed directly and is not a proof dependency on FC; FC supplies the coexistence claim only.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

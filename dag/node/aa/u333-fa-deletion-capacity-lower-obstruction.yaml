@@ -1,0 +1,22 @@
+id: u333-fa-deletion-capacity-lower-obstruction
+kind: conclusion
+title: Free-deletion loss has no uniform linear-capacity lower bound
+claim: On a two-vertex edge at fixed t=tanh K∈(0,1), take M=σ_x+εσ_z with ε>0 and delete {z}. Then V−V_deleted=2εt+ε², while the linear prediction energy from σ_z is (t+ε)², so their ratio tends to zero as ε↓0 (LCN25–26). There is no graph-uniform positive factor lower-bounding free-deletion loss by that prediction energy. The actual DSS/total-variance comparison goes in the opposite direction toward full conditional prediction; this finite example does not refute a specialized averaged critical-current inequality.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#6-a-failed-capacityconditional-variance-route
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#publication-adoption-and-reading-record
+  note: Root readback of the complete frozen 650-line source memo and its exact finite counterexamples.
+relation_list:
+- type: rule_out
+  target_id: u333-fa-critical-loop-compensation-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#6-a-failed-capacityconditional-variance-route
+  note: Lower-bounding the original free-deletion loss by a graph-uniform positive multiple of linear regression capacity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

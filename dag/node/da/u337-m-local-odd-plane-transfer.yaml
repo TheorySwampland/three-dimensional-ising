@@ -1,0 +1,30 @@
+id: u337-m-local-odd-plane-transfer
+kind: conclusion
+title: H2 下局域奇平面观测的全部矩和强分布投影
+claim: H2 固定 c、Delta∈(1/2,1) 下，固定支持在平面的奇 F，ca^(2−Delta)Σh(az)[tau_z F−alpha_F sigma_z] 对每个平面 Schwartz h 在全部有限 Lp 趋零，可替换固定 bulk/plane 混合矩中的该观测。残差原子场的 rho-weighted H^−s（s>1）均方趋零，故沿所有实网格在强 S′(R²) 依概率趋零。H2 本身不建立高阶矩极限；若再给 BS 的 bulk law 收敛输入才继承 trace joint law。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#6-h2-plane-normalization-and-every-fixed-lp
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#7-joint-mixed-moment-replacement-and-its-quantifiers
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#8-strong-tempered-distribution-convergence-of-the-fixed-residual
+topic_list:
+- local-projection
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-local-odd-spin-channel.md
+relation_list:
+- type: use
+  target_id: u337-m-local-odd-channel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#6-h2-plane-normalization-and-every-fixed-lp
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#6-h2-plane-normalization-and-every-fixed-lp
+  note: BS7–22 平面 covariance budget 与 BS29 pairing moment bound。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#6-h2-plane-normalization-and-every-fixed-lp
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

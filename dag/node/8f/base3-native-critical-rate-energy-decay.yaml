@@ -1,0 +1,21 @@
+id: base3-native-critical-rate-energy-decay
+kind: conclusion
+title: Pointwise native energy covariance
+claim: In the original critical free state, let b_x be the centered sum of all six bonds incident to x and K(x)=E_c[b₀b_x]. The star covariance satisfies K(x)=o(|x|^{−2}) uniformly in direction, and sup_{|x|∞=n} max_i n³|K(x±e_i)−K(x)|→0. Every covariance between a native bond at zero and a native bond at x lies between zero and K(x), hence is o(|x|^{−2}) uniformly over directions and bond orientations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#pointwise-native-energy-covariance
+topic_list:
+- field
+relation_list:
+- type: use
+  target_id: base3-crossover-energy-response-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#pointwise-native-energy-covariance
+  note: 使用无条件盒能量小量。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#one-lattice-cut
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#pointwise-native-energy-covariance
+  note: 对完整 centered energy star 使用矩阵 Hankel 局部 cut。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

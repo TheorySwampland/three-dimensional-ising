@@ -1,0 +1,21 @@
+id: u336-global-diagonal-observation-optimum
+kind: conclusion
+title: Global diagonal observation optimum with a trace budget
+claim: For the original full Gaussian source w_R(x)=exp(−|x|²/(2R²)), optimize A(I,u)=Σ_i u_i²s_i² over every finite observer set of unrestricted location and cardinality, subject to M≼I and Tr M²≤τ. Then A_R(τ) is comparable, uniformly for R≥1 and τ≥0, to min{λ_R²/[R³ B(2R)], √τ λ_R²/R^(9/2)}. Without a trace budget the optimum is comparable to λ_R²/[R³ B(2R)]. Uniform strengths on the original ball, scaled by one number for the trace budget, attain this order. This does not bound arbitrary nonlinear or nonlocal observation schemes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-global-observers.md#1-result-and-exact-quantities
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-spatial-global-review.md
+relation_list:
+- type: use
+  target_id: u336-gaussian-source-observation-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-global-observers.md
+  note: GO6 采用 WS4–6 完整 Gaussian 源比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

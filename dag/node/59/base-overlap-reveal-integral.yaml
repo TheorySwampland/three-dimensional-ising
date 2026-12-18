@@ -1,0 +1,76 @@
+id: base-overlap-reveal-integral
+kind: conclusion
+title: Exact response under random revelation
+claim: |-
+  For \(z\notin S\), define the deterministic, nonnegative quantity
+
+  \[
+  d_z(S)=\mathbb E\!\left[
+  \frac{\operatorname{Cov}(A,T_z\mid T_S)
+  [-\operatorname{Cov}(B,T_z\mid T_S)]}
+  {\operatorname{Var}(T_z\mid T_S)}
+  \right].
+  \tag{6}
+  \]
+
+  All finite pin patterns have positive probability, and the conditional variance in the denominator is positive. Set
+
+  \[
+  L(S)=-\operatorname{Cov}\bigl(\mathbb E[A\mid T_S],
+  \mathbb E[B\mid T_S]\bigr).
+  \]
+
+  Binary regression and total covariance give the exact increment
+
+  \[
+  L(S\cup\{z\})-L(S)=d_z(S).
+  \tag{7}
+  \]
+
+  Fix a finite set \(D\). For each \(z\in D\), let \(S_s^{(z)}\) be an independent Bernoulli-\(s\) subset of \(D\setminus\{z\}\), independent of the spin replicas, and define
+
+  \[
+  R_D(s)=\sum_{z\in D}\mathbb E_{S_s^{(z)}}d_z(S_s^{(z)}).
+  \tag{9}
+  \]
+
+  Differentiating the finite Bernoulli-subset polynomial for \(\mathbb E_{S_s\subset D}L(S_s)\) gives \(R_D(s)\). Equations (7)–(8) therefore prove
+
+  \[
+  \boxed{\quad
+  -\kappa_4(M)\ge8\int_0^tR_D(s)\,ds,
+  \qquad 0\le t\le1,
+  \qquad R_D(s)\ge0.
+  \quad}
+  \tag{10}
+  \]
+
+  When \(D=V\) and \(t=1\), equality holds because \(A\) and \(B\) are independent given all colors. At the initial density, (3) and \(\operatorname{Var}T_z=1/4\) give
+
+  \[
+  d_z(\varnothing)=\frac14F_z^4,
+  \qquad
+  \boxed{R_D(0)=\frac14\sum_{z\in D}F_z^4.}
+  \tag{11}
+  \]
+
+  This decomposition sums genuine conditional increments. Summing the single-site bound over all sites without the intervening conditioning would not prove (10). The finite overlap-color law is proportional to Z_(G[S])(2β)Z_(G[V∖S])(2β), strictly positive and log-supermodular. Fixing arbitrary colors preserves FKG, hence Cov(A,B|T_S)≤0, Cov(A,T_z|T_S)≥0 and Cov(B,T_z|T_S)≤0 for every pin pattern. Fixed finite pin/probe data pass through free exhaustion. If R_N(s)≥θR_N(0) for 0≤s≤α/B_N, then −κ₄(M_N)≥cαθχ_N²/(N³B_N). The initial derivative estimate alone does not establish this stability hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#exact-response-under-random-revelation
+- research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#conditional-fkg-for-overlap-colors
+- research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#infinite-volume-normalization-and-a-sufficient-estimate
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#exact-response-under-random-revelation
+  note: 采用旋转副本恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: u336-three-parameter-wheel
+kind: conclusion
+title: 三参数五顶点 wheel compensation 与九顶点网格
+claim: NW8–28 v2：原自由零场五顶点 wheel 的两组对称 spokes 原强度 p/2,q/2及同一 rim 原强度 y/2，对 opposite pair native kernels 给原 parity compensation 的显式正余项下界与 D/2 上界，严格正等价 y>0（spokes 可零）。精确两端原 marginal compression 将结论传至九顶点十二边 planar 3×3 grid 的同组强度族；r>0时严格正。仅有限所列强度族，不是任意 wheel 或外部/临界无限图结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-wheel-compensation/three-parameter-wheel-native-compensation.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch35-wheel-compensation/independent-review-v2.md
+  note: 检查对象为NW v2全稿。
+relation_list:
+- type: use
+  target_id: u336-native-parity-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-wheel-compensation/three-parameter-wheel-native-compensation.md
+  note: NW6采用 NG 的原 two-source parity compensation identity。
+- type: use
+  target_id: u336-native-half-covariance-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-wheel-compensation/three-parameter-wheel-native-compensation.md
+  note: NW7、NW19采用 NQ entrywise half-ceiling。
+- type: use
+  target_id: u336-native-three-terminal-refinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-wheel-compensation/three-parameter-wheel-native-compensation.md
+  note: NW22–27采用 TI 的 degree-two retained covariance refinement。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

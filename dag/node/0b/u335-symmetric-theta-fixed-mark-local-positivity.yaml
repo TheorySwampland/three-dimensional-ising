@@ -1,0 +1,29 @@
+id: u335-symmetric-theta-fixed-mark-local-positivity
+kind: conclusion
+title: Strict local positivity for two fixed marks on symmetric K₂,n
+claim: On K₂,n, n≥2, with all edges at one fixed finite J>0, the hub-root/two-distinct-middle mark has a strictly positive definite original vacuum-channel matrix. For each fixed n,J, sufficiently small positive source weights at every nonroot vertex, root source one, and q=w/(Gw) preserve strict positivity of the genuine full-source weighted marked matrix (TH13–14). The middle-root/two-hub mark has the same strict local conclusion (TH16–18). These classes do not cover arbitrary sources, asymmetric couplings, every mark, or a global field comparison; the continuity argument gives no uniform observation-time window.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-theta-fixed-mark-local-psd-check.md#4-a-full-positive-original-source-with-actual-adapted-rates
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-theta-fixed-mark-local-psd-check.md#6-second-local-test-a-middle-root-and-the-two-hub-mark
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-theta-fixed-mark-local-psd-check.md#3-strict-positivity-by-a-scalar-schur-complement
+topic_list:
+- current
+verification:
+  status: no_check
+relation_list:
+- type: rule_out
+  target_id: u335-fixed-mark-local-psd-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-theta-fixed-mark-local-psd-check.md#4-a-full-positive-original-source-with-actual-adapted-rates
+  note: Excludes the symmetric-theta, near-vacuum-source class with a hub root and two distinct middle marks as a local-Hessian counterexample.
+- type: rule_out
+  target_id: u335-fixed-mark-local-psd-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-theta-fixed-mark-local-psd-check.md#6-second-local-test-a-middle-root-and-the-two-hub-mark
+  note: Excludes the second symmetric-theta local test with a middle root and the two-hub mark, including its sufficiently small full-positive-source perturbations.
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-theta-fixed-mark-local-psd-check.md#3-strict-positivity-by-a-scalar-schur-complement
+  note: The source says n=2 is C4 and already in the old FC scope; n=3 is the genuinely theta case.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

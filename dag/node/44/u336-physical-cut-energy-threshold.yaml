@@ -1,0 +1,22 @@
+id: u336-physical-cut-energy-threshold
+kind: conclusion
+title: The physical cut and its necessary energy scale
+claim: For the actual finite root K, T_K sums every true cut-edge incidence, retaining repeated exterior endpoints, and Q_K=<T_K^2>_H. The dimensionless physical spin-cavity variance loss d_R(K) obeys 0 <= d_R(K) <= min{1,c_0 sqrt(delta_R)Q_K}, c_0=9 beta_c^2/4. For any unchanged original current-record probability P_R and nonnegative record weight Y_R with E_P Y_R <= C, D_R=E_P[Y_R d_R(K)] tends to zero if sqrt(delta_R)Q_K tends to zero in the original weighted measure. Conversely, a hypothesized positive liminf D_R forces positive original weighted mass of cuts with Q_K of order at least delta_R^(-1/2) under Binder collapse. Neither that floor nor that energy tail is proved. These conclusions concern the deterministic spin-cavity functional d_R, not the full-pool scalar, root coalescence or an arbitrary actual observer.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch42-covariance-check.json
+  note: B42 author test and proof audit with finite original-normalizer deleted-cube bounds; independent nonauthor review pending.
+relation_list:
+- type: use
+  target_id: u336-positive-cavity-covariance-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md
+  note: CS14由CS10代入s=β_c√Q_K，CS15–16作原weighted analytic split。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

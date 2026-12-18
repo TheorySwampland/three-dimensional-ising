@@ -1,0 +1,26 @@
+id: u335-mx-second-contact-layer
+kind: conclusion
+title: 真实奇边缘的第二层严格正接触
+claim: 在真实奇边缘按模七颜色再条件消去，M_N⁰=M₁,N^(r)+I₂,N^(r)，第二层幅度 χ₂=(1/14)μ[a_u²sech²L_y]||h||₂²>0。两层联合压强在 T_N=o(N³/²) 上为 (λ₁²χ₁+λ₂²χ₂)/2+o(λ₁²+λ₂²)，固定参数下两创新趋于独立 Gaussian 并有全部混合矩。liminf Var F_N≥χ₁+χ₂，故第一层接触未穷尽原方差；剩余 M₁ 的压强仍未控制。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-response.md#4-在真实奇边缘消去一个颜色
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-16.md#6-独立审查有限校准与保留的失败边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-review.md
+relation_list:
+- type: use
+  target_id: u335-rr-odd-decimation-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-response.md#1-原对象与采用范围
+  note: 采用 RR48–50 零 star 和修正与真实 Walsh 接口。
+- type: use
+  target_id: u335-mx-growing-contact-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-response.md#5-两层相加联合压强与严格剩余方差
+  note: MX33 使用第一层增长压强与第二层真实核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

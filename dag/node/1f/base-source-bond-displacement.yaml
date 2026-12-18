@@ -1,0 +1,21 @@
+id: base-source-bond-displacement
+kind: conclusion
+title: Source displacement by an incident bond defect
+claim: Retain the full-law and all-moment scaling limit with 1/2<Δ<1 and Riesz covariance. For a finite change δ in one bond incident to x_i, uniformly on coordinate-generic separated compact sets, (r_A^δ−r_A)/a→±κ_δ∂_(iμ)r_n, where r_n=S_n/W_n and κ_δ=(1−e^(−2δ))/2. The spectator error after division by a is O(a^(2Δ−1)); δ ranges over a fixed compact subset of [−β_c,∞). The displacement law concerns the moment-to-Wick ratio.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/source-bond-defect.md#incident-defect
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/source-bond-defect.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-source-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/source-bond-defect.md#incident-defect
+  note: 采用源移动恒等式及 generic 一阶差分定理。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

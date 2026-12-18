@@ -1,0 +1,19 @@
+id: base3-spherical-response-rooted
+kind: conclusion
+title: Exact rooted current response
+claim: For finite real source vectors t,q in a finite zero-field ferromagnetic graph, X=Σt_xσ_x and Y=Σq_xσ_x satisfy E[Ye^(iX)]−iE[XY]E[e^(iX)]=−Σ_{m≥2}i^(2m−1)d_m(q,t)/(2m−1)!, where d_m=(2m−1)E[XY]E[X^(2m−2)]−E[YX^(2m−1)]. The rooted current surplus is nonnegative before signed contraction and allows repeated locations. The full source signs are retained; the contraction need not be positive. For r>0 and w≥|t|+r|q|, the entire signed response is at most K_w exp(V_w/2)/(24r), where K_w=3V_w²−EM_w⁴. In the stated spherical limit, vanishing constant-envelope fourth deficit forces the entire compactified limiting field to be Gaussian. This absolute-envelope route therefore does not pay the required cancellation on a non-Gaussian branch.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/spherical-response.md#exact-rooted-current-response
+- research/critical-3d-ising-conformal-limit-3/work/spherical-response.md#all-order-positive-envelope-estimate
+- research/critical-3d-ising-conformal-limit-3/work/spherical-response.md#spherical-specialization-and-gaussian-branch
+topic_list:
+- ward
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/spherical-response.md#exact-rooted-current-response
+  note: 明确采用 §2 正源 Lee–Yang 亏损界与 §3 重复标记/Wick 支配。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

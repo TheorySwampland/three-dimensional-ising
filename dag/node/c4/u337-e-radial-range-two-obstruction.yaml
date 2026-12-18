@@ -1,0 +1,21 @@
+id: u337-e-radial-range-two-obstruction
+kind: conclusion
+title: Nearest-neighbor tuning cannot remove the range-two term
+claim: Allow uniformly bounded diagonal terms and nearest-neighbor couplings J_xy(t)=β_c+O(t⁻¹). If z is at distance two from x and c_H(x,z)≥1, changing only σ_z changes the actual single-site log-odds at x by 2β_c²c_H(x,z)/t+O(t⁻²). The two patterns agree on every nearest neighbor of x. Every nearest-neighbor specification therefore has maximum log-odds error at least β_c²c_H(x,z)/t−Ct⁻² and a positive c/t lower bound on one-site TV error. No matching unconditional-cylinder lower bound is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md#5-the-range-two-term-cannot-be-tuned-away-inside-nearest-neighbor-kernels
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-endpoint-review.md
+relation_list:
+- type: use
+  target_id: u337-e-radial-uniform-effective-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md#5-the-range-two-term-cannot-be-tuned-away-inside-nearest-neighbor-kernels
+  note: 使用 RE16 保留首阶真实生成距离二项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

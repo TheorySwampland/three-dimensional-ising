@@ -1,0 +1,26 @@
+id: u3310-smooth-source-retained-stress-projection
+kind: conclusion
+title: Finite smooth-source approximation survives the actual far-Gram projection
+claim: Under the existing legitimate CS threshold and frame hypotheses, replace each retained source mode by P_(far,+)A_ν^far. The original response differs from this finite retained-mode response by at most Cw_RR^(1/2)A_R[ζ_a+a^−1/2(δ_a+a)³] plus its SF smooth or Gevrey tail. At δ_a=a^(11/12), ζ_a=log^−1/2(1/a), these errors vanish at fixed radius. In the true finite OS span V, the remaining response is bounded by Cw_R L_(a,R,K), L=Σ_(γ,ν)‖P_V^γS_ν^γ‖_θ. This controls a selected source span and introduces no claim about the whole CS retained stress norm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#6-optional-composition-with-the-actual-cs-far-gram-projection
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch16-source-frequency-review.md
+relation_list:
+- type: use
+  target_id: u3310-common-smooth-source-frequency-space
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#6-optional-composition-with-the-actual-cs-far-gram-projection
+- type: use
+  target_id: u3310-sct-sum-frequency-gevrey-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#6-optional-composition-with-the-actual-cs-far-gram-projection
+- type: use
+  target_id: u3310-retained-stress-close-pair-removal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#6-optional-composition-with-the-actual-cs-far-gram-projection
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

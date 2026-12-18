@@ -1,0 +1,25 @@
+id: u333-fpm-weighted-root-defect
+kind: conclusion
+title: The weighted root-square kernel retains an exact nonnegative deletion defect
+claim: In the original critical Gaussian law let $\mathfrak C_{2,R}=\sum_{a,b}\mu(a)\mu(b)E^{ab,\varnothing}(W_K/\lambda)^2$. Then $\mathfrak C_{2,R}\le E_P[\xi(W_K/\lambda)^2]\le2+2\mathfrak C_{2,R}$. Genuine parity padding gives $E_P[\xi X^2]\le p^{-2}(2+2\mathfrak C_{2,R})$. With $B_K=G-G_{\mathbb Z^3\setminus K}$, FPM13 states $\mathfrak C_{2,R}+\mathfrak D_{2,R}=\mathfrak T_{2,R}$, where $\mathfrak D_{2,R}=(V^2\lambda^2)^{-1}\sum_{a,b,u,v}w_aw_bF_aF_bw_uw_vE^{ab,\varnothing}B_K(u,v)^2\ge0$ and $\mathfrak T_{2,R}=2(V^2\lambda^2)^{-1}\sum_{a,b,u,v}w_aw_bF_aF_bw_uw_vG_{uv}G_{au}G_{bv}/G_{ab}$. Bounding the static majorant is sufficient, not necessary after dropping the defect. A factor $\rho^2$ cannot be passed through parity padding without an additional identity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#4-legitimate-weighted-padding-then-the-exact-two-hit-defect
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-review/complete-independent-review.md#1-verdict-exact-subject-and-limits
+relation_list:
+- type: use
+  target_id: u333-fpm-target-mark-collapse
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#4-legitimate-weighted-padding-then-the-exact-two-hit-defect
+  note: FPM11 uses the exact target-mark comparison.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#4-legitimate-weighted-padding-then-the-exact-two-hit-defect
+  note: FPM10 adopts PPD3–4’s actual conditional padding statement.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u333-p-component-square-lower
+kind: conclusion
+title: Sharp current-component square-mass lower bound
+claim: For fixed complete current $N$ and nonnegative component masses $a_i$, retaining the first-spin conditional variance gives the main finite theorem $V^2E_NU^2\ge\mathsf C_N^2+4\sum_{i<j}P_{ij}a_ia_j(a_i^2+a_j^2-a_ia_j)+4\sum_i a_i^2d_i^2\ge\mathsf C_N^2$, where $\mathsf C_N=\sum_i a_i^2$ (CMS10). All displayed remainder terms are nonnegative. The coefficient one in the final lower bound is sharp for a universal conditional-kernel statement. There is no augmentation-edge monotonicity argument. The stronger first-degree Walsh coefficient is $r_i\ge a_i^2+2a_id_i$ (CMS5). For every nonnegative completed weight depending on the original marks and current data before the physical kernel is appended, with $E_Pj<\infty$ at the fixed summable source, CMS11 gives $u_2\ge V^{-2}E_P[j\mathsf C_N^2]$; the nonnegative connection remainders may also be integrated unchanged.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-square-and-ordinary-bubble.md#3-retain-the-first-spin-conditional-variance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-square-and-ordinary-bubble.md#2-the-stronger-first-degree-walsh-coefficients
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-square-and-ordinary-bubble.md#4-the-same-weighted-original-completion
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-square-and-ordinary-bubble.md#verdict-and-exact-object
+relation_list:
+- type: use
+  target_id: u333-p-root-flip-block-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-square-and-ordinary-bubble.md#2-the-stronger-first-degree-walsh-coefficients
+  note: 原 SSG 根翻转机制拓展到全部 current 分量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

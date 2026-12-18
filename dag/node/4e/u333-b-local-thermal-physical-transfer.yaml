@@ -1,0 +1,23 @@
+id: u333-b-local-thermal-physical-transfer
+kind: conclusion
+title: Transfer to the original unselected physical source retains projection loss
+claim: For the actual hidden-mark physical output $h_w\eta$, define $\Delta_c^{\rm spin}=E_{h_w\eta}L_c-E_\eta L_c$. LTS22 states $D_c-\Delta_c^{\rm spin}=\operatorname{Cov}_B(\rho_w-h_w,N_c)$ and $|D_c-\Delta_c^{\rm spin}|\le2\sqrt{Q_c(v-v_{\rm spin})}$, retaining the actual projection loss. When $\tau_c>0$, $v_{\rm spin}\ge(|D_c|-2\sqrt{Q_c(1-\delta)})_+^2/(2\tau_c)\ge(|D_c|-2\sqrt{Q_c})_+^2/(2\tau_c)$ (LTS23). If $\tau_c=0$, $D_c=\Delta_c^{\rm spin}=0$ and no division is used. The existing factorial moments also give $\|h_w\eta-\eta\|_{\rm TV}\ge v_{\rm spin}^2/32$ and $\|\rho_wB-B\|_{\rm TV}\ge v^2/32$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#5-transfer-to-the-actual-unselected-physical-source-density
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-thermal-scores-and-the-original-colored-variance-gap.md
+relation_list:
+- type: use
+  target_id: u333-b-colored-local-thermal-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#5-transfer-to-the-actual-unselected-physical-source-density
+- type: use
+  target_id: u333-b-full-colored-field-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#5-transfer-to-the-actual-unselected-physical-source-density
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

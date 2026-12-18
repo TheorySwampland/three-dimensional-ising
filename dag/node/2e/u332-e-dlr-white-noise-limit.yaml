@@ -1,0 +1,26 @@
+id: u332-e-dlr-white-noise-limit
+kind: conclusion
+title: Full-real-scale white noise from the exact DLR score
+claim: In the prescribed critical free state on ℤ³, W_N(f)=N^{−3/2}∑_xf(x/N)D_x converges along all real N→∞ in law in strong S′(ℝ³) to real white noise with covariance s_D∫fh, and every mixed Schwartz moment converges. For any subsequence along which the original spin-normalized X_N converges to U, (W_N,X_N)⇒(W,U) with W independent of U, in the product strong distribution spaces and with all mixed Schwartz moments ((4)–(5)). This proves neither uniqueness nor Gaussianity of the spin tangent U.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md#1-statement-and-normalization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dlr-score-stein-and-sources.md#7-full-real-sequence-score-limit-and-independence-of-spin-tangents
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dlr-score-white-noise.md
+relation_list:
+- type: use
+  target_id: u332-e-dlr-score-coercivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md#1-statement-and-normalization
+  note: 采用 score 结构的严格正 covariance 质量。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-and-all-local-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md#1-statement-and-normalization
+  note: 采用偶局域量的定量自平均。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: astra-e-fixed-cutoff-contact-equivalence
+kind: conclusion
+title: Fixed likelihood truncation is equivalent to vanishing augmented contact
+claim: On a finite free zero-field pair ferromagnet with w≥0, let Q be the original marked sourced-plus-vacuum component law, μ=Q⊗Q, Θ=μ(S∩T≠∅), δ=(3V²−EM⁴)/(2V²), and R(S,T)=Z(H)²Z(H∖(S∪T))²/[Z(H∖S)²Z(H∖T)²]≥1 on disjoint pairs. For fixed L>1 put c=Θ−δ, u_L=E_μ[1_dis1_R>L R], v_L=E_μ[1_dis1_R≤L R²]. Then u_L≤Lc/(L−1), 1−δ−u_L≤v_L≤1−δ−u_L+Lc, and Θ≤min{1,2δ+2u_L+(v_L−1)_+}. Along δ_N→0, Θ_N→0 iff u_L,N→0 and limsup v_L,N≤1 for every fixed L>1; then v_L,N→1. Independent estimates are still required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/likelihood-strip-obstruction.md#2-fixed-truncation-is-equivalent-to-the-original-contact-question
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/likelihood-strip-obstruction.md#6-executed-evidence-and-maintenance-boundary
+  note: Exact complete-component recurrences are inherited unchanged and checked against an independent raw-current oracle on smaller fixtures. Separate column-moment recursion, actual transition minorization, TV/truncation identities and rational fractional-moment comparisons are recorded; no independent-agent review.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

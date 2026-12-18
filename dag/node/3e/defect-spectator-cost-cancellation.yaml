@@ -1,0 +1,21 @@
+id: defect-spectator-cost-cancellation
+kind: conclusion
+title: Exact cancellation of a spectator cost
+claim: Attach an arbitrary finite zero-field vacuum graph H by a single bridge to a core containing every source support. All source charges lie in the core and sum to zero modulo four, so the bridge residue is zero under both vacuum and charged laws. Cooling confined to H leaves the source-skeleton law unchanged; both ℰ_W(τ,K) and ℳ_W(u,K) receive zero spectator contribution because the full and exterior vacua retain the same H factor. This holds for the original four independently summed core weights. In the stated finite induced cubic family, the global certificate becomes zero as the spectator grows, while the localized bound gives the exact endpoint response δ₀≥2 independently of its size.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md#exact-removal-of-a-spectator-cost
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-response-localization-review.md
+relation_list:
+- type: use
+  target_id: defect-skeleton-contact-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md#exact-removal-of-a-spectator-cost
+  note: 采用完整 skeleton 的 exterior entropy factorization。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

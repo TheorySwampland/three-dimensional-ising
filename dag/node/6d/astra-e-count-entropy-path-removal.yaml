@@ -1,0 +1,24 @@
+id: astra-e-count-entropy-path-removal
+kind: conclusion
+title: The entire induced-path contribution can be removed from count entropy
+claim: Split the positive-contact bulk submeasure into all finite induced-path supports and the rest, with both densities relative to the unchanged original plane count law. Then H_rest,count≤H_count≤H_rest,count+H_path,count+log 2. The inherited all-space path bound gives H_path,count→0, so along δ_R→0 the sublogarithmic criterion for H_count is equivalent to the same criterion for H_rest,count. Neither component nor reference law is renormalized. The actual singleton reference mass obeys q₁≥|Π|/[V_p cosh²(6β_c)]. This controls the count-one likelihood ratio, but does not control its bulk mass.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#6-remove-the-entire-induced-path-family-from-the-open-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#3-a-strict-separation-and-a-useful-actual-singleton-lower-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#5-a-positive-reflected-schur-residual-forces-logarithmic-count-entropy
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-contact-count-entropy-reduction.md
+  note: C1–C16.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/induced-path-likelihood-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#6-remove-the-entire-induced-path-family-from-the-open-estimate
+  note: IP10 覆盖全部有源且接触 patch 的 finite induced path，未设空间/长度 cutoff。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

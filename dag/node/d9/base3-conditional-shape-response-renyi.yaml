@@ -1,0 +1,21 @@
+id: base3-conditional-shape-response-renyi
+kind: conclusion
+title: All-real Rényi bound for the exact deletion record
+claim: Under the exact deletion weight W_S=∏_s sech φ_s, retain the actual free interior, any signed finite source U, and its correlated Gaussian boundary record q_t. With B=Σ_{x∈T_I}(Σ_u|w_u|G_Iᶠ(u,x))² and θ_λ=36β²/(λ−6β), D_p(q_t‖q_s)≤p(t−s)²θ_λB/2 for every s,t∈R and p>1. Both directions have corresponding KL, chi-squared and total-variation bounds, without an extra full-source variance factor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md#finite-source-bound
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-free-boundary-response-deletion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md#finite-source-bound
+  note: 采用准确删域律及边界 Gaussian 记录
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-locality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md#finite-source-bound
+  note: 采用通道比较和实际后验过滤
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

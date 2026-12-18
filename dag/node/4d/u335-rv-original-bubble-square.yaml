@@ -1,0 +1,25 @@
+id: u335-rv-original-bubble-square
+kind: conclusion
+title: A bubble-square lower bound for the original complete cubic energy
+claim: For every original real R≥1 and the exact bubble ℬ_R=Σ_zw_R(z)G(z)², the complete tensor satisfies T₀≥4W₅ℬ_R²/λ_R and J₃≥2W₅ℬ_R²/(3λ_RV_R)≥[2/(3·5^{3/2})]ℬ_R²/λ_R². This improves the repeated-slice floor by the actual factor ℬ_R≥1. The finite-window statement keeps both restricted sums and passes first through free spin boxes at fixed R,I; no infinite component-law construction is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md#4-the-complete-original-gaussian-bubble-square-floor
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-root-variance-bubble-square.md
+relation_list:
+- type: use
+  target_id: u335-rv-root-variance-rank-one
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md#4-the-complete-original-gaussian-bubble-square-floor
+  note: RV15将RV11与原Gaussian两次cosh求和组合。
+- type: refer
+  target_id: u335-sl-repeated-slice-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-variance-bubble-square.md#4-the-complete-original-gaussian-bubble-square-floor
+  note: RV15明确以额外实际bubble因子改进SL4；同源完整量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

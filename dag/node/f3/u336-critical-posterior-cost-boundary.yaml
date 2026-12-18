@@ -1,0 +1,25 @@
+id: u336-critical-posterior-cost-boundary
+kind: conclusion
+title: 原临界源的自旋协方差费用边界
+claim: 任意原非负源及复制观察权，CB3 给 A≤s_I√[(Ed²)Xi]≤s_I√Xi；原临界完整 Gaussian 源全实尺度进一步 A_R≤C√Xi_R/R。因此固定正 A 需 Xi至少R²，优化 PS24 特定证书仍≤C/R→0。此上界针对该证书，不是 δ 上界，也未排尽含独立算子因子的完整 PS23 优化。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-cost-boundary.md#1-the-exact-original-odd-variable-inequality
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-posterior-cost-boundary-review.md
+relation_list:
+- type: use
+  target_id: u336-gaussian-source-observation-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-cost-boundary.md
+  note: CB8–13 使用完整 Gaussian 源源位系数和 IR。
+- type: refer
+  target_id: u336-marked-source-complete-posterior-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-cost-boundary.md
+  note: CB16 限制 PS24 的特定定量证书。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

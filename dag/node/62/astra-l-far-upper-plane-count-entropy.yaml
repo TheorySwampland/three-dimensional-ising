@@ -1,0 +1,26 @@
+id: astra-l-far-upper-plane-count-entropy
+kind: conclusion
+title: A paid upper-overflow count cutoff
+claim: On the same selected collapse branch, take 1≤s_R≤J_R, s_R→∞, s_R=o(J_R), and K_R^sharp=⌈a_R^−2/s_R⌉. Uniformly over the original submeasures in OCT3, the removed mass is at most C_Ls_R²/R=o(1), and the removed within-bin entropy and full split error are at most C_2,Lc_ref s_R+o(1)=o(J_R). Every compact bin remains; only numerator mass in the overflow bin is removed, with full reference counts and bins unchanged. The source's actual sourced-plus-vacuum two-visit bound first gives the bulk plane-count moment E M²≤C_La_R^(−2). The cutoff and entropy estimates retain that original numerator domination and the unchanged full plane reference.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-count-tail-information-payment.md#5-a-family-of-paid-upper-overflow-cutoffs
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-count-tail-information-payment.md#2-the-complete-original-bulk-count-has-a-paid-second-moment-bound
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p75-original-count-tail-information-payment.md
+relation_list:
+- type: use
+  target_id: astra-l-plane-leaf-count-exponential-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-count-tail-information-payment.md#5-a-family-of-paid-upper-overflow-cutoffs
+  note: OCT14 采用 PLCT16 已有的 count-weighted entropy 步骤，改用本稿原 bulk 二阶矩。
+- type: use
+  target_id: astra-l-plane-entropy-polynomial-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-count-tail-information-payment.md#5-a-family-of-paid-upper-overflow-cutoffs
+  note: OCT15、23 采用 PS 同参考 mixture 与 polynomial cutoff。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

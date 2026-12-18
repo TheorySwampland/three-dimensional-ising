@@ -1,0 +1,25 @@
+id: defect-signed-spatial-third-response
+kind: conclusion
+title: Uniform signed third-energy row bounds
+claim: For a finite free cubic box with |κ_e|≤β_c and the disjoint transverse row bonds e_i={(0,0,i),(1,0,i)}, T_κ(i,j,k)=cum_κ(E_i,E_j,E_k) satisfies ||T_κ(i,j,·)||₂≤L(1+|i−j|)^(−8/5), double tail ≤C_tail R^(−1/10), and sup_i∑_(j,k)|T_κ(i,j,k)|≤C_sum. The same estimates hold in every canonical infinite-volume state; repeated indices are included.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md#row-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/signed-spatial-third-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md#row-theorem
+  note: 正向增强与复杂参数估计采用系数一能量比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md#row-theorem
+  note: 无限背景局域极限用 canonical 唯一性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

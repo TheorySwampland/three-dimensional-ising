@@ -1,0 +1,21 @@
+id: u333-fq-finite-pin-removal
+kind: conclusion
+title: Finite pin removal with the original mask retained
+claim: In a finite zero-field free ferromagnet with finite couplings, let X=Σ_xw_xσ_x be real and F_j^abs=Σ_x|w_x|G(x,j). For deterministic T⊂S, E|E[X|σ_S]−E[X|σ_T]|²≤Σ_(j∈S∖T)(F_j^abs)² (TR4). For any spin-independent random S and any measurable T(S)⊂S depending on the entire original mask, the averaged loss is at most Σ_j(F_j^abs)²P(j∈S∖T(S)) (TR5). No independence of retained indicators is required, and retaining all original mask flags does not restore discarded spin information.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#2-a-finite-pin-removal-theorem
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-pin-trimming.md
+relation_list:
+- type: use
+  target_location: https://arxiv.org/abs/2107.09243v3
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#1-primary-correlation-input-and-exact-normalization
+  note: TR1 uses the original DSS normalized single-pin influence bound under arbitrary signed background pins.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

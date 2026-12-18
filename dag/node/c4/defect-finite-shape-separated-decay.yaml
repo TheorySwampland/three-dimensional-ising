@@ -1,0 +1,41 @@
+id: defect-finite-shape-separated-decay
+kind: conclusion
+title: Critical separated-response estimate
+claim: |-
+  Let \(K_e\leq\beta_c\), and put
+
+  \[
+  m_c(r)=\langle\sigma_0\rangle^+_{B_r(0),\beta_c},
+  \]
+
+  where \(B_r\) is a lattice ball. The critical magnetization theorem gives \(m_c(r)\to0\). The comparison theorem proved in [the thermodynamic-limit note, (11)–(12)](thermodynamic-limit.md) implies, for any signed or weakened background with magnitudes at most \(\beta_c\),
+
+  \[
+  \boxed{\quad
+  |\mathcal M_\eta(A,B)|
+  \leq16\kappa_A\kappa_B\,m_c(r)
+  \xrightarrow[r\to\infty]{}0
+  \quad}
+  \tag{17}
+  \]
+
+  for fixed-size moves with \(\operatorname{dist}(V(A),V(B))>r\). It also holds in the canonical infinite-volume signed state. The same bound follows with the sharper available boundary-connection probabilities before replacing them by \(2m_c(r)\) for each bond.
+
+  The estimate has no power-law rate. A macroscopic lattice shape change can involve a diverging number of flipped bonds, so the factor \(\kappa_A\kappa_B\) prevents applying the displayed limit in that regime. A microscopic flip at separation \(r\) has \(\mathcal M=o(1)\); neither \(r^4\mathcal M\) nor any displacement normalization is controlled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/lattice-response.md#critical-separated-response-estimate
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/lattice-response.md#verification-record
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/lattice-response.md#critical-separated-response-estimate
+  note: 使用该稿式 (11)–(12) signed-background mixing comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

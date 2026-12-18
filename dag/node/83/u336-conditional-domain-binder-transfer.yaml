@@ -1,0 +1,26 @@
+id: u336-conditional-domain-binder-transfer
+kind: conclusion
+title: 实际域条件 Binder 与物理 Laplace 的转移
+claim: 原完整 Gaussian 源在实际域的方差比例 r=C_S/C、d=1−E r≤CR/n 下，SF27 给 δ_R−3d≤Eδ_S≤δ_R+2d；原 δ_R→0 且n/R→∞强制条件域δ_S依概率趋零。混合律另含 −3Var(r)/2 修正，不等于条件诊断平均；SF29 给物理磁源 Laplace 与其对数的显式差。未构造域δ_S正概率正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md#7-conditional-binder-transport-and-physical-laplace-transport
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-interface-audit.md#4-sfs-moment-and-binder-transport-retain-the-missing-terms
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-spatial-field-transport-review.md
+relation_list:
+- type: use
+  target_id: u336-reflected-current-domain-retention
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md
+  note: SF27 使用 SD 的同域方差比例损失。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md
+  note: SF27–29 采用已在SF23引用的完整 Wick 余项单调性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

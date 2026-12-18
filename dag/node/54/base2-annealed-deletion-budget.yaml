@@ -1,0 +1,62 @@
+id: base2-annealed-deletion-budget
+kind: conclusion
+title: Actual successive deletion
+claim: |-
+  Start from \(A_0=H\). Given the whole past, if \(V_j:=V_w(A_j)>0\), draw \(K_{j+1}\sim Q_{w,A_j}\) and put \(A_{j+1}=A_j\setminus K_{j+1}\). If \(V_j=0\), use the cemetery rule \(K_{j+1}=\varnothing\), \(A_{j+1}=A_j\). Write \(D_j=D_w(A_j)\), \(V=V_0>0\), \(D=D_0\), \(\delta=D/(2V^2)\), and \(\ell_j=1-V_j/V\). This is the actual unweighted, generally nonexchangeable process.
+
+  Theorem 1 makes \(D_j\) a nonnegative supermartingale:
+
+  \[
+   E[D_{j+1}\mid\mathcal F_j]\le D_j,
+   \qquad E D_j\le D.
+   \tag{13}
+  \]
+
+  For a separate fixed \(h\ge0\), the same statement holds for \(D_h(A_j)\); at source extinction the process is unchanged, so this remains true even if \(h\) survives there.
+
+  At extinction both sides of (15) are zero. Sum and use \(1-x\le1-x^2\) for \(0\le x\le1\). For every integer \(m\ge0\),
+
+  \[
+   \boxed{
+   E\ell_m\le E\left[1-\left(\frac{V_m}{V}\right)^2\right]
+            \le B_m(\delta):=\min\{1,2m\delta\}.}
+   \tag{16}
+  \]
+
+  Because \(\ell_j\) increases along every path, for \(0<a<1\),
+
+  \[
+   \boxed{
+   P\left(\max_{j\le m}\ell_j\ge a\right)
+        \le\min\left\{1,\frac{2m\delta}{2a-a^2}\right\}.}
+   \tag{17}
+  \]
+
+  Thus any \(m_N\delta_N\to0\) gives vanishing mean cumulative source loss. For instance, \(m_N=\lfloor\delta_N^{-\alpha}\rfloor\) works for every fixed \(0<\alpha<1\) on a branch \(\delta_N\to0\). This replaces the earlier restriction \(4^{m_N}\delta_N\to0\). The constant one in (7) cannot be uniformly decreased: \(n\) independent equal-source spins have \(E D_1/D=(n-1)/n\to1\).
+
+  The separately accepted exchangeable packing has success probability at least 1−binom(k,2)δ, so k_N²δ_N→0 is its sufficient high-success window. The actual unweighted history instead uses m_Nδ_N→0. Applying the inherited final-domain FK coupling transfers the loss budget to the corresponding field-law and moment statements; neither experiment supplies a positive source-scale loss lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md#actual-successive-deletion
+- research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md#accepted-packing
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md
+relation_list:
+- type: use
+  target_id: base2-annealed-fourth-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md#actual-successive-deletion
+  note: 采用退火四阶收缩
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-deletion-iteration.md
+  note: 比较并加强旧因子四迭代；字段转移沿原文明确引述的 FK 输入
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md#field-stability-and-the-fixed-lattice-limit
+  note: 原稿明确采用 Lemma 2 的有限正包络 FK 耦合，一次作用于完整删域。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

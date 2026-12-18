@@ -1,0 +1,21 @@
+id: base-boundary-innovation-lower-bound
+kind: conclusion
+title: Boundary innovation lower bound
+claim: For the actual marginal on any finite observed set B in the critical state, distinct conditional innovations ξ_b=σ_b−E[σ_b|σ_(B\{b})] have nonpositive covariance and conditional variance v_b≥sech²(6β_c). For a nonnegative spin target, with boundary slopes a_b, I_b=E[a_bv_b] and v̄_b=Ev_b, P_M(B)≥Σ_b I_b²/v̄_b≥sech⁴(6β_c)Σ_b(Ea_b)². These are slopes under the actual boundary marginal, not zero-imposed-field responses. For any β>0 and positive target in a finite cube, (tanhβ/β)Σ_xw_xφ_β(D;x)≤Cov(M,T_B)≤[P_M(B)Var(T_B)]^(1/2). Thus P_M(B)Var(T_B)<(tanhβ/β)²W² forces a finite-size contraction at some positively weighted root. At criticality the normalized positive bulk target satisfies P_(M_N)(B_N)≥cN/(χ_Nh_N), where h_N=Σ_(k≤N)(k+2)G(ke₁). The bound tends to zero along a white tangent and does not establish contraction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#boundary-innovation
+- research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#exact-finite-size-criterion
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#review
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/actual-boundary-response.md
+  note: 后续真实响应比较与逆协方差优化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

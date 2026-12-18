@@ -1,0 +1,18 @@
+id: u337-riesz-plane-projection
+kind: conclusion
+title: The exact Riesz plane-projection constant
+claim: For 1/2<Delta<1, the regression coefficient is the positive fractional Poisson kernel p_R(z)=(1-Delta)R^(2-2Delta)/[pi(R^2+|z|^2)^(2-Delta)], of integral one. The squared linear-projection norm is L_Delta(R)=(1-Delta)R^(-2Delta). For unit-mass upper mollifiers approaching height R, the reflected covariance tends to (2R)^(-2Delta), so the Gaussian conditional reflected residual tends to [2^(-2Delta)-(1-Delta)]R^(-2Delta)>0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md#3-exact-projection-constant
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+  note: 独立解析检查覆盖投影常数、秩界、Gaussian 实现及 decoder 界方向；范围不包括原 Ising 无限体积边界充分性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

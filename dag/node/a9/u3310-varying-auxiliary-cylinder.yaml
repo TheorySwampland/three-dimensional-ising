@@ -1,0 +1,25 @@
+id: u3310-varying-auxiliary-cylinder
+kind: conclusion
+title: A varying auxiliary parameter removes physical cylinder heat smoothing
+claim: Keep the original spin marginal, normalization and tensor, and choose λ(a)=λ_*+a⁻² with λ_*>6β_c and λ_*≥1. For uniformly bounded deterministic real Z, arbitrary bounded spin record H and F∈C_b², the complete auxiliary Ward insertion equals the unsmoothed physical tensor plus source-derivative cylinder response in (AP2), with O(√a+a^{2−2Δ}) and a superpolynomially small error. No physical moment premise is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-parameter-response.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-auxiliary-parameter-response.md
+relation_list:
+- type: use
+  target_id: u3310-full-strain-conformal-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-parameter-response.md
+  note: AP9–10保留CW同一物理tensor和O(√a)替换。
+- type: refer
+  target_id: u3310-gaussian-cylinder-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-parameter-response.md
+  note: 新参数一致证明补付GC低阶热平滑，未套用固定λ常数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

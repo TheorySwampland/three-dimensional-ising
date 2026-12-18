@@ -1,0 +1,26 @@
+id: u338-cooling-observation-spectral-bias
+kind: conclusion
+title: Preserved observation bias and a rare susceptibility tail
+claim: Under h_NS_c(N^{−2})→0, the observation-biased spectral probabilities μ_{β_c−h_N,N^{−2}} and μ_{c,N^{−2}} approach each other weakly on [0,1] and have the same subsequential limit sets (Corollary 3). For β<β_c the susceptibility bias π obeys dμ=(y/r)dπ, r=S_β(λ)/χ_β (AX24). With q_N from AX26, rq_N≤π(y≥u)≤r/u and μ(y≥u)≥q_N. If b_N in AX25 stays bounded away from zero, this yields a conditional rare-tail lower bound and D(μ‖π)≥q_N log(u/r)−log2 (AX27–30). That shape condition and uniqueness of a critical shape are not proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/axis-cooling-batch-15.md#4-the-spectral-measure-seen-at-the-observation-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/axis-cooling-batch-15.md#5-a-rare-susceptibility-tail-retains-this-shape
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-axis-cooling-batch-15.md
+relation_list:
+- type: use
+  target_id: u338-canonical-axis-cooling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/axis-cooling-batch-15.md#4-the-spectral-measure-seen-at-the-observation-scale
+  note: Corollary 3 uses the normalized transform comparison AX21.
+- type: use
+  target_id: u338-observation-window-endpoint-escape
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/axis-cooling-batch-15.md#5-a-rare-susceptibility-tail-retains-this-shape
+  note: AX28 explicitly uses OE3–4 to retain χ_{β_c−h}≥1/(6h).
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

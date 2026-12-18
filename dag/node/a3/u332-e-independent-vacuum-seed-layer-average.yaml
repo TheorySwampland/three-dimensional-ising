@@ -1,0 +1,17 @@
+id: u332-e-independent-vacuum-seed-layer-average
+kind: conclusion
+title: The whole random-layer vacuum average has no logarithmic loss
+claim: For the same vacuum union U=V(A_R), let m_R,s(U)=Λ_R⁻¹Σ_(x∈U,x₁=s)e^(−|x∥|²/(2R²)), p_R,s=e^(−s²/(2R²))/W_1,R and ρ_R,α(U)=Σ_sp_R,s(1−e^(−αm_R,s(U))). Then E[ρ_R,α(U)|F₁]≤CαN_R/Λ_R and its conditional upper tail is≤min(1,CαN_R/(uΛ_R)); event-restricted versions retain E[1_BN_R] for B∈F₁. For fixed α, EN_R=o(Λ_R) suffices for L¹/probability vanishing, and a fixed positive upper-tail probability requires a comparable seed-count budget. The normal Gaussian factor belongs to the layer prior, not the plane rate. This is a one-vacuum union bound, not a lower-tail theorem for the full component.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-seed-expansion-bounds.md#5-the-whole-random-layer-average-has-no-logarithmic-loss
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-vacuum-seed-expansion-bounds.md
+  note: Recorded VSE1–VSE17 PASS retains one original full-domain vacuum independent of the seed selection. It does not assert a complete-component thin-section or defect lower bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: u332-e-gaussian-relative-endpoint-spread-response
+kind: conclusion
+title: The Gaussian defect response separates its center volume and relative endpoint laws
+claim: For the original Gaussian source define R2(d)=|d|²/2 and R4(d2,d3,d4)=Σ_i|d_i−d̄|² with d1=0, and positive partition sums Z2=ΣG(d)e^(−R2/(2N²)), Z4=ΣK4(0,d2,d3,d4)e^(−R4/(2N²)). Then B_N=(2π)^(−3/2)N⁻³Z4/Z2²·[1+O(e^(−cN²))] and ∂_(log N)log B_N=−3+E4(R4/N²)−2E2(R2/N²)+O(e^(−cN²)). The differentiated error is controlled at actual real widths with no power-law premise. The −3 retains one connected translation volume versus two variance volumes; E2 and E4 are distinct macroscopic relative-endpoint laws.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-cumulant-current-response.md#5-a-fixed-gaussian-probe-reduces-to-relative-endpoint-spread
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-signed-cumulant-current-response.md
+  note: The complete review passes the periodized-Gaussian formula and differentiated exponentially small error, with the original normalizers retained.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

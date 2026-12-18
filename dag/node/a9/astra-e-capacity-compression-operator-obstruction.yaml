@@ -1,0 +1,21 @@
+id: astra-e-capacity-compression-operator-obstruction
+kind: conclusion
+title: Positive capacity does not prevent small masked-kernel operator loss
+claim: On E=(−2,2)³ let G,T have kernels |x−y|^−1 and |x−y|^−2, and let P_ε remove S_ε=[−1/2,1/2]²×[−ε,ε]. Cap₁(S_ε)≥1/8, yet P_εGP_ε→G in S₂ and P_εTP_ε→T in S₄; bounded positive sources lose O(ε) covariance (13). These PSD, entrywise-dominated kernels vanish on the removed slab but are masked fields, not free Ising deletion or Dirichlet GFF. For the actual occupation density, ||ρ_N||²₂=(N³/χ_N)μ_N(E); the infrared bound makes this unbounded on positive-mass events, so L² operator convergence cannot be tested against these charges uniformly.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md#4-why-this-is-not-a-contradiction-singular-probes-and-a-precise-compression-guard
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-capacity-to-deletion-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md#4-why-this-is-not-a-contradiction-singular-probes-and-a-precise-compression-guard
+  note: Excludes deriving capacity-to-loss from PSD, entrywise domination and L²/Schatten convergence alone; the example is not actual Ising deletion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

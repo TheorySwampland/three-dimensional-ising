@@ -1,0 +1,21 @@
+id: defect-parity-tree-sector-budget
+kind: conclusion
+title: 精确 isolated tree 与 source-fan ensemble 的指数相对 cap
+claim: 原 positive Gram expansion 中保留 tree 上 feature 1、所有其余 incident edges feature 0、完整 exterior normalizer，汇总每个 arbitrary-arm two-hub tree sector 的证书≤Ce^{−cR}δ_R，整个原 0≤s≤β_c/2 cooling 路径一致。source-fan ensemble 同样仅≤Ce^{−cR}c̄_R。没有 tree-count 或粗 exterior-ratio 替换；只限制指定 isolated sectors，非实际 response 或包含额外 incident features 的 richer ensemble。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-tree-sector-budget.md#original-mixed-response
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-exact-tree-sector-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-tree-sector-budget.md#original-mixed-response
+  note: 使用 source/response-tree overlap、原 positive kernel 与全响应上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

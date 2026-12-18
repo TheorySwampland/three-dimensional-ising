@@ -1,0 +1,22 @@
+id: u338-full-variance-response-derivative-obstruction
+kind: conclusion
+title: Full-variance derivatives and gains cannot replace retained-observable budgets
+claim: In the finite homogeneous parallel-leg graph at fixed β, retain only e={u,v}, delete m two-edge legs, and put unit source at u,v. With a=atanh(tanh²β), g_m(j)=tanh(j+ma), V′_E(j)=2sech²(j+ma)→0, while A_e=R_m→2(p−t)>0 and the retained derivative tends to 4(1−p), saturating RD7 (RD11–15). The actual geometric repair mean equals R_m exactly (RD16–17). Along j:0→β, ∫A_e/t_j dj and half the retained endpoint gain both tend to p_β, while half the full-variance gain tends to zero (RD25–27). This excludes graph-uniform derivative and endpoint-gain substitutions; the growing-degree triangle family is outside original cubic histories.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-derivative-and-coupling-path-budget-batch-51.md#4-a-completely-explicit-separating-family-at-fixed-beta
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-derivative-and-coupling-path-budget-batch-51.md#10-exact-sharp-endpoint-budget-and-failure-of-a-full-variance-gain
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-derivative-and-coupling-path-budget-batch-51.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-derivative-and-coupling-path-budget-batch-51.md#0-result-question-and-adopted-contracts
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-derivative-and-coupling-path-budget-batch-51.md#11-what-this-resolves-and-what-remains-unpaid
+  note: Replacing the actual retained derivative or retained endpoint gain by a graph-uniform constant times the full Ising source-variance derivative or gain; the two observables and sectors differ.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

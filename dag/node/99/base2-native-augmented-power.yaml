@@ -1,0 +1,65 @@
+id: base2-native-augmented-power
+kind: conclusion
+title: Reoptimized boundary certificate
+claim: |-
+  Now fix \(1<p<3/2\), so \(B=N^{3-2p}\). Use the actual punctured covariance and boundary quantities of [native boundary interaction](native-boundary-interaction.md): \(d_x\) counts neighbors of \(x\in D\) in \(S\),
+
+  \[
+  P(S)=\sum_xd_xF_D(x),\qquad
+  E_\partial(S)=\sum_{x,z}d_xd_zG_D(x,z),\qquad
+  \mathcal C_D\ge P(S)^2/E_\partial(S).
+  \]
+
+  Its physical certificate, equation (13), is
+
+  \[
+  \delta_N\ge E\ell(S)+\frac{t^2}{2V}E\mathcal C_D,
+  \qquad t=\tanh\beta_c.
+  \tag{17}
+  \]
+
+  Put
+
+  \[
+  \alpha=\frac{3-2p}{3-p},\qquad
+  \gamma=\frac{1-\alpha}{\alpha}=\frac{p}{3-2p}.
+  \]
+
+  Thus
+
+  \[
+  \delta_N\ge cN^{-r_*(p)},\qquad
+  r_*(p)=\frac{6-2p}{1+\gamma+\alpha}
+  =\frac{2(3-2p)(3-p)^2}{5p^2-18p+18}.
+  \tag{23}
+  \]
+
+  This proves the assertion when \(\delta_N\le\delta_0\); a smaller constant handles \(\delta_N>\delta_0\). Retaining the pinned-GHS lower bound proves (2). The new exponent is strictly smaller than the earlier boundary exponent \((6-2p)/(1+(\gamma+\alpha)/2)\). It also improves the direct strict-power mass exponent in (16), since
+
+  For the same fixed 1<p<3/2 two-sided envelope and unchanged source w_N(x)=f(x/N), with f fixed, nonzero, nonnegative, smooth and supported in [−1,1]³, combination with the inherited GHS term gives δ_N≥cN^(−min{p,r_*(p)}). The improved mass factor is used with a deterministic distance cutoff while keeping the actual deleted covariance and original normalization. This strict-power boundary certificate gives no nonvanishing defect and no endpoint conclusion by taking p→3/2; the source records a separate logarithmic endpoint mass bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#reoptimized-boundary-certificate
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md
+relation_list:
+- type: use
+  target_id: base2-native-square-root-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#reoptimized-boundary-certificate
+- type: use
+  target_id: base2-native-boundary-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#reoptimized-boundary-certificate
+- type: use
+  target_id: base2-native-potential-quantile
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#reoptimized-boundary-certificate
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#filling-estimate-for-the-boundary-source-response
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#reoptimized-boundary-certificate
+  note: 采用填充估计 (25)、近远能量 (27)–(28) 及既有 GHS 源界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

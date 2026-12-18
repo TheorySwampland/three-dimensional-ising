@@ -1,0 +1,21 @@
+id: defect-slab-susceptibility-fluctuation-transport
+kind: conclusion
+title: 实际混合 slab 律下的广延 susceptibility 转移
+claim: 原条件函数 U_s 只在其定义端点律匹配，转移到 actual midpoint mixed Q_s,t 后误差由 T_slab exp(C_out/2)/v_min 控制。h=o(log N) 且 8βc²K_IR²|t−s|²<1 时 Q(U_s)/V_s→1；h≤γ log(2N+1) 进一步需要式(27)的严格联合余量。此方向不是对侧均匀端点律，不能替代 endpoint 熵恒等式。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/slab-susceptibility-fluctuation.md#actual-mixed-law-transport
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/slab-susceptibility-fluctuation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-slab-entropy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-susceptibility-fluctuation.md#actual-mixed-law-transport
+  note: 采用 outgoing Q 到均匀端点的二阶 Rényi 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

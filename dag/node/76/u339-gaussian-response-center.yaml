@@ -1,0 +1,29 @@
+id: u339-gaussian-response-center
+kind: conclusion
+title: 真实响应 current 完整 Palm 重心的离散 Gaussian 律
+claim: 原完整Gaussian源w_N、实际响应根current增广全部ghost出现记录J，给定完整rooted current和相对出现形状后，出现重心C在陪集上密度正比exp[-J|C|²/(2N²)]。任意平移不变接触事件H⊂{J≥4}有P(H,|C|>RN)≤3e^-R²P(H)。故固定物理球保留稀有接触的固定比例；不局域单个出现、路径或分量直径。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/current-center.md#2-exact-conditional-translation-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/current-center-review.md
+relation_list:
+- type: use
+  target_id: u339-single-current-localized-finiteness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/current-center.md#2-exact-conditional-translation-law
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_id: u339-response-palm-and-escape
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/current-center.md#2-exact-conditional-translation-law
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_id: u332-l-odd-source-radial-aggregation-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/current-center.md#2-exact-conditional-translation-law
+  note: 采用实际接触事件与径向响应积分接口，非其他端点法则。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

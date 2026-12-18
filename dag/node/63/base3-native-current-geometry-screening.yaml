@@ -1,0 +1,21 @@
+id: base3-native-current-geometry-screening
+kind: conclusion
+title: An exact ceiling for screening a thin target
+claim: For finite original graph and source w with δ_w>0, suppose deterministic nonnegative probes and repetition counts obey ∑_i k_iv_i(a)v_i(b)/V_i≤Λw_aw_b. Their paid budget is b=Λδ_wV_w, and for every deterministic finite target T, P(some probe hits T)≤Λ∑_{x∈T}F_w(x)². For a straight O(N)-vertex segment under G(x)≍(1+|x|)^{−p}, 1<p≤3/2, this is at most C_fb_N; a family with vanishing paid overlap budget cannot uniformly screen arbitrary connected crossing pieces.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#an-exact-ceiling-for-screening-a-thin-target
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: base3-native-current-transfer-family
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#an-exact-ceiling-for-screening-a-thin-target
+  note: 使用已定义 overlap 预算家族
+- type: use
+  target_id: u332-e-native-path-power-envelope-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#an-exact-ceiling-for-screening-a-thin-target
+  note: 仅 power-envelope 应用采用原亏损下界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

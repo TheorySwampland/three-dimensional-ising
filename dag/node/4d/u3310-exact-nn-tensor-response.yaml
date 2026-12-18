@@ -1,0 +1,21 @@
+id: u3310-exact-nn-tensor-response
+kind: conclusion
+title: The raw tensor is an exact nearest-neighbor metric response
+claim: 'The same Q⁰ is exactly a second response to changes of existing positive nearest-neighbor couplings: diagonal covariances are β/4 times a two-edge second derivative, and shear insertions are β/4 times a four-edge mixed derivative. Symmetric two-endpoint and signed four-endpoint finite responses isolate them without a Taylor remainder, with uniformly nonsingular local normalizers. Each displayed local finite-response term uses its own changed law on the original positive nearest-neighbor edges. No simultaneous many-defect experiment, common Ward amplitude, compact Ward cancellation or signed SCT vanishing follows from this identity.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bond-ward-response.md#2-local-nn-hessians-with-the-correct-normalizations
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-bond-ward-response.md
+relation_list:
+- type: use
+  target_id: u3310-loop-bilinear-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bond-ward-response.md
+  note: 沿用同一Q0定义和实际中心。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-plane-bag-bulk-envelope-obstruction
+kind: conclusion
+title: Coordinate-plane bags lose the inverse-bubble strength in a bulk cube
+claim: For a free homogeneous N³ cube at fixed K>0, coordinate-plane bags give g_N=tanh²(N²K) and N³g_N^(N−1)≤||L_N||≤N³, so ||L_N||/N³→1. At K=β_c, actual free-cube B_N≤CN makes q||L_N||≥cαN²→∞ when q=α/B_N (11–12). This slicing therefore certifies only order N^−3 strengths, not inverse-bubble strength. It is not an optimization lower bound over all partitions or averaged methods, and the finite cube is not the infinite-state window marginal.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/strip-binary-even-gap.md#5-explicit-bulk-cube-failure-of-the-current-separator-envelope
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/strip-binary-even-gap.md
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-critical-punctured-overlap-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/strip-binary-even-gap.md#5-explicit-bulk-cube-failure-of-the-current-separator-envelope
+  note: Excludes the specified coordinate-plane worst-interface envelope at inverse-bubble strength; leaves distributed modes and averaged source-sensitive corrections open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

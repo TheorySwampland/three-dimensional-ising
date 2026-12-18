@@ -1,0 +1,52 @@
+id: base-coulomb-covariance-gaussian-rigidity
+kind: conclusion
+title: Coulomb covariance forces a Gaussian Ising tangent
+claim: |-
+  Let a field tangent in the retained Ising class have the entire covariance \(C(x)=a/|x|\), with \(a>0\) and no contact term. Fix a coordinate reflection \(\vartheta\). For real \(g\in C_c^\infty\) supported strictly in the positive half-space, its one-field OS vector satisfies
+
+  \[
+  \|\Phi(\Delta g)\|_{\mathrm{OS}}^2
+  =\iint \Delta g(x)\Delta g(y)C(\vartheta x-y)\,dx\,dy=0.
+  \tag{30}
+  \]
+
+  \[
+  U_4(x_1,x_2,x_3,x_4)=0
+  \quad\hbox{on every separated configuration.}
+  \tag{32}
+  \]
+
+  Contact-free Wick domination makes both \(S_4\) and its covariance pairings locally integrable densities on the full configuration space. There is no moment measure on a collision diagonal. Thus (32) is also the zero fourth-cumulant distribution, for all compact smooth tests and, by tempered continuity, all Schwartz tests.
+
+  For this class, vanishing fourth cumulants force the whole Gaussian hierarchy. Specifically, for \(n\ge2\), Aizenman's Proposition 7.2, in the notation of the Wick-defect note, gives
+
+  \[
+  0\le\mathcal W_{2n}[C]-S_{2n}
+  \le\frac32\sum_{i<j<k<l}
+  (-U_4(x_i,x_j,x_k,x_l))\,
+  \mathcal W_{2n-4}C.
+  \tag{33}
+  \]
+
+  The inequality is valid for the Ising approximants and their moment limits. One may also use its integrated form: for a nonnegative compact test \(h\), the right side is a fixed finite combinatorial constant times
+  \(-\kappa_4(\Phi(h))\,\mathbb E[\Phi(h)^2]^{n-2}\),
+  which is zero. It follows that every such test has Gaussian moments. For a signed compact test, dominate its absolute value by a nonnegative compact smooth envelope in the nonnegative Wick-defect kernels. This again gives zero defect. Moment determinacy and compact-test approximation then prove Gaussianity of every Schwartz evaluation; polarization or Cramér–Wold gives the joint Gaussian law. Applied to (6), this proves (7).
+
+  This argument uses the specific Ising minimum bound and the all-order Wick-defect inequality. It does not infer Gaussianity of a general random variable from a zero fourth cumulant, and it does not invoke a conformal reconstruction theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent
+  note: 采用有限镜面分离解析性，适用于 Coulomb 指数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

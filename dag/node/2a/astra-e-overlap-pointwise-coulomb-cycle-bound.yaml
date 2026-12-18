@@ -1,0 +1,21 @@
+id: astra-e-overlap-pointwise-coulomb-cycle-bound
+kind: conclusion
+title: A pointwise Coulomb envelope gives an explicit volume-independent tensor bound
+claim: If D lies in an L-cube and its actual correlations satisfy G(x,y)≤K/(1+||x−y||∞), then for w(z)=(1+||z||∞)^−2, (w*w)(r)≤1320/(1+||r||∞) and tr(C⁴)≤24·1320²K⁸L⁴. Consequently the full fourth-output tensor at s=α/L has squared norm at most 36·24·1320²K⁸α⁴. Replacing L by B additionally requires B≥bL. This note takes the pointwise correlation envelope as a premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-fourth-cycle-control.md#3-an-explicit-three-dimensional-cycle-sum
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-fourth-cycle-control.md#4-verification-and-scope
+  note: Exact finite spin/replica checks cover all ordered fourth cumulants, Frobenius trace and signed operator certificates, full Gaussian outputs, and finite lattice-kernel formulas; the all-size lattice estimate is analytic.
+relation_list:
+- type: use
+  target_id: astra-e-overlap-full-gaussian-fourth-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-fourth-cycle-control.md#3-an-explicit-three-dimensional-cycle-sum
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

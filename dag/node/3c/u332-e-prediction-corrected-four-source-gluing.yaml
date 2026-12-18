@@ -1,0 +1,25 @@
+id: u332-e-prediction-corrected-four-source-gluing
+kind: conclusion
+title: The smaller two-hub kernel strengthens the exact four-source occupation bound
+claim: In the original four-source terminal-partition identity, replace each source-path gluing kernel by Bcal from NP19 and retain the capped correction C_pred of NP27. Then 2T_zw≤g²Q_C+g∂_(J_zw)Q_C−(ΣXX−ΣFF)+2C_pred−2D_zw, with C_pred≤C_GL. The complete bond response and actual disconnected partition D_zw remain, as do all source and hub coincidences. For Q_C>0 this bounds the second occupation moment under the same four-source collision law via NP29; at Q_C=0 use the unnormalized identity. No derivative sign, universal 2H≥ΣFF cancellation, or summable critical gain follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md#6-application-to-the-exact-four-source-remainder
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md
+  note: The complete review includes the gluing substitution, six oriented pairings, retained derivative and actual conditional normalization.
+relation_list:
+- type: use
+  target_id: u332-e-two-hub-posterior-upper-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md#6-application-to-the-exact-four-source-remainder
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md#6-application-to-the-exact-four-source-remainder
+  note: The source explicitly identifies the improved kernel relative to GL.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

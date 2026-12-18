@@ -1,0 +1,23 @@
+id: u332-e-taylor-iic-rate
+kind: conclusion
+title: 完整 Gaussian 奇 Taylor 电流的增长窗 IIC 率
+claim: 原H规范完整奇Taylor第一电流，在所有充分大实N、宏观有界根及0<z≤Z，窗口半径1≤n≤N^δ、δ<1/3时，完整整数计数到原current IIC的TV≤C(log N)^(-1/2)。可附同一独立真空；ghost交换保持原partition，未把augmented图赋予原图正则性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-ghost-annulus.md#1-the-full-source-and-the-native-inputs
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-full-taylor-ghost-annulus.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-frontier-review.md#complete-source-law
+  note: Checks complete Taylor counts, source occurrence weights, growing-window TV and the narrower logarithmic-window likelihood/divergence comparison. No rare-history or macroscopic first-derivative extension is inferred.
+relation_list:
+- type: use
+  target_id: u332-e-critical-regular-annulus
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-taylor-ghost-annulus.md#1-the-full-source-and-the-native-inputs
+  note: GA1的δ<1/3采用RA1 γ>3/2，旧γ>2只给δ<1/4。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

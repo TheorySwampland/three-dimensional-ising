@@ -1,0 +1,26 @@
+id: u334-b-first-hit-prediction-cost
+kind: conclusion
+title: Factorial moments of the first-hit prediction cost
+claim: For the actual first-hit covariance cost C_H(A,B), applying the one-success compensator lemma to FH3 gives 0≤L_H(A,B)≤h_H(A,B) and E_H^{00}C_H(A,B)^k≤k!h_H(A,B) for k≥1. For 0≤s<1, E_H^{00}(e^{sC_H}−1)≤h_H(A,B)s/(1−s). This is an upper-tail and uniform-integrability theorem, not a proof of a positive first moment. For singleton B={b}, L_H(A,{b})=P_H^{00}(A↔b); for general B, h_H−L_H=E_H^{00}Σ_i(p_i−q_i)≥0. Averaging under the original NS pair-pair law replaces the right-hand h by delta_w, with the stated fixed-source and full-Gaussian critical passage. C_H can exceed one; only its conditional mean supplies a recordwise certificate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-first-hit-prediction-cost-batch15.md#2-a-one-success-factorial-moment-lemma
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-first-hit-prediction-cost-batch15.md#4-the-original-ns-law-and-the-full-gaussian-source
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-first-hit-prediction-cost-batch15.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-first-hit-prediction-cost-batch15.md#2-a-one-success-factorial-moment-lemma
+  note: 原稿在所指陈述或其输入段明确采用该来源。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-first-hit-prediction-cost-batch15.md#2-a-one-success-factorial-moment-lemma
+  note: 原稿在所指陈述或其输入段明确采用该来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

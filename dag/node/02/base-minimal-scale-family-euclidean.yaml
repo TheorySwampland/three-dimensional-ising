@@ -1,0 +1,43 @@
+id: base-minimal-scale-family-euclidean
+kind: conclusion
+title: Minimal normalized-dilation families are Euclidean
+claim: |-
+  Every nonempty compact invariant family contains a minimal nonempty compact invariant subfamily: order such subfamilies by inclusion and use compactness for intersections of chains. Let \(\mathcal A\) be minimal. If it contains \(\mathsf W\) or \(\mathsf G\), the corresponding Gaussian fixed singleton is already an invariant subfamily, so minimality makes \(\mathcal A\) that singleton. If it contains neither, (32) applies. Therefore
+
+  \[
+  \boxed{\text{Every minimal compact normalized-dilation family consists of Euclidean laws.}}
+  \tag{36}
+  \]
+
+  In particular, every tangent's two-sided dilation-orbit closure contains a Euclidean tangent. The same is true in its large-scale omega-limit set: the nested compact sets
+  \(\overline{\{\mathcal D_R\mu:R\ge T\}}\)
+  have a nonempty intersection as \(T\to\infty\); that intersection is invariant in both directions, and hence contains a minimal family. A uniformly recurrent tangent, meaning one whose orbit closure is minimal, is itself Euclidean invariant.
+
+  There is a sharper formulation for a possible asymmetric tangent. If \(\mu\) is not Euclidean invariant, its compact two-sided orbit closure cannot satisfy (28), by (32). Thus
+
+  \[
+  \mu\text{ not Euclidean invariant}
+  \quad\Longrightarrow\quad
+  \mathsf W\text{ or }\mathsf G
+  \text{ belongs to its dilation-orbit closure}.
+  \tag{37}
+  \]
+
+  Neither (36) nor (37) asserts that a minimal family is a singleton, that its members are homogeneous, or that the lattice orbit approaches one of them uniquely. No contraction of the flow has been established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#minimal-families-and-recurrence
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#remaining-normalization-problem-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#endpoint-free-compact-families-are-euclidean
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#minimal-families-and-recurrence
+  note: 本节明确使用式 (32) 的无端点族旋转结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

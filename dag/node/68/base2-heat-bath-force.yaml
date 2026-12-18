@@ -1,0 +1,59 @@
+id: base2-heat-bath-force
+kind: conclusion
+title: Exact force covariance
+claim: |-
+  Write \(\mu=\mu_{\beta_c}^{\mathrm f}\). For the local argument, any translation- and cubic-invariant zero-field nearest-neighbor Gibbs state at a fixed finite \(\beta\ge0\) has the same conclusions. Put
+
+  \[
+   m_x=\tanh\!\left(\beta\sum_{y\sim x}\sigma_y\right),\qquad
+   v_x=1-m_x^2,\qquad
+   \eta_x=\sigma_x-m_x,\qquad q=\mathbb E v_0.
+   \tag{1}
+  \]
+
+  \[
+   \mathbb E[\eta_x\sigma_y]=q\mathbf1_{\{x=y\}},
+   \qquad
+   \mathbb E[\eta_x\eta_y]=
+   \begin{cases}
+   q,&x=y,\\
+   -b,&x\sim y,\\
+   0,&\text{otherwise},
+   \end{cases}
+   \tag{4}
+  \]
+
+  where
+
+  \[
+   b=\mathbb E[v_0D_0m_e]\ge0
+   \quad(e\text{ any nearest neighbor of }0).
+   \tag{5}
+  \]
+
+  \[
+   \boxed{\quad
+   \mathbb E\left(\sum_xh_x\eta_x\right)^2
+   =r_0\sum_xh_x^2+b\sum_{\{x,y\}:x\sim y}(h_x-h_y)^2,
+   \qquad r_0=q-6b.
+   \quad}
+   \tag{6}
+  \]
+
+  The edge sum includes edges leaving the support, with zero exterior weights.
+
+  The covariance sum r₀=q−6b is strictly positive. For compact smooth tests h, the prescribed critical state’s unconditional infrared bound gives Gaussian white-noise limits for R_a(h)=a^(3/2)Σ_xh(ax)η_x. Under the stated additional power envelope, (20) factorizes the joint characteristic function with any finite vector of compact smooth static smears; along every subsequence where that static vector converges in law, the force limit is independent of it. This is an equal-time finite-dimensional statement, not time-white noise or a dynamical scaling limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md#exact-force-covariance
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md#strict-covariance-sum
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md#equal-time-force-limit
+topic_list:
+- dynamic
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: defect-spatial-energy-response
+kind: conclusion
+title: 正耦合三能量的尖锐八项 cycle 界
+claim: 任意有限自由零场正耦合 Ising，三个可重复 energy probe 的三阶累积量绝对值≤式(1)八个 labeled Gaussian cycle 传播子乘积之和，系数一尖锐；probe 可非相互作用边、零耦合且端点可重复。正临界支配横键行有双和常数 8B³(π²+1) 及 covariance 算子 sup-profile Lipschitz，不直接推广任意 signed 背景。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/spatial-energy-response.md#finite-theorem
+- research/critical-3d-ising-conformal-limit-defect/msg/spatial-energy-obstruction.md#gaussian-triangle-scale
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/spatial-energy-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-energy-response.md#finite-theorem
+  note: 四态 clock 恒等式与正 clock 单调性用于导数比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-energy-response.md#finite-theorem
+  note: 正临界支配背景局域 passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

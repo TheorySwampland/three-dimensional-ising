@@ -1,0 +1,27 @@
+id: u334-n-binder-only-complete-response
+kind: conclusion
+title: The Binder defect alone controls the complete nonlinear gain in a strength window
+claim: In the prescribed critical free state retain the full Gaussian source, the existing integer SB/SQ radii and L_R=1+log R. For every sufficiently large retained R and every √L_R R^(−2/3)≤α≤R^(−1/6)/L_R, both complete gains obey 0≤Δ_G/(α³V_R)≤Cδ_R^(2/3) and 0≤Δ_E/(α³V_R)≤Cδ_R^(2/3). The Gaussian benchmark is the complete linear projection; the erasure benchmark permits full-mask-dependent linear coefficients. Constants and the threshold are uniform over the interval. The deterministic α_R=R^(−1/3)L_R^(−1/2) is admissible eventually, without choosing strength from the unknown defect. No positive gain, fixed-strength decay or all-real-scale theorem is established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/binder-only-complete-response.md#1-exact-experiments-and-claim
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-binder-floor.md#6-error-absorption-and-the-participation-boundary
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-binder-only-complete-response.md
+  note: Independent review covers BF1–BF8, the new combination and its uniform strength-window quantifiers.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/posterior-strength-window.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/binder-only-complete-response.md#2-proof-of-the-new-combination
+  note: The adopted SW complete Gaussian/erasure upper bounds are stated as BF6.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/binder-only-complete-response.md#2-proof-of-the-new-combination
+  note: BF7 uses the native floor for exactly the same Gaussian source and SQ sequence.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

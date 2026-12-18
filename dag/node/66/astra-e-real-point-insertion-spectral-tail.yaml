@@ -1,0 +1,21 @@
+id: astra-e-real-point-insertion-spectral-tail
+kind: conclusion
+title: Canonical point vectors have a uniform double-exponential spectral tail
+claim: Assume the stated stationary regular moment hierarchy with separated continuous densities, polynomial coordinate RP, Wick upper bounds and nonnegative radial nonincreasing covariance C₀ with ∫₀¹r²C₀(r)dr<∞ and C₀(r)≤A∞/r at infinity. For a k-point positive-time family with all times and within-tuple separations≥ρ>0, its canonical OS vectors lie in every power domain of A_t and ||A_t^Nv(y)||²≤D_(k,ρ)(1+N)^(2k)[B_t log(e+N)]^N, 1≤B_t≤B_*(1+t^−3),0<t≤1. For q=R²/B_t≥q₀, ||A_t1_(|A_t|>R)v(y)||≤√B_t exp[−c exp(q/16)] (5–6), uniformly even if family diameters are unbounded. No boundedness of A_t is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md#2-uniform-real-point-vector-tails
+topic_list:
+- regularity
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md
+relation_list:
+- type: use
+  target_id: astra-e-point-insertion-self-adjoint-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md#2-uniform-real-point-vector-tails
+  note: Uses the canonical self-adjoint insertion from the previous chain-domain construction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

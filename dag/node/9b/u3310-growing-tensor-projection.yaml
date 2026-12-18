@@ -1,0 +1,25 @@
+id: u3310-growing-tensor-projection
+kind: conclusion
+title: 增长 checkerboard 投影保持真实张量响应
+claim: 对PI1–3规定的有界局域、保色平移协变和正确反射字符张量族，n次任意确定颜色投影的raw固定场响应差≤C[(1+n)^(17/2)|b_a|a⁻³ᐟ²√log(2/a)+(1+n)^7b_a²a⁻³]（PI20）。纯幂下n=O(a⁻κ)、κ<(3−2Δ)/17使误差消失；多项式需M、特征源不需。增长支持仍分离时配对和OS范数准确不变，而非获得更小OS范数。 预算另保留 a(ρ₀+n)≤1、|b_a|(ρ₀+n)³≤1；增长次数版本不含任意 record multiplier。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-projection-iteration.md#6-单次投影与增长次数
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-tensor-projection-iteration.md
+relation_list:
+- type: use
+  target_id: u3310-same-tensor-contact-subtraction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-projection-iteration.md
+  note: 将前批同一Q0条件接触扩展到增长支持。
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-projection-iteration.md
+  note: PI3之后明确仅多项式版本采用M。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

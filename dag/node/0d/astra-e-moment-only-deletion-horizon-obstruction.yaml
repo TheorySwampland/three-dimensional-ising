@@ -1,0 +1,25 @@
+id: astra-e-moment-only-deletion-horizon-obstruction
+kind: conclusion
+title: First and sixth balances alone do not imply a longer deletion horizon
+claim: An artificial transition starts from n=4^k independent variance-one spins, goes extinct with probability 1/n, otherwise resets to n/4 spins of coefficient 2/√n. It satisfies Eℓ=δ=1/n and the exact first/sixth balance but, from n=4^m, has extinction probability≥1/4 within m steps while m²δ→0. It changes source weights and is not genuine induced deletion. It violates the genuine eighth-cumulant deletion balance, so it is a countercheck on the moment-only inference, not on actual current deletion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#6-why-the-first-and-sixth-balances-alone-do-not-improve-the-horizon
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#7-evidence-and-remaining-obligation
+  note: Independent high-temperature source-XOR moments through order eight are compared with unchanged untruncated current laws. Exact checks cover vertex/source/bond weakenings, positive magnetic order, one-step and sequential destruction, eighth balance and separate calibration families; the cube is used for spin/parity weakening only.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-deletion-iteration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#6-why-the-first-and-sixth-balances-alone-do-not-improve-the-horizon
+  note: Inferring a polynomially longer genuine deletion horizon from only the first and sixth scalar balances and Lee–Yang signs.
+- type: refer
+  target_id: astra-e-eighth-current-deletion-balance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#6-why-the-first-and-sixth-balances-alone-do-not-improve-the-horizon
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

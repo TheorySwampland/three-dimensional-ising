@@ -1,0 +1,64 @@
+id: base2-thermal-count-factorization
+kind: conclusion
+title: Full law and conditional law of local thermal counts
+claim: |-
+  The two conclusions are
+  \[
+   \boxed{
+   \left\|
+   \mathcal L_{\mathbf P_J^{a_1a_2}}(A_1,A_2)
+   -I_1^{\theta_1}\otimes I_2^{\theta_2}
+   \right\|_{\rm TV}
+   \le C(\log L)^{-1/4},
+   }
+   \tag{10}
+  \]
+  and
+  \[
+   \boxed{
+   E_{\mathbf P_J^{a_1a_2}}
+   \left\|
+   \mathcal L_{\mathbf P_J^{a_1a_2}}(A_1\mid E)
+   -I_1^{\theta_1}
+   \right\|_{\rm TV}
+   \le C(\log L)^{-1/4}.
+   }
+   \tag{11}
+  \]
+  The exterior in (11) is the entire infinite count restriction specified above, and the expectation uses its actual perturbed marginal. The statement is an averaged conditional bound, not a uniform estimate for every exterior configuration. Both results are uniform for the signed parameter square and coefficient arrays in (8).
+
+  Every measurable function of a local count record inherits these TV estimates. In particular, (10)–(11) hold for the centered count insertion \(U_1\), or any fixed collection of such insertions in the first block, and (10) controls their joint law with second-block insertions. They also apply directly to the actual additive-path score
+  \[
+   \partial_\theta\log W_j(\theta,n)
+   =\chi_{R_j}^{-1}\sum_e b_{j,e}
+   \left[\frac{n_e}{\beta_c+\theta b_{j,e}/\chi_{R_j}}
+         -G_c(u-v)\right].
+  \]
+  These are statements about current-count observables. They do not identify a conditional Ising-spin energy law given exterior spins.
+
+  The setting is the actual single-current law under two-sided critical powers 1<p<3/2, sources separated by d, L=floor(d/3), and local radii R_j≤L^(1/600). The actual additive couplings are J_e=β_c+θ₁b_(1,e)/χ_(R₁)+θ₂b_(2,e)/χ_(R₂), with bounded real local coefficients and sufficiently small fixed signed θ_j; their exact centered factorial likelihoods are retained. Keeping both source and vacuum normalizers gives |G_J(a₁,a₂)/G_c(a₁−a₂)−f₁(θ₁)f₂(θ₂)|≤C(log L)^(−1/4), where f_j=F_j/M_j are the actual rooted one-block thermal amplitudes. This spin-response factorization is additional to the complete local/exterior count-law comparison and does not assert convergence or vanishing of the rooted coefficients as their radii grow.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization.md#full-law-and-conditional-law
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quantitative-current-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization.md#setting-and-imported-estimate
+  note: 采用 PM3、PM29、PM30 完整 joint-TV，与原 unconditional critical 输入范围一致。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md#centered-count-exponential-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization.md#actual-thermal-likelihood
+  note: 统一中心化计数矩保证原加性阶乘似然的四阶矩及 normalizer 下界。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization.md#setting-and-imported-estimate
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-count-factorization.md#actual-thermal-likelihood
+  note: 本条热似然采用双侧严格幂律；基础 mixing 定理本身不需此假设。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

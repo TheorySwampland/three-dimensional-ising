@@ -1,0 +1,25 @@
+id: u3310-bounded-metric-dose
+kind: conclusion
+title: A bounded total metric dose controls the two-point field response
+claim: Under the original one-bump premise, if K,L≥κ>0 equal β_c outside finite sets and each has total absolute deviation at most V_*, then |μ_K[Φ_a(f)Φ_a(g)]−μ_L[Φ_a(f)Φ_a(g)]|≤C‖K−L‖₁M²a⁶/b_a². The constant is independent of the number, positions and mesh dependence of the changed edges; it does not pay a raw volume sum of order-one defects.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bond-ward-response.md#5-a-uniform-finite-metric-two-point-budget
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-bond-ward-response.md
+relation_list:
+- type: use
+  target_id: u3310-two-leg-wick-suppression
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bond-ward-response.md
+  note: BW27采用WM同网格平移盒/源卷积界。
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bond-ward-response.md#5-a-uniform-finite-metric-two-point-budget
+  note: Uses the unproved one-bump second-moment premise WM2 on exactly the supplied mesh set; the moment-transfer theorem is not the premise.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

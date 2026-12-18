@@ -1,0 +1,21 @@
+id: defect-parity-local-score
+kind: conclusion
+title: 局域 parity score 与 matching-law 信息损失界
+claim: 四 replica parity 有 exact local hidden-three-replica 表示与单点有限能量，但其 marginal 不是一般近邻 Markov field（free four-cycle 反例）。replica-order remainder H 的 covariance 为式 (6) 的非负多项式≤11C_ef²，signed critical 背景下 VarΣa_eH_e≤C||a||₂²。正耦合 m_e≥tanhJ_- 时 explicit parity bond statistic Z_d 近似真实 score，其平方误差与 lost Fisher 的和恰为 V_H≤CΣd_e²/m_e⁶，并有式 (9) projection 改进。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md#local-parity-score-and-information-loss
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-local-score-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md#local-parity-score-and-information-loss
+  note: 使用 signed energy covariance inverse-square comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

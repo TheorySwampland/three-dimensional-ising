@@ -1,0 +1,21 @@
+id: u335-plc-attached-tree-closure
+kind: conclusion
+title: All-rate cubic-defect positivity is closed under attached forests
+claim: If a core H has entrywise K_H(q)≥0 for every finite q≥0, attaching any finite trees each through one core vertex preserves this all-rate property on all original and new vertices. Arbitrary H also has the core comparison K_H*(k,x;q)≥K_H(k,x;q_eff), with PSD difference and q_eff accumulating each attached rate times the squared tanh path product. Full-source adaptation on H* then gives the original rootwise retained cubic-six bound. A single already-adapted core rate is insufficient for the premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/pendant-leaf-original-cubic-closure.md#6-any-finite-forest-attached-to-a-core-at-single-vertices
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-pendant-leaf-original-cubic-closure.md
+relation_list:
+- type: use
+  target_id: u335-plc-pendant-core-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/pendant-leaf-original-cubic-closure.md#6-any-finite-forest-attached-to-a-core-at-single-vertices
+  note: PL15–16逐次使用PL6并保持全率前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

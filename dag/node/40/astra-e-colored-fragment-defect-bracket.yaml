@@ -1,0 +1,21 @@
+id: astra-e-colored-fragment-defect-bracket
+kind: conclusion
+title: Certified fragments give a variance-normalized defect bracket
+claim: For disjoint genuine colored fragments, possibly adaptive, put Q_±=Σ_D(Σ_{i∈D}w_i)² by color, ε=1−E(Q_++Q_−)/v and U=1−4E[Q_+Q_−]/v². Define Ψ(e)=inf_{k≥2}[(2k−1)!! e^(k−2)]^(1/(k−1)), Ψ(0)=0. Then max{0,U−4Ψ(ε)}≤δ≤U≤1 and Ψ(e)≤2exp(1)e[2+log(1/e)]. No cluster-boundary completion or positivity property of the fragment-selection rule is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#2-any-certified-fragment-collection-gives-a-two-sided-geometric-interval
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#6-evidence-sources-and-research-decision
+  note: Exact integer colored-FK and independent replica/Bernoulli calculations verify moments, integer-k bounds through k=8, posterior brackets, refinements and boundary/calibration examples. Finite tests do not certify critical disintegration or growing-scale capture.
+relation_list:
+- type: use
+  target_id: astra-e-colored-fk-source-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#2-any-certified-fragment-collection-gives-a-two-sided-geometric-interval
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

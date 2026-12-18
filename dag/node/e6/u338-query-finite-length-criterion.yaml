@@ -1,0 +1,24 @@
+id: u338-query-finite-length-criterion
+kind: conclusion
+title: Finite corrected-count information length implies scalar convergence
+claim: Fix v₀ > 0 and evaluate fixed-integer derivatives at N(t) = ceil(B_t²/v₀), without differentiating this staircase. The corrected count-score speed differs from sqrt(J_{v₀}(t)) by at most C B_t^(−η), an integrable error on the logarithmic scale axis. If ∫sqrt(E H_{t,N(t)}²)dt is finite, X_t converges in law along the full family and in every fixed scalar moment. This sufficient condition does not require Gaussian degeneration.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/dilation-information-batch-11.md#6-across-scale-consequence-and-a-native-uniqueness-criterion
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-dilation-information-batch-11.md
+relation_list:
+- type: use
+  target_id: u338-query-dilation-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/dilation-information-batch-11.md#6-across-scale-consequence-and-a-native-uniqueness-criterion
+  note: DI44 支付实际查询与平滑尺度信息之间的可积误差。
+- type: assume
+  target_id: u338-scalar-query-information-length-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/dilation-information-batch-11.md#6-across-scale-consequence-and-a-native-uniqueness-criterion
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

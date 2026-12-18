@@ -1,0 +1,22 @@
+id: u332-e-full-surplus-list-tail
+kind: conclusion
+title: A Gaussian tail for the complete surplus list
+claim: Let ℛ_{N,z} be the actual surplus-weighted complete even Taylor current law, with ordered list P=(p₁,…,p_m) and repeated occurrences retained. For Q_N(P)=∑j|p_j|²/N² and every fixed Z<∞, sup_{N≥1,0<z≤Z}E_ℛ exp(Q_N/4)≤C_Z, independently of the Binder defect. Hence P_ℛ(max_j|p_j|>RN)≤C_Ze^(−R²/4). More generally, for every fixed θ≥0 and Z<∞, E_ℛexp(θm+Q_N/4)≤C_{Z,θ} uniformly over N≥1 and 0<z≤Z, again without a reciprocal Binder factor. This controls the complete order and position tails jointly, but not near collisions or a limiting source-cloud shape.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-list-gaussian-tail.md#1-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-list-gaussian-tail.md#5-fixed-width-source-passage-and-geometric-consequence
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: u332-e-even-taylor-surplus-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-list-gaussian-tail.md#1-statement
+  note: ST7/8采用原完整surplus正系数分子及真实normalizer。
+- type: use
+  target_id: u332-e-positive-defect-minkowski
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-list-gaussian-tail.md#1-statement
+  note: ST12使用正源四次根convolution收缩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u337-m-strict-plane-response
+kind: conclusion
+title: 每个正可和上半源的固定物理平面边严格响应
+claim: 同一预先固定近邻平面边 e，W_e=(1+sigma_i sigma_j)/2，对任意确定非零非负 l1 上半源 w，B_e(w)=−Cov(Var(U_w|plane),W_e)≥Σw_x² b_e(x)>0，b_e(x)=epsilon_c^(n_e(x)+2)tanh(2beta_c)^n_e(x)。因此固定源平面 TV 和 conditional-variance 波动严格正；无需 H2/G。对离平面宏观正距离的缩放源，显式保证量至多多项式乘 exp(−const/a)，这不是实际响应上界，也非宏观 floor。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/strict-plane-bond-response.md#1-original-law-fixed-observable-and-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/strict-plane-bond-response.md#7-bayes-consequence-and-the-size-of-the-certified-amount
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-strict-plane-bond-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/strict-plane-bond-response.md#6-the-inherited-entrywise-sign-and-all-summable-source-coefficients
+  note: 采用 CC15/17 逐项符号以保留全部非负源系数；有限重复自旋/有限能量路径计算见本稿 §§2–5。
+- type: use
+  target_id: u337-m-plane-bayes-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/strict-plane-bond-response.md#7-bayes-consequence-and-the-size-of-the-certified-amount
+  note: 使用 PSB 的物理 Bayes 恒等式，推广至固定 l1 源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

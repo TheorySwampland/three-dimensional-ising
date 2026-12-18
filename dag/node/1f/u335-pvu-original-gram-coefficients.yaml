@@ -1,0 +1,21 @@
+id: u335-pvu-original-gram-coefficients
+kind: conclusion
+title: Every Volterra coefficient retains the common-path original Gram structure
+claim: With g_n(t)=E_Π₀[K_te^{−A_t}A_t^n/n!] and Θ_n=E g_n, the original undamped path scalar equals Σ_ng_n and its expectation equals Σ_nΘ_n. Each g_n is the exact convolution 4T₀⁻¹Σ_kf_k²Σ_(l=0)^n⟨V_(k,l),V_(k,n−l)⟩_HS of component means with D_C^l/l!. Its generating function is the original Gram square with damping e^{−(1−z)D_C}; random path coefficients and annealed coefficients remain distinct.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#4-every-coefficient-retains-the-original-common-path-gram-structure
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-positive-volterra-undamping.md
+relation_list:
+- type: use
+  target_id: u335-pvu-positive-volterra-expansion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#4-every-coefficient-retains-the-original-common-path-gram-structure
+  note: VU15–18在VU14正系数中保持原Gram。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

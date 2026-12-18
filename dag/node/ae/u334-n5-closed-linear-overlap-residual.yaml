@@ -1,0 +1,20 @@
+id: u334-n5-closed-linear-overlap-residual
+kind: conclusion
+title: The full linear overlap optimum has an exact coercive residual certificate
+claim: At fixed Gaussian R, the finite overlap map T:a↦Σa_xq_x is closable from ℓ² into the true tilted L² law. Its closed form operator B_F=T̄*T̄ satisfies B_F≽κ_βI and has bounded inverse, without assuming the infinite matrix B is bounded. The entire deterministic closed linear optimum is Θ∞=⟨k,B_F^(−1)k⟩=lim_K k_KᵀB_K^(−1)k_K. For every finite a, Θ∞−[2k·a−aᵀBa]=⟨k−Ba,B_F^(−1)(k−Ba)⟩≤κ_β^(−1)‖k−Ba‖². For the K-optimizer the residual vanishes on K, retaining the exterior noise-cancellation term needed to bound improvement from additional observations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md#4-the-full-deterministic-linear-optimum-and-its-residual
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md
+relation_list:
+- type: use
+  target_id: u334-n5-linear-overlap-coercivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md#4-the-full-deterministic-linear-optimum-and-its-residual
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

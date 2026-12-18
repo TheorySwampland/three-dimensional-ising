@@ -1,0 +1,22 @@
+id: u337-hg-low-growth-aperture-class
+kind: conclusion
+title: 增长维数小于 2Δ 的分散孔稳定性
+claim: 在 H2 下，确定孔集最小间距≥ℓ，且对所有平面中心 u、r>0 有 |A∩B(u,r)|≤C₀(1+r/ℓ)^s，0<s<2Δ。若 HG35 的显式行和上界≤ρ₀<1，固定 ℓ、C₀、s，则 Cap_{a,f}(A)≤Ca^(2Δ+1−s)，|| (I−Q_A)N_a ||₂≤ε_a+C(a^(Δ+1/2−s/2)+a^(2−Δ−s/2))→0。允许有限或无限孔；不覆盖连片宏观孔。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#7-可核验的几何类尺度及常数
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG34–HG37。
+relation_list:
+- type: use
+  target_id: u337-hg-source-weighted-aperture-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#7-可核验的几何类尺度及常数
+  note: HG35–HG37 支付行和及两个源权重尾后应用 HG24–HG25。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

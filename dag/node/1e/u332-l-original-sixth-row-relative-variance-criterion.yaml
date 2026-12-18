@@ -1,0 +1,25 @@
+id: u332-l-original-sixth-row-relative-variance-criterion
+kind: conclusion
+title: The original sixth row gives an exact variance criterion with its mass and root costs
+claim: At original β_R(s), full Gaussian w_R, critical C_R and λ_R, retain ν=λ_R⁻¹Σ_yG_β(0,y)P_β^(0△y,∅), mass D, r=Δ/C_R, k=(K−K_D)/(2C_R²), ρ=V_β/C_R. The absolutely summable row S₆=(λ_RC_R²)⁻¹Σ_yκ₆(σ₀,σ_y,X_R⁴) equals 12ν(r²)+4ν(k) (DL29). Put μ=ν(r)/D, v=[S₆−4ν(k)]/(12D)−μ²=Var_(ν/D)r, and vbar=S₆/(12D)−μ²≥v. For 0<η<μ, ν(r≤η)≤Dv/[v+(μ−η)²], J≤D/√η+√C_RD vbar/[vbar+(μ−η)²], and the saturated remainder is ≤D vbar/[vbar+(μ−η)²]+Dexp(−3η²/(2ε)) (DL32–DL34). These costs are not proved small. The same-profile bound cannot supply them after dropping its unbounded endpoint density; ε=K/(2C_R²) also differs from K/(2V_β²).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sixth-cumulant-complete-deletion-loss-budget.md#5-the-exact-original-susceptibility-row-budget
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sixth-cumulant-complete-deletion-loss-budget.md
+  note: Complete final DL v3 received PASS and actual author acceptance. The W⁴/2W⁴ tail constants and fourth-field-derivative wording were corrected before the final whole review.
+relation_list:
+- type: use
+  target_id: u332-l-sixth-cumulant-full-deletion-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sixth-cumulant-complete-deletion-loss-budget.md#5-the-exact-original-susceptibility-row-budget
+- type: refer
+  target_id: u332-l-same-profile-sixth-loss-retention
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sixth-cumulant-complete-deletion-loss-budget.md#5-the-exact-original-susceptibility-row-budget
+  note: The original probabilities differ; no transfer without the displayed density.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

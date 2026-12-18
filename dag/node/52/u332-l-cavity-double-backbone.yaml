@@ -1,0 +1,28 @@
+id: u332-l-cavity-double-backbone
+kind: conclusion
+title: A retained first-exit estimate with two cavity backbones
+claim: Under two independent vacuum currents on D, let C_D(a) be the complete component of a in their positive union and F_H(a,W;B)=E_D^(empty,empty)[1_{C_D(a)∩B≠empty}r_H(C_D(a),W)²]. For a retained target B disjoint from S, the finite estimate is 0≤F_H≤B_H(a,W,S)≤P_H(a,W,S)≤F_D(a,S) (CBP9), with the pair, prefix and flux sums defined in CBP8 on their original domains. The second complete-backbone order is fixed before sampling. CBP10 gives an equal full-H expression for the pair sum with two residual suppression factors after removing both cavity backbone denominators. The source gives a strict improvement in a genuine finite critical cubic example, and the comparison passes through the stated fixed-window outer-volume limit. It supplies no scale-uniform below-one FK root-mass average.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md#3-the-retained-first-exit-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md#4-ordered-seed-and-a-strict-finite-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md#6-fixed-window-critical-passage
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md#cavity-ratio-along-a-stopped-backbone-pair
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-cavity-backbone-pair-bound.md
+relation_list:
+- type: use
+  target_id: u332-l-ordered-seed-complete-cluster-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md#3-the-retained-first-exit-estimate
+  note: 采用 OCB 原 complete-component ratio、cut-first backbone 和 greatest-index 代表式。
+- type: use
+  target_id: u332-l-ordered-seed-cavity-first-exit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md#3-the-retained-first-exit-estimate
+  note: 采用 OCB 原 complete-component ratio、cut-first backbone 和 greatest-index 代表式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

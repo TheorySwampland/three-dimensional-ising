@@ -1,0 +1,28 @@
+id: astra-l-full-initial-allocation-source-tensor
+kind: conclusion
+title: The full initial allocation source tensor and fourth Gaussian derivative
+claim: For a finite free zero-field pair ferromagnet, original replicas σ,τ, nonnegative source X with C=EX²>0, m=E[X²/C|q], q_i=σ_iτ_i and Z_i=u_iq_i, suppose M_ij=u_iu_jG_ij² satisfies 0≤M≤I. With s_i=F_i²/C, A=Σu_i²s_i² and L_ijkl=cum(m,Z_i,Z_j,Z_k,Z_l), QL2–3 give ||L||²_HS≤2304A and V_m^(4)(0)≤2496A for the actual Gaussian observation. Ordered repeated physical labels are included. Both bounds pass at each fixed summable source and finite observation set to the specified infinite critical free state, without H/SQ selection. They are initial-time bounds, with no uniform positive-time remainder.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md#model-input-and-conclusion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fourth-clock-thermal-input/fourth-clock-thermal-source-premise-audit.md#4-what-the-existing-td-and-ch-inputs-now-pay
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quantitative-cross-plane-source-audit.md#后冻结并发保留与ql归属补记
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p26-source-capacity-information.md
+  note: QL1–QL12 only; the full initial tensor and actual derivative are the reviewed conclusions.
+relation_list:
+- type: use
+  target_id: defect-signed-energy-product-ursell
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md#the-precise-thermal-sign-is-supplied-independently
+  note: QL4 supplies TD13’s M4 through the fourth-clock comparison, including repeated labels.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/connected-observation-hierarchy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md#fourth-gaussian-derivative
+  note: QL11 adopts CH13’s derivative identity, not the separately registered component-reduction result.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

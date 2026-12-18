@@ -1,0 +1,24 @@
+id: u332-l-original-endpoint-occupation-moments
+kind: conclusion
+title: The original susceptibility endpoint row has exact first and controlled second occupation moments
+claim: At fixed 0<β<β_c, Q=χ⁻¹Σ_yG_β(0,y)P_β^(∅,0△y) samples the complete positive-count root component S, retaining y=0. For bounded h≥0 set Z_h=Σ_(u∈S)h_u, F_h=G_β*h, A_h=Σ_ug_β(u)h_uF_h(u), B_h=Σ_(u,v)g_β(u)h_uh_vG_β(u,v)². Then Q(u∈S)=g_β(u), Q(u,v∈S)≤[g_β(u)+g_β(v)]G_β(u,v)−g_β(u)G_β(u,v)², E_QZ_h=F_h(0), and E_QZ_h²≤2A_h−B_h (OT7–OT8). For N=|S| and B=Σg_β², EN=χ, EN²≤2χ²−χB, and Q(N≥θχ)≥(1−θ)²/(2−B/χ)≥(1−θ)²/2. Actual finite-row first and second moments converge at fixed β by the summable one- and two-chain majorants; finite root susceptibilities are not assumed equal. The original measure restores ν=D_χQ, so ν(N≥χ/2)≥D_χ/8.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-occupation-moments-and-matching-certificate-window.md#3-occupation-moments-in-the-actual-endpoint-probability
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-occupation-moments-and-matching-certificate-window.md#4-fixed-parameter-thermodynamic-meaning-of-these-moments
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md#3-original-occupation-and-energy-moments-including-their-actual-limits
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-occupation-moments-and-matching-certificate-window.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-current-energy-capacity-and-hitting-windows.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-occupation-moments-and-matching-certificate-window.md#4-fixed-parameter-thermodynamic-meaning-of-these-moments
+  note: Uses the retained fixed-endpoint complete-component passage; occupation h=1 is not an infinite homogeneous spin source.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

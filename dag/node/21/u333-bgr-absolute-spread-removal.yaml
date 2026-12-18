@@ -1,0 +1,25 @@
+id: u333-bgr-absolute-spread-removal
+kind: conclusion
+title: The OWC spread statistic has an absolute small-fragment removal bound
+claim: Let $H$ and $Q$ be the total mass and sum of squared masses of actual boundary-touching exterior components, $f=(H^2-2Q)_+$ and $\Psi_R(K)=V_R^{-1}E_{\mathcal B_{G\setminus K}}f$. Let $\Psi_R^{>h-1}$ retain only complete fragments of diameter greater than $h-1$. If $0\le j\le B$ and $jX$ is measurable in the complete raw-root record, BGR23 states $E[jX|\Psi_R-\Psi_R^{>h-1}|]\le(2K_*/\eta)BN_he^{3h^2/(4R^2)}\kappa_R$. The positive-part statistic need not be monotone when a fragment is added or deleted; the comparison is absolute. Scalar transmission to $\mathcal J_R$ still uses the genuine RPF selector class and the original free-hole law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#6-absolute-removal-for-the-owc-sufficient-spread-statistic
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-review/complete-independent-review.md#1-disposition-exact-object-and-independence
+relation_list:
+- type: use
+  target_id: u333-bgr-small-fragment-coalescence-removal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#6-absolute-removal-for-the-owc-sufficient-spread-statistic
+  note: BGR23 uses the same neighborhood and moment budget as BGR20.
+- type: use
+  target_id: u336-collective-boundary-mass-spread
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#6-absolute-removal-for-the-owc-sufficient-spread-statistic
+  note: BGR21 adopts OWC5–8’s actual positive-part spread functional and genuine-selector scalar interface.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

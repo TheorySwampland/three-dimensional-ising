@@ -1,0 +1,29 @@
+id: astra-e-gaussian-source-microscopic-excess-counterexample
+kind: conclusion
+title: Gaussian macroscopic sources retain positive complete weak-channel excess
+claim: Join k roots in a path and attach at each a depth-h binary tree, all couplings J=atanh(7/8), with unit source on the n=2^h leaves per branch. The connected free zero-field graph has maximum degree four; it is not a cubic-lattice box. Put a_h=(7/4)^h, λ_h=(49/32)^h, V=k a_h²b_h,k and mean leaf susceptibility χbar=V/(kn)=λ_hb_h,k, with b_h,k→b_*=525/34. Observe every leaf by BSC with squared reliability q=α/χbar. For the unchanged original source M, its complete nonlinear advantage over the optimal all-coordinate linear predictor satisfies liminf N_q(M)/V≥α³/[270(525/34)^4(1+α)^5]>0 for every α>0, uniformly on positive compact α intervals. The same bound holds for independent Gaussian observations of strength α/χbar and for erasures of that probability against the fixed-coefficient linear benchmark. Mask-dependent erasure regression is excluded. The target correction differs from (1−q+α)M by relative variance O(α²/k).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mesoscopic-nonlinearity-obstruction.md#3-an-order-one-nonlinear-advantage-for-complete-weak-observations
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mesoscopic-nonlinearity-obstruction.md#4-ordinary-gaussian-noise-and-rare-exact-reveals
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mesoscopic-nonlinearity-obstruction.md#6-verification-and-route-consequence
+  note: Independent finite Gibbs sums and edge-parity formulas check leaf moments; complete binary-output enumeration checks optimal linear equations, local cubic scores and target correction. Exact marked-backbone recursions and spectral compression check constants; large-depth recurrences are not exhaustive spin sums or limit proofs.
+relation_list:
+- type: use
+  target_id: astra-e-branch-chain-gaussian-source-calibration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mesoscopic-nonlinearity-obstruction.md#3-an-order-one-nonlinear-advantage-for-complete-weak-observations
+- type: use
+  target_id: astra-e-contact-corrected-cubic-witness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mesoscopic-nonlinearity-obstruction.md#3-an-order-one-nonlinear-advantage-for-complete-weak-observations
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cubic-nonlinear-excess.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mesoscopic-nonlinearity-obstruction.md#6-verification-and-route-consequence
+  note: Reversing microscopic prediction excess into non-Gaussian macroscopic convergence using only fixed coupling, bounded degree, weak native observations or vanishing individual influences.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

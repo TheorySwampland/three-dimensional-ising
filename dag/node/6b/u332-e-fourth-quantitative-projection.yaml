@@ -1,0 +1,17 @@
+id: u332-e-fourth-quantitative-projection
+kind: conclusion
+title: A quantitative fourth-cumulant projection lower bound
+claim: Let Z=∑i r_iσ_i with signed r, and s_a=Cov₀(Z,σ_a). For distinct connected a,b with g=G_ab, −κ₄(Z,Z,σ_a,σ_b)≥2g(s_a²+s_b²−2gs_as_b)/(1−g²)≥g(s_a²+s_b²). Thus, for every nonnegative f and Y=f·σ, −κ₄(Z,Z,Y,Y)≥2∑a f_a(Gf)_a Cov₀(Z,σ_a)², including repeated and disconnected marks.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md#6-a-quantitative-projection-lower-bound
+topic_list:
+- moment
+relation_list:
+- type: use
+  target_id: u332-e-fourth-cumulant-psd
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md#6-a-quantitative-projection-lower-bound
+  note: 量化 Schur-complement 下界由固定两腿PSD取得。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

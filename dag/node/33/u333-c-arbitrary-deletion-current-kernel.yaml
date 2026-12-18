@@ -1,0 +1,23 @@
+id: u333-c-arbitrary-deletion-current-kernel
+kind: conclusion
+title: A current law on every admissible retained graph
+claim: Let $H$ be any vertex/edge subgraph of the nearest-neighbor critical lattice and $A$ a finite even parity source set with $d_H(A)=\mu_H(\sigma_A)>0$. CK4 defines a probability law $Q_H^A$ on the entire countable current product, with zero counts on omitted edges; the finite free current marginals converge to CK4. The empty sector has $d_H(\varnothing)=1$ for every $H$. Nonempty sectors need the actual positive denominator; an odd total finite source is not constructed by this procedure. The vacuum finite-edge marginals have the uniform TV error $e^{2\beta_c|F|}\epsilon_L(B_F)$, are continuous in the retained mask in TV, and form a Borel kernel. The nonempty-source estimate retains the factor $d_H(A)^{-1}$ and is not extended through a zero denominator; uniqueness here is of the free local-count limit, not of all infinite-current Gibbs states.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md#2-a-current-law-on-every-admissible-retained-graph
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md#3-uniform-local-tv-and-the-source-denominator
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md#4-continuous-and-measurable-current-kernels
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-current-kernels-and-iic-exterior-disintegration.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-critical-spin-kernels-and-random-infinite-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md#1-result-and-inherited-inputs
+  note: UC 的任意删图自由 spin 核与统一有限柱 TV 近似；旧 FE 的有限整数边际公式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

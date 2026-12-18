@@ -1,0 +1,23 @@
+id: u333-c-finitary-visible-parity
+kind: conclusion
+title: Finitary visible-domain source parity in the actual input laws
+claim: For the original double-spin visible graph D, an edge is present exactly when both replicas separately keep the same color. For the cancelled finite parity source $C=A\triangle X$, let $H_C$ require every complete D component to meet C evenly. The selector inspects only finitely many original double spins almost surely under $\eta=\mu\otimes\mu$ and both actual positive source-biased laws $\alpha_U,\beta_U$, and returns $1_{H_C}$ (FVP8–FVP9). It uses the adopted fact that D has at most one infinite component of each pair color; no sign of the percolation probability is assumed. Outputting a fresh $Q^U$ record on acceptance and a fresh $P^U$ record otherwise gives exactly the same whole-record kernel as PSE, with $E_Q=0$ and $E_P=\sum_Up_R(U)\alpha_U(H_C)\operatorname{TV}(P^U,Q^U)$ (FVP10). No effective target-law sampler or closeness with the discarded selector transcript is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finitary-visible-domain-parity.md#3-an-almost-surely-finitary-decision-of-the-full-source-parity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finitary-visible-domain-parity.md#1-original-laws-marks-and-the-adopted-geometric-input
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finitary-visible-domain-parity.md#4-exactly-the-same-whole-record-kernel-with-finite-input-inspection
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finitary-visible-domain-parity.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-visible-domains-and-geometric-energy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finitary-visible-domain-parity.md#1-original-laws-marks-and-the-adopted-geometric-input
+  note: 'FVP6 explicitly adopts VDG section 3: at most one infinite visible-domain component of each actual pair color; it does not assume absence of infinite components.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

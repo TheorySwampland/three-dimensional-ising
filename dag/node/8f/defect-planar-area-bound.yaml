@@ -1,0 +1,17 @@
+id: defect-planar-area-bound
+kind: conclusion
+title: 临界 planar twist 的零面积自由能密度
+claim: 任意有限 planar plaquette set S，bare F(S)≤2β_cΣ_{p∈S}min(1,2m_c(d_S(p)−1))。因此任何固定-width boundary fraction 消失的 planar Følner family 有 F(S_j)/|S_j|→0，square 给 F≤4βN²m_c(r)+8βNr；固定 patch 先取 free-box 极限。无 m_c 幂速率、严格 perimeter 上界或 renormalized loop。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/planar-area-bound.md#result
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/planar-area-bound.md#result
+  note: 使用 signed-state local comparison 与 critical m_c(r)→0。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

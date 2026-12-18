@@ -1,0 +1,21 @@
+id: astra-e-cyclic-strip-complete-even-information
+kind: conclusion
+title: The strip gap pays complete even prediction at a quadratic noise cost
+claim: For a centered target H with even conditional mean given the latent overlap, the exact binary flow and the fixed-width gap give I_H(q)≤81e^(3/4)(qBcal)²Var(H) whenever qBcal≤1/9 (9). This bounds all measurable prediction without a polynomial cutoff or growing loop factor. Its normalization is Bcal²Var(H), not the stronger source-profile quantity BΣ_iF_i⁴; positive source ratios and bulk-cube conclusions remain separate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/strip-binary-even-gap.md#3-complete-information-consequence-and-what-its-normalization-is
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/strip-binary-even-gap.md
+relation_list:
+- type: use
+  target_id: astra-e-length-uniform-cyclic-strip-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/strip-binary-even-gap.md#3-complete-information-consequence-and-what-its-normalization-is
+  note: Integrates the stated complete binary flow backwards from1/(9Bcal).
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

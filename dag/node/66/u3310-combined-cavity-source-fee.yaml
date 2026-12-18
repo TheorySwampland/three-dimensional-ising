@@ -1,0 +1,26 @@
+id: u3310-combined-cavity-source-fee
+kind: conclusion
+title: Source removal and finite cavities share one first-order fee
+claim: For every deterministic nonnegative summable original Ising source and any finite obstacle-measurable O′⊂O^u, the discarded source and finite-component loss are charged together by 2q(u)V_w, where q(u) is nonmembership in an infinite vacant component. After the fixed-source cutoff limit, 0≤I_w/V_w≤1−A_w≤W_w+2q(u), with 2q(u)=12θ₀′(0)u+O(u^{3/2}). At u=α/R the fee is O(R⁻¹), uniform in the source. The conditional FK budget remains unestimated.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/finite-cavity-first-order.md#62-combine-the-discarded-source-before-averaging
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/finite-cavity-first-order.md#63-fixed-source-physical-exhaustion-and-the-original-response-measure
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch38-finite-cavity-first-order-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-fk-saturation-upper-increments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/finite-cavity-first-order.md#62-combine-the-discarded-source-before-averaging
+  note: FCR19 applies the one-deterministic-component CWC19 bound and the actual source monotonicity.
+- type: use
+  target_id: u3310-finite-cavity-first-order-intensity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/finite-cavity-first-order.md#63-fixed-source-physical-exhaustion-and-the-original-response-measure
+  note: FCR22–23 use q(u)=κu+O(u^{3/2}), with κ=κ_f+γ⁻¹.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

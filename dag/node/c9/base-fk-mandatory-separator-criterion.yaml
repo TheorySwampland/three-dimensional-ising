@@ -1,0 +1,55 @@
+id: base-fk-mandatory-separator-criterion
+kind: conclusion
+title: FK separator route
+claim: |-
+  For an FK configuration with \(x\leftrightarrow y\), define the mandatory-vertex set
+  \[
+  M_\eta(x,y)=\{u:u\text{ lies on every }\eta\text{-open path from }x\text{ to }y\}.
+  \]
+  Endpoints are included. A current with sources \(\{x,y\}\) contains an \(x\)-to-\(y\) path, and its support is contained in \(\eta\). Consequently
+  \[
+  M_\eta(x,y)\subseteq C_n(x).
+  \tag{6}
+  \]
+  For two independent couplings, intersection of the mandatory sets forces intersection of the unaugmented current source clusters, which forces the union-connectivity event controlling the four-point cumulant. Thus
+  \[
+  p(x_1,x_2,x_3,x_4)
+  \ge(\phi^{12}\otimes\phi^{34})
+  [M_{\eta_1}(x_1,x_2)\cap M_{\eta_2}(x_3,x_4)\ne\varnothing],
+  \tag{7}
+  \]
+  where \(\phi^{ij}=\phi(\cdot\mid x_i\leftrightarrow x_j)\). This is a genuine lower comparison, unlike ordinary FK cluster intersection.
+
+  For a finite region \(D\), let
+  \[
+  a_{ij}(u)=\phi^{ij}(u\in M_\eta(x_i,x_j)),\qquad
+  b_{ij}(u,v)=\phi^{ij}(u,v\in M_\eta(x_i,x_j)).
+  \]
+  Independence of the two FK samples and Cauchy-Schwarz applied to the size of the intersection give
+  \[
+  p(x_1,x_2,x_3,x_4)
+  \ge
+  \frac{[\sum_{u\in D}a_{12}(u)a_{34}(u)]^2}
+  {\sum_{u,v\in D}b_{12}(u,v)b_{34}(u,v)},
+  \tag{8}
+  \]
+  provided the numerator is positive. Everything in (6)-(8) is finite-volume; estimates uniform in sufficiently large free boxes pass to the limiting correlation-ratio definition of \(p\) used in the first route note.
+
+  The concrete new target is a bounded ratio of the denominator of (8) to its numerator for four macroscopic separated source regions. It asks about separator vertices of conditioned FK clusters, not their total volume or ordinary crossing probability. Neither the IIC theorem nor the reflected two-point inequality supplies these separator probabilities. This route is only sufficient; it may be stronger than the true current-intersection mechanism requires.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#fk-separator-route
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#review
+relation_list:
+- type: use
+  target_id: base-inverse-fk-current
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#fk-separator-route
+  note: mandatory 集被未增强 current 簇包含。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

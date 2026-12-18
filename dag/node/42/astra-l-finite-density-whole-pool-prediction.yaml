@@ -1,0 +1,22 @@
+id: astra-l-finite-density-whole-pool-prediction
+kind: conclusion
+title: Finite Lq energy and gate bounds
+claim: Let 1<q<∞, r>2q′, p=(1/2−1/(2q)−1/r)^−1, B_q=||j||_q and K_r=||X||_r be finite. LQE6 gives E_j(α)≤C_pα²B_qK_r²Ψ_p(s)². For 0<γ<r/q′−2, LQE8 bounds the unnormalized gate difference by D_pγα²B_qK_r^(2+γ)L^−γ. These bounds concern the entire optimal nonlinear predictor; the density may be unbounded but must be pre-color measurable.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/whole-pool-optimal-prediction-at-finite-density-cost.md#2-finite-lq-energy-and-gate-bounds
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-lq-selection-and-whole-pool-prediction.md#5-two-sharper-bounds-when-the-genuine-higher-pool-moment-is-available
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md
+relation_list:
+- type: use
+  target_id: astra-l-sixth-pool-moment-ungated-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/whole-pool-optimal-prediction-at-finite-density-cost.md#2-finite-lq-energy-and-gate-bounds
+  note: LQE10 采用 UQE10–11 的 pre-gate 投影估计，再扩展到可积密度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

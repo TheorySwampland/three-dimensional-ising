@@ -1,0 +1,59 @@
+id: base-fk-nonlinear-boundary-prediction
+kind: conclusion
+title: A nonlinear FK boundary inequality
+claim: |-
+  The following inequality holds before taking any limit. Let \(X=(X_1,\ldots,X_k)\) be finite spin sums in any zero-field free Edwards–Sokal system, let \(B\) be an observed vertex set, and let \(H\) be Lipschitz with constant \(L\) for the Euclidean norm. Put
+
+  \[
+  A_i=\mathbb E_\phi
+  \sum_{C:\,C\cap B\ne\varnothing}m_C(f_i)^2,
+  \qquad
+  Z(\omega)=\mathbb E[H(X)\mid\omega].
+  \]
+
+  Then
+
+  \[
+  \sqrt{\operatorname{Var}(\mathbb E[H(X)\mid\sigma_B])}
+  \leq L\sqrt{\sum_i A_i}
+  +\sqrt{\operatorname{Var}_{\phi}Z}.
+  \tag{20}
+  \]
+
+  Now let all tests be supported in a fixed compact subset of a cube \(D_N/N\), and let \(B_N=\partial_{\rm ext}D_N\) be its prescribed external vertex boundary. If
+
+  \[
+  \sum_i\mathbb E_\phi
+  \sum_{C:\,C\cap B_N\ne\varnothing}m_{N,C}(f_i)^2
+  \longrightarrow0,
+  \tag{22}
+  \]
+
+  then (19)–(20) prove, for every bounded Lipschitz \(H\),
+
+  \[
+  \mathbb E[H(X_N(f_1),\ldots,X_N(f_k))\mid\sigma_{D_N^c}]
+  \longrightarrow
+  \mathbb E H(W(f_1),\ldots,W(f_k))
+  \quad\text{in }L^2.
+  \tag{23}
+  \]
+
+  Here the nearest-neighbor spatial Markov property replaces conditioning on the full exterior by conditioning on \(\sigma_{B_N}\). The boundary is fixed; no estimate for independent random observation sets is used. For signed tests, a common nonnegative envelope can dominate the marked energies in (22).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md#a-nonlinear-boundary-inequality
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md#review
+relation_list:
+- type: use
+  target_id: base-fk-conditional-white-noise
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md#a-nonlinear-boundary-inequality
+  note: 条件白极限使几何项趋零。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

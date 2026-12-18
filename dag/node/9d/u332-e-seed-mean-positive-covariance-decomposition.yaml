@@ -1,0 +1,17 @@
+id: u332-e-seed-mean-positive-covariance-decomposition
+kind: conclusion
+title: The full cloud square budget splits into two nonnegative costs
+claim: 'In the actual same-source CK extension let μ_α=E[M|α], F_α(T)=E[M|α,T], and ℜ_α(T)=Var(M|α,T)−E[Σ seeded residual C g(C)²|α,T]. The residual components are those after all queried edges, including zeros, are deleted. SMV14 gives μ_α²+E_Tℜ_α(T)⁺≤E[M²|α]≤μ_α²+3Λ_αμ_α−Λ_αF_(α,0)+E_Tℜ_α(T)⁺. At fixed R these bounded conditional quantities pass to the actual critical Schwartz law. Therefore EM² is within C_fχ_R² above E_αμ_α²+E_(α,T)ℜ_α(T)⁺ and no smaller than that sum: its uniform square budget holds iff both terms are O(χ_R²). Optional-seed conditional-mean squares may replace μ_α². This is an equivalence, not a sign theorem or a proof of either remaining cost.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md#8-two-separate-unclosed-susceptibility-scale-budgets
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md
+  note: SMV review passes the two-sided positive-part gate and exact conditioning levels; RC’s later variance bridge is explicitly outside its premises.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

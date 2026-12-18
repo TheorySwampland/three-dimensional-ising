@@ -1,0 +1,17 @@
+id: u334-n8-source-normalizer-likelihood-compensator
+kind: conclusion
+title: The original NS source erasure has an exact forced-bridge compensator
+claim: On the unchanged nominal NS record tree with fixed feasible generating pair (a,b), use an auxiliary reference with independent Bernoulli(t/(1+t)) answers only at nonbridges and the uniquely feasible source parities at bridges. Let K sum log[(1+t)/(1+tG_(H−e)(u,v))] over nonbridges, B count both forced odd bridge answers, L=2K−log(1/t)B, and s̄_j=g_H(S_j). Then M=G(a,b)e^(−L)/(s̄₁s̄₂)=dR/dμ is a mean-one finite-horizon martingale. Finite completion gives E_μe^(−L_τ)=1/G(a,b). In the actual critical graph the reference may run forever; at an original almost surely finite stop only E_μM_σ≤1 follows, and the completion equality becomes an inequality. This auxiliary reference is not a sourced-current sample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-compensation-batch27.md#2-an-auxiliary-reference-that-keeps-all-forced-source-parities
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-source-normalizer-compensation-batch27.md
+  note: The recorded NC review jointly adopts the unchanged main and frozen scope supplement; NC23 is a valid inequality but its same-H scalar optimization gives only zero.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

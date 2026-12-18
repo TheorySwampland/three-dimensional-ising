@@ -1,0 +1,30 @@
+id: defect-four-charge-spatial-response
+kind: conclusion
+title: Spatial bond response of the four-source deficit
+claim: For four fixed nonnegative smearings with D_J>0, let π_e^sk be the probability that e carries nonzero residue in the source skeleton under their exact charged-flow mixture. For J_e>0, 0≤∂e log D_J≤2(coth J_e−G_J(e))π_e^sk. In the prescribed critical free state with original profiles, this gives 0≤∂e log D_R≤2(coth βc−G(e))min{1,4K_IR²/[m_R²(1+d_R(e))²]}, where m_R is the critical minimum over source-scale displacements and d_R(e) is distance from the source support. The per-bond response tends to zero uniformly at distance at least R²/log R. This is not an unrestricted three-dimensional response sum bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md#spatial-bond-response
+- research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow.md#positive-spatial-response
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/clock-flow-screening-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/clock-flow-screening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  note: active-edge screen原证明。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md#local-covariance-loss-and-occupation
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  note: 采用完整occupation上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/critical-component-tightness.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  note: 使用logarithmic m_R输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

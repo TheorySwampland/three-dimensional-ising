@@ -1,0 +1,29 @@
+id: u336-corridor-uncapped-response
+kind: conclusion
+title: Corridor-scale answered paths give uncapped original response bounds
+claim: On one fixed original IRM corridor, assume j_R is measurable in the prescribed parity-record/target field, 0≤j_R≤ξ_R and Ej_R≥m₀. For all sufficiently large real R and 0<α_R≤α₀, J_R≥c_JR³/(λ_RV_R), an explicit answered-block test has response ≥c_Fα_RR³/(λ_RV_R), and prediction energy ≥c_Eα_R²R⁶/(λ_R²V_R²) (CP5). No relative rate between α_R and R or construction of the stipulated family is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-corridor-response/corridor-scale-original-irm-response.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch34-corridor-response/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-corridor-response/corridor-scale-original-irm-response.md
+  note: CP3、CP7–9 采用 CMU 固定 corridor 的实际 likelihood/mixed moment 与 whole-prior selection 合同。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-corridor-response/corridor-scale-original-irm-response.md
+  note: CP11–13 采用 RPF3–9 的原 parity-measurable root-fusion/padding 结论并以 monotone truncation 扩至 uncapped j。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-corridor-response/corridor-scale-original-irm-response.md
+  note: CP3 要求同一实际族的正质量 m0；CMU26 仅在给定 fixed-corridor collapse family 上供应。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: astra-e-all-graph-matrix-ghs
+kind: conclusion
+title: Matrix GHS orders covariance on the nonnegative field orthant
+claim: On an arbitrary finite pair-ferromagnetic graph, for every nonnegative field g and fixed site b, the matrix [−κ₃,g(σ_b,σ_i,σ_j)] is positive semidefinite. Thus each site magnetization is jointly concave in nonnegative fields and 0≤g≤h implies C_h⪯C_g⪯G for every signed linear probe. Plus pins are limits with vanishing pinned rows. The assertion is magnetic-field order, not bond order, free vertex deletion, or arbitrary signed-field Loewner domination.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md#3-matrix-ghs-by-adding-one-ghost-spin
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md#8-verification-and-source-boundary
+  note: Finite exact fixed-pair slices, source contractions, hidden pins, ghost-spin matrix GHS, central one-site cumulants, and magnetic Wasserstein budgets; signed-field, pair-flattening, and iteration failures are explicit controls.
+relation_list:
+- type: use
+  target_id: u332-e-fourth-cumulant-psd
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md#3-matrix-ghs-by-adding-one-ghost-spin
+  note: The source applies the fixed-pair PSD theorem to an enlarged zero-field graph with one ghost spin.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,20 @@
+id: u334-n6-missing-witness-overlap-capacity
+kind: conclusion
+title: An overlap energy bounds the reliability of all available witnesses
+claim: For a coarse-measurably selected finite family of missing-edge root-to-target witnesses B_i, define K_ij=p^(−|B_i∩B_j|) and Cap_p=[min_(θ≥0, Σθ=1)Σθ_iθ_jK_ij]^(−1). The Gram matrix of normalized Bernoulli success indicators is positive semidefinite and ρ≥Cap_p. The countable supremum over finite witness families is measurable, lies between p^d and ρ, and inherits the same physical threshold budget. For disjoint nonempty missing-edge sets with r_i=p^|B_i|, ρ≥1−exp(−Σr_i) and Cap=S/(1+S), S=Σr_i/(1−r_i). Therefore packing score s_λ=sup Σp^|B_i| yields X(b1_{s_λ≥s})≤Λb_R(L)/(1−e^(−s)), independently of individual witness lengths. No existence or physical mass of such packings is established; shared necessary missing edges limit both reliability and capacity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-multi-witness-reliability-budget.md#5-an-explicit-overlap-energy-for-arbitrary-finite-witness-families
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-multi-witness-reliability-budget.md
+relation_list:
+- type: use
+  target_id: u334-n6-coarse-reliability-fee-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-multi-witness-reliability-budget.md#5-an-explicit-overlap-energy-for-arbitrary-finite-witness-families
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

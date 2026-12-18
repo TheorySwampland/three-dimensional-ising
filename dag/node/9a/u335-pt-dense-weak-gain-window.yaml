@@ -1,0 +1,26 @@
+id: u335-pt-dense-weak-gain-window
+kind: conclusion
+title: Complete above-linear gain in a dense weak-observation window
+claim: For the original Gaussian source on the same SQ sequence, matched complete Gaussian and rational erasure records satisfy (P_G−q₁,G)/α³≤C(δ_R^(2/3)+α²L_R²) and (P_E−q₁,E)/α³≤C(δ_R^(2/3)+α²L_R²+√L_R/(αR)), subject to T≤10⁻² and fixed small α. The schedule α_R=L_R⁻² has E|B|→∞. If δ_R→0 on a subsequence of these same SQ radii, both normalized gains vanish there; no such subsequence is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md#8-complete-erasure-gain-and-a-dense-weak-observation-window
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md#8-复核有限校准与失败记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-review.md
+relation_list:
+- type: use
+  target_id: u335-pt-finite-cubic-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md#6-the-precise-sq-spatial-application
+  note: PT25 明确结合 PT4 与 PT23。
+- type: use
+  target_id: u335-pt-linear-benchmark-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md#8-complete-erasure-gain-and-a-dense-weak-observation-window
+  note: PT29 使用 PT26 与 PT28。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

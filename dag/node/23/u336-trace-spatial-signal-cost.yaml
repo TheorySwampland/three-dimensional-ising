@@ -1,0 +1,25 @@
+id: u336-trace-spatial-signal-cost
+kind: conclusion
+title: Cardinality-sensitive trace cost of the Gaussian-source signal
+claim: For any nonempty finite observation set I and nonnegative strengths, M_ij=u_iu_jG(i−j)² and r₂=Tr M² satisfy A≤C₃²R⁻²√(|I|r₂), equivalently r₂≥cR⁴A²/|I|. This elementary bound does not require M≼I, and its constants do not depend on the set location or strengths. For the standard radius-R ball, A≤C√(r₂/R) and r₂≥cRA². The source remains the original full Gaussian source; no critical exponent or reverse Cauchy estimate is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-trace-spatial-compatibility.md#2-a-cardinality-sensitive-bound-for-every-diagonal-choice
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch10-trace-spatial-review.md
+relation_list:
+- type: use
+  target_id: u336-gaussian-source-observation-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-trace-spatial-compatibility.md
+  note: TC3 使用实际 Gaussian 源协方差比较及 IR 包络。
+- type: refer
+  target_id: u336-positive-thermal-trace-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-trace-spatial-compatibility.md
+  note: TC7 限制 PT1 有界迹特例与宏观信号的组合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

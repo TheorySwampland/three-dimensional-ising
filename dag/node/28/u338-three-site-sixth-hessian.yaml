@@ -1,0 +1,23 @@
+id: u338-three-site-sixth-hessian
+kind: conclusion
+title: Three-site sixth positivity with a signed direction
+claim: Let a₁,a₂,a₃ be distinct sites, x_i ≥ 0, H = Σ_i x_i σ_{a_i}, g_ij = G_{a_i a_j}, and s_i = E[Z σ_{a_i}]. Then κ₆(Z,Z,H,H,H,H) ≥ 16 Σ_i x_i⁴ s_i² + 12 Σ_{i<j} g_ij x_i x_j [x_i² s_i² + x_j² s_j² + 2(x_i s_i+x_j s_j)²] ≥ 0. The bound is uniform in the number of spins in Z, the source-site separation, the finite graph, and finite nonnegative pair couplings. All moments are in the unchanged zero-field state. For H=xσ_a+yσ_b with x,y≥0, g=G_ab, s=E[Zσ_a], t=E[Zσ_b], and arbitrary signed summable Z, κ₆(Z,Z,H⁴)=8xy(x²+y²+3gxy)D^{ab}(Z,Z)+16(x⁴s²+y⁴t²)+24gxy[(xs+yt)²+x²s²+y²t²]≥0 (7). Direction support may be exterior or overlap source sites. This exact decomposition is distinct from the later three-site lower bound. For 0≤θ_a,θ_b<π/2 and F=E exp(iθ_aσ_a+iθ_bσ_b)>0, the algebraic imaginary-tilt covariance of every signed Z dominates EZ² (18). Equivalently the negative logarithmic characteristic Hessian dominates the zero-field covariance in Loewner order. This applies along a positive two-site ray before its first positive zero; the complex tilt is not a probability law and does not imply signs of all Taylor coefficients.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniqueness-mechanism.md#4-three-site-sixth-positivity-including-a-lower-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniqueness-mechanism.md#3-exact-two-site-sixth-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniqueness-mechanism.md#5-exact-imaginary-field-matrix-comparison-for-two-sites
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-uniqueness-mechanism.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniqueness-mechanism.md#2-the-established-matrix-input
+  note: 采用四阶 PSD 矩阵与重复标记恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

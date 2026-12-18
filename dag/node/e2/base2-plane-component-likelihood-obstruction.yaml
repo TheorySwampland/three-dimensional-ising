@@ -1,0 +1,62 @@
+id: base2-plane-component-likelihood-obstruction
+kind: conclusion
+title: Failure of uniform pointwise likelihood domination
+claim: |-
+  The stronger condition \(\sup_S L(S)\le C\), uniformly over selected radii, is false in the actual critical nearest-neighbor graph. To make the geometry explicit, fix a nonnegative \(\psi\in C_c^\infty((-1,1)^3)\) with \(\psi(0)>0\), and use the admissible bulk profiles
+  \(u(x)=\psi(x-3e_1)\), \(v(x)=\psi(x+3e_1)\).
+  Let \(m_R=\lceil3R\rceil\), \(x_R=m_Re_1\), \(y_R=-m_Re_1\), and
+  \(S_R=\{ke_1:-m_R\le k\le m_R\}\).
+  For large \(R\), the endpoint coefficients \(u_R(x_R),v_R(y_R)\) are bounded below by a fixed positive constant. The induced subgraph on \(S_R\) is a straight path of \(2m_R\) edges and meets \(\Pi_R\) only at \(0\).
+
+  \[
+  \boxed{
+  \begin{aligned}
+  W_{S_R}(0,0)&=(\sinh^2\beta_c)^{2m_R},\\
+  W_{S_R}(x_R,y_R)&=(\sinh\beta_c\cosh\beta_c)^{2m_R},\\
+  L(S_R)&\ge cR^{-2}(\coth\beta_c)^{2m_R}
+  \longrightarrow\infty.
+  \end{aligned}
+  }
+  \tag{60}
+  \]
+
+  These component records have positive mass under both laws. Internally, the displayed connected weights are positive; every crossing occupation is zero; the exterior factor in (54) is positive. This also persists for the fixed finite record in the infinite state: if \(E_{\rm inc}(S_R)\) is the finite set of lattice edges incident to \(S_R\), the spin representation gives \(Z_H\le e^{\beta_c|E_{\rm inc}(S_R)|}Z_{H\setminus S_R}\), uniformly over containing boxes. Thus its limiting exterior factor is strictly positive. On this record, \(a_RM=a_R\to0\).
+
+  \[
+  \boxed{
+  \begin{aligned}
+  E_{Q_p}L^q
+  &\ge c_qR^{-2q-4}
+   \exp\!\left\{\ell_R\left[
+   q\log\coth\beta_c+2\log\sinh\beta_c-10\beta_c\right]\right\}
+   \longrightarrow\infty,\\
+  &\hspace{20mm}q>q_*:=
+   \frac{10\beta_c-2\log\sinh\beta_c}{\log\coth\beta_c}.
+  \end{aligned}
+  }
+  \tag{61}
+  \]
+  This crude threshold is not optimized. It satisfies \(q_*>2\), since \(10\beta_c>2\log\cosh\beta_c\).
+
+  The calculation rules out a uniform pointwise likelihood bound, including on the small-contact region, and the high moments in (61). It gives no lower bound uniform in radius for the probability of these records. It does not refute uniform integrability, the existence of a uniform \(L^q\) bound for some smaller \(q>1\), or a transfer with an annealed error vanishing with the bulk defect. Those averaged controls, and the original whole-plane lower-tail target, remain open.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#failure-of-uniform-pointwise-domination
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md#component-likelihood-supplement-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-component-likelihood-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#failure-of-uniform-pointwise-domination
+  note: 使用 exact connected-support likelihood 与 common exterior factor (54),(55)。
+- type: rule_out
+  target_id: base2-gap-component-likelihood-ui
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#next-investigation
+  note: 'Next investigation, paragraph 6: obtaining averaged bulk-transfer control by uniform pointwise domination or sufficiently high connected-component likelihood moments is ruled out by actual thin-path records; uniform integrability remains open.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

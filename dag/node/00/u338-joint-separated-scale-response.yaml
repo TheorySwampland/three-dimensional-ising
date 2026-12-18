@@ -1,0 +1,33 @@
+id: u338-joint-separated-scale-response
+kind: conclusion
+title: Uniformly invertible susceptibility of separated scale bands
+claim: Fix b > 1 and sufficiently large separation B. For R_j = B^jR₀ and arbitrary widths L_j ∈ [R_j,bR_j], the variance of Σ_j(u_jY_{L_j}+v_jZ_{L_j}) lies between cΣ_j(u_j²+v_j²) and CΣ_j(u_j²+v_j²). Constants are independent of the finite number of bands, starting scale, within-band widths and fixed center. Consequently a physical dilation cannot be canceled by arbitrarily many well-separated amplitude and dilation sources. The finite sums extend to ℓ² scale vectors in L² with a uniform subgaussian bound. For the ℓ² completion of separated amplitude/dilation sources, p(ξ)=log Ee^{Tξ} has Fréchet derivatives and on every ball ||ξ||₂≤A₀ its Hessian satisfies c_{A₀}||η||₂²≤Var_{μ_ξ}(Tη)≤C||η||₂² (AR16). Constants are independent of the number of bands. All profiled direction bounds retain this uniform conditioning; these response inequalities do not measure signed physical-scale evolution. Independent location groups on one original spin configuration pay magnetic entropy loss by C∑ε_jq_j and Fisher loss by C∑ε_j(θdot_j²+θ_j²tdot_j²), ε_j=ν(R_j)/N_j (AR27–28). Small uniform ε_j preserves the full multiscale distance and profiled metrics. The all-ratio bound gives ∑_jν(R_j)≤Cν(R_max), so total queries are O(n_*(R_max)) with no number-of-bands factor (AR29–31). For old widths at least a logarithmic gap g behind L and geometrically separated, profiling current amplitude plus all old amplitude/dilation directions loses at most Ce^{−g} of the zero-source physical speed (AR33). With one actual record having the stated diagonal residual budgets, the loss is at most C(e^{−g}+ε_current), independent of the number and accumulated past errors (AR35). The observed nuisance matrix must remain uniformly positive. The explicit logarithmically growing guard and nested query schedule AR37–38 give 0≤s_c−j_hist≤C(1+j)^{-p}, p>1, hence an integrable historical correction (AR39). For every proposed κ, A_c(L)/L^κ has a finite positive limit iff ∫[j_hist(t)−(3−κ)]dt converges (AR42), with the slope endpoint retained. A fixed guard gives only a nonintegrable uniform error; the criterion does not prove centered cancellation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-response-batch-10.md#3-a-uniformly-invertible-scale-susceptibility-operator
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-response-batch-10.md#41-a-bounded-ell2-ball-has-a-uniformly-positive-hessian
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-response-batch-10.md#5-one-finite-record-for-an-entire-scale-history
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-response-batch-10.md#61-distant-nuisance-directions-have-a-small-total-projection
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-response-batch-10.md#63-a-nested-finite-record-and-an-integrable-historical-correction
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-amplitude-response-batch-10.md
+relation_list:
+- type: use
+  target_id: u338-pointwise-dilation-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-response-batch-10.md#1-original-state-and-the-adopted-scale-input
+  note: 采用 SC 原逐尺度正速度、overlap 及源差范数。
+- type: use
+  target_id: u338-random-query-field-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-response-batch-10.md#5-one-finite-record-for-an-entire-scale-history
+  note: 以同一实际查询机制观察整个尺度历史。
+- type: use
+  target_id: u338-physical-speed-amplitude-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-response-batch-10.md#6-profiling-a-growing-past-history-preserves-the-amplitude-primitive
+  note: 历史 profiling 转移 PR08 原函数判据，保留斜率端点。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

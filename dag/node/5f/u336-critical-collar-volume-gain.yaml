@@ -1,0 +1,30 @@
+id: u336-critical-collar-volume-gain
+kind: conclusion
+title: Original critical collar response with an R⁻⁶ average floor
+claim: For four nonzero nonnegative smooth compactly supported profiles with pairwise disjoint supports and the fixed source-excluding collar W_R of (E1), there are deterministic positive-weight subcubes A and B such that inf_{a∈RA,b∈RB} L_R(a,b)≥cR⁻⁶ for all sufficiently large R. Consequently the unchanged original-average response and the original sourced-current bridge count are at least cR⁻⁶, and the original fourth-deficit tangent response is at least cR⁻²³. The stronger pointwise assertion is only claimed for the retained subcubes. The actual-level refinement (E14) is sum_(e in W_R) Lambda_(R,e)>=cR⁴h_R⁵, with h_R the deterministic minimum of actual homogeneous correlations in (E13). It does not assume off-axis spectral positivity or a pointwise R^(-3/2) input.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/endpoint-bridge.md#result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/endpoint-bridge.md#actual-level-refinement
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/endpoint-bridge-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/endpoint-bridge.md#credited-input
+  note: 采用原单键反射差/切换行列式估计，改进 collar 体积计数。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/endpoint-bridge.md#credited-input
+  note: 采用原式 (14) 的 R⁻¹¹(ΣΛ)²。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/endpoint-bridge.md#credited-input
+  note: 采用实际支持桥与原物理键导数恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u337-e-fk-sign-entropy
+kind: conclusion
+title: FK compensation requires variance beyond finitely many clusters
+claim: For the original critical free-state Gaussian source at every sufficiently large real N, let r_m,N be the expected conditional variance outside the m largest ordinary FK cluster masses. Theorem CC gives 6K D_N^(1/4)+2√2K√r_1,N ≥ √(2/π)(2−√3). Consequently Var S₂≤2−δ and ES₄≤3−δ for a fixed δ>0. For every fixed m there is c_m>0 with D_N+r_m,N≥c_m at all sufficiently large scales. If D_N→0, variance outside any fixed number of clusters remains bounded away from zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md#1-main-statement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/cluster-compensation-review.md
+relation_list:
+- type: use
+  target_id: u337-e-fk-zero-bias
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md#1-main-statement
+  note: 采用普通 Edwards–Sokal 条件符号与原态通过。
+- type: use
+  target_id: u337-e-fk-short-pair-concentration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md#1-main-statement
+  note: 采用该稿 §2–3 的正四点与 Gaussian 加权协方差估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

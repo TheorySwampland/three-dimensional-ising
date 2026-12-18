@@ -1,0 +1,24 @@
+id: u333-fa-weighted-rotation-defect
+kind: conclusion
+title: 全尺度带 Wick 权的旋转缺陷
+claim: 对每个固定 n 和 K⋐Conf_n，sup_{R∈O(3)}sup_{X∈K}|s̄_{n,a}(RX)−s̄_{n,a}(X)|→0（AS33），不要求排除白噪声。由此得到 sup_{R∈O(3)}sup_{X∈K}W̄_a(X)|θ̄_a(RX)−θ̄_a(X)|→0（AS34）。这是全尺度、原生格点比值的确定加权结论。在 §5 的非白噪声尺度上可由统一分母删去权重；对全部尺度删去它仍需要额外输入。没有给速率，也没有将有限旋转缺陷微分。 沿定理 4.1 的同一非白噪声子列，AS36 通过分部求和将原有有符号 Ward 响应识别为同一实际随机场解析比值的向量场导数。欧氏 Killing 场 v(x)=t+Ax、A^T=−A 时该极限为零；一般单点方向导数无需为零。特殊共形解析恒等式 AS37 仍待证明，连续欧氏不变性和实解析性没有证明它。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md#61-全尺度带-wick-权的旋转缺陷
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-analytic-four-point-shape.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md#61-全尺度带-wick-权的旋转缺陷
+  note: 连续欧氏不变极限与同子列点核一致收敛。
+- type: refer
+  target_id: u333-fa-analytic-four-ratio
+  note: 非白噪声分支允许去除权重并识别 Ward 极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

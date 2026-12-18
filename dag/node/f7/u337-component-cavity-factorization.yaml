@@ -1,0 +1,25 @@
+id: u337-component-cavity-factorization
+kind: conclusion
+title: 真实完整分量删除后 cavity 因子精确抵消
+claim: CCF6–12：固定实际有限完整 q 分量 C，删除 C∪θC 后有唯一含完整平面的无限分量和成对有限 cavity；实际反射边不跨这些块。自由及加边自旋律逐块乘积分解，所以任何有界平面观测的固定 C 补偿只依赖无限块。有限 cavity 因子仍保留在原分量事件概率及 π_w 中；全饱和预算数值没有因此降低。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/component-cavity-factorization.md#3-deterministic-cavities-and-exact-spin-factorization
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-component-cavity-factorization.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/component-cavity-factorization.md#3-deterministic-cavities-and-exact-spin-factorization
+  note: CCF3–5 采用实际完整分量先验和孔洞加反射边外部律。
+- type: use
+  target_id: u337-finite-rung-full-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/component-cavity-factorization.md#3-deterministic-cavities-and-exact-spin-factorization
+  note: CCF §4 比较既有完整饱和预算在分量分解下的值。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

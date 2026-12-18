@@ -1,0 +1,28 @@
+id: signed-wick-obstruction
+kind: conclusion
+title: 有符号 Wick 支配的限制
+claim: |-
+  存在横向对角无迹最近邻键源，使 $3\times2\times2$ 自由盒在每个 $\beta>0$ 下均违反由同一两点函数构造的有符号 Wick 上界；在条带 $\mathbb Z\times\{0,1\}^2$ 的对应构造中，真实反射范数与 Wick 参考之比随距离指数增长。
+
+  这排除了此模型类中的通用支配，包括乘任意距离无关的有限 $C_\beta$，但不否定原完整三维临界模型可能具有的额外估计。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/stress-norm-estimate.md#3-每个正温度耦合下的有限盒严格反例
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-stress-norm-estimate.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/stress-norm-estimate.md#3-每个正温度耦合下的有限盒严格反例
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/stress-norm-estimate.md#3-每个正温度耦合下的有限盒严格反例
+  note: 原稿的有限盒构造。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/stress-norm-estimate.md#4-固定耦合下连乘一个常数的-wick-支配也失败
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/stress-norm-estimate.md#3-每个正温度耦合下的有限盒严格反例
+  note: 原稿的条带转移谱构造。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: u336-reflected-domain-field-transfer
+kind: conclusion
+title: 原纯幂全场向实际反射域的同极限转移
+claim: SF18–25 在同一实际 current 域和同一确定幅度 b_R 下，以 Q_R=b_R²C_R 控制全部 Schwartz 测试及加权 H⁻⁷_osc 差二阶矩≤C Q_R R/n、固定2m混合矩差≤C_m Q_R^m R/n。若Q_R有界且n/R→∞，原场与域场完整法律和全部混合矩极限相互转移，纯幂 c,Δ 不变；定理不建立极限或 OS/共形性本身。无二阶前提时超多项式 n 可消去所有固定阶差。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md#5-one-coupling-for-the-entire-schwartz-field
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-spatial-field-transport-review.md
+  note: 完整 SF1–30 复核，包含最终混合 Binder 作用域澄清。
+relation_list:
+- type: use
+  target_id: u336-reflected-current-domain-retention
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md
+  note: SF3–5 完整采用同一实际域及原源保留界。
+- type: use
+  target_id: u336-finite-source-mass-coupling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md
+  note: SF18–21 用同稿命题2.1的同一源质量耦合。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md#6-all-fixed-mixed-moments-the-credited-wick-increment-input
+  note: SF23–25 明确采用有限全 Wick 余项增量比较，保留全部形式重复位置及零延拓对角。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

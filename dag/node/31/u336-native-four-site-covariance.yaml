@@ -1,0 +1,29 @@
+id: u336-native-four-site-covariance
+kind: conclusion
+title: 完整四顶点 native covariance 与三端装饰传递
+claim: NG17–24：有限自由零场铁磁图至多四顶点，任意 pair T 与 even 集 S 的 native covariance 位于 λD 与 D/2 之间，λ=(g_T²+g_S²)/(1+g_T²+g_S²+g_T△S²)，严格正等价 g_T g_S D>0。对标记均保留在≤4顶点、每个互不相连 interior 至多接三端的全图同样成立；给十边立方体子图的非分离严格正例。只得 finite entrywise 结论，无完整向量 association 或一般四端 extension。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-native-compensation/native-four-site-global-compensation.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch34-native-compensation/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-native-parity-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-native-compensation/native-four-site-global-compensation.md
+  note: NG §3–4 支付此补偿恒等式的四顶点条件 covariance 非负。
+- type: use
+  target_id: u336-native-half-covariance-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-native-compensation/native-four-site-global-compensation.md
+  note: NG17 上界明确采用 NQ12 的 half ceiling。
+- type: use
+  target_id: u336-native-three-terminal-refinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-native-compensation/native-four-site-global-compensation.md
+  note: NG §6 Proposition3 使用 TI 的 exact retained marginal 与 completely-positive 增量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

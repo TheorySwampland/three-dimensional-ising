@@ -1,0 +1,21 @@
+id: astra-e-conditional-cut-tail-certificate
+kind: conclusion
+title: BK bounds the cut-order tail only conditional on the frozen base
+claim: For optional product edges with a fixed forced base, P(λ≥m+1|B)≤θ_B^(m+1). Averaging gives r_m≤η_m=E[1_A≠D θ_B^(m+1)], the shared-base multiple-decoration meeting probability. Thus (θ₀+c_m*)/(1+c_m*)≤θ≤min{1,(θ₀+c_m*+η_m)/(1+c_m*)}. If additionally θ_B≤u<1 uniformly off base connection, θ≤[c_m*+(1−u^m)θ₀]/[1+c_m*−u^m]. No size-uniform critical u is established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#5-rigorous-tail-certificates-conditional-on-the-frozen-base
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#verification-and-scope
+  note: Independent connected-cut/disconnected-insertion enumeration, integer max-flow, harmonic solves and bridge lists verify the cut identities. Nine physical models compare source-parity, total-current and spin cumulants. Conditional BK is an attributed theorem, not certified by these finite examples.
+relation_list:
+- type: use
+  target_id: astra-e-minimum-cut-allocation-optimality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#5-rigorous-tail-certificates-conditional-on-the-frozen-base
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

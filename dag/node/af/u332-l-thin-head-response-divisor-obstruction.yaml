@@ -1,0 +1,28 @@
+id: u332-l-thin-head-response-divisor-obstruction
+kind: conclusion
+title: Thin original head components defeat a uniform response divisor
+claim: For DCI’s actual cross-response X_H(C,D), retain Ψ_H(C)=m_w(C)E_(H∖C)^(vac²)Σ_D m_w(D)X_H(C,D), with complete exterior vacuum components. For every deterministic C, Ψ_H(C)≤24m_w(C)V_wF_*²Σ_(u∈C)F_u²≤24m_w(C)|C|V_wF_*⁴ (RW11). In the original critical Gaussian setting λ_R=F_R,0 and V_R=EX_wR², fixed-set exhaustion gives Ψ_R(C)/(24V_R²λ_R³)≤e³m_R(C)|C|/R³ (RW16). For each fixed c≥16, the supported straight FK-root path and crossing current path of RW17 remain head data for every admissible TSB pruning order, have positive original probability at each fixed real R, and satisfy Ψ_R(C_R)/(24V_R²λ_R³)≤e³c²/R→0 (RW20). Thus no positive uniform pointwise divisor works on every supported head-crossing component. No scale-uniform probability or failure of an annealed, restricted-sector or capture estimate is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#5-thin-crossing-components-in-the-original-head-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#3-a-deterministic-upper-bound-on-the-paid-weight
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#4-the-full-original-gaussian-source
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-head-response-and-boundary-calibration.md
+  note: One complete nonauthor review covers both RW1–20 and BCT1–10.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-capacity-increment-payment-batch41.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#1-the-actual-finite-response-weight
+  note: RW2–5 retains DCI14’s exact cross-response and its stated source weights.
+- type: rule_out
+  target_id: u332-l-gap-original-head-average
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#5-thin-crossing-components-in-the-original-head-experiment
+  note: Excludes dividing by a positive lower bound for the proposed response weight on every supported original head-crossing component; no annealed or capture route is refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

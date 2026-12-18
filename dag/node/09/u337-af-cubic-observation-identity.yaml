@@ -1,0 +1,18 @@
+id: u337-af-cubic-observation-identity
+kind: conclusion
+title: 每个观测强度精确提取原有号四源
+claim: 原有限 pin Gaussian 观测中，令 S_t(U)=m_U(t)+t gᵀm_X(t)−√t gᵀY_t。对任意确定 d₁,d₂,d₃，T_r=d_rᵀX，每个 t>0 满足 E[S_t(U)Π_r(d_rᵀY_t)]=t^(3/2)κ_μ(U,T₁,T₂,T₃)。若三个 d_r 均非零且格点支撑互不相交，则 ES_t²≥t³κ_μ(U,T₁,T₂,T₃)²/E_μΠ_r(||d_r||²+tT_r²)。这是原 cumulant，无 posterior cumulant 或屏蔽余项。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#定理-af5原四源的精确-cubic-观测恒等式
+source_label: AF5
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md
+  note: AF v2，AF32–AF34；AF34 的三个探针非零定义域已由 v2 修复。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

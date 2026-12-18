@@ -1,0 +1,22 @@
+id: astra-e-gaussian-record-sobolev
+kind: conclusion
+title: Fisher, entropy, and marked Sobolev bounds for Gaussian records
+claim: For finite zero-field pair-ferromagnetic Ising with coordinatewise Gaussian observation X=Aσ, let K=AGA, κ=||K||op, and B=||K||HS². The complete output likelihood f satisfies J≤B and H≤B/4. For some p>1, ||f||W1p≤C_{κ,B} and ||g_U||W1p≤C_{κ,B}(E|U|⁴)^(1/4); a bound on κ alone does not replace the squared Hilbert–Schmidt budget. For the actual critical-model observation intensity α/√(n_NB_N), these budgets are uniform at every scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#2-fisher-entropy-positive-renyi-moments-and-gradients
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#7-an-unconditional-native-all-scale-sobolev-budget
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md
+relation_list:
+- type: use
+  target_id: astra-e-gaussian-output-all-strength-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#2-fisher-entropy-positive-renyi-moments-and-gradients
+  note: 原稿重建 heat-flow transport 的 log-Sobolev 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

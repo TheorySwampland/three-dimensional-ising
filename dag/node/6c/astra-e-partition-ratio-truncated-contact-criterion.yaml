@@ -1,0 +1,21 @@
+id: astra-e-partition-ratio-truncated-contact-criterion
+kind: conclusion
+title: Truncated interaction moments give a valid contact criterion
+claim: For independent Q components with contact Θ, (1−δ)²≤(1−Θ)H₂. For L≥1, let u_L=E[1_disjoint1_(R>L)R] and v_L=E[1_disjoint1_(R≤L)R²]. Then (1−δ−u_L)²≤(1−Θ)v_L; if v_L≤1+ε, ε≥0, Θ≤min{1,2δ+2u_L+ε}. Zero second moments are handled without division. No critical tail or truncated near-one bound is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md#2-what-a-second-moment-estimate-would-prove
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md#7-evidence-and-maintenance
+  note: Exact induced spin partitions, complete-component recurrence and independent small full-current laws check Q, H₂, submeasure marginals and truncated inequalities. Clique-chain factors and the all-size percolation bound are analytic; large examples evaluate proved bounds only.
+relation_list:
+- type: use
+  target_id: astra-e-disjoint-component-interaction-submeasure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md#2-what-a-second-moment-estimate-would-prove
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

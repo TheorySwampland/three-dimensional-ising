@@ -1,0 +1,25 @@
+id: u3310-third-normal-cubic-tail
+kind: conclusion
+title: 原态第三法向剪切的三次尾质量界
+claim: 原临界自由态同一plaquette shear的规范轴测度满足σ0([1−ε,1])≤Cε³；实际横向纤维≤Cε³+Cεs(p)，joint低能质量≤Cε⁵（ST5–7）。固定光滑raw体源、有严格正物理反射间隙时第三法向OS平方范数O(R)。另有κ的二次对数余项；未由此证明逆三次矩有限、四次轴尾或raw O(1)界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-transverse-response.md#1-新结论与已有输入
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shear-transverse-response.md
+relation_list:
+- type: use
+  target_id: u3310-plaquette-shear-spectral
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-transverse-response.md
+  note: ST2–3沿用两法向OS及普通谱。
+- type: use
+  target_id: u3310-third-normal-spectral-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-transverse-response.md
+  note: ST4沿用C5–9规范尾测度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: u332-e-fixed-query-disagreement-delay
+kind: conclusion
+title: Fixed-query source-disagreement delay
+claim: Use the original full Gaussian weights and normalizers, the physical current laws P^U=P^(ab)⊗P^∅ and Q^U=P^(ab△xy)⊗P^∅, and their common original nominal NS policy. On any sequence with δ_R→0 satisfying exactly the original H/IP-H assumptions of FD and ID, the finite first-disagreement measure satisfies D_A{0≤k<m}=o(1) for every fixed integer m≥1, uniformly over initial four-mark events A. The independent FW23 representation gives D_A{k<m}≤C_(m,t)δ_R+C_(m,H,M,r)[a_R+ε_m(rR−m)]+C_H[e^(−c₀M²)+(r+R^(−1))^(3/2)]. Here ε_m is the stated fixed-window mixing modulus; take the same collapse limit at fixed m,M,r, then M→∞ and r→0. No arbitrary growing m or quantitative mixing rate is substituted. FQD44–46 also permit a deterministic growing delay chosen from the same collapse sequence by a diagonal argument, with no rate. This is compatible with the newer fixed-window bound and does not authorize an arbitrary prescribed growing horizon.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-query-source-disagreement-delay.md#1-the-unchanged-experiment-and-the-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md#7-an-online-common-kernel-loss-is-controlled-by-fixed-history-tv
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-query-source-disagreement-delay.md#81-a-deterministic-diagonal-delay-without-a-rate
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fixed-query-source-disagreement-delay.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p39-fixed-window-disagreement.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-query-source-disagreement-delay.md#1-the-unchanged-experiment-and-the-statement
+  note: FQD5 沿用 FD1–10 的原共同前缀和 mismatch 测度。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-query-source-disagreement-delay.md#1-the-unchanged-experiment-and-the-statement
+  note: FQD33 使用 defect M4 的有限四点有符号比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,63 @@
+id: defect-line-moment-bound
+kind: conclusion
+title: Exponential moment control for one line component
+claim: |-
+  Research date: 2026-10-08. This note proves an all-order bound for the actual straight-twist component \(V_x\). The exact transverse quarter-turn transfers the entire scalar-process statement to \(V_y\) separately. It uses the spatial fold and allocation FKG theorem in [replica-localization.md](replica-localization.md), the normalized signed raw-moment comparison, and the ferromagnetic Gaussian moment inequality. The bound is uniform in finite free symmetric boxes and passes to the canonical infinite critical signed state.
+
+  Set
+
+  \[
+  v=\frac{\sinh(2\beta_c)}q,\qquad
+  \mathcal B=4K_{\rm IR}^2\left(\frac{\pi^2}{3}-1\right),
+  \qquad
+  B_*=2v\sqrt{\mathcal B}
+  =4vK_{\rm IR}\sqrt{\frac{\pi^2}{3}-1}.
+  \tag{1}
+  \]
+
+  Here \(K_{\rm IR}\ge1\) is the established homogeneous spin two-point constant. For a finite real weight sequence \(w=(w_j)\), write \(X(w)=\sum_jw_jV_x(j)\).
+
+  For every integer \(m\ge1\),
+
+  \[
+  \boxed{\mathbb E X(w)^{2m}
+  \le[(2m-1)!!]^2\,B_*^{2m}\|w\|_2^{2m}.}
+  \tag{2}
+  \]
+
+  The law of \(X(w)\) is symmetric. In particular, for \(|t|B_*\|w\|_2<1\),
+
+  \[
+  \boxed{
+  \mathbb E\cosh(tX(w))
+  \le\frac1{\sqrt{1-t^2B_*^2\|w\|_2^2}},
+  \qquad
+  \mathbb E e^{|t||X(w)|}
+  \le\frac2{\sqrt{1-t^2B_*^2\|w\|_2^2}}.}
+  \tag{3}
+  \]
+
+  These bounds extend to every \(w\in\ell^2(\mathbb Z)\), with \(X(w)\) defined by the \(L^2\) limit of finite sums; in fact those sums converge in every finite \(L^p\).
+
+  all moments are uniformly integrable. Combining this with the proved [one-component weighted central limit theorem](line-average-limit.md) gives convergence of every mixed Schwartz moment. The theorem is about one component of this fixed-lattice line process at a contact normalization; it does not assert a joint Gaussian limit for the two vector components or a displacement-field scaling limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md#moment-theorem
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md#source-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md#moment-theorem
+  note: 使用 spatial fold 与 allocation FKG。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fk-domination.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md#moment-theorem
+  note: 使用 normalized signed raw-moment comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

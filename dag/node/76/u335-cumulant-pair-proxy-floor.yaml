@@ -1,0 +1,19 @@
+id: u335-cumulant-pair-proxy-floor
+kind: conclusion
+title: A cumulant pair proxy can improve the deterministic bubble cost by at most two
+claim: For the original zero-field ferromagnet, unchanged nonnegative source X, V>0 and F_i>0, CP3–8 prove Q_w(i,j)=−κ₄(X,X,σ_i,σ_j)≥2G_ij max(F_i²,F_j²). Thus L=Q_w/(2V)≥U/2 with U=2F_iF_jG_ij/V, and for every deterministic nonnegative observer α the actual-source-kernel proxies satisfy E_U/2≤E_min(U,L)≤E_U. This includes repeated marks, fixed-R critical free-state passage and nonnegative infinite sums. It limits this pairwise proxy replacement; neither factor-one visit comparison nor a lower bound on actual random energy is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch22-source.json
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-22.md#一个常数因子改进不能消除-bubble-损失
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch22-source.json
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-22.md#9-the-capacity-screen-is-a-proxy-limitation-not-a-stochastic-counterexample
+  note: 原closed_capacity_screen.note.text的CP1–8及独立review头已直接读；PASS仅其陈述范围，CP9和factor-one候选仍OPEN；本次不重跑有限脚本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

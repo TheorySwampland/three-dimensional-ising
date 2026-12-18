@@ -1,0 +1,21 @@
+id: u336-positive-thermal-trace-bound
+kind: conclusion
+title: 正热响应的迹依赖界及 spectator 障碍
+claim: 原源、M≤I 下，r₂=Tr M²，PT1 给 ‖R_+‖≤[24+√(48r₂+96)]√A，结合 S6 热分解得完整初始张量界。指定首腿上界张量在原铁磁独立 dimer 及连接立方路径上相对 A 发散，而实际 R_+=0；只排除该中间上界及不当矩阵正性捷径，不排除真实响应的一致预算。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-positive-thermal-response.md#3-exact-separation-of-the-remaining-trace-factor
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch10-positive-thermal-review.md
+relation_list:
+- type: use
+  target_id: u336-source-thermal-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-positive-thermal-response.md
+  note: PT16–19 采用 TD 链预算及 S6 正部归约。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

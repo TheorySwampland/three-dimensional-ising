@@ -1,0 +1,35 @@
+id: u338-finite-source-overlap-window
+kind: conclusion
+title: Finite-window overlap for two source widths
+claim: For two independent rooted pair-plus-vacuum current laws at widths s,t and finite-window overlap J^H_{s,t;R}(x), all real s,t,R ≥ 1, integers H ≥ 8 and |x|∞ ≤ H/8 satisfy (1−η)_+b_R ≤ E J^H ≤ b_R and E(J^H)² ≤ 4b_R², where b_R = Σ_y w_R(y)G(y)² and η is given explicitly by (GD28). For every u ≥ 0, P(J^H ≥ u) ≥ (1/4)(1−η−u/b_R)_+². A fixed upper bound η < 1 pays a nonzero fraction of the bubble with positive probability. For two independent rooted pair-plus-vacuum current experiments and |x|∞≤H/8, the lost weighted overlap satisfies 0≤E[J_{s,t;R}−J^H_{s,t;R}]≤C ell_R/H+Ce^{−cH²/R²}b_R (GD22). This uses correlation-weighted return terms, retains arbitrary positive source widths, and provides the finite observation-window payment used by the overlap theorem. As all-real S→∞, allow arbitrary s(S),t(S)≥S, take R=S^{2/3}, H=floor S and |x_S|₂=o(b_R). Then EJ^H/b_R→1 and liminf P(J^H≥θb_R)≥(1−θ)²/4 for 0<θ<1 (GD33). Any threshold o(b_R) has liminf probability at least 1/4, also for the number of common vertices. No upper source-width ratio or source-width limit exchange is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-defect-batch-11.md#5-new-finite-window-overlap-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-defect-batch-11.md#theorem-gd1-a-correlation-weighted-return-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-defect-batch-11.md#corollary-gd3-a-universal-growing-observation-width
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-geometric-defect-batch-11.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-defect-batch-11.md#8-source-novelty-boundary-and-continuation
+  note: AR11 return 与 AR16 Gaussian 平移预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-defect-batch-11.md#8-source-novelty-boundary-and-continuation
+  note: GM6–GM7 的有限源单/双 hit 恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-defect-batch-11.md#8-source-novelty-boundary-and-continuation
+  note: 只用 BI8–BI9、BI13；不迁移 BI16 的全局 IIC 事件。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-defect-batch-11.md#8-source-novelty-boundary-and-continuation
+  note: 采用 H2 Hardy/shell 下界，不用其余矩阵/环带结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

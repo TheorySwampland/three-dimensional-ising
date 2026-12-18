@@ -1,0 +1,64 @@
+id: base-cube-first-zero-certificate
+kind: conclusion
+title: First-zero covariance cone on the cube
+claim: |-
+  Write \(\mathcal V=\{0,1\}^3\), and let
+
+  \[
+  \mu_J(\sigma)=\frac1{\mathcal Z_J}
+  \exp\!\left(J\sum_{\{x,y\}:|x-y|_1=1}\sigma_x\sigma_y\right),
+  \qquad J>0,
+  \qquad G_{xy}=\mathbb E_J\sigma_x\sigma_y,\quad Q=G^{-1}.
+  \tag{1}
+  \]
+
+  Every spin configuration has positive probability, so \(G\) is positive definite. Define
+
+  \[
+  U_4(x,a,b,c)=\mathbb E_J\sigma_x\sigma_a\sigma_b\sigma_c
+  -G_{xa}G_{bc}-G_{xb}G_{ac}-G_{xc}G_{ab},
+  \qquad T^{abc}=-Q U_4(\mathord\cdot,a,b,c).
+  \tag{2}
+  \]
+
+  The cube satisfies
+
+  \[
+  \boxed{Q_{xy}<0\quad(x\ne y),\qquad T^{abc}_x>0
+  \quad\text{for every }x\text{ and every three distinct }a,b,c.}
+  \tag{3}
+  \]
+
+  Repeated labels have the universal identity \(T^{aab}=2G_{ab}e_a\geq0\), including \(a=b\). In particular, (3) concerns the full eight-dimensional covariance inverse, even if the three source sites form a smaller subgraph.
+
+  For a nonzero source \(w\geq0\), let \(\rho_1(w)\) be the first positive zero of
+  \(r\mapsto F(rw)=\mathbb E_J e^{ir\sum_xw_x\sigma_x}\), and put
+  \(\theta=\rho_1(w)w\), \(b=-\nabla F(\theta)\). The local response theorem gives \(b_x>0\). For every such source supported on at most three vertices of the cube,
+
+  \[
+  \boxed{(Qb)_x\geq b_x\sin^2\theta_x\geq0.}
+  \tag{4}
+  \]
+
+  The first inequality is strict at every vertex for three positive source weights on distinct sites. It is an equality at every vertex for one or two positive source weights.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/cube-zero-response.md#statement
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/cube-zero-response.md#normalization-scope
+relation_list:
+- type: use
+  target_id: base-local-lee-yang-simple-zero
+  evidence_location: research/critical-3d-ising-conformal-limit/work/cube-zero-response.md#statement
+  note: 采用首零点简单性与正响应。
+- type: use
+  target_id: base-first-zero-covariance-mixture-velocity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/cube-zero-response.md#normalization-scope
+  note: 仅首零点协方差混合论证的有限图应用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

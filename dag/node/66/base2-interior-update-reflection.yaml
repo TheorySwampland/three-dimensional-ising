@@ -1,0 +1,64 @@
+id: base2-interior-update-reflection
+kind: conclusion
+title: Interior conditional update
+claim: |-
+  Use the site reflection \(\theta(x_0,x_1,x_2)=(-x_0,x_1,x_2)\), \(H_+=\{x_0>0\}\), and real finite spin cylinders. For a finite \(U\subset H_+\), let
+  \[
+   \mathsf E_UF=E[F\mid\sigma_{U^c}].
+  \]
+  The nearest-neighbor DLR kernel makes this a cylinder depending on the old support outside \(U\) and the external vertex boundary \(\partial U\). Suppose both \(D\) and \(\mathsf E_UD\) are \(H_+\)-measurable; the explicit sufficient condition is
+  \(\operatorname{supp}D\cup U\cup\partial U\subset H_+\).
+
+   \boxed{
+   (\mathsf E_UD,P)_\theta
+   =E[(\mathsf E_{\theta U}\theta D)P]
+   =E[(\theta D)\mathsf E_{\theta U}P]
+   =(D,P)_\theta.
+   }
+   \tag{21}
+  \]
+  Taking \(P=D\) and \(P=\mathsf E_UD\) shows
+  \(\|\mathsf E_UD-D\|_\theta^2=0\).
+  The update preserves the mean, so this applies to centered observables as well. This proof uses finite-block conditional expectations in the specified Gibbs state; it does not assume conditional independence of infinite half-spaces.
+
+  Iterate (21) along a finite word of updates, requiring every intermediate cylinder support to remain in \(H_+\). Every such word acts as the identity in the physical reflection quotient. More generally, for a finite real linear combination of admissible words \(\mathsf T=\sum_wc_w\mathsf E_w\), put \(c=\sum_wc_w\). Then
+  \[
+   \boxed{
+   [\,\mathsf TD-E\mathsf TD\,]_\theta
+   =c[\,D-ED\,]_\theta.
+   }
+   \tag{22}
+  \]
+  Thus, writing \(B_D=(D-ED,P-EP)_\theta\) and \(m_D^2=\|D-ED\|_\theta^2\),
+  \[
+   B_{\mathsf TD}=cB_D,\qquad m_{\mathsf TD}^2=c^2m_D^2,\qquad
+   \frac{|B_{\mathsf TD}|^2}{m_{\mathsf TD}^2}
+   =\frac{|B_D|^2}{m_D^2}
+   \quad(c\ne0,\ m_D^2>0).
+   \tag{23}
+  \]
+  If \(c=0\), the corrected observable is a null vector and has zero mixed entry. If \(m_D^2=0\), the original mixed entry is already zero. Neither case licenses division.
+
+  In particular, a degree-at-most-m polynomial in the parity-layer update acts by p(1) in this reflection quotient whenever 3m is less than the support distance to the complement of the positive half-space. For p(1)≠0 and positive original reflection norm, the squared-response/reflection-norm ratio is unchanged; p(1)=0 instead gives a null vector with zero mixed entry. Ordinary variance reduction by this interior correction therefore gives no improvement of that certificate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#dated-supplement-interior-conditional-update
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-peer-progress.md#6-内部-heat-bath-修正保持反射商
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response-review.md#dated-supplement-interior-conditional-update
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#dated-supplement-interior-conditional-update
+  note: 采用有限块 DLR 正交性
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#dated-supplement-interior-conditional-update
+  note: 采用奇偶层修正半径 3m
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

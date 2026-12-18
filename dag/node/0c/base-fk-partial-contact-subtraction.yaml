@@ -1,0 +1,51 @@
+id: base-fk-partial-contact-subtraction
+kind: conclusion
+title: A removable part of the FK conditional covariance
+claim: |-
+  The random intensity has a pathwise covariance meaning. Jointly extract the full FK conditional-covariance measure \(\mathsf Q_j=\sum_C\mu_{j,C}^{\otimes2}\); its tightness and local moment bounds are given in the FK covariance theorem. Write \(\mathsf Q\) for this additional limit. At every lattice scale,
+
+  \[
+  \mathsf Q_j-\mathsf Q_j^{\rm f}
+  =\sum_{C:\,C\cap B_j\ne\varnothing}\mu_{j,C}^{\otimes2}
+  \]
+
+  is both a nonnegative measure and a positive-semidefinite covariance form. These properties pass to the joint limit against a countable dense family of compact tests. Since the limit of \(\mathsf Q_j^{\rm f}\) is (15),
+
+  \[
+  \boxed{
+  \mathsf Q-A(dx)\delta_x(dy)\ \succeq\ 0
+  \quad\text{as a quadratic form, almost surely}.
+  }
+  \tag{30}
+  \]
+
+  The FK theorem gives \(\mathsf Q|_{\{x=y\}}=c\,dx\delta_x(dy)\). Restricting the already obtained difference measure to the diagonal therefore gives
+
+  \[
+  \left.\bigl(\mathsf Q-A(dx)\delta_x(dy)\bigr)\right|_{\{x=y\}}
+  =(c\,dx-A(dx))\delta_x(dy).
+  \tag{31}
+  \]
+
+  Thus the contact intensity assigned to free cluster signs can be removed pathwise from the actual FK conditional covariance. The unallocated intensity remains in the covariance of the clusters meeting the grid. Equation (30) becomes subtraction of the entire \(c\delta\) only if (28) holds; the proof does not establish that condition or rule out \(A=0\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gibbs-fk-allocation.md#a-removable-part-of-the-fk-conditional-covariance
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gibbs-fk-allocation.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-gibbs-fk-noise-allocation
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gibbs-fk-allocation.md#a-removable-part-of-the-fk-conditional-covariance
+  note: 采用同一联合分配极限的 A。
+- type: use
+  target_id: base-fk-deterministic-contact-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gibbs-fk-allocation.md#a-removable-part-of-the-fk-conditional-covariance
+  note: 完整 FK 条件协方差的确定对角部分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

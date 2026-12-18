@@ -1,0 +1,29 @@
+id: u3310-linear-field-moment-dose
+kind: conclusion
+title: A linear dose bound for every fixed field moment
+claim: Under the original-mesh premise M0 and the upward resolvent hypothesis, every fixed even field-moment difference has the variance-change order in (MD1). In the row-sum specialization its two-attachment budget is at most Cq_a²[D_−+D_+/(1−λ)]. The constants can be summed for a characteristic function. This improves fixed-moment errors, not the square-root Wasserstein bound, and applies to deterministic free laws or explicitly sampled mixtures. For two deterministic downward states, the direct dose D_{K,L} compares them without routing through the original state. In fresh-history mixtures, fixed mixed moments use the actual mean dose, with q_a²d_{B,N} as the history budget and zero dose for the fallback. Countable mixtures require finite mean dose; no physical source-posterior identification is made.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-dose-response.md
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-dose-response-independent-review.md
+relation_list:
+- type: use
+  target_id: u3310-centered-even-two-attachments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-dose-response.md
+  note: §0和MD5采用MI实际current allocation。
+- type: use
+  target_id: u3310-upward-resolvent-field-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-dose-response.md
+  note: MD8采用SU source resolvent。
+- type: use
+  target_id: u3310-source-complete-exterior-record
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-dose-response.md
+  note: MD17仅针对EX25准确fresh混合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,63 @@
+id: base2-erasure-baseline-local-growth
+kind: conclusion
+title: Growth after a nonzero independent erasure baseline
+claim: |-
+  Keep the finite zero-field ferromagnetic graph, nonnegative source, and finite patch of (1). Let \(G_\Pi=(G_H(z,v))_{z,v\in\Pi}\), put \(K=1+\kappa_\Pi\), and write \(\mathcal P_U(p)\) for the averaged prediction from an independent probability-\(p\) mask. For its actual baseline record \(Y=(B,\sigma_B)\), define
+
+  \[
+  c_z(Y)=\operatorname{Cov}(U,\sigma_z\mid Y),\qquad
+  v_z(Y)=\operatorname{Var}(\sigma_z\mid Y),\qquad
+  L=\sum_{z\in\Pi}F_z\sigma_z,
+  \quad F_z=\mathbb E[U\sigma_z],\quad A_U=\sum_{z\in\Pi}F_z^2.
+  \tag{17}
+  \]
+
+  Total covariance and the original erasure upper doses give
+
+  \[
+  \begin{aligned}
+  \mathbb E\sum_zF_zc_z(Y)
+  &=A_U-\mathbb E[\mathbb E(U\mid Y)\mathbb E(L\mid Y)]
+  \ge(1-pK)A_U,\\
+  \boxed{\quad
+  \mathbb E\sum_zc_z(Y)^2\ge(1-pK)_+^2A_U.
+  \quad}
+  \end{aligned}
+  \tag{18}
+  \]
+
+  Add a fresh independent probability-\(q\) mask on the same patch, with \(0\le q\le1\), and keep both masks and every revealed spin. Their union has probability \(r=p+q-pq\). The complete mask flags are ancillary given the union and its spins, so its terminal posterior is the ordinary probability-\(r\) erasure posterior. In particular,
+
+  \[
+  \boxed{
+  \mathcal P_U(p+q-pq)-\mathcal P_U(p)
+  \ge\frac{q(1-pK)_+^2 A_U}{1+q\kappa_\Pi}.
+  }
+  \tag{19}
+  \]
+
+  The factor in (18)–(21) is substantive only while the original overlap scale \(pK\) stays below one. The estimate cannot be restarted at a large baseline by replacing the original covariance with a realized conditional covariance without a new argument.
+
+  The cross-source version retains the actual conditional covariances in (22)–(23). On the selected critical scales, fixed positive opposite bulk sources therefore have prediction increment at least c_f(λ₂−λ₁)V_R on the stated small-total-strength interval. This is not a large-baseline restart theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#baseline-erasure-supplement-2026-10-07
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-batch-9-refresh.md#2-exact-spin-erasure-now-has-a-quantitative-reverse-comparison
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md#baseline-erasure-supplement-review-2026-10-07
+relation_list:
+- type: use
+  target_id: base2-erasure-clearing-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#baseline-erasure-supplement-2026-10-07
+  note: 条件化后重用新 mask 投影式 (20)，并保留原影响质量。
+- type: use
+  target_id: base2-native-record-increment-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#baseline-erasure-supplement-2026-10-07
+  note: 式 (18) 用 baseline erasure 的原两源预测上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

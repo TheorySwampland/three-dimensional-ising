@@ -1,0 +1,21 @@
+id: base3-native-critical-rate-mass-integral
+kind: conclusion
+title: Critical axis control of the thermal spectrum and mass
+claim: For the original homogeneous model, let b_c(λ)=λS_c(λ) and τ_β=2(cosh m_β−1). Uniformly near criticality and for small λ>0, S_β(λ)≤CS_c(λ) and ν_β([0,λ])≤Cb_c(λ). Almost everywhere, 0≤−τ_β′≤Cτ_βS_c(τ_β). The finite integral Ψ_c(t)=∫₀ᵗdu/[uS_c(u)] satisfies 0≤Ψ_c(τ_{β₁})−Ψ_c(τ_{β₂})≤C(β₂−β₁), including β₂=β_c, and Ψ_c(τ_β)≤C(β_c−β).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#critical-axis-control-of-the-thermal-spectrum
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-native-momentum-response-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#critical-axis-control-of-the-thermal-spectrum
+  note: 原 canonical critical Stieltjes 代表。
+- type: use
+  target_id: base3-native-spectral-scaling
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#critical-axis-control-of-the-thermal-spectrum
+  note: 既有实际 moving-pole 导数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

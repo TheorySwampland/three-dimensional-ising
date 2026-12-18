@@ -1,0 +1,16 @@
+id: u335-single-edge-soft-deletion
+kind: conclusion
+title: 单边软删除的精确响应
+claim: 有限零场铁磁图中，固定边 e={u,v}，令 K=K_e、g=G_uv、L=∂_K log G_ab，其他耦合不变。把该边改为 K−s，0≤s≤K，则相对损失 δ_e(s)=tanh(s)L/[1−g tanh(s)]。完整删除满足 sinh(2K)L/2≤δ_ab({e})≤(e^(2K)−1)L/2；同边导数 ∂_K L=−2gL−L²≤0。不同边混合导数不由此获得符号。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-response.md#3-单边软删除全部依赖可在基准模型中写出
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-deletion-response.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: astra-l-global-hit-lifetime-certificate-obstruction
+kind: conclusion
+title: The global-hit lifetime certificate cannot vanish on its H branch
+claim: For the original full attachment fee M_H, the existing time split remains an upper bound, but its input Λ_Rλ_Rβ_R(L_R) diverges on the stipulated H-collapse branch with old cap Λ_R=δ_R^−θ, 0<θ<1. Even initial-density truncation gives the certificate U_R(s)=min{3,2B_p(R)[sλ_Rβ_R(L_R)]^r_p+B_p(R)min(1,C_τs^−1/²)^r_p}, whose infimum over s>0 has the fixed positive lower bound in equation (14). This excludes that certificate as a route to a vanishing upper bound. It does not bound the actual fee from below or decide its vanishing.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/global-hit-probability-and-the-lifetime-fee-check.md#4-consequence-for-the-existing-full-fee-calculation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p75-global-hit-probability-and-the-lifetime-fee-check.md
+relation_list:
+- type: use
+  target_id: astra-l-h-family-global-hit-floor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/global-hit-probability-and-the-lifetime-fee-check.md#4-consequence-for-the-existing-full-fee-calculation
+- type: rule_out
+  target_id: astra-gap-attachment-fee-balance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/global-hit-probability-and-the-lifetime-fee-check.md#4-consequence-for-the-existing-full-fee-calculation
+  note: Rules out the sufficient balance A_R→0 on the same stipulated collapse family with the old logarithmic target and Λ_R=δ_R^(−θ), 0<θ<1. This is a scoped obstruction to that fee certificate, not a refutation of APT18–19 or a lower bound on the actual attachment fee; no gap closure is inferred.
+- type: use
+  target_id: astra-l-attachment-lifetime-upper-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/global-hit-probability-and-the-lifetime-fee-check.md#4-consequence-for-the-existing-full-fee-calculation
+  note: The existing APT18–19 time split supplies the upper certificate being tested.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

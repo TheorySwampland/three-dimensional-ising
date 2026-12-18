@@ -1,0 +1,22 @@
+id: u337-pf-ferromagnetic-block-localization-obstruction
+kind: conclusion
+title: Positive bulk sources can hide nonlinear energy from cross-block triples
+claim: Three independent ferromagnetic K₂,₃ cells with positive upper source U=S₁+S₂+S₃ have full-boundary nonlinear norm 3γ²v>0, but every retained triple with one pin in each cell has zero nonlinear energy. Joining the cells by two length-L observed paths preserves common coupling, maximum degree three, uniform finite energy and reflection positivity; each cross-block energy is O((tanh J)^(2L)), while the full nonlinear norm tends to 3γ²v. These abstract graphs do not satisfy the original critical lattice geometry or H2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#6-an-auxiliary-ferromagnetic-check-with-a-positive-linear-bulk-source
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-pin-frame.md
+  note: Author v2, PF44–PF48; independent-cell example and its connected uniform-coupling extension.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#6-an-auxiliary-ferromagnetic-check-with-a-positive-linear-bulk-source
+  note: Rules out graph-uniform separated-block lower bounds from ferromagnetism, finite energy, reflection positivity and a positive linear upper source alone.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

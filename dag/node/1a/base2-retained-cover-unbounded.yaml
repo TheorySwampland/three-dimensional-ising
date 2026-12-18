@@ -1,0 +1,35 @@
+id: base2-retained-cover-unbounded
+kind: conclusion
+title: Unbounded retained cover growth
+claim: |-
+  **Theorem.** For every finite \(C>0\) and \(\eta>0\), there exist a finite connected tree \(H\), a strictly positive source \(w\) on every vertex, and a connected induced set \(U\subset H\), such that every vertex has degree at most three, every edge has coupling \(K=\operatorname{atanh}(1/2)\), and
+
+  \[
+  \boxed{\delta_w<\eta,\qquad
+  \Lambda_U(H)>C B_{4,w}(U).}
+  \tag{1}
+  \]
+
+  The quantities in (1) use the original full integer currents and retain all ambient partition ratios. The construction does not refute the source-averaged global comparison and supplies no lower bound for the fourth defect of the original critical cubic model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-batch-9-refresh.md#5-directed-second-read-retained-cover-and-source-selection
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md#finite-definition
+  note: 采用 B₂、B₄ 完整分量活动及四阶分解。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-cover-fusion-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md#finite-definition
+  note: 保留 cover 定义及高度一例。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,86 @@
+id: base-all-graph-current-visitation
+kind: conclusion
+title: All-graph current visitation identity
+claim: |-
+  Let \(\mathcal G=(V,E)\) be a finite graph, with zero field, free boundary, and couplings \(J_e\ge0\). Set
+
+  \[
+  w_J(n)=\prod_e\frac{J_e^{n_e}}{n_e!},\qquad
+  Z^A=\sum_{\partial n=A}w_J(n),\qquad Z=Z^\varnothing.
+  \]
+
+  All source sets are symmetric differences, so repeated labels are retained as indices while their parity sources cancel. Fix \(f_x\ge0\), \(f\not\equiv0\), and write
+
+  \[
+  \begin{gathered}
+  M=\sum_xf_x\sigma_x,\qquad
+  \chi=\mathbb E M^2,\qquad m_4=\mathbb E M^4,\qquad
+  U=-\kappa_4(M)=3\chi^2-m_4,\\
+  F_v=\mathbb E[M\sigma_v],\qquad
+  a_{3,v}=\mathbb E[M^3\sigma_v],\qquad
+  D_v=-\kappa_4(M,M,M,\sigma_v)=3\chi F_v-a_{3,v}.
+  \end{gathered}
+  \tag{1}
+
+  Define the unnormalized visitation mass
+
+  \[
+  \begin{split}
+  \mu_v={}&\frac1{Z^2}
+  \sum_{x_1,x_2,x_3,x_4}\prod_{i=1}^4f_{x_i}
+  \sum_{\substack{\partial n=x_1x_2\\\partial m=x_3x_4}}
+  w_J(n)w_J(m)\\
+  &\hspace{15mm}\times
+  \mathbf1\{x_1\leftrightarrow x_3\text{ in }n+m\}
+  \mathbf1\{x_1\leftrightarrow v\text{ in }n+m\}.
+  \end{split}
+  \tag{2}
+  \]
+
+  Dropping the second indicator gives total mass \(U/2\). In particular, \(\mu_v\) is a positive mass, rather than a probability. The weighted source-current law conditioned on the first connection event is denoted by \(Q^{\mathcal E}\); under it, \(C\) denotes the common component of all four labels. Thus
+
+  \[
+  Q^{\mathcal E}(v\in C)=\frac{2\mu_v}{U}.
+  \tag{3}
+  \]
+
+  For a different pair of currents, now sampled under \(P^{\varnothing,\varnothing}\), let \(C_v^0\) be the entire component containing \(v\), and let \(R=V\setminus C_v^0\). Write
+
+  \[
+  M_R=\sum_{x\in R}f_x\sigma_x,\qquad
+  \chi_R=\mathbb E_{J,R}M_R^2,\qquad
+  m_{4,R}=\mathbb E_{J,R}M_R^4,\qquad
+  U_R=3\chi_R^2-m_{4,R},
+  \]
+
+  where these are free Ising moments on the induced graph \(R\). They are random variables of the sourceless component \(C_v^0\). Let \(E_0\) and \(\operatorname{Var}_0\) denote expectation and variance under this sourceless current law.
+
+  The exact identity is
+
+  \[
+  \boxed{
+  \mu_v=2F_vD_v-3F_v^4-3\operatorname{Var}_0(\chi_R).
+  }
+  \tag{4}
+  \]
+
+  Consequently,
+
+  \[
+  0\le\mu_v\le2F_vD_v-3F_v^4\le2F_vD_v.
+  \tag{5}
+  \]
+
+  The constant two in the last bound is sharp, already on a single edge. No assumption about fourth-cumulant monotonicity in a coupling enters the identity or its proof.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md#finite-graph-statement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

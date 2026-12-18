@@ -1,0 +1,24 @@
+id: u332-e-polarized-response-bound
+kind: conclusion
+title: Uniform control of the actual polarized response
+claim: Along the original Gaussian scale path, define W_t and C_t on the physical endpoint space by ⟨r,W_ts⟩=E[X²Y_rY_s] and ⟨r,C_ts⟩=E[XX′Y_rY_s]. Then ‖C_tr‖²≤C⟨r,W_tr⟩ and sup_{t≥0}‖C_t‖≤C (DI24). For the actual endpoint corrector v_t, ‖C_tv_t‖²≤Cδ_t(1−δ_t) (DI25). No positivity is assigned to C_t; the bound is uniform, not logarithmically integrable, and does not justify operator-norm differentiation of the entire resolvent path.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deterministic-scale-interface.md#6-a-uniform-bound-for-the-actual-polarized-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md#5-one-exact-source-weight-cancellation-and-the-remaining-signed-term
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-deterministic-scale-interface.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-frontier-review.md#endpoint-compression
+  note: The review explicitly checks the centered additive compression, endpoint resolvent/forcing and signed radial equation, and keeps the full-pair negative direction outside the protected additive subspace.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deterministic-scale-interface.md#6-a-uniform-bound-for-the-actual-polarized-response
+  note: DI25 仅使用 ER20–21 静态能量恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

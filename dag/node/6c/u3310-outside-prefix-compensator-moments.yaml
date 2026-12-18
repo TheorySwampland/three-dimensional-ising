@@ -1,0 +1,25 @@
+id: u3310-outside-prefix-compensator-moments
+kind: conclusion
+title: The actual outside-response compensator has all fixed moments
+claim: In the homogeneous finite free FK setting, keep the unchanged nonnegative source, original variance V, full cluster-square mass S⁺ and MH's actual upper outside prefix law. For its nonnegative drift compensator A∞, ‖A∞‖_p≤p‖S⁺‖_p and E A∞^p≤p^p(2p−1)!!V^p for every integer p≥2. The original fixed-source critical and proper history-mixture passages preserve these bounds without a query-count moment or M0. They control response-weighted tails, not the number of observed edges.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#1-model-and-filtration
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#3-compensator-moment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#5-original-infinite-state-and-actual-history-average
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch16-prefix-budget-review.md
+relation_list:
+- type: use
+  target_id: u3310-outside-prefix-positive-response-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#1-model-and-filtration
+- type: use
+  target_id: u3310-finite-ferromagnetic-pairing-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#2-original-fk-mass-moment
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

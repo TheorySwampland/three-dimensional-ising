@@ -1,0 +1,33 @@
+id: u334-compact-detector-quantitative
+kind: conclusion
+title: Quantitative propagation from the compact detector
+claim: For the fixed tests h₀,h_* in (1.1), set d₀(P)=Q₄,P(θh₀,θh₀,h₀,h₀) and d(P)=Q₄,P(θh_*,θh_*,h_*,h_*). Theorem 1 gives constants D,C,A,c independent of P∈K such that, with t=d₀(P)/D and L=log log(1/t), d(P)≤C(log L)^{3/2}/L³ for all sufficiently large L. For every 0<p<3, d(P)≤C_p[log log(e^e+D/d₀(P))]^{−p}, defined as zero at d₀(P)=0. For each fixed compact E⊂Conf₄, sup_E q_P≤C_E d₀(P)^{α_E}. These are propagation estimates, not optimal exponents; they do not assert d≤Cd₀. For R≥2, 0<epsilon<epsilon_0 and t=d0(P)/D in (0,1), (1.5) gives sup_{|x_i|≤R,min|x_i−x_j|≥epsilon}q_P≤C epsilon^(-6)t^{c exp[−A(R+1)/epsilon]}, uniformly in P.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/detector-transfer.md#1-inputs-and-claims
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-detector-transfer.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/compact-detector.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/detector-transfer.md#1-inputs-and-claims
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/detector-transfer.md#1-inputs-and-claims
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/detector-transfer.md#1-inputs-and-claims
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/detector-transfer.md#1-inputs-and-claims
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,82 @@
+id: base-thermal-field-transfer
+kind: conclusion
+title: Quantitative transfer to the critical field
+claim: |-
+  Let \(N\ge1\) be a real spatial scale and fix the normalization bump \(\psi\) used in the earlier notes. Define
+
+  \[
+  V_N=\mathbb E_c\left[\sum_x\psi(x/N)\sigma_x\right]^2,
+  \quad
+  X_N(f)=V_N^{-1/2}\sum_xf(x/N)\sigma_x^{c},
+  \quad
+  Z_{N,t}(f)=V_N^{-1/2}\sum_xf(x/N)\sigma_x^{\beta_c-t}.
+  \tag{7}
+  \]
+
+  The critical normalization is deliberately used for both fields. Under (H), the [local susceptibility proof](boundary-magnetization-bound.md#sharp-length-from-local-susceptibility), at criticality, and the cube variance comparison give
+
+  \[
+  V_N\ge cN^{3+\theta},
+  \qquad \theta=\frac{2(3-p)}{5-2p}.
+  \tag{8}
+  \]
+
+  For a finite list of real Schwartz tests \(f_1,\ldots,f_m\), take lattice envelope \(u_x=\sum_j|f_j(x/N)|\). It is absolutely summable, with \(\sum_xu_x\le C_{f_1,\ldots,f_m}N^3\). Equations (3), (6), and (8) yield a coupling satisfying
+
+  \[
+  \mathbb E\sum_{j=1}^m
+  |X_N(f_j)-Z_{N,t}(f_j)|^2
+  \le C_{f_1,\ldots,f_m}\epsilon_N(t),
+  \qquad
+  \epsilon_N(t):=N^{3-\theta}\omega_p(t).
+  \tag{9}
+  \]
+
+  In particular, the quadratic Wasserstein distance of the two finite-dimensional vectors is at most \(C\sqrt{\epsilon_N(t)}\), and the difference of their characteristic functions at a fixed argument has the same upper bound. This conclusion concerns the full spin law, although its right side uses only a covariance deficit.
+
+  If a sequence \(t_N\downarrow0\) satisfies
+
+  \[
+  \epsilon_N(t_N)\longrightarrow0,
+  \tag{10}
+  \]
+
+  then \(X_N\) and \(Z_{N,t_N}\) have identical subsequential limiting laws in strong \(\mathcal S'\). Each family converges fully if and only if the other does, with the same limit. To justify the topology, covariance domination \(G_{\beta_c-t}\le G_c\) supplies the common Schwartz covariance bound and hence tightness for the second family, just as for the first. Equation (9) identifies all joint characteristic-functional limits. The Wick bound supplies uniform higher moments, so corresponding mixed moments also have the same limits. This is convergence of laws; a single coupling on all scales is not asserted.
+
+  The same conclusion holds if the subcritical field is normalized by its own \(\psi\) variance. Indeed, (6) and (8) give
+
+  \[
+  0\le1-\frac{V_{N,\beta_c-t}(\psi)}{V_N}
+  \le C\epsilon_N(t),
+  \tag{11}
+  \]
+
+  so the ratio of the two normalizers tends to one under (10).
+
+  The coupling also gives an unconditional version without (H): it is enough that, for each envelope in a determining family, its thermal variance deficit divided by \(V_N\) tends to zero. The explicit modulus and powers in (9) are the conditional part. The stated sufficient thermal-approximation and certified short-correlation-length windows do not overlap. For 1<p<3/2 their exponent gap is (3−θ)ν_*−α=5(3−2p)/(2p)>0; at p=3/2 one requires N^{3/2}t_N log(e/t_N)→0 and the other N^{3/2}t_N/log(e/t_N)→∞. This concerns available one-sided sufficient estimates, not impossibility of an actual overlap.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md#quantitative-transfer-to-the-critical-field
+- research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md#the-missing-overlap-with-a-small-correlation-length
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md#quantitative-transfer-to-the-critical-field
+  note: 本稿的 FK 鞅耦合与热连续模量。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md#quantitative-transfer-to-the-critical-field
+  note: 采用 bubble 与局域易感性估计。
+- type: assume
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md#quantitative-transfer-to-the-critical-field
+  note: 临界两点上界 (H) 以及 εN(tN)→0；未证明临界几何尺度 Cauchy 性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

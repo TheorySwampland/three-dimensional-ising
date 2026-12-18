@@ -1,0 +1,25 @@
+id: u333-fa-bounded-positive-tilt-radial-primitive
+kind: conclusion
+title: The variance-one Gaussian source has a bounded positive-tilt radial primitive
+claim: For the unchanged critical Gaussian source Y_N=w_N·σ/√V_N and fixed positive z, set M_N(z)=E exp(zY_N) and R_N(z)=−∂_(log N)log M_N(z). The complete even Taylor series and Gaussian domination give1+z²/2≤M_N(z)≤exp(z²/2). Hence for every finite T₁≤T₂, |∫_(T₁)^(T₂)R_(e^t)(z)dt|=|log M_(e^T₁)(z)−log M_(e^T₂)(z)|≤z²/2−log(1+z²/2)≤z⁴/8 (FI15). Summable Gaussian source derivatives justify compact positive-width differentiation. For fixed z≠0 this does not shrink as T₁→∞, so it proves neither the late-interval Cauchy condition nor convergence of the different pure-power variance primitive, the joint field or SCT response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-b465-source-normalization.md#6-two-scalar-checks-do-not-supply-the-missing-upper-bound
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-b465-source-interfaces.md
+  note: Complete review explicitly covers final FI1–FI15; current input is exactly its frozen24125-byte SHA256053f6c62… object. The reviewer’s earlier antecedent participation and the collaboration’s targeted checks remain disclosed; no additional ancestor-review vote is claimed.
+relation_list:
+- type: use
+  target_id: u332-e-positive-tilt-radial-scalar-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-b465-source-normalization.md#6-two-scalar-checks-do-not-supply-the-missing-upper-bound
+- type: refer
+  target_id: u332-e-gap-positive-tilt-radial-primitive
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-b465-source-normalization.md#6-two-scalar-checks-do-not-supply-the-missing-upper-bound
+  note: The finite-interval bound does not close the named improper-integral target.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

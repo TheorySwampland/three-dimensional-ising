@@ -1,0 +1,24 @@
+id: u333-c-whole-plane-hilbert-spatial-tail
+kind: conclusion
+title: Spatial tails of the actual whole-plane Hilbert coordinates
+claim: Fix $P=\{x_1=0\}$ and $D=\{x_1>0\}$, and let the deterministic positive source satisfy CT5 and vanish off $D$. For the actual whole-plane Hilbert vector with coordinates $\sqrt{W_{b_R}(C)}r_C^P$, $C\subset D$, its coordinates outside $Q_{MR}$ satisfy $E_\mu\|v_R^{\rm out}(M)\|_{\ell^2}^2\le CB^2M^{-1/2}$ and $\|v_R^{\rm out}(M)\|_{L^2(\mu;\ell^2)}\le CBM^{-1/4}$ (CT12). This is uniform spatial localization of those coordinates, not samplewise localization or compactness of their entire Hilbert laws. The bounds hold for all sufficiently large real $R$ and retain the original plane-spin law. Components hitting the plane are excluded, and no sparse-record recovery is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#4-the-actual-whole-plane-squared-coordinates
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md
+relation_list:
+- type: use
+  target_id: u333-c-gaussian-component-escape
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#4-the-actual-whole-plane-squared-coordinates
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-plane-hilbert-reconstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#4-the-actual-whole-plane-squared-coordinates
+  note: 采用 IHR 固定 C 的真实整平面条件乘积与旧反射系数比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

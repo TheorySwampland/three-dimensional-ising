@@ -1,0 +1,17 @@
+id: astra-e-bare-energy-variance-tightness
+kind: conclusion
+title: Bare local bond energy has a bounded variance and a Sobolev tightness range
+claim: For actual finite free nearest-neighbor graphs, use M_N=(N³χ_N)^(−1/2)Σf(i/N)σ_i with fixed positive plateau f on the observation buffer, original V_N bounded above/below and D₄,N=3V_N²−EM_N⁴. On the selected actual bonds assume degree≤Δ_*, K_e≥a₀>0, |D_N|≤C_DN³, u_i=χ_N^(−1)Σ_jG_ijf(j/N)∈[u_−,u_+], and ||(G_ij²)_D_N||≤C_Bχ_N²/N³ with that norm→∞. Independently of the sparse-bond response estimate, Var E_N(b)≤2Δ_*²C_DC_B||b||∞². For one direction with tanh K≥t₀>0, Cov(σ_iσ_(i+ν),σ_jσ_(j+ν))≤2t₀^(−2)G_ij². If the normalized covariance including diagonal cells satisfies h_N(x,y)≤K|x−y|^(a−3), 3/2<a<2, the cutoff bare-energy fields are tight locally in H^(−s) for every s>3−a. No nonzero limiting variance or energy law is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#2-a-full-scalar-score-bound-and-local-energy-tightness
+topic_list:
+- thermal
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#6-interpretation-and-the-remaining-research-problem
+  note: The recorded standalone exact checker covers finite response kernels, both FK spin marginals, energy covariance bounds and Wick form factors. It does not certify a critical limit or microscopic energy-operator correspondence.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

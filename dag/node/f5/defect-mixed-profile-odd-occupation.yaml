@@ -1,0 +1,25 @@
+id: defect-mixed-profile-odd-occupation
+kind: conclusion
+title: 四个原 profile 的 collision-to-total-odd 占用转移
+claim: 保持四个独立非负紧支平滑 profile 的 actual joined-component law，任意固定 deterministic Ω 的 |K∩Ω| 由附近 total-odd 顶点数 121J 加 O(log q_R⁻¹+t)+120|Ω|(19/20)^ℓ 控制，失败概率≤e^{−t}。原 source-excluding thermal shell 的 O(logR) 扩张中，total-odd 占用至少 logR/(726τ_R)，概率≥1−CR⁻²；含附着 vacuum odd component，不识别单 native current 或证明 source-scale tightness。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/mixed-profile-odd-occupation.md#fixed-law-and-exact-bound
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/mixed-profile-odd-occupation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-profile-odd-occupation.md#fixed-law-and-exact-bound
+  note: 采用不变 thermal staircase 的 compact core contact。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/self-source-weighted-odd-exploration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-profile-odd-occupation.md#conditional-exploration-and-joining
+  note: 只采用 revision 994eb50 的 arbitrary-target finite conditional estimate WX16 及 deterministic weights；不采用 later same-profile susceptibility。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

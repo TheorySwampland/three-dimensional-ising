@@ -1,0 +1,22 @@
+id: u335-te-conditional-continuum-energy
+kind: conclusion
+title: Conditional continuum identification of the three-pin energy
+claim: If the rescaled two- and four-point kernels converge locally uniformly on distinct-point compact sets along a subsequence of the same SQ radii, then K₃ and J₃ converge to (6r∞)⁻¹∫[∫u(x,x₁,x₂,x₃)dν∞(x)]²∏_(ℓ=1)^3dν∞(x_ℓ). TE7 removes feature collisions and tails and the source-leg exclusions are removed in L². The kernel convergence hypotheses are extra inputs and are not proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-response.md#7-a-conditional-continuum-identification-with-explicit-extra-hypotheses
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-15.md#6-独立复核实际计算与错误记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-review.md
+relation_list:
+- type: use
+  target_id: u335-te-three-pin-square-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-response.md#7-a-conditional-continuum-identification-with-explicit-extra-hypotheses
+  note: TE27 使用 TE7 的碰撞和尾部预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u339-bounded-block-rank-obstruction
+kind: conclusion
+title: cactus 与有界块环秩不能保留原方差
+claim: 原立方删边/降耦合 cactus，G_H(x,y)≤tanh(2β_c)^{d_H(x,y)}，全行和一致有界，故原源方差比例O(χ_N^(-1))。若每个实际双连通块环秩≤R，行和≤C(R+1)³；保留固定ε原方差必要 R+1≥cε^(1/3)χ_N^(1/3)。组件总环数可任意大，环秩增长仍非充分。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/collective-clock-response.md#6-arbitrarily-many-bounded-rank-blocks-still-do-not-retain-variance
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-collective-clock-response.md
+relation_list:
+- type: use
+  target_id: u339-source-scale-cycle-density
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/collective-clock-response.md#6-arbitrarily-many-bounded-rank-blocks-still-do-not-retain-variance
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

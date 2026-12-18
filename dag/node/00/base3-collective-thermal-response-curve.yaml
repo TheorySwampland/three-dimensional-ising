@@ -1,0 +1,23 @@
+id: base3-collective-thermal-response-curve
+kind: conclusion
+title: All-order variation on the actual compensated path
+claim: On the variance-one compensated path, let W_m(t)=(2m−1)!!−E_tX_N^{2m}. Its exact derivative is W_m′=H_m−θ′C_m, with H_m,C_m≥0 and H_m≤W_{m+1}/2. For b_m=m(m−1)(2m−1)!!/6 and K_T=(√3/5)[(1+T)⁵−1], ∫₀ᵀ|dE_tX_N^{2m}/dt|dt≤[b_m+b_{m+1}K_T]D₀. The uncontracted Wick-remainder tensor has the same total ℓ¹ variation bound, controlling all signed probe contractions dominated by the fixed positive envelope. For the actual variance-preserving path P_(t,θ_N(t))∝exp(tX_N²/2−θ_N(t)E_B)μ, retain the original variance-one smooth nonnegative source and D_(N,t)=3−E_tX_N⁴. For every fixed admissible T and fixed Gaussian noise standard deviation ε>1, ∫₀ᵀ√I_(N,ε)(t)dt≤C_(ε,T)D_(N,0), where I is the Fisher information of the actual Z_N=X_N+εG density. No Gaussian-limit premise is needed. The noise restriction is the stated summability range of the argument; no claim covers ε≤1 or vanishing noise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#all-order-variation-on-the-actual-path
+- research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#entire-noisy-curve-fisher-length
+- research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#actual-normalization
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#all-order-variation-on-the-actual-path
+  note: 有序 raw Wick increment 正递推，含重复 source labels。
+- type: use
+  target_id: base3-compensated-endpoint-polynomial
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#actual-normalization
+  note: 原 polynomial deficit transfer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

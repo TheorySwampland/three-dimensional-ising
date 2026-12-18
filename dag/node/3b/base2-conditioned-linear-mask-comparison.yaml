@@ -1,0 +1,72 @@
+id: base2-conditioned-linear-mask-comparison
+kind: conclusion
+title: Linear mask comparison after actual fields
+claim: |-
+  Work first in a finite free critical nearest-neighbor box. Condition on a baseline record \(Y_0\) whose likelihood factors over sites. Remove its pinned vertices and retain the resulting finite signed fields \(h_i\) on the remaining graph. All pair couplings remain the original nonnegative nearest-neighbor couplings. In particular independent Gaussian site observations have this form, since their likelihood's spin-square term is constant. Let \(I\subset\Pi_R\) consist of the unpinned observed sites. Write
+  \[
+  m_i=E[\sigma_i\mid Y_0],\quad
+  C_{ij}=\operatorname{Cov}(\sigma_i,\sigma_j\mid Y_0),\quad
+  v_i=C_{ii},\quad D_v=\operatorname{diag}(v_i),\quad
+  c_i=\operatorname{Cov}(U,\sigma_i\mid Y_0).
+  \]
+  Here \(U\) is a fixed real spin linear source, independent of the fresh mask below. Pinned parts are removed by centering. Every \(v_i>0\) at finite fields. Put \(S=D_v^{-1/2}CD_v^{-1/2}\) and \(\eta_{\rm rel}=\tfrac12e^{-24\beta_c}\). The uniform assertions are
+  \[
+  \boxed{\qquad
+  S\succeq\eta_{\rm rel}I,\qquad S_{ii}=1,
+  \qquad 0\le S_{ij}\le G_H(i,j),
+  \qquad S_2:=\max_{j\in I}\sum_{i\in I\setminus\{j\}}G_H(i,j)^2
+  \le C_0\log(2+R).
+  \qquad}
+  \tag{46}
+  \]
+
+  Independently of the conditional spins and of the baseline, reveal each site of \(I\) with a fresh probability \(q\in(0,1)\), retaining the fresh mask \(B\). Define
+  \[
+  \begin{gathered}
+  M_q=(1-q)D_v+qC,\quad u=M_q^{-1}c,\quad
+  T_B=\sum_{i\in B}u_i(\sigma_i-m_i),\quad
+  q_{\rm lin}=q\,c^{\mathsf T}M_q^{-1}c,\\
+  E[(U-E[U\mid Y_0])T_B\mid Y_0]
+  =E[T_B^2\mid Y_0]=q_{\rm lin},\qquad
+  q_{\rm lin}=q(1-q)\sum_i v_i u_i^2+q^2u^{\mathsf T}Cu.
+  \end{gathered}
+  \tag{47}
+  \]
+  All coefficients may depend on the complete baseline. Let
+  \(L_B=c_B^{\mathsf T}C_B^{-1}(\sigma_B-m_B)\)
+  be the optimal centered linear predictor for each fresh mask, and let
+  \(Q_{\rm mask}(Y_0,q)=E_B[c_B^{\mathsf T}C_B^{-1}c_B]\).
+  This class permits arbitrary coefficient dependence on the entire fresh mask, but not additional dependence on its revealed values. A mask-only intercept cannot improve the centered score because the fresh mask is independent of the spins.
+
+  \[
+  \boxed{\quad
+  0\le Q_{\rm mask}(Y_0,q)-q_{\rm lin}
+  \le\eta_{\rm rel}^{-1}qS_2\,q_{\rm lin}
+  \le Cq\log(2+R)\,q_{\rm lin}.
+  \quad}
+  \tag{49}
+  \]
+  The first inequality uses \(q(1-q)\sum_jv_ju_j^2\le q_{\rm lin}\). If \(c=0\), both scores vanish. At \(q=0\) the mask is empty and both scores are zero; at \(q=1\) the full mask is deterministic and the two predictors coincide. An empty active set likewise contributes zero. No division by any vanishing conditional prediction score is required.
+
+  Thus a fresh exponential-clock increment \(q=1-e^{-a_Rt}\) has relative error at most \(Ca_Rt\log(2+R)\), uniformly after every such native baseline. In particular it vanishes uniformly for \(0\le t\le T_R\) whenever \(a_RT_R\log R\to0\); the selected bound \(a_R\le CR^{-1/2}\) supplies the sufficient window \(T_R=o(\sqrt R/\log R)\). This is a comparison of two complete conditional linear prediction problems, centered at the actual baseline means. It gives no lower bound on either score in terms of the remaining nonlinear variance. The random optimizer and subsequent conditional tensors are not controlled by (49).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#linear-mask-comparison-after-actual-fields-2026-10-08
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md#initial-cubic-response-and-native-restart-review-2026-10-08
+relation_list:
+- type: use
+  target_id: u334-n8-finite-mask-relative-inverse-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#linear-mask-comparison-after-actual-fields-2026-10-08
+  note: SO3–SO7 为未条件化版本；本条新增方差标准化及 signed-field restart。
+- type: use
+  target_id: base2-erasure-baseline-resolvent-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#linear-mask-comparison-after-actual-fields-2026-10-08
+  note: 使用原稿 (27) 的单站 field retuning 控制条件相关系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

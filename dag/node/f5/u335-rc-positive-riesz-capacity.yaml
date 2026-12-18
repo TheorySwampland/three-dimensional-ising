@@ -1,0 +1,22 @@
+id: u335-rc-positive-riesz-capacity
+kind: conclusion
+title: 原 complete 分量的正概率 Riesz 容量
+claim: 在原 Gaussian 源选择的 sourced-plus-vacuum 完整正分量 law 下，同一既有 SQ 的每个充分大 R，对正则核 k_s(i,j)=(1+|i−j|∞)⁻ˢ、任意固定 0<s<3/2，有 P{Cap_s(C∩B_R)≥c_sRˢ}≥p₀/2。端点 s=3/2 给 cR³/²/log(2+R)。同一事件上所有 1≤ℓ≤R 的覆盖数≥c_sRˢ/(1+ℓ)ˢ；不需假设 δ_R→0。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md#4-固定正概率的空间容量与覆盖
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-18.md#7-证明来源与实际计算
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-component-riesz-capacity.md
+relation_list:
+- type: use
+  target_id: u335-de-all-scale-mass-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md#1-原-law量词与来源
+  note: RC 采用原质量界及固定尺度完整记录 passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

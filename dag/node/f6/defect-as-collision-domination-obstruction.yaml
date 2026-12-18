@@ -1,0 +1,29 @@
+id: defect-as-collision-domination-obstruction
+kind: conclusion
+title: Four arms exclude the blanket AS density transfer
+claim: For any four original positive profile patches, the induced four-arm tree \(T_R\) in the unchanged critical lattice satisfies \(\rho_h(K=T_R)/(\mathfrak B_R\mathcal Q_R(C=T_R))\ge cR^{-8}(\coth\beta_c)^{cR}\to\infty\). Thus even a fixed multiple of \(\mathfrak B_R\) fails to dominate the original component law by AS's law, including at the original power normalization. This does not disprove a comparison for a particular observable that discounts these rare atoms.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/as-source-law-transfer-boundary.md#four-arms-for-any-original-positive-profile-patch
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/as-source-law-transfer-boundary-review.md
+relation_list:
+- type: use
+  target_id: defect-as-valid-source-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/as-source-law-transfer-boundary.md
+  note: 比较对象是 B5 的有效费用，但原 collision 律不同。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-plane-hilbert-reconstruction.md#2-no-infinite-component-in-the-actual-fixed-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/as-source-law-transfer-boundary.md
+  note: 采用 IHR 固定源分量与有限洞因子的临界极限。
+- type: rule_out
+  target_id: defect-as-original-cost-comparison-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/query-information-integration-review.md#as-source-law-boundary
+  note: The excluded route is blanket domination of the original collision-component law by AS's pair-plus-vacuum law with cost \(\mathfrak B_R\), or any fixed multiple. Particular observable comparisons that discount the rare atoms are not excluded.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

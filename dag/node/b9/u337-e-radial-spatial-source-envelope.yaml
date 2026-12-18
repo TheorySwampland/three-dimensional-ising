@@ -1,0 +1,25 @@
+id: u337-e-radial-spatial-source-envelope
+kind: conclusion
+title: 径向空间协方差与全正源偶矩 sandwich
+claim: RS11 以 P=t(tI+βL)^(−1) 给 c_tG_γ≤C_rad≤P/t+(q/t)P*G_θ*P，无易感率有限性前提。每个非负 ℓ¹ 源 b 的所有偶矩在 RS12 的真实 Ising/Gaussian 比较之间；θ≤β_c 时以原临界源方差 V_c(b) 归一有 (2n−1)!![1+(6β+1)/t]^n 上界，源规模上一致，任意有符号 b 不可直接使用 V_c(b)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md#8-an-even-moment-envelope-for-every-nonnegative-source
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-radial-spatial.md
+relation_list:
+- type: use
+  target_id: u337-e-radial-explicit-phase-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md#8-an-even-moment-envelope-for-every-nonnegative-source
+  note: 使用有限 latent Ising 最近邻比较。
+- type: use
+  target_id: u337-e-radial-thermodynamic-state
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md#8-an-even-moment-envelope-for-every-nonnegative-source
+  note: 使用 RP 局部矩热力学极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

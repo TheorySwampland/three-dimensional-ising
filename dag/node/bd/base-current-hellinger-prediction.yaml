@@ -1,0 +1,42 @@
+id: base-current-hellinger-prediction
+kind: conclusion
+title: Hellinger bound
+claim: |-
+  Fix one target \(x\notin B\), and let \(\nu_+\) and \(\nu_-\) be the laws of \(\sigma_B\) conditional on \(\sigma_x=+1\) and \(-1\). Spin-flip symmetry makes \(\sigma_x\) uniform. Their Hellinger affinity is therefore
+
+  \[
+  \mathcal A_x(B)=\sum_\eta\sqrt{\nu_+(\eta)\nu_-(\eta)}
+  =\mathbb E_{\mu_B}\sqrt{1-m_x(B)^2}.
+  \tag{16}
+  \]
+
+  Another application of Cauchy–Schwarz proves the complete chain
+
+  \[
+  \boxed{
+  K_{xx}(B)\le\mathcal A_x(B)^2
+  \le1-P_{xx}(B),
+  \qquad
+  P_{xx}(B)\le1-\mathcal A_x(B)^2\le H_{xx}(B).
+  }
+  \tag{17}
+  \]
+
+  This is a componentwise completion of a deterministic-cut overlap estimate: all possible root components are combined before the norm is squared. It still bounds the current avoidance probability from above, and therefore does not give the converse needed after (15).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#hellinger-bound
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#verification
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#signed-field-component-identity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#hellinger-bound
+  note: 使用含符号场组件恒等式与边界配分和。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

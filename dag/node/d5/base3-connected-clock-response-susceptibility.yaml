@@ -1,0 +1,21 @@
+id: base3-connected-clock-response-susceptibility
+kind: conclusion
+title: Susceptibility clock for the positive envelope
+claim: For a fixed smooth envelope g strictly positive at every endpoint of the cooled edges, 0≤−d log Δ_g(θ)/dθ≤C_gχ_N and D_g exp(−C_gχ_Nθ)≤Δ_g(θ)≤D_g for 0≤θ≤1. The actual energy, cooling set, and original critical variance normalization are unchanged; χ_N≤CN² requires no positive classical-amplitude assumption. The original compact probe f may vanish on the boundary shell and instead satisfies 0≤−Δ_f′≤C_fχ_NΔ_f^{3/4}D_f^{1/4} and Δ_f≥D_f(1−C_fχ_Nθ)_+⁴. The envelope does not replace the original probe defining θ_N*.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/connected-clock-response.md#susceptibility-clock-for-the-positive-envelope
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#source-sensitive-thermal-upper-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/connected-clock-response.md#a-source-sensitive-connected-derivative
+  note: 明确采用含重复标签的狭义混合六阶 sign。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md#relative-free-box-capture-without-a-classical-lower-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/connected-clock-response.md#susceptibility-clock-for-the-positive-envelope
+  note: 固定比例 susceptibility 比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

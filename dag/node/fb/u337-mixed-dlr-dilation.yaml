@@ -1,0 +1,29 @@
+id: u337-mixed-dlr-dilation
+kind: conclusion
+title: The original mixed DLR dilation interface
+claim: In the prescribed zero-field, critical, nearest-neighbor free Ising state, with the complete Gaussian normalization Y_N and actual dilation R_N of QMS3–5, there is a finite C such that |κ₄(T_N,R_N,Y_N,Y_N)|≤C/N for every real N≥1. Consequently |Ḃ_N−4E[(T_N−Y_N)R_N(Y_N²−1)]|≤C/N, and the integrated error from N to M is at most C(1/N−1/M). The force can be replaced by the joint projection P_N=E[T_N−Y_N|Y_N,R_N]. There is no H2, fixed scaling exponent, Gaussian tangent or limiting density premise; QMS7–9 do not supply a sign or absolute-integrability bound for the force term.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/quantitative-mixed-stein-dilation.md#1-the-original-law-and-the-narrow-new-statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-quantitative-mixed-stein-dilation.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spectral-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/quantitative-mixed-stein-dilation.md#1-the-original-law-and-the-narrow-new-statement
+  note: §8 明确采用旧瞬时密度、标量 DLR/jump 恒等式结构。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md#3-two-cross-correlations-for-separated-even-monomials
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/quantitative-mixed-stein-dilation.md#1-the-original-law-and-the-narrow-new-statement
+  note: 仅 LES13–18 的无 H2 有限/无限局域 current-Walsh 部分为输入，非其 H2 场结论。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/quantitative-mixed-stein-dilation.md#1-the-original-law-and-the-narrow-new-statement
+  note: §2/§8 承认完整 Gaussian 谱方法、真实 dilation 方差及接触识别的方法输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

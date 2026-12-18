@@ -1,0 +1,23 @@
+id: base-uniform-boundary-approximation-criterion
+kind: conclusion
+title: 一致边界多项式逼近是非 Gaussian 的条件准则
+claim: 有限盒 DLR 给精确缺陷 D_{a,m}=||实际边界条件均值−固定有限宏观平面测试的度≤m多项式投影||²。联合 trace 全矩收敛加 lim_m limsup_a D_{a,m}=0 可排除目标区间 Riesz Gaussian 极限；匹配局部一致两点极限和 p<2 幂上界可支付 trace 收敛，但一致逼近未建立。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#gaussian-exclusion-criterion
+- research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#quantitative-boundary-approximation
+- research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#a-sufficient-trace-passage
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#review
+relation_list:
+- type: use
+  target_id: base-riesz-trace-screening-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#gaussian-exclusion-criterion
+  note: Gaussian 极限中 trace 条件协方差严格正造成矛盾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

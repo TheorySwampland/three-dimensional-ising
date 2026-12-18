@@ -1,0 +1,21 @@
+id: base-fk-sprinkling-deletion-bridge
+kind: conclusion
+title: FK 独立补边给真实删域响应下界
+claim: 自由 FK 穿孔图上以 tanhβ 独立补开被删边，所得律被原全图 FK 支配；故真实相关损失至少是旧图不连通而补边后连通的概率。独立删点集可进一步用 1−(1−t²)^{B_D} 计数邻星直接桥接，结合完整 current 簇删域恒等式给原 12,34 连通下界；桥接宏观正率仍未建立。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-deletion-response.md#fk-sprinkling-lower-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-deletion-response.md#verification-and-remaining-task
+relation_list:
+- type: use
+  target_id: base-current-exact-deletion
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-deletion-response.md#current-cluster-consequence
+  note: 将补边桥接事件用于源簇的偶子格子集。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

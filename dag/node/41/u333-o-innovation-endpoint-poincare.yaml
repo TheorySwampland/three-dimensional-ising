@@ -1,0 +1,24 @@
+id: u333-o-innovation-endpoint-poincare
+kind: conclusion
+title: Endpoint Poincaré inequality for every finite observation strength
+claim: Begin with a finite zero-field free ferromagnetic pair-Ising model with finite nonnegative couplings, and a finite list of observation copies $S_i=\sqrt{\nu_i}\sigma_{x_i}$ with independent noises, including repeated physical sites. Put $\rho=\|(E_0S_iS_j)_{ij}\|_{\rm op}$. For the actual output $Z_t=\sqrt tS+N$ and smooth real $f$ with the stated integrability, $\operatorname{Var}f(Z_t)\le\mathcal P(t,\rho)E\|\nabla f(Z_t)\|^2$, where $\mathcal P(t,\rho)=(e^{2\rho t}-1)/(2\rho t)$ has continuous value one at $\rho t=0$. No condition $t\rho<1$ is imposed. The estimate uses the actual innovation endpoint law and asserts neither Loewner domination of posterior covariance by the original matrix nor an infinite-dimensional diffusion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#1-actual-finite-observation-and-the-endpoint-inequality
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/innovation-flow-poincare-and-centered-source-variance.md#3-a-finite-time-poincare-bound-with-its-constant
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-strength-even-continuation/ah/review/review-all-strength-raw-hessian-via-innovations.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-innovation-flow-poincare-and-centered-source-variance.md
+  note: The added IFP review covers the original-output Poincare estimate IFP15, with its stated finite-time constant and no small-time restriction.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-even-posterior-and-source-hessian.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#1-actual-finite-observation-and-the-endpoint-inequality
+  note: RH6/GLM2 已采用的任意实场逐项 covariance 比较；AH4 只据此界到 rho Id。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

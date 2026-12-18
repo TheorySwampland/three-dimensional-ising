@@ -1,0 +1,21 @@
+id: u335-og-one-vertex-closure
+kind: conclusion
+title: 完整原全率三槽性质的单顶点拼接闭包
+claim: 若H、L分别满足对每个有限q≥0和所有根逐项K≥0，则仅在一个顶点拼接H∨_vL也满足该性质，可沿有限块树反复附着。闭包不能只从某个适配率处的符号推出；不允许两共享顶点或额外跨块边。最终在拼接图保留完整w、q、F=Gw并施加qF≤w，每个F_k>0的原根保留三阶费用及裸三阶矩≤6，允许q_k=0，不声称裸常数最优。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure.md#5-单点拼接闭包与反复附着
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-one-vertex-gluing-original-cubic-closure.md
+relation_list:
+- type: use
+  target_id: u335-og-one-vertex-core-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure.md#5-单点拼接闭包与反复附着
+  note: OG18由OG10及OG16组合，需两图对所有率的性质。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

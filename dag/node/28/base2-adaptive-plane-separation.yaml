@@ -1,0 +1,64 @@
+id: base2-adaptive-plane-separation
+kind: conclusion
+title: Record-scale separation from the full plane
+claim: |-
+  This final consequence uses a trivial baseline, apart from an independent seed. Let
+
+  \[
+  X^\pm_{R,N}=\Gamma_R^{-1}
+  \sum_{x\in(\pm3Re_1+Q_R)\cap\Lambda_N}\sigma_x,
+  \qquad
+  B_N=\Lambda_N\cap\{x_1=0\},
+  \]
+
+  where the free boxes \(\Lambda_N=[-N,N]^3\) are symmetric. The pinned peer proof, §3.2, constructs deterministic \(R_j\to\infty\) such that the infinite-volume reflected block covariance obeys
+
+  \[
+  \frac{\displaystyle\sum_{x\in3R_je_1+Q_{R_j}}
+                    \sum_{y\in-3R_je_1+Q_{R_j}}G(x-y)}
+       {\Gamma_{R_j}^2}
+  \ge c_*:=\frac1{53248}.
+  \tag{15}
+  \]
+
+  Let \(\mathcal H_{j,N}\) be a legal plane-query transcript using at most \(n_j=o(R_j)\) queries and its independent seed. There is no free additional spin record. Put \(M_{j,N}=\mathbb E[X^+_{R_j,N}\mid\sigma_{B_N}]\). Finite-box DLR and reflection give
+  \(\mathbb E M_{j,N}^2=\mathbb E[X^+_{R_j,N}X^-_{R_j,N}]\).
+
+  Wasserstein distance dominates the distance between means. Apply this pointwise to the two actual conditional laws, then take the outer-box limit first:
+
+  \[
+  \boxed{\quad
+  \liminf_{j\to\infty}\liminf_{N\to\infty}
+  \mathbb E W_2\!\left(
+  \mathcal L(X^+_{R_j,N}\mid\sigma_{B_N}),
+  \mathcal L(X^+_{R_j,N}\mid\mathcal H_{j,N})
+  \right)^2
+  \ge c_*>0.
+  \quad}
+  \tag{17}
+  \]
+
+  No law limit for the changing transcripts or full-plane conditional means is presumed. The scalar statement also bounds a vector Wasserstein distance if that vector contains this normalized block source as a coordinate. For other arbitrary vectors, no lower bound is asserted.
+
+  The result separates a vanishing microscopic query budget from collective plane information. A fixed smooth plane smear aggregates order \(R^2\) spins and is outside the \(o(R)\) query class. Neither (14) nor (17) proves approximation by fixed smooth trace cylinders, microscopic saturation, screening, or a non-Gaussian scaling limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law.md#record-scale-separation-from-the-full-plane
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law-review.md
+relation_list:
+- type: use
+  target_id: base2-adaptive-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law.md#record-scale-separation-from-the-full-plane
+  note: 采用式 (13) 查询预测上界
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law.md#record-scale-separation-from-the-full-plane
+  note: 采用 §3.2 的记录尺度反射块协方差下界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

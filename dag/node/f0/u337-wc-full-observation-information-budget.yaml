@@ -1,0 +1,22 @@
+id: u337-wc-full-observation-information-budget
+kind: conclusion
+title: The original noisy-plane source experiment has a uniform information budget
+claim: Observe one original spin sample by Y_z=√tτ_z+Z_z on a deterministic finite K, with independent standard Gaussian noises. For every absolutely summable real source U, every real q and t≥0, the true source law μ^q∝e^(qU)μ satisfies Var(E_μq[U|Y_K])=I_K,t(q)≤tΣ_Kb_z(U)² and TV(P_K,t^q,P_K,t^q′)≤min{1,|q−q′|√(tΣ_Kb_z²)/2}. If Σ_Pb_z²<∞, both bounds extend to the complete countable plane. There is no pin-count loss or replacement of the genuine posterior denominator.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#1-result-and-scope
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC3–WC4 and the complete-plane extension; source parameters arbitrary real.
+relation_list:
+- type: use
+  target_id: u337-wc-signed-field-original-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#4-proof-of-the-prediction-fisher-information-and-source-experiment-bounds
+  note: WC19 uses the posterior covariance bound WC15 in the exact filtering identity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

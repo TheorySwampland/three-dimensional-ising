@@ -1,0 +1,23 @@
+id: u333-fa-distinct-to-repeated-spin-sign
+kind: conclusion
+title: A finite leaf extension transfers distinct-spin signs to all formal labels
+claim: 'Assume Distinct-S: every finite zero-field pair-ferromagnetic graph with arbitrary finite nonnegative couplings has the alternating mixed-cumulant sign for distinct 2m vertices. For any repeated formal list x_1,…,x_(2m), attach one separate leaf τ_l to each formal position with finite K_l>0. Summing leaves preserves the original spin marginal exactly, and κ(τ_1,…,τ_(2m))=(∏_l tanh K_l)κ(σ_(x_1),…,σ_(x_(2m))) (S6). Hence the assumed sign extends to arbitrary physical repetitions, isolated original vertices and zero original couplings, provided the hypothesis covers the enlarged graph class. No strong-coupling limit or coupling derivative is used. The source also reconstructs OP2’s repeated-label recurrence only for m≥2; m=1 separately has κ₂(σ_i,σ_i)=1. This is conditional on the stated distinct-label theorem, not a newly completed audit of Shlosman’s unavailable original proof, and gives no signed-field or growing-order conclusion.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/shlosman-pure-sign-source-scope.md#4-重复物理标签有限叶子法的完整重建
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/shlosman-pure-sign-source-scope.md#5-op2-的完整递推重建与二阶基例
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/shlosman-pure-sign-source-scope.md
+  note: The source labels these as independent algebraic reconstructions under explicit Distinct-S. Root’s full adoption read is recorded, but no separate complete nonauthor review of this new leaf argument is provided.
+relation_list:
+- type: refer
+  target_id: u334-n3-fixed-odd-common-binder-power
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/shlosman-pure-sign-source-scope.md#4-重复物理标签有限叶子法的完整重建
+  note: Clarifies the formal-label scope of the pure-spin sign input used before positive-source contraction; no change to its external theorem assumption.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

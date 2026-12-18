@@ -1,0 +1,21 @@
+id: u337-e-fk-common-variance-obstruction
+kind: conclusion
+title: FK 条件方差的平方相关界排除共同随机因子
+claim: 普通 FK 正方差一探针有 0≤Cov(Q_ii,Q_jj)≤2ρ_ij²。原宽 n Gaussian probe 在半径 R≥n 的空间平均条件方差误差≤Cn/R；若两相远 probe 的条件方差均 L² 接近同一 Z，则 VarZ≤2ρ²+2√2ε+ε²。排除非退化全局共同乘法方差因子，不排除空间变化随机核。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md#6-spatial-averaging-and-a-common-variance-obstruction
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/spatial-compensation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md#2-input-and-the-finite-covariance-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md#6-spatial-averaging-and-a-common-variance-obstruction
+  note: 使用 SC6 的有限 FK 协方差界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

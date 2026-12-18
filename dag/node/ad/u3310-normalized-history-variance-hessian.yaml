@@ -1,0 +1,21 @@
+id: u3310-normalized-history-variance-hessian
+kind: conclusion
+title: The normalized history variance Hessian retains its signed contact
+claim: For the genuine source-pair mixture ν_κ, ∂_e logν=m_(h,e)−E_νm_(h,e), with the actual variance normalizer retained. The fresh variance mean satisfies ∂_eV̄=E_νV_(h,e)+Cov_ν(V_h,m_e) and ∂_(ef)V̄=E_νV_(h,ef)+Cov(V_(h,e),m_f)+Cov(V_(h,f),m_e)+Cov(V_h,J_ef)+κ₃^ν(V_h,m_e,m_f). Also Cov_(X²μ/V)(τ_e,τ_f)=E_νJ_ef+Cov_ν(m_e,m_f). On queried odd edges J_ee=−csch²κ_e; positivity of the final covariance does not make that contact positive or pay a stress-volume norm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/pair-variance-response.md#5-actual-local-stress-records-and-the-variance-hessian
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/pair-variance-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-exact-history-score-contact
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/pair-variance-response.md#5-actual-local-stress-records-and-the-variance-hessian
+  note: PV21–22 explicitly reuse HS's exact local record and negative odd-answer contact, then normalize the source-pair mixture by V.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

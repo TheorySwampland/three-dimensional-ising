@@ -1,0 +1,21 @@
+id: defect-source-cluster-exploration-drift
+kind: conclusion
+title: 实际源簇的非负查询漂移与有界亏损证书
+claim: 保持四个原独立标记和两个 pair 规范的合法 endpoint-before-edge 查询下，原律 minus posterior 沿 A 源律是 supermartingale，漂移为 −α_t d_t；δ=q34^-1 E^A∑αd。D_T 的 k 阶矩≤k! E D_T，H_T=1−exp(−D_T) 给 δ/2≤EH_T/q34≤δ。源律自身 posterior 仍为 martingale，不把 FKG 移到 source-only 倾斜律。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md#positive-drift-in-the-actual-source-law
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/source-cluster-exploration-drift-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md#positive-drift-in-the-actual-source-law
+  note: 实际临界全簇有限与 joint local TV 用于合法探索 passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

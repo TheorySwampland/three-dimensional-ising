@@ -1,0 +1,29 @@
+id: defect-source-parity-weak-cooling-reconstruction
+kind: conclusion
+title: Weak initial-cooling reconstruction through the fixed critical kernel
+claim: On the unchanged window \(|W_R|\le C_WR^3\), take a sufficiently small fixed \(\varepsilon>0\) and physical cooling length \(s_R^{\mathrm w}=\varepsilon R^{-2}\). Uniformly along this initial segment, both source information gaps and both reconstruction KL divergences through \(K_0\) are at most \(C_\varepsilon\varepsilon^2R^{-1}(1+\log R)^4\), and total variation is at most \(C_\varepsilon\varepsilon R^{-1/2}(1+\log R)^2\). Only the logarithmic source-density ceiling is used; deficit-ratio convergence to one is not asserted. The original staircase has endpoint at least \(c/R\) and is not covered by this small-kernel statement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md#weak-initial-segment-of-the-original-cooling
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-source-information-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md#weak-initial-segment-of-the-original-cooling
+  note: 使用原 initial-cooling Gronwall bound 和 critical source ceiling。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md#weak-initial-segment-of-the-original-cooling
+  note: 使用 actual-source remainder transport 的 moment 界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md#weak-initial-segment-of-the-original-cooling
+  note: 使用 H,r≤C||d||_{3/2}。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

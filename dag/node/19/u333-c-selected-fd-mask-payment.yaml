@@ -1,0 +1,26 @@
+id: u333-c-selected-fd-mask-payment
+kind: conclusion
+title: Payment of the unchanged retained FD mask on the selected set
+claim: Keep the original CR priority and last answer, fixed $0<\rho<1$, $0<\vartheta<1$, $0\le\alpha<1-\vartheta/2$, $\zeta=\alpha+\vartheta/2$, $0<s<1/2$ and $\Lambda_R=\delta_R^{-\vartheta}$. For the exact FD test excluding $G_0(x,y)\ge\delta_R^\zeta$ and requiring both prospective source correlations below $\delta_R^s$, SRP12 gives $\mathfrak D_{all}(\mathcal E_R^c)\le C_t\delta_R^{1-2s}+C_\zeta\delta_R^{(1-\zeta)/5}$ and $\mathfrak D_{A_R}(\mathcal E_R^c)\le C_t\delta_R^{1-2s}$. The original guarded whole-history KL on the bad mark event is at most $C_\zeta\delta_R^{(1-\zeta)/5}\log[1/(\rho\delta_R^{2\zeta})]$ (SRP13). These are same-selected-set bounds with the proper cQ normalization; the KL statement retains HC’s terminal covariance guard.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-scale-high-correlation-and-retained-prefixes.md#3-the-actual-fd-mask-and-its-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-scale-high-correlation-and-retained-prefixes.md#2-payment-of-high-original-covariance-marks-on-this-set
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-scale-high-correlation-and-retained-prefixes.md
+  note: The complete nonauthor review accepts corrected SRP-v2, including the original stop and mask scope.
+relation_list:
+- type: use
+  target_id: u333-c-selected-high-correlation-marks
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-scale-high-correlation-and-retained-prefixes.md#3-the-actual-fd-mask-and-its-cost
+- type: close
+  target_id: u333-c-selected-retained-mark-charge-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-scale-high-correlation-and-retained-prefixes.md#4-positive-response-on-the-unchanged-retained-late-sector
+  note: SRP14 explicitly says it pays the specific additional retained test left open in SNC14. Closure is on the same E_{1/2}, with original FD parameters and the stated sufficiently-large/small-deficit range; it does not pay arbitrary-scale mark charges or native lower response.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u333-fi-lipschitz-channel-budget
+kind: conclusion
+title: Complete erasure–Gaussian energy comparison with a weighted spin envelope
+claim: For a finite zero-field free pair-Ising ferromagnet, let $|\Phi(\sigma)-\Phi(\tau)|\le\sum_xb_x|\sigma_x-\tau_x|$ with $b_x\ge0$, $A_i=\sum_xb_xG_{xi}$, $0\le\pi_i\le1/2$, $s_i=\pi_i/(1-\pi_i)$, and $\beta_i=\sum_{j\ne i}\pi_jG_{ij}^2$. For the complete original erasure record, including all flags, and all Gaussian coordinates, $-\sum_i\pi_is_iA_i^2\le P_E(\Phi)-P_G(\Phi)\le2\sum_i\pi_iA_i^2\beta_i$. There is no positivity, oddness or monotonicity assumption on $\Phi$, and no complexity restriction on either predictor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md#lg1-finite-statement-with-a-weighted-spin-envelope
+source_label: LG1
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-lipschitz-target-complete-channel-comparison.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-erasure-gaussian-energy-and-native-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md#lg8-exact-scope-and-sources
+  note: 旧 EG 二元替换和负方向加强。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-lipschitz-posterior-pruning.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md#lg8-exact-scope-and-sources
+  note: BL ordered-coupling half-jump。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

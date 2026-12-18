@@ -1,0 +1,51 @@
+id: base2-heat-bath-local-correction
+kind: conclusion
+title: Heat-bath block estimate
+claim: |-
+  For the prescribed state define its truncated susceptibility
+
+  \[
+   \chi_m=\sum_{|z|_\infty\le m}G(z),\qquad
+   G(z)=\mathbb E[\sigma_0\sigma_z].
+   \tag{13}
+  \]
+
+  Partition the lattice into cubes \(B\) of integer side \(m\), and write \(F_h=\sum_BF_B\), \(F_B=\sum_{x\in B}h_x\sigma_x\). These are centered because the specified free state is spin-flip symmetric. The nonnegative covariance kernel and its row-sum bound give
+
+  \[
+   \|(I-T_m)F_h\|_2^2
+   \le\langle F_h,D_mF_h\rangle
+   \le C\sum_B\|F_B\|_2^2
+   \le C\chi_m\|h\|_{\ell^2}^2.
+   \tag{15}
+  \]
+
+  \[
+   \mathcal E(T_mF_h,T_mF_h)
+   \le C\sum_B\mathcal E(T_mF_B,T_mF_B)
+   \le\frac{36C}{m^2}\sum_B\|F_B\|_2^2
+   \le C\frac{\chi_m}{m^2}\|h\|_{\ell^2}^2.
+   \tag{16}
+  \]
+
+  The vanishing cross term uses disjoint sets of spin coordinates in the discrete derivatives. It needs no statistical independence between the two functions. Equations (15)–(16) are the basic actual-state result. The envelope \(G(z)\le C(1+|z|)^{-p}\), \(0<p<3\), gives \(\chi_m\le Cm^{3-p}\) and proves (1).
+
+  Under the stated power envelope, stationary heat-bath increments also satisfy E|F_h(σ_t)−F_h(σ_0)|²≤C(1+t)^((3−p)/2)||h||₂². The pure-power field freezes on t_a=o(a^(−2)). For 1<p≤3/2 at the manuscript’s natural acceleration, its update martingale and integrated force jointly converge to the same Brownian contribution and cancel. These are dynamical consequences of the local correction, not a static Gaussianity exclusion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md#block-estimate
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md#martingale-and-integrated-force
+topic_list:
+- dynamic
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md#block-estimate
+  note: 采用速率一热浴形式与局域力约定
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

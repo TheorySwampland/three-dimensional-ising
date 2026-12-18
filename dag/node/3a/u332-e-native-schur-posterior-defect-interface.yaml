@@ -1,0 +1,23 @@
+id: u332-e-native-schur-posterior-defect-interface
+kind: conclusion
+title: Original native prediction energy bounds the mixed fourth defect
+claim: For finite nonnegative sources w,v, sample the marked odd component S under the original native law Q_w, independently of a fresh original spin field. For deterministic T put L_v(T)=(Gv)_TᵀG_T⁻¹(Gv)_T and P_v(T)=Var(E[M_v|σ_T]), then evaluate these at S. Their normalized means satisfy 0≤𝔏_(w,v)≤𝔓_(w,v)≤θ_na≤2δ_(w,v)−δ_(w,v)², so δ≥1−√(1−𝔓)≥𝔓/2≥𝔏/2. Retaining the true mean free-deletion loss ℓ̄ further gives δ≥1−√[(1−ℓ̄)(1−𝔓)]. Linear predictor coefficients may be signed; endpoint sources remain nonnegative. The current record is not extra spin conditioning information.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md#3-schur-energy-and-its-spin-interpretation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md#4-the-unchanged-native-law
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md
+  note: The final canonical pass covers NP1–NP30 and its finite-to-full-source passage; the terminology correction before NP15 is resolved.
+relation_list:
+- type: refer
+  target_id: u335-native-posterior-law-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md#4-the-unchanged-native-law
+  note: That existing record applies the same-source Gaussian posterior bound and an additional nonlinear contraction; this finite mixed-source interface also retains the optimized signed energy and mean-loss factor.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

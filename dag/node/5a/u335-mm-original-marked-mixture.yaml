@@ -1,0 +1,22 @@
+id: u335-mm-original-marked-mixture
+kind: conclusion
+title: The original marked mixture retains mean curvature and conditional variance
+claim: Expanding the single original Gram factor over ordered labels ℓ=(k,i,j) gives Xi_ℓ=Σ_Ca_(ℓ,C)R_C² and the exact positive conditional law π_(ℓ,z). The actual diagonal fee is H(t,t)=2T₀⁻¹Σ_ℓ∫p_tXi_ℓ²E_π||Δ_C||²_HS, with E_π||Δ_C||²=||2Cov_π(d_C)−½∇²log Xi_ℓ||²_HS+Var_π(Δ_C). Both terms retain the actual endpoint weight; the conditional curvature variance cannot be dropped.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-marked-mixture-cap-entropy.md#2-exact-ordered-label-expansion-of-the-original-average
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-marked-mixture-cap-entropy.md
+  note: 修正版v2的W1–24完整PASS；v1有一项范围必修且未PASS，整个v1→v2过程只计一张新独审票。
+relation_list:
+- type: refer
+  target_id: u335-bsr-diagonal-hs-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-marked-mixture-cap-entropy.md#1-target-and-directly-used-prior-statements
+  note: W1将BSR对角HS目标分解，未支付其中任何新正时间统一项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

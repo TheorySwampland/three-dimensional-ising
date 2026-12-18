@@ -1,0 +1,21 @@
+id: u333-flr-initial-l1-fusion-obstruction
+kind: conclusion
+title: The sum of initial component responses is not superadditive under fusion
+claim: For any fixed $J>0$, put $\eta=1-e^{-2J}$ and choose $n$ with $\eta^2(n+2)>4$. The finite induced cubic construction has two rail raw components and $n$ zero-source middle singleton components, with quotient $K_{2,n}$; each rail has source mass one. Set $s=\eta^2$ and $u=1-s/2$. The actual original augmentation-coin average gives $\sum_i r_i(N)=[4+2u^{n-1}(s(n+2)/4-1)]/V>4/V$ (FLR15), whereas fusing them all by positive even counts on original bridge edges gives exactly $4/V$. All original coins remain averaged. This refutes the general inference using the sum of initial responses; it imposes no ordinary-query record and is not a counterexample to the infinite critical Gaussian or retained IRM family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/collective-root-fusion-original-kernel/author/collective-root-fusion-in-the-original-kernel.md#4-finite-calibration-initial-l1-superadditivity-fails
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/collective-root-fusion-original-kernel/review/complete-independent-review.md#1-完整结论与对象
+relation_list:
+- type: rule_out
+  target_id: u333-flr-connected-fusion-norm
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/collective-root-fusion-original-kernel/author/collective-root-fusion-in-the-original-kernel.md#4-finite-calibration-initial-l1-superadditivity-fails
+  note: Strengthen connected fusion to domination of the sum of all initial component responses by replacing each changing intermediate response with its initial value.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

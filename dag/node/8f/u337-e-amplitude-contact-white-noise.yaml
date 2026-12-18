@@ -1,0 +1,21 @@
+id: u337-e-amplitude-contact-white-noise
+kind: conclusion
+title: 标量振幅接触的正噪声与 primary 插入非紧
+claim: 有限正 β 的零场立方 Gibbs 态，VarΣhτ≥κ_τΣh²。原临界态中，a^(3/2) 的 τ 与三分量位移得分对有限 Schwartz 测试族趋于四个独立白噪声且全混合矩收敛；原 primary 接触规范中振幅项小一阶 a，无法抵消领先位移噪声，因此未重整化 Q_a^(ϑ)(v) 非紧。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/amplitude-contact.md#6-positive-scalar-contact-noise
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/amplitude-contact-review.md
+relation_list:
+- type: use
+  target_id: u337-e-ward-contact-noise
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/amplitude-contact.md#6-positive-scalar-contact-noise
+  note: 沿用 LW23–29 条件得分 CLT，并扩为四分量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

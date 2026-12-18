@@ -1,0 +1,17 @@
+id: u334-review-mixed-pin-variance-obstruction
+kind: conclusion
+title: Mixed boundary pins reverse the three-port variance comparison
+claim: On the same five-spin seven-edge graph of the frozen MP calibration, condition on U=+ and W=−. The actual conditional probabilities are P(V=−)=100/189 and P(V=+)=89/189, and Var(H|U+,W−)−Var(Y_B|U+,W−)=84097024/231317953125>0 (RMP2). Thus an induction requiring this variance comparison after every arbitrary pin pattern has a false premise. The unpinned original-law difference remains negative. The graph has triangular cycles and nonuniform couplings, so this is not a nearest-neighbor critical cubic counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-multiport-order-calibration.md#4-additional-exact-consequence-a-mixed-pin-induction-also-fails
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-multiport-order-calibration.md#4-additional-exact-consequence-a-mixed-pin-induction-also-fails
+  note: The addendum explicitly reports that even12 noticed the consequence and root separately recomputed it from the same exact finite weights. No checker or new arithmetic was run in this audit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

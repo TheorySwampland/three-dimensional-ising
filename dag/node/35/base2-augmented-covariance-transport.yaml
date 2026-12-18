@@ -1,0 +1,55 @@
+id: base2-augmented-covariance-transport
+kind: conclusion
+title: Observation covariance
+claim: |-
+  For any precision profile \(0\le s_i\le C_s\alpha N^{-3/2}\) on \(I_N\), put
+
+  \[
+  K_N=(\sqrt{s_i}G_H(i,j)\sqrt{s_j})_{i,j\in I_N},\qquad
+  K_N^C=(\sqrt{s_i}G^{\setminus C}(i,j)\sqrt{s_j})_{i,j\in I_N}.
+  \]
+
+  The matrices refer to zero-field spin covariances before observing the Gaussian channel. For every \(0<\varepsilon\le1\), with \(\rho=\varepsilon+N^{-1}\),
+
+  \[
+  \boxed{
+  \mathbb E_{Q_w}\|K_N-K_N^C\|_{\mathrm{HS}}^2
+  \le C\alpha^2\left[
+  \rho^{3/2}\bigl(1+\log(2+\rho^{-1})\bigr)
+  +\varepsilon^{-3/2}\delta_w\right].}
+  \tag{9}
+  \]
+
+  It follows that, whenever \(\delta_{w_N}\to0\),
+
+  \[
+  \boxed{\mathbb E_{Q_{w_N}}\|K_N-K_N^C\|_{\mathrm{HS}}^2\longrightarrow0}
+  \tag{12}
+  \]
+
+  at every fixed finite \(\alpha\). The order is first \(N\to\infty\) at fixed \(\varepsilon\), then \(\varepsilon\downarrow0\). Vanishing fourth defect is supplied, for example, by the hypothetical full Gaussian moment branch.
+
+  The estimate also transfers to dominated source experiments. If \(0\le v_N\le A w_N\) and \(V_N(v_N)\ge cV_N(w_N)\), their complete marked current laws obey \(Q_{v_N}\le(A^2/c)Q_{w_N}\) recordwise. Thus the expectation in (12) may use \(Q_{v_N}\) while the Gaussian-branch hypothesis is checked on the plateau source \(w_N\). For positive cross-source weights, require \(0\le a_N\le A w_N\), \(0\le b_N\le B w_N\), and \(\langle a_N,G_H b_N\rangle\ge cV_N(w_N)\). The same calculation then gives \(Q_{a_N,b_N}\le(AB/c)Q_{w_N}\).
+
+  The endpoint hypotheses retain the actual critical upper envelope G(x)≤C(1+|x|)^(−3/2), a source w_N(x)=f(x/N) with f fixed, smooth, nonnegative and compactly supported, variance at least vN^(9/2), and an observed region inside a positive plateau of f. The conclusion controls the zero-field observation covariance matrices, not the actual output-likelihood denominator or screening.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/augmented-deletion-covariance.md#observation-covariance
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/augmented-deletion-covariance-review.md
+relation_list:
+- type: use
+  target_id: base2-native-vacancy
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/augmented-deletion-covariance.md#observation-covariance
+  note: 删点相关上界使用原生 vacancy
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/augmented-deletion-covariance.md#observation-covariance
+  note: 采用原增广一访问及源删除恒等式
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,64 @@
+id: base2-local-boundary-energy-invariance
+kind: conclusion
+title: Exact annealed heat-bath energy
+claim: |-
+  Observe any plane set \(I\) through independent Gaussian channels
+
+  \[
+  Y_i=\sqrt{s_i}B_i+Z_i,\quad i\in I,\qquad Z\perp B,
+  \tag{5}
+  \]
+
+  and set \(s_i=0\) for unobserved sites. Let \(\pi_Y\) be the full plane posterior. For the fixed function \(m\), define its one-site heat-bath energy
+
+  \[
+  D_i^Y(m)=
+  \mathbb E_{\pi_Y}\!\left[
+    \operatorname{Var}_{\pi_Y}(m(B)\mid B_{-i})
+  \right],
+  \qquad
+  D_i^0(m)=
+  \mathbb E_{\pi_0}\!\left[
+    \operatorname{Var}_{\pi_0}(m(B)\mid B_{-i})
+  \right].
+  \tag{6}
+  \]
+
+  Thus \(D_i^Y\) still averages over the conditional distribution of \(B_{-i}\) under that output; the final annealing below also averages over the true output law.
+
+  \[
+  \boxed{\quad
+  \mathbb E_Y D_i^Y(m)
+  =\mathbb E_{\pi_0}\!\left[d_i(B_{-i})^2\kappa_{s_i}(h_i(B_{-i}))\right],
+  \quad
+  D_i^0(m)=\mathbb E_{\pi_0}\!\left[d_i^2\kappa_0(h_i)\right].
+  \quad}
+  \tag{8}
+  \]
+
+  No approximation of the correlated plane marginal appears in (8).
+
+  Combining (8) and (10) proves
+
+  \[
+  \boxed{\quad
+  e^{-s_i}D_i^0(m)\le\mathbb E_YD_i^Y(m)\le D_i^0(m).
+  \quad}
+  \tag{11}
+  \]
+
+  This inequality in fact holds for any strictly positive correlated binary prior and any fixed function \(m\). The Ising calculation (1)–(4) identifies exactly which native response it measures. In particular,
+
+  Any deterministic nonnegative weighted sum of these one-site energies obeys the same annealed comparison with the maximum precision. At the natural plane scale s_*→0, its ratio to the nonzero prior energy tends to one. The actual two-sided cavity fields are retained; this is not the collective filtering response conditioned only on the record.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/averaged-boundary-response.md#exact-annealed-heat-bath-energy
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/averaged-boundary-response-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

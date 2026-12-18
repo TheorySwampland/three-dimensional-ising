@@ -1,0 +1,65 @@
+id: base-infinite-state-zero-velocity
+kind: conclusion
+title: Infinite-state zero velocity
+claim: |-
+  This bound is locally uniform in the source weights, including coordinates initially equal to zero. Along a source segment with one fixed positive anchor weight, (10) bounds the logarithmic derivative of every inverse-square root uniformly in its index. The summability \(2\sum_j\rho_j^{-2}=V_w\) then justifies termwise differentiation, also from the nonnegative side at zero coordinates.
+
+  Put \(\pi_j=2/(V_w\rho_j^2)\), so that \(\sum_j\pi_j=1\). Differentiating the variance identity gives the spatial barycenter formula, now directly in the infinite critical state:
+
+  \[
+  \boxed{\frac{(Gw)_x}{V_w}=\sum_j\pi_j a_{j,x}.}
+  \tag{13}
+  \]
+
+  In particular, \(p_{j,x}=w_xa_{j,x}\) and \(q_x=w_x(Gw)_x/V_w\) are probability vectors on the source support, and \(q=\sum_j\pi_jp_j\), as in the earlier finite-graph formula.
+
+  For a differentiable nonnegative source path that is nonzero at every time and whose support is contained in a fixed finite set on every compact time interval, define
+
+  \[
+  \ell_j=\sum_x\dot w_xa_{j,x},\qquad
+  k=\frac{\dot w^{\mathsf T}Gw}{V_w}=\frac12\frac{d}{dt}\log V_w.
+  \]
+
+  At an interior time, a differentiable nonnegative coordinate that vanishes has derivative zero, so this formula also accommodates sites entering a smooth source. Equations (10), (12), and (13) give
+
+  \[
+  \boxed{
+  -\frac{d}{dt}\log\rho_j=\ell_j,\qquad
+  k=\sum_j\pi_j\ell_j,\qquad
+  \dot\pi_j=2\pi_j(\ell_j-k).
+  }
+  \tag{14}
+  \]
+
+  The differentiated series converge absolutely and locally uniformly under a continuously differentiable source path. In particular, (14) applies to the actual geometric source \(w_x(t)=\psi(e^{-t}x)\) in [the scale-drift note](scale-drift.md), on each compact time interval. It requires no differentiable selection through multiple limiting zeros, because (5)–(9) exclude those zeros for each finite support.
+
+  For an increasing source, \(\ell_j\geq0\), but the centered velocity still has no sign. The exact remaining quantity is
+
+  \[
+  \frac12\sum_j|\dot\pi_j|
+  =\sum_j\pi_j|\ell_j-k|.
+  \tag{15}
+  \]
+
+  The path comparison (7) implies a common lower bound for the source-response probabilities on any fixed finite support: if its nearest-neighbor graph (\(\ell^1\)) diameter is \(D\), then \(p_{j,x}\geq(\tanh J)^D w_x/W\). This bound decreases exponentially as the support diameter grows. Likewise \(\gamma_K\) in (5) can decrease exponentially in the length of a walk visiting the support. Neither bound controls the integral of (15) on the unbounded geometric scale interval. In particular, the argument proves neither normalized-law convergence, a limiting variance exponent, nor the finite amplitude integral required by the target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md#infinite-state-velocity
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md#infinite-state-velocity
+relation_list:
+- type: use
+  target_id: base-local-lee-yang-simple-zero
+  evidence_location: research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md#infinite-state-velocity
+  note: 简单性与统一零点指标的邻点导数比用于微分。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md#infinite-state-velocity
+  note: 将有限图源速度与重心式推进到无限临界态。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

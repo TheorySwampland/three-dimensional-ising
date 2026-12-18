@@ -1,0 +1,29 @@
+id: base-positive-cone-screen
+kind: conclusion
+title: Uniform positive-target exterior prediction bound
+claim: In the prescribed critical free state, let M=Σw_xσ_x with arbitrary nonnegative weights supported in I_N={|x|∞≤N}, and let D_N={|x|∞<2N}. There is a constant independent of N and w such that Var(E[M|σ_(D_Nᶜ)])≤Cδ_N Var M, where δ_N=N³G(Ne₁)/χ_N. Along a hypothetical pure-contact covariance tangent, the supremum of this ratio over all nonzero nonnegative targets tends to zero. Signed coefficients are excluded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#uniform-positive-target
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#uniform-positive-target
+  note: 采用六面反射筛选。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#uniform-positive-target
+  note: 采用固定因子易感性比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#uniform-positive-target
+  note: 白切线的分离点界给 δN→0。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

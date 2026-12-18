@@ -1,0 +1,24 @@
+id: astra-e-boundary-window-equivalence
+kind: conclusion
+title: One-window boundedness is equivalent to ordered boundary-ratio decay
+claim: 'In the critical free state, for a fixed nonnegative source family supported on Λ_N with bounded weights and total weight at least κN³, four conditions are equivalent: bounded limsup b_{N,L₀} for one fixed L₀; tightness of the corresponding normalized plus-boundary source laws; H_*=limsup_r r³m_r²/χ_r<∞; and lim_{L→∞}limsup_N b_{N,L}=0. Under these conditions, limsup_N b_{N,L}²≤2000K²H_*/(L−1) for every nonnegative source family supported on Λ_N. Under these equivalent premises the source derives colored-capture and free-buffer error rates. The premises imply the original-temperature one-arm bound m_r=O(r^(−1/2)), which is not supplied merely by fixed-point magnetization tending to zero.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-window-boundedness-equivalence.md#4-equivalence-with-all-quantifiers-retained
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-window-boundedness-equivalence.md#5-conditional-application-to-actual-capture
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-window-boundedness-equivalence.md#6-why-the-remaining-premise-is-substantive
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-window-boundedness-equivalence.md
+  note: Finite geometry and scale algebra.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-normalized-variance-capture.md#1-setting-and-statement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-window-boundedness-equivalence.md#4-equivalence-with-all-quantifiers-retained
+  note: §5 将 boundary ratio 界代入已得 capture modulus。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,45 @@
+id: base2-whitened-curvature-path-obstruction
+kind: conclusion
+title: A path obstruction to a uniform Hilbert–Schmidt estimate
+claim: |-
+  A different attempted route would bound the squared Hilbert–Schmidt norm of the whitened source-curvature matrix by the physical fourth defect. This fails uniformly over finite Ising graphs with arbitrary finite positive couplings, even on paths.
+
+  Take a path with vertices \(1,\ldots,n\), \(n\ge2\), and homogeneous coupling \(K_n\) chosen so that
+
+  \[
+  t_n=\tanh K_n=2^{-1/(n-1)},\qquad
+  G_{ij}=t_n^{|i-j|},\qquad s=G_{1n}=\frac12.
+  \tag{22}
+  \]
+
+  Use the actual Ising tensor (4), take \(M=\sigma_1+\sigma_n\), and define
+
+  \[
+  U_{ij}=-\frac12\operatorname{cum}(M,M,\sigma_i,\sigma_j),
+  \qquad H=G^{-1/2}UG^{-1/2},
+  \qquad \kappa=-\frac12\operatorname{cum}_4(M).
+  \tag{23}
+  \]
+
+  The eigenvalues of \(H\) are \(1+3s\), \(1+s\), and \(2s\) with multiplicity \(n-2\). Meanwhile, \(\langle M^2\rangle=2(1+s)\) and \(\langle M^4\rangle=8(1+s)\), so
+
+  \[
+  \kappa=2+8s+6s^2=\frac{15}{2},
+  \qquad
+  \operatorname{Tr}(H^2)=\kappa+4(n-1)s^2=n+\frac{13}{2}.
+  \tag{26}
+  \]
+
+  Therefore \(\operatorname{Tr}(H^2)/\kappa=(2n+13)/15\to\infty\). In contrast to the abstract family above, this is an actual Ising computation. It refutes only a universal estimate \(\operatorname{Tr}(H^2)\le A\kappa\) over this class. The couplings \(K_n=\operatorname{arctanh}(t_n)\) grow with \(n\); this example does not refute such an estimate restricted to uniformly bounded couplings or to the cubic critical model, and it does not refute (3).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/quartic-slice-obstruction.md#separate-obstruction-to-a-hilbertschmidt-estimate
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/quartic-slice-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

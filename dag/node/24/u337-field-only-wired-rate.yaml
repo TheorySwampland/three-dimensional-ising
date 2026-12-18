@@ -1,0 +1,27 @@
+id: u337-field-only-wired-rate
+kind: conclusion
+title: 仅磁化幂上界推出 wired 边界幂率
+claim: FWB-A：原三维临界物理模型若均匀正磁场 M(u)≤C u^e，0<e<1，则所有实 R≥1 有加边界中心磁化 a_R≤C R^{-e/(1−e)}；无需另设次临界易感率幂假设。场是指数中无额外 β 的系数，结论仍为条件性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md#1-the-general-interface-and-its-scope
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-field-driven-wired-boundary-rate.md
+relation_list:
+- type: use
+  target_id: u337-same-field-boundary-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md#6-the-shell-choice-and-complete-field-only-induction
+  note: 证明采用同图同场有限比较 FWB13、骨架质量 M(u)/u 和随机壳方法。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md
+  note: FWB§7 明确承认旧稿 M(u)/u 与随机壳的 methodological ancestry；本稿§5自行给所用质量界，不登记为直接证明前提。
+- type: assume
+  target_id: u337-positive-field-power-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md#1-the-general-interface-and-its-scope
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

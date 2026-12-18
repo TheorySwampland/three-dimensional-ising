@@ -1,0 +1,29 @@
+id: u332-e-all-scale-cubic-score
+kind: conclusion
+title: All-scale simultaneous weak-strength cubic comparison
+claim: For every sufficiently large real N, admissible free outer box, and 0<α≤1, |α^{−3}𝔊^B_{N,Λ}−A_{N,Λ}²/(6n_N³)|≤C(α+ε_N/α+d_N/α²) (AL23); the same estimate holds after the fixed-N outer-volume limit. With α_N=N^{−1/6}√log(2+N), the error is at most C N^{−1/6}√log(2+N)→0, uniformly in the outer box (AL25). The passage concerns covariance-generated profiles and the same cubic trial in both experiments. The stated all-real error for this deterministic strength schedule is integrable against dN/N. It proves neither a positive fourth-amplitude lower limit nor convergence of the complete nonlinear posteriors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#6-all-scale-simultaneous-weak-strength-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#8-meaning-for-the-original-gaussian-fourth-defect-and-heat-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/all-scale-observation-adoption.md#4-完整线性比较与同时强度的独立核算
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-all-scale-linear-observation.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-mesoscopic-cubic-source.md#8-supplemental-independent-check-of-the-all-scale-adoption-note
+  note: 'Scoped review (research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-mesoscopic-cubic-source.md#8-supplemental-independent-check-of-the-all-scale-adoption-note): AI1–AI14 all-real source/adoption interfaces and finite two-step identity AI15 only. Original-source covariance-generated three-test score error C(α+ε/α+d/α²), α=N^(-1/6)√log(2+N), correct magnetic normalization and unnormalized entropy convention. No full sparse cubic theorem, finite-box susceptibility lower, fixed continuum test rate or AL32 heat comparison. Historical §5 chains only read for scope.'
+relation_list:
+- type: use
+  target_id: u332-e-all-scale-linear-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#6-all-scale-simultaneous-weak-strength-comparison
+  note: AL22–23 结合完整线性界 AL12。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#6-all-scale-simultaneous-weak-strength-comparison
+  note: 保留 WT 的有限 Gaussian cubic 与混合亏损代数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

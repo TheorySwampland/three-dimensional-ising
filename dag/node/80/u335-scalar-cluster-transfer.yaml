@@ -1,0 +1,25 @@
+id: u335-scalar-cluster-transfer
+kind: conclusion
+title: 二点衰减传到完整标量聚类
+claim: 沿已有实际 Ising S′ law 极限，只要所有非负 Schwartz 包络的二点型在远距趋零，就得到有界柱函数、全部 Schwartz 多项式及完整 Schwinger 测试的聚类。有限图 signed Lipschitz 协方差由绝对翻转包络二点和控制；Riesz 二点给定量衰减，不从有限格距聚类交换两种极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cluster-transfer.md#1-条件及结论
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cluster-auxiliary.md
+relation_list:
+- type: use
+  target_id: u335-translation-restoration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cluster-transfer.md#1-条件及结论
+  note: 采用极限连续平移。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-neighbor-moment.md#1-来源及核查结论
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cluster-transfer.md#1-条件及结论
+  note: 采用全矩/UI/共同半范数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

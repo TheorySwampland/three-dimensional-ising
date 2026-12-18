@@ -1,0 +1,25 @@
+id: astra-e-critical-high-branch-density-typicality
+kind: conclusion
+title: High branch density has asymptotically full original bulk probability
+claim: For the same actual complete bulk component law, without imposing contact with a finite patch or assuming δ_R→0, Q_uv(B(C)≤ε_*(|C|−1))≤C_LR^(1/2)Θ^(4R)+C/L. Selected-radius limsup at each fixed L followed by L→∞ gives probability zero for the low-density event asymptotically. Thus the high-density remainder carries asymptotically full mass, but its count likelihood and fourth-defect amplitude are not controlled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#4-one-fixed-positive-density-threshold-and-count-entropy
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-low-branching-support-budget.md
+  note: 'Independent review passes the matching LB1–LB27 manuscript including LB21a: fixed positive branch-density threshold, all-space cyclic supports, unchanged-reference entropy removal and typical high-branch-density mass. It does not bound the remaining entropy or prove positive fourth defect.'
+relation_list:
+- type: use
+  target_id: astra-e-low-branch-likelihood-entropy-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#4-one-fixed-positive-density-threshold-and-count-entropy
+- type: use
+  target_id: astra-e-horizon-support-entropy-cutoff
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#4-one-fixed-positive-density-threshold-and-count-entropy
+  note: Only the inherited uniform zero-contact estimate C/L from HE §2 is used; the support-entropy premise is not.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

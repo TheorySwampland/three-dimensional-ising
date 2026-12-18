@@ -1,0 +1,24 @@
+id: u332-e-native-merging-zero-velocity
+kind: conclusion
+title: Native merging zeros obstruct individual velocity transfer
+claim: In the actual critical cubic state, take two distant spins with correlation $g\downarrow0$. Equal positive weights give first-zero slope $\sqrt{2g/(1+g)}\to0$ while the Binder defect tends to one. For positive weights $1\pm\epsilon$ with $\epsilon=c\sqrt g$, the first two normalized zero velocities tend to $\pm\pi c/\sqrt{4+\pi^2c^2}$ (5.13), although the shifted and unshifted entire source paths converge together with every fixed response derivative (5.14). Thus such entire-response convergence does not transfer individual velocities near a merging pair. The example uses varying sources and does not disprove a fixed smooth-probe geometric-scale variation budget.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#5-native-two-endpoint-sources-small-slopes-and-a-discontinuous-velocity-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#53-entire-response-comparison-does-not-detect-the-root-derivative-difference
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-iic-lee-yang-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/block-shape-adoption-review.md#native-merging-root-obstruction
+  note: Explicitly checks the native two-endpoint merging-root velocity witness, including signed versus absolute response and varying-support scope.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#4-what-an-individual-normalized-zero-velocity-divides-by
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#53-entire-response-comparison-does-not-detect-the-root-derivative-difference
+  note: The excluded route divides an unquantified entire-response error by an individual merging-root slope to transfer normalized zero velocities.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

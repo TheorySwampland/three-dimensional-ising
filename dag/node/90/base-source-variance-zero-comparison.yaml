@@ -1,0 +1,22 @@
+id: base-source-variance-zero-comparison
+kind: conclusion
+title: Variance-deficit comparison of normalized inverse-zero masses
+claim: For nonnegative source weights w≤v, put δ=1−V_w/V_v and normalize inverse-zero masses by their respective variances. Then Σ_j|ũ_j−u_j|≤δ. The normalized moment generating functions satisfy |M̂_v(z)−M̂_w(z)|≤e^(|z|²/2)min{|z|²,|z|⁴/2}δ for every complex z, as well as the real logarithmic bound (7). This orders neither the separately normalized zero locations nor their distances. The normalized mgf estimate also gives O(δ) differences of every fixed even cumulant and moment. On finite graphs, raw zero velocities satisfy ℓ_j=Σ_xp_(j,x)e_x and k=Σ_jπ_jℓ_j, so π̇_j=2π_j(ℓ_j−k). Increasing source weights makes ℓ_j≥0 but leaves the centered drift without a sign; Σ_j|u̇_j|≤2k is not a summable bound. The source comparison does not automatically compare arbitrary signed joint vectors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md#variance-deficit-comparison
+- research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md#positive-velocity-decomposition
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md#geometric-scale-and-scope
+relation_list:
+- type: use
+  target_id: base-source-zero-ordering
+  evidence_location: research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md#variance-deficit-comparison
+  note: 采用本稿逐零点有序源比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: astra-e-signed-source-six-point-path-budget
+kind: conclusion
+title: A signed source contraction gives a six-point path budget
+claim: For the finite Ising setting, let Z=Σz_xσ_x be signed, f_i=E[(Σ|z_x|σ_x)σ_i], and C_B=G_B−I. Summing over unordered distinct five-sets gives Σ_S|κ₆(Z,σ_S)|²≤288 fᵀC_B⁴f, retaining repeated formal source labels. For the actual complete linear residual of a nonnegative target on a good mask with row sum q<1, Σ_S|t₅(S)|²≤1152(1−q)^(−2)F_BᵀC_B⁴F_B. This bounds the direct term after linear regression, not the residual after cubic regression.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#3-a-signed-linear-source-six-point-bound-from-the-finite-nk-inequality
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#2-finite-six-point-bound-and-its-positive-source-contraction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md#3-shared-six-point-contraction-and-exact-path-budget
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-residual-six-point-budget.md#10-final-scope-decision
+  note: FS1–FS24 at frozen SHA256 61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0, matching current bytes; finite normal ordering, signed-source contraction, complete-mask bookkeeping, and direct-term budget.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#3-a-signed-linear-source-six-point-bound-from-the-finite-nk-inequality
+  note: Only finite NK5–NK12 with repeated formal labels are adopted; no planar power premise or sixth-cumulant sign is used.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

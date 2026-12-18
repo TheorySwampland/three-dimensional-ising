@@ -1,0 +1,17 @@
+id: astra-e-bernoulli-fixed-linear-precision-gap
+kind: conclusion
+title: The fixed-linear erasure predictor has precision exp(tau) minus one
+claim: For a finite free ferromagnet, source w≥0, observed patch Π, covariance G and potential F, set f(b)=bFᵀ(I+bG)^−1F. With independent site reveals p=1−e^−τ, the best deterministic-coefficient linear predictor of 1_(i∈B)σ_i has explained variance L_fix=f(e^τ−1). Relative to L_G=f(τ), 0≤L_fix−L_G≤[(e^τ−1)/τ−1]L_G≤[(e^τ−1)/τ−1]V, with continuous zero convention. Thus at fixed T and rate a_R→0 the discrepancy is o(V_R), uniformly in patch dimension.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-baseline-resolvent-comparison.md#2-exact-fixed-linear-precision-and-its-discretization-gap
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-baseline-resolvent-comparison.md#5-refresh-the-newer-all-baseline-and-complete-plane-results
+  note: The B1–B10 algebra was independently reconstructed by a delegated reader and checked by the coordinator. The refresh distinguishes the old unchanged prefix from the newly appended all-baseline and complete-plane results; no actual posterior upper bound is checked.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

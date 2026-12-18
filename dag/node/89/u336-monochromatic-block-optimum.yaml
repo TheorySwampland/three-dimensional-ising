@@ -1,0 +1,24 @@
+id: u336-monochromatic-block-optimum
+kind: conclusion
+title: 真实 monochromatic block 的最优有界响应与质量必要条件
+claim: MB9–17 在固定有界 pre-color 选择和记录可测 raw-root monochromatic block 上给真实 posterior rβ tanh L1 tanh L2；所有 [0,1] block-observer 测试的最优响应精确为∫rβ[2Φ(√(αbβ/λ))−1]²。若 block 质量上界 o(λ)，最优响应=o(α)、energy=o(α²)；MB20 把此用于 QC 的 O(√λ) 小块。只限制这个 block 信息域，不是整个池的上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-block-ceiling/actual-monochromatic-block-response-ceiling.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch33-block-ceiling/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-path-growth-and-native-gaussian-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-block-ceiling/actual-monochromatic-block-response-ceiling.md
+  note: MB §1、§3 保留 PGR 的原 completed law、root block、真 posterior 与物理矩界。
+- type: refer
+  target_id: u336-quadratic-cutoff-response
+  note: MB19–20 只采用 QC block 定义，不以 QC 新下界为证明前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u335-eb-certificate-zero-radius
+kind: conclusion
+title: The specified positive-term DTH Gaussian certificates have zero time radius
+claim: The explicit scalar constants obey D_n^sc≥(2n)!(2n+1)/6ⁿ, log A_(r,m)=(2r+1)m log m+O_r(m), and the optimized first-moment certificates B_r*=inf_mA_(r,m)^{1/m} still have the lower growth in EB32. Consequently the initial-Wick certificate Σ_rD_(2r)^sc t^{2r−2}/(2r−2)! and the stated ordinary-Taylor absolute majorant diverge for every t>0, even after B_r* replacement. These are lower bounds on sufficient certificate constants, not on actual Ising moments or fees.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/endpoint-bochner-local-taylor-payment-boundaries.md#9-zero-radius-of-the-initial-wick-dth-certificate
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-endpoint-bochner-local-taylor-payment-boundaries.md
+relation_list:
+- type: rule_out
+  target_id: u335-bsr-diagonal-hs-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/endpoint-bochner-local-taylor-payment-boundaries.md#13-exact-scope-and-the-remaining-uniform-fee
+  note: 只排除EB36/40指定正项majorant的支付；不推出实际HS费发散或所有DTH用途失败。
+- type: use
+  target_id: u335-dth-higher-deletion-hs-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/endpoint-bochner-local-taylor-payment-boundaries.md#8-growth-of-the-explicit-dth-certificate-constants
+  note: EB29–32比较的是DH9显式证书常数，不是未知真实矩下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u332-e-four-source-vacuum-loss
+kind: conclusion
+title: Four-source averaged positivity
+claim: For four positive source coefficients, set S=∑w f_w²Γ_w^H(f) and p₂=∑w f_w². The bounds 𝔅_f(H)≥S−Rp₄, R≤(3/8)p₂³ and S≥p₂³p₄ give 𝔅_f(H)≥(5/8)S. Since Γ_w^H(f)≥f_w⁴, this yields the positive diagonal lower bound (5/8)∑w f_w⁶; arbitrarily unequal positive weights are allowed. The stated result covers every finite free zero-field ferromagnetic graph with nonzero nonnegative source supported on at most four locations; at most three locations retain the previously proved stronger coefficient one. No arbitrary rooted deletion monotonicity or growing-support critical bound is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/four-source-vacuum-loss-positivity.md#3-the-positive-diagonal-contribution-absorbs-the-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/four-source-vacuum-loss-positivity.md#four-source-extension-of-averaged-vacuum-loss-positivity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/four-source-vacuum-loss-positivity.md#4-scope-and-calibration
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-four-source-vacuum-loss-positivity.md
+relation_list:
+- type: use
+  target_id: u332-e-three-source-gamma-formula
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/four-source-vacuum-loss-positivity.md#3-the-positive-diagonal-contribution-absorbs-the-remainder
+  note: FS2 由 TS13 三源公式源加权求和。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,31 @@
+id: u333-fi-thermal-vacancy-comparison
+kind: conclusion
+title: Local thermal response and ordinary-site vacancy response are comparable
+claim: In the finite zero-field AV annealed vacancy model with $0\le J_{xy}\le J_*$, bounded eligible-site degrees and incident coupling sums, and $0\le\alpha q_i\le1$, take deterministic nonnegative sources $c,d$ vanishing on the eligible set. For $A(\alpha)=E_\alpha[XY]$ and the physical thermal covariance sum $\mathcal E_q(\alpha)$ at fixed activities, $0\le\eta_*\mathcal E_q(\alpha)\le-A'(\alpha)\le c_+\mathcal E_q(\alpha)$. Constants are given by LT5 and do not depend on the number of eligible sites, their activities, the source masses or a large internal twin coupling. Endpoint derivatives have their stated one-sided values. The thermal derivative keeps the activities fixed and includes the occupied-weight derivative LT18. The original complete plane is constructed first at each fixed real scale and then along the same SQ list, with constants uniform in scale. A positive macroscopic thermal budget remains unpaid, and differentiating an independent-mask calibration does not substitute for the actual annealed law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md#1-finite-model-targets-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md#5-from-the-forced-response-to-the-unforced-physical-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md#8-original-normalization-prior-interfaces-and-remaining-lower-bound
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-thermal-and-vacancy-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-vacancy-comparison-and-variance-collapse.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md#sources-and-reading-scope
+  note: AV 真实退火 vacancy 与 finite/twin 构造。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md#8-original-normalization-prior-interfaces-and-remaining-lower-bound
+  note: VT 原剂量导数与上预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md#sources-and-reading-scope
+  note: 采用 defect 的正 disconnected-current 分子及 bridge normalizer，而非 cooling 单调性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

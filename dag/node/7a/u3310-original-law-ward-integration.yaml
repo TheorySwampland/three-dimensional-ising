@@ -1,0 +1,33 @@
+id: u3310-original-law-ward-integration
+kind: conclusion
+title: Original-law Ward integration and automatic compact-source uniformity
+claim: The finite auxiliary density admits an exact original-law Duhamel formula with the Gaussian-contact derivative retained. Pointwise vanishing of a fixed-degree multilinear Ward hierarchy implies uniform vanishing on compact test families. Under the original single-bump moment premise and the separate unproved full Ward and signed connecting-region hypotheses, integration degree by degree followed by characteristic-function summation gives finite-transform response vanishing. The exact Duhamel identity itself needs neither tilted-law moment bounds nor the spin moment premise. In the sufficient condition (WF18a), the same fixed Z is used, the Ward response vanishes for each fixed shell radius R, and the shell condition has the natural order lim_{R→∞}limsup_{a→0}|S_a(v_R)|=0; no unproved uniform growing-cutoff vanishing is inserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-flow-response.md
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-ward-flow-response.md
+relation_list:
+- type: use
+  target_id: u3310-finite-geometric-auxiliary-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-flow-response.md
+  note: WF5–9采用FT真实密度和transport源。
+- type: use
+  target_id: u3310-full-strain-conformal-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-flow-response.md
+  note: WF21采用CW28的完整同幅度桥。
+- type: assume
+  target_id: u3310-gap-full-ward-signed-shell
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-flow-response.md#5-applying-the-lemma-to-the-actual-polynomial-ward-hierarchy
+  note: WF18/18a的完整Ward及signed壳消失仍为前提。
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-flow-response.md
+  note: 特征级求和另需原单bump统一二阶前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

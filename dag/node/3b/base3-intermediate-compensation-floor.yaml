@@ -1,0 +1,26 @@
+id: base3-intermediate-compensation-floor
+kind: conclusion
+title: An earlier intermediate deficit floor
+claim: Assume q_NL_N=s₂,N W_N²/V_N²→0. Then for every fixed c>0 the actual compensated time t_N=cL_N is eventually admissible, t_Nq_N→0, and liminf_N D_{N,cL_N}≥12/25. For fixed smooth sources the premise is equivalent to χ_N²/N³→∞. No strict power envelope is asserted; a slowly chosen diagonal c_N↓0 retains the floor but supplies no explicit rate or fixed-time conclusion. For every admissible time and source support size n, D_t≥min{12/25,[√(n/2)/(1+19t/25)+5/(2√3)]^(−2)}. Thus admissible t=λ√n gives the explicit floor [25/(19λ√2)+5/(2√3)]^(−2). Admissibility holds if q(1+λ√n)<1; the unconditional susceptibility limsup supplies an unbounded admissible scale sequence, with t_Nq_N≤1/4 rather than t_Nq_N→0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/intermediate-compensation.md#earlier-intermediate-floor
+- research/critical-3d-ising-conformal-limit-3/work/intermediate-compensation.md#finite-support-floor-and-unconditional-subsequence
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-intermediate-compensation-cooled-block
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/intermediate-compensation.md#earlier-intermediate-floor
+  note: 实际 cooled base 的统一放大支付 b²/d_b→0。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lee-yang-spectrum.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/intermediate-compensation.md#earlier-intermediate-floor
+  note: 采用 LYS3–LYS5 的 12/25 barrier。
+- type: use
+  target_id: base3-compensated-endpoint-profile
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/intermediate-compensation.md#earlier-intermediate-floor
+  note: 使用实际补偿路径可行终点时钟。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u3310-pair-history-query-dose-necessity
+kind: conclusion
+title: Positive Binder deficit requires a large actual query dose
+claim: Under PV's original-mesh bump bound, q_a→0 and V_a≥v_->0, let D_h=β_c|K_h| count every queried edge. The actual fresh loss obeys 0≤V−V_h≤min{V,C_fq_a²D_h}. Hence q_a²D_h→0 in the proper ν_a-probability forces B_a→0. Conversely liminf B_a>b_*>0 implies liminf ν_a(q_a²D_h>η)≥b_*/4 for η=b_*v_-/(4C_f). No finite mean dose is needed; a large query dose remains necessary rather than sufficient for positive loss.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/pair-variance-response.md#3-consequence-for-the-real-query-dose
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/pair-variance-response-review.md
+  note: PV17 is covered only after the explicit correction retaining both V≥v_->0 and q_a→0.
+relation_list:
+- type: use
+  target_id: u3310-pair-history-fourth-deficit-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/pair-variance-response.md#3-consequence-for-the-real-query-dose
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

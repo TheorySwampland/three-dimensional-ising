@@ -1,0 +1,52 @@
+id: base-local-lee-yang-simple-zero
+kind: conclusion
+title: Simple zeros and strict source monotonicity
+claim: |-
+  Take a nonzero source \(w\geq0\), supported in \(K\), and use the notation \(S_w,V_w,\rho_j(w)\) from the [source-weight comparison](source-weight-zero-comparison.md#ordered-zero). Every zero of \(r\mapsto F(rw)\) is simple, including in the infinite state, because its derivative is a sum of nonzero terms of the same sign. More quantitatively, with \(W=\sum_xw_x\) and \(\gamma_K=\min_{x\in K}\gamma_{x,K}>0\),
+
+  \[
+  \left|\frac{d}{dr}F(rw)\bigg|_{r=\rho_j}\right|
+  \geq\sum_{x\in K}w_x\gamma_{x,K}\geq\gamma_K W.
+  \tag{8}
+  \]
+
+  For the variance-normalized characteristic function \(\varphi_w(s)=F(sw/\sqrt{V_w})\), the derivative at a zero is at least \(\gamma_K W/\sqrt{V_w}\geq\gamma_K\), since \(V_w\leq W^2\). Moreover \(|\varphi_w''(s)|\leq1\). Taylor's theorem between two consecutive zeros therefore gives the uniform separation
+
+  \[
+  \boxed{\sqrt{V_w}\,[\rho_{j+1}(w)-\rho_j(w)]\geq2\gamma_K.}
+  \tag{9}
+  \]
+
+  The constants in (8)–(9) work simultaneously for all root indices, all nonnegative weights supported in \(K\), and all sufficiently large enclosing free boxes.
+
+  The implicit-function theorem now applies to every ordered zero in the infinite state. Its source derivative is
+
+  \[
+  \frac{\partial\rho_j}{\partial w_x}
+  =-\rho_j a_{j,x},\qquad
+  a_{j,x}=\frac{F_x(\rho_jw)}{w\cdot\nabla F(\rho_jw)}>0.
+  \tag{10}
+  \]
+
+  At a zero source coordinate this denotes the derivative of the local analytic root branch; restricting to nonnegative sources gives the one-sided derivative. The existing weak ordered-source comparison, together with simplicity and (10) along a compact weight segment, now yields
+
+  \[
+  \boxed{0\leq w\leq v,\quad w\ne v,\quad w\ne0
+  \quad\Longrightarrow\quad \rho_j(v)<\rho_j(w)\quad\text{for every }j.}
+  \tag{11}
+  \]
+
+  This strictness concerns raw source zeros. It does not order variance-normalized zeros.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md#simple-zero
+- research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md#edge-inequality
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md#infinite-state-velocity
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

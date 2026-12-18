@@ -1,0 +1,22 @@
+id: base-quantitative-separated-analyticity
+kind: conclusion
+title: Quantitative separated analyticity
+claim: Assume stationary tempered moments, spin-flip symmetry, the Ising pairing bound, full polynomial reflection positivity for coordinate and diagonal mirrors, and covariance C=cδ₀+C₀dx with C₀ nonnegative and continuous off zero and M(r)=sup_(|x|≥r)C₀(x)<∞. At a real separated m-point configuration of separation d, S_m extends holomorphically to B(p,c_md), with |S_m(z)|≤B_m M(c_md)^(m/2). The same holds for truncated moments and gives the factorial derivative bound (4). At separation d and centered in-plane radius R_∥>0, the angular continuation is bounded in |Im θ|≤τ_x=log(1+c_md/(2R_∥)). Cubic symmetry then gives |a_j(x)|≤B_mM(c_md)^(m/2)e^(−4|j|τ_x). This exponential angular decay does not force spin four to vanish or give an additional scaling power.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/quantitative-higher-analyticity.md#quantitative-statement
+- research/critical-3d-ising-conformal-limit/work/quantitative-higher-analyticity.md#quantitative-angular-consequence
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/quantitative-higher-analyticity.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/quantitative-higher-analyticity.md#quantitative-statement
+  note: 定量加强已有有限镜面解析性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u337-e-integer-radial-matching
+kind: conclusion
+title: 偶整数径向 pinning 的精确 Wick matching 字典
+claim: 有限铁磁 Gaussian GC/PT path 在 t=2n 时，连续场 MGF 精确等于 exp(hᵀC_nh/2)P_I(C_nh)/P_I(0)，每个原点有2n个有标号复制点、同点复制边也保留。给出所有 Re h_x>0 的 multivariate half-plane 性；任意有符号源不适用，RM12 有离虚轴零点的两点反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-matching.md#2-the-exact-wick-matching-dictionary
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-matching-review.md
+relation_list:
+- type: use
+  target_id: u337-e-covariance-stationary-pinning
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-matching.md#2-the-exact-wick-matching-dictionary
+  note: 实际 PT path 定义及正对角系数。
+- type: use
+  target_id: u337-e-radial-positive-fourth-tangent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-matching.md#2-the-exact-wick-matching-dictionary
+  note: 实际 GC path 定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

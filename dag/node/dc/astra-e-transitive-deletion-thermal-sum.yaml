@@ -1,0 +1,21 @@
+id: astra-e-transitive-deletion-thermal-sum
+kind: conclusion
+title: A finite vertex-transitive thermal response sum rule
+claim: On a finite vertex-transitive graph with uniform source and common variable edge coupling β, ||A||op=δ and Tr(Δ_G A)=χ′(β)/χ(β)². Writing E=χ′/χ² gives δ≥e^(−tE)/Tr e^(−tΔ_G) and δ≥1/[(1+tE)Tr(I+tΔ_G)^(−1)] for t>0. These finite response inequalities do not bound E at the prescribed critical scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-deletion-response-operator.md#53-translation-symmetry-connects-the-spectrum-to-a-real-response
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-annealed-deletion-response.md
+relation_list:
+- type: use
+  target_id: astra-e-unit-trace-deletion-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-deletion-response-operator.md#53-translation-symmetry-connects-the-spectrum-to-a-real-response
+  note: 单位迹 PSD 响应与常数行和用于谱 Jensen。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

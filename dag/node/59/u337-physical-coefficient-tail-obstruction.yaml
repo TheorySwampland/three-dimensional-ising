@@ -1,0 +1,29 @@
+id: u337-physical-coefficient-tail-obstruction
+kind: conclusion
+title: 真实反射图中部分饱和不能改变预算消失判据
+claim: CTS36–40：实际物理完整 q 分量删除图的可行标签空间有大小≤2 生成元。对所有标签族（无需分块乘积），优化补偿上预算在原 π_w 平均和相同 z_ℓ 规范下与完整饱和预算常数可比，故消失或正 liminf/limsup 判据等价。常数改善仍可能改变删除减补偿差的符号；不推出实际补偿与 U_C 可比。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coefficient-tail-saturation-obstruction.md#9-same-law-averaging-and-exactly-what-it-implies
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-coefficient-tail-saturation-obstruction.md
+relation_list:
+- type: use
+  target_id: u337-coefficient-tail-saturation-boundary
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coefficient-tail-saturation-obstruction.md#9-same-law-averaging-and-exactly-what-it-implies
+  note: 使用大小二生成元版本 k=2。
+- type: use
+  target_id: u337-component-cavity-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coefficient-tail-saturation-obstruction.md#9-same-law-averaging-and-exactly-what-it-implies
+  note: §8 采用/复现真实 cavity 分解并识别可行空间。
+- type: use
+  target_id: u337-physical-rung-signed-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coefficient-tail-saturation-obstruction.md#9-same-law-averaging-and-exactly-what-it-implies
+  note: CTS40 保留原 signed average、删除标签及全部规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

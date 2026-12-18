@@ -1,0 +1,55 @@
+id: base-lee-yang-defect-equivalence
+kind: conclusion
+title: Lee–Yang zero and fourth-defect equivalence
+claim: |-
+  Write \(K=-\kappa_4(X)\). Formula (2) gives
+
+  \[
+  \frac{12}{R^4}\leq K\leq\frac6{R^2}.
+  \tag{3}
+  \]
+
+  The first inequality keeps a nearest zero; the second uses \(\alpha_j^{-4}\leq R^{-2}\alpha_j^{-2}\). Thus a uniform upper bound on the normalized first zero is equivalent, up to constants, to a uniform positive fourth-cumulant defect.
+
+  For a convergent sequence \(X_N\Rightarrow X_\infty\), with variance one,
+
+  \[
+  X_\infty\text{ is non-Gaussian}
+  \quad\Longleftrightarrow\quad
+  \limsup_{N\to\infty}R_N<\infty.
+  \tag{5}
+  \]
+
+  Indeed, a Lee–Yang law with zero fourth cumulant has no zeros in its product and is Gaussian; a non-Gaussian limit has a strictly negative fourth cumulant. Equation (3) then proves both directions. Likewise \(R_N\to\infty\) is equivalent to convergence to the standard Gaussian, even without presupposing a weak limit: tightness, (4), and the uniqueness of every subsequential limit suffice.
+
+  One non-Gaussian positive-test marginal proves that a field limit is non-Gaussian. The converse reduction from field non-Gaussianity to a compact nonnegative test is explained in [the current route](non-gaussian-route.md). Equation (5) concerns the same scalar obstruction as that note's integrated current-connection probability, rather than a separate established lower bound.
+
+  There is a useful real-field version. For \(t>0\), set
+
+  \[
+  F(t)=\log M(t),\qquad
+  D(t)=t^2/2-F(t),\qquad E(t)=t-F'(t).
+  \]
+
+  Since \(\alpha_j^2\geq2\) and \(u^2/[2(1+u)]\leq u-\log(1+u)\leq u^2/2\),
+
+  \[
+  \frac{t^4K}{24(1+t^2/2)}\leq D(t)\leq\frac{t^4K}{24},
+  \qquad
+  \frac{t^3K}{6(1+t^2/2)}\leq E(t)\leq\frac{t^3K}{6}.
+  \tag{7}
+  \]
+
+  A response deficit at one fixed positive field parameter, bounded away from zero uniformly in scale, is therefore enough. GHS or Lee–Yang sign information alone gives nonnegativity of the deficit; the missing fact is a uniform positive magnitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#quantitative-non-gaussian-criterion
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#review-and-remaining-input
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u333-fa-colocated-bilinear-derivative-contact
+kind: conclusion
+title: A co-located bilinear product retains a derivative contact
+claim: For Φ_a(f)=ca^{3−Δ}Σ_xσ_xf(ax) and b_i(x)=σ_x(σ_{x+e_i}−σ_{x−e_i}), the normalized co-located product C_a,i(f)=ca^{2−Δ}Σ_xf(ax)σ_xb_i(x) equals 2Φ_a(D^-_a,i f) samplewise. Under the continuous-Schwartz-seminorm L² bound (5), ‖C_a,i(f)+2Φ_a(∂_if)‖₂≤2C_fa². If Φ_a also converges in distribution, C_a,i(f) converges jointly at fixed tests to 2(∂_iΦ)(f). This is a same-mesh error and a law limit, not L² convergence to an uncoupled field. Vanishing of the separately normalized integrated vector does not remove this contact.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-product-check.md#2-limit-statement-with-its-needed-continuity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-product-check.md#1-exact-identity-and-normalization
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-contact-product.md
+  - research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md#contact-and-original-problem
+  note: Explicitly checks the derivative contact and failure of translation differences to form a product ideal.
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/running-bilinear-vector-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-product-check.md#1-exact-identity-and-normalization
+  note: The separately normalized integrated bilinear may vanish under its stated bubble premise; co-located products require the contact calculation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

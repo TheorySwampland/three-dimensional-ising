@@ -1,0 +1,17 @@
+id: astra-e-subdivision-overlap-energy-covariance
+kind: conclusion
+title: Pinned original-vertex overlaps expose doubled-temperature energy covariance
+claim: Subdivide every edge of a finite simple backbone F, using uniform half-edge coupling K. Put t=tanh K,J=atanh(t²),T=tanh(2K),k=T²/2. The original-vertex spin marginal is Ising(F,J). Conditional on every original-vertex overlap plus, the shared backbone spin law is Ising(F,2J), and midpoint overlap covariance equals k²Cov_F,2J(E_edges)+diag E[1−k²(1+E_e)²]. Hence its norm is at least k²Var_F,2J(Σ_eE_e)/|E|. This is a finite pinning identity, not a change to the unconditioned original law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#2-exact-subdivision-and-pinning-identities
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#7-checks-and-evidence
+  note: Exact finite-spin enumeration checks subdivision marginals, pinned overlap/energy covariance, finite fields and leaf identities. The square-torus logarithmic energy asymptotic is an explicitly cited external input; exploratory floating optimizations are excluded from proof evidence.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u338-cell-gaussianization
+kind: conclusion
+title: Whole-field Gaussian replacement in a weighted Hilbert space
+claim: 'For the original-state field and its grid predictor plus conditionally Gaussian cell replacement, with 2 ≤ r ≤ floor L, fix s > 3/2 and ρ(u) = (1+|u|²)⁻², with H_s = {T: ρT ∈ H^(−s)(R³)}. For every F ∈ C_b³(H_s) and every F_r-measurable |B| ≤ 1, |E B[F(X_L)−F(Y_{L,r})]| ≤ C_{s,ψ} ||D³F||∞ ε_{L,r}, where ε_{L,r} = (χ_r/χ_floor L)^(3/2)(r/L)^(3/2). This compares the entire random distribution; each fixed finite vector of signed Schwartz evaluations has the same C_b³ test rate. The bound does not require the total conditional residual variance to tend to zero. For the conditional cell Gaussianization Y_Lr, every grid-measurable |B|≤1 and fixed signed Schwartz product has error ≤C ε_Lr∏p_t(f_i), ε_Lr=(χ_r/χ_floor L)^(3/2)(r/L)^(3/2); degrees one and two agree conditionally (CG26). Both families are tight in a weaker weighted Hilbert space compactly receiving the bounded second-moment space, hence in strong S′. For r(L)=o(L), X_L converges through all real scales iff Y_L,r(L) converges to the same law, and fixed-moment limits transfer (CG28). The original normalizer remains exactly unchanged; neither family is proved convergent. For conditional cell covariance Q_C, let λ_x=∑_{y∈C}Q_C(x,y), 0≤λ_x≤χ_r. The exact graph-Laplacian identity makes diag(λ)−Q_C positive semidefinite (CG32–33). Adding its conditional Gaussian yields P_rX_L+Γ_L⁻¹∑√λ_x ξ_x f(x/L), with grid-dependent intensity. Its covariance difference for fixed smooth probes is O(q_Lr(r/L)²), and stable finite-vector C_b³ and fixed-moment error from X_L is O(ε_Lr+q_Lr(r/L)²) (CG35–36). The random λ is not averaged and the noise is not a deterministic independent white perturbation.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#5-whole-field-theorem-and-the-sublinear-cell-rate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#7-strong-mathcal-s-tightness-and-full-sequence-transfer
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#6-all-fixed-signed-mixed-moments-including-stable-insertions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#8-useful-schedules-and-exact-preservation-of-the-normalization-problem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#9-a-local-random-white-covariance-and-its-controlled-difference
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-cell-gaussianization.md
+relation_list:
+- type: use
+  target_id: u338-grid-field-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#1-result-and-distinction-between-the-two-scales
+  note: 采用格胞条件结构、DSS 预算、方差与矩包络。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

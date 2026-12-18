@@ -1,0 +1,26 @@
+id: u332-e-natural-plane-hunt-occupation-law
+kind: conclusion
+title: The centered natural plane has a common Hunt-process occupation representation
+claim: For each actual NKO/PFI/TDC kernel and its original Gaussian source on the centered weighted plane, a regular symmetric plane Hunt process, initial subprobability ν and an extra zero-measure atom p₀∈(0,1) construct one finite positive Radon occupation law Q_κ. For every bounded nonnegative Borel q its Laplace functional is 1−⟨√q h,(I+√qK√q)⁻¹√q h⟩, its zero atom is exactly p₀, and its mean measure is h²dy. This one law works simultaneously for all spatial potentials without assuming defect collapse. The original Ising occupation limit is identified with it only under the additional same-sequence δ_R→0 condition. The plane process is not asserted to be a local diffusion or an Ising current.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-common-occupation-law.md#1-actual-objects-and-precise-conclusion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-common-occupation-law.md#7-what-this-compatibility-theorem-does-and-does-not-decide
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-natural-plane-common-occupation-law.md
+  note: The recorded review passes the complete OCL law, all bounded Borel potentials, exact zero atom, finite occupation and the conditional original-law identification.
+relation_list:
+- type: use
+  target_id: u332-e-positive-effective-plane-source
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-common-occupation-law.md#6-one-law-for-all-spatial-potentials
+- type: refer
+  target_id: u332-e-common-bulk-multiplane-occupation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-common-occupation-law.md#7-what-this-compatibility-theorem-does-and-does-not-decide
+  note: The prior continuation records the later common bulk-path extension. This record is the centered-plane Hunt representation with its actual finite initial measure; it does not attribute affine-plane extensions to OCL.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

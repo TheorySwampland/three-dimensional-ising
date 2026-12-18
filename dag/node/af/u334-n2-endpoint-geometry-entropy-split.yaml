@@ -1,0 +1,20 @@
+id: u334-n2-endpoint-geometry-entropy-split
+kind: conclusion
+title: Endpoint information leaves an explicit complete-geometry entropy
+claim: For the accepted finite m-component history S_m=Σ_m/T_m, put J_m=E_Sm log W_m. Its ordered endpoint marginal is s_m=f_mp_m/T_m with p_m the independent endpoint law, 0≤f_m≤1, and B_m=E_sm[−log f_m]. Then D(S_m∥μ_m)=2J_m−log T_m, D(s_m∥p_m)=−log T_m−B_m≤−log T_m, and the averaged conditional component divergence given endpoints is exactly 2J_m+B_m, between 2J_m and 2J_m−log T_m. Every Rényi order q>1 of the endpoint marginal is also ≤−log T_m. The separate identity 2J_m=D(S_m∥μ_m(·|D_m))+log[T_m/μ_m(D_m)] isolates the geometric cost; endpoint projection does not pay it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/component-entropy-transfer.md#3-what-endpoint-information-removes-and-what-it-leaves
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-component-entropy-transfer.md
+relation_list:
+- type: use
+  target_id: u334-n2-complete-history-exact-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/component-entropy-transfer.md#3-what-endpoint-information-removes-and-what-it-leaves
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

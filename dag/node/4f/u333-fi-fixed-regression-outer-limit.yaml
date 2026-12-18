@@ -1,0 +1,24 @@
+id: u333-fi-fixed-regression-outer-limit
+kind: conclusion
+title: The outer-volume limit exists for each fixed finite regression problem
+claim: For every fixed mesh $a$ and finite polynomial space $\mathcal P_{a,M}$, the gluing regression defect in SG4a has an outer-volume limit in the prescribed critical free state. The fixed finite-support Gram matrix has a positive-definite limit by finite energy. The strong approximation target $\lim_{M\to\infty}\limsup_{a\downarrow0}D_{a,M}^{\infty}=0$ remains unproved. SG4a exchanges the outer volume only with a fixed finite regression problem; it does not exchange decoder and mesh quantifiers or supply a common bulk/trace convergence law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#11-the-strong-approximation-required-by-the-original-route
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-boundary-gluing.md
+relation_list:
+- type: use
+  target_id: u333-fi-actual-gluing-norm
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#11-the-strong-approximation-required-by-the-original-route
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#11-the-strong-approximation-required-by-the-original-route
+  note: 沿用原路线的严格量词与 finite projection 目标。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

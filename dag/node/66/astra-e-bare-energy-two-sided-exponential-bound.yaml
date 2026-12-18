@@ -1,0 +1,22 @@
+id: astra-e-bare-energy-two-sided-exponential-bound
+kind: conclusion
+title: The original centered bond energy has separate two-sided exponential control
+claim: For b_e≥0 and E_b=χ^(−1)Σb_e(σ_iσ_j−G_ij), set J_ij=b_ij/(2χ), T=Γ^(1/2)JΓ^(1/2), Λ=||T|| and H2=tr(T²). Although T may be indefinite, for0≤s<(2Λ)^(−1), Ee^(sE_b)≤e^(−s trT)det(I−2sT)^(−1/2)≤exp[s²H2/(1−2sΛ)]. For every ferromagnetically admissible weakening t≥0, 1≤Ee^(−tE_b)≤e^(t²H2), and Var(E_b)≤2H2. Finite signed profile families use positive/negative splitting and Hölder; the nonnegative-coefficient Wick argument cannot be applied directly to signed J, as the one-edge negative-third-moment guard shows. These estimates do not use CJN7.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weak-thermal-tilt-independence.md#3-two-sided-exponential-energy-control
+topic_list:
+- thermal
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weak-thermal-tilt-independence.md#7-verification-and-attribution
+  note: Source reports separate finite spin/deformed-response/energy and Gaussian Wick calculations, rational Taylor enclosures and exact determinant elimination. The two-sided energy exponential argument is separately valid; limit independence is not certified by finite checks.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weak-thermal-tilt-independence.md#3-two-sided-exponential-energy-control
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weak-thermal-tilt-independence.md#3-two-sided-exponential-energy-control
+  note: Excludes applying the raw nonnegative-coefficient Ising/Gaussian moment comparison directly to a signed bond matrix J; signed profile exponential bounds use splitting instead.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,69 @@
+id: base2-heat-bath-drift-energy
+kind: conclusion
+title: Smooth drift and energy
+claim: |-
+  Fix \(0<p<3\), \(c>0\), and real nonzero \(f\in C_c^\infty(\mathbb R^3)\). Write
+
+  \[
+   w_a=ca^{3-p/2},\qquad X_a=\Phi_a(f)=w_a\sum_xf(ax)\sigma_x,
+   \qquad \tau_a=a^{-(3-p)}.
+   \tag{10}
+  \]
+
+  The exact energy and (6) imply
+
+  \[
+   \tau_a\mathcal E(X_a,X_a)
+   =c^2q\,a^3\sum_xf(ax)^2\longrightarrow c^2q\int f^2,
+   \tag{11}
+  \]
+
+  \[
+   \|LX_a\|_2^2
+   =w_a^2\left[r_0\sum_xf(ax)^2
+         +b\sum_{\{x,y\}:x\sim y}(f(ax)-f(ay))^2\right]
+   \sim c^2r_0a^{3-p}\int f^2.
+   \tag{12}
+  \]
+
+  The edge term is \(O(a^{-1})\), whereas the first sum is asymptotic to \(a^{-3}\int f^2\). Consequently the drift of the accelerated generator obeys
+
+  \[
+   \boxed{\qquad
+   \|\tau_aLX_a\|_2^2
+   \sim c^2r_0a^{p-3}\int f^2\longrightarrow\infty.
+   \qquad}
+   \tag{13}
+  \]
+
+  For the proposed Gaussian branch, \(p=2\Delta_\sigma\in(1,3/2]\). Equation (13) covers that whole interval. It rules out direct `L2` convergence of these unprojected drifts. It is not a proof that their time integrals fail to converge, that stationary trajectories are not tight, or that no renormalized dynamics exists.
+
+  Set \(\epsilon=r_0/49\) and \(\widetilde X_a=X_a+\epsilon LX_a\). This correction is a sum of functions of single nearest-neighbor stars. Equation (12) proves \(\|\widetilde X_a-X_a\|_2\to0\). Self-adjointness gives \(\mathcal E(X_a,LX_a)=-\|LX_a\|_2^2\), and (6), (11), and (14) give the finite-mesh bound
+
+  \[
+   \boxed{\quad
+   \tau_a\mathcal E(\widetilde X_a,\widetilde X_a)
+   \le c^2\left(q-\frac{r_0^2}{49}\right)
+               a^3\sum_xf(ax)^2.
+   \quad}
+   \tag{15}
+  \]
+
+  Thus the corrected sequence has limiting upper energy at least \(c^2r_0^2\int f^2/49\) below the bare value (11), while the two observables are arbitrarily close in `L2`. Whenever a static limiting field and a varying-`L2` identification make \(X_a\) strongly converge to \(\Phi(f)\), the correction has the same strong limit. Equation (15) then contradicts the Mosco lower-bound inequality for a candidate whose linear-observable energy is \(c^2q\int f^2\). This argument does not identify the correct relaxed form or show that its coefficient vanishes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md#smooth-drift-and-energy
+topic_list:
+- dynamic
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality-review.md
+relation_list:
+- type: use
+  target_id: base2-heat-bath-force
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md#smooth-drift-and-energy
+  note: 采用精确力协方差与正协方差和
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u338-independent-cluster-intersection-budget
+kind: conclusion
+title: An independent FK intersection budget retains the diagonal correction
+claim: Let the original history be independent of a full FK sample, with S=∑_CM(C)², M₄=E∑_CM(C)⁴, D_diag=E∑_CM(C)²∑_{x∈C}w_x², and J_w=E∑_CM(C)²1_{C∩V_h≠∅}. Then 0≤[M₄−Var(S)−D_diag]/V≤J_w≤V (HI14). With W₄=3V²−E X⁴ and d_w=∑w_x², J_w≥(M₄+W₄)/(3V)−d_w and J_w≥W₄/(2V)−d_w (HI17). The original spatial potential gives J_w≤I_w≤Q_w≤V (HI20); these lower bounds concern intersection, not outside response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/history-avoidance-cluster-budget-batch-35.md#4-averaging-over-an-independent-original-fk-cluster
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/history-avoidance-cluster-budget-batch-35.md#5-fourth-cluster-mass-spin-deficit-and-the-full-spatial-potential
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-history-avoidance-cluster-budget-batch-35.md
+relation_list:
+- type: use
+  target_id: u338-original-history-avoidance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/history-avoidance-cluster-budget-batch-35.md#4-averaging-over-an-independent-original-fk-cluster
+  note: HI14 averages the actual vertex-isolation loss bound HI9 against independent exact FK cluster masses.
+- type: use
+  target_id: u338-full-fk-history-loss-potential
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/history-avoidance-cluster-budget-batch-35.md#5-fourth-cluster-mass-spin-deficit-and-the-full-spatial-potential
+  note: HI20 explicitly adopts FH22–24’s original hit potential upper bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

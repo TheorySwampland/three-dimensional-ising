@@ -1,0 +1,24 @@
+id: u332-e-gaussian-heat-law-flow
+kind: conclusion
+title: An exponentially accurate actual Gaussian law-flow equation
+claim: The actual Gaussian MGF satisfies ∂_tM_N(z)=c_NzM′_N(z)−z²E[K_Ne^{zY_N}]+R_N(z), with sup_{|z|≤R}|R_N(z)|≤C_Re^(−cN). After the variance cancellation, ∂_tM_N=c_N(zM′_N−z²M_N)−z²Cov(K_N,e^{zY_N})+R̃_N, where |R̃_N(z)|≤C_R|z|⁴e^(−cN). The marginal flow remains unclosed because it contains the actual mixed energy transform. The moving center has integer periodicity in the original lattice law; complex-center control makes nonzero center Fourier modes exponentially small. The actual mean correction c_N−E K_N is nonnegative and exponentially small, with the center-zero variance normalization retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#4-an-exponentially-accurate-actual-law-flow-equation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#1-actual-source-moving-center-and-heat-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#2-a-width-n-complex-center-strip-suppresses-every-nonzero-center-mode
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#3-the-exact-mean-energy-correction-is-nonnegative
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-law-flow-independent.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#4-an-exponentially-accurate-actual-law-flow-equation
+  note: §2/3采用原Gaussian方差与谱强制性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u333-fa-erasure-current-likelihood-budget
+kind: conclusion
+title: 完整原 erasure 的同源二阶似然预算
+claim: 有限原 law 上保留同一 independent erasure channel 与全部 flags。令 Q_Z(C)=w_Z(C)/V_Z，η_C=∏_{i∈C∩I}(1−π_i)，Ξ_C=1+χ²(P_C^del‖P_C)，其中 deleted 输出与 original 输出均在 I∖C 上使用相同 flags 概率。CL14 给 hard-to-erasure 损失的精确正命中项减去 avoiding-I 似然增量平方；从而 CL15 给 Δ_E(Z)/V_Z≤E_QZ[1_{C∩I≠∅}η_CΞ_C]。同正包络控制的 F 也适用。外盒、完整记录 passage 先在固定 R,α 完成，保留有限预算的有序 liminf。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md#3-完整原-erasure-的同源-χ²-预算
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md#6-原-free-state-的-passage-与尚未控制的量
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-current-likelihood-and-erasure-budget.md
+relation_list:
+- type: use
+  target_id: u333-fa-conditional-hit-gain-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md#3-完整原-erasure-的同源-χ²-预算
+  note: CL14 averages the same conditional gain under the original independent erasure mask.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

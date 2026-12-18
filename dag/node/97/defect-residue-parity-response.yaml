@@ -1,0 +1,21 @@
+id: defect-residue-parity-response
+kind: conclusion
+title: 碰撞分量到奇边图的对数距离
+claim: 原四个非负分离紧支平滑源、实际临界碰撞律下，K 中每个顶点距同分量奇电流边顶点集合至多 A log R，失败概率 O(R^-1)；该集合包括附着真空奇分量。精确 parity 商图律及式(12)给扩大热壳的占用转移；不控制奇分量链长度或源尺度紧性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/residue-parity-response.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/residue-parity-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/residue-parity-response.md#statement
+  note: 保留实际联合律与 5 tanh² βc<1 的已验证输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

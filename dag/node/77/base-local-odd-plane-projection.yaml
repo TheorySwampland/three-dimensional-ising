@@ -1,0 +1,26 @@
+id: base-local-odd-plane-projection
+kind: conclusion
+title: 两点幂界下的固定局域奇平面投影
+claim: 若 G(x)≤C(1+|x|)^{-p}、0<p<2，则平面 a^{2−p/2} 规范下，固定局域奇量 O 减 λ_Oσ 的紧支光滑平面涂抹在每个有限 Lʳ 趋零。原稿微观 Wick 减三次量的 λ_W 严格负，DLR 邻域条件均值 λ_M=1；不能把固定支持投影用于增长的完整边界回归。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#conditional-plane-field-identification
+- research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#cubic-and-single-site-consequence
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#verification
+relation_list:
+- type: use
+  target_id: base-local-odd-correlation-projection
+  evidence_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#conditional-plane-field-identification
+  note: 使用同一方向一致相关比与残差界。
+- type: use
+  target_id: base-boundary-wick-cubic-spin-order
+  evidence_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#cubic-and-single-site-consequence
+  note: 三次量系数界采用已有 collapsed-cumulant 估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

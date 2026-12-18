@@ -1,0 +1,17 @@
+id: base-tree-submodularity-obstruction
+kind: conclusion
+title: Failure of diminishing returns on a four-vertex tree
+claim: The prediction set function need not be submodular, even on a four-vertex zero-field ferromagnetic star. With target center x and leaf reliabilities 9/10, 1/2, 1/2, the source computes P_x({s,a})+P_x({s,b})−P_x({s,a,b})−P_x({s})=−141151/19203800<0. This concerns overlapping sets and is consistent with the disjoint-set union bound. The separate observed-edge example has target 0, A={1}, B={2,3,4} and the source reliabilities (19). Adding an edge J₃₄=J inside B makes D=P_o(A)+P_o(B)−P_o(A∪B) satisfy D′(J)=−(280136/10346875)k′(J)<0. Both deficits remain positive, so this refutes the proposed edge-monotonicity shortcut without refuting the union inequality.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/tree-boundary-prediction.md#failure-of-diminishing-returns
+- research/critical-3d-ising-conformal-limit/work/tree-boundary-prediction.md#failure-of-edge-monotonicity
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/tree-boundary-prediction.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

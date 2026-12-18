@@ -1,0 +1,21 @@
+id: u3310-two-leg-wick-suppression
+kind: conclusion
+title: Wick suppression in the same tensor's two-leg response
+claim: On exactly the original mesh set where one fixed nonnegative bump has bounded normalized second moment, the complete Wick contribution of the same Q⁰ to two physical field legs is bounded by C M²a⁵/b_a². It vanishes at the target powers with Δ>1/2. The remaining response is the explicit signed matrix of near-diagonal connected four-point differences at the original vertex and plaquette centers. The translated-box and convolution estimates use the same meshes and bump premise; no MMS theorem is adopted as an additional input to this result.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-ward-matching-response.md
+relation_list:
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md#0-result-and-the-unproved-critical-input
+  note: Uses the unproved one-bump second-moment premise WM2 on exactly the supplied mesh set; the moment-transfer theorem is not the premise.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

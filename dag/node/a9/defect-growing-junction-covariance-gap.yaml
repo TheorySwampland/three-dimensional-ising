@@ -1,0 +1,21 @@
+id: defect-growing-junction-covariance-gap
+kind: question
+title: Control of the growing junction covariance for inverse-square identification
+claim: The junction half-diagonal has an absolute truncation bound \(O((L+k)^{-1})\), and the corresponding finite covariance approximates the native covariance within a distant profile deficit. Reaching little-o inverse-square error by this bound still requires \(L/k^2\to\infty\), leaving a growing junction covariance to control. The complete-plane longitudinal modulus and compact covariance-difference form supply no missing spectral sign or endpoint moment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+topic_list:
+- defect
+relation_list:
+- type: refer
+  target_id: defect-junction-half-diagonal-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+  note: 'Next estimate, paragraph 6: the source uses this result to delimit the remaining estimate.'
+- type: refer
+  target_id: defect-junction-longitudinal-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+  note: 'Next estimate, paragraph 6: the source uses this result to delimit the remaining estimate.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

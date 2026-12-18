@@ -1,0 +1,24 @@
+id: auxiliary-ward-identity
+kind: conclusion
+title: 辅助场的精确 Ward 恒等式
+claim: |-
+  在有限自由图的[精确辅助场表示](field.md#保留原态的精确辅助场)中，$B=bI+\beta A>0$。对任意实矩阵 $M$，光滑柱函数 $F=F(\phi)$ 及其一阶导数至多多项式增长时，$\mathbb E[(M\phi)\cdot\nabla F]=\mathbb E[FW_M]$；$W_M$ 必须采用主稿式 (2) 的完整得分。
+
+  乘积恒等式没有多重翻转余项；势响应与 Jacobian 项仍须保留，$\mathbb EW_M=0$ 不代表 $W_M$ 消失或连续对称性恢复。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-ward.md#exact-linear-change-of-variable
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-auxiliary-ward.md#1-finite-dimensional-identities
+relation_list:
+- type: use
+  target_id: exact-auxiliary-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-ward.md#exact-linear-change-of-variable
+  note: 精确辅助密度及其 Gaussian 尾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

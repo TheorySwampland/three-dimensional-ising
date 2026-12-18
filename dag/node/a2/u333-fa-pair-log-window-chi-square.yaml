@@ -1,0 +1,25 @@
+id: u333-fa-pair-log-window-chi-square
+kind: conclusion
+title: A single far port has a logarithmic-window chi-square IIC rate
+claim: For root zero, n=max(1,floor((log N)^ζ)) and fixed 0<ζ<1/74, sup_(p∉Λ_N)χ²(μ_0p|E(Λ_n) || μ_(0∞)|E(Λ_n))≤C_ζ(log N)^(37ζ−1/2)→0 (50). The finite-source law is the density numerator. Its complete-count density is the same boundary-parity function as in the polynomial bound dμ_0p/dμ_(0∞)≤Cn^37, and χ²≤Cn^37 TV is applied only locally. No global density between the different infinite source sectors is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md#8-a-one-port-chi2-consequence-on-logarithmic-windows
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-growing-window-pair-source-iic.md
+  note: Complete frozen-object check after disclosed pre-freeze contributions by the reviewer to the restricted switch, common submeasure, two-hit calculation, scale inequalities and count kernel; not a separate nonparticipating review.
+relation_list:
+- type: use
+  target_id: u333-fa-pair-growing-window-iic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md#8-a-one-port-chi2-consequence-on-logarithmic-windows
+- type: use
+  target_id: u333-fa-polynomial-local-source-density
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md#8-a-one-port-chi2-consequence-on-logarithmic-windows
+  note: Only its k=1 specialization is used; no unproved odd-k chi-square rate is asserted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

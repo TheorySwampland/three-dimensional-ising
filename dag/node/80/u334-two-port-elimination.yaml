@@ -1,0 +1,21 @@
+id: u334-two-port-elimination
+kind: conclusion
+title: 三度消元双端分量的实际边界二次比较
+claim: 有限零场二体铁磁图中，若每个内部连通分量只接触至多两个边界顶点，且每个双端分量对所查询的不同内部点对可保留查询点和两个端点、逐个消去其余当前度数至多三的点，则非负块满足 Q≤Var(m₁m₂)≤r₁r₂+R²。实际外部图及边界内部耦合任意，仍须是原始零场二体铁磁模型；结论包含满足该条件的有环图。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/boundary-quadratic.md#33-四点铁磁核中的条件协方差比较
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-boundary-quadratic.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/boundary-quadratic.md#33-四点铁磁核中的条件协方差比较
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

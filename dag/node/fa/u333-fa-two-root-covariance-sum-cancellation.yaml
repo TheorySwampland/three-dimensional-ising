@@ -1,0 +1,21 @@
+id: u333-fa-two-root-covariance-sum-cancellation
+kind: conclusion
+title: Uniform cancellation of the two normalized rooted covariances
+claim: Under Q_u, let δ_u=Cov(K_u−1,1_{u↔w}) and q_u=G_uw f_w/f_u∈[G_uw²,1]. The exact relation is δ_u/q_u=Ω_w−Ω_u+α_u. Swapping roots yields δ_u/q_u+δ_w/q_w=α_u+α_w=o(1) uniformly for a fixed odd number of escaping ports (32). This controls their sum under two different source laws, not either covariance separately, and gives no new quantitative odd-source translation modulus.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/deterministic-window-augmentation-modulus.md#7-the-two-rooted-covariances-still-leave-a-signed-difference
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-deterministic-window-augmentation-modulus.md
+relation_list:
+- type: use
+  target_id: u333-fa-critical-augmentation-window-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/deterministic-window-augmentation-modulus.md#7-the-two-rooted-covariances-still-leave-a-signed-difference
+  note: The sum equals the two augmentation gains.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

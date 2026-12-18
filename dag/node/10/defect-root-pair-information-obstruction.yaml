@@ -1,0 +1,21 @@
+id: defect-root-pair-information-obstruction
+kind: conclusion
+title: A dyadic root counterexample to squared-pair information control
+claim: 'The dyadic fair-root coarsening has total unordered squared pair-increment budget exactly two, covariance spectra in \([1/2,3/2]\), uniform one-spin odds between \(1/3\) and \(3\), and the FKG lattice condition, while the complete laws are mutually singular with infinite entropy in both directions. It also admits one equal-allocation coupling of finite cost for every accepted logarithmic weight. Its equality hyperedges are artificial: their conditional colors are not actual independent free pair-Ising laws. The positive ordered pair-Ising Jeffreys comparison sums over changed interaction edges of the full graph and is not replaced by pair responses among remote plane labels.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/majority-root-quadratic-information-obstruction.md#dyadic-counterexample
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/majority-root-quadratic-information-obstruction-review.md
+relation_list:
+- type: rule_out
+  target_id: defect-complete-plane-likelihood-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/query-information-integration-review.md#root-information-and-even-increments
+  note: The excluded shortcut infers complete-observation information control from squared pair increments, uniform finite energy, FKG, and finite weighted coupling costs alone. The counterexample is an artificial equality-hyperedge law, not the actual independent free pair-Ising colors.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

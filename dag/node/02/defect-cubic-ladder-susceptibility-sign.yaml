@@ -1,0 +1,23 @@
+id: defect-cubic-ladder-susceptibility-sign
+kind: conclusion
+title: An admissible cubic ladder has both transported-susceptibility signs
+claim: The reflected six-spin cubic ladder with three rung couplings κ_θ=−β+2βθ, four vertical couplings β=β_c and all omitted couplings zero has complete-plane observation equivalent to its central product Z. Its hidden conditional susceptibility is U_θ(Z)=8β²sech²(κ_θ+ZJ), J=artanh(tanh²β). The difference U_θ(+1)−U_θ(−1) is positive below θ=1/2 and negative above it. Hence D(P_t||P_s) is strictly greater than ∫_s^t(u−s)I_u du for 1/2<s<t≤1 and strictly smaller for 0≤s<t<1/2. The discrepancy divided by (t−s)³ tends to −p_s′[U_s(+1)−U_s(−1)]/6≠0. Failure of the upper bound already occurs on an entirely ferromagnetic interval; this disproves a universal sign removal of the transported correction, not the actual full-critical endpoint entropy target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/cubic-ladder-susceptibility-sign.md#conditional-susceptibility-and-transport
+- research/critical-3d-ising-conformal-limit-defect/msg/cubic-ladder-susceptibility-sign.md#exact-entropy-correction
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cubic-ladder-susceptibility-sign-review.md
+  note: Independent actual-file audit covers all fourteen equations, cubic admissibility, complete-plane observation and the ferromagnetic strengthening.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/cubic-ladder-susceptibility-sign.md#exact-entropy-correction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/cubic-ladder-susceptibility-sign.md#scope
+  note: Dropping the opposite-endpoint conditional-susceptibility integral by a universal favorable-sign assertion on critically dominated cubic backgrounds.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

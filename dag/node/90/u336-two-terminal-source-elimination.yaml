@@ -1,0 +1,25 @@
+id: u336-two-terminal-source-elimination
+kind: conclusion
+title: 双端附着消元的有效耦合与能量插入
+claim: 有限原零场铁磁图每个删去分量至多接 H 两端点，TP5 给有效正二体耦合，TP6–8 给非负有效源和有符号能量系数 ν₁ 的上下界。原 C 不变，m 的保留投影等于有效源部分加必保留能量插入，d及A按α与α²缩放；任意共同观察、所有 Gaussian 时间成立。全 character 系数有2α比较，但不能据此比较真实倒密度后验方差；三点链排除无能量项的 AP 式推广，ν₁≤0仍未证。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md#2-exact-retained-law-and-branch-moments
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-two-terminal-source-review.md
+relation_list:
+- type: use
+  target_id: u336-one-terminal-source-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md
+  note: TP3 使用单端和脱离分量的 AP 系数约定。
+- type: use
+  target_id: u336-gaussian-allocation-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md
+  note: TP21 使用 GA11 源核定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

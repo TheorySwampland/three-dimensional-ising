@@ -1,0 +1,23 @@
+id: u335-lme-moving-entry-leakage
+kind: conclusion
+title: A deleted leaf creates entries absent from the initial mark
+claim: On the finite path 0–1–2 with a=tanh u,b=tanh v∈(0,1), common rate γ>0 and C={0}, (B_C)₁₂=0 but moving Δ_C and H_C have nonzero 12 entries at arbitrarily small fields. Under the same actual Gaussian output, E[R_C⁴|(H_C)₁₂|²]>0 at every t>0 and its t⁻² limit is γ⁴a²b²(4+27a²+4b²); the corresponding Δ limit is γ⁴a²b²(4+3a²+4b²). Thus no componentwise same-entry bound by a finite multiple of |(B_C)₁₂|² survives actual averaging.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/leaf-moving-entry-obstruction.md#1-exact-finite-example-and-the-assertion-excluded
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/leaf-moving-entry-obstruction.md#4-actual-output-and-the-small-time-leakage
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-leaf-moving-entry-obstruction.md
+  note: LME1–LME16; fixed three-site actual small-time scope
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/leaf-moving-entry-obstruction.md#1-exact-finite-example-and-the-assertion-excluded
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/leaf-moving-entry-obstruction.md#1-exact-finite-example-and-the-assertion-excluded
+  note: Rules out a componentwise same-entry actual moving-covariance/Hessian bound by K(t)|(B_C)ij|².
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

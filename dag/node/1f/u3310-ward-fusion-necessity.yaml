@@ -1,0 +1,25 @@
+id: u3310-ward-fusion-necessity
+kind: conclusion
+title: A common Ward amplitude forces nonzero connected fusion
+claim: Assume on the same meshes the target power-kernel two-point limit and one fixed finite nonzero Z_T satisfying the two-leg Ward response. The explicit local-translation test (WM25) then forces a nonzero signed connected four-point fusion pairing in the intervening annulus. A uniformly Hölder angular remainder with exponent γ>3−2Δ cannot provide it; any common radial part cancels exactly in the actual stencil. These are necessary conditions and do not establish Z_T or higher-degree Ward response. They do not establish a non-Gaussian limit tested by fixed Schwartz functions and do not justify exchanging the fusion limit with the field scaling limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md#4-an-explicit-nonzero-source-test-forces-connected-fusion
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-ward-matching-response.md
+relation_list:
+- type: use
+  target_id: u3310-two-leg-wick-suppression
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md
+  note: WM22使用WM20消去Wick部分。
+- type: assume
+  target_id: u3310-gap-two-leg-ward-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md#4-an-explicit-nonzero-source-test-forces-connected-fusion
+  note: 目标两点极限和共同非零Ward幅度仍是假设。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

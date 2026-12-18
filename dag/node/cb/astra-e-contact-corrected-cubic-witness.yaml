@@ -1,0 +1,24 @@
+id: astra-e-contact-corrected-cubic-witness
+kind: conclusion
+title: A contact-corrected cubic witness gives native nonlinear excess
+claim: For a finite observed set containing a nonnegative source support, take complete BSC outputs with squared reliability q∈(0,1), R=(1−q)I+qG, corrected target U_q=(Rw)ᵀσ, and optimal fixed-coefficient predictor ℓ=√q FᵀY. If D^[3] retains only three pairwise distinct observation labels in the original fourth defect, the complete nonlinear excess is at least q³(1−q)²(D^[3])²/[18(wᵀRw)³]. An explicit cubic residual estimator attains this lower bound; the covariance correction is part of the statement. The corresponding lower bounds hold for the complete erasure record against its fixed-coefficient linear predictor and for the Gaussian channel using its exact reliability q_*(s) and ordinary optimal linear predictor. At every sufficiently large critical scale, D_N^[3]≥(1−C_f/χ_N)D_N. Uniformly on fixed compact positive inverse-susceptibility intensity intervals, the excess divided by the original V_N is at least cδ_N². The corrected target depends on the covariance and scale; the unconditional certificate can still vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cubic-nonlinear-excess.md#2-exact-cubic-response-and-a-certified-estimator
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cubic-nonlinear-excess.md#3-complete-erasure-and-gaussian-observations
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cubic-nonlinear-excess.md#4-uniform-removal-of-contact-terms-on-the-actual-critical-lattice
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cubic-nonlinear-excess.md
+  note: Finite exact Gibbs/Walsh checks; Gaussian transfer is the stated analytic argument.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cubic-nonlinear-excess.md#2-exact-cubic-response-and-a-certified-estimator
+  note: §3 采用原 symmetric-channel ordering，benchmark 与 corrected target 保持明确。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

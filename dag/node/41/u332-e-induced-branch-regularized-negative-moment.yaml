@@ -1,0 +1,24 @@
+id: u332-e-induced-branch-regularized-negative-moment
+kind: conclusion
+title: Induced branch negative moments have a precise regularization threshold
+claim: In the same finite graph/source range, sup E[S/(1+b)]^r≤C_r for 0<r<1. For S≥1 the endpoint upper bound is Clog(2+S), and for r>1 it is C_rS^(r−1). Also Elog(1+b)≥log(εS)−γ_E−Ce_w, allowing an infinite positive expectation. Under the original critical full Gaussian law at all real large N, e_NS_N→2^(−3/2), S_N comparable to χ_N and S_N/N^(4/3)→∞; the r>1 moment is bounded above and below by constants times S_N^(r−1), while limsup E[εS_N/(1+b)]^r≤Γ(1−r) for 0<r<1. Whether the r=1 expectation stays bounded or diverges is not settled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-count.md#3-regularized-negative-moments
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-count.md#6-all-real-scale-conclusions-and-the-precise-moment-threshold
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-supplement.md#3-sharper-logarithmic-lower-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-component-branch-count.md
+  note: BN review covers the sharp higher-moment order and the source auditor’s separately acknowledged sharper logarithmic consequence; no endpoint r=1 conclusion is asserted.
+relation_list:
+- type: use
+  target_id: u332-e-induced-branch-scale-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-count.md#3-regularized-negative-moments
+  note: BN13–16 integrate the branch-count Laplace bound with the same scale and original e_w error.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

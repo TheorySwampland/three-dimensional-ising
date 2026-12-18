@@ -1,0 +1,71 @@
+id: base2-plane-rooted-profile-identity
+kind: conclusion
+title: Finite rooted coefficient
+claim: |-
+  Work first in a finite free zero-field pair-ferromagnetic Ising graph \(H\), with finite couplings. Extend every covariance on an induced remainder \(A\) by zero at deleted vertices. For fixed nonnegative observing sources \(u_i\), restricted without retuning, write
+  \[
+  C_A(u,v)=E_A[M_uM_v],\qquad
+  \mathcal D_A(u_1,u_2,u_3,u_4)
+  =-\kappa_{4,A}(M_{u_1},M_{u_2},M_{u_3},M_{u_4}).
+  \]
+  For an alive root \(z\), let \(P_{z,A}=Q_{e_z,A}\) delete the component \(K\) of \(z\) in two independent sourceless currents. The repeated root remains marked. Put
+  \[
+  F_i(z)=C_A(u_i,e_z),\qquad
+  U_{ijk}(z)=\mathcal D_A(u_i,u_j,u_k,e_z),\qquad
+  \Delta C_{ij}=C_A(u_i,u_j)-C_{A\setminus K}(u_i,u_j).
+  \]
+  All these covariance decrements are nonnegative for nonnegative sources. The multivariate real-field replica identity gives
+  \[
+  \boxed{E_{z,A}\Delta C_{ij}=F_i(z)F_j(z),}
+  \tag{1}
+  \]
+  and
+  \[
+  \boxed{
+  E_{z,A}\mathcal D_{A\setminus K}(u_1,u_2,u_3,u_4)
+  =\mathcal D_A(u_1,u_2,u_3,u_4)
+  +2\!\sum_{\{ij\mid kl\}}E_{z,A}[\Delta C_{ij}\Delta C_{kl}]
+  -\sum_{i=1}^4F_i(z)U_{\{1,2,3,4\}\setminus\{i\}}(z).
+  }
+  \tag{2}
+  \]
+  The first sum has the three pairings \(12\mid34\), \(13\mid24\), and \(14\mid23\). To derive these coefficients, use
+
+  There is a stronger identity for a potential coordinate. Fix \(w\ge0\), and abbreviate
+  \[
+  V_A=C_A(w,w),\quad F_A(y)=C_A(w,e_y),\quad
+  U_A(y,z)=\mathcal D_A(w,w,e_y,e_z),\quad
+  U_A^{(3)}(z)=\mathcal D_A(w,w,w,e_z).
+  \]
+
+  \[
+  \boxed{
+  E_{z,A}(\Delta F_A(y))^2
+  +E_{z,A}[\Delta V_A\,\mathbf1_{\{y\in K\}}]
+  =G_A(y,z)U_A(y,z).
+  }
+  \tag{3}
+  \]
+  The second term is nonnegative and must be retained in the exact identity. Deleted \(y\), or an extinct observing source, gives zero throughout.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#finite-rooted-coefficient
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/vacuum-clearing-resolvent.md#2-rooted-mixed-second-loss-identity
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-deletion-iteration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#finite-rooted-coefficient
+  note: 展开原稿明确采用的 multivariate real-field replica identity。
+- type: use
+  target_id: base2-annealed-fourth-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#finite-rooted-coefficient
+  note: mixed annealed contraction 给二次 decrement 控制及 tensor supermartingale。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

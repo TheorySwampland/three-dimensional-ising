@@ -1,0 +1,25 @@
+id: u337-e-radial-susceptibility-squeeze
+kind: conclusion
+title: An explicit radial susceptibility squeeze away from criticality
+claim: In the actual zero-field free radial thermodynamic state, let c_t=(t+1)/(t+6β). For fixed 0≤β<β_c, whenever GW-B holds, c_tχ_β/[1+6β(1−c_t)_+χ_β]≤χ_rad(t,β)≤1/t+((t+6β)/t)χ_β/[1−36β²χ_β/(t+6β)]. In particular χ_rad(t,β)=χ_β+O_β(t^−1). None of these bounds is uniform as β↑β_c.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md#8-an-explicit-susceptibility-squeeze-away-from-criticality
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-gaussian-wells.md
+relation_list:
+- type: use
+  target_id: u337-e-radial-subcritical-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md#8-an-explicit-susceptibility-squeeze-away-from-criticality
+  note: 采用上包络和 finite Ising 扰动的行和控制。
+- type: use
+  target_id: u337-e-radial-bernoulli-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md#8-an-explicit-susceptibility-squeeze-away-from-criticality
+  note: 下界使用 RP39。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

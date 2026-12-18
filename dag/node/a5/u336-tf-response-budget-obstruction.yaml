@@ -1,0 +1,26 @@
+id: u336-tf-response-budget-obstruction
+kind: conclusion
+title: The response budget required at the original Gaussian scale
+claim: At the original Gaussian normalization a=hλ_R=u√q_R, using the flow only through I≥0 gives U=tanh(aD)/a. Whenever sU<1, its MUI critical upper value satisfies U/(1−sU)≥1/a (TF34). If the actual subcritical response instead satisfies M_β(h)≤Ba, then each fixed budget level K must be reached by τ_K/h=O(D⁻¹), and I_β(h)≥[(1/2)log(aD/arctanh(Ba))]_+. These are necessary consequences of the bounded-response premise, not independent lower estimates proving it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-tilted-current-flow.md#7-what-the-flow-does-and-does-not-pay-at-the-original-gaussian-scale
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch22-review-tilted-current-flow.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-tf-positive-field-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-tilted-current-flow.md
+  note: §7 直接采用 TF27 精确积分流。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-tilted-current-flow.md
+  note: 原稿明确采用MUI的实际homogeneous exponent-field规范、6(β_c−β)χ≥1及positive-denominator thermal transfer；并保留各自场窗口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

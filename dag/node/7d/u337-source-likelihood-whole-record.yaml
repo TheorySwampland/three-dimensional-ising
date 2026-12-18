@@ -1,0 +1,29 @@
+id: u337-source-likelihood-whole-record
+kind: conclusion
+title: 整份记录截断消去额外网格对数条件
+claim: SSL31–35、48–52：原律下几乎必停的确定查询树，c=EΣ b_i²≤V_+ 时 Var E(Q²|record)≤16V_+c log(eV_+/c)，c=0 时为零。H2 下 a^{2Δ}E T_a→0 已足以使真实源与原记录的 χ²、KL、TV、响应及所有固定 Lp 差趋零；期望预算不能替代路径预算以声称相同 MGF。未给出匹配可达区分下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#7-whole-record-clipping-a-smaller-expected-budget
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-sparse-source-likelihood.md
+relation_list:
+- type: use
+  target_id: u337-sparse-source-likelihood-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#7-whole-record-clipping-a-smaller-expected-budget
+  note: 原真实似然、反射中心化尾及逐 pin 剪裁跳跃，§7 用整份记录同一截断水平优化。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#7-whole-record-clipping-a-smaller-expected-budget
+  note: §9 采用 BS 的 H2 点态包络。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#7-whole-record-clipping-a-smaller-expected-budget
+  note: §9 采用 WC23–26 的附着卷积界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

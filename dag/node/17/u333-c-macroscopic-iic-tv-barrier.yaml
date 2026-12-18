@@ -1,0 +1,25 @@
+id: u333-c-macroscopic-iic-tv-barrier
+kind: conclusion
+title: Macroscopic windows have a large marked TV error
+claim: For $D_{R,M}=\Lambda_{\lfloor MR\rfloor}$, $M\ge8$, and sufficiently large $R$, the actual augmented law and the specified IIC reference, with unchanged marks and four integer-count vectors, satisfy $\operatorname{TV}(\mathcal A_R|D_{R,M},\mathcal I_R|D_{R,M})\ge1-Ce^{-cM^2}-C/\lambda_R$ (MI11). Keeping only the marks and the two local positive-union components still gives TV at least $1-C/M$ (MI12). These statements concern moving windows and are compatible with fixed-window local limits and one-sided comparison of a particular meeting event. The laws of the complete finite components and the infinite IIC components are mutually singular; the moving-window barriers do not alter the stated fixed-window and one-sided interfaces.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md#5-macroscopic-windows-do-not-have-small-marked-tv-error
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-source-meeting-and-iic-window-boundaries.md
+relation_list:
+- type: use
+  target_id: u333-c-gaussian-component-escape
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md#5-macroscopic-windows-do-not-have-small-marked-tv-error
+  note: CT9 的实际有限源完整分量局限与 IIC 无限根分量作可测区分。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md#5-macroscopic-windows-do-not-have-small-marked-tv-error
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md#5-macroscopic-windows-do-not-have-small-marked-tv-error
+  note: Replacing the missing one-sided meeting comparison by vanishing full marked TV, or marked local-component TV, on the macroscopic CT containment window.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

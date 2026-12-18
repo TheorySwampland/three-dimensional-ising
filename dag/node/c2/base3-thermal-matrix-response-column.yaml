@@ -1,0 +1,22 @@
+id: base3-thermal-matrix-response-column
+kind: conclusion
+title: An exact one-column interpolation
+claim: Toggling one transverse site x identifies the odd kernel as K_o=Q_xK_eQ_x. With F(z,s)=log λ_PF(D_sK_e(e^z)D_s), the exact occupation contrast is p_o′(z)−p_e′(z)=∫_0^zF_{zs}(z,s)ds+F_s(z,z). Its mixed derivatives concern the tilted path, not only its vacuum endpoint. Only z/2≤s≤0 is genuine ferromagnetic column heating; for z≤s<z/2, t_x=t exp(−2s)>1 is not a physical ferromagnetic transmission. Even the physical half need not stay below β_c. The midpoint parity identity does not make the remaining half a vacuum correlation estimate within the original bounded-coupling class. For a finite transverse cylinder, sector convexity gives 0≤−m_{L,z}≤m_L/h+h^(−1)∫₀^h(h−s)p_e″(z+s)ds when z+h<0. If p_e″≤V, this is m_L/h+Vh/2. The vacuum curvature is extensive in transverse area, so this bridge does not give the required area-uniform slope bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#an-exact-one-column-interpolation
+- research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#a-finite-cylinder-bridge-with-its-area-cost
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-thermal-matrix-response-parity
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#an-exact-one-column-interpolation
+  note: 采用同一原 positive parity kernels。
+- type: rule_out
+  target_id: base3-odd-thermal-matrix-element-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#an-exact-one-column-interpolation
+  note: 'Applying the original bounded-coupling vacuum correlation estimate to the full parity interpolation changes its hypotheses: the second half has transmission t_x>1, and even the physical half need not stay below β_c. The midpoint parity identity does not pay that route.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

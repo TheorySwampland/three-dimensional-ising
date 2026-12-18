@@ -1,0 +1,29 @@
+id: u336-raw-product-pool-ceiling
+kind: conclusion
+title: 全原池 raw-product 基线的具体消失上界
+claim: PE4–16 在完整原kernel平均后按raw components写Vk_ij=a_i a_j+Z_ij、Z_ij≥0，并将同一scalar J分成raw-product L和完整enhancement E。对RPF指定parity-measurable 0≤j≤B，既有single-anchor方法与GRM矩给L≤B√376 p^(−2)λ²/V；故同一λ²/V→0族上J−E→0。该具体基线组织不新建whole-pool/four-component机制；N1将其与更早FCC/PCR/QPF准确对齐。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-pool-enhancement/checkpoint-01-exterior-pool-enhancement.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-pool-enhancement/independent-review.md
+  note: PE全稿；另附N1 postfreeze来源比较。
+relation_list:
+- type: use
+  target_id: u336-positive-matrix-scalar-control
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-pool-enhancement/checkpoint-01-exterior-pool-enhancement.md
+  note: PE3–7采用PMS/MPC原product-color polynomial positivity和完整kernel对称性。
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-pool-enhancement/checkpoint-01-exterior-pool-enhancement.md
+  note: PE15采用GRM原root四阶与pool二阶矩，single-anchor后仍保留同一law。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-unit-pool-collisions-and-two-surviving-responses.md
+  note: N1事后来源比较说明PCR更早已有whole-pool两survivor和更宽augmented anchor比较；不倒写为PE冻结稿已读证明前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

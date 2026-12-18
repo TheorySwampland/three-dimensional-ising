@@ -1,0 +1,25 @@
+id: u333-fa-collision-laplace-lower
+kind: conclusion
+title: A finite Laplace lower bound and explicit collision-mass quantile
+claim: On a finite free zero-field Ising graph with nonnegative couplings, use a nonzero nonnegative source f and observer 0≤g≤a₀f. Under the unchanged four-physical-mark collision-conditioned law Q̂_f, let r_g=Φ_g(H)/D and c_g=5a₀F_*. Then 1−E_Q̂f exp(−tM_g)≥(r_g/c_g)(1−exp(−c_gt)) for t≥0 (LQ17). For 0<η<1, Q̂_f(M_g>ηr_g)≥[r_g/(5a₀F_*)](1−η+η log η) (LQ18). The original source experiment is unchanged when g differs from f, and repeated physical marks are retained. The collision law is the original pair-pair experiment conditioned on all four physical marks being connected, with collision normalization D/(2V²). No original collision-mass second-moment budget is assumed, and the auxiliary genuine-deletion semigroup is not identified with that conditioned law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md#4-positive-semigroup-laplace-loss-and-an-explicit-quantile
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md#4-positive-semigroup-laplace-loss-and-an-explicit-quantile
+  note: 只采用 CLK16 第四 Ursell domain 比较，含重复物理标签。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md#4-positive-semigroup-laplace-loss-and-an-explicit-quantile
+  note: 已给完整组件删除 semigroup 与固定尺度律框架；有限实际 fresh remainder 是原输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

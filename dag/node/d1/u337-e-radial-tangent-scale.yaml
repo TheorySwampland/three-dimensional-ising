@@ -1,0 +1,21 @@
+id: u337-e-radial-tangent-scale
+kind: conclusion
+title: The radial first variation grows at the cubic Gaussian endpoint
+claim: For Q_H=β_c(L_lat)_HH, compute the finite-volume Gaussian-source derivative first and then let H increase to Z³ at fixed N. The limit is T_N=(2/g²)Σ_x(Gb_N)_x⁴ with the normalization GC32. More generally, for G=κ⁻¹G_s and Δ∈[1/2,1), T_N=C_ΔN^(3−4Δ)(1+o(1)), where 0<C_Δ<∞. The actual nearest-neighbor Gaussian endpoint has T_N=C_1/2 N(1+o(1)).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-cluster.md#73-a-first-variation-that-grows-on-the-actual-three-dimensional-gaussian-endpoint
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/gaussian-cluster-review.md
+relation_list:
+- type: use
+  target_id: u337-e-radial-positive-fourth-tangent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-cluster.md#73-a-first-variation-that-grows-on-the-actual-three-dimensional-gaussian-endpoint
+  note: 使用 GC25 并保留先体积后尺度的极限顺序。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

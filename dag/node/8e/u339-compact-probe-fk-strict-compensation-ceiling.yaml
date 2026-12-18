@@ -1,0 +1,32 @@
+id: u339-compact-probe-fk-strict-compensation-ceiling
+kind: conclusion
+title: 紧支撑正源的严格 FK 补偿上界
+claim: |-
+  固定非零非负紧支撑平滑 \(f\)，使用 CT1 的同一个常数 \(c_f>0\)。对全部实数 \(N\ge B_f\)，以及全部整数 \(R_{\rm box}\ge L_fN\) 的真实有限自由盒，在该模型的实际源方差下归一化磁化 \(X\) 和普通 FK 簇质量 \(a_C\)，令 \(D=3-EX^4\)。CT1 的 \(k=1\) 给 \(1-E\max_Ca_C^2\ge c_f\)，从而
+  \[
+   E\sum_Ca_C^4\le3-D-3c_f^2\le3-3c_f^2,\qquad
+   \operatorname{Var}\!\left(\sum_Ca_C^2\right)\le2-D-2c_f^2\le2-2c_f^2.\tag{LI5}
+  \]
+  这里 \(D\) 与簇质量属于同一个真实有限模型；没有把有限方差和无限方差混用。该有限结论按 CT 已建立的固定源有限支持分区外极限传到原临界无限自由态，随后才令全部实数 \(N\) 增大。LI5 是 peer CC23 的有限代数与自有 CT1 的原模型尺度下界的拼接，不宣称该源与 Gaussian 源相同。分别控制两个量的上界并不控制 \(D=2E\sum_Ca_C^4-3\operatorname{Var}(\sum_Ca_C^2)\) 的严格正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/late-intake-06.md#5-接自有-ct-的晚到严格上界推论
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-late-intake-06.md
+  note: Recorded PASS only for LI1–LI5 and composition with CT1; no new proof review performed here.
+relation_list:
+- type: use
+  target_id: u339-fk-finite-column-residual
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/late-intake-06.md#5-接自有-ct-的晚到严格上界推论
+  note: CT1 with k=1 supplies r≥c_f under the same actual source variance and all-real scale contract.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/late-intake-06.md#4-已核对的有限补偿不等式
+  note: Explicitly adopts only CC23 finite compensation algebra; no blanket adoption of peer CC6/CC7 or ancestor reread.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

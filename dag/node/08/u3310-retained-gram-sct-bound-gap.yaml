@@ -1,0 +1,22 @@
+id: u3310-retained-gram-sct-bound-gap
+kind: question
+title: The retained Gram stress vector still needs the GT27 bound
+claim: Under GT10, prove limsup_{a↓0,a∈A}Σ_γN_{a,4,+}^γ((H_rec^ε)^γ)≤C_{f,g}|p|R^κ for every sufficiently large fixed R, with κ<2Δ and one common constant. This retains the original spectral cutoff and the complete recentered profile. A compact-source-family conclusion separately needs limsup_a sup_K with common constants. The omitted physical response is paid, so this is weaker than the full AN29 projection requirement, but GT27 itself is unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gram-stress-response.md#5-a-positive-mesh-power-for-the-omitted-part-and-the-remaining-dimension
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#7-failure-boundary-and-remaining-estimate
+topic_list:
+- ward
+relation_list:
+- type: refer
+  target_id: u3310-gram-spectral-power-split
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gram-stress-response.md#5-a-positive-mesh-power-for-the-omitted-part-and-the-remaining-dimension
+  note: GT23–26 pay the omitted physical component.
+- type: refer
+  target_id: u3310-annulus-projected-stress-bound-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gram-stress-response.md#5-a-positive-mesh-power-for-the-omitted-part-and-the-remaining-dimension
+  note: The source explicitly calls GT27 a weaker requirement than AN29 because an orthogonal part has been removed with a proved small contribution.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

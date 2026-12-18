@@ -1,0 +1,25 @@
+id: u335-symmetric-contact-covariance
+kind: conclusion
+title: 中心对称无迹键场的普通协方差接触余项
+claim: 在三维零场最近邻临界无限体积自由 Ising 态中，令 K_i(x)=[B_i(x)+B_i(x−e_i)]/2、Q=PK。Q 的普通协方差乘子满足 ||F(k)−κP||≤C∑_r(1−cos k_r)，κ≥sech⁴(6β_c)>0。进而对任意有限复向量源，|E[overline{Q(h)}Q(g)]−κ〈Ph,Pg〉|≤C D(Ph)^(1/2)D(Pg)^(1/2)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-symmetric-contact.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md
+  note: 采用普通矩阵切片/各向异性方差。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md#2-全柱函数的原生对角正收缩
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md
+  note: 仅采用原生对角正转移，不用后续 law 假设。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

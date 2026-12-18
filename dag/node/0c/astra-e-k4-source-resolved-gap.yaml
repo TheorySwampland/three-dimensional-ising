@@ -1,0 +1,21 @@
+id: astra-e-k4-source-resolved-gap
+kind: conclusion
+title: A homogeneous K4 retains a strict gap after all pairing optimizations
+claim: On homogeneous K4 with t=tanh K∈(0,1), every four-distinct-mark channel has p(t)−c(t)=2t(1−t)^5/[(3t²−2t+1)(1+t²)²]>0. All pairings are equivalent; for arbitrary nonnegative source weights, δ−C_w^sym=δ−C_w=24w₀w₁w₂w₃g²[p−c]/V² (19–20). At t=3/5 and all weights1 the gap is81/118976. Also c/p→1/2 as t↓0 only in the four-distinct-mark channel. This refutes universal equality of the refined certificate with the defect, not a critical-lattice theorem or every reverse modulus.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contact-transport.md#5-a-strict-four-site-gap-that-survives-pairing-optimization
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-resolved-contact-transport.md
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-source-resolved-critical-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contact-transport.md#5-a-strict-four-site-gap-that-survives-pairing-optimization
+  note: Excludes treating refined finite transport as automatically equal to the physical defect on arbitrary graphs; K4 is not a nearest-neighbor cubic subgraph.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

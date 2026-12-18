@@ -1,0 +1,21 @@
+id: u333-bgr-gaussian-root-translation
+kind: conclusion
+title: An exact Gaussian translation fee controls the original root mass
+claim: For $z\in\mathbb Z^3$, set $w^z(x)=w_R(x+z)$ and $A_z=\sum_{x\in K}w^z(x)$. The auxiliary probability $P_R^{[z]}$ changes only the generating prior to $w^z(a)w^z(b)G_c(a,b)/V_R$; the independent target prior and all fixed-mark current/record laws remain original. Its exact likelihood is $\ell_z=dP_R/dP_R^{[z]}=w_R(a)w_R(b)/[w_R(a+z)w_R(b+z)]$, with $E_{P_R^{[z]}}\ell_z^2=e^{2|z|^2/R^2}$ (BGR13). The credited eighth root moment then gives $\|A_z\|_{L^4(P_R)}\le e^{|z|^2/(4R^2)}C_8^{1/8}\lambda_R$ (BGR15). The translated center has the same numerical convolution maximum; its convolution at the old coordinate zero need not equal $\lambda_R$. The actual response, selection and priors are not redefined.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#4-an-exact-gaussian-translation-cost-for-the-original-root
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-review/complete-independent-review.md#1-disposition-exact-object-and-independence
+relation_list:
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#4-an-exact-gaussian-translation-cost-for-the-original-root
+  note: BGR14 applies the existing all-real eighth root moment to the centered translated source.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

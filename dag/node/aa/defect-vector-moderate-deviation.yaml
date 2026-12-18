@@ -1,0 +1,25 @@
+id: defect-vector-moderate-deviation
+kind: conclusion
+title: The full functional moderate-deviation principle
+claim: Let \(\mathsf M_a=\mathsf Z_a/\sqrt{v_a}\), where \(v_a\to\infty\) and \(\sqrt{av_a}\log(e/a)\to0\). Its laws satisfy a full large-deviation principle on \(E=\mathcal H_{-3}\times\mathcal H_{-3}\), with speed \(v_a\) and good rate \(I(u)=\|u\|_2^2/(2\chi)\) on \(L^2(\mathbb R;\mathbb R^2)\), infinite otherwise. The strong-dual inclusion transfers the principle to \(\mathcal S'(\mathbb R)^2\). It holds along the full mesh family and assumes no low-energy asymptotics of the noncontact spectral measure.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/vector-moderate-deviation.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/vector-moderate-deviation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-moderate-deviation.md#statement
+  note: 固定实际向量、Hilbert 规范及 contact χ。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-moderate-deviation.md#statement
+  note: 增长源 square mass 下的 log 与 exponential 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

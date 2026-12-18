@@ -1,0 +1,27 @@
+id: u332-e-massive-green-ratio-boundary
+kind: conclusion
+title: Listed lattice covariance conditions still allow oscillating scale ratios
+claim: 'The constructed translation-invariant unit-diagonal covariance G_* is positive, cubically symmetric, positive definite, and reflection positive for coordinate site/bond and diagonal site reflections. It satisfies the stated MMS/infrared monotonicity and critical lower-bound form. Its exact Gaussian sum H_*(N) is analytic, Laplace completely monotone in 1/(4N²), obeys the sliding upper bound, and has logarithmic exponent 3/2, yet for every λ>1 two subsequences have H_*(λN)/H_*(N)→λ² and →1. Also liminf H_*/N^(3/2)=0 and limsup is infinite, so its Gaussian variance has no finite positive pure-power amplitude. This is a covariance comparison only: no Ising Gibbs specification, unit-spin law, random-current representation or four-point inequality is asserted.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/massive-green-covariance-boundary.md#1-statement-and-the-scalar-input
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/massive-green-covariance-boundary.md#5-two-actual-ratio-limits-rather-than-only-comparability
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-massive-green-covariance-boundary.md
+  note: MG1–MG34 pass in the recorded review with exactly the comparison-kernel scope; the t>0 endpoint correction was incorporated.
+relation_list:
+- type: use
+  target_id: u332-e-scalar-envelope-boundary
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/massive-green-covariance-boundary.md#1-statement-and-the-scalar-input
+  note: The source explicitly adopts the separate EB scalar construction.
+- type: refer
+  target_id: base-binary-normalization-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/massive-green-covariance-boundary.md#6-consequence-for-the-research-route
+  note: The present massive covariance has these explicit endpoint ratio sequences; it is not the existing binary-field periodic comparison result.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

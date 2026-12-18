@@ -1,0 +1,25 @@
+id: u337-e-positive-boundary-thermal-budget
+kind: conclusion
+title: 正边界临界评分预算与真实无限态温度窗口
+claim: 由原临界有限盒定义 Ξ_R=T_R/2+(A_Rm_R+k)ᵀG_R(A_Rm_R+k)。对 0≤2δb_R<1，全正或全负边界 χ²(γ^±_{R,c+δ}‖γ^±_{R,c})≤exp{δ²Ξ_R/[(1−δb_R)(1−2δb_R)]}−1。沿全部大实 N，R_N/N→∞、δ_N√Ξ_{R_N}→0、N³a_{⌊R_N/2⌋}/Γ_N→0 给任意无限上侧 Gibbs 态的整个场、固定阶实 Schwartz 混合矩及有限源整个变换转移。Ξ_R≤54S_R 且≤C[R⁴+R³H_R²]=o(R⁵)，H_R=1+Σ_{j<R}a_j；未给无条件 δR² 无限态窗口。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-score.md#1-新结果及其场论含义
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-score.md
+relation_list:
+- type: use
+  target_id: u337-e-positive-field-composite-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-score.md#1-新结果及其场论含义
+  note: 使用新中心化score与独立Riccati路径控制。
+- type: use
+  target_id: u337-e-infinite-upward-field-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-score.md#1-新结果及其场论含义
+  note: 沿用TL的真实无限态场/尾框架，新的序夹逼仅借正边界likelihood。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

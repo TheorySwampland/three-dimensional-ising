@@ -1,0 +1,21 @@
+id: astra-e-optimal-positive-block-gaussian-completion
+kind: conclusion
+title: A weak positive block average has exact optimal Gaussian completion cost
+claim: Let a finite induced cubic graph have N=2m vertices and a perfect matching with β_e=atanh(tanh²K_e)≥β_min>0. For Y₀=√(τ/N)Σ_iρ_i+Z₀, 0<τ≤2β_min, posterior-FKG Gaussian experiments dominating Y₀ have minimum rank N/2 and minimum trace τN/2, both attained by independent matching-edge readouts √(τ/2)(ρ_u+ρ_v)+Z. Retaining the actually observed Y₀ and appending independent-noise channels requires exactly N/2−1 additional scalar outputs. This is Gaussian degradation/precision dominance and preserves the positive direction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-gaussian-completion.md#3-sharp-result-for-a-homogeneous-weak-block-average
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-gaussian-completion.md#5-checks-and-self-review
+  note: Exact rational matrices check Gaussian completion dominance, ranks, trace, matching contrasts and zero-source support conventions on finite cubic boxes. This is author self-review with finite regression, not independent review.
+relation_list:
+- type: use
+  target_id: astra-e-positive-gaussian-completion-rank-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-gaussian-completion.md#3-sharp-result-for-a-homogeneous-weak-block-average
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

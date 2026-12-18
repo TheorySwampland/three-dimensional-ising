@@ -1,0 +1,22 @@
+id: u337-pk-conditional-gaussian-kernel
+kind: conclusion
+title: Gaussian 两页 law 唯一确定条件概率核
+claim: 定理 PK-C：随机概率测度 M∈P(ℝʳ) 若满足 E[M⊗M]=N(0,[[V,C],[C,V]])，则 0≼C≼V，且 M=N(G,V−C) 几乎处处，G∼N(0,C)。G 就是 M 的条件均值；允许退化矩阵。一般刚性归属 Zheng–Zhou。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#4-gaussian-条件概率核的唯一分解
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
+  note: 冻结 v1 的 PK-C；包括向量与退化矩阵。
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#11-非唯一候选失败与机制边界
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#11-非唯一候选失败与机制边界
+  note: 排除在真实条件概率核类别内，以保持 Gaussian 两页结构的非唯一正条件核反例绕过刚性的路线；不处理只有抽象 likelihood Gram 的更宽类别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

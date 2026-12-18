@@ -1,0 +1,25 @@
+id: u333-fa-deterministic-source-path-transport
+kind: conclusion
+title: Exact deterministic-path source transport and geometric gain
+claim: For a finite walk γ from u to v, retain its traversal multiplicities k_e and normalized falling-factorial tilt T̂_γ=(Z_A/Z_A′)∏_e(n_e)_{k_e}/J_e^{k_e}. With A={u,r}, A′=A△∂k and fixed opposite B={s,t}, (9) gives p_A′−p_A=Cov(T̂_γ,1_{r↔s})−R_γ, 0≤R_γ≤Σ_{z∈Γ∖A′}G_zsG_zt/G_st. Under (10), |Γ_a|≤L/a and separated pair bounds of exponent Δ>1/2 give R_γa=O(a^{2Δ−1}); a one-edge pivotal term is O(a^{2Δ}). Free-box exhaustion precedes the mesh limit. The centered occupation response remains uncontrolled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md#2-path-occupation-identity-and-exact-geometric-gain
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md#3-a-macroscopic-curve-is-asymptotically-nonpivotal-under-a-two-point-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md#4-one-edge-improvement-and-a-closed-walk-consequence
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-current-paths.md
+  - research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md#finite-comparison
+  note: Explicitly adopts the finite source-component ratio and normalized path transport, retaining repeated traversals and the final-law geometric remainder.
+relation_list:
+- type: use
+  target_id: u333-fa-source-cluster-removal-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md#2-path-occupation-identity-and-exact-geometric-gain
+  note: The finite visit bound controls the geometric gain.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

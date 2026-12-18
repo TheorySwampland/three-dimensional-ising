@@ -1,0 +1,51 @@
+id: base-hyperbolic-lift-rp-obstruction
+kind: conclusion
+title: The scalar hyperbolic lift has a negative reflected square
+claim: |-
+  Consider the vertical hyperbolic plane \(x_1=0\), with reflection
+
+  \[
+  \vartheta(z,x_1,x_2,x_3)=(z,-x_1,x_2,x_3).
+  \]
+
+  At a fixed height \(z>0\), set
+
+  \[
+  C_z(t)=\mathbb E[B(z,0)B(z,te_1)].
+  \]
+
+  For \(t>0\), the linear observable
+
+  \[
+  H_t=B(z,te_1)-B(z,2te_1)
+  \]
+
+  uses two bulk points strictly on the positive side. Translation invariance of the covariance along the boundary directions gives
+
+  \[
+  \begin{aligned}
+  \mathbb E[(\Theta H_t)H_t]
+  &=C_z(2t)-2C_z(3t)+C_z(4t)\\
+  &=-\frac{\lambda V}{4z^2}t^2+O(t^4)<0
+  \end{aligned}
+  \tag{17}
+  \]
+
+  for every sufficiently small positive \(t\). Here \(\Theta\) reflects the bulk arguments; all coefficients are real.
+
+  This also violates reflection positivity formulated using compact smooth bulk tests. Fix a small \(t\) for which (17) is negative and replace each point variable by a nonnegative unit-integral mollification supported near that point, wholly within \(x_1>0\). Joint covariance continuity makes the reflected square converge to (17), so it remains negative for sufficiently concentrated mollifiers. Either Euclidean or hyperbolic volume can be used with its corresponding unit-integral normalization; both are preserved by this reflection.
+
+  Thus the scalar bulk lift fails even linear reflection positivity. The original boundary planar reflection positivity does not contradict this: \(K_X(u)>0\) on both sides of every boundary plane, even when \(X\) lies strictly on one side of the corresponding vertical plane. Positive smearing preserves association, but this smearing does not preserve the half-space support algebra required by reflection positivity. The obstruction is present even when the original field is Gaussian and conformally invariant.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/hyperbolic-lift-obstruction.md#a-negative-reflected-square
+- research/critical-3d-ising-conformal-limit/work/hyperbolic-lift-obstruction.md#exact-hyperbolic-covariance
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/hyperbolic-lift-obstruction.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

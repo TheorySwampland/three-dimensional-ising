@@ -1,0 +1,25 @@
+id: u337-e-diffusive-record-scale
+kind: conclusion
+title: 易感率记录尺度上的扩散时间响应界
+claim: 原临界态完整 Gaussian 源的正 heat-bath 时间满足 RS3 的 χ_sqrt(1+t)/χ_floor(N) 上界；对任意 η∈(0,1) 有无界整数记录尺度 N_k，使每个 t_k=o(N_k²) 的早时质量及早时绝对亏损协方差积分趋零。只给子序列，未给原亏损正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md#proposition-rs
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/response-scales-review.md
+relation_list:
+- type: use
+  target_id: u337-e-positive-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md#proposition-rs
+  note: 使用真实正时间边缘。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md#proposition-rs
+  note: 原稿 §2 明确采用该局域修正估计，来源固定提交的原文另见主稿。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

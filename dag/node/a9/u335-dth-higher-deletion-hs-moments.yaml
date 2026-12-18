@@ -1,0 +1,21 @@
+id: u335-dth-higher-deletion-hs-moments
+kind: conclusion
+title: All even deletion tensors have initial original-Gram HS moment bounds
+claim: For the finite adapted original model, T_(r,C)=||D_C^(2r)||²_HS satisfies E_Π₀[T_(r,C)^m T_(s,D)^l]≤A_(r,m)A_(s,l), for integers r,s≥1 and m,l≥0, with the explicit scalar coefficients in DH9 and A_(r,0)=1. In particular E T_(2,C)≤4016. The r=1 pure-trace case is the existing PT result; r≥2 is the new hierarchy. The adopted all-order deletion signs are the internally proved PG/PT premise, not an extension inferred from CJN k=2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-deletion-tensor-hs-hierarchy.md#2-exact-labelled-extraction-of-every-higher-tensor-power
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-deletion-tensor-hs-hierarchy.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-all-component-moments.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-deletion-tensor-hs-hierarchy.md#1-original-finite-model-and-precise-old-premises
+  note: DH5–6明确采用PG10/23及原source-network界；其作用不同于PG末端all-joint-mass theorem，不凭同文件映射成同一结果ID。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

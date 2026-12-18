@@ -1,0 +1,61 @@
+id: base2-rooted-thermal-amplitude
+kind: conclusion
+title: Actual thermal amplitude
+claim: |-
+  This section assumes \(1<p<3/2\). It uses the uniform centered-current and complex insertion estimates already proved in [growing-energy-odd-projection, (12)–(17)](growing-energy-odd-projection.md#centered-count-exponential-moment), with no Gaussian premise. The endpoint is excluded because that proof uses \(2p<3\) in its energy exponential bound.
+
+  More generally, take \(0\le b_e\le B\) supported in \(\Lambda_R\), and put
+  \[
+   Z_R(b)=\chi_R^{-1}\sum_e b_e(\sigma_u\sigma_v-G(u-v)),\qquad
+   U_R(b)=\frac1{\beta_c\chi_R}\sum_e b_e[n_e-\beta_cG(u-v)],
+   \qquad \lambda_R(b)=\mathbf E_c^{0\infty}U_R(b).
+   \tag{16}
+  \]
+  For the genuine additive coupling perturbation \(J_e(\theta)=\beta_c+\theta b_e/\chi_R\), define
+  \[
+   f_R(\theta)=\lim_{|x|\to\infty}
+   \frac{G_{J(\theta)}(0,x)}{G_c(x)},\qquad r_R(\theta)=\log f_R(\theta).
+   \tag{17}
+  \]
+  There is a common complex disk on which these limits exist analytically, \(f_R(0)=1\), and \(f_R,r_R\) and their derivatives on smaller disks are uniformly bounded.
+
+  \[
+   \boxed{
+   f_R'(0)=r_R'(0)=\lambda_R(b),\qquad
+   r_R''(0)=
+   \operatorname{Var}_{\mathrm{IIC}}U_R(b)
+   -\operatorname{Var}_cZ_R(b)
+   -\sum_e\frac{b_e^2\,\mathbf E_c^{0\infty}n_e}
+   {\beta_c^2\chi_R^2}.
+   }
+   \tag{19}
+  \]
+  The last term comes from differentiating the logarithm of the product in (18). Omitting it would substitute an exponential count tilt for the additive thermal path.
+
+  The positive-current projection further gives |r_R″|≤C r_R′log(C₀/r_R′), yielding λ_R→0 if and only if f_R(θ)→1 at any fixed sufficiently small nonzero θ. The quantitative heating/cooling deviation is bounded below by c_sλ_R/log(C₀/λ_R). The associated IIC count-energy/spin-energy variance comparison does not assert either variance vanishes, and the far-source amplitude limit is not a fixed-distance-ratio comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#actual-thermal-amplitude
+- research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#positive-current-projection
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md#centered-count-exponential-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#actual-thermal-amplitude
+  note: 采用统一中心化计数指数矩及复插入。
+- type: use
+  target_id: base2-thermal-bridge-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#positive-current-projection
+  note: 式 (20) 的正投影用于式 (22)–(25)。
+- type: use
+  target_id: base2-rooted-thermal-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#positive-current-projection
+  note: 式 (25) 的单位 profile 衰减下界另用式 (4)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

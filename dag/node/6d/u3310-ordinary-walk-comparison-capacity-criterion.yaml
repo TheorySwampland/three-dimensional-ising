@@ -1,0 +1,29 @@
+id: u3310-ordinary-walk-comparison-capacity-criterion
+kind: conclusion
+title: A subquadratic annealed comparison factor would pay the ordinary capacity route
+claim: Assume the original critical Gaussian amplitude λ_R≥aR² for all large real R. Suppose an unbounded set J of fixed α≥1 admits E V_R(D^(α/R))≤C_*(α)W_R(α/R) for every sufficiently large real R depending on α, with liminf_(α→∞,α∈J)C_*(α)/α²=0. Then A_R(α/R)≤(C/a)C_*(α)/α², so one sufficiently large α can be fixed before R varies to obtain a strict drop and a constant positive native-capacity quantile in the unchanged source/current law. Neither the amplitude nor the actual annealed Ising-to-walk comparison is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#5-a-weaker-sufficient-ising-comparison-with-its-amplitude-premise-explicit
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch23-walk-obstacle-review.md
+relation_list:
+- type: use
+  target_id: u3310-ordinary-walk-obstacle-gaussian-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#5-a-weaker-sufficient-ising-comparison-with-its-amplitude-premise-explicit
+- type: use
+  target_id: u3310-ordinary-obstacle-native-capacity-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#5-a-weaker-sufficient-ising-comparison-with-its-amplitude-premise-explicit
+- type: assume
+  target_id: u3310-ordinary-probe-coulomb-amplitude-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#5-a-weaker-sufficient-ising-comparison-with-its-amplitude-premise-explicit
+- type: assume
+  target_id: u3310-ordinary-ising-walk-comparison-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#5-a-weaker-sufficient-ising-comparison-with-its-amplitude-premise-explicit
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

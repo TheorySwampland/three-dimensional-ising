@@ -1,0 +1,30 @@
+id: u335-mt-tilted-contact-pressure
+kind: conclusion
+title: 真实实倾斜下的正接触压强增量
+claim: 原无迹键源 F_N=M_N+I_N，M_N 为完整奇子格条件预测。对真实倾斜 ν_N^(t,λ)∝e^(tM_N+λI_N)μ，在每个固定实参数紧集，条件方差 V_N 在 L² 中趋于 χ≥sech⁴(6β_c)|u|²||h||₂²>0，且 log μe^(tM_N+λI_N)−log μe^(tM_N)→λ²χ/2。特别 log μe^(tF_N)=log μe^(tM_N)+t²χ/2+o(1)；两项原压强仍可同时发散。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-response.md#4-同实参数的精确-gaussian-压强增量
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-15.md#6-独立复核实际计算与错误记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-review.md
+relation_list:
+- type: use
+  target_id: u335-mt-weak-multibody-dlr
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-response.md#3-未知实压强背景下的接触方差
+  note: MT18 采用 MT8–12 在真实多体倾斜下的局部比较。
+- type: use
+  target_id: u335-rr-odd-decimation-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-response.md#1-原对象及继承的有限格点接口
+  note: 采用 RR42–47 精确条件公式。
+- type: close
+  target_id: u335-rr-tilted-contact-replacement-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-response.md#1-原对象及继承的有限格点接口
+  note: 原文明确指出 RR47 留下的问题并声明本稿回答局部接触替换；不关闭剩余预测压强。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

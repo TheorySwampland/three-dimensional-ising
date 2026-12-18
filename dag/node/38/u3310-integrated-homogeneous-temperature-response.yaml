@@ -1,0 +1,26 @@
+id: u3310-integrated-homogeneous-temperature-response
+kind: conclusion
+title: Fourth deficit controls a finite homogeneous decrease of inverse temperature
+claim: Keep the identical full Gaussian at every β∈[0,β_c]. For every real R≥1, 0<β_*≤β_c and h∈[0,β_*], V_(β_*−h)/V_*≤max{√(ε_*/ε₀),[1+chV_*/(R⁵ε_*^(2/3))]^(-3/7)}, ε_*=D_*/V_*²>0. Hence ε_*≤θ²ε₀ and an allowed h≥C_θR⁵ε_*^(2/3)/V_* imply V_(β_*−h)≤θV_*. The required h must lie in the allowed interval. No infinite-volume differentiability or comparison to correlated vertex deletion is assumed or proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md#1-result-and-its-relation-to-the-original-problem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md#5-actual-temperature-integration-without-an-infinite-volume-derivative
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md#6-the-elementary-nonlinear-integration-step
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch26-native-temperature-review.md
+relation_list:
+- type: use
+  target_id: u3310-homogeneous-source-gram-edge-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md#5-actual-temperature-integration-without-an-infinite-volume-derivative
+- type: use
+  target_id: u3310-fixed-source-fourth-deficit-monotonicity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/it-monotonicity-source-addendum.md#3-exact-application-to-the-it-source-and-its-limit-order
+  note: The separate source addendum explicitly supplies the already used IT24 comparison D_β(w_R)≤D_β*(w_R) at fixed complete source. It changes neither the original mathematical IT freeze nor its original review scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

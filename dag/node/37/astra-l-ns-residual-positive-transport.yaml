@@ -1,0 +1,27 @@
+id: astra-l-ns-residual-positive-transport
+kind: conclusion
+title: 原始 NS 覆盖量的正输运预算
+claim: 在实际残图 H_α、Far={d_α≥3} 上，用原 source w 限制于距两 active pools 的存活图距离≤r 的确定窗口，定义 X_H、X_G 与 K_r=E_QwX_G。RG10 给 K_r≤2δ−s_2+t^(−4r)p^−1√[2(δ−p²q_near)]≤2δ−δ²+t^(−4r)p^−1√(2δ)，并有 δ≥p²t^(8r)K_r²/8。r 在实验前固定，p=t²；不改变原 NS 法，也未证明 K_r 正性。 一般有限自由铁磁残图 H 的非负行测度输运还给 r_+≥C_H(fq_−,gq_+)²/[V_H(fm_−)V_H(gm_+)]。在原稿的临界宏观距离 diffuse 应用中，该下证书本身至多 O(L^(−8))；这不是实际 r_+ 的上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-positive-transport.md#2-原始-ns-的覆盖量及原始预算
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-positive-transport.md#1-有限图正输运
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-positive-transport.md#4-实质限制扩散权重不能免费消除容量费用
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-residual-positive-transport.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-active-pool-defect-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-positive-transport.md#2-原始-ns-的覆盖量及原始预算
+  note: RG9 把 surviving-path 输运下界代入 AB13。
+- type: use
+  target_id: astra-l-ns-macro-endpoint-residual-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-positive-transport.md#2-原始-ns-的覆盖量及原始预算
+  note: RG12 采用 P18 同 regular 窗口与相关下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

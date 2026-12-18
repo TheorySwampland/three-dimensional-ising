@@ -1,0 +1,51 @@
+id: base-weighted-chaos-fourth-stability
+kind: conclusion
+title: Quantitative weighted-chaos fourth stability
+claim: |-
+  Here is a quantitative extension. More generally, assume (3) for an ergodic weighted Gaussian Ornstein–Uhlenbeck generator, so its zero eigenspace consists of constants, and assume \(F^2\) has a finite spectral decomposition supported in \([0,2\Delta]\) for \(-L\). A finite weighted Wick polynomial of weight \(\Delta\) has this property because each Wick contraction removes a nonnegative weight. Write
+
+  \[
+  v=\mathbb EF^2>0,\quad
+  a_\kappa=\|J_\kappa(F^2)\|_2^2,\quad
+  \Gamma(F)=\tfrac12(L+2\Delta)F^2.
+  \]
+
+  \[
+  \begin{aligned}
+  \sum_\kappa\kappa a_\kappa
+  &=-\mathbb E[F^2L(F^2)]
+  =4\mathbb E[F^2\Gamma(F)]
+  =\frac{4\Delta}{3}\mathbb EF^4,\\
+  \kappa_4(F)
+  &=\frac{3}{2\Delta}
+  \sum_{\kappa>0}(2\Delta-\kappa)a_\kappa\ge0,\\
+  \operatorname{Var}\Gamma(F)
+  &=\frac14\sum_{\kappa>0}(2\Delta-\kappa)^2a_\kappa
+  \le\frac{\Delta^2}{3}\kappa_4(F).
+  \end{aligned}
+  \tag{4}
+  \]
+
+  \[
+  \boxed{
+  \left|\mathbb Ee^{itF}-e^{-vt^2/2}\right|
+  \le\frac{\sqrt{\kappa_4(F)/3}}{v}
+  \left(1-e^{-vt^2/2}\right).
+  }
+  \tag{5}
+  \]
+
+  This provides a stable version of the obstruction. If \(F_n\) satisfies these hypotheses and \(\kappa_4(F_n)/(\mathbb EF_n^2)^2\to0\), then the standardized variables converge in law to a standard Gaussian. No common chaos degree or common value of \(\Delta\) is needed for this assertion. Moment convergence still requires separate uniform integrability if the degrees vary.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/handoff-construction-audit.md#quantitative-homogeneous-polynomial-statement
+- research/critical-3d-ising-conformal-limit/handoff/candidate-construction.md#finite-local-wick-polynomial
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/handoff-construction-audit.md#consequence-for-the-active-problem
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-c-vacuum-boundary-set-hit
+kind: conclusion
+title: A finite boundary-set inequality
+claim: Let $G$ be a finite graph with arbitrary nonnegative finite couplings. For $x\notin B$, write $m_G^{B+}(x)$ for the magnetization when all spins of $B$ are fixed plus. Then $Q_G^{00}(x\leftrightarrow B)\le[m_G^{B+}(x)]^2$ (DV4). If $x\in B$, both sides are one under the natural convention; if $B$ is empty, both sides are zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md#2-a-finite-boundary-set-inequality
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-pinning-and-deleted-domain-vacuum-finiteness.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md#2-a-finite-boundary-set-inequality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md#2-a-finite-boundary-set-inequality
+  note: DV5–10 显式采用有限分量因子分解、spin GKS 与有限 switching 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

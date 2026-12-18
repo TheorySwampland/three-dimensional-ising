@@ -1,0 +1,25 @@
+id: u333-fi-sq-matched-triangle
+kind: conclusion
+title: 同一 SQ 的完整 Gaussian 参考无需对数缩小强度
+claim: 原 SQ Gaussian 源校准的三角迹满足 $\operatorname{Tr}A^3\le C\alpha^3$，包含完整源尾和所有重复 sites；对固定允许正逆矩指数及 $\max(r,q)\alpha<1$，完整 matched likelihood 矩与双熵得到尺度统一 $\exp(C\alpha^3)$、$O(\alpha^3)$ 预算。参考 covariance 随尺度变化，不能由普通 $L^2(Q)$ Hermite tail 直接推出 $L^2(p)$ tail。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md#8-the-existing-sq-spatial-input-and-a-triangle-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md#9-fixed-strength-consequence-and-the-precise-remaining-gap
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-moment-budget.md
+relation_list:
+- type: use
+  target_id: u333-fi-matched-likelihood-countable
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md#9-fixed-strength-consequence-and-the-precise-remaining-gap
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md#8-the-existing-sq-spatial-input-and-a-triangle-estimate
+  note: 旧 GLM/SQ 的真实全点 envelope；三角积分取代 square 的 endpoint logarithm。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

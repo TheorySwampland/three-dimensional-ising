@@ -1,0 +1,22 @@
+id: base-current-thermal-avoidance-identity
+kind: conclusion
+title: 热响应是两条原有源 current 的避让和
+claim: 有限自由图上键–自旋对协方差精确等于两个交叉 G 乘积分别乘原 sourced-current 并集避让概率（式 1），重复源按对称差。删去根间单边有精确因子 p_x^u p_y^v；远源极限因子趋 e^{-2β_c}，仅保持已有避让正性，不建立正性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#original-current-identity
+- research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#exact-edge-factor
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#two-distant-insertions
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#original-current-identity
+  note: 精确边因子的临界远源极限采用固定平移相关比。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

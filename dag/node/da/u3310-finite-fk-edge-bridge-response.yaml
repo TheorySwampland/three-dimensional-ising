@@ -1,0 +1,21 @@
+id: u3310-finite-fk-edge-bridge-response
+kind: conclusion
+title: Edge deletion retains an exact factor and a bridge source split
+claim: For a genuine edge e={u,v}, delete e but keep every vertex and other coupling. With t=tanhκ_e, g⁻=G_{H−e}(u,v) and a_e=(1−t²)/(1+tg⁻)², the edge covariance equals a_e times the full F1 decomposition in the deleted-edge FK law. If e is a bridge, it is exactly 2(1−t²)A_eB_e, where A_e and B_e are the actual source potentials on its two sides. Same-side source potential alone cannot ensure a positive response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fk-source-mass-response.md#6-exact-edge-deletion-and-the-bridge-formula
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch50-fk-source-mass-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-fk-pair-source-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fk-source-mass-response.md#6-exact-edge-deletion-and-the-bridge-formula
+  note: F3 applies the arbitrary-pair identity in the actual edge-deleted law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

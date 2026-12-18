@@ -1,0 +1,21 @@
+id: u336-dominant-source-logistic-budget
+kind: conclusion
+title: A dominant original source gives the full binary covariance sign
+claim: If w_o≥Σ_{x≠o}w_x, then q_od(q)≥0, E|d|=s_o and δ≥s_o². Every odd observation h with |h|≤1 therefore has |b_h|≤s_o and Cov(f,g|Y=y)=b_h²−δ≤0. The fixed logistic channel satisfies δ≥b_{1/3}²≥4A/81. This covers any nonnegative source on one or two sites with arbitrary ferromagnetic background interactions. The same conclusions hold under the finite-volume sufficient condition w_o²≥C_o^(2), where C_o^(2) is the doubled-coupling variance on the graph with o deleted. For a general source, let rho_o=E[(q_od)_-] and epsilon_o=E[(X sigma_o)_-]. Then E|d|=s_o+2rho_o, rho_o<=2epsilon_o(F_o+epsilon_o)/C, and b_h²−delta<=4s_o rho_o+4rho_o²−(delta−s_o²) (LC10–11). These retain the residual cost when source dominance fails.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-logistic-source-covariance.md#2-a-dominant-source-gives-the-full-covariance-sign
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch10-logistic-source-review.md
+relation_list:
+- type: use
+  target_id: u336-bounded-logistic-source-signal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-logistic-source-covariance.md
+  note: LC8 使用 LD10 的定量 logistic 信号。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

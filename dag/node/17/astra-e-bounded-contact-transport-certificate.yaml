@@ -1,0 +1,26 @@
+id: astra-e-bounded-contact-transport-certificate
+kind: conclusion
+title: An optimal bounded transport certificate for the fourth defect
+claim: For the original finite full-component law Q, let N(A) be the disjointness neighborhood of a family A. The minimum collision probability over couplings with both marginals Q is d(Q)=max_A[Q(A)−Q(N(A))], and the maximum may be restricted to pairwise intersecting families. The switched subcoupling gives 0≤d(Q)≤δ≤Θ, where Θ is independent augmented collision. The coupling need not be a physical current law. The equivalent bounded-witness dual passes to certified observations; a TV error ε in the law costs at most 2ε. A finite crown gives a strict improvement over the two earlier simple certificates, but this relaxation can still vanish when δ>0 and is not equivalent to non-Gaussianity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#2-an-optimal-bounded-lower-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#4-an-explicit-collective-finite-witness
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#bounded-observable-form
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#3-stability-and-certified-observations
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#6-exact-logical-boundary-and-next-test
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-contact-transport-certificate.md
+  note: Finite exact primal-dual checks.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md#2-a-general-graph-exact-recurrence-and-the-augmentation-correction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#2-an-optimal-bounded-lower-certificate
+  note: 采用原 switched component measure 的 mass 与 dominated marginals，不需要 R-moment 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

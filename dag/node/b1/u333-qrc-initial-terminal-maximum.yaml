@@ -1,0 +1,21 @@
+id: u333-qrc-initial-terminal-maximum
+kind: conclusion
+title: Restoration dominates the maximum initial terminal-component response
+claim: 'At fixed actual completed parity data and residual currents, define $M_T(m)=\max_{C\cap T\ne\varnothing}r_C^H(m)$ and $M_E(m)=\max_{C\cap E\ne\varnothing}r_C^H(m)$ over complete residual raw components, with the original variance denominator. QRC25 gives $r_K^G(N)\ge M_T(m)$. Averaging the genuine queried support bits gives $E_{\rm pad}r_K^G(N)\ge pM_E(m)$, and for the stated actual RPF selectors $\mathcal J\ge p^3E_P[ZM_E]$ (QRC26). The empty trace retains $E=T=\{a\}$. No sum of initial responses is inserted: other component responses may change during fusion, so intermediate responses cannot be replaced by their initial values.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-query-restoration-and-paid-terminal-clearing/qrc-author/query-restoration-variance-and-paid-terminal-clearing.md#5-what-can-safely-be-recovered-from-individual-terminal-components
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-query-restoration-and-paid-terminal-clearing/qrc-review/complete-independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-query-restoration-and-paid-terminal-clearing/qrc-author/query-restoration-variance-and-paid-terminal-clearing.md#5-what-can-safely-be-recovered-from-individual-terminal-components
+  note: QRC24 uses RPF5’s original component-fusion calculation and genuine queried padding.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

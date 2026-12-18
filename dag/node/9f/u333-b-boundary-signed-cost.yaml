@@ -1,0 +1,24 @@
+id: u333-b-boundary-signed-cost
+kind: conclusion
+title: Boundary pairs constrain the signed auxiliary comparison cost and gain
+claim: Keep FNC’s actual first-current augmentation and the same completed weight $Z$. Its identity is $\mathcal R_R=\mathcal C_R+\mathcal M_R+\mathcal Q_R$, with $\mathcal M_R,\mathcal Q_R\ge0$ and the sign of $\mathcal C_R$ retained. BCR27 gives $-\mathcal Q_R\le\mathcal C_R+\mathcal M_R-\mathcal B_R^\partial\le\varepsilon_R$. On the stipulated fixed-$B$, fixed-corridor IRM family with $\delta_R\to0$, the budget $0\le\mathcal Q_R\le c_pB\sqrt{\delta_R}$ yields $\mathcal C_R+\mathcal M_R-\mathcal B_R^\partial\to0$. All three terms must use the same gate if a gate is imposed. No nonnegative comparison cost or positive auxiliary gain or boundary-pair limit is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#8-constraint-on-fncs-actual-auxiliary-gain-and-comparison-cost
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md#1-完整结论与对象
+relation_list:
+- type: use
+  target_id: u333-b-root-boundary-error
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#8-constraint-on-fncs-actual-auxiliary-gain-and-comparison-cost
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-current-fk-completion-and-native-variance-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#8-constraint-on-fncs-actual-auxiliary-gain-and-comparison-cost
+  note: 采用原辅助第一 current 的 C+M+Q 精确恒等式；保留其有符号比较费用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

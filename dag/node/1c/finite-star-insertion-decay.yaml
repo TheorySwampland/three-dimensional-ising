@@ -1,0 +1,32 @@
+id: finite-star-insertion-decay
+kind: conclusion
+title: One-bump corollary for dimension-two mixed insertions
+claim: Let $\mathcal A$ be any set of meshes tending to zero and $b_a\ne0$ be real. Suppose one fixed nonnegative smooth compactly supported bump $f_0$, bounded below by a positive constant on a cube, satisfies $\sup_{a\in\mathcal A}\langle(b_a\sum_x\sigma_xf_0(ax))^2\rangle<\infty$, $a^{5/2}/|b_a|\to0$, and $|b_a|/a^2\to0$. Then every bounded-coefficient family $V^a$ in the six-dimensional star space satisfies, for every fixed compact vector test $h$ and fixed finite family of Schwartz spin tests, $|\langle a\sum_{x,i}h_i(ax)V_i^a(x)\prod_r\Psi_a(f_r)\rangle|\le C[a^{5/4}/\sqrt{|b_a|}+|b_a|/a^2]\to0$. The variance bound, the existence of the target exponent, and the actual virial representation are not established here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md#one-bump-corollary-no-separate-bubble-or-higher-moment-assumption
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md#6-what-follows-and-what-does-not
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md#corollary-61-the-single-second-moment-budget-is-enough
+topic_list:
+- ward
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-virial-transfer.md#7-同批后续单个归一化二阶矩已经支付上述预算
+relation_list:
+- type: use
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md#one-bump-corollary-no-separate-bubble-or-higher-moment-assumption
+- type: use
+  target_id: bump-bubble-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md#one-bump-corollary-no-separate-bubble-or-higher-moment-assumption
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md#one-bump-corollary-no-separate-bubble-or-higher-moment-assumption
+  note: 原稿 §3 的七点星 DLR 分解。
+- type: refer
+  target_id: ward-normalization-obstruction
+  note: 使用限制，不是由七点星结论推出 Ward 残差消失。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

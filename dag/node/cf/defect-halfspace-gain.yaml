@@ -1,0 +1,51 @@
+id: defect-halfspace-gain
+kind: conclusion
+title: Exact finite halfspace-gain example
+claim: |-
+  Take the folded graph \(H=\{(y,z):y,z\in\{0,1\}\}\), with its four nearest-neighbor edges. There are two copies, with spins \(\sigma_{y,z}\) and \(\tau_{y,z}\). Every intralayer coupling is \(\beta>0\), while the four on-site rungs have the precise straight-twist pattern
+
+  \[
+  h_{y,z}=\beta(-1)^y.
+  \]
+
+  This is the fold of the free \(2\times2\times2\) twist box. Let \(a=(0,0)\), \(b=(0,1)\), and \(t=\tanh\beta\). The folded same-layer correlation is
+
+  \[
+  L_\beta(a,b)
+  =\frac{t(1+t^2)(1+3t^2)}{1+2t^2+5t^4}.
+  \tag{1}
+  \]
+
+  The free single layer is a ferromagnetic four-cycle, giving
+
+  \[
+  G^\mathrm f_{H,\beta}(a,b)
+  =\frac{t+t^3}{1+t^4}.
+  \tag{2}
+  \]
+
+  Consequently,
+
+  \[
+  \boxed{
+  L_\beta(a,b)-G^\mathrm f_{H,\beta}(a,b)
+  =\frac{t^3(1-t^2)(1+t^2)(1-3t^2)}
+  {(1+t^4)(1+2t^2+5t^4)}>0,
+  \qquad 0<t<1/\sqrt3.
+  }
+  \tag{3}
+  \]
+
+  This interval contains \(\beta_c(\mathbb Z^3)\) rigorously: ferromagnetic domain comparison gives \(\beta_c(\mathbb Z^3)\le\beta_c(\mathbb Z^2)=\operatorname{arctanh}(\sqrt2-1)<\operatorname{arctanh}(1/\sqrt3)\). No decimal estimate of the three-dimensional critical coupling is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/halfspace-gain.md#exact-finite-example
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/halfspace-gain.md#enumeration-certificate
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

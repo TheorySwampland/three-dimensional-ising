@@ -1,0 +1,29 @@
+id: u3310-one-probe-history-gaussian-criterion
+kind: conclusion
+title: One actual source-pair history budget controls the whole Gaussian conclusion
+claim: For the fixed everywhere-positive probe, use the proper source-pair terminal-history law ν_a and count all queried edges, including zero answers. Under M0 and q_a=a³/|b_a|→0, q_a²N_H→0 in ν_a-probability implies the whole-field Gaussian conclusions of LY. Conversely a non-Gaussian law limit forces positive normalized deleted variance loss and a fixed positive ν_a probability of N_H>c_gq_a⁻². At the target power this is order a⁻²Δ; tightness of aN_H would instead force Gaussian approximation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md#7-the-actual-history-criterion-and-its-inverse
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion-review.md
+relation_list:
+- type: use
+  target_id: u3310-one-positive-probe-gaussian-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md#7-the-actual-history-criterion-and-its-inverse
+  note: LY23–27 apply the whole-field criterion to the actual positive-probe history experiment.
+- type: use
+  target_id: u3310-source-pair-sharp-fourth-deficit-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md#7-the-actual-history-criterion-and-its-inverse
+  note: LY23 explicitly writes the original SP21 identity with W(g²)W(g)² collision remainder in the same source-pair experiment.
+- type: use
+  target_id: u3310-mixed-history-query-dose-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md#7-the-actual-history-criterion-and-its-inverse
+  note: LY23 explicitly adopts SP22 actual queried-edge variance-loss upper bound, retaining every zero query and the fresh deleted free law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

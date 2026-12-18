@@ -1,0 +1,17 @@
+id: astra-e-series-parallel-arbitrary-phase-transfer
+kind: conclusion
+title: Two-terminal series-parallel networks allow arbitrarily many internal phases
+claim: For a positive finite-coupling two-terminal network built with exactly the stated disjoint-interior series/parallel operations, its real-phase internal transfer has M=[[a,b],[conj b,conj a]]. With zero-phase entries A>B>0 and actual endpoint correlation g=(A−B)/(A+B), every real internal phase vector obeys |a|>|b| and |b|/|a|≤B/A=(1−g)/(1+g). There is no limit on phase number, sign or size, and no division by a characteristic-function zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#1-exact-transfer-matrices
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/series-parallel-phase-transfer.md#6-research-verdict-and-verification
+  note: Source reports integer complex transfer and rational phase checks against independent finite spin sums, exact zeros, larger recursive ladders, cactus pairs, certified child modules and phase/addition/cube guards. Numerical unrestricted searches are excluded; no independent review or lattice-wide certification.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u3310-actual-marked-overlap-projection
+kind: conclusion
+title: Slowly smoothed overlap has a positive singly marked projection
+claim: Assume the original all-real-mesh power-kernel two-point limit H2, scalar mixed q/t square factorization δ_a→0, and 1/2<Δ<3/4. There is a deterministic existence-only schedule ε(a)→0 with ε(a)/a→∞ for which the actual overlap mass has limiting moments ℓ>0 and b₀<∞. Its event Y≥ℓ/2 projects to the singly q-source law with liminf probability at least ℓ⁴/(48b₀²)>0. No prescribed power smoothing scale or microscopic collision probability follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/actual-mark-event-transfer.md#4-application-to-amjs-actual-slowly-smoothed-overlap
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch33-actual-mark-event-transfer-review.md
+relation_list:
+- type: use
+  target_id: u3310-actual-marked-event-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/actual-mark-event-transfer.md#4-application-to-amjs-actual-slowly-smoothed-overlap
+  note: AMT23 applies the source-density event bound AMT15.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/actual-mark-event-transfer.md#4-application-to-amjs-actual-slowly-smoothed-overlap
+  note: AMJ15–17 supply the two-marks-per-sector moment-measure limit under H2 and mixed-square factorization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

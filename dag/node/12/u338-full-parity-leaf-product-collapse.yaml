@@ -1,0 +1,28 @@
+id: u338-full-parity-leaf-product-collapse
+kind: conclusion
+title: All parity leaf-products still collapse with the actual normalizer
+claim: For each restoration stage J and block B, retain its actual normalizer Z_{J,B}=∑_{C⊂B}t^{|C|}Ψ_J(∂C). The certificate L_{K,J}(B)=c₀Z_{J,B}^{−1}∑_{∂C≠∅}t^{|C|}m_{K,J}(∂C) uses the current-exterior retained source field times the repaired parity probability (LP9–15). Maximizing over every ordered block partition gives 0≤Lfrak_K≤R_K and E_νLfrak_{K_h}≤min{V,(12c₀/t)F_*²} (LP1,19–21), hence an O(N^{−1}) original Gaussian average. This includes AP’s certificate but bounds only the FKG-factorized leaf products, not the correlated mass/parity expectation or full covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-parity-leaf-product-obstruction-batch-29.md#4-original-histories-gaussian-consequence-and-infinite-passage
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-parity-leaf-product-obstruction-batch-29.md#2-all-parity-terms-give-a-paid-leaf-product-lower-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-parity-leaf-product-obstruction-batch-29.md#3-the-actual-normalizer-pays-the-entire-positive-expansion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-parity-leaf-product-obstruction-batch-29.md#5-what-remains-outside-the-theorem
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-full-parity-leaf-product-batch-29.md
+relation_list:
+- type: use
+  target_id: u338-finite-shift-history-mass-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-parity-leaf-product-obstruction-batch-29.md#4-original-histories-gaussian-consequence-and-infinite-passage
+  note: LP24 retains the original active-endpoint and shift estimate.
+- type: rule_out
+  target_id: u338-original-history-positive-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-parity-leaf-product-obstruction-batch-29.md#5-what-remains-outside-the-theorem
+  note: Changing only block size, parity expansion, actual normalizer or restoration order within the stated FKG-factorized leaf-product construction to obtain macroscopic lower mass.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

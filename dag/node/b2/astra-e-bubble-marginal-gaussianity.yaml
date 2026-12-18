@@ -1,0 +1,23 @@
+id: astra-e-bubble-marginal-gaussianity
+kind: conclusion
+title: Conditional Gaussianity at the three-dimensional bubble-marginal endpoint
+claim: Assume the critical free-state correlation satisfies c_−(1+|x|)^(−3/2)≤G(x)≤c_+(1+|x|)^(−3/2). For four mutually L-separated vertices, D₄ is bounded by C(log L)^(−γ) times the four-point tree convolution, with γ>0. Every fixed nonzero nonnegative compact smooth source has δ_N≤C_f(log N)^(−γ) and converges, after variance normalization, to N(0,1) with all moments. Fixed compact signed tests at scale N^(−9/4) have vanishing mixed Wick errors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bubble-marginal-endpoint-gaussianity.md#1-hypothesis-and-statements
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-bubble-marginal-endpoint.md
+  - research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md#adopted-consequence
+  note: The bounded complete adoption audit covers the three pinned endpoint manuscripts and the repaired all-order input. Conditional endpoint envelope, arbitrary scalar normalization and covariance-convergence limitations are retained.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bubble-marginal-endpoint-gaussianity.md#1-hypothesis-and-statements
+  note: §7 用修正后的正源 all-order deficit；分离四点证明不使用 ADC(6.44)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

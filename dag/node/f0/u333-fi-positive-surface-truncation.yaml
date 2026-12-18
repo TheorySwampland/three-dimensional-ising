@@ -1,0 +1,24 @@
+id: u333-fi-positive-surface-truncation
+kind: conclusion
+title: A low-order positive surface expansion has exponentially small norm
+claim: For a box containing the displayed two-layer patch, let $m_R=R(2R+1)$ and $\varepsilon_\beta=t^4/(1+t^4)$. Uniformly over feasible source-current laws, the upward crossing-source count obeys $\mu_A^\Gamma(|S|<\varepsilon_\beta m_R/2)\le e^{-\varepsilon_\beta m_R/8}$. If $K<\varepsilon_\beta m_R/2$, the squared relative gluing norm of $U_X^{\le K}$ is at most this exponential, and its squared relative approximation error is at least $1-2e^{-\varepsilon_\beta m_R/8}$; the same holds for $V$. This rules out discarding high-order positive surface terms before cancellation, while $PV$ still retains the extensive vacuum factor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#3-a-low-order-positive-surface-expansion-has-exponentially-small-norm
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-boundary-gluing.md
+relation_list:
+- type: use
+  target_id: u333-fi-actual-gluing-norm
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#3-a-low-order-positive-surface-expansion-has-exponentially-small-norm
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-current-boundary-source.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#3-a-low-order-positive-surface-expansion-has-exponentially-small-norm
+  note: 采用旧 parity plaquette-orbit 机制，应用于此真实 normal crossing 源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

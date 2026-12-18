@@ -1,0 +1,24 @@
+id: astra-e-colored-fragment-field-coupling
+kind: conclusion
+title: One fragment-recoloring coupling controls every dominated probe
+claim: For the original finite zero-field ferromagnet, choose disjoint genuine fragments using complete colored geometry and independent randomness, but not the remaining fair spin colors. Independently recolor fragments and put zero at uncovered sites. With w≥0, v=EM_w² and ε=1−EΣ_D(Σ_Dw)²/v, one coupling of both original and reconstructed replicas satisfies E|M_h−Mhat_h|²≤εv for every complex |h_i|≤w_i. Equality holds for h=w, with a source martingale relation. Moreover (1−√(1−ε))²≤W₂²(L(M_w/√v),L(Mhat_w/√v))≤ε, so ε→0 is necessary and sufficient for this scalar reconstruction to converge in W₂.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#2-one-coupling-controls-every-dominated-probe
+topic_list:
+- field
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#6-evidence-and-sources
+  note: Exact integer colored-geometry and independent replica/Bernoulli constructions, inheritance couplings on selected partitions, and sign/parity sums verify finite mixed moments with repeated sites and tau factors; finite Holder checks do not certify all-order or infinite-volume claims.
+relation_list:
+- type: use
+  target_id: astra-e-colored-fk-source-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#1-geometry-missing-variance-and-the-reconstructed-law
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#6-evidence-and-sources
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

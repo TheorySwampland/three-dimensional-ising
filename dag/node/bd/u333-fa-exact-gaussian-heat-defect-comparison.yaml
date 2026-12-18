@@ -1,0 +1,29 @@
+id: u333-fa-exact-gaussian-heat-defect-comparison
+kind: conclusion
+title: The exact localized spatial heat gap is comparable to the original defect
+claim: Retain the full original Gaussian source, V_N, δ_N=−κ₄(M_N)/(2V_N²), ψ_N and A_N(x,y)=√[w_N(x)w_N(y)/(F_N(x)F_N(y))]·[−κ₄(M_N,M_N,σ_x,σ_y)/(2V_N)]. With one fixed cutoff χ equal to one on [−1,1]³ and supported in (−2,2)³, use the Dirichlet spatial heat K_(N,t)=exp(−tN²Δ_D) on [−ceil(3N),ceil(3N)]³. Then c_*δ_N≤h_N(t)=Tr(diagχ_N K_(N,t)diagχ_N A_N)≤C_χt^(−3/2)δ_N for every real N≥1 and 0<t≤1 (GHSC16). The exact identity is h_N=b_N−F_N^heat/2; the smaller energy-certificate bracket g_N=μ_N−C_χt−F_N^heat/2 only satisfies c_*δ_N−C_χt≤g_N≤h_N. No fixed-time positive absolute gap is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#4-the-exact-localized-heat-gap-is-comparable-to-the-full-defect
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#41-exact-gap-versus-the-smaller-certificate-bracket
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-heat-scale-refresh.md#3-reverse-heat-estimate-and-its-precise-time-quantifier
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-heat-scale-bridge.md
+relation_list:
+- type: use
+  target_id: u333-fa-gaussian-global-endpoint-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#4-the-exact-localized-heat-gap-is-comparable-to-the-full-defect
+- type: use
+  target_id: u333-fa-gaussian-defect-law-tails-and-core
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#4-the-exact-localized-heat-gap-is-comparable-to-the-full-defect
+- type: use
+  target_id: u334-full-gaussian-linear-heat
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#1-fixed-sources-and-the-unchanged-model
+  note: The directly credited peer full-Gaussian heat bound and exact b−F/2 identity are the input; GHSC adds the reverse comparison.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

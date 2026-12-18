@@ -1,0 +1,25 @@
+id: u333-c-endpoint-cube-quadratic-window
+kind: conclusion
+title: Endpoint cube windows with arbitrary excess growth
+claim: Fix $C_0\ge1$ and any deterministic $\omega_R\to\infty$. For sufficiently large real R, put $h_R=\log(e+R)$ and $n_R=\lceil R\sqrt{h_R+\tfrac12\log h_R+\omega_R}\rceil$. Uniformly for deterministic finite windows $\Lambda_{n_R}\subset I\subset\Lambda_{\lfloor C_0n_R\rfloor}$, the original omitted-source variance is at most $36(e+R)^{-1}h_R^{-1/2}e^{-\omega_R}$ and the all-strength fourth-moment budget satisfies $6\Theta_Ir_I^2\le C(1+\omega_R)e^{-2\omega_R}\to0$ (TGT13–TGT15). The centered full/support linear-square difference therefore vanishes at all real scales and all finite strengths (TGT16). On exactly the old NQ/LFR SQ branch with $\delta_R\to0$, the same windows give the full-target raw-even quadratic approximation TGT17. There is no upper growth restriction on $\omega_R$, no new scale family, and no claim that the collapse branch exists.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/integer-translation-gaussian-tails-and-cube-windows.md#4-a-paid-logarithmic-endpoint-family-with-arbitrary-excess-growth
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/integer-translation-gaussian-tails-and-cube-windows.md#3-insert-the-tail-into-the-already-paid-actual-predictor-estimate
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-integer-translation-gaussian-tails-and-cube-windows.md
+relation_list:
+- type: use
+  target_id: u333-c-integer-translate-gaussian-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/integer-translation-gaussian-tails-and-cube-windows.md#4-a-paid-logarithmic-endpoint-family-with-arbitrary-excess-growth
+- type: use
+  target_id: u333-c-log-free-predictor-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/integer-translation-gaussian-tails-and-cube-windows.md#3-insert-the-tail-into-the-already-paid-actual-predictor-estimate
+  note: TGT9 explicitly adopts LFR12 without its logarithmic predecessor; TGT16–TGT17 use LFR14–LFR16 on the same original source and branch.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

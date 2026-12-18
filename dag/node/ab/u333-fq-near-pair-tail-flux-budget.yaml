@@ -1,0 +1,26 @@
+id: u333-fq-near-pair-tail-flux-budget
+kind: conclusion
+title: Two normalized budgets for the actual near-pair current tail
+claim: In the actual critical ℤ³ free state, let ρ_M(N)=max_(a≠b∈Λ_M) μ^ab(C_a⊄Λ_N), g_*(M)=min_(a≠b∈Λ_M)G_ab and 𝓕_ab(N)=min_(a∈S⊂Λ_N)Σ_(u∈S,v∉S,u∼v)t_cG^S_auG_vb. Then ρ_M(N)/g_*≤g_*^−1 max_ab[𝓕_ab(N)/G_ab]≤max_ab𝓕_ab(N)/g_*² (15). A separate same-pair augmentation and switch gives ρ_M(N)/g_*≤τ₀₀(N+1−M)/g_*³ (17). Neither has a pair-count union factor. These can replace the quadratic-comparison outer-tail term, but establish no new moving-window flux or vacuum one-arm decay.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md#5-the-actual-critical-near-pair-tail
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md#6-a-separate-reduction-to-a-vacuum-one-arm-event
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-normalized-return-flux.md
+  note: Complete frozen-manuscript check with disclosed prior contribution to the symmetric-difference formulation and leaf-domain exit argument.
+relation_list:
+- type: use
+  target_id: u333-fq-source-normalized-return-flux
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md#5-the-actual-critical-near-pair-tail
+- type: refer
+  target_id: u333-fq-quadratic-annular-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md#5-the-actual-critical-near-pair-tail
+  note: Equation (15) replaces the existing comparison’s outer-tail budget.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u339-trace-collective-response
+kind: conclusion
+title: 保留自旋条件化后的真实集体响应
+claim: S上实际线性磁源X，给定Q补图自旋后条件独立，Y_t=Σb_s tanh(H_s+tb_s)、C_t≤ε=Σb²。真实p″=EπtC_t+VarπtY_t；用冻结Y₀的集体响应亏损与真实亏损之差≤ε，对全部t>0无窗口费用。总四累积量修正包含Cov(Y₀²,C)、Var C、条件三阶及四阶项，全部O_f(χ_N^-1)；未知宏观幅度留在集体Y₀，未删实际边缘倾斜。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/trace-amplitude.md#4-a-collective-response-certificate-with-no-field-window-error
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/trace-amplitude-review.md
+relation_list:
+- type: use
+  target_id: u339-linear-periodic-trace-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/trace-amplitude.md#4-a-collective-response-certificate-with-no-field-window-error
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

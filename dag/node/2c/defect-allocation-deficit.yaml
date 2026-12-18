@@ -1,0 +1,21 @@
+id: defect-allocation-deficit
+kind: conclusion
+title: 强制相邻相反 allocation endpoint 的 strict 因子
+claim: exact folded allocation law、increasing f 要求 a∈A、decreasing g 要求 b∉A 且 ab 为正耦合边时，Efg≤ρ_{a→b}EfEg，ρ<1 为式 (1) 明确 finite-energy/odds 常数；两对不同 required endpoints 给因子乘积。原 folded cubic vector bound 因此改善常数为ρ_*²，未改善 decay exponent 或 inverse-gap endpoint。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/allocation-deficit.md#local-deficit
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/allocation-deficit.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/allocation-deficit.md#local-deficit
+  note: 使用 partition supermodularity、conditional color monotonicity 与已审 folding。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

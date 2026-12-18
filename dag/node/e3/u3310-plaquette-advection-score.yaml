@@ -1,0 +1,21 @@
+id: u3310-plaquette-advection-score
+kind: conclusion
+title: 定向 plaquette 重排的无散度平流响应
+claim: 原临界自旋的有向 plaquette 正逆循环给精确 RN 得分，按 1/(2a²) 组合后对固定重叠 Schwartz 源实现 v_h=(∂_jh)e_i−(∂_ih)e_j 的平流，误差 O(a²+b_a²/a³)（E20–26），前提为原稿(M)统一矩半范数；与旧平移得分的和弱小。任一得分本身未被证明消失，且守恒总自旋的置换不能产生完整 SCT 的 Weyl 乘法项。 其精确 RN 差还满足 ⟨S_(ij,x)F⟩=⟨F(T_πσ)−F(T_(π⁻¹)σ)⟩，给定 plaquette 外自旋后均值为零；这不是非均匀循环保持原 Gibbs 态的声明。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/exchange-stress.md#5-定向-plaquette-重排补入无散度平流
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-exchange-stress.md
+relation_list:
+- type: refer
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/exchange-stress.md
+  note: (M)可由单bump统一二阶前提支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

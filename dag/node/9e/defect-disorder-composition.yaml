@@ -1,0 +1,18 @@
+id: defect-disorder-composition
+kind: conclusion
+title: Composition of finite Ising disorder costs
+claim: |-
+  Let G be a finite undirected graph with free spins, zero field and finite nonnegative coupling magnitudes. For sign fields η,θ, write R_η=Z_η/Z₊ and F_η=−log R_η. Then R_ηθ≥R_ηR_θ, F_ηθ≤F_η+F_θ, and |F_η−F_θ|≤F_ηθ. Equivalently, a sign change θ in any signed background satisfies |log(Z_ηθ/Z_η)|≤F_θ, with cost measured in the unfrustrated model of the same magnitudes and no R_η⁻¹ factor. For fixed sign field, F_η is nondecreasing in each magnitude, so magnitudes bounded by β may be replaced by homogeneous β on the same graph.
+
+  The function d(η,θ)=F_(ηθ) is a gauge-invariant pseudometric on sign fields; when every magnitude is strictly positive, it vanishes precisely for equal gauge classes. Finite sign modifications pass to the canonical state at β≤β_c. At criticality the exact background-independent comparison |log μ_κe^(−2Σ_(e∈D)κ_eσ_e)|≤F_(β_c)^f(D)=F_hom(L(D)) transfers the already established planar and nonplanar closed-flux upper bounds. Only the finite modification D is required to have finite support.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md#finite-theorem
+- research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md#composition-and-magnitude-comparison
+- research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md#finite-sign-flips-in-infinite-volume
+- research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md#uniform-critical-geometry-comparison
+topic_list:
+- defect
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

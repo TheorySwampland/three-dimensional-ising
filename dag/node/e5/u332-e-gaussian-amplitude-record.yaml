@@ -1,0 +1,21 @@
+id: u332-e-gaussian-amplitude-record
+kind: conclusion
+title: A Gaussian amplitude past-record bound
+claim: For a>1, define M_a(N)=max_{1≤R≤N}H_R/R^a and D_a(N)=N^aM_a(N)/H_N. At all sufficiently large real N, I_N≤C_aD_a(N)¹ᐟᵃ and H_N^(2a−1)M_a(N)≥c_aN^(2a). At a=3/2, y_N=H_N/N³ᐟ² satisfies y_N² max_{1≤R≤N}y_R≥c>0. Any maximizing scale obeys R_a(N)≤C_aH_N²/N²; for 1<a<2 it also obeys R_a(N)≥c_a[N^{2a}/H_N^(2a−1)]^{1/(2−a)}.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-amplitude-record.md#1-native-quantity-and-statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-amplitude-record.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-memory.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-amplitude-record.md#1-native-quantity-and-statement
+  note: RE4–5采用真实Gaussian inverse-radius memory输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: u335-b29-relative-cyclic-response
+kind: conclusion
+title: 受限单环与cactus上的相对响应和立方预测器迁移
+claim: 对 UR、CA 已证明的观测范围并加 ρ≤1，原模型的 c(t)J≤N(t)/(t³V)≤U(t)J、可观测立方预测器相对误差及同噪声三阶近似，与已付有限树结果完全相同。精确约化保持 M、L、H_t 及 VJ，而不要求约化源方差等于原 V；收敛对整个所述有环图类一致，允许 J→0。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-29.md#6-新短推论相对响应与可观测立方预测器的精确迁移
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-29.md
+  note: B29.11–15及一致性、共同耦合与退化处理的完整独立短审；不是UR/CA/TP整稿新增票。
+relation_list:
+- type: use
+  target_id: u335-b28-relative-tree-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-29.md#6-新短推论相对响应与可观测立方预测器的精确迁移
+  note: B29.11–15将B28.10–12经精确约化迁移。
+- type: use
+  target_id: u335-ur-unicycle-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-29.md#6-新短推论相对响应与可观测立方预测器的精确迁移
+  note: 只在UR所述保留集和原观测范围迁移。
+- type: use
+  target_id: u335-ca-cactus-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-29.md#6-新短推论相对响应与可观测立方预测器的精确迁移
+  note: 只在CA的三port条件保留集迁移，保留原VJ。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

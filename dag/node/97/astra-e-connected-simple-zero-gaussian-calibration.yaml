@@ -1,0 +1,22 @@
+id: astra-e-connected-simple-zero-gaussian-calibration
+kind: conclusion
+title: Connected finite Ising sources may have simple zeros escaping to infinity
+claim: For the n-spin path with every J_n=e^(−n)>0 and unit source, the normalized source generating functions converge locally uniformly to e^(z²/2), all fixed absolute moments converge, and the own-variance defect vanishes. Every finite zero is simple but every standardized zero leaves any fixed compact disk. This changing-coupling calibration is not the original critical model and shows that finite simplicity plus the exact replica identity alone does not force a defect floor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md#connected-gaussian-calibration
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md#7-verification-and-scope
+  note: Source reports full Laurent coefficient comparisons between independent spin laws and an unchanged untruncated current oracle, exact gcd/leading-derivative checks and signed imaginary phases. Exploratory floating LP is explicitly excluded from theorem evidence; no independent review is claimed.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md#connected-gaussian-calibration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md#connected-gaussian-calibration
+  note: Excludes inferring a uniform standardized first-zero bound or positive defect solely from finite connectedness, simplicity and the replica identity; the actual critical model is not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

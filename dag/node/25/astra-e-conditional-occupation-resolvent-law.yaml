@@ -1,0 +1,21 @@
+id: astra-e-conditional-occupation-resolvent-law
+kind: conclusion
+title: A fixed Gaussian candidate sequence uniquely determines restricted occupation
+claim: Assume the stated3/2<a<2 diagonal-cell kernel envelope, locally uniform separated covariance limit C, uniform u_N→u=C*f, V_N→V>0, and local spin-field convergence with all mixed smooth moments to a centered Gaussian field. On a fixed bounded Jordan region D inside a positive source halo, put T_g=√g C_D√g, v_g=√g u. The cell-spread μ_N converges along that entire candidate sequence to the unique law with E exp(−μ(g))=1−V^−1⟨v_g,(I+T_g)^−1v_g⟩=⟨f,C_gf⟩/V, C_g=C−C√g(I+T_g)^−1√gC (11–13). Its kth moment measure is V^−1Σ_(π∈S_k)u(x_π1)∏_(j<k)C(x_πj−x_π(j+1))u(x_πk)∏1_Ddx (14). Exponential mass bounds pay all fixed moments and the Jordan boundary has zero mass. The scalar atom/exponential mixture can depend on g. This is occupation-law uniqueness under an assumed spin sequence, not uniqueness of a spin limit or path convergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-occupation-resolvent.md#4-laplace-functional-and-uniqueness-of-the-occupation-law
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-occupation-resolvent.md
+relation_list:
+- type: use
+  target_id: astra-e-colored-source-occupation-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-occupation-resolvent.md#4-laplace-functional-and-uniqueness-of-the-occupation-law
+  note: Uses the finite identity and justified background replacement before division by the nonzero Gaussian determinant.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

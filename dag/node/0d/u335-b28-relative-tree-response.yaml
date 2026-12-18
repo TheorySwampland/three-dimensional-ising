@@ -1,0 +1,26 @@
+id: u335-b28-relative-tree-response
+kind: conclusion
+title: 有限树上一致三阶响应与相对立方预测器
+claim: 对满足 qF≤w、ρ≤1 的有限铁磁树及任意观测限制，c(t)J≤N(t)/(t³V)≤U(t)J，其中 U(t)=(1+6√t)²/(1−t)³，c(t)=(1−t)²/[(1+t)³+2t³]。实际可观测校准立方预测器误差≤[U(t)−c(t)]t³VJ；在同一自旋／噪声联合律中，归一化残差趋近相应纯噪声三阶 Hermite 多项式。收敛对整个所述模型类一致，允许 J→0，不断言固定极限分布。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-28.md#7-新组合推论一致三阶响应与相对立方预测器
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-28.md
+  note: B28.10–12及全部未编号推论的完整独立短审；不是TM/TP/CV整稿新增票。
+relation_list:
+- type: use
+  target_id: u335-tp-general-tree-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-28.md#7-新组合推论一致三阶响应与相对立方预测器
+  note: B28.10–12将TP实际预算与CV下界/指定立方统计量组合。
+- type: use
+  target_id: u335-cv-fixed-strength-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-28.md#7-新组合推论一致三阶响应与相对立方预测器
+  note: 明确采用CV22及CV16/21。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

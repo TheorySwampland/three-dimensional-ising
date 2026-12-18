@@ -1,0 +1,24 @@
+id: base-source-zero-ordering
+kind: conclusion
+title: Ordered Lee–Yang zeros under source comparison
+claim: For finitely supported nonzero nonnegative weights w, let S_w=Σw_xσ_x and enumerate the positive imaginary zero distances ρ_j(w) of E exp(zS_w), with multiplicity. The weighted canonical product has 2Σρ_j(w)^(−2)=Var S_w. For 0≤w≤v, every unnormalized zero distance is ordered as ρ_j(v)≤ρ_j(w).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md#ordered-zero
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md#geometric-scale-and-scope
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/lee-yang-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md#ordered-zero
+  note: 采用有界源的正零点规范乘积。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md
+  note: 后续无限态简单根及严格排序。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

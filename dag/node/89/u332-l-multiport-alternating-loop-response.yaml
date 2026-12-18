@@ -1,0 +1,24 @@
+id: u332-l-multiport-alternating-loop-response
+kind: conclusion
+title: A common alternating-loop normalizer pays a joint multiport response
+claim: On a finite zero-field pair ferromagnet, take nonempty S, its full induced complement D, distinct actual cut edges p_i a_i (physical endpoints may repeat), and 0≤t_i≤tanh J_i. Set D(t)=E_D E_S∏_i(1+t_iσ_piσ_ai), and N₂=Σ_(i<j)t_it_jG_S(p_i,p_j)Cov_D(X_fD²,σ_aiσ_aj) for f≥0. The true surviving-pair loss d_H,S(f)≥N₂/D(t). Define zero-index-diagonal matrices A_ij=√(t_it_j)G_S(p_i,p_j), B_ij=√(t_it_j)G_D(a_i,a_j). When spr(AB)<1, L=½Σ_(k≥1)Tr((AB)^k)/k gives 1≤D(t)≤e^L=det(I−AB)^(-1/2), hence d≥e^(−L)N₂ (MP6–MP10). These matrices are not asserted PSD. For base q_i≤tanh J_i and ζ₀=spr(A₀B₀), γ=(1+ζ₀)^(-1/2) always yields the valid score c_loop=γ²e^(−L_γ)N₂(q)≤d. It passes to each fixed finite subcritical lattice hole and fixed nonnegative ℓ¹ source. Multiple ports in one actual complement component share this one denominator.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md#1-the-exact-normalized-finite-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md#2-a-complete-normalizer-bound-from-two-labelled-pairings
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md#3-a-comparison-that-is-admissible-for-every-finite-hole
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md#4-fixed-finite-hole-passage-with-a-full-summable-source
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-multiport-wick-loop-normalizer-and-response.md
+relation_list:
+- type: use
+  target_id: u332-l-full-hole-boundary-response-density
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md#6-source-use-bounded-comparison-and-remaining-scope
+  note: MP1–MP6 use the exact true-hole marginal interface, rederived for reduced cut couplings.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

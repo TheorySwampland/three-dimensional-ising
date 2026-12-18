@@ -1,0 +1,21 @@
+id: u3310-source-preserving-current-fusion
+kind: conclusion
+title: Source-preserving currents for angular fusion
+claim: Under one fixed pair of current laws with sources (∅,{y,z}), each two-edge fusion path gives −u₄(r,s,y,z)/2=G(y,z)E[W_γH_γ]. Changing the fusion direction does not move the external sources or change the Gibbs state. The angular expression retains both a signed occupation covariance and a signed joint two-edge-deletion term; a separate bounded parity projection represents the full tensor at its actual centers. A nonzero joint cut requires N_e=N_f=n_e=n_f=1 and m_e=m_f=0. The full projection keeps the corner-source XOR and the exterior parity bias; mixing internal cycles alone cannot alter that fixed exterior bias.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/current-fusion-response.md#2-two-edge-insertion-with-fixed-external-sources
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-current-fusion-response.md
+relation_list:
+- type: use
+  target_id: u3310-two-leg-wick-suppression
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/current-fusion-response.md
+  note: 使用WM同一实际角向张量与连通通道，完整parity表示仍须另减Wick。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u332-e-critical-regular-annulus
+kind: conclusion
+title: Critical regular annuli above the three-halves threshold
+claim: For every fixed γ>3/2, there are c_γ,C_γ>0 and N_γ such that all integers Q≥N_γ and r≥1 with r^γ≤Q admit at least c_γ log(Q/r) regular dyadic radii in [r,Q/2] (Theorem 1, RA1). Regularity means the four stated annular comparability, relative finite-difference, susceptibility-increment and far-field drop properties, with common constants. Any fixed separation factor F>1 permits a subset of c_{γ,F}log(Q/r) radii. No assertion is made at γ=3/2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-regular-annulus.md#1-statement-and-exact-native-input
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-critical-regular-annulus.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-regular-annulus.md#1-statement-and-exact-native-input
+  note: RA2 使用已采用的严格 susceptibility 增长。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

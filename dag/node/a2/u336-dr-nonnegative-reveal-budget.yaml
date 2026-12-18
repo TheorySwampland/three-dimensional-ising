@@ -1,0 +1,26 @@
+id: u336-dr-nonnegative-reveal-budget
+kind: conclusion
+title: 归一化磁化率的非负双指标与 reveal 预算
+claim: DR18–28：actual rooted disagreement law 的 F_y 增、T_z 减，J(y,z)=−Cov(F_y,T_z)≥0；两指标和有限，𝒟=[χ/(1−M²)]⁻¹ΣJ，与 TF 流准确一致。每J具有 exhaustive nonnegative Doob reveal，任何有限 endpoints/field probes/reveal prefix 给下界；该等式不把两种测度的成员事件认同。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md#6-an-exhaustive-nonnegative-reveal-budget-and-its-finite-prefix-lower-bounds
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch24-review-disagreement-response.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-dr-positive-field-domain-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md
+  note: DR26 需 DR15 完整条件乘积识别来消去终端 residual。
+- type: use
+  target_id: u336-tf-positive-field-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md
+  note: DR20–23 使用 TF tail budgets 合法通过双和并认同物理导数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

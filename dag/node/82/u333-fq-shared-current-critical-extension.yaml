@@ -1,0 +1,30 @@
+id: u333-fq-shared-current-critical-extension
+kind: conclusion
+title: Critical free exhaustion of the shared-current and vacuum-switch laws
+claim: The finite SC probability and component-measure identities and the normalized VS obstruction identities extend to the actual critical free nearest-neighbor Ising state on ℤ³ for every fixed nonzero nonnegative ℓ¹ source, including the complete Gaussian source at every fixed real scale R>0. The extension preserves the two independently sampled physical source pairs, the shared sourced color and the declared mixed-domain vacuum auxiliary law. Fix finite source support and all physical marks, take genuine free outer boxes, and only then remove the source cutoff at fixed R. No uniform estimate in moving marks or R, or infinite-volume unnormalized partition determinant or Taylor series, is asserted. The complete shared three-current record, the measures $\nu_2,\nu_3,\nu_4$, their affinity and bounded costs pass through TV, with the two original source-pair cutoff error exactly $1-(V_M/V)^2$. The fixed-hole vacuum is constructed by conditioning on a positive-probability zero-edge event; the VS mixed-domain obstruction $h$ passes to the limit, and the two auxiliary-copy events retain masses $\varepsilon_C$, $\mathcal D_C$ and $A-\delta$. This is not TV convergence of the complete infinite current law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-critical-passage.md#1-result-adopted-inputs-and-order-of-limits
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-critical-passage.md#5-the-punctured-vacuum-law-and-the-actual-vs-obstruction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-critical-passage.md#6-removing-the-gaussian-source-cutoff-after-the-outer-limit
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-shared-current-critical-passage.md
+relation_list:
+- type: use
+  target_id: u333-fq-shared-source-avoidance-affinity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-critical-passage.md#4-the-complete-avoidance-measures-and-their-affinity-pass
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-critical-passage.md#1-result-adopted-inputs-and-order-of-limits
+  note: FE任意两个固定偶源的完整记录通行。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacuum-domain-switch-and-avoidance-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-critical-passage.md#5-the-punctured-vacuum-law-and-the-actual-vs-obstruction
+  note: 保持VS声明的mixed-domain vacuum辅助律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

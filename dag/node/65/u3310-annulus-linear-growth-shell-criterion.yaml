@@ -1,0 +1,21 @@
+id: u3310-annulus-linear-growth-shell-criterion
+kind: conclusion
+title: A mesh-first linear radius stress bound pays the signed shell
+claim: Under M0 and the pointwise-power premise AN10, the additional bound limsup_{a↓0}Σ_γ‖θγS_{a,R}^γ‖_θγ≤C|p|R implies signed shell decay O(R^{1−2Δ}) for every fixed field monomial and characteristic source. Fixed-degree projected bounds give only the corresponding fixed degrees. For the complete recentered two-field profile, AN29's four-source-derivative projected norm bound CR^κ with κ<2Δ suffices, preserving lim_{R→∞}limsup_{a→0}. These stress bounds are unproved additional hypotheses.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#6-natural-order-sufficient-conditions-and-exactly-what-they-buy
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-annulus-source-propagator-gain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#6-natural-order-sufficient-conditions-and-exactly-what-they-buy
+  note: AN27–29 apply the already established source-side propagator estimates.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,39 @@
+id: base2-posterior-fkg-recovery
+kind: conclusion
+title: Finite posterior recovery comparison
+claim: |-
+  Let \(P\) be a ferromagnetic pair-Ising law, allowing arbitrary external fields and hidden spins. The same argument applies to a free infinite-volume law by exhaustion. Let a real observable \(F\) depend on finitely many spins indexed by \(J\), and suppose
+  \[
+   |F(\sigma^{i,+})-F(\sigma^{i,-})|\le2\ell_i,
+   \qquad \ell_i\ge0,\quad i\in J.
+   \tag{1}
+  \]
+  Observe every site with \(\ell_i>0\) through
+  \[
+   Y_i=\sqrt{s_i}\,\sigma_i+\xi_i,\qquad s_i>0,
+   \tag{2}
+  \]
+  with independent standard Gaussian noises. Extra observed coordinates are permitted. Put \(A=\sum_{i\in J}\ell_i\sigma_i\), omitting zero coefficients.
+
+  \[
+   \boxed{\quad
+   E_P\operatorname{Var}_P(F\mid Y)
+   \le E_P\operatorname{Var}_P(A\mid Y)
+   \le E_P(A-\widehat A)^2
+   =\sum_i\frac{\ell_i^2}{s_i}.
+   \quad}
+   \tag{4}
+  \]
+  No bond-covariance inequality under signed fields is used. The finite lemma needs neither a critical covariance estimate nor a Gaussian scaling hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction.md#finite-posterior-comparison
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction-review.md#posterior-comparison
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

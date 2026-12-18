@@ -1,0 +1,22 @@
+id: u337-pf-nonlinear-space-frame-obstruction
+kind: conclusion
+title: The entire original nonlinear boundary space has undetected vectors
+claim: 'At each fixed mesh, the finite separated three-pin family has no positive lower-frame bound on H_nl={F∈L²(B): F is odd under global flip and F⊥L}. The original finite-energy weights give arbitrarily large finite-dimensional subspaces of H_nl, and there is F_a∈H_nl with ||F_a||₂=1 and A_aF_a=0. The vector may depend on mesh and need not arise from a positive bulk linear source.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#51-failure-on-the-entire-original-nonlinear-boundary-space
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-pin-frame.md
+  note: Author v2, PF36–PF39; exact null vectors in the actual original weighted space.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#51-failure-on-the-entire-original-nonlinear-boundary-space
+  note: Rules out a lower-frame theorem for every original nonlinear boundary vector as a route to the source-specific reconstruction; it leaves the actual predictor family open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

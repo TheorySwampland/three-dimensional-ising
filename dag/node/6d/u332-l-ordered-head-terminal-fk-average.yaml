@@ -1,0 +1,24 @@
+id: u332-l-ordered-head-terminal-fk-average
+kind: conclusion
+title: The terminal-block reduction leaves the original cavity head and root-mass bias intact
+claim: With the full pruning order and every later-seed deletion W_i retained, let H_head(U,t) be the OCB first-exit flux summed only over indices before the terminal block. Then actual infinite double-vacuum crossing obeys P(U↔O_t)≤H_head+ε_t (TSB11). Omitting terminal rows does not permit removing their vertices from any head W_i or bounding the omitted flux terms by ε_t. For original mass-biased free FK K in B_T, t=floor T, set BAD={K⁺⊄B_(t−1)} and on GOOD minimize the head flux to h_T(K). Then Q_(R,T)=E_νq_T(K)≥1−ν(BAD)−E_ν[1_GOOD min{1,h_T(K)}]−ε_t (TSB15), retaining BAD at unit cost and no renormalization of GOOD. Also ν(|K⁺|≤k)≤k/χ_(R,T)^f; the no-head sector need not have useful biased mass.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#6-the-ocb-head-keeps-every-original-deletion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#7-the-original-fk-root-mass-average
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-terminal-seed-block-reduction.md
+relation_list:
+- type: use
+  target_id: u332-l-ordered-terminal-block-negligibility
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#6-the-ocb-head-keeps-every-original-deletion
+- type: use
+  target_id: u332-l-ordered-seed-cavity-first-exit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#6-the-ocb-head-keeps-every-original-deletion
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

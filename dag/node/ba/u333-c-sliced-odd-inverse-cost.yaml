@@ -1,0 +1,28 @@
+id: u333-c-sliced-odd-inverse-cost
+kind: conclusion
+title: Actual inverse-cost amplitude of the sliced odd trial
+claim: In the original full-Gaussian NS completed mismatch measure $d\mathfrak F_R=j_\beta d\mu_R$, with mass $\mathcal M_R\le3$, keep ST's one-vertex-per-slice positive trial and its true residual covariance cost $C_\beta$. For $b_R^{\rm slice}=\int C_\beta^{-1}d\mathfrak F_R$, fixed $1<p<2$, $r=1-1/p$, and finite original initial moment $B_{p,R}=\|\xi\|_{L^p(P_R)}$, STA10 gives $b_R^{\rm slice}\le\min\{\mathcal M_R,\mathcal M_R(2MR+3)\lambda_R^2/V_R+B_{p,R}(C_{\rm CT}/M)^r\}$ for every real $M\ge4$. On a family with uniform $B_p$, putting $x_R=\lambda_R/R^2$ gives $b_R^{\rm slice}\le K_p\min\{1,x_R^{(p-1)/(2p-1)}\}$ (STA12). Thus $x_R\to0$ makes this score vanish; the actual $x_R\to0$ is not proved. The separate pure-power second-moment premise with $1/2<\Delta<1$ gives the conditional rate STA17, on that same inverse-mesh family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-inverse-cost-of-the-sliced-odd-trial.md#2-a-fixed-radius-bound-on-the-inverse-actual-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-inverse-cost-of-the-sliced-odd-trial.md#1-original-completed-measure-and-the-precise-trial
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-inverse-cost-of-the-sliced-odd-trial.md#3-family-consequence-and-optimization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-inverse-cost-of-the-sliced-odd-trial.md#5-a-conditional-consequence-of-the-original-pure-power-second-moment
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-inverse-cost-of-the-sliced-odd-trial.md
+relation_list:
+- type: use
+  target_id: u333-c-gaussian-component-escape
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-inverse-cost-of-the-sliced-odd-trial.md#2-a-fixed-radius-bound-on-the-inverse-actual-cost
+  note: STA7 adopts the original complete-component CT escape bound in the actual completed-measure transfer.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-inverse-cost-of-the-sliced-odd-trial.md#5-a-conditional-consequence-of-the-original-pure-power-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-inverse-cost-of-the-sliced-odd-trial.md#5-a-conditional-consequence-of-the-original-pure-power-second-moment
+  note: A positive score floor from this particular ST one-vertex-per-slice trial on a family with uniform initial B_p and lambda_R/R^2 tending to zero, including the stated pure-power second-moment regime. Other odd trials and the original non-Gaussian target are not excluded.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

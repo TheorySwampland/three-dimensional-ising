@@ -1,0 +1,21 @@
+id: u336-canonical-pool-response-residual
+kind: conclusion
+title: canonical 池投影的小强度响应与条件方差主项
+claim: 在 SR1–5 原临界全 Gaussian 源、相同实际池和固定有界 pre-color 选择下，SR16 给 canonical 投影响应 O_B(α^(3/2)+α√(λ/W))。沿任意实 R→∞、α_R→0，完整探针与投影的响应差除以 α 等于 κ²v_R K_R 加消失误差（SR20–21），不需相对速度条件；K_R 是实际条件方差。较强 L² 残差等价另需 λ/W=o(α) 的充分条件（SR23–24）。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-conditional-response-residual.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch30-review-conditional-response.md
+relation_list:
+- type: use
+  target_id: u336-selected-pool-noise-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-conditional-response-residual.md
+  note: SR5、SR19 采用 PN10–17 的实际完整探针、信息域及精确响应差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

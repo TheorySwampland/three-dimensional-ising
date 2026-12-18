@@ -1,0 +1,19 @@
+id: u334-b-cell-forest-vacuum-loss
+kind: conclusion
+title: Two-terminal cell forests and original vacuum squared loss
+claim: Replace edges of a finite junction forest by arbitrary finite two-terminal Ising cells with disjoint interiors, allowing one-junction attachments; nonnegative sources are supported only on junctions. For every induced domain A and junction z, Γ_z^A=E_A^{00}(V_A−V_{A∖C_z})²≤Γ_z^H, and the difference is a polynomial in source coefficients with nonnegative coefficients. The original averaged quantity satisfies B_f(A)≥Σ_{z,w∈A∩L}f_zf_wG_A(z,w)²Γ_z^A≥Σ_zf_z²Γ_z^A≥Σ_zf_z⁶. These are unnormalized inequalities, not a positive bound after critical susceptibility normalization. There is also a loss-to-the-p version for every real p>0; coefficientwise polynomial positivity is asserted only for positive integer p.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-terminal-cell-vacuum-loss-batch15.md#1-the-exact-graph-class-and-unchanged-observable
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-terminal-cell-vacuum-loss-batch15.md#4-the-positive-unique-path-loss-and-domain-comparison
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-two-terminal-cell-vacuum-loss-batch15.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-prediction-reverse-tree-batch15.md
+  note: TC1–TC12 完整复核；RT 审查仅确认后续 terminal-connectivity 句子修订。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

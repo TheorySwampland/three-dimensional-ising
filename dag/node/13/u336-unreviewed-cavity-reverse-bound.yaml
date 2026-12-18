@@ -1,0 +1,23 @@
+id: u336-unreviewed-cavity-reverse-bound
+kind: conclusion
+title: The reverse cavity comparison retains a boundary-energy cost
+claim: On the actual fixed critical free hole, retain all cut-edge multiplicities in T_K and Q_H=〈T_K²〉_H. The genuine spin tilt satisfies tβλ_Ra_R e^(−t²β²Q_H/2)≤m_K(t)≤tβλ_Ra_R for t≥0. Hence m_K(1)/(βλ_R)≤a_R≤√e[m_K(1)/λ_R]max{β^(−1),√Q_H} (OHT17–18). The resulting load-tail reduction requires separate control of the Q_H and pinned-spin-mean tails; neither is paid, and replacing spin pinning by the colored-current functional needs an additional law comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch40-high-load-tail/checkpoint-02-cavity-direction-and-geometric-cost.md
+topic_list:
+- response
+verification:
+  status: no_check
+  note: OHT12–19 continuation；B40完整检查范围仅为OHT1–11。
+relation_list:
+- type: use
+  target_location: https://arxiv.org/html/2107.09243v2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch40-high-load-tail/checkpoint-02-cavity-direction-and-geometric-cost.md
+  note: OHT §2采用DSS finite arbitrary-field covariance contraction并保留true cut energy。
+- type: refer
+  target_id: u336-mixed-cavity-original-deficit
+  note: MC41 §1、§8随后支付mixed-source deficit与有限field remainder，保留实际cut-energy费用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

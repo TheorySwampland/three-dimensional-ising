@@ -1,0 +1,25 @@
+id: u333-ocm-record-field-domination-obstruction
+kind: conclusion
+title: Record domination need not lift to pointwise full-field domination
+claim: On a finite free plaquette with $J>0$ and $t=\tanh J$, take the supported tuple $(a,b,a,b)$ at the first queried edge and its legal ordinary leaf with odd first-current and even second-current count. Put $g=(t+t^3)/(1+t^4)$. The record ratio is $r=t^3/g\le1$, while on the full-plaquette augmented graph the joint field/record ratio is $1/[g(2-t^3)]$ (OCM24–25). The original conditional probability of that graph is $2t^3-t^6$, restoring the correct mean record ratio. For sufficiently small $t$, the positive field ratio exceeds one. This is a finite actual-leaf calibration of the failure of pointwise field domination, not a critical macroscopic counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/ocm-author/ordinary-completion-density-and-original-gaussian-common-mass.md#7-a-complete-hand-calibration-on-one-legal-plaquette-leaf
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/ocm-review/complete-independent-review.md#1-最终结论与精确范围
+relation_list:
+- type: use
+  target_id: u333-ocm-terminal-vacuum-rank-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/ocm-author/ordinary-completion-density-and-original-gaussian-common-mass.md#7-a-complete-hand-calibration-on-one-legal-plaquette-leaf
+  note: The calibration evaluates OCM23’s true terminal posterior.
+- type: rule_out
+  target_id: u333-ocm-ordinary-record-density
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/ocm-author/ordinary-completion-density-and-original-gaussian-common-mass.md#7-a-complete-hand-calibration-on-one-legal-plaquette-leaf
+  note: Lift the record density bound r≤1 to pointwise domination of the complete physical field at the same actual leaf.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

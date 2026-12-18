@@ -1,0 +1,27 @@
+id: astra-e-resummed-pair-source-bound
+kind: conclusion
+title: Uniform prediction control for resummed pair features
+claim: For the finite Ising source setting and independent symmetric coordinate channels with q_*<1, let C_q=diag(√q)Cdiag(√q), Λ(q)=||C_q||, and A(q)=Σ_iq_iF_i⁴. Projection of E[H|Y] onto centered pair products δ_iδ_j satisfies I_pair≤Σ_{i<j}q_iq_j d_ij²/[(1−q_i)(1−q_j)]≤2Λ(q)A(q)/(1−q_*)². No smallness of Λ, degree restriction, or tree hypothesis is used. Combining the actual posterior FKG and odd linear-prediction bounds gives the residual estimates (11)–(13). In particular q=1/(8B) yields R_pair/V²≥31r/441−D₄/(2V²). This requires a remaining sector involving at least four distinct coordinates; it does not itself contradict a Gaussian branch.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md#2-uniform-control-after-resumming-each-local-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md#3-a-required-remainder-beyond-bounded-pair-features
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md
+  note: Finite tables and rational regressions.
+relation_list:
+- type: use
+  target_id: astra-e-squarefree-channel-feature-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md#2-uniform-control-after-resumming-each-local-response
+  note: 原稿将 resummed feature Gram 与同 q 二元 pair 投影匹配。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md#2-uniform-control-after-resumming-each-local-response
+  note: §3 采用完整 coordinate likelihood 保持 posterior FKG 的第四亏损信息恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

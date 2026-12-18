@@ -1,0 +1,21 @@
+id: u333-fa-cjn-reachable-branch
+kind: conclusion
+title: Reachable local restrictions do not repair the termwise induction
+claim: In the fixed CJN v2 partition convention with A={0,1,2,3}, u=0, v=4, take unit-current edges a=12,b=34,c=31,d=10,e=02,f=23 and distinguished edge 04 of current zero. The successive different-colour pairs {a,c},{a,d},{a,e},{a,f} occur at marked vertices 1 and 2, away from the distinguished endpoints. The unique surviving partition is p=1, E₁={a,b}, E₂=∅, E₃={c,d,e,f}; hence R=1 and (−1)^{k−1}R=−1 (CB4). This is the exact counterexample to the proposed reachable-local-restrictions repair; it does not disprove the final theorem or unrestricted coefficient sign. Along the allowed successive restrictions the prefix coefficients are −12,−5,−1,0,+1. Completing one nondistinguished vertex before smoothing still reaches the same bad branch. This does not exclude cancellation after grouping branches or a different selection algorithm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-generated-branch-obstruction.md#2-unique-surviving-partition-hand-proof
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cjn-generated-branch-obstruction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-full-proof-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-generated-branch-obstruction.md#2-unique-surviving-partition-hand-proof
+  note: 继承固定 arXiv v2 的完整分区/source/权重约定；检验其 §8 所提可达限制修复。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

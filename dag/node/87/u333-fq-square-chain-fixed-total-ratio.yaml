@@ -1,0 +1,24 @@
+id: u333-fq-square-chain-fixed-total-ratio
+kind: conclusion
+title: An unbounded three-color ratio at fixed marks and total
+claim: On the finite induced cubic square chain of m squares with two tails and maximum degree at most four, condition the original three-current law on its four prescribed distinct physical marks and total count N_e=1 on every edge. Let T₁₂ be the rooted union of the first two odd-edge graphs, K₁₃ the rooted positive component of n₁+n₃, D={a∈K₁₃} and E={T₁₂∩K₁₃≠∅,a∉K₁₃}. Then P(D|marks,N)=(2/3)^m and P(E|marks,N)=(m/2)(2/3)^m, so their ratio is m/2 (SC5). Thus no uniform conditional linear factor or bounded-preimage weight-preserving gluing map exists. Both probabilities still vanish; this does not disprove a square-root modulus or the original unconditioned comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-chain-fixed-total-obstruction.md#4-components-counting-and-endpoint-membership
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-chain-fixed-total-obstruction.md#1-the-original-law-and-the-conditioning
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-chain-fixed-total-obstruction.md#5-exact-obstruction-and-the-remaining-question
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-chain-fixed-total-obstruction.md
+  note: Finite induced graphs of maximum degree ≤4; m=1 has degree three.
+relation_list:
+- type: rule_out
+  target_id: u333-fq-unconditioned-extra-collision-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-chain-fixed-total-obstruction.md#5-exact-obstruction-and-the-remaining-question
+  note: Proving the original averaged extra-collision budget by a uniform linear comparison or bounded-multiplicity gluing on every fixed-mark, complete-total branch.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: astra-e-positive-source-pair-flattening-psd-obstruction
+kind: conclusion
+title: Positive fourth slices do not make every source-pair flattening positive
+claim: On one ferromagnetic edge with tanh K=3/5, choose u1=e0,u2=e1,u3=e0+e1. The matrix indexed by these positive sources with entries D(u_i,u_i,u_j,u_j) has quadratic form −32/25 at (2,2,−1). The valid fixed-pair PSD slices and four-source Hölder inequality therefore do not imply this stronger pair-indexed matrix positivity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#2-holder-inequality-on-the-nonnegative-source-cone
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#7-evidence-and-maintenance
+  note: Source reports independent spin and all-multiplicity current reconstructions of positive-source Hölder and mixed deletion, plus exact rational nested-FK flow/sign-selector checks of both spin marginals, error kernels and sharpness calibrations. Self-review and finite independent calculations only.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#2-holder-inequality-on-the-nonnegative-source-cone
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#2-holder-inequality-on-the-nonnegative-source-cone
+  note: Excludes flattening the fourth form into a PSD matrix indexed by arbitrary positive source squares; fixed-pair slices and Hölder remain valid.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

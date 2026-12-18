@@ -1,0 +1,21 @@
+id: u332-e-occupation-measure-tightness
+kind: conclusion
+title: Whole-space occupation tightness and conditional spectral description
+claim: The actual measures μ_R=∑_{i∈C}q_iδ_{i/R} satisfy E μ_R(1)≤1 and E∫(1+|x|²)dμ_R≤C and are tight in the weak topology of finite positive Radon measures, without requiring δ_R→0. On a hypothetical δ_R→0 branch, every occupation subsequential limit μ satisfies E e^{−μ(g)}=lim_R⟨v_R,(I+A_{R,g})^{−1}v_R⟩ for nonnegative bounded continuous g (OP24). Mixed prelimit moments through degree three pass; OP25 is an all-orders statement about the limit law, not prelimit moment convergence above order three.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-precision-occupation-spectral-mixtures.md#8-whole-space-occupation-tightness-and-conditional-spectral-description
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-bounded-precision-occupation-spectral-mixtures.md
+relation_list:
+- type: use
+  target_id: u332-e-bounded-precision-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-precision-occupation-spectral-mixtures.md#8-whole-space-occupation-tightness-and-conditional-spectral-description
+  note: 条件 Laplace 识别使用 OP4；无条件紧性只用 OP23。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

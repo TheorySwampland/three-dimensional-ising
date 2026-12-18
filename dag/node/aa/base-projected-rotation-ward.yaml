@@ -1,0 +1,41 @@
+id: base-projected-rotation-ward
+kind: conclusion
+title: Rotational corollary under covariance convergence
+claim: Fix c>0 and 1/2<Δ<1 in the exact critical free state. Assume the pure-power fields have a finite nonzero full covariance limit for every pair of real Schwartz tests. For a fixed finite compact smooth probe family, fixed η>0, and a compact cutoff agreeing with a genuine rotation near the probe supports, q_a/√p_a→0 strongly in L² and I_(a,η)→0. Neither a growing probe dimension nor η↓0 is covered.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#rotational-corollary-under-covariance-convergence
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#remaining-estimate-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#rotational-corollary-under-covariance-convergence
+  note: 每个切线的全阶旋转不变。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/homogeneous-spectral-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#rotational-corollary-under-covariance-convergence
+  note: 完整协方差的齐次桥接。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/mirror-radiality.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#rotational-corollary-under-covariance-convergence
+  note: 径向协方差识别。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#rotational-corollary-under-covariance-convergence
+  note: 子序列提取与统一矩。
+- type: use
+  target_id: base-projected-ward-norm
+  evidence_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#rotational-corollary-under-covariance-convergence
+  note: 本稿强范数极限定理。
+- type: assume
+  target_id: base-projected-ward-norm
+  evidence_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#rotational-corollary-under-covariance-convergence
+  note: 完整非零纯幂协方差收敛；固定噪声与有限探针。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

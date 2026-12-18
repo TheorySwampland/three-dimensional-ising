@@ -1,0 +1,32 @@
+id: u337-m-independent-continuum-intersection
+kind: conclusion
+title: H2 下独立源簇极限的正交会质量与能量阈值
+claim: H2、1/2<Delta<3/4 及同一上半正紧支源下，任取 q/t 单源 mark 子列极限后明确独立抽样，可构造连续交会 tau；其一二阶强度由 k_-、k_+ 的乘积给出，质量 L 满足 P(L≥ell/2)≥ell²/(4b0)>0，常数只依固定源和指数。E I_s(tau) 在 s<3−4Delta 有限正、s≥3−4Delta 无穷；正质量事件上交会支撑维数≥3−4Delta。只先取 continuum law 再平滑，不认定 MIO 格点碰撞变量收敛或高阶能量几乎处处无穷。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-continuum-intersection.md#5-applying-the-construction-to-any-two-independent-ising-limits
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-continuum-intersection.md#6-the-exact-expected-energy-threshold-and-intersection-dimension
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-marked-continuum-intersection.md
+relation_list:
+- type: use
+  target_id: u337-m-marked-intensity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-continuum-intersection.md#2-both-continuum-intensities-under-h2-alone
+  note: MSIL 的 q 强度；t 强度在本稿由真实 t marking 同样推得。
+- type: use
+  target_id: u337-m-agreement-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-continuum-intersection.md#2-both-continuum-intensities-under-h2-alone
+- type: use
+  target_id: u337-m-compact-intersection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-continuum-intersection.md#5-applying-the-construction-to-any-two-independent-ising-limits
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-continuum-intersection.md#1-fixed-hypotheses-and-the-actual-two-source-laws
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: u338-actual-susceptibility-cooling
+kind: conclusion
+title: Homogeneous cooling at the actual susceptibility scale
+claim: If 0 ≤ h_N ≤ β_c−β_* and h_N S_N → 0, equivalently h_Nχ_floor N → 0, then every fixed positive envelope has vanishing relative variance loss between the actual homogeneous state at β_c−h_N and the critical state. The comparison applies at the original critical normalizer to fixed dominated signed probes along the full real scale. On L_c = 0 this window is strictly wider than h_N = o(N⁻²). Neither residue branch nor convergence of the critical family is selected. With the additionally adopted ordered Wick-increment theorem and one common positive envelope, each 2m-fold moment changes by at most m(2m−1)!! d_N(r)H_N(r)^{m−1} (HC23). A fixed complex source vector z has transform error ≤a²d_N(r)e^{a²H_N(r)/2}/2, a=∑|z_i| (HC24); odd moments vanish. These retain the actual temperature states and critical normalizer, and the exponential amplitude cost cannot be discarded for growing parameters.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/homogeneous-cooling-window-batch-13.md#5-the-actual-cooling-window-and-the-zero-residue-branch
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/homogeneous-cooling-window-batch-13.md#6-all-fixed-mixed-moments-and-the-explicit-exponential-cost
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-homogeneous-cooling-window-batch-13.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/homogeneous-cooling-window-batch-13.md#1-state-sources-and-inherited-inputs
+  note: 仅采用原逆响应 (20)–(26)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/homogeneous-cooling-window-batch-13.md#1-state-sources-and-inherited-inputs
+  note: 采用规范谱、正 axis Stieltjes 与 factor-one sandwich。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/homogeneous-cooling-window-batch-13.md#6-all-fixed-mixed-moments-and-the-explicit-exponential-cost
+  note: 只在全阶矩增量推论使用 (3)、(12)–(13)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

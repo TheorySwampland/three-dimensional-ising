@@ -1,0 +1,25 @@
+id: u333-fq-quantitative-cavity-dose-calibration
+kind: conclusion
+title: Squared influence gives a quantitative exact-cavity dose comparison
+claim: With ρ the homogeneous no-hole cavity constant, the actual ordered coupling B⁰∼Π_(ρα)⊂Bᵃ∼Πhat_α satisfies EΣ_(i∈Bᵃ∖B⁰)u_i≤C_βα²Σ_iq_i u_iK_q(i), K_q(i)=Σ_jq_jG(i,j)² (DV19). Consequently0≤D_(ρα)(c,d)−A_α(c,d)≤C_βα²K_q B_q(c,d) for nonnegative sources; absolute value and absolute-source potentials give the real-source version (DV20). No contraction assumption or full-mask TV closeness is asserted. For original q_R, K_q≤C log(2+R)/λ_R^(pl,G) at every real R≥2. On the same SQ and fixed Gaussian-normalized source envelopes, this yields a bounded-dose mean error O_A(R^−1/2 log(2+R)) (DV26). The subsequent decay uses SQ; the first shell bound alone is all-scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacancy-influence-and-covariance-concentration.md#5-quantitative-calibration-by-the-exact-single-hole-constant
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-vacancy-influence-and-covariance-concentration.md
+  note: Adoption expressly retains the review’s DV23 all-real-shell versus same-SQ-decay qualification.
+relation_list:
+- type: use
+  target_id: u333-fq-squared-correlation-vacancy-influence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacancy-influence-and-covariance-concentration.md#5-quantitative-calibration-by-the-exact-single-hole-constant
+- type: use
+  target_id: u333-fa-cavity-dose-calibration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacancy-influence-and-covariance-concentration.md#5-quantitative-calibration-by-the-exact-single-hole-constant
+  note: DV20 quantitatively refines the existing exact-ρ comparison with the square budget.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

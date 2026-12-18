@@ -1,0 +1,24 @@
+id: astra-e-cube-star-articulation-tree
+kind: conclusion
+title: A strong cube source margin closes under arbitrary articulation trees
+claim: For an isolated homogeneous cube at any finite nonnegative coupling and every w≥0, the computer-assisted theorem gives J=D−V²Θ−Σ_iw_iF_i³≥0. The same inequality holds for every finite graph assembled from such cubes, single edges, and vertices by successive one-vertex identifications, with arbitrary attachment vertices and nonnegative sources. Hence δ≤Θ≤2δ−Σ_iw_iF_i³/V²<2δ for nonzero source. Cubes sharing edges/faces or extra cross-branch edges are excluded. The stronger margin J is exactly additive under the effective-source transformation at a one-vertex gluing. A six-cycle counterexample excludes extending this stronger margin to arbitrary graphs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cube-star-margin-and-block-tree.md#1-original-experiment-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cube-star-margin-and-block-tree.md#4-exact-articulation-closure-of-the-full-source-star-margin
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cube-star-margin-and-block-tree.md#5-scope-guard-and-the-next-original-obstruction
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cube-star-margin-and-block-tree.md
+  note: Weighted-square/rational certificate and the analytical articulation theorem.
+relation_list:
+- type: use
+  target_id: astra-e-articulation-current-gluing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cube-star-margin-and-block-tree.md#1-original-experiment-and-statement
+  note: 原 exact gluing 与新 full source-star invariant 组合，不把旧 rooted Gram 证明扩大。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

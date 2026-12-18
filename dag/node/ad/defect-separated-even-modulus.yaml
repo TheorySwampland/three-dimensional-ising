@@ -1,0 +1,22 @@
+id: defect-separated-even-modulus
+kind: conclusion
+title: Product bound for separated even response
+claim: |-
+  For zero-field nearest-neighbor couplings |κ_e|≤βc, let bounded real F,G be supported on A⊂U and B⊂W, with U,W disjoint and no nearest-neighbor edge between them. Put q_F=q_U,2(A) when F is even and q_U,1(A) otherwise, using critical wired FK probabilities of at least two or at least one observed vertices connecting to the boundary; define q_G similarly. Then |Covκ(F,G)|≤osc(F)osc(G)q_Fq_G/4. Finite-volume applications require the regions and their boundaries inside the volume; infinite-volume applications may use any DLR state.
+
+  For deterministic signed or weakened nearest-neighbor couplings |κ_e|≤β_c and zero field, bonds separated by at least 2r+2 satisfy |Cov_κ(σ_e,σ_f)|≤m_c(r)². The adjacent-endpoint double-contact event is between tanh(β_c)m_U^+(x) and m_U^+(x), so it is comparable to one boundary connection and does not supply a second arm at either end. A fourth power would require a stronger even conditional-kernel estimate; no polynomial upper exponent for the three-dimensional m_c is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/even-response-bound.md#product-theorem
+- research/critical-3d-ising-conformal-limit-defect/work/even-response-bound.md
+- research/critical-3d-ising-conformal-limit-defect/work/even-response-bound.md#why-two-contacts-do-not-supply-two-arms
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/even-response-bound.md
+  note: 采用signed FK common exploration与spin-flip quotient。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

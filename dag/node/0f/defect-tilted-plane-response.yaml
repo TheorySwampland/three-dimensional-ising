@@ -1,0 +1,25 @@
+id: defect-tilted-plane-response
+kind: conclusion
+title: 允许有限段全幅度的完整中平面 Fisher 与 affinity
+claim: 原实际有限段 tilt θ∈[0,1]，完整物理中平面 Fisher≤4L_N=O(log N)。有限横宽存在混合半段规范比的精确 affinity 恒等式；canonical 完整平面继承 −log A(P_s,P_t)≤(L_N/2)(t−s)² 与 TV≤√L_N|t−s|。不是 projected exponential family，不能据此把熵写成 Fisher 的简单积分。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/tilted-plane-response.md#uniform-central-plane-fisher-bound
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/tilted-plane-fisher-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-plane-response.md#uniform-central-plane-fisher-bound
+  note: 每个允许 inhomogeneous 背景的原能量 covariance 界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-amplitude-slab-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-plane-response.md#uniform-central-plane-fisher-bound
+  note: 采用实际有限段/rung 设置与允许路径。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: astra-e-source-weighted-parity-cut-minorant
+kind: conclusion
+title: Compatible minimal cuts give a valid source-weighted meeting minorant
+claim: For fixed FK supports and marked pairs, let L=[1−Σ_{F∈B_ac}ε_A1(ω₁,F)ε_A2(ω₂,F)2^(−r₁(F)−r₂(F))]_+, summing all inclusion-minimal a–c cuts in their ambient union component. Set L=0 if a,c lie in distinct ambient components and L=1 if a=c. Then P(odd meeting|supports,marks)≥L and, for any mask 0≤J≤1, δ≥θ≥E_FK[S₂(ω₁)S₂(ω₂)E_marks(JL)]/V_w². The mask need not be permutation symmetric; no independence across cuts or critical positivity is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#4-a-valid-conditional-connection-minorant
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#6-route-decision-sources-and-verification-boundary
+  note: Exact affine-space, erasure/rank and complete source-weighted FK enumerations verify conditional cut certificates and direct-spin comparisons, including repeated marks, unequal/disconnected supports, comb source averages and ladder plaquette pairs; no growing critical typicality is tested.
+relation_list:
+- type: use
+  target_id: astra-e-affine-parity-erased-cut-rank
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#4-a-valid-conditional-connection-minorant
+- type: use
+  target_id: astra-e-source-averaged-fk-affine-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#4-a-valid-conditional-connection-minorant
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

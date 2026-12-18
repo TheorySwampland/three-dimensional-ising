@@ -1,0 +1,77 @@
+id: base2-plane-revealed-spin-linear-posterior
+kind: conclusion
+title: Actual revealed-spin posterior
+claim: |-
+  In the original finite spin law, let \(U=M_w\), \(V=E U^2\), and \(F=(E[U\sigma_z])_{z\in\Pi}\). Independently retain each plane site with probability \(p_t=1-e^{-at}\). Let \(B_t\) be this mask and define the full record vector
+  \[
+  Z_t(z)=\mathbf1_{\{z\in B_t\}}\sigma_z,\qquad
+  m_t=E[U\mid B_t,\sigma_{B_t}]=E[U\mid Z_t].
+  \]
+
+  The optimal linear statistic with deterministic coefficients is therefore
+  \[
+  \widehat U_t=
+  \bigl([(1-p)I+pG_{\Pi\Pi}]^{-1}F\bigr)^{\mathsf T}Z_t,
+  \]
+  \[
+  \boxed{
+  Q_t=E\widehat U_t^2
+  =pF^{\mathsf T}[(1-p)I+pG_{\Pi\Pi}]^{-1}F.
+  }
+  \tag{25}
+  \]
+  At \(t=0\), take \(\widehat U_0=0\), \(Q_0=0\). At finite positive \(t\), \(p<1\), so the displayed inverse is positive definite. Its coefficients may have either sign.
+
+  Write \(P_t=E m_t^2\), and let \(H_t\) be the mask-averaged current-hit mass of \(U\). The inherited [prediction and clearing identity](../../critical-3d-ising-conformal-limit/work/current-hit-prediction.md), equations (14) and (15b), gives
+  \[
+  P_t\le H_t=V E\ell_t.
+  \]
+  The optimal linear statistic is the orthogonal projection of both \(U\) and \(m_t\) onto the span of \(Z_t\). Hence \(Q_t\le P_t\) and \(E|m_t-\widehat U_t|^2=P_t-Q_t\).
+
+  The spectral calculus of \(K_0\succeq0\) makes \(q_R(s)\) nondecreasing. Thus there is an exact finite chain, including its nonlinear errors:
+  \[
+  \boxed{
+  \begin{gathered}
+  q_R(t)\le Q_t/V\le P_t/V\le H_t/V=E\ell_t,\\
+  0\le\frac{H_t-P_t}{V}\le E\ell_t-q_R(t),\qquad
+  0\le\frac{E|m_t-\widehat U_t|^2}{V}
+  \le E\ell_t-q_R(t).
+  \end{gathered}
+  }
+  \tag{26}
+  \]
+  The two errors are bounded separately. In particular, no approximation of \(b_t\) by \(t\) is needed.
+
+  Equation (23) now proves
+  \[
+  \boxed{
+  \sup_{t\le T}\frac{H_t-P_t}{V}\longrightarrow0,\qquad
+  \sup_{t\le T}\frac{E|m_t-\widehat U_t|^2}{V}\longrightarrow0
+  \quad\text{when }\delta_R\longrightarrow0.
+  }
+  \tag{27}
+  \]
+  This is a supremum of mean-square errors at each strength, not the expectation of a pathwise supremum of posterior errors. It concerns the complete actual microscopic mask-and-spin posterior at every fixed bounded strength. It strengthens the earlier [sparse-plane linear-observation estimate](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md), SL7, whose error is controlled as strength tends to zero without a vanishing-defect premise. That manuscript and its complete review were read to distinguish these conclusions.
+
+  Entrywise positivity also transfers the vanishing current-hit/posterior correction to the stated fixed positive cross-source pairs. It remains a supremum of mean errors over bounded strengths, not a pathwise posterior supremum.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#actual-revealed-spin-posterior
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md
+relation_list:
+- type: use
+  target_id: base2-plane-deterministic-covariance-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#actual-revealed-spin-posterior
+  note: 原 (23) 代入精确有限 sandwich (26)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#actual-revealed-spin-posterior
+  note: 采用 prediction/clearing identities (14),(15b) 的 P≤H。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

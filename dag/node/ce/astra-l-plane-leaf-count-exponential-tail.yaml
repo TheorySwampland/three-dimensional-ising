@@ -1,0 +1,27 @@
+id: astra-l-plane-leaf-count-exponential-tail
+kind: conclusion
+title: Exponential count moments in the two original core laws
+claim: For a finite retained core c with plane count d, PLCT13 gives E_P[e^(η_βM)|c]≤e^(b_βd) on positive P fibers, and E_Q[e^(η_βM)|c]≤C_β,*e^(b_βd) on positive finite Q fibers. The ordered-source factor in the second law is separately integrated. Original covariance normalizers cancel only within their own true conditional core laws. The conditional exponential moment gives exponentially small count-weighted tails beyond M>A_βd+u under both original laws. Taking u=4η_β^(−1)log V_p and truncating only the numerator pays O_β(V_p^(−2)) fine-count KL error, with the original reference q unchanged.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-core-count-tail-and-entropy-cutoff.md#5-uniform-exponential-moments-in-the-two-original-conditional-laws
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-core-count-tail-and-entropy-cutoff.md#6-a-real-geometric-tail-with-its-count-weighted-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-core-count-tail-and-entropy-cutoff.md#8-a-logarithmic-additive-threshold-and-the-still-unpaid-core-information
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p71-original-plane-core-count-tail-and-entropy-cutoff.md
+relation_list:
+- type: use
+  target_id: astra-l-plane-leaf-core-conditional-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-core-count-tail-and-entropy-cutoff.md#5-uniform-exponential-moments-in-the-two-original-conditional-laws
+  note: PLCT4–7、11–13 明确采用 PLCE 的确定性 core、真实 decoration 核及 source-distance moments。
+- type: use
+  target_id: astra-l-plane-entropy-polynomial-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-core-count-tail-and-entropy-cutoff.md#5-uniform-exponential-moments-in-the-two-original-conditional-laws
+  note: PLCT19 与 PS8 的原 spatial 费用合成。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

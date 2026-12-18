@@ -1,0 +1,59 @@
+id: base-local-odd-correlation-projection
+kind: conclusion
+title: Local odd-observable correlation projection
+claim: |-
+  Write \(G(x)=\mathbb E[\sigma_0\sigma_x]\), and let \(O\) and \(P\) be real functions of finitely many spins that are odd under global spin flip. For their translates use
+
+  \[
+  O_x(\sigma)=O((\sigma_{x+u})_u).
+  \]
+
+  There are finite real coefficients \(\lambda_O,\lambda_P\) such that
+
+  \[
+  \lim_{|x|\to\infty}\frac{\mathbb E[O_0\sigma_x]}{G(x)}
+  =\lambda_O,
+  \qquad
+  \lim_{|x|\to\infty}\frac{\mathbb E[O_0P_x]}{G(x)}
+  =\lambda_O\lambda_P.
+  \tag{1}
+  \]
+
+  The limits hold independently of direction, equivalently uniformly outside sufficiently large lattice balls. The map \(O\mapsto\lambda_O\) is linear, \(\lambda_{\sigma_u}=1\) for every fixed site \(u\), and \(\lambda_{\sigma_A}>0\) for every finite odd set \(A\). In particular, putting
+
+  \[
+  D_x=O_x-\lambda_O\sigma_x
+  \]
+
+  gives
+
+  \[
+  \mathbb E[D_0D_x]=o(G(x)),
+  \qquad
+  |\mathbb E[D_0D_x]|\leq C_O G(x)
+  \quad\text{for every }x.
+  \tag{2}
+  \]
+
+  These are unconditional statements about the specified critical lattice model. No critical exponent, Riesz asymptotic, or continuum limit is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#4-an-exact-model-local-odd-source-amplitude-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#two-fixed-local-odd-groups-factor-through-the-same-amplitude
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#verification
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-odd-field-projection.md
+  note: The added local-odd review covers the fixed-local one- and two-group source amplitudes and their all-direction limits.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#primary-input
+  evidence_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#statement
+  note: 采用 Panis 三维局部 current mixing 与 IIC 源独立性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

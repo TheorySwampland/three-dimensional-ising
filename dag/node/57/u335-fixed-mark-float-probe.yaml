@@ -1,0 +1,26 @@
+id: u335-fixed-mark-float-probe
+kind: conclusion
+title: Finite floating-point probes of the actual fixed mark found no violation
+claim: 'The local test used 240 connected six-vertex cycle-plus-chord models, all six roots and all 21 unordered marks: 30,240 matrices, with no negative computed eigenvalue and minimum λ_min/trace=1.7061818803248579e−6. The field test used 120 connected seven-vertex models and 25 fields each: 3,000 model-field pairs, with no reported R5>1 and maximum 0.9999905981216312 after excluding initial marks≤10^−10. All sources were strictly positive and q=w/(Gw). The NumPy float64 searches are not exact arithmetic certificates and yield no general PSD/global-maximum theorem.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#local-test
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#field-test
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#3-evidential-limits-and-next-use
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#local-test
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#field-test
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#3-evidential-limits-and-next-use
+  note: Only the saved finite float64 samples and reported error indicators; untested parameters, graph sizes and excluded small marks are outside the search, with no exact arithmetic certificate.
+relation_list:
+- type: use
+  target_id: u335-current-triangular-spin-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#3-evidential-limits-and-next-use
+  note: The source states that all current coefficients in the stored implementation are obtained by finite spin enumeration, with the separate hand reconstruction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

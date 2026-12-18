@@ -1,0 +1,16 @@
+id: u335-pm-terminal-martingale
+kind: conclusion
+title: An exact martingale for the terminal nonlinear residual
+claim: Fix a terminal T in a finite Gaussian observation. With b_T=(I+TA)⁻¹f, X_(T,u)=X−(T−u)b_T·s and D_T=M_T−b_T·H_T, the process R_(T,u)=M_u−(T−u)b_T·m_u−b_T·H_u equals E[D_T|F_u]. Therefore N(T)=∫₀ᵀE|Cov(X_(T,u),s|F_u)−b_T|²du. Deterministic signed sources are allowed for this identity; the moving source depends on the fixed terminal time.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md#2-fixing-the-terminal-strength-creates-an-exact-martingale
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

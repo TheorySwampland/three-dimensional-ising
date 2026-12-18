@@ -1,0 +1,25 @@
+id: u3310-changed-law-drift-information
+kind: conclusion
+title: Changed-law reversible drift is controlled by one-site information
+claim: For ν=gμ, define I_k=Σ_xE_ν[k_x(E_ν[σ_x|σ_{≠x}]−t_x)²]. The exact weak generator identity (SD21) and cylinder bound (SD22) control the reversible compensation by I_k¹ᐟ². This information is comparable to the reversible Dirichlet form of √g. With total rate Ca⁻⁴, b_a²a⁻⁴∫₀ᵀI_k ds→0 suffices for its time-integrated weak cylinder response to vanish; this estimate is not proved for the full positive process. The conclusion controls time-integrated weak smooth-cylinder responses only; it does not bound random additive path functionals weighted by arbitrary past records.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md#4-the-exact-changed-law-information-and-its-time-criterion
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-spin-drift-response.md
+relation_list:
+- type: use
+  target_id: u3310-reversible-spin-drift
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md
+  note: SD20–26针对同一分类中的可逆generator。
+- type: assume
+  target_id: u3310-gap-changed-law-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md#4-the-exact-changed-law-information-and-its-time-criterion
+  note: SD24实际改变律信息小量未建立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

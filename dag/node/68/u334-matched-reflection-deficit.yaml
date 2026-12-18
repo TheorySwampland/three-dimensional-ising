@@ -1,0 +1,30 @@
+id: u334-matched-reflection-deficit
+kind: conclusion
+title: A quantitative matched-reflection witness
+claim: For a nonnegative half-space linear observable M in the actual reflection setting, write V=EM², r=E[MθM]>0 and Q=Var(E[M²|B]). If 2r²−Q≥2ηr² for η>0, then T=M+θM satisfies −κ₄(T)/(2Var(T)²)≥(3η/2)(r/(V+r))²≥(3η/8)(r/V)². A positive four-block deficit q with two blocks on each side converts to matched deficits at least 2q and 8q as in (2.3). The strict input is not established by the non-strict reflection inequality. The actual reflection-boundary identity is D=−kappa_4(M,M,theta M,theta M)=2r²−Var(E[M²|B])≥0 before the additional strict-margin hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#2-a-quantitative-matched-reflection-witness
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#1-actual-reflection-form-and-its-difference-kernel
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-reflection-deficit.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#2-a-quantitative-matched-reflection-witness
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#2-a-quantitative-matched-reflection-witness
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: assume
+  target_id: u334-gap-strict-matched-reflection-deficit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#2-a-quantitative-matched-reflection-witness
+  note: 严格亏损比例 η>0 仍需独立输入；非严格反射不等式本身不给严格性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

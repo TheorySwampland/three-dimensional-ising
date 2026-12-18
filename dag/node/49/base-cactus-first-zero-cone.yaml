@@ -1,0 +1,29 @@
+id: base-cactus-first-zero-cone
+kind: conclusion
+title: 仙人掌图的定量首零点协方差锥
+claim: 有限连通自由零场铁磁仙人掌图、任意正边耦合、非零非负源，首正径向 Lee–Yang 零点 θ=ρ₁w 的响应 b=−∇F(θ)>0 满足 (G^{-1}b)_x≥b_x sin²θ_x≥0；首零点速度可写为非负协方差混合。允许任意长度单圈及单点黏合，不含共享边的重叠圈或后续零点。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md#theorem
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md#normalization-scope
+relation_list:
+- type: use
+  target_id: base-local-lee-yang-simple-zero
+  evidence_location: research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md#theorem
+  note: 采用首零点简单性与导数共同符号。
+- type: use
+  target_id: base-source-zero-ordering
+  evidence_location: research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md#theorem
+  note: 采用 θ_x≤π/2。
+- type: use
+  target_id: base-tree-first-zero-cone
+  evidence_location: research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md#theorem
+  note: 原树结论为边块情形。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

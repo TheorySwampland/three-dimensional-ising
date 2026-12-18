@@ -1,0 +1,72 @@
+id: base2-bulk-source-prediction
+kind: conclusion
+title: Unchanged source and slab record
+claim: |-
+  Let \(V\) be a fixed bounded slab patch, and let \(f\) be a real smooth compactly supported bulk test separated from \(V\). Retain
+  \[
+  U_a=c a^{3-\Delta}\sum_x f(ax)\sigma_x.
+  \]
+  Choose a fixed bounded bulk region \(B\) containing its support and disjoint from \(V\). Append the auxiliary diagonal record
+  \[
+  Y^B_{a,x}=c a^{3/2-\Delta}\sigma_x+Z^B_x,
+  \]
+  with independent noise. The combined record on \(V\cup B\) is still native diagonal and obeys the same three-dimensional bounds, with a fixed amplitude multiplier \(\sqrt\alpha\) on \(V\) and one on \(B\). Under the Gaussian branch, (3) applies to this combined experiment.
+
+  has independent centered auxiliary noise. Its conditional mean given the original slab record is exactly \(\mathbb E[U_a\mid Y^V_a]\). The matched Gaussian regression is the actual full optimal linear predictor
+  \[
+  \ell_a(Y^V_a)=c_a^{\mathsf T}(I+K_a^V)^{-1}Y^V_a,
+  \qquad c_a=\operatorname{Cov}(U_a,X_a^V).
+  \]
+
+  \[
+  \boxed{\quad
+  \mathbb E|\mathbb E[U_a\mid Y^V_a]-\ell_a(Y^V_a)|^2
+  \le C_{f,V,B,\alpha}\delta_a^{1/2}\longrightarrow0
+  \quad(1/2<\Delta<1).
+  \quad}
+  \tag{8}
+  \]
+
+  The slab record is complete: (8) conditions on every microscopic Gaussian coordinate in its patch. Its precision is \(\alpha c^2 a^{3-2\Delta}\), and smooth statistics converge to the continuum record \(\sqrt\alpha\,\Phi|_V+W_V\). No restriction to a fixed finite set of statistics is made in (8).
+
+  Apply (8) to two unchanged reflected sources \(U_a^+,U_a^-\), using auxiliary regions outside the slab. Let
+  \[
+  C_{+-}=\operatorname{Cov}(\Phi(f_+),\Phi(f_-)),\qquad
+  u_\pm(z)=\int f_\pm(x)|x-z|^{-p}\,dx,
+  \]
+  and let \(K_V\) be the Riesz covariance operator on the slab patch, without the strength factor. The covariance asymptotic from the full Gaussian pure-power premise gives the exact linear-prediction limit. Operator-norm convergence is sufficient here: Schur bounds the diagonal strip by \(C\varepsilon^{3-p}\), and away from it the native off-diagonal covariance asymptotic applies. No Hilbert–Schmidt convergence is needed at \(p\ge3/2\). Cauchy–Schwarz and the two \(L^2\) conclusions in (8) consequently give
+
+  \[
+  \boxed{\quad
+  \mathbb E\operatorname{Cov}(U_a^+,U_a^-\mid Y^V_a)
+  \longrightarrow
+  C_{+-}-\alpha\langle u_+,(I+\alpha K_V)^{-1}u_-\rangle .
+  \quad}
+  \tag{9}
+  \]
+
+  This is convergence of the **averaged** conditional covariance, from the exact identity
+  \(\mathbb E\operatorname{Cov}(U_a^+,U_a^-\mid Y^V_a)
+  =\mathbb E[U_a^+U_a^-]-\mathbb E[m_a^+m_a^-]\).
+  No convergence norm for the random conditional covariance is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-control.md#unchanged-source-and-slab-record
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-review.md
+relation_list:
+- type: use
+  target_id: base2-bulk-hessian-pair-control
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-control.md#unchanged-source-and-slab-record
+  note: 采用体记录全部固定阶与匹配似然收敛
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#application-to-the-unchanged-source
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-control.md#unchanged-source-and-slab-record
+  note: 采用添加源区辅助记录的回归稳定论证
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,56 @@
+id: defect-local-half-integer-dimension
+kind: conclusion
+title: Half-integer dimension for a fixed local observable
+claim: |-
+  There is a useful general version of the same classification. For a nonconstant local \(F\), iterating the finite-word lemma terminates after finitely many steps at
+
+  \[
+  F-\mu F=\delta^mH,
+  \qquad H\text{ is not a difference up to a constant},
+  \tag{18}
+  \]
+
+  For an arbitrary real power \(\Delta\), put
+
+  \[
+  T_{a,\Delta}^F(h)=a^{1-\Delta}\sum_kh(ak)(F_k-\mu F).
+  \]
+
+  \[
+  \sup_c\mu(|T_{a,\Delta}^F(h)-c|\le M)
+  \le C\bigl(\sqrt a+Ma^{\Delta-m-1/2}\bigr).
+  \tag{19}
+  \]
+
+  and gives
+
+  \[
+  \boxed{\quad
+  \operatorname{Var}(T_{a,\Delta}^F(h))
+  \le Ca^{2m+1-2\Delta}\log(2/a).
+  \quad}
+  \tag{20}
+  \]
+
+  For \(m=0\), \(H\) is centered; for \(m\ge1\), the coefficient sum also vanishes exactly. Consequently a nondegenerate pure-power random-field limit of a fixed local observable is possible only at the half-integer value \(\Delta=m+1/2\): above it there is non-tightness, and below it all centered fixed-test evaluations tend to zero in \(L^2\). **No existence, tightness, or Gaussianity assertion is made at that half-integer endpoint.** General below-threshold \(L^p\) convergence is not claimed; at displacement dimension \(2\), the stronger bounded-coefficient argument in the third alternative does give all finite \(L^p\) convergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/local-coboundary-obstruction.md#meaning-for-the-defect-route
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/local-coboundary-algebra-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/local-noise-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/local-coboundary-obstruction.md#meaning-for-the-defect-route
+  note: 使用 block-noise 界；差分阶数由同稿 finite-word lemma 给出。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/local-coboundary-obstruction.md#meaning-for-the-defect-route
+  note: 使用固定局域 covariance 估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

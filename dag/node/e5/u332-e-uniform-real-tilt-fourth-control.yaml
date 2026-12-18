@@ -1,0 +1,17 @@
+id: u332-e-uniform-real-tilt-fourth-control
+kind: conclusion
+title: Uniform real-tilt gradient loss is controlled by the fourth defect
+claim: In the prescribed critical free state at every real N≥1, let Y_N=f_N·σ have variance one, Z_i,N=(x_i f_N/N)·σ, K_N=Σ_iZ_i,N², B_N=3−EY_N⁴, d_N=−Cov(K_N,Y_N²) and δ_N(z)=Q_N(0)−Q_N(z), Q_N(z)=E[K_Ne^(zY_N)]/M_N(z). There are fixed C_E,C_T such that 0≤δ_N(z)≤C_Ez²B_N and |δ_N(z)−d_Nz²/2|≤C_Tz⁴B_N^(3/2) for every real z. Reflection keeps the tilted gradient means zero. The remainder is not a comparison relative to d_N at scales where d_N/B_N is small.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-real-tilt-cumulant-control.md#1-native-notation-and-conclusions
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-uniform-real-tilt-control.md
+  note: Recorded PASS covers UC1–UC35, UD1–UD7 and UW1–UW3. The translation-invariant relative envelope is applied after the fixed-scale infinite-state passage; no Binder floor or centered primitive is included.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

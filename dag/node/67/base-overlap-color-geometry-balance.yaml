@@ -1,0 +1,48 @@
+id: base-overlap-color-geometry-balance
+kind: conclusion
+title: Exact color and geometry information balance
+claim: |-
+  Write
+
+  \[
+  q_S^0=\frac{q_S^++q_S^-}{2},\qquad
+  \delta_S=\frac{q_S^+-q_S^-}{2},\qquad
+  \chi^2(q\Vert p)=\sum_\eta\frac{(q(\eta)-p(\eta))^2}{p(\eta)}.
+  \tag{10}
+  \]
+
+  The signed quantity \(\delta_S\) has total mass zero. Color inversion makes it odd, while \(q_S^0\) and \(p_S\) are even. The [revelation note](overlap-reveal-response.md#exact-response-under-random-revelation) defines
+  \(L(S)=-\operatorname{Cov}(\mathbb E[A\mid\rho_S],\mathbb E[B\mid\rho_S])\).
+  Equation (9) gives the exact difference
+
+  \[
+  \boxed{\quad
+  8L(S)=2V_M^2\left[
+  \sum_\eta\frac{\delta_S(\eta)^2}{p_S(\eta)}
+  -\chi^2(q_S^0\Vert p_S)
+  \right],
+  \qquad
+  0\le8L(S)\le-\kappa_4(M).
+  \quad}
+  \tag{11}
+  \]
+
+  The first term in brackets measures the distinction between the two source-color experiments. The second measures the change from the original current geometry to the source-weighted geometry. Neither can be dropped. In any Gaussian moment limit with \(V_M\) bounded away from zero, their difference tends to zero uniformly over deterministic pin sets, and also after averaging over independent random pin sets. This does not imply that either information term vanishes separately. Ordinary sourceless overlap-root prediction under Bernoulli-s pins is at most sΣ_uG(z,u)². The marked source-cluster visitation is instead Q(z∈C)=F_z²/V_M, giving hit probability at most sΣ_zF_z²/V_M. On the quadratic selector the source budget is of order χ_N, while B_N≈χ_N²/N³ and B_N/χ_N≤C/N→0. The unweighted bubble window cannot simply be transferred to the changed source law; this alone does not disprove larger-window stability.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#exact-information-balance
+- research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#two-different-pin-budgets
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#exact-information-balance
+  note: 采用 conditional FKG 与揭示响应定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

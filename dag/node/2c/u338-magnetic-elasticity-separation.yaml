@@ -1,0 +1,27 @@
+id: u338-magnetic-elasticity-separation
+kind: conclusion
+title: Positive separation and magnetic-elasticity production
+claim: For the pressure and source-entropy deficits F = R,E, the physical-scale identity is ∂_t log(Γ_L⁴L⁻³F_L(θ)) = q_{F,L}(θ)+k_L gfrak_{F,L}(θ)+ε_{F,L}(θ). Both displayed production terms are nonnegative; on every fixed 0 < |θ| ≤ A the remainder is exponentially small in L. The resulting endpoint estimate retains the positive integral of k_u ξ_u and the original normalizer. Its additive budget may diverge at the endpoint, so it is not a finite total dissipation bound over the entire scale axis. For ξ_L=∑λ_j³/∑λ_j²=κ₆(X_L)/(20δ_L), δ_L/(6v_L)≤ξ_L≤√(δ_L/12) (MD8). For F=R,E and every fixed 0<|θ|≤A, gfrak_F=4−θF_θ/F satisfies c_Aθ²ξ_L≤gfrak_F≤C_Aθ²ξ_L (MD14–15), hence c_Aθ²δ_L≤gfrak_F≤C_Aθ²√δ_L. These are strict finite-scale inequalities, not a scale-independent defect floor. Normalize deficits by B_R=24R/(δθ⁴) and B_E=8E/(δθ⁴); these stay between fixed positive constants and one. Then ∫_L^M(q₄−q_F)dlog u=∫_L^M k_u gfrak_F dlog u+log(B_{F,L}/B_{F,M})+the exponentially integrable error (MD24–26). If δ_u≥δ₀ on the entire interval, this gives the logarithmically growing lower bound MD29. A positive-defect subsequence does not meet that hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-dissipation-batch-06.md#3-a-positive-physical-production-retained-beyond-mc
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-dissipation-batch-06.md#2-a-strict-elasticity-estimate-from-actual-lee--yang-coordinates
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-dissipation-batch-06.md#4-a-bounded-endpoint-term-after-subtracting-the-zero-field-response
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-dissipation-batch-06.md
+relation_list:
+- type: use
+  target_id: u338-finite-strength-magnetic-virial
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-dissipation-batch-06.md#3-a-positive-physical-production-retained-beyond-mc
+  note: 明确采用 MC24–MC25 与 MC35 的真实平移恒等式。
+- type: use
+  target_id: u338-real-magnetic-fisher-deficit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-dissipation-batch-06.md#2-a-strict-elasticity-estimate-from-actual-lee--yang-coordinates
+  note: 采用有限源 Lee–Yang 根表示和 δ 约定。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

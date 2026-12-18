@@ -1,0 +1,21 @@
+id: u337-wired-field-susceptibility
+kind: conclusion
+title: A conditional wired rate from field and susceptibility bounds
+claim: Assume the original-model bounds M(u)<=C_m u^e for small positive u and chi(beta_c-delta)<=C_chi delta^-s for small positive delta, with 0<e<1 and s>0. Then the critical plus-boundary magnetization satisfies a_R<=C R^-p for every real R>=1, where p=e/[s(1-e)]. There is no restriction p<2 and no Gaussian hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/renormalized-wired-boundary-rate.md#2-a-general-conditional-exponent-interface
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-renormalized-wired-boundary-rate.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/renormalized-wired-boundary-rate.md#3-the-precise-finite-boundary-input
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/renormalized-wired-boundary-rate.md#2-a-general-conditional-exponent-interface
+  note: §3 使用 EGPS 有限边界比较；§4 的实际易感率壳平均支付小通量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

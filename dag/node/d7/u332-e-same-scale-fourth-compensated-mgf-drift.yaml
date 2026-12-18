@@ -1,0 +1,22 @@
+id: u332-e-same-scale-fourth-compensated-mgf-drift
+kind: conclusion
+title: The fourth-compensated MGF has a same-scale sixth-order drift bound
+claim: At fixed real z and t=log N in the same actual Gaussian family, ∂t[log M_N(z)+z⁴B_N/24]=−[ν_N,z−(z⁴/6)A_N](q_N−k_N), where q_N=|x|²/N², k_N=½∂t log V_N∈[0,3]. Consequently its absolute derivative is at most 3C|z|⁶B_N^(3/2), with no lattice-alias remainder. This does not prove integrability of B_N^(3/2) over logarithmic scale. TV20 was first derived by the weighted-comparison reviewer and then incorporated in the final main manuscript.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/surplus-four-point-weighted-comparison.md#an-exact-same-scale-drift-consequence
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-surplus-weighted-comparison.md
+  note: The TV reviewer explicitly originated this final corollary; its reconstruction is an author-side check of TV20, not that contributor’s independent review.
+relation_list:
+- type: use
+  target_id: u332-e-weighted-surplus-four-label-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/surplus-four-point-weighted-comparison.md#an-exact-same-scale-drift-consequence
+  note: TV20 applies the all-real weighted measure bound to q_N−k_N after differentiating the actual normalized source.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

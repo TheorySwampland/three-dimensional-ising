@@ -1,0 +1,25 @@
+id: u336-hidden-thinning-loss
+kind: conclusion
+title: Hidden thinning has an exact actual-law loss bound
+claim: For finite-mass nonnegative pre-color densities h,k at fixed R, H_h+H_k−H_{h+k}=E[d_hd_k/(d_h+d_k)||T_h/d_h−T_k/d_k||²]≥0 and H_k≤Q_k=E[kU²X²] (ATR27). Thus H_h≥H_{h+k}−Q_k, with corresponding divided-energy and bounded-response losses (ATR28); hidden clipping need not be monotone. Retaining a supplied positive mass and signal by all-real sublinear clipping requires uniform vanishing of discarded mass and Q_k as the cap grows. This extra cost is paid for fixed clipping on the specified CMU corridor, but is not proved at all real radii.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-response/all-real-thinned-original-pool-response.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch36-all-real-response/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-response/all-real-thinned-original-pool-response.md
+  note: ATR31 固定 corridor 的 clipping corollary 采用 CMU7 likelihood exponent<2 mixed moments。
+- type: refer
+  target_id: u336-all-real-thinning-tail-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-response/all-real-thinned-original-pool-response.md
+  note: The exact hidden-thinning loss bound needs no all-real tail estimate; retention of positive lower limits does.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

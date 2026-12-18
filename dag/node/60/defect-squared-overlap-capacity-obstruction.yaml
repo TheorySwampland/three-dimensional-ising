@@ -1,0 +1,27 @@
+id: defect-squared-overlap-capacity-obstruction
+kind: conclusion
+title: Squared-overlap capacity fails for four distinct cubic source groups
+claim: For B={a,b}, K_B(u,v)=G(u,v)² and v_u=〈M₁σ_u〉〈M₂σ_u〉, w_u=〈M₃σ_u〉〈M₄σ_u〉, the proposed −κ₄(M₁,M₂,M₃,M₄)≥2vᵀK_B⁻¹w fails on an induced fourteen-vertex cubic graph at every finite uniform β>0, including β_c. Its strict excess is q(1−q)(2q−1)²s⁴/D, where q=cosh⁴(2λ)/(1+cosh⁴(2λ)), s=tanh(2λ), tanh λ=tanh²β and D=q²+(1−q)². Four separate pendant source groups with arbitrary nonzero nonnegative weights preserve this excess up to their positive common product factor and preserve the original normalized discrepancy. The discarded nonlinear even allocation contribution is necessary.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/overlap-capacity-fourpoint-obstruction.md#exact-four-point-comparison
+- research/critical-3d-ising-conformal-limit-defect/msg/overlap-capacity-fourpoint-obstruction.md#four-independently-weighted-source-groups
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/overlap-capacity-fourpoint-obstruction-review.md
+  note: The nonauthor actual-file review covers all fifteen equations, physical normalization and independently weighted cubic source groups.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/overlap-capacity-fourpoint-obstruction.md#candidate-and-physical-normalization
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/overlap-capacity-fourpoint-obstruction.md#exact-four-point-comparison
+  note: Replacing the conditional four-point certificate by its two-pivot linear inverse-overlap projection alone.
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/allocation-dense-model.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/overlap-capacity-fourpoint-obstruction.md#missing-nonlinear-information
+  note: The source distinguishes this four-distinct-group cubic result from the earlier repeated-profile obstruction and already known nonlinear decomposition.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: astra-e-field-envelope-nonlinear-variance-guard
+kind: conclusion
+title: Covariance envelope order does not order nonlinear variances
+claim: On one edge with tanh K=1/3, compare h=0 with equal positive envelope fields satisfying tanh H=1/3. For A=1_{σ₀=σ₁=+}, Var_H A=12/49>2/9=Var₀ A. Thus the matrix covariance comparison for linear probes cannot be extended to variances of all increasing nonlinear functions. The source also retains an actual mixed-sign field example violating C_h⪯C₀.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#4-exact-domain-guards-and-the-missing-direction
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#6-verification-boundary
+  note: Finite ghost-conditioned laws, all selected pin patterns, regression orthogonality and both PSD slack differences, spin-product and independent phase-sign sums, with exact domain guards.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

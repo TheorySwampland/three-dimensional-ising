@@ -1,0 +1,30 @@
+id: u338-logarithmic-relative-response-localization
+kind: conclusion
+title: Logarithmic localization of the full response-weighted law
+claim: 'The original Gaussian response floor pays the first variance cutoff relatively: e_{N,R}≤min{1,(√2/c_*)N⁷(R+4)e^{−R/4}} (OF24). Thus R=C log N with C>28 gives vanishing relative error. The explicit R_N(α)=56log N+8log(8√2/(αc_*)), followed by the cumulative-response cutoff u_δ=2log(4/δ), retains at least (1−α)(1−δ)Rcal_N, changes the complete marked law by at most α+δ−αδ in TV, and caps each retained sample sum by (1+u_δ)R_N(α) (OF37). The common original history/seed/FK normalizer is retained; no spatial tightness or fixed cutoff is claimed.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/one-edge-response-floor-batch-21.md#5-first-variance-cutoff-with-its-actual-relative-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/one-edge-response-floor-batch-21.md#6-exact-marked-laws-and-the-second-predictable-cutoff
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-one-edge-response-floor-batch-21.md
+relation_list:
+- type: use
+  target_id: u338-one-query-original-response-floor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/one-edge-response-floor-batch-21.md#5-first-variance-cutoff-with-its-actual-relative-error
+  note: OF24 pays the actual denominator by OF20.
+- type: use
+  target_id: u338-actual-prefix-exponential-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/one-edge-response-floor-batch-21.md#5-first-variance-cutoff-with-its-actual-relative-error
+  note: OF23 adopts PT19 and PT25.
+- type: use
+  target_id: u338-response-weighted-predictable-truncation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/one-edge-response-floor-batch-21.md#6-exact-marked-laws-and-the-second-predictable-cutoff
+  note: Adopts the RT first-moment-preserving stopped moment and second cutoff.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

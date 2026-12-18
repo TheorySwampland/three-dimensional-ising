@@ -1,0 +1,66 @@
+id: base2-native-uniform-gluing-obstruction
+kind: conclusion
+title: An exact native critical sector
+claim: |-
+  Let `H_N` be the full induced cubic box
+
+  \[
+  H_N=[-N,2N]^3\cap\mathbb Z^3
+  \]
+
+  with free boundary and every nearest-neighbor coupling equal to `beta_c(Z^3)`. Put
+
+  \[
+  \begin{aligned}
+  a&=(0,0,0),& b&=(0,0,N),\\
+  c&=(N,0,0),& d&=(N,0,N).
+  \end{aligned}
+  \]
+
+  Let `gamma_1` and `gamma_2` be the straight vertical edge paths from `a` to `b` and from `c` to `d`. Each has `N` edges, their vertex-set distance is `N`, all four source separations are at least `N`, and the paths lie a distance at least `N` from the outer box boundary. Both cross the same central slab `0<=z<=N` from bottom to top.
+
+  Condition on the specified ordered endpoint pairs and on
+
+  \[
+  \eta_1=\gamma_1,\qquad\eta_2=\gamma_2
+  \tag{8}
+  \]
+
+  throughout `H_N`. This is a legitimate positive-probability parity sector of the exact sourced critical model on a full cubic box; no lattice edges have been deleted or weakened.
+
+  \[
+  P(a\leftrightarrow c\mid(8))
+  \le\frac65(N+1)\frac{\rho^N}{1-\rho}
+  \longrightarrow0.
+  \tag{9}
+  \]
+
+  For comparison there are `N+1` edge-disjoint straight horizontal connectors, one at every height `z=0,...,N`, each containing `N` Bernoulli edges. Hence the exact same conditional probability also obeys
+
+  \[
+  1-(1-q^N)^{N+1}
+  \le P(a\leftrightarrow c\mid(8)).
+  \tag{10}
+  \]
+
+  Equations (9)–(10) fully locate this conditional gluing mechanism at an exponentially small scale. In particular, knowing that two exposed marked odd paths cross the same macroscopic slab, have four separated sources, and stay far from the outer boundary cannot provide a uniform positive chance of connecting them by the remaining even decorations. The direct odd intersection on this particular exposed sector is of course zero.
+
+  Here q=tanh²β_c and ρ=5q<1. For the specified smooth source averaging, the full-box sector has strictly positive weight bounded above by C N^(−6)t^(2N), t=tanh β_c. It excludes a uniform positive conditional decoration step over every exposed parity sector, not an annealed critical meeting theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-crossing.md#an-exact-native-critical-sector
+- research/critical-3d-ising-conformal-limit-2/msg/native-crossing.md#decoration-reach-at-the-critical-coupling
+- research/critical-3d-ising-conformal-limit-2/msg/native-crossing.md#original-source-weight-check
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-crossing-review.md
+relation_list:
+- type: use
+  target_id: base2-native-decoration-gluing
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-crossing.md#an-exact-native-critical-sector
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u333-c-proper-q-finite-horizon-fresh-spin
+kind: conclusion
+title: Finite-horizon fresh-spin transfer
+claim: Choose the complete Q geometry first and then apply the source-adapted coupling, whose upper spin marginal is the original law for every geometry and whose lower marginal is fresh on the actual deletion graph. For $|f|\le Aw$, $E_QE[|M_f(\sigma)-M_f(\tau)|^2\mid\mathrm{record}]/V\le A^2\mathcal B(\delta)$ (QVL21). In the actual infinite critical model this holds at every finite query horizon for fixed summable $w$. For a finite family $|f_j|\le A_jw$, the squared $W_2$ vector cost is at most $(\sum_jA_j^2)\mathcal B(\delta)$ (QVL22). No coupling for an unspecified infinite terminal graph is constructed here. For a bounded measurable actual-record test $Z$ and a Lipschitz vector functional $\Phi$, QVL23 also gives $|E[Z\Phi(Y^{\rm fresh}_{H_{T\wedge n}})]-EZ\,E\Phi(Y_G)|\le\|Z\|_\infty\operatorname{Lip}(\Phi)[(\sum_jA_j^2)\mathcal B(\delta)]^{1/2}$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md#6-a-credited-fresh-spin-corollary-not-an-odd-response-bridge
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/qvl-adoption-contract-batch37.md#6-consequences-and-missing-bridges-for-our-four-interfaces
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md
+relation_list:
+- type: use
+  target_id: u333-c-proper-q-query-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md#6-a-credited-fresh-spin-corollary-not-an-odd-response-bridge
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md#6-a-credited-fresh-spin-corollary-not-an-odd-response-bridge
+  note: 采用 MC 已有源加权子簇颜色继承及 edge-deletion 特化；MC companion 为自查，未重标为独立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

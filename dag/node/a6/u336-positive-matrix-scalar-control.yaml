@@ -1,0 +1,30 @@
+id: u336-positive-matrix-scalar-control
+kind: conclusion
+title: 原 hidden-selection 矩阵逐项非负与 scalar 等价
+claim: PMS6–12：对每个固定原临界全 Gaussian 实验、任意有限质量 pre-color j，完整物理核平均后的真实 conditional C_zt 对称且逐项非负（未主张PSD）。其 scalar b和HS mass H满足 b²≤H≤L b≤L²；若 S_p=E[jX^pρ^p]、p>2已支付，则 J²/m≤总H≤S_p^(1/(p−1))J^((p−2)/(p−1))。GRM全实sublinear类或CMU固定corridor类中，J、矩阵量及弱剂量能量/响应的消失和正liminf等价，正量仍未建立。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-positive-matrix/positive-matrix-scalar-response.md
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-conditional-colors-and-whole-matrix-response/wmj-author/actual-entry-positivity-and-whole-matrix-original-coefficient.md#3-fully-averaged-entry-positivity
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch37-positive-matrix/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/completed-path-growth-and-native-gaussian-response/author/sources/mpc-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-positive-matrix/positive-matrix-scalar-response.md
+  note: PMS §2通过MPC的完整mixed-source polynomial positivity取坐标系数，后经真j posterior平均。
+- type: use
+  target_id: u336-whole-pool-weak-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-positive-matrix/positive-matrix-scalar-response.md
+  note: PMS7–9保留WD实际conditional matrix、scalar及后续弱剂量合同。
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-positive-matrix/positive-matrix-scalar-response.md
+  note: PMS16的全实fixed-sublinear moment payment采用GRM17–18。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

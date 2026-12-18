@@ -1,0 +1,23 @@
+id: u332-e-cardinality-susceptibility-annular-refinement
+kind: conclusion
+title: Explicit source cardinality and susceptibility in the odd annular budget
+claim: In the prescribed critical free cubic state, fix 0<κ<1/3, u∈Λ_n and an odd set P of k distinct ports outside Λ_D. Require r≥6n, M≥2r, D≥C₀M and C_κMD^(−κ)≤ε₀≤1. Use L common full regular annuli A_j between r and M/2, separated by R_(j+1)≥C_sepR_j with fixed P1–P4 constants. Under Q_A=μ_({u}∪P)⊗μ_∅ let a_z=G_uzF_P(z)/F_P(u), A_j^P=Σ_(z∈A_j)a_z, V_j=Σ_(z∈A_j)G_uz, U=L⁻¹Σ_j(A_j^P)⁻¹Σ_(z∈A_j)1_(u↔z), and D_P=(2/L²)Σ_(j<L)(L−j)(V_j/A_j^P−1)_+. Proposition1 gives limsup_Γ Var U≤D_P+Ck/L+C_κ k binom(k,2)M³D^(−κ)/(χ_M L²), with constants independent of k; the signed sum may replace D_P. AD25 gives first-color local TV to rooted IIC at most ½√D_P+C√(k/L)+(C_κ/L)√[k binom(k,2)M³D^(−κ)/χ_M]+C_κ[kn²/r+binom(k,2)n²D^(−κ)]+η₁(n,⌊r/2⌋). The port correction vanishes for k=1. The retained positive deficit is not proved small. The annular observable uses its finite-box coefficients before exhaustion; D_P is the limiting critical deficit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-concurrent-odd-source-deficit.md#4-a-new-explicit-cardinality-susceptibility-refinement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-concurrent-odd-source-deficit.md#3-reconstruction-of-the-native-critical-budget
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-concurrent-odd-source-consequence.md
+  note: The separate amplitude-branch reconstruction explicitly accepts the complete AD1–AD42 susceptibility/cardinality refinement, Taylor average and retained joint term; it does not pay the positive deficit.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-annular-deficit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-concurrent-odd-source-deficit.md#7-adoption-boundary-and-verification-record
+  note: The source explicitly adopts the peer finite source-component correction and repeated-marker identities before exposing new k and χ_M factors.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

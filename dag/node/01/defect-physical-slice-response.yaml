@@ -1,0 +1,76 @@
+id: defect-physical-slice-response
+kind: conclusion
+title: Endpoint energy estimate
+claim: |-
+  Use the folded straight twist and the notation of [boundary-step-response.md](boundary-step-response.md):
+
+  \[
+  \alpha_{r,y,z}=\sigma_{r,y,z}\tau_{r,y,z}=2I_{r,y,z}-1,
+  \qquad p_k=(0,0,k),\quad q_k=(0,1,k).
+  \]
+
+  Write \(\beta=\beta_c\), \(v=\sinh(2\beta)/q\), where \(q\) is the elementary bulge normalization. The physical vector has the allocation form
+
+  \[
+  V_y(k)=\frac v2(\alpha_{p_k}+\alpha_{q_k}).
+  \tag{1}
+  \]
+
+  At the original step, put
+
+  \[
+  A(n)=\operatorname{Cov}(\alpha_{q_0},\alpha_{q_n}),
+  \qquad B(n)=\operatorname{Cov}(\alpha_{p_0},\alpha_{q_n}).
+  \]
+
+  \[
+  \boxed{\quad
+  0\le A(n)
+  \le2\big[G_c(0,0,n)^2+G_c(0,1,n)^2\big]
+  \le\frac{4K_{\rm IR}^2}{n^2},\qquad n\ge1.
+  \quad}
+  \tag{3}
+  \]
+
+  The variable \(\alpha_{q_k}\) is minus the original physical upper horizontal bond product. Its covariance is unchanged by that sign. The compensated square symmetry transfers the result to every one of the four bond energies adjacent to the twist plaquette. The translated straight endpoint has the same source covariance: reflection about \(y=1\) combined with the layer reversal exchanges the two entire straight steps and sends \(\alpha_{q_k}\) to its negative.
+
+  Since \(A(0)\le1\),
+
+  \[
+  \boxed{\quad
+  \chi_A:=A(0)+2\sum_{n=1}^\infty A(n)
+  \le1+\frac{4\pi^2}{3}K_{\rm IR}^2<\infty.
+  \quad}
+  \tag{4}
+  \]
+
+  The energy's own positive longitudinal spectral measure consequently has inverse-gap moments of every order below two. This resolves the finiteness of the original energy source's endpoint susceptibility using additional folding structure. The earlier softened-seam integral alone did not prove it. Finiteness of (4) by itself does not justify twice differentiating the infinite-line pressure at the endpoint. The subsequent [pressure regularity theorem](softened-pressure-regularity.md) supplies the required uniform parameter-limit control through the general signed energy bound, and proves continuous one-sided endpoint curvature.
+
+  \[
+  \boxed{\quad
+  \frac1{v^2}C_V(n)\le A(n)\le\frac2{v^2}C_V(n),
+  \qquad n\ge0.
+  \quad}
+  \tag{4a}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#endpoint-energy-estimate
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#endpoint-energy-estimate
+  note: 使用实际 folding association 与 vector product bound。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/segment-vector-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#endpoint-energy-estimate
+  note: 使用 square-group positive-measure decomposition 得 reverse comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

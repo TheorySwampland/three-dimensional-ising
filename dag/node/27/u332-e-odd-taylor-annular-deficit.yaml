@@ -1,0 +1,25 @@
+id: u332-e-odd-taylor-annular-deficit
+kind: conclusion
+title: Complete H-normalized odd Taylor annular deficit
+claim: For the native Gaussian variance normalization and every real N≥1, 0<z≤Z, use the complete odd occurrence law with its exact H_{N,u}(z) denominator. The far-list deficit is averaged without division by the far-list probability. All source-order moments are bounded uniformly in N,u (OA23), and the actual nonlinear deficit obeys D̄_{N,u}^z(D)≤C_{Z,κ}∑_{j<L}w_j[m_{2R_j}(s_j)+η_j+(1+s_j)²(D−s_j)^{−κ}] (OA24). No source-order truncation or rare-event normalization is required; proportional buffers do not guarantee small pair moduli.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-odd-annular-bound.md#5-complete-h-normalized-taylor-average
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-odd-annular-bound.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-odd-annular-bound.md#5-complete-h-normalized-taylor-average
+  note: §1/§2 采用正奇源 pair mixture 与逆倾斜。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pair-palm-signed-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-odd-annular-bound.md#5-complete-h-normalized-taylor-average
+  note: §1/§3 采用出现级 switching 与根排除 first-entry。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

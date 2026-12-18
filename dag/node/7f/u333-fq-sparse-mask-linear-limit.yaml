@@ -1,0 +1,21 @@
+id: u333-fq-sparse-mask-linear-limit
+kind: conclusion
+title: Complete sparse-mask microscopic linear prediction
+claim: Assume the actual critical Ising upper bound G(x)≤C(1+|x|)^−p and a specified same-sequence Riesz limit c²a^−pG(x)→|ax|^−p, with 1<p=2Δ<2. Use a nonnegative smooth bulk target separated from the plane, compact nonnegative profile ρ, and π_a,z=1−e^(−αc²a^(2−p)ρ(az)) at fixed α>0. The complete maskwise linear energy converges, outer box first, to Q_α=α⟨v,(I+αC)^−1v⟩_L²(ρ) (SM8). Arbitrary whole-mask-dependent coefficients are allowed. Fixed smooth approximations g_j→(I+αC)^−1v give lim_j lim_a lim_N E|L_a,N,B−αZ_a,N(g_j)|²=0 (SM9), identifying the same-law noisy linear limit in annealed energy, not uniformly over individual masks.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md#1-actual-experiment-and-the-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-mask-complete-linear.md
+relation_list:
+- type: use
+  target_id: u333-fq-sparse-plane-record-noise-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md#7-provenance-new-input-and-limits
+  note: SM uses SL8–SL16 for normalization and the same-law joint record limit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,66 @@
+id: base-multiplicative-regulator-obstruction
+kind: conclusion
+title: Multiplicative regulator obstruction
+claim: |-
+  Assume an auxiliary translation-invariant scalar field has a radial second-moment kernel, away from coincidence, of the form
+
+  \[
+  D(r)=b+\frac1{4\pi r}\int_{[0,\infty)}e^{-mr}\,d\mu(m),
+  \quad b\ge0,\quad\mu\ge0,
+  \quad\int\frac{d\mu(m)}{1+m^2}<\infty.
+  \tag{6}
+  \]
+
+  The term \(b\) is a possible spatially constant mode; it includes the square of a constant mean. The integral is finite at every positive \(r\). This is the positive Yukawa-mixture class of Euclidean scalar covariances with the stated spectral regularity. Reflection positivity without these representation hypotheses is not silently substituted for (6). Contact terms, if present in a larger distributional covariance, do not change the following off-diagonal argument.
+
+  For \(b=0\), direct differentiation, or comparison of the nonnegative integrands, gives
+
+  \[
+  rD(r)\ge RD(R),\qquad 0<r<R.
+  \tag{7}
+
+  and hence the scale-independent obstruction
+
+  \[
+  \boxed{
+  \max\{|D(r)-1|,|D(R)-1|\}
+  \ge\frac{R-r}{R+r}.
+  }
+  \tag{8}
+  \]
+
+  Thus zero-mode-free covariances in this class cannot approximate the identity multiplier even at two fixed distinct radii. This is stronger than merely observing that each individual kernel eventually decays.
+
+  To connect this with the contemplated regularization, take a centered Coulomb field with covariance \(C(r)=c/r\), \(c>0\), independent of the auxiliary multiplier. Whenever their product exists as a random distribution and its second moment factors as expected, its covariance away from coincidence is
+
+  \[
+  C_{\mathrm{prod}}(r)=\frac c rD(r).
+  \tag{9}
+  \]
+
+  The bounded point-insertion lemma requires a radially integrable far-tail envelope. Such an envelope for (9) would imply
+
+  \[
+  \int_1^\infty\frac{D(r)}r\,dr<\infty.
+  \tag{10}
+  \]
+
+  Since all terms in (6) are nonnegative, (10) forces \(b=0\). Equation (8) then forbids recovering \(C(r)\) at both radii while retaining this regulator condition. Allowing \(b>0\) can recover the identity multiplier, but its surviving Coulomb tail makes (10) fail. The obstruction covers the stated independent multiplication scheme; it does not exclude additive massive approximation, nonlocal regularization, or a different proof using an unbounded point operator. A second independent obstruction is the well-defined product of independent massless and massive three-dimensional scalar Gaussian free fields. For every nonzero nonnegative compact smear its fourth cumulant equals 6Σ_js_j⁴>0, violating Ising pairing even though the product retains polynomial reflection positivity and has an improved covariance tail. This does not cover every possible random multiplier.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/handoff-construction-audit.md#multiplicative-regulator-obstruction
+- research/critical-3d-ising-conformal-limit/work/handoff-construction-audit.md#massive-gaussian-product-and-ising-pairing
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/handoff-construction-audit.md#consequence-for-the-active-problem
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/handoff-construction-audit.md#multiplicative-regulator-obstruction
+  note: 采用正 Yukawa 混合范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

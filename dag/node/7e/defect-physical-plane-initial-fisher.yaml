@@ -1,0 +1,25 @@
+id: defect-physical-plane-initial-fisher
+kind: conclusion
+title: 完整物理 plane 的初始 Fisher 对数界
+claim: 原 length-(2N+1) segment finite source 对完整 physical z=0 plane 的初始 Fisher I_N≤4β²[1+(8π²/3)K²+16K²log(2N)]。固定 N 的 KL/affinity quadratic expansions 成立但 cubic remainder 依 N；不能由该局域 quadratic 系数推出 unit-strength long-segment KL。有限 symmetric strip 后有限观察 exhaustion passage 不假定 infinite-slice Markov。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#logarithmic-physical-slice-fisher-information
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#logarithmic-physical-slice-fisher-information
+  note: 使用 width-uniform endpoint energy covariance。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#logarithmic-physical-slice-fisher-information
+  note: 使用 finite strip 的正 self-adjoint transfer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

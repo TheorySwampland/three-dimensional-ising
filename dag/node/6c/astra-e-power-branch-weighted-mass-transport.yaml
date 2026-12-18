@@ -1,0 +1,25 @@
+id: astra-e-power-branch-weighted-mass-transport
+kind: conclusion
+title: Explicit two-sided powers give natural-scale transport and a physical nonmeeting quantile
+claim: After fixed finite-source free passage, additionally assume c(1+|x|)^−p≤G(x)≤C(1+|x|)^−p with fixed1<p<3/2. For w_N=f(x/N), fixed smooth nonnegative nonzero f, put a_N=N^(3−p). Then V_N≍N^(6−p), max F_N≤C_fa_N, A_wN≍a_N and B_wN≍a_N². Hence every fixed q≥1 has ∫(Z/a_N)^q|ν_M,N−ν_A,N|≤Cδ_N[1+log(1/δ_N)]^q and the same-order transport/moment control. For sufficiently small δ_N and large N, physical nonmeeting together with Σ_(x∈K₂)w_N,x≥c₀a_N has probability≥η>0 (23–24). Both the power premise and small-defect branch are conditional; p=3/2 retains its logarithmic bubble loss, and K₂ remains the full physical union component.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md#7-critical-passage-and-the-natural-mass-scale
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-survival-weighted-occupation-transport.md
+relation_list:
+- type: use
+  target_id: astra-e-survival-weighted-occupation-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md#7-critical-passage-and-the-natural-mass-scale
+  note: Normalizes the weighted transport at the actual source/bubble scale.
+- type: use
+  target_id: astra-e-physical-nonmeeting-union-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md#7-critical-passage-and-the-natural-mass-scale
+  note: Uses the physical mean lower bound and its same-submeasure second moment for the quantile.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

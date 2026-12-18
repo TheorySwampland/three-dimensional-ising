@@ -1,0 +1,74 @@
+id: base-all-order-current-ward-reduction
+kind: conclusion
+title: Current Ward identity at every even order
+claim: |-
+  For an even number \(n\) of distinct sources, set \(A=\{x_1,\ldots,x_n\}\) and
+
+  \[
+  S_{n,a}=c^na^{-n\Delta}g_A,\qquad
+  W_{n,a}=\sum_{\pi\in\mathcal P_2(n)}
+  \prod_{\{i,j\}\in\pi}C_a(z_i,z_j),
+  \qquad r_{n,a}=\frac{S_{n,a}}{W_{n,a}}.
+  \tag{15}
+  \]
+
+  The GKS and pairing inequalities give \(0\le r_{n,a}\le1\); here both numerator and denominator are positive. Use two different current laws. Under \(\mathbb P^A\), one current carries all \(n\) sources. Under \(\mathbb P^{\mathrm W}\), choose a pairing \(\pi\) with probability
+
+  \[
+  \lambda_\pi=
+  \frac{\prod_{\{i,j\}\in\pi}g_{\{x_i,x_j\}}}
+  {\sum_{\pi'}\prod_{\{i,j\}\in\pi'}g_{\{x_i,x_j\}}},
+  \tag{16}
+  \]
+
+  and then take independent currents for its pairs.
+
+  For an edge incident to \(x_i\), its occupation under the second law means its count in the unique pair current carrying label \(i\). Define \(O_{i\mu}=n_{e_{i\mu}^+}-n_{e_{i\mu}^-}\) in that current, or in the single all-source current under the first law. The mixture weights in (16) always refer to the original source tuple.
+
+  Let \(L_v^a\) now sum over all \(n\) insertions, and define
+
+  \[
+  q_v^a=
+  \mathbb E^A\sum_{i,\mu}v_\mu(z_i)O_{i\mu}
+  -\mathbb E^{\mathrm W}\sum_{i,\mu}v_\mu(z_i)O_{i\mu}.
+  \tag{19}
+  \]
+
+  The primary multiplication term cancels exactly in the difference \(L_v^aS_{n,a}-r_{n,a}L_v^aW_{n,a}\). Thus
+
+  \[
+  \boxed{
+  L_v^aS_{n,a}
+  =r_{n,a}L_v^aW_{n,a}
+  +\frac{S_{n,a}}{2a\beta_c}q_v^a.
+  }
+  \tag{20}
+  \]
+
+  At order two the current laws coincide and \(q_v^a=0\) exactly. At order four, (14) gives a different representation that retains the nonnegative pivotal loss. No pivotal representation for the general mixture in (16) is asserted. Under the retained full pure-power Euclidean Riesz-field limit assumptions, all even-order separated special-conformal Ward identities are equivalent to the weighted weak current balance (29); at order four this is the centered directional occupation minus oriented pivotal balance (30). The balances remain unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-source-transport.md#every-even-order
+- research/critical-3d-ising-conformal-limit/work/current-source-transport.md#missing-balance
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-source-transport.md#review
+relation_list:
+- type: use
+  target_id: base-covariance-gradient-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-transport.md#weak-conformal-limit
+  note: 采用两点格点差分的局部 mesh L¹ 收敛。
+- type: use
+  target_id: base-geometric-ward-contact-removal
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-transport.md#missing-balance
+  note: 将分离 Ward 零延伸过碰撞。
+- type: use
+  target_id: base-finite-mobius-from-ward
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-transport.md#missing-balance
+  note: Ward 为零后给有限 Möbius 量词。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

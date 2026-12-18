@@ -1,0 +1,22 @@
+id: u335-nr-depth-obstruction
+kind: conclusion
+title: 小偶分量不能控制抽稀深度
+claim: 真实双 vacuum 路径纤维满足 (∫T_Ddμ)/r=min{D+1,n}(1−p)log cosh J/p，排除一般有限图上深度无关的统一常数。另有合法三维盒内正权记录，所有正偶分量≤3 点，但由奇 plaquette 与双偶短走廊串联使 d_L 任意大。这是逐记录障碍，不是原临界平均余项大的反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md#7-两个必要的失败记录
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md#8-复核有限校准与失败记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-review.md
+relation_list:
+- type: rule_out
+  target_id: u335-nr-deep-message-remainder-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md#7-两个必要的失败记录
+  note: 排除用一般图深度无关常数，或由小偶分量逐记录推出抽稀深度有界的路线。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

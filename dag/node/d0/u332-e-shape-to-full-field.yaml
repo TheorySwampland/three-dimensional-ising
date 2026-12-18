@@ -1,0 +1,26 @@
+id: u332-e-shape-to-full-field
+kind: conclusion
+title: Full field convergence from standardized source shapes
+claim: Choose a countable family 𝒞 of nonnegative compact smooth tests containing ψ, closed under nonnegative rational sums and integer e₁ translations, with real span dense in the real Schwartz space. If every separately standardized scalar law converges along all a↓0 and at least one scalar limit is non-Gaussian, then the full variance-normalized field X_a converges in the strong Schwartz dual, all mixed Schwartz moments converge, and the limit is non-Gaussian. The same scalar-shape premises also give regular variation of the original variance normalization. They remain unproved and do not supply a finite pure-power amplitude or conformal/OS conclusions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md#5-full-field-convergence-from-standardized-source-shapes
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-shape-adoption-review.md#fourth-moment-reconstruction
+  note: Explicitly adopts the quantitative fourth-deficit inversion and positive-cone full-law implication with its non-Gaussian anchor and order of limits.
+relation_list:
+- type: use
+  target_id: u332-e-fourth-relative-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md#5-full-field-convergence-from-standardized-source-shapes
+  note: §5 使用四阶锚点恢复relative variances。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md#5-full-field-convergence-from-standardized-source-shapes
+  note: 使用标量Lee–Yang定理、矩确定性和正cone场criterion。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

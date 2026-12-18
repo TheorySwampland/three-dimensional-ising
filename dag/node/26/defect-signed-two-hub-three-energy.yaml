@@ -1,0 +1,22 @@
+id: defect-signed-two-hub-three-energy
+kind: conclusion
+title: Coefficient-one three-energy comparison on signed two-hub graphs
+claim: For a finite simple graph formed by internally vertex-disjoint paths between two distinct hubs, with arbitrary finite signed edge couplings and free zero-field boundary, every triple of actual edge energies satisfies |cum_κ(E₁,E₂,E₃)|≤T_J(E₁,E₂,E₃), the eight endpoint-labeled Gaussian triangle contractions in any finite ferromagnetic reference J≥|κ|. Repeated probes and additional positive-reference edges are allowed. The number of cycles and frustration are unrestricted within this path class. The result does not cover arbitrary interactions between path interiors, subdivisions of K₄, or non-edge pair probes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/signed-two-hub-three-energy.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/signed-two-hub-three-energy.md#review
+  note: Two complete-file reviews are recorded in the manuscript, covering all probe allocations and reference enlargement.
+relation_list:
+- type: use
+  target_id: defect-signed-unicyclic-three-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/signed-two-hub-three-energy.md
+  note: The source explicitly adopts the signed unicyclic theorem for the one-path reduction and repeated-probe case.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

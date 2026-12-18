@@ -1,0 +1,30 @@
+id: u332-l-middle-current-parity-clearance
+kind: conclusion
+title: The finite middle-component parity-clearance identity
+claim: Sample independently n∼P_(H°)^empty and m∼P_(H₀)^empty, and put N=n+m. For every component U of N restricted to D, including isolated vertices, let α_U be the parity of n-counts on the a cross edges incident to U. Then q_H(K)=P_(H°,H₀)^(empty,empty){α_U=0 for every U} (BPC8). The first current restricted to D has sources induced by its cut counts and is not an independent D-vacuum current. Before removing common edges c, e^(−L_A^H(K))=e^(−J_c)P_(H,H₀)^(empty,empty)(Z_c∩E_K) (BPC13), with Z_c requiring zero common-edge counts. After removing direct crossing edges, the completion fee is their direct cost, a nonnegative partition increment no larger than that cost, and −log q_H(K). Parity failure requires at least two middle channels touching both cuts. Thus bounded direct-edge count and positive probability of at most one such channel suffice for a bounded fee; the scale-uniform probability is unpaid. Fixed-K critical exhaustion and the original FK root-mass average retain the formula.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/boundary-cost-parity-clearance.md#3-the-finite-restricted-switching-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/boundary-cost-parity-clearance.md#4-two-middle-channels-are-necessary-for-failure
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/boundary-cost-parity-clearance.md#6-the-unchanged-free-root-mass-law-and-its-remaining-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/boundary-cost-parity-clearance.md#1-result-and-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/boundary-cost-parity-clearance.md#2-finite-graph-actual-ratio-and-the-common-edge
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/boundary-cost-parity-clearance.md#5-fixed-domain-passage-to-the-original-critical-model
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-boundary-cost-parity-clearance.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/boundary-cost-parity-clearance.md#3-the-finite-restricted-switching-identity
+  note: 采用 FBR5、24–27 的实际补全比、根质量偏置与原 confinement 恒等式。
+- type: refer
+  target_id: u332-l-middle-channel-positive-probability-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/boundary-cost-parity-clearance.md#6-the-unchanged-free-root-mass-law-and-its-remaining-estimate
+  note: The named missing estimate is a downstream application target; it is not a premise of the unconditional identity recorded here.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

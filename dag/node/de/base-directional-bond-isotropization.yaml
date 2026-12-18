@@ -1,0 +1,51 @@
+id: base-directional-bond-isotropization
+kind: conclusion
+title: Conditional isotropization of the microscopic bond
+claim: |-
+  For the specified critical nearest-neighbor Ising model, suppose
+
+  \[
+  G(x)=\langle\sigma_0\sigma_x\rangle
+  \le B(1+|x|)^{-p},\qquad 1<p<\frac32.
+  \tag{18}
+  \]
+
+  Set
+
+  \[
+  B_i(x)=\sigma_x\sigma_{x+e_i}-G(e_i),
+  \qquad
+  \mathcal E_{a,i}(f)
+  =a^{3-p}\sum_x B_i(x)
+  f\bigl(a(x+e_i/2)\bigr).
+  \tag{19}
+  \]
+
+  Bond centers are used so that cubic transformations act by the exact permutation representation on the three unoriented bond labels. For every real Schwartz test \(f\) and every \(i,j\),
+
+  \[
+  \boxed{
+  \lim_{a\downarrow0}
+  \mathbb E\bigl[\mathcal E_{a,i}(f)-\mathcal E_{a,j}(f)\bigr]^2=0.
+  }
+  \tag{20}
+  \]
+
+  This is conditional only on (18), not on existence or nonzero normalization of an energy-field limit. Under the full spin-field limit considered in the problem, the established one-variance MMS argument supplies (18) with \(p=2\Delta\), provided \(\Delta<3/4\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#conditional-isotropization-of-the-microscopic-bond
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#review
+relation_list:
+- type: use
+  target_id: base-reflection-odd-local-multiplet
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#conditional-isotropization-of-the-microscopic-bond
+  note: 奇标签无接触协方差消失用于方向差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

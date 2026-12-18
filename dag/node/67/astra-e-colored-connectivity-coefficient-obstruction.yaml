@@ -1,0 +1,22 @@
+id: astra-e-colored-connectivity-coefficient-obstruction
+kind: conclusion
+title: Free doubled-domain connectivity lacks coefficientwise positivity
+claim: On a four-cycle with tanh K=1/2, let f(η) be the free doubled-domain correlation of opposite vertices 0,2 when their overlaps agree and zero otherwise. Its Fourier coefficients at η₁η₃ and η₀η₁η₂η₃ are both −1024/22025. This defeats a termwise-GKS variance-capture argument. It neither proves nor disproves a general comparison between captured connectivity and free finite-volume spin covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#5-actual-critical-application-and-the-failed-shortcut
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#6-evidence-and-sources
+  note: Exact integer colored-geometry and independent replica/Bernoulli constructions, inheritance couplings on selected partitions, and sign/parity sums verify finite mixed moments with repeated sites and tau factors; finite Holder checks do not certify all-order or infinite-volume claims.
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-colored-growing-joint-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#5-actual-critical-application-and-the-failed-shortcut
+  note: Expanding free induced-domain connectivity in overlaps and applying GKS termwise using a claimed nonnegative Fourier expansion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

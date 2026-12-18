@@ -1,0 +1,25 @@
+id: u338-covariance-relative-length
+kind: conclusion
+title: Two-time Hellinger bound from covariance endpoints and relative length
+claim: Let a finite moving spin-source vector and its velocity have a common nonnegative coefficient envelope of uniformly bounded variance, with locally C¹ summable coefficients, and add fixed positive-definite Gaussian noise D. For every s ≤ t, H(p_t,p_s) ≤ K[||C_t−C_s||op+L_{s,t}^α], where L_{s,t} = ∫_s^t sqrt(R_D(v))dv is the length of the score relative to the matching moving-covariance Gaussian and α ∈ (0,1). Constants are independent of the two times, their separation and the intermediate covariance path. If C_t→C∞ and ∫√R_D(t)dt<∞ under the stated common-envelope and fixed-noise assumptions, unsmoothed vector laws converge at every real t→∞ with all mixed moments (RL23). This replaces finite total covariance variation by endpoint convergence. On a discrete log grid, covariance Cauchy plus summable band lengths suffice there; all-real convergence additionally needs vanishing within-band covariance oscillation (RL25). The finite-prefix field consequence keeps the separate amplitude/non-Gaussian requirements.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/covariance-relative-length-batch-13.md#4-the-uniform-two-time-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/covariance-relative-length-batch-13.md#5-a-strictly-weaker-sufficient-convergence-input
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-covariance-relative-length-batch-13.md
+relation_list:
+- type: use
+  target_id: u338-joint-moving-covariance-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/covariance-relative-length-batch-13.md#1-actual-vectors-fixed-noise-and-the-relative-score
+  note: 采用 JI 源包络、真实移动协方差和相对 score 定义。
+- type: refer
+  target_id: u338-covariance-relative-length-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/covariance-relative-length-batch-13.md#5-a-strictly-weaker-sufficient-convergence-input
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

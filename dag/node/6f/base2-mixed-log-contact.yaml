@@ -1,0 +1,65 @@
+id: base2-mixed-log-contact
+kind: conclusion
+title: Rooted moment and contact bound
+claim: |-
+  For every integer \(m\ge0\),
+
+  \[
+   \mathbb EZ^{2m+1}
+   \le ((2m+1)!!)^2 A_HB_H^m.
+   \tag{14}
+  \]
+
+  Summing the nonnegative coefficient bounds gives, for \(t^2B_H<1\),
+
+  \[
+   \mathbb E\sinh(tZ)
+   \le\frac{tA_H}{(1-t^2B_H)^{3/2}},
+   \qquad
+   \mathbb E[Z\cosh(tZ)]
+   \le
+   \frac{A_H(1+2t^2B_H)}{(1-t^2B_H)^{5/2}}.
+   \tag{15}
+  \]
+
+  If \(A>0\), write \(b=\sqrt{B_H}>0\) and \(k=A_H/A\ge1\). At \(t=1/(2b)\), the second bound in (15) is less than \(4A_H\). For
+
+  \[
+   R=2b\log(16k),
+  \]
+
+  \[
+   \boxed{
+   \mathbb P(K_u\cap\{h>0\}\ne\varnothing)
+   =\mathbb P(Z>0)
+   \ge
+   \frac{A}
+   {4\sqrt{B_H}\log(16A_H/A)}.
+   }
+   \tag{16}
+  \]
+
+  If \(A=0\), the asserted lower bound is defined to be zero. In particular, the logarithm is never evaluated at \(0/0\). If \(h=0\), then \(X=Z=A=B=A_H=B_H=0\); (13) is read directly and the contact bound is trivial.
+
+  Attachment to the actual native boundary retains the independent even crossing edges. For uniform crossing coupling β their selected-edge opening probability is p₀=1−sech β; unequal couplings retain their individual Bernoulli probabilities. The second/third-moment optimization keeps the exact Bernoulli diagonal term. Its lower bound retains the deleted-domain potential and does not replace it pointwise by the full-domain potential.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md#rooted-moment-and-contact-bound
+- research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md#actual-native-attachment
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact-review.md
+relation_list:
+- type: use
+  target_id: base2-mixed-sign-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md#rooted-moment-and-contact-bound
+- type: use
+  target_id: base2-decoration-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md#actual-native-attachment
+  note: 采用既有原记录外部实验与独立偶跨边计数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

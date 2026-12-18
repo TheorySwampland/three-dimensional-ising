@@ -1,0 +1,22 @@
+id: u337-e-multideletion-schur-obstruction
+kind: conclusion
+title: 八点立方体的多删域逐项 Schur 反例
+claim: 自由八点立方体每个有限β>0，删去某顶点u的三个邻点使u孤立、真实跨分量 covariance=0，但相应 Schur complement 的特定 u,v 项为 DP16 的严格正数。反驳逐项多删域 Schur 下界，不反驳 Loewner 比较或 M-matrix 性质。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/deletion-prediction.md#命题-dp5三点删域不满足逐项-schur-下界
+source_label: DP5
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-deletion-prediction.md
+relation_list:
+- type: use
+  target_id: u337-e-cube-nonlocal-precision
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/deletion-prediction.md#命题-dp5三点删域不满足逐项-schur-下界
+  note: 采用原立方体已保存的高温多项式系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

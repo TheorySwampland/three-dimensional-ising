@@ -1,0 +1,23 @@
+id: u338-local-repair-full-cluster-upper-bound
+kind: conclusion
+title: A local repair upper bound retains complete cluster masses
+claim: For each feasible label, global repair≤repair restricted to P(K)≤the fixed selector’s increase≤W_K:=S_H(ω∪P(K))−S_H(ω)≤W² (LP11). Therefore P_K≤P_K^loc≤φ_HW_K, while only the global certificate retains P_K≤R_K (LP12–13). The exact finite quotient formula sums [(∑_{C∈D}M_w(C))²−∑_{C∈D}M_w(C)²] over components formed by the P(K) edges (LP14). These are full masses, including arbitrarily remote source. Under original histories, touched vertices lie in V_h+B₂, but the average bound alone gives neither vanishing far-source repair nor positive macroscopic response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#5-legal-upper-bounds-for-the-global-repair-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#6-exact-finite-quotient-formula-retaining-full-cluster-masses
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#8-original-history-geometry-and-the-remaining-unpaid-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-plaquette-parity-repair-batch-43.md
+relation_list:
+- type: use
+  target_id: u338-local-plaquette-feasible-repair
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md#5-legal-upper-bounds-for-the-global-repair-certificate
+  note: Uses the nonempty common local feasible set and deterministic selector.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u332-l-radial-ghs-coupling-flow
+kind: conclusion
+title: GHS 耦合流降低径向磁化比较费用
+claim: 有限正场 Ising 的 GHS 耦合流把附加行和 D 的费用改成 Dm(h)，得 MCF13 非线性比较，并在 m(h)/(th)→0 时径向/原磁化相对差趋零。原 Gaussian 规范下只需 t_R/λ_R→∞ 且两侧响应之一在固定正幅度区间有界，便互相有界且相对误差 O((1+λ_R)/t_R)；对应固定幅度小于一的 margin 等价仍为条件。无需零场 susceptibility 或径向场自身 GHS。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-magnetic-coupling-flow.md#4-nonlinear-perturbation-bound-against-a-fixed-ising-reference
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-magnetic-coupling-flow.md#6-critical-nonlinear-magnetization-sandwich
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-magnetic-coupling-flow.md#7-relative-error-and-a-genuinely-smaller-field-dependent-regime
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-magnetic-coupling-flow.md#8-original-source-comparison-at-the-variance-to-mass-scale
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-critical-radial-magnetic-coupling-flow.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-positive-field-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-magnetic-coupling-flow.md#4-nonlinear-perturbation-bound-against-a-fixed-ising-reference
+  note: 采用 RFM 同一真实 radial state、有限 Wells 比较及符号规范；新 GHS 流加强其场位移支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

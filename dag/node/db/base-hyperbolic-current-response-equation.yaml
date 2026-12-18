@@ -1,0 +1,21 @@
+id: base-hyperbolic-current-response-equation
+kind: conclusion
+title: 双曲正核提升的响应漂移椭圆方程
+claim: 同稿条件性层级的分数 Poisson 提升中，正归一化 current 概率 p_B∈[0,1] 满足每端点 (Δ_H+2∇_H log𝒞·∇_H)p_B=0、|∇_H p_B|≤2(3−Δ)p_B(1−p_B)，且 |∇_H log p_B|、|∇_H log(1−p_B)|≤3。提升不反射正；该有界椭圆解不被断言常数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#elliptic-equation
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/hyperbolic-lift-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#positive-bulk-current
+  note: 采用实际确定性核提升和协方差完成。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

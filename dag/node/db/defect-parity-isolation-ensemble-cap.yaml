@@ -1,0 +1,28 @@
+id: defect-parity-isolation-ensemble-cap
+kind: conclusion
+title: 粗 parity-uniform tree isolation numbers 的总和 cap
+claim: 原 full cubic geometry、J_f∈[β_c/2,β_c]，源 support 分离使全部 response-tree 的 scalar p_T 总和≤C(R+1)³(5/16)^{ηR}，source-fan 类似。critical normalized fractional certificates（甚至不要求合法 Gram packing）≤Ce^{−cR}；未归一化 cap 沿 full path，归一化 cap 只在 critical。该旧结果只控制 coarse p_T，不控制 exact retained sectors；后续 exact-tree theorem 独立加强。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/parity-isolation-ensemble-cap.md#critical-normalization
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-isolation-ensemble-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/parity-fan-support.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/parity-isolation-ensemble-cap.md#critical-normalization
+  note: 使用既有 source fan scalar isolation bound。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/parity-tree-response-floor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/parity-isolation-ensemble-cap.md#critical-normalization
+  note: 使用既有 response-tree scalar isolation bound。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-tree-sector-budget.md
+  note: 后续 exact retained-sector bound 保留 full exterior ratio，适用对象更强，不与本条等同。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

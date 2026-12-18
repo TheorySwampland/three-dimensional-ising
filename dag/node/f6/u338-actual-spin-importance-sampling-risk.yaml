@@ -1,0 +1,12 @@
+id: u338-actual-spin-importance-sampling-risk
+kind: conclusion
+title: Original-spin importance sampling has an exact conditional covariance
+claim: For real ℓ¹ coefficient arrays and bounded a_i/π, sample N locations independently of the original configuration and observe their actual spins. The estimator Z_i=N^{-1}∑a_i(J_j)σ_{J_j}/π_{J_j} is conditionally unbiased, with E_J[(Z−X)(Z−X)ᵀ|σ]=(A−XXᵀ)/N, A_ik=∑a_i a_k/π (RQ5). Repeated locations return the same spin. This conditional sampling identity retains original spin dependence and supplies the joint Laplace/information budgets.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/random-query-reconstruction-batch-08.md#2-a-countable-importance-sampling-identity
+topic_list:
+- field
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

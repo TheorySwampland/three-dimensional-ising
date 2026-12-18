@@ -1,0 +1,27 @@
+id: u338-remote-scale-cancellation-cost
+kind: conclusion
+title: A uniform coefficient budget prevents remote scale cancellation
+claim: For any current amplitude adjustment α and any finite past combination W_b with total absolute coefficient budget B(b), ||Z_L−αY_L−W_b||₂ ≥ [sqrt(s_c(L))−C B(b)sqrt(R/L)/sqrt(s_c(L))]_+. The profiled error therefore remains asymptotic to s_c(L) when B = o(sqrt(L/R)), uniformly over the number and choice of past widths. Reducing the error below sqrt(s_*)/2 requires budget at least a positive multiple of sqrt(L/R). For L>R, any current amplitude adjustment and any finite remote Gaussian fit with total absolute coefficient budget ≤B have tilted residual variance ≥e_B(L,R,h)²>0 (SB12–13). Two deterministic closed nearest-neighbor stars retain the same observed residual lower bound, using at most fourteen spins (SB14). The instrument is fixed at the declared base width; no single fourteen-spin instrument covers every width. Any vanishing-error fit must have liminf log B/log(1/ε)≥L²/R²−1 (SB18). The finite-difference construction P_{m,h},Q_{m,h} uses at most m+1 and m+2 remote widths and has ℓ¹ coefficient error ≤C A_c(L)^{-1}[R³t_{m,3}(q)+hL⁷/R²] (SB19–21). Its signed normalized amplitude sums obey the explicit truncated-exponential upper bounds SB27. The uniform coefficient error controls every spin configuration and fixed tilted/conditional L² error. Constructive upper and necessary lower amplitude costs are not claimed to match.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-balance-batch-11.md#2-a-uniform-budget-prevents-remote-cancellation-at-large-separation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-balance-batch-11.md#32-quantitative-bound-with-the-current-amplitude-fully-profiled
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-balance-batch-11.md#4-explicit-finite-extrapolation-from-the-remote-interval
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-scale-balance-batch-11.md
+relation_list:
+- type: use
+  target_id: u338-joint-separated-scale-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-balance-batch-11.md#1-original-state-current-source-and-the-past-budget
+  note: 采用 SC/AR 真正幅度与膨胀方向及远距 overlap。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-balance-batch-11.md#5-what-a-dense-past-ell2-ball-actually-permits
+  note: 明确继承 SG8–SG13、§7.1 的径向源密度机制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

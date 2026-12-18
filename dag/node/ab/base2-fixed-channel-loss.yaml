@@ -1,0 +1,54 @@
+id: base2-fixed-channel-loss
+kind: conclusion
+title: Exact fixed-channel loss
+claim: |-
+  Let \(L\ge1\), and take the U-shaped nearest-neighbor graph in the plane \(z=0\) with vertices on the three segments joining
+
+  \[
+  a=(0,0,0),\quad b=(0,L,0),\quad
+  c=(L,0,0),\quad d=(L,L,0)
+  \]
+
+  along \(ab\), \(ac\), and \(cd\). Each segment has \(L\) edges. Every edge has the same fixed coupling \(K>0\). This is a finite subgraph, with missing ambient lattice edges; it is not a free cubic box. All four marked vertices are mutually separated by distances of order \(L\).
+
+  Take independent currents \(n_1,n_2\) with source sets \(\{a,b\}\) and \(\{c,d\}\). Put
+
+  \[
+  s=\operatorname{sech}K,\qquad \rho=1-s,
+  \qquad q=1-s^2=\tanh^2K.
+  \tag{1}
+  \]
+
+  Consequently each bridge edge of \(ac\) is open in the union with probability \(q\), independently. The exact physical connection probability is
+
+  \[
+  P\bigl(a\longleftrightarrow c\text{ in }n_1+n_2\bigr)=q^L.
+  \tag{2}
+  \]
+
+  \[
+  \boxed{
+  P(C_1\cap C_2\ne\varnothing)
+  =\rho^L(1+Ls),\qquad
+  \frac{P(C_1\cap C_2\ne\varnothing)}
+  {P(a\leftrightarrow c\text{ in }n_1+n_2)}
+  =\frac{1+Ls}{(1+s)^L}\longrightarrow0.
+  }
+  \tag{3}
+  \]
+
+  This is an exponential loss at fixed homogeneous coupling, despite macroscopic separation of all four sources and bounded graph degree. It quantifies the alternating-component issue already identified in the inherited [non-Gaussian route](../../critical-3d-ising-conformal-limit/work/non-gaussian-route.md). A lower bound obtained from individual source-component intersection is sufficient for a physical lower bound, but the converse can lose exponentially in a fixed channel.
+
+  This is a fixed-channel example only. It does not contradict the original partition-weighted three-pairing or complete nonnegative same-source averaged two-thirds native comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-intersection-review.md#exact-fixed-channel-loss
+topic_list:
+- obstruction
+relation_list:
+- type: refer
+  target_id: base2-native-pairing
+  note: 固定通道与完整同源配对平均不同。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

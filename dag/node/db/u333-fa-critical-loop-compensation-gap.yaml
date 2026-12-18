@@ -1,0 +1,22 @@
+id: u333-fa-critical-loop-compensation-gap
+kind: question
+title: The original Gaussian-source loop compensation estimate
+claim: For the unchanged Gaussian source w_N in the full cubic critical model, under the specified (P)+(R) sequence with 1<p<3/2, the missing estimate LCN13 is C_{H_L,w_N}≤(1−η)A_{H_L,w_N}+o_N(1), with fixed η∈(0,1), uniformly in sufficiently large outer boxes at each fixed large N and with error vanishing on the same source-scale sequence. Here δ_w=A_H,w−C_H,w is the exact original full-component compensation. An error-free sufficient form is C_H,w≤C₀δ_w with finite scale-independent C₀. It is unproved; another augmented intersection second moment does not remove the compensation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#4-the-already-known-exact-compensation-and-the-missing-inequality
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#9-concrete-continuation-boundary
+topic_list:
+- current
+relation_list:
+- type: refer
+  target_id: u333-fa-pointwise-partition-ladder-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#9-concrete-continuation-boundary
+  note: A pointwise bounded partition interaction cannot replace the original averaged compensation estimate.
+- type: refer
+  target_id: u333-fa-deletion-capacity-lower-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md#9-concrete-continuation-boundary
+  note: A deterministic free-deletion loss lower bound by linear capacity is unavailable.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

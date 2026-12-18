@@ -1,0 +1,22 @@
+id: u334-cycle-cumulant-operator
+kind: conclusion
+title: A dimension-free cycle-operator estimate
+claim: Let (I,μ) be a finite positive weighted set and k(x,y)=k(y,x)≥0 with sup_xΣ_yμ_yk(x,y)≤R. For M(x;y₁,y₂,y₃)=min{k(x,y₁)k(y₂,y₃),k(x,y₂)k(y₁,y₃),k(x,y₃)k(y₁,y₂)}, ‖M‖_{L²(μ³)→L²(μ)}≤R², including arbitrary signed input tensors. Every labelled six-cycle kernel L_C=Π_{uv∈E(C)}k(u,v)¹ᐟ² obeys ‖L_C‖_{L²(μ³)→L²(μ³)}≤R³. No dimension, distance exponent or small-diagonal volume bound enters these estimates. For the actual finite Ising cumulants with repeated labels retained, Section 3 gives ||U_1,3||≤2R², ||U_2,2||≤2R² and ||U_3,3||≤1440R³ as complete tensor operator norms.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/observation-critical-transfer.md#2-a-dimension-free-cycle-operator-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/observation-critical-transfer.md#3-application-to-the-actual-finite-ising-cumulants
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-observation-critical-transfer.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/observation-critical-transfer.md#2-a-dimension-free-cycle-operator-estimate
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

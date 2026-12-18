@@ -1,0 +1,21 @@
+id: defect-parity-source-remainder-sign
+kind: conclusion
+title: 树上的实际 source remainder 非负与精确保留 core lift
+claim: 有限 ferromagnetic tree、原四 independent nonnegative source weights 下，每个 even spin character 的实际 positive parity-source lift remainder q_B≥(x_B−m_B)²(x_B²+2m_Bx_B+3m_B²)≥0。一般 core graph 的 source supports 可通过每 leg 同 tangent 的 pendant leaves 分离，同时完整四-replica core lift 不变（S22–S26）；并非只保持一个 moment。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-source-remainder-sign.md#every-even-character-on-a-tree
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-source-remainder-sign-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-remainder-sign.md#every-even-character-on-a-tree
+  note: 使用 actual conditional positive Gram lift。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

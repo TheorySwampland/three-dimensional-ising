@@ -1,0 +1,18 @@
+id: astra-e-independent-current-charge-pairing
+kind: conclusion
+title: Uniform removal of smoothing for the independent charge pairing
+claim: Under the stated envelope with 3/2<a<2, positive source halo, bounded source potential and variance, and off-diagonal tangent assumptions, an original Ising field sampled independently of the source-current charge satisfies lim_{ε↓0}limsup_N E|T_N−T_N^ε|²=0. The same error tends to zero for every deterministic ε_N↓0, with no relation required to the mesh. Along joint field/charge limits the annealed pairing has convergent second moments. For the Coulomb Gaussian candidate, the limiting pairing is a Gaussian variance mixture whose conditional variance is the charge’s Coulomb energy. Radial smoothing has annealed mean-square error O(ε), and one fixed smooth source obtained by smoothing the ball reference retains strictly positive energy. This is neither a lattice-to-tangent convergence rate nor a pathwise trace theorem, and it does not treat a nonindependent deleted field.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-current-charge-trace.md#3-uniform-removal-of-smoothing-on-the-independent-side
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-current-charge-trace.md#4-coulomb-specialization-a-nonzero-gaussian-mixture-and-a-trace-regularity-rate
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-annealed-charge-trace.md
+  note: Independent pairing and the deleted boundary layer.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

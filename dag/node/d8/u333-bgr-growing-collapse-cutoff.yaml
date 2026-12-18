@@ -1,0 +1,29 @@
+id: u333-bgr-growing-collapse-cutoff
+kind: conclusion
+title: A growing fragment cutoff is paid on the stipulated collapse family
+claim: On the same stipulated original family with fixed $B$, real $R\to\infty$ and $\delta_R\to0$, the credited IRM comparisons give $\kappa_R^2\le C_\kappa\delta_R$. Set $h_R=\max\{1,\min(\lfloor R^{1/2}\rfloor,\lfloor\kappa_R^{-1/6}\rfloor)\}$. Then $h_R\to\infty$, and BGR26 gives $\mathcal C_R-\mathcal C_R^{>h_R-1}=O(B\kappa_R^{1/2})=O(B\delta_R^{1/4})$ and $E[jX|\Psi_R-\Psi_R^{>h_R-1}|]=O(B\delta_R^{1/4})$ in the respective allowed weight classes. For the genuine RPF root route, BGR27 also gives $0\le\mathcal R_R-\mathcal C_R^{>h_R-1}\to0$. A positive root-route or weighted OWC amount would therefore survive this growing removal. Neither that positive amount nor the collapse family is constructed, and the whole pool can contain other contributions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#7-a-paid-growing-cutoff-on-the-stipulated-collapse-family
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-review/complete-independent-review.md#1-disposition-exact-object-and-independence
+relation_list:
+- type: use
+  target_id: u333-bgr-small-fragment-coalescence-removal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#7-a-paid-growing-cutoff-on-the-stipulated-collapse-family
+  note: BGR26 applies BGR20 with the stated growing cutoff.
+- type: use
+  target_id: u333-bgr-absolute-spread-removal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#7-a-paid-growing-cutoff-on-the-stipulated-collapse-family
+  note: The absolute spread conclusion uses BGR23 with its complete-record measurability.
+- type: use
+  target_id: u336-original-exterior-coalescence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#7-a-paid-growing-cutoff-on-the-stipulated-collapse-family
+  note: BGR27 uses the credited OSF remainder restated in BGR7.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

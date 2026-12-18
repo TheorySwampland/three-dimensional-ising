@@ -1,0 +1,25 @@
+id: u333-fa-collision-susceptibility-quantile
+kind: conclusion
+title: Susceptibility-scale collision-mass and positive-core quantiles
+claim: For a fixed nonzero nonnegative Schwartz self-source in the original critical model, choose a fixed positive core C_R as in LQ21. There are c_f,p_f>0, independent of all sufficiently large real R, such that Q̂_R(M_fR(K)≥c_fχ_R)≥p_f and Q̂_R(|K∩C_R|≥c_fχ_R)≥p_f (LQ24). These are separate probability assertions; no joint occurrence is required. The source experiment retains all four f_R source slots, without conditioning physical marks or the collision event to the core. Compact smooth sources and the complete Gaussian source are included. No selected-scale or pure-power susceptibility hypothesis enters LQ24. Using the existing total-odd error estimate, LQ26–LQ27 additionally give a positive quantile for total-odd mass in this same collision law, compatible with a simultaneous total-mass upper bound Cχ_R. This needs no unresolved second-moment budget, supplies no positive lower bound for the unconditioned collision probability δ_R and does not identify the first original color’s native odd component.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md#6-positive-core-and-full-source-quantiles-in-the-critical-model
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md
+relation_list:
+- type: use
+  target_id: u333-fa-collision-laplace-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md#6-positive-core-and-full-source-quantiles-in-the-critical-model
+  note: 有限 dominated-observer Laplace 下界按固定 R 完整记录先行传递。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md#6-positive-core-and-full-source-quantiles-in-the-critical-model
+  note: SX12–15 全局 Schwartz 势/正核 fourth 比较及 SX4 total-odd 误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: base3-native-energy-spectrum-spectrum
+kind: conclusion
+title: A genuine energy Fourier axis
+claim: For homogeneous free states β∈[β₀,β_c], use the centered tangent bond B_{β,x}=σ_xσ_{x+e₂}−E_β[σ₀σ_{e₂}]. Its covariance spectral measure has a nonnegative L² density g_{E,β}. There is a continuous representative away from zero, including at criticality, with lim_{r↓0}sup_{β,0<||k||∞≤r}||k||∞g_{E,β}(k)=0. These representatives converge locally uniformly as β↑β_c, so values on a nonzero momentum axis are fixed before the Stieltjes limit. For a centered tangential nearest-neighbor bond in the homogeneous free model, the actual subcritical energy axis satisfies S_(E,β)(λ)=a_(E,β)+∫_[θ_β,∞)ν_(E,β)(dt)/(λ+t), with θ_β=2(cosh(2m_β)−1)=4τ_β+τ_β². Fixed finite tangential-source transfer measures have support in [0,e^(−2m_β)]. The canonical continuous-off-zero Fourier values determine a unique critical Stieltjes representation with finite reference-weighted measure. Uniformly for β∈[β₀,β_c], √λ S_(E,β)(λ)→0 and ν_(E,β)([0,t])/√t→0. No finite critical plane sum, energy pole or energy-pole derivative is assumed; this is distinct from the separated local-star transfer measure.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#a-genuine-energy-fourier-axis
+- research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#a-transverse-zero-energy-measure
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-native-energy-spectrum-variance-heat
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#a-genuine-energy-fourier-axis
+  note: 均匀 whole-star covariance 小量。
+- type: use
+  target_id: base3-native-critical-rate-energy-decay
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#a-genuine-energy-fourier-axis
+  note: padded matrix-moment 构造。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/thermal-mass-input.md#2-positive-transfer-with-the-correct-total-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#a-transverse-zero-energy-measure
+  note: 保留完整局部支撑的原 positive transfer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

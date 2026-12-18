@@ -1,0 +1,22 @@
+id: u338-vacuum-parity-interface-count
+kind: conclusion
+title: Actual vacuum parity counts are controlled by the mixed interface
+claim: For finite K in the original critical cubic lattice, let b(K)=|{v:0<deg_K(v)<6}| and k=|∂(η⁰∩K)| for an independent original vacuum HT configuration. With θ=t⁴/(1+t⁴), the conditional law outside a separated family of mixed plaquettes dominates Binomial(n,θ), n≥b/27 (VI12). Thus P(k≤θb/54|outside)≤e^{−γb}, γ=θ(1−log2)/54, and q_K(k=0)≤e^{−θb/27} (VI15). For every fixed α>0, E[(k+1)^{−α}|outside] is comparable to (b+1)^{−α}; under the unchanged history/vacuum law, θEνb≤E_Qk≤(1−θ)Eνb (VI16–18), allowing infinite first moments.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#4-a-separated-family-and-full-conditional-count-bounds
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#5-every-fixed-negative-count-moment
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-vacuum-parity-interface-batch-39.md
+relation_list:
+- type: use
+  target_id: u338-vacuum-parity-conditioned-outside-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#1-the-original-laws-and-the-exact-interface
+  note: VI3 preserves PM36’s actual vacuum restriction marginal, not an optimized or source-history label law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

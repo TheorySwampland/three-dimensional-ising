@@ -1,0 +1,22 @@
+id: u333-fa-gaussian-defect-law-tails-and-core
+kind: conclusion
+title: The normalized Gaussian defect geometry has uniform tails and core mass
+claim: Let Π_N^(2) be the original ordered Gaussian pair-source probability and Π_N^(4) the Gaussian-weighted positive fourth-defect probability, normalized respectively by V_N and K_N=−κ₄(M_N), with repeated labels retained. For S_(s,N)=Σ_(i=1)^s|X_i|²/N², E_(Π²)e^(S₂/4)≤9 and E_(Π⁴)e^(S₄/4)≤81 at every real N≥1 (GHSC9). For any even mask 0≤ζ≤1, E_(Π^s)∏_iζ(X_i)≥[Σ_xζ(x)w_N(x)²/W_(1,N)]^s, s=2,4 (GHSC10b). Every fixed centered core therefore retains a definite defect fraction. Rescaled laws are relatively compact in every finite Wasserstein order and transfer all polynomial moments. Π⁴ is defect-weighted, not the unconditioned current pair-source law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#32-actual-probability-measures-and-their-compactness
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#33-every-fixed-symmetric-core-retains-a-definite-fraction-of-the-defect
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-heat-scale-bridge.md
+relation_list:
+- type: use
+  target_id: u333-fa-positive-quartic-source-convolution
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#31-the-same-source-widening-comparison
+  note: GHSC5 explicitly adopts the positive-cone quartic source comparison A3a–d.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

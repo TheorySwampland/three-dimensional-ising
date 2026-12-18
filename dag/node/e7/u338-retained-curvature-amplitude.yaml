@@ -1,0 +1,28 @@
+id: u338-retained-curvature-amplitude
+kind: conclusion
+title: A sufficient retained-curvature estimate on the full real scale axis
+claim: Use the fixed compact smooth radial reference ψ, 0 < δ < 2/3 and r(L) = max(1,2^floor((2/3−δ)log₂L)). If ∫_{L₀}^∞ (1+log L) |E H_{L,r(L)}| dL/L < ∞ for some L₀ ≥ 2, then there exist finite κ ∈ R and γ_ψ ∈ (0,∞) such that k(log L) → κ and Γ_L/L^κ → γ_ψ as real L → ∞. The integral is over the full real scale axis; a bound only at dyadic points is not the hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-scale-curvature.md#5-a-sufficient-native-estimate-with-all-real-scale-quantifiers
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-scale-curvature.md
+relation_list:
+- type: use
+  target_id: u338-grid-field-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-scale-curvature.md#1-sources-and-fixed-conventions
+  note: 采用已审条件胞误差与归一化修正。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/scale-drift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-scale-curvature.md#1-sources-and-fixed-conventions
+  note: 采用原光滑尺度漂移恒等式。
+- type: assume
+  target_id: u338-retained-curvature-integrability-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-scale-curvature.md#5-a-sufficient-native-estimate-with-all-real-scale-quantifiers
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

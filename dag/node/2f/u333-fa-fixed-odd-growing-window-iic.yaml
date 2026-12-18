@@ -1,0 +1,25 @@
+id: u333-fa-fixed-odd-growing-window-iic
+kind: conclusion
+title: Every fixed odd source count has a growing-window local IIC rate
+claim: For every fixed odd k and 0<δ<1/108, uniformly over 1≤n≤floor(N^δ), u∈Λ_n and k distinct ports P outside Λ_N, TV(μ_({u}∪P)|E(Λ_n),μ_(u∞)|E(Λ_n))≤C_(k,δ)(log N)^(−1/2) for all sufficiently large N (GO3). The same bound first compares to μ_(u,p₀) for any p₀∈P (GO4). Complete internal integer counts are retained; tensoring with the same independent vacuum gives the same local colored-pair and total bound. Repeated entries in a bounded odd insertion list reduce modulo two. There is no growing-k uniformity or added independence from an exterior record.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#1-main-statement-and-convention
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#8-scope-adoption-and-verification-record
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-growing-odd-source-factorization.md
+relation_list:
+- type: use
+  target_id: u333-fa-fixed-odd-annular-deficit-payment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#6-a-common-annular-mixture-removes-an-unnecessary-second-scale-passage
+- type: use
+  target_id: u333-fa-pair-growing-window-iic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#8-scope-adoption-and-verification-record
+  note: The fixed pair-current theorem is used at the original remote scale, alongside the regular-annulus upgrade.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

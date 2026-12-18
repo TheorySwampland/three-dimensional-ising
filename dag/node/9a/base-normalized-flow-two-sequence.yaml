@@ -1,0 +1,38 @@
+id: base-normalized-flow-two-sequence
+kind: conclusion
+title: Two geometric sequences suffice for full convergence
+claim: |-
+  There is nevertheless a concrete convergence reduction, using the exact flow rather than an assumed exponent.
+
+  **Proposition.** If both \(\mu_{2^{-n}}\) and \(\mu_{3^{-n}}\) converge as \(n\to\infty\), then \(\mu_a\) converges as \(a\downarrow0\). Their limiting laws need not be assumed equal.
+
+  More generally, the assertion holds for any \(\lambda,\rho>1\) with \(\log\rho/\log\lambda\) irrational.
+
+  Along any sequence of such meshes, pass to a subsequence with \(t\to t_*\). Joint continuity gives \(\mu_a\to\mathcal R_{t_*}\mu\). Conversely every such phase occurs. Therefore
+
+  \[
+  \mathcal K=\{\mathcal R_t\mu:1\le t\le\lambda\}.
+  \tag{21}
+  \]
+
+  One geometric sequence thus leaves at most a periodic orbit of logarithmic scale phases, not arbitrary unrelated accumulation laws. If \(\mu_{\rho^{-m}}\) also converges to \(\nu\), write
+
+  Equivalently, after proving convergence on one geometric sequence, it suffices to prove that its limit is fixed under one additional dilation with irrational logarithmic ratio. Discrete-scale invariance at the first scale is automatic; continuous-scale invariance is the substantive remaining step. The complete variance-normalized tangent set K is nonempty, compact and connected. Normalized dilation forms a jointly continuous multiplicative group on K, with R_λμ_a=μ_{a/λ}; a finite or totally disconnected K would therefore be a singleton. No such discreteness or attraction is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/normalization-flow.md#two-geometric-sequences-suffice
+- research/critical-3d-ising-conformal-limit/work/normalization-flow.md#exact-normalized-flow
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/normalization-flow.md#research-consequence
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/normalization-flow.md#two-geometric-sequences-suffice
+  note: 强 S′ 紧性、统一矩与测试连续性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

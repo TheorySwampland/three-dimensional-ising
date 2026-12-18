@@ -1,0 +1,25 @@
+id: u3310-connected-shell-reduction
+kind: conclusion
+title: The actual SCT shell reduces to connected blocks with both stress spins
+claim: Under M0, every fixed-degree contribution in which the two stress spins belong to different cumulant blocks is bounded by Ca⁸b_a⁻²‖F‖_{1,a}, hence O(a⁵/b_a²) for compact smooth tracefree profiles at the actual staggered centers. The remaining terms have both nearby stress spins and at least two external legs in the same connected block; all other external fields keep their true Ising moments. For the actual SCT shell this different-block budget is C|p|a⁵b_a⁻²R⁴. At a legal reflection center 2c/a∈ℤ³, the actual corrected and uncorrected shells are odd and satisfy μ[S A]=½μ[S(A−A∘I)] for the full observable A. This exact identity needs no M0 premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md#theorem-sc-b-the-different-block-contribution-is-paid
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shell-cancellation-response.md
+relation_list:
+- type: use
+  target_id: u3310-single-spin-connected-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md
+  note: SC20明确使用SC12。
+- type: use
+  target_id: u3310-surrounding-shell-phase-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md
+  note: SC25使用SH6–10同一真实修正SCT壳。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

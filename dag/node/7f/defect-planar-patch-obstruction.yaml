@@ -1,0 +1,20 @@
+id: defect-planar-patch-obstruction
+kind: conclusion
+title: 允许 staircase 子 patch 的 projection 几何障碍
+claim: generic rational parallelogram v=(1,2,3)、u=(2,−1,0) 的 fixed-word digitization γ_N，对于全部 coordinate-plane 或 canonical 45° staircase patches（包括 individual plaquette 子patch）有限分解，ΣP≥cNlogN，ΣP[1+log(1+A/P)]≥cNlog²N；替换为 min(area,price) 仍同阶。是该更大 patch library 的几何方法障碍，不是 actual Ising free energy 下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/planar-patch-obstruction.md#statement
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/planar-patch-obstruction.md#review
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/patch-composition-obstruction.md
+  note: 相关独立 slicing 证明针对 W^NZ^N commutator 与 whole-module library；几何与允许 patch 范围不同，保留独立条目。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

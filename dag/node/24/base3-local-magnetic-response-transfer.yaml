@@ -1,0 +1,26 @@
+id: base3-local-magnetic-response-transfer
+kind: conclusion
+title: Multiplicative transfer through the compensated path
+claim: Along the actual variance-one compensated path, D_t=3−E_tX⁴ satisfies D_t′≤4D_t−(5/3)D_t², and D₀≥12D_t/[12e^(4t)−5D_t(e^(4t)−1)]. The denominator is positive since D_t≤2. No terminal deficit floor is supplied. The comparison applies to admissible variance-one paths with the same quadratic addition and nondecreasing penalties on ferromagnetic pair couplings. For the cooled base alone, b_t=E^-_{θ(t)}X² satisfies (1+t)^(−1)≤b_t≤1 and 0≤b_t−(1+t)^(−1)≤t(1+t)e^(4t)D₀/2. Thus on a vanishing-original-deficit sequence the cooling removes the variance fraction t/(1+t)+o(1) at each fixed t.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#a-multiplicative-transfer-through-the-compensated-path
+- research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#how-much-of-the-original-variance-the-counterterm-removes
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-local-magnetic-response-path
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#a-multiplicative-transfer-through-the-compensated-path
+  note: 采用实际方差保持路径。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#a-multiplicative-transfer-through-the-compensated-path
+  note: 明确采用独立 fourth-only clock sign；不采用有争议的一般 cumulant monotonicity。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lee-yang-spectrum.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/local-magnetic-response.md#a-multiplicative-transfer-through-the-compensated-path
+  note: 采用标量热流与 Lee–Yang 幂和。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

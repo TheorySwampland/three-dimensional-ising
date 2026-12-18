@@ -1,0 +1,26 @@
+id: u333-fq-plane-deletion-screen
+kind: conclusion
+title: 完整反射平面预测与真实删点屏障
+claim: 有限反射图无左右半图直连，F 依赖单侧，P_hard(F)=E[FθF]，对 B⊂平面有 Δ_B=E Var(E[F|σ_P]|σ_B)≥0。若 Z±F 单调，PD5 给 Δ_B(F)≤G_free_(V\B)(Z,θZ)。在指定临界态、完整独立 erasure record 及 summable plane precision 下成立 PD14；借已有 CS 局域通道比较，完整 Gaussian 差亦受同一删点屏障控制。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md#1-finite-reflected-graph-and-the-actual-prediction-difference
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md#3-actual-complete-records-and-their-limits
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reflection-plane-erasure-deletion-bound.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md#1-finite-reflected-graph-and-the-actual-prediction-difference
+  note: 有限硬平面恒等式与已知 current 比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md#3-actual-complete-records-and-their-limits
+  note: Gaussian 下比较采用 CS，不把 noisy/hard sigma 场说成嵌套。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,12 @@
+id: u338-true-parity-update-entropy-loss
+kind: conclusion
+title: One genuine parity update has an exact conditional entropy loss
+claim: For a fixed anchor k, resampling one parity from its true conditional law gives D_A(h||k)=D(μ_h||μ_k)−D(μ_hP_A^k||μ_k)=D(μ_h||μ_hP_A^k), equal to the sum of conditional Bernoulli divergences (CT20–21). Summing the two separate first-update losses gives κd₂/2 plus the relative error CT23, so their ratio to the full source KL is comparable to χ_R^{-1}. This sum is not two successive updates.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-response-batch-10.md#4-relative-entropy-of-one-genuine-parity-update
+topic_list:
+- field
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

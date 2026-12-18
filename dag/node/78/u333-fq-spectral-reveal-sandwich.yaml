@@ -1,0 +1,30 @@
+id: u333-fq-spectral-reveal-sandwich
+kind: conclusion
+title: A spectral sandwich for the complete reveal posterior
+claim: In a finite zero-field ferromagnetic Ising law with nonnegative linear target X, let Π=diag(π_i), K=Π^(1/2)GΠ^(1/2), κ=‖K‖, v=Π^(1/2)F, S=‖v‖² and q=vᵀ(I−Π+K)^−1v. For complete posterior energy P and complete maskwise linear energy Q, q≤Q≤P≤S≤(1+κ)q and S≤κV (PS7). The exact deterministic-coefficient trial has error P−q, and 0≤P−Q≤P−q≤min{κq,κS/(1+κ)}≤κ²V/(1+κ) (PS9). The two displayed bounds on P−q are separate; the matched Gaussian experiment supplies the same linear q, not an equal nonlinear posterior.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md#3-spectral-sandwich-and-two-separate-error-bounds
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md#2-finite-experiment-and-exact-scores
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-spectral-posterior-corollary.md
+relation_list:
+- type: use
+  target_id: u333-fq-sparse-reveal-linear-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md#1-fixed-sources-and-attribution
+  note: The finite reveal-posterior mechanism is explicitly credited to SL1–SL6.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md#1-fixed-sources-and-attribution
+  note: CR13/CR24 supply the rank-one budget and spectral calibration.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md#1-fixed-sources-and-attribution
+  note: SO3–SO9 supply the optimized deterministic normal equation and matched Gaussian linear score.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

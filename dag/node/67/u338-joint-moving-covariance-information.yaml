@@ -1,0 +1,26 @@
+id: u338-joint-moving-covariance-information
+kind: conclusion
+title: Relative physical information with a moving Gaussian covariance
+claim: Let X_t and its velocity have a common positive source envelope of variance at most H₀, and let D be fixed positive-definite Gaussian noise. Subtract from the physical score of X_t+G_D the full matching Gaussian covariance score. Its relative Fisher energy satisfies R_D(t) ≤ C_{m,H₀,D} d_t², where d_t is the capped fourth defect of the common envelope. Constants are uniform on compact positive spectral intervals for D; C_t may be singular. The bound cannot be rewritten for the full Fisher energy unless the covariance derivative is separately paid. With B_t the matching Gaussian covariance-score matrix and Q_t(B)=∑B_ijB_klκ₄(X_i,X_j,X_k,X_l), J_D=G_D−Q_t(B_t)/4+R_D exactly (JI26–27). Here 0≤R_D≤Cd_t², |Q_t(B)|≤Δ_t(∑|B_ij|)² and no sign of Q_t is asserted. Consequently |J_D−G_D|≤Cd_t; only when Cdot_t=0 does J_D=R_D≤Cd_t². If ∫(√R_D(t)+||Cdot_t||_F)dt is finite under the common-envelope and fixed positive-noise assumptions, the unsmoothed finite-vector laws and all fixed mixed moments converge along all real times. The length premise remains unproved in the critical model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-dilation-information-batch-12.md#4-the-gaussian-diagnostic-with-a-moving-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-dilation-information-batch-12.md#6-an-exact-covariance-energy-and-the-fourth-order-correction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-dilation-information-batch-12.md#8-what-an-information-length-input-would-buy
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-joint-dilation-information-batch-12.md
+relation_list:
+- type: use
+  target_id: u338-gaussian-defect-signed-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-dilation-information-batch-12.md#2-the-fixed-scale-cumulant-estimate-and-its-growth-constant
+  note: 采用 GD04 已有有号对角插值，扩展为带真实速度的混合复版本。
+- type: refer
+  target_id: u338-joint-information-length-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-dilation-information-batch-12.md#8-what-an-information-length-input-would-buy
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

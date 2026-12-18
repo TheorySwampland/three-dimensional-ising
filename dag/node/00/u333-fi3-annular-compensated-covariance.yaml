@@ -1,0 +1,27 @@
+id: u333-fi3-annular-compensated-covariance
+kind: conclusion
+title: 有限奇源环带亏损的补偿协方差恒等式
+claim: 固定原奇数端口 P、近根 u、完整正则环带 A_j 与有限自由图 Γ，令 Q_A^Γ=Q_Γ^(uP,0)、γ_z^Γ=Q_Γ^(uz,zP)、K_x=|P∩C_x|、Ω_x^Γ=E_Q^(xP,0)K_x。保留 a_z、A_j、V_j、d_j、U_j 的原归一化，定义 t_j^Γ=(Σ_(z∈A_j)G_uz^ΓS_z^Γ)/(V_j^ΓS_u^Γ)、α_z^Γ=E_γ_z K_z−Ω_z^Γ≥0 和 ᾱ_j^Γ=Σ_z(a_z^Γ/A_j^Γ)α_z^Γ，则 Cov_Q_A(K_u,U_j^Γ)=Ω_u^Γ(d_j^Γt_j^Γ−1)+ᾱ_j^Γ（OD7–8）。所有非局部对象保留在有限图上；固定几何穷尽时仅纯自旋系数断言 d_j^Γ→d_j、t_j^Γ→1+O(ε)，ε=C_κMN^(−κ)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#前批有限定理与实际预算奇数源环带亏损
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+  note: 段末记录 reflected investigator 提出有限图恒等式，root 独立重算；source reviewer 随后完整复核 OD7–OD12，包括非空偶内源、归一化和 finite-volume limsup。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+  note: 段末明确采用源重数恒等式，保留其既有来源。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+  note: 段末明确采用原奇数源外部运输中的端口统计；没有以定性混合替换补偿协方差目标。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

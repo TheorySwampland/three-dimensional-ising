@@ -1,0 +1,75 @@
+id: defect-local-coboundary-obstruction
+kind: conclusion
+title: Classification of local displacement smears
+claim: |-
+  Let \(\mu\) be the canonical critical straight-twist state and \(T\) longitudinal translation by one lattice step. For a bounded local real function \(G\), write
+
+  \[
+  G_k=G\circ T^k,\qquad \delta G=G\circ T-G.
+  \tag{1}
+  \]
+
+  for a finite transverse set \(A\) and integer \(r\ge0\). Unused coordinates in this rectangular support may simply be ignored. A fixed function is called a **difference up to a constant** if it has a pointwise identity \(F=c+\delta G\) with a fixed local \(G\). This is an algebraic identity on all spin configurations, not an identity only in \(L^2(\mu)\).
+
+  For real Schwartz \(h\), define the mean-subtracted displacement smear
+
+  \[
+  \mathscr D_a^F(h)=a^{-1}\sum_{k\in\mathbb Z}h(ak)(F_k-\mu F).
+  \tag{3}
+  \]
+
+  One of the following alternatives holds. The first two statements concern every nonzero real Schwartz test \(h\); the third also allows the zero test.
+
+  * **No difference representation.** If \(F\) is not a difference up to a constant, then for every nonzero real Schwartz \(h\), all \(M\ge0\), and sufficiently small \(a\),
+
+    \[
+    \sup_c\mu(|\mathscr D_a^F(h)-c|\le M)
+    \le C_{F,h}(\sqrt a+Ma^{3/2}).
+    \tag{4}
+    \]
+
+  * **One difference.** If \(F=c_0+\delta G\), with \(G\) not a difference up to a constant, then
+
+    \[
+    \sup_c\mu(|\mathscr D_a^F(h)-c|\le M)
+    \le C_{F,h}(1+M)\sqrt a.
+    \tag{5}
+    \]
+
+  * **Two differences.** If \(F=c_0+\delta^2H\) for a fixed local \(H\), then
+
+    \[
+    \boxed{\quad
+    \mathbb E|\mathscr D_a^F(h)|^2
+    \le C_{F,h}\,a\log(2/a)\longrightarrow0.
+    \quad}
+    \tag{6}
+    \]
+
+    These smears also converge to zero in every finite \(L^p\), and all finite mixed-test moments converge to those of zero. No common \(L^p\) rate is asserted.
+
+  The alternatives exhaust all local \(F\), including constants in the third case. In the first two cases the probability of every fixed bounded interval tends to zero uniformly in its center, so arbitrary deterministic centering cannot restore tightness. In the third case deterministic additions can produce only deterministic finite-test limits. Thus **no fixed local observable produces a nondegenerate ordinary displacement random field under (3)**. A vector-valued local observable is covered component by component.
+
+  The conclusion concerns ordinary random-distribution limits under pure multiplication and deterministic additions. It does not address mesh-dependent observables or growing support, nonlocal operators, or contact-renormalized Schwinger functionals. It does not negate the original bulk spin-field target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/local-coboundary-obstruction.md#classification-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/local-coboundary-algebra-review.md
+  - research/critical-3d-ising-conformal-limit-defect/msg/local-coboundary-noise-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/local-noise-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/local-coboundary-obstruction.md#classification-theorem
+  note: 使用既有有限能量 noise extraction。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/local-coboundary-obstruction.md#classification-theorem
+  note: 使用固定局域 probe 的 critical covariance bound。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

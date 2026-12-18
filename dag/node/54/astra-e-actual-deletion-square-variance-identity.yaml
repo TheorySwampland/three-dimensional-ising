@@ -1,0 +1,17 @@
+id: astra-e-actual-deletion-square-variance-identity
+kind: conclusion
+title: The actual unweighted chain has an exact squared-variance drift
+claim: For the genuine chain drawing q_A at each remainder with its own variance V_j, and d_j=V_j−V_(j+1), E[V_j²−V_(j+1)²|F_j]=D_Aj−E[d_j²|F_j]. Both sides vanish at source extinction. This identity retains actual conditional normalizers and does not itself bound D_Aj by the original defect or make the unweighted chain exchangeable.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md#3-the-actual-unweighted-process-lasts-longer
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md#7-verification-and-remaining-obligation
+  note: Exact spin moments and untruncated parity-class current sums check connected-source weights, accepted-history exchangeability, mass/loss recurrences, marginal TV and squared-variance identities. Independent-site calculations check the stated coefficients; these finite checks do not certify CJN monotonicity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

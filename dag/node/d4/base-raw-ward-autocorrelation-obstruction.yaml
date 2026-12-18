@@ -1,0 +1,53 @@
+id: base-raw-ward-autocorrelation-obstruction
+kind: conclusion
+title: Autocorrelation obstruction for the microscopic Ward score
+claim: |-
+  One initially plausible approach was a quantitative bound independent of the particular external test functions. In a finite free box, use the reversible heat-bath generator with fixed per-site rate convention
+
+  \[
+  (\mathcal KF)(\sigma)=
+  \sum_x\frac{1-\sigma_xt_x}{2}
+  [F(\sigma^x)-F(\sigma)].
+  \]
+
+  It preserves exactly the same Ising measure. On its mean-zero subspace define
+
+  \[
+  \Xi_{\Lambda,a}(v,\Delta)
+  =\left\langle W_{A_a},(-\mathcal K)^{-1}W_{A_a}\right\rangle_\Lambda
+  =\int_0^\infty
+  \mathbb E_\Lambda[W_{A_a}(\sigma(0))W_{A_a}(\sigma(t))]\,dt.
+  \tag{13}
+  \]
+
+  Hence a volume-uniform bound
+
+  \[
+  \sup_{\Lambda}
+  \Xi_{\Lambda,a}(v,\Delta)=o(a^{2\Delta-3}),
+  \tag{16}
+  \]
+
+  over sufficiently large free boxes containing the fixed physical supports, would imply (10). However, (16) is impossible for the present microscopic score whenever \(\beta>0\), \(v\) is nonzero, and \(\Delta>-1\). In fact there are constants independent of \(a\) and of sufficiently large free boxes such that
+
+  \[
+  c_1a^{-5}\le\Xi_{\Lambda,a}(v,\Delta)\le c_2a^{-5}.
+  \tag{UV}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md#autocorrelation-obstruction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md#check
+relation_list:
+- type: use
+  target_id: base-spin-flip-ward-score
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md#autocorrelation-obstruction
+  note: 采用同一真实自旋 Ward 得分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

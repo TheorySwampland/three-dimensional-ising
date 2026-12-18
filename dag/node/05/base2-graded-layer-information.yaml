@@ -1,0 +1,96 @@
+id: base2-graded-layer-information
+kind: conclusion
+title: Actual nonlinear single-spin bound
+claim: |-
+  Here is the finite-record input, including its passage to the specified infinite record. In a finite free box \(\Lambda\ni0\), any finite collection \(J\) of native Gaussian records with precisions \(s_i\) satisfies
+
+  \[
+  \mathbb E\bigl(\mathbb E[\sigma_0\mid Y_J]\bigr)^2
+  \le\sum_{i\in J}s_i G_\Lambda(0,i)^2.
+  \tag{11}
+  \]
+
+  For independent erasures with probabilities \(r_i\), the corresponding bound is
+
+  \[
+  \mathbb E\bigl(\mathbb E[\sigma_0\mid Y_J]\bigr)^2
+  \le\sum_{i\in J}r_i G_\Lambda(0,i)^2.
+  \tag{12}
+  \]
+
+  First fix \(a,\alpha,\epsilon,q\) and a finite transverse patch. Exhaust the finite free boxes. Domain monotonicity gives \(G_\Lambda(0,i)\le G(i)\). Finite-spin marginals converge in total variation, hence so do their induced finite-record experiments. The optimal squared prediction risk for the bounded target \(\sigma_0\) is continuous under this convergence: predictors can be clipped to \([-1,1]\), making every loss at most \(4\). Thus (11)–(12) pass to the infinite free state. Then increase the transverse patch. Conditional expectations converge in \(L^2\) by the martingale convergence theorem. Consequently either full record in (3), with the precision (9) and erasure probabilities \(\min(1,s_{a,m})\), obeys
+
+  \[
+  \rho_a:=\mathbb E\bigl(\mathbb E[\sigma_0\mid Y]\bigr)^2
+  \le\sum_{1\le|m|\le M_a}s_{a,m}
+                     \sum_{z\in\mathbb Z^2}G((m,z))^2.
+  \tag{13}
+  \]
+
+  This order uses finite records before box exhaustion and only then takes the countable record. The right side is finite for every fixed \(a\): since \(p>1\), the power bound in (1) gives
+
+  \[
+  \sum_{z\in\mathbb Z^2}G((m,z))^2
+  \le C_p(1+|m|)^{2-2p}.
+  \tag{14}
+  \]
+
+  \[
+  \boxed{\quad
+  \rho_a\le
+  C\alpha a^{\kappa-q}
+  \sum_{m=1}^{M_a}(1+m)^{2-2p-q}.
+  \quad}
+  \tag{15}
+  \]
+
+  Put \(q_*=3-2p\). For \(0\le q<\kappa\), summing this elementary series gives all three cases:
+
+  \[
+  \rho_a\le C_{p,q}\alpha
+  \begin{cases}
+  a^{\kappa-q}, & q>q_*,\\[2pt]
+  a^p\log(2+\epsilon/a), & q=q_*,\\[2pt]
+  a^p\epsilon^{q_*-q}, & q<q_*.
+  \end{cases}
+  \tag{16}
+  \]
+
+  Constants may depend on the fixed normalization and the power-bound constant. The last two cases occur only when \(q_*\ge0\). Every displayed expression tends to zero as \(a\downarrow0\) at fixed \(\alpha,\epsilon\). In the first case this uses \(q<\kappa\); in the other cases it uses \(p>0\).
+
+  These bounds concern the optimal nonlinear predictor using the entire native record. In particular, the posterior of the central spin tends to its fair prior in averaged total variation:
+
+  \[
+  \mathbb E\left\|
+  \mathcal L(\sigma_0\mid Y)-\tfrac12(\delta_{-1}+\delta_{+1})
+  \right\|_{\rm TV}
+  =\tfrac12\mathbb E|\mathbb E[\sigma_0\mid Y]|
+  \le\tfrac12\sqrt{\rho_a}.
+  \tag{17}
+  \]
+
+  Adding the central layer at the same precision changes the dose by at most \(C\alpha a^{\kappa-q}\), so the same vanishing conclusion holds. No such addition is needed for (15)–(17).
+
+  The order of limits first sends mesh to zero at each fixed strength and then increases strength, still giving zero single-spin prediction for q<κ=3−p. At q=κ, observing a neighboring site at its nonvanishing precision instead gives a strictly positive lower bound. Neither single-spin statement settles macroscopic collective-source screening.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/graded-layer-record.md#actual-nonlinear-single-spin-bound
+- research/critical-3d-ising-conformal-limit-2/msg/graded-layer-record.md#endpoint-and-strength-order
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/graded-layer-record-review.md
+relation_list:
+- type: use
+  target_id: base2-native-record-increment-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/graded-layer-record.md#actual-nonlinear-single-spin-bound
+  note: 采用原 Gaussian 逐点剂量界
+- type: use
+  target_id: base2-native-record-increment-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/graded-layer-record.md#actual-nonlinear-single-spin-bound
+  note: 采用实际 erasure 剂量界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

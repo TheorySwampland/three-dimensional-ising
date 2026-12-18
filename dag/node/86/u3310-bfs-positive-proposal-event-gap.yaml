@@ -1,0 +1,22 @@
+id: u3310-bfs-positive-proposal-event-gap
+kind: question
+title: BFS proposal 以固定正概率达到原方差比例
+claim: 尚须证明存在固定 ε,p>0，使所有充分大实数 R 都有 P(F_{N(R)}(w_R,α/R)≥εV_R)≥p。边界起始、全部费用、指数尾界、单点扩散性和抽样误差已支付；当前图不能换成 pristine 图，也不能假设热响应随背景删除单调。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/boundary-bfs-critical-thermal.md#be18-已解决与仍未解决
+source_label: BE18
+topic_list:
+- thermal
+relation_list:
+- type: refer
+  target_id: u3310-critical-ri-boundary-bfs-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/boundary-bfs-critical-thermal.md#be18-已解决与仍未解决
+  note: BE14–18将原响应目标等价为该固定正事件。
+- type: refer
+  target_id: u3310-critical-gaussian-query-diffuseness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/boundary-bfs-critical-thermal.md#be18-已解决与仍未解决
+  note: BE23–27排除了宏观单点和抽样误差，但未给事件下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

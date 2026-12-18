@@ -1,0 +1,31 @@
+id: u338-cooling-relative-score
+kind: conclusion
+title: Quantitative stability of relative information speed
+claim: Let two centered moving m-vectors and their velocities have a common subgaussian envelope bound H₀, fixed positive-definite noise with eigenvalues in [d₋,d₊], and coupling error e(t) = E(|X_t−Y_t|²+|V_t−W_t|²). Their relative scores multiplied by the actual square-root densities satisfy ||F_X−F_Y||₂ ≤ K min(1,e(t)^ρ), and the same bound holds for the difference of relative Fisher speeds, with ρ = d₋/[16m(H₀+d₊)+2d₋]. The estimate also holds for full score vectors and full Fisher speeds; the coupling is not differentiated. Holding β_c−h fixed on a compact dilation interval and keeping the critical normalizer, the actual field/velocity coupling gives a relative Fisher-speed error at most K min{1,(hχ_⌊N⌋)^{ρ/2}}. The fixed positive noise and finite probe list remain part of the estimate. On geometric physical bands, choose homogeneous gaps h_j with Σ_j min{1,(h_jχ_{N_j})^{ρ/2}}<∞. Then critical relative Fisher length is finite if and only if the sum of the fixed-temperature band lengths is finite; neither length is proved finite.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cooling-relative-information-batch-13.md#2-quantitative-stability-of-the-relative-speed
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cooling-relative-information-batch-13.md#3-application-to-one-real-homogeneous-temperature-pair
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cooling-relative-information-batch-13.md#4-a-precise-subcritical-version-of-the-still-unpaid-criterion
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-cooling-relative-information-batch-13.md
+relation_list:
+- type: use
+  target_id: u338-two-temperature-field-coupling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cooling-relative-information-batch-13.md#3-application-to-one-real-homogeneous-temperature-pair
+  note: 采用同一两配置耦合同时控制场和速度。
+- type: use
+  target_id: u338-actual-susceptibility-cooling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cooling-relative-information-batch-13.md#3-application-to-one-real-homogeneous-temperature-pair
+  note: 采用实际冷却方差窗口。
+- type: use
+  target_id: u338-covariance-relative-length
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cooling-relative-information-batch-13.md#4-a-precise-subcritical-version-of-the-still-unpaid-criterion
+  note: 明确组合 RL23 的端点/相对长度条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

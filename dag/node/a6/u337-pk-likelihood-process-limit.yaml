@@ -1,0 +1,22 @@
+id: u337-pk-likelihood-process-limit
+kind: conclusion
+title: 原有限磁源 likelihood 的过程与混合矩极限
+claim: 在同一 H2＋G 分支、固定有限离面源族下，Λ_a,u=E[exp(uᵀU_a)|B]/E exp(uᵀU_a) 在每个固定 Cᵏ([-T,T]ʳ) 中沿全部实网格收敛到 exp(uᵀG−uᵀCu/2)，G∼N(0,C)，并有任意固定有限 p 阶的 Cᵏ 范数一致界。固定 ℓ 个 likelihood 的混合矩在紧参数集上一致趋于 exp(Σ_{i<j}uᵢᵀCuⱼ)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#6-指数目标参数导数和混合矩
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
+  note: 冻结 v1，PK30–PK32。
+relation_list:
+- type: use
+  target_id: u337-pk-original-kernel-multipage-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#6-指数目标参数导数和混合矩
+  note: §6 以 PK27 的随机核收敛和 PK7 的全强度指数包络传递指数目标。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

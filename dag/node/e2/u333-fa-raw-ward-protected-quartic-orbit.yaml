@@ -1,0 +1,28 @@
+id: u333-fa-raw-ward-protected-quartic-orbit
+kind: conclusion
+title: The protected quartic orbit of the raw translation Ward score
+claim: For the nearest-neighbor hard-spin model at β>0, let J_i=(σ₀−m₀)(σ_ei−σ_−ei)/(1−m₀²), C=cosh(2β), S=sinh(2β), and A_s={0,s₁e₁,s₂e₂,s₃e₃}. The eight tetrahedral translation-orbit coordinates are [J_i]_{A_s}=(C²S²/2)s_i (8), with no other monomial contributing to them. Consequently no finite local tensor of any finite support or Walsh degree satisfies J_i=Σ_j(τ_ej−I)T_ji pointwise. This excludes that exact microscopic primitive, while allowing contact-modulo identities, nonlocal primitives and renormalized continuum stress.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-ward-stress-obstruction.md#3-the-protected-tetrahedral-component
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-ward-stress-obstruction.md#1-exact-contact-identity-and-normalization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-ward-stress-obstruction.md#4-what-the-obstruction-permits
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-ward-stress-obstruction.md#5-exact-finite-verification
+  note: Exact 128-configuration seven-site test at e^β=2, Walsh coefficients and 48 signed coordinate permutations.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-ward-stress-obstruction.md#3-the-protected-tetrahedral-component
+  note: The orbit coordinates and minimal degree-four polar sector are the explicitly credited inputs.
+- type: refer
+  target_id: base-spin-flip-ward-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-ward-stress-obstruction.md#1-exact-contact-identity-and-normalization
+  note: The normalized J_i is the inherited constant-translation Ward score; the new statement locates its protected quartic class.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

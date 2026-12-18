@@ -1,0 +1,24 @@
+id: u332-e-pair-palm-centered-radial-flow
+kind: conclusion
+title: The native radial flow is a centered pair-position covariance plus an integrable error
+claim: For the exactly variance-normalized original Gaussian source at every real N, set a_N(u)=|u|²/N²−k_N, k_N=(1/2)∂_(log N)log V_N. Under RP’s original pair-position/even-spectator Palm probability Π, EΠ a_N=0 and b_(u,s)=1−K̂_(u,s)⁻¹∈[0,1]. RP20 gives ∂_(log N)log M_N(z)=−z² Cov_Π(a_N(u),b_(u,s)1_F)+ε, with |ε|≤C_Zz⁴[(1+d)³/N³+(1+s)²χ_N/N³] for 1≤s≤d and 0<z≤Z. The error is absolutely logarithmically integrable for s=floor(N^β), d=N^α, 0<β<1/2 and β≤α<1. For each fixed z and any admissible integrable-error schedule, MGF convergence is equivalent to a finite signed limit of ∫Cov_Π(a,b1_F)dN/N. No sign, cancellation or integrable bound for that covariance is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pair-palm-signed-flow.md#7-the-exact-centered-covariance-in-the-native-flow
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pair-palm-signed-flow.md
+  note: 'Final revised-object scope and verdict at §§1: complete occurrence normalization and RP6–RP22, with cylinder/monotone-class precision, exterior-total tests and no auxiliary-partner-dependent original test.'
+relation_list:
+- type: use
+  target_id: u332-e-pair-palm-complete-surplus-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pair-palm-signed-flow.md#7-the-exact-centered-covariance-in-the-native-flow
+- type: refer
+  target_id: u332-e-gap-selected-surplus-radial-primitive
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pair-palm-signed-flow.md#7-the-exact-centered-covariance-in-the-native-flow
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

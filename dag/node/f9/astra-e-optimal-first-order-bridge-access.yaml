@@ -1,0 +1,21 @@
+id: astra-e-optimal-first-order-bridge-access
+kind: conclusion
+title: Optimized first order uses bridge access without electrical loss
+claim: Assign positive optional-edge weights a_e. For disconnected S,T and inserted e=ij, let b_S(A,i),b_T(j,D) be the sums of a over access bridges in the separate contracted components. Then W₁*=Σ_{e∈E(S,T)}[p_e/(1−p_e)]a_e/[a_e+b_S+b_T]. Its unnormalized expectation is the probability of a connected support with a terminal bridge. With a_e=r_e it pointwise dominates harmonic first order; cyclic access contributes no cost unless it contains a separating bridge. It is exact whenever every connected realization has a terminal bridge.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#3-first-order-bridge-tree-access-with-no-electrical-resistance-penalty
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#verification-and-scope
+  note: Independent connected-cut/disconnected-insertion enumeration, integer max-flow, harmonic solves and bridge lists verify the cut identities. Nine physical models compare source-parity, total-current and spin cumulants. Conditional BK is an attributed theorem, not certified by these finite examples.
+relation_list:
+- type: use
+  target_id: astra-e-minimum-cut-allocation-optimality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#3-first-order-bridge-tree-access-with-no-electrical-resistance-penalty
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

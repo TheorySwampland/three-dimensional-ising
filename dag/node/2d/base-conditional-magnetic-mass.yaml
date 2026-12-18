@@ -1,0 +1,62 @@
+id: base-conditional-magnetic-mass
+kind: conclusion
+title: Conditional magnetic mass bound
+claim: |-
+  Consider the prescribed nearest-neighbor Ising model on \(\mathbb Z^3\). Write
+
+  \[
+  G_\beta(x)=\langle\sigma_0\sigma_x\rangle^\mathrm f_{\beta,0},\qquad
+  \tau_h(x)=\langle\sigma_0;\sigma_x\rangle_{\beta_c,h},\qquad
+  Q(h)=\frac{m_c(h)}h,
+  \]
+
+  where the positive homogeneous field is dimensionless: its contribution to the Gibbs weight is \(\exp(h\sum_x\sigma_x)\). Assume
+
+  \[
+  G_{\beta_c}(x)\le C_0(1+|x|)^{-p},\qquad 1<p\le\frac32.
+  \tag{H}
+  \]
+
+  Here and below, \(|x|=\lVert x\rVert_\infty\), and constants may depend on \(p,C_0\) and the fixed model. Hypothesis (H) is conditional; it has not been established with an exponent in this interval for the actual three-dimensional model. In the target notation, \(p=2\Delta_\sigma\).
+
+  For sufficiently small \(h>0\),
+
+  \[
+  \tau_h(x)\le C(1+|x|)^{-p}
+  \exp\!\left(-c\frac{|x|}{\ell(h)}\right),
+  \tag{1}
+  \]
+
+  with the following permissible lengths:
+
+  \[
+  \begin{aligned}
+  \ell(h)&=Q(h) &&\text{for every }1<p\le3/2,\\
+  \ell(h)&=\min\{Q(h),Q(h)^{1/D(p)}\}
+  &&\text{if }1<p<3/2\text{ and }D(p)>0,\\
+  D(p)&=\frac{2p}{5-2p}-(3-2p)
+  =\frac{-4p^2+18p-15}{5-2p},\\
+  \ell(h)&=Q(h)^{2/3}\bigl(\log(e+Q(h))\bigr)^{2/3}
+  &&\text{if }p=3/2.
+  \end{aligned}
+  \tag{2}
+  \]
+
+  Thus the exponential correlation length is at most \(C\ell(h)\). The folded-set estimate improves the first, general bound precisely when
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md#statement
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md#statement
+  note: 采用条件次临界易感率和 sharp length/响应估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

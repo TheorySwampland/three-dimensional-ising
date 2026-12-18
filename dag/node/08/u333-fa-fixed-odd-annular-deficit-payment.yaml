@@ -1,0 +1,29 @@
+id: u333-fa-fixed-odd-annular-deficit-payment
+kind: conclusion
+title: The fixed-odd annular source deficit is paid at an explicit rate
+claim: For the original odd source f_x=g_({x}∪P), retain full regular annuli A_j, V_j=Σ_(z∈A_j)G_uz, A_j^P=Σ_(z∈A_j)G_uz f_z/f_u, d_j^P=V_j/A_j^P and D_P=(2/L²)Σ_(j<L)(L−j)(d_j^P−1)_+. If ε_N=C_(k,κ)[m_M(s)+MN^(−κ)+s²(N−s)^(−κ)]≤1/2 under the stated buffer geometry, then D_P≤2ε_N; the power scales GO24/GO38 give D_P≤C_k/log N (GO29). In the three-port case the retained annealed term satisfies |τ_j(Λ_s)|≤6[m_(2R_j)(s)+C_κR_jN^(−κ)], with its separate buffer-area term retained (GO30). These explicitly close the stated annular inputs in the full critical law, without a uniform theorem on arbitrary random deleted domains.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#5-the-annular-source-deficit-now-has-a-quantitative-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#8-scope-adoption-and-verification-record
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-growing-odd-source-factorization.md
+relation_list:
+- type: use
+  target_id: u333-fa-fixed-odd-growing-root-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#5-the-annular-source-deficit-now-has-a-quantitative-bound
+- type: close
+  target_id: u333-fi-odd-annular-deficit-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#8-scope-adoption-and-verification-record
+  note: The source explicitly says GO29 closes the previously retained arbitrary-fixed-odd annular source deficit; its original positive part and source normalizer are unchanged.
+- type: close
+  target_id: u333-fq-three-port-weighted-exterior-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#5-the-annular-source-deficit-now-has-a-quantitative-bound
+  note: GO30 and the common-buffer power choices pay the retained three-port annealed and buffer-area terms. This does not assert every arbitrary buffer schedule is small.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,40 @@
+id: base2-product-source-law-independence
+kind: conclusion
+title: Conditional source law
+claim: |-
+  Let \(\mu=\mathcal L(X)\), and let \(\mu_Y=\mathcal L(X\mid Y)\) be a regular conditional law. Write \(W_r\) for Wasserstein distance on \(\mathbb R^k\) with Euclidean cost of order \(1\le r<\infty\). For any sequence of the finite experiments above, with fixed \(k\),
+
+  \[
+  \boxed{\qquad
+  \varepsilon_n\longrightarrow0
+  \quad\Longrightarrow\quad
+  \mathbb E W_r(\mu_{Y_n,n},\mu_n)^r\longrightarrow0
+  \quad\text{for every }1\le r<\infty.
+  \qquad}
+  \tag{14}
+  \]
+
+  There is no assumption that the changing marginal laws \(\mu_n\) converge.
+
+  The conclusion concerns the law of the fixed finite source vector. It does not assert vanishing Shannon mutual information, joint total-variation distance, or independence of the entire microscopic spin configuration.
+
+  For fixed-dimensional signed U dominated coefficientwise by a common positive M with E M²≤C, put ρ=Var E[M|Y]. As ρ→0, every fixed degree-d≥1 polynomial predictor has variance at most C_(P,k,C)ρ[log(e/ρ)]^(d−1) for 0<ρ≤1, with zero value at ρ=0; the centered conditional mean tends to zero in every finite L^q. The full changing source prior need not converge. The positive envelope remains part of the hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#conditional-source-law
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#polynomial-prediction
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#general-positive-envelope
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence-review.md
+relation_list:
+- type: use
+  target_id: base2-product-record-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#normalized-source-and-vector-envelope
+  note: 式 (8) envelope 比较加原态次 Gaussian 尾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

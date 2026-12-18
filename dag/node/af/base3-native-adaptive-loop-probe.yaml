@@ -1,0 +1,25 @@
+id: base3-native-adaptive-loop-probe
+kind: conclusion
+title: An original probe after deleting the adaptive hull
+claim: For an independent full-domain augmented component K with the same original source, P(K∩B_k≠∅)≤p^{−k}(2δ_w−δ_w²), where δ_w=−κ₄(M_w)/(2V_w²). Retaining the entire coarsened-record marginal, the complete-record TV distance to the actual augmented probe after deleting B_k equals this collision probability; the expected surviving-source variance loss has the same upper bound. At fixed source scale and finite packing these comparisons pass to the prescribed critical state.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#an-original-probe-after-deleting-the-adaptive-hull
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: base3-native-adaptive-loop-hypergraph
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#an-original-probe-after-deleting-the-adaptive-hull
+  note: 采用 hidden-bit inclusion
+- type: use
+  target_id: base2-native-augmented-collision
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#an-original-probe-after-deleting-the-adaptive-hull
+  note: 采用 native–augmented collision
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#complete-record-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#an-original-probe-after-deleting-the-adaptive-hull
+  note: 采用完整 record factorization 得精确 TV
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

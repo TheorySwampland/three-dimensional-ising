@@ -1,0 +1,22 @@
+id: u332-l-gaussian-overlap-relative-capture-cost
+kind: conclusion
+title: The Gaussian source gives stronger absolute and relative overlap-query thresholds
+claim: For the original full critical Gaussian set b_R=W_R²/C_R, λ_root=E(X_Rσ₀), a_R=C_R/(λ_rootW_R)∈[θ₀,1], so s_*=1/(a_R²b_R). Prescribed reliability budget B_R gives J_R≤(B_R²+B_R)/(a_R⁴b_R²); B_R=o(b_R), and in particular o(R), yields vanishing complete information (RS20). With the credited physical δ_Rb_R≥3/(4m_R²), m_R=m_c(W_R/C_R)→0, J_R/δ_R≤4m_R²(B_R²+B_R)/(3a_R⁴b_R). Thus B_R=o(√b_R/m_R) captures a vanishing fraction, while capture J_R≥αδ_R requires B_R≥[√(1+3αa_R⁴b_R/m_R²)−1]/2 (RS23–RS24). These are necessary costs for specified observations, not protocols or NS-current transcript bounds.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md#7-critical-gaussian-source-a-stronger-vanishing-information-regime
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md#8-relative-capture-and-every-variance-retaining-finite-domain
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-raw-spin-complete-overlap-budget.md
+  note: Complete corrected RS v3, RS1–28 and RA1–8, and its canonical binding received PASS. Fixed 0<η<1, finite-observer density and distinct prescribed-reliability/adaptive-TV scopes are explicit.
+relation_list:
+- type: use
+  target_id: u332-l-raw-spin-complete-overlap-erasure-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md#7-critical-gaussian-source-a-stronger-vanishing-information-regime
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,56 @@
+id: defect-planar-prism-bound
+kind: conclusion
+title: A perimeter-logarithm bound for the critical planar twist
+claim: |-
+  This note proves a quantitative upper bound for the original planar twist free energy in the prescribed critical three-dimensional Ising model. For every nonempty finite planar plaquette set \(S\subset\mathbb Z^2\), let \(A=|S|\), let \(P=|\partial_{\mathrm e}S|\) count nearest-neighbor planar edges with exactly one endpoint in \(S\), and let
+
+  \[
+  F(S)=-\log\frac{Z^S}{Z^+}.
+  \]
+
+  The defect flips the bonds between \((0,y,z)\) and \((1,y,z)\) for \((y,z)\in S\). As before, its ratio is the expectation of this finite insertion in the critical free state. Write \(\beta=\beta_c\), and use the established spatial infrared bound
+
+  \[
+  G_c(x)\le\frac{K_{\rm IR}}{1\vee\|x\|_\infty}.
+  \]
+
+  The main conclusion is
+
+  \[
+  \boxed{\quad
+  F(S)\le\beta K_{\rm IR}P
+  \left[3+\log\left(1+\frac{2A}{P}\right)\right].
+  \quad}
+  \tag{1}
+  \]
+
+  \[
+  \boxed{\quad
+  \tau(M)=\lim_{N\to\infty}\frac{F(N,M)}N
+  \le2\beta K_{\rm IR}[3+\log(1+M)].
+  \quad}
+  \tag{15}
+  \]
+
+  The previous strictly positive lower bound on \(\tau(M)\) remains unchanged. Thus the proved width dependence lies between a positive constant and a logarithm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md#optimization-and-strip-pressure
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md#optimization-and-strip-pressure
+  note: 使用 finite allocation FKG。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/planar-free-energy-fold.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md#optimization-and-strip-pressure
+  note: strip consequence 使用既有 τ(M) 存在。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

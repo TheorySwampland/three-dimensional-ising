@@ -1,0 +1,21 @@
+id: astra-e-ns-actual-residual-variance-budget
+kind: conclusion
+title: NS 实际删边残图保留原始 source 方差
+claim: NS queried edge 集 F 的每条边都触及 exposed marked core⊆K^phys，故实际 H=G∖F（保留全部顶点）逐记录满足 G_H≥G_(G∖Kphys)，右侧零延拓。于是 0≤E_NS[1−V_w(H)/V]≤2δ−s₂≤2δ−δ²。期望是原始 pair-pair source 法律及实际 padding 的未条件化期望，没有 1/δ；未来完整 K^phys 只作证明中的支配集，不是可执行 port 选择。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#1-结果
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-residual-covariance-budget.md
+  note: 独立非作者复核绑定当前 396 行 RC1–RC22（含 RC15a/b、RC20a），通过有限模型与明确继承的 fixed-source localization 范围。精确有限诊断分别重放原始 ordered-source/full-support 与 NS parity/padding，未用 occupation 截断。
+relation_list:
+- type: use
+  target_id: astra-e-ns-physical-union-exact-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#3-ns-原始-query-图的比较
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

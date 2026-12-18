@@ -1,0 +1,34 @@
+id: u336-fc-quadratic-certificate
+kind: conclusion
+title: 有限磁证书的平方根亏损误差门槛
+claim: FC3–4：有序零场耦合同一非负源、Ĉ=(1+ε)C 的真实 upper response，原方差规范 reciprocal 证书具有无振幅 exponential 的明确下界；ε=o(√δ) 足以相对恢复趋一。原 Gaussian 源用已知 δ_R/q_R→∞，只需ε≤√q_R，预设 O(1+log(1/q_R)) 个有限场点即可恢复趋一，并对固定方差保留域一致。未建立δ_R正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-finite-magnetic-certificate.md#1-result
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch20-review-finite-certificate.md
+  note: 完整非作者复核覆盖最终 FC/CB 正文及 FC 术语、field-grid/passage 修订；复核者此前听取过公式与不同路线讨论，非 blind review。
+relation_list:
+- type: use
+  target_id: u336-mr-all-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-finite-magnetic-certificate.md
+  note: §2 采用 weighted Lee–Yang 有界源 factorization。
+- type: use
+  target_id: u336-mr-relative-binder-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-finite-magnetic-certificate.md
+  note: §6–7 用 δ/q→∞ 选择不依未知δ的固定 field grid。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-finite-magnetic-certificate.md
+  note: FC5 明确采用四阶 raw remainder 的 ordered-coupling 单调性；非标准化δ单调性。
+- type: use
+  target_id: u336-nb-native-boundary-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-finite-magnetic-certificate.md
+  note: §2 使用 NB 在共同图上实现实际外部压缩的有序耦合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

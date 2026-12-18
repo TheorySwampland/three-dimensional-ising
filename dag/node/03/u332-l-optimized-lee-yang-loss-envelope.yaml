@@ -1,0 +1,21 @@
+id: u332-l-optimized-lee-yang-loss-envelope
+kind: conclusion
+title: An optimized Lee–Yang kernel sharpens the monotone loss envelope
+claim: For the same original finite measure, put ρ=V_β(w_R)/C_R and 0<r≤ρ≤1. For ε>0 define F(z)=z(ρ−r)−(3ρ²/ε)log(1+εz/(3ρ)), z_*=3ρr/[ε(ρ−r)] when r<ρ, and z_*=∞ when r=ρ. The kernel H_LY(v,r)=exp(F(min{v²,z_*})) satisfies H_LY≤H_ε and gives the valid response bound q_R≤ν[u⁻¹∫₀ᵘH_LY(v,r)dv] for every finite u (M18–M20). Its ε=0 limit is e^(−rv²). For r<ρ its plateau is exp{−(3ρ²/ε)[−r/ρ−log(1−r/ρ)]}≤exp(−3r²/(2ε)); when r=ρ it decreases to zero. This applies the credited scalar Lee–Yang Jensen bound while retaining actual ρ,ε,r; it supplies no distributional control of them.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#6-optional-exact-lee--yang-envelope
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-monotone-magnetic-loss-envelope.md
+relation_list:
+- type: refer
+  target_id: u332-l-monotone-full-loss-magnetic-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#6-optional-exact-lee--yang-envelope
+  note: Same legal comparison-amplitude minimization and fixed-subcritical passage; the Lee–Yang exponent is smaller.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

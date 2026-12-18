@@ -1,0 +1,26 @@
+id: u3310-mixed-source-deficit-deletion-identity
+kind: conclusion
+title: The mixed fourth deficit equals actual source-weighted deletion loss up to a paid error
+claim: Assume sampled M0 on the original meshes, q_a=a³/|b_a|, and nonnegative profiles g_i with finite W_i=W(g_i). Use dQ_(a;ij)=b_a²g_i(ax)g_j(ay)G(x,y)π_(x→y)(dh), of mass C_(a,ij), and L_a=Σ_(j=2)^4∫[C_(a,kl)−C_(a,kl)^K]dQ_(a;1j). Then 0≤−κ₄,a(g)−L_a≤48M³q_a²∏W_i+16M²a³Σ_(i<j)W(g_ig_j)W_kW_l. For signed real Schwartz f_i, the absolute error is bounded by the same expression for g_i=|f_i|. All physical labels are retained; signed coefficients are not made into a probability law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#5-physical-source-sums-and-the-integrated-hit-bound
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md
+relation_list:
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#5-physical-source-sums-and-the-integrated-hit-bound
+- type: use
+  target_id: u3310-four-point-positive-history-split
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#5-physical-source-sums-and-the-integrated-hit-bound
+- type: use
+  target_id: u3310-history-four-attachment-locality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#5-physical-source-sums-and-the-integrated-hit-bound
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

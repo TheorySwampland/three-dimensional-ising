@@ -1,0 +1,28 @@
+id: u338-cell-scale-path
+kind: conclusion
+title: A stable interval theorem for cell Gaussian replacement
+claim: Fix b > 1, K ≥ 0, finitely many real Schwartz probes and a grid 2 ≤ r ≤ floor R held fixed on [R,bR]. In H = H^(K+1)([0,log b];R^m), use the same conditional Gaussian cell vector at every time. For F ∈ C_b³(H) and a grid-measurable |B| ≤ 1, |E B[F(Z_R)−F(Y_{R,r})]| ≤ C ||D³F||∞ e_{R,r}. This controls a functional of the entire time interval. If instead |D³F(z)[h,h,h]| ≤ C_F(1+||z||_H^p)||h||_H³ for a fixed nonnegative integer p, the error is at most C_{F,p} e_{R,r}. Here e_{R,r} = (χ_r/χ_floor R)^(3/2)(r/R)^(3/2). On a fixed physical-scale interval with the grid held fixed, every prescribed characteristic-flow derivative and fixed mixed-moment time jet has error O(e_{R,r}). The local-covariance version adds O(q_{R,r}(r/R)²). The schedule r_j≈2^j/(1+j)^p, p>2/3, makes these errors summable over all large real scales.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#4-a-stable-interval-theorem-including-unbounded-response-observables
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#5-uniform-characteristic-and-mixed-moment-scale-derivatives
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#6-the-random-local-covariance-also-has-an-interval-version
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#7-cross-patch-consistency-and-a-summable-real-scale-response-error
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-cell-scale-path.md
+relation_list:
+- type: use
+  target_id: u338-cell-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#1-source-and-scope
+  note: 采用条件 Hilbert 替换及局域协方差比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fk-transport-batch-02.md#2-smooth-normalization-and-a-uniform-budget-for-every-fixed-jet
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#1-source-and-scope
+  note: 仅采用光滑规范和源 jet 的有界系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

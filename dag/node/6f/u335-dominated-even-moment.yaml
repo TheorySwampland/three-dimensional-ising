@@ -1,0 +1,25 @@
+id: u335-dominated-even-moment
+kind: conclusion
+title: Uniform critical local moments under dominated couplings
+claim: For fixed even cylinders of maximum nonconstant Walsh degree d≥2 and coefficients |a_(N,z,α)|≤LN⁻³(1+|z|∞/N)^(−q), q>3, any finite free cubic domain with |κ_e|≤β_c satisfies ||Y_N−E_κY_N||_(Lᵖ(μ_κ))≤C_TL[p/N+p^(d/2)/N^(3/2)]. The constant is independent of p, every real N≥1, finite volume, signed coupling field and sampling subset. The bound passes to signed free-volume subsequential limits and absolutely convergent Schwartz sums.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md#4-uniform-critical-local-moment
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dominated-contact-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md#4-uniform-critical-local-moment
+  note: 采用有限规范化四态 clock 比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md#34-a-gaussian-polynomial-comparison-and-the-sharper-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md#4-uniform-critical-local-moment
+  note: 同一 Gaussian 多项式的两种 chaos 空间率。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

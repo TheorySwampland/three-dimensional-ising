@@ -1,0 +1,25 @@
+id: u338-square-certificate-history-collapse
+kind: conclusion
+title: The square certificate also vanishes under original histories
+claim: For the original proper source-pair/history law, E_νQ_{K_h}(w)≤48F_*². With the original Gaussian normalization, E_{ν_N}Q_{K_h}(w_N)≤48/n_eff,N≤48/(c_eff N)→0 (BH43). The same averages satisfy 0≤(κ_square/10)E_νQ_{K_h}≤Rcal(w)≤V (BH44). The full positive Gaussian gives R_{K_h}>0 on every nonempty history, but neither this positivity nor the vanishing lower certificate determines the macroscopic true response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#6-the-square-quantity-also-vanishes-under-the-original-history
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-block-history-obstruction-batch-26.md
+relation_list:
+- type: use
+  target_id: u338-finite-shift-history-mass-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#6-the-square-quantity-also-vanishes-under-the-original-history
+  note: BH43 applies BH12 to the explicit 48 shifted terms.
+- type: rule_out
+  target_id: u338-original-history-positive-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#7-limits-scope-and-the-next-missing-estimate
+  note: A positive macroscopic-response argument through the stated unit-square certificate or a fixed finite-shift, one-visited-vertex lower certificate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

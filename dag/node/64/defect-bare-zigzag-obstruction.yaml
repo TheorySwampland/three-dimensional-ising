@@ -1,0 +1,21 @@
+id: defect-bare-zigzag-obstruction
+kind: conclusion
+title: Bare zigzag obstruction to Hausdorff continuity
+claim: In the actual straight unit-shift geometry, let I_N={1,3,…,2N−1}. These N unit bulges have complete sign-field closure and satisfy e^(−2βN)≤H_I_N≤q^N, hence cN≤−log H_I_N≤2βN. At lattice spacing ε with 2N(ε)ε→L>0, the deformed segment and connectors stay within ε of the straight segment, but H_I_N≤exp[−(cL+o(1))/(2ε)]→0. This proves failure of bare continuity under Hausdorff closeness alone. The kink count diverges and the extra physical length tends to L; perimeter or corner counterterms and a renormalized limit remain possible.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md#bare-zigzag-obstruction
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/dense-kink-pressure-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md#exact-product-and-finite-excursion
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md
+  note: 使用每 shifted run 的严格成本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

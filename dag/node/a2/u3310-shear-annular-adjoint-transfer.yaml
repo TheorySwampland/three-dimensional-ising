@@ -1,0 +1,22 @@
+id: u3310-shear-annular-adjoint-transfer
+kind: conclusion
+title: Annular transfer moves the inner shear and physical source in opposite directions
+claim: For nested legal boxes L<L′, K_(L,L′)(B′,A)=Z_L^in(A)Z_ann(A△B′)/Z_(L′)^in(B′) is a positive stochastic matrix with the actual vacuum marginals. The exact identities are u_(L′)=Ku_L and J_(B,L)=K*J_(B,L′), with the weighted adjoint; the physical pairing is independent of the annular cut. On the shear character, if η=‖K‖, then c_L≤η²c_(L′). Along dyadic boxes, ‖P_VθQ_x‖²≤κ_β²X_m, X_m=(∏η_j)²c_(L_m). Each annulus is counted once. Contracting the inner kernel alone does not pay the growing physical source cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#5-nested-annuli-and-the-exact-adjoint-source-transfer
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#6-the-angular-norm-and-why-it-cannot-be-counted-twice
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch21-stress-source-review.md
+  note: Final PASS binds the revised freeze with its complete exterior collar; SSH29 remains an explicit unproved premise.
+relation_list:
+- type: use
+  target_id: u3310-shear-os-quotient-source-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#6-the-angular-norm-and-why-it-cannot-be-counted-twice
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-clock-flow-screening
+kind: conclusion
+title: 一般可行 clock 荷的 active-source-edge 响应 screen
+claim: 有限正零场图、任意 feasible 模4 charge p，K_p 为所有触源 occupied flow 分量的并；原真空外部精确抵消给 0≤∂Je log c_p≤2(coth Je−G_e) P_p(u,v∈K_p,r_e≠0)，要求 c_p>0、Je>0。任意固定非负源混合按原权 c_p 规范保持同界；中性 bridge 响应零，Je=0 不用该除法形式，不自行构造无限 flow law。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/clock-flow-screening.md#spatial-derivative-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/clock-flow-screening-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/clock-flow-screening.md#spatial-derivative-theorem
+  note: 使用 positive clock covariance 与 exact two-replica normalizer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

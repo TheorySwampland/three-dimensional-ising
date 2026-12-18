@@ -1,0 +1,37 @@
+id: defect-parity-raw-composite-obstruction
+kind: conclusion
+title: Contact obstruction for a raw composite
+claim: |-
+  If one tries to interpret the parity site variable as a raw product of four independently normalized original spin fields, the corresponding unsubtracted lattice composite would have the form
+
+  \[
+  \mathsf C_a(f)=c^4a^{3-4\Delta}\sum_xp_xf(ax)
+  =c^4a^{3/2-4\Delta}\mathsf P_a(f).
+  \tag{P17}
+  \]
+
+  For every \(c>0\), \(\Delta>3/8\), nonzero real Schwartz \(f\), and finite \(M\), (P3) gives
+
+  \[
+  \boxed{\mathbb P(|\mathsf C_a(f)|\le M)\longrightarrow0.}
+  \tag{P18}
+  \]
+
+  This diagnoses the contact part of this particular pointwise four-replica composite. It does not exclude a separately defined renormalized product, an off-diagonal four-point observable, or the original single-replica field. The original four smooth legs have not been fused or replaced in any response theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-site-contact-limit.md#contact-obstruction-for-a-raw-composite
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-site-contact-limit-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-site-contact-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-site-contact-limit.md#contact-obstruction-for-a-raw-composite
+  note: 使用本稿 P3 的 full-mesh parity white-noise limit。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u3310-calibrated-decoration-response
+kind: conclusion
+title: Calibrated bond decoration has small local and joint characteristic response
+claim: Along the actual positive bond subdivision with constant tanh K₁ tanh K₂=tanh β_c, assume one common open parameter interval with ε≤θ_x(s)≤1−ε and |θ̇_x(s)|≤B uniformly in x and mesh; b_a and real Schwartz tests are fixed in s. SD33a gives |∂_s E[Ψ_a^dec(f)F(σ)]|≤C_f|b_a|a^(−3/2)‖F‖_(p′) for fixed s-independent old-spin F and conjugate p,p′>1. For any s-independent measurable |H(σ)|≤1, including mesh-dependent joint old-field characteristic multipliers, SD33b gives |∂_s E[H exp(iΨ_a^dec(f))]|≤C_f(|b_a|a^(−3/2)+b_a²a^(−3)), with no field-moment premise. Both retain the calibration derivative and moving evaluation point; the direct conditional-kernel derivative is at fixed mesh.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md#6-the-actual-local-response-along-the-constant-effective-coupling-curve
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-series-characteristic.md#verdict-and-uniformity
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-series-characteristic.md#3-product-derivative-bounded-multipliers-and-the-final-rate
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-series-characteristic.md#4-differentiation-and-infinite-volume-order
+  note: The separate narrow nonauthor review covers SD33a–b after explicit common-neighborhood, noncylinder conditional-kernel and bounded-measurable-H clarifications. The other series reviewer contributed to SD33b and is not counted as its independent vote.
+relation_list:
+- type: use
+  target_id: u3310-exact-bond-decoration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md#6-the-actual-local-response-along-the-constant-effective-coupling-curve
+  note: The exact subdivision and calibrated conditional mean SD25–30 are the stated experiment; SD31–33 retain both Gibbs score and normalization derivative.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

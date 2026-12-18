@@ -1,0 +1,25 @@
+id: u333-c-extended-gaussian-record-density
+kind: conclusion
+title: Extended strict-record density and the same-family envelope
+claim: For every fixed $0<\eta<3/2$, the exact set $E_\eta$ of GRC3 satisfies $\overline d_{\log}(E_\eta)\ge(3/2-\eta)/(3-\eta)>0$ (GRC6). For $0<\eta<4/3$, also $\underline d_{\log}(E_\eta)\ge(4/3-\eta)/(3-\eta)>0$ (GRC7). At each selected scale, $\Xi(r)/\Xi(R)\le4^\eta(r/R)^\eta$ for $1\le r\le R$ and $\lambda_R\ge c_\eta R^\eta$ (GRC8). One fixed $A_\eta$ gives the GRC9 covariance envelope with $\gamma=3-\eta$, so $E_\eta\subset\mathcal H_{A_\eta,\gamma}$ pointwise, without intersecting independently selected families.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#2-statement-and-quantifiers
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#3-use-the-old-growth-then-count-the-exact-records
+  note: 采用旧全尺度4/3与 bubble 所给 limsup3/2，两者量词分别保留。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#3-use-the-old-growth-then-count-the-exact-records
+  note: 采用 SD 原严格记录规则与 bounded increment，扩展参数由 GRC 新验证。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

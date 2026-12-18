@@ -1,0 +1,25 @@
+id: u333-fi-lipschitz-sq-channel-rate
+kind: conclusion
+title: Complete channel energy rate on the same SQ bulk calibration
+claim: For the prescribed infinite critical free nearest-neighbor Ising law, the same SQ list, and the full original mask $\pi_x=s_x/(1+s_x)$ with $s_x=\alpha w_x/\lambda$ and $0<\alpha\le\alpha_0\le1$, let $T_j=X_{v_j}/\sqrt{V_w}$ and $|v_{j,x}|\le C_jw_x$. Then $|P_E(F(T))-P_G(F(T))|\le CL^2(\sum_jC_j^2)\alpha^2\sqrt{1+\log R}/R$. No Binder-vanishing assumption enters. The estimate is uniform over deterministic coefficient arrays and Lipschitz functions with the displayed envelope, including scale-dependent choices; it makes no claim for data-dependent coefficients or observation-adaptive targets. Overlapping deterministic sources are allowed. The critical passage takes the outer box, source tail and complete record at each fixed scale before varying scale along the original SQ list.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md#lg6-actual-sq-bulk-calibration
+source_label: LG6
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-lipschitz-target-complete-channel-comparison.md
+relation_list:
+- type: use
+  target_id: u333-fi-lipschitz-channel-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md#lg6-actual-sq-bulk-calibration
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md#lg6-actual-sq-bulk-calibration
+  note: GLM9–13 同一 SQ 的平方核与完整源尾预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

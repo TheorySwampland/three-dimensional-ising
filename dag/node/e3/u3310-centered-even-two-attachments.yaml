@@ -1,0 +1,25 @@
+id: u3310-centered-even-two-attachments
+kind: conclusion
+title: Centered even local insertions cost two field attachments
+claim: Under the bump premise in a downward free state, an even local monomial of fixed degree k and an even product of n fields satisfy |Cov(σ_A,∏Φ_a(f_j))|≤kn(k+n−3)!!M^{(n+2)/2}q_a²∏W(|f_j|), q_a=a³/|b_a|. Odd local and odd external degrees require one attachment O(q_a); opposite parity vanishes. Labeled pairings include coincident positions. The bounds sum to a characteristic-function estimate with two-attachment order q_a² for fixed local degree and fixed tests, including the actual shear and companion local pairs. A change in the microscopic local mean remains a separate term; field-law stability does not remove it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response.md#5-all-fixed-local-polynomial-insertions
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-pinning-field-coupling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response.md
+  note: 使用MI3同一source attachment及moment预算。
+- type: refer
+  target_id: u3310-equal-bond-removal-channel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response.md
+  note: MI28–29核对CF19/22实际D与独立R，不作宏观混同。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

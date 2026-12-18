@@ -1,0 +1,25 @@
+id: u337-e-radial-local-current-limit
+kind: conclusion
+title: Local current limit in the prescribed critical free state
+claim: For every fixed finite set F of original nearest-neighbor edges, the lifted radial currents converge in total variation on N^F to the original infinite-volume free Ising current whenever t→∞ and H↑Z³, with no relation between the rates. The lift requires even t; the positive radial-current formula and convergence also make sense for real t>1. Folded perfect-matching counts have the same limit along even t, and non-nearest-neighbor folded edges incident to fixed S disappear in probability.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md#10-the-local-current-limit-has-the-prescribed-critical-free-state
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-matching-currents.md
+relation_list:
+- type: use
+  target_id: u337-e-matching-walk-loop-lift
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md#10-the-local-current-limit-has-the-prescribed-critical-free-state
+  note: WC34 支付固定边的解析费用。
+- type: use
+  target_id: u337-e-radial-improved-local-return
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md#10-the-local-current-limit-has-the-prescribed-critical-free-state
+  note: 由 fixed-cylinder 硬端点及额外指数一致可积性传递 PGF。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

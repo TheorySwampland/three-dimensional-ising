@@ -1,0 +1,25 @@
+id: u3310-local-averaging-field-transfer
+kind: conclusion
+title: Quantitative local averaging with a bounded probabilistic representative
+claim: Suppose bounded ζ_x are independent conditional on the original spins and have conditional means Σ_y A_xyσ_y for the finite-range averaging kernel (SD13). If |z_x−ax|∞≤aM≤1, then every fixed finite p satisfies ‖Ψ_a^ζ(f)−Ψ_a(f)‖_p≤C|b_a|M a⁻³ᐟ²p₈(f). Here A is nonnegative and row stochastic, has column sums at most κ and lattice range at most M. The comparison also holds in one fixed negative Hermite Hilbert space embedded in S′, so vanishing |b_a|M a⁻³ᐟ² transfers existing subsequential or full-mesh field laws. Fixed mixed-moment transfer additionally uses the original uniform field moments; it supplies no new exponent or amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md#theorem-41
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-series-decoration.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md#2-gaussian-domination-in-the-prescribed-critical-free-state
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md
+  note: 使用完整有符号源 Gaussian domination 与局域 H⁻¹ 预算。
+- type: refer
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md
+  note: 仅混合矩应用可由单 bump 矩转移支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

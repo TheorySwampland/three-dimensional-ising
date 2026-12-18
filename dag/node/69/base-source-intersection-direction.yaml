@@ -1,0 +1,45 @@
+id: base-source-intersection-direction
+kind: conclusion
+title: Source-cluster intersection estimates and their direction
+claim: |-
+  For two sourced currents in a finite free box, let
+  \[
+  I_D=\left|C_{n_1}(x_1)\cap C_{n_2}(x_3)\cap D\right|,
+  \]
+  where \(C_n(x)\) is the component of \(x\) in the positive-current support and \(D\) is a finite set. Because each sourced component joins its source pair,
+  \[
+  \{I_D>0\}\subseteq\{x_1\longleftrightarrow x_3\text{ in }n_1+n_2\}.
+  \]
+  Cauchy-Schwarz gives the exact useful lower-bound mechanism, whenever \(\mathbb E_\Lambda I_D^2>0\),
+  \[
+  p_\Lambda(x_1,x_2,x_3,x_4)
+  \ge\mathbb P_\Lambda(I_D>0)
+  \ge\frac{(\mathbb E_\Lambda I_D)^2}{\mathbb E_\Lambda I_D^2}.
+  \tag{10}
+  \]
+
+  There is an important change of direction if sourceless currents are added. Continue working in the finite free box \(\Lambda\). Let \(n_3,n_4\) be independent sourceless currents, independent also of \(n_1,n_2\), and set, for \(D\subseteq\Lambda\),
+  \[
+  J_D=\left|C_{n_1+n_3}(x_1)\cap C_{n_2+n_4}(x_3)\cap D\right|.
+  \]
+  The switching identity for a sourced-plus-sourceless cluster gives
+  \[
+  \mathbb E_\Lambda J_D
+  =\frac{\sum_{u\in D}G_\Lambda(x_1,u)G_\Lambda(x_2,u)G_\Lambda(x_3,u)G_\Lambda(x_4,u)}{G_\Lambda(x_1,x_2)G_\Lambda(x_3,x_4)}.
+  \tag{13}
+  \]
+  But the known comparison has the direction
+  \[
+  p_\Lambda(x_1,x_2,x_3,x_4)
+  \le\mathbb P_\Lambda[J_\Lambda>0],
+  \tag{14}
+  \]
+  not the reverse. Taking larger free boxes yields \(p\le\liminf_\Lambda\mathbb P_\Lambda[J_\Lambda>0]\); no infinite-volume current law is assumed here. Equations (13)-(14) underlie the tree diagram upper bound, which passes to the infinite-volume correlations by monotone convergence. See [Aizenman, equation (5.9) and Lemma 8.1](https://arxiv.org/pdf/2112.04248). A lower bound on the probability in (14), even obtained from a second-moment calculation, therefore supplies no lower bound on \(p\). Also, replacing the exact union-connectivity event in (1) by intersection of the two unaugmented source clusters changes an equality to a lower bound as in (10); alternating connections through other current components can occur in the union.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md#intersection-estimate-and-its-direction
+topic_list:
+- current
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

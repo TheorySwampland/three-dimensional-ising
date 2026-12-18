@@ -1,0 +1,22 @@
+id: u337-hg-aperture-variance-comparison
+kind: conclusion
+title: 行和小于一时的整块孔方差比较
+claim: 对确定有限非空孔集 A，令 ρ(A)=sup_{i∈A}Σ_{j∈A\{i}}Ξ(j−i)。若 ρ(A)<1，则每个实 Y∈L²(B) 满足 e_A(Y)≤[1−ρ(A)]⁻¹Σ_{i∈A}e_{ {i} }(Y)，e_A(Y)=||Y−E[Y|τ_{P\A}]||²。每个单孔仍条件于其余全部平面；比较不付随孔数增长的指数常数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#4-有限孔的真实条件谱隙不付出指数孔数
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG17–HG20；充分几何条件 ρ(A)<1。
+relation_list:
+- type: use
+  target_id: u337-hg-two-aperture-influence-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#4-有限孔的真实条件谱隙不付出指数孔数
+  note: 有限真实条件热浴的影响比较明确使用 HG14。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

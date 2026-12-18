@@ -1,0 +1,49 @@
+id: defect-reflection-polygon-bound
+kind: conclusion
+title: One logarithm for reflection-compatible rational polygons
+claim: |-
+  Fix finite nearest-neighbor step words \(w_1,\ldots,w_K\), with nonzero integer displacements \(v_j\). Assume each \(v_j\) has two coordinates equal in absolute value. Equivalently, after a signed coordinate permutation, it has the form
+
+  \[
+  v_j=(p_j,p_j,q_j).
+  \tag{1}
+  \]
+
+  Coordinate-axis directions are included through \(p_j=0\). Examples include body diagonals and every signed coordinate permutation of \((p,p,q)\). For nonnegative integers \(N_j\) satisfying
+
+  \[
+  \sum_{j=1}^K N_jv_j=0,
+  \]
+
+  concatenate the translated words \(w_j^{N_j}\) to obtain a closed lattice walk, and let \(\gamma\) be its reduced \(\mathbb Z_2\) edge chain. Put
+
+  \[
+  T=\sum_jN_j|w_j|.
+  \tag{2}
+  \]
+
+  This is the walk length with multiplicity. Then, with a constant depending only on the fixed words and their number,
+
+  \[
+  \boxed{\quad F(\gamma)=O_{w_1,\ldots,w_K}\!\left(T\log(2+T)\right).\quad}
+  \tag{3}
+  \]
+
+  The estimate allows intersections and knotting. For a fixed embedded polygon dilated by an integer \(N\), and any fixed periodic word convention for its sides, its supported length is comparable to \(T\). Equation (3) is then \(O(\ell\log\ell)\) in the actual defect length.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/reflection-polygon-bound.md
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/diagonal-loop-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/reflection-polygon-bound.md
+  note: 开头及闭合斜边步骤采用对角折叠。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/digitization-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/reflection-polygon-bound.md
+  note: 参考步词替换采用局部数字化运输。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

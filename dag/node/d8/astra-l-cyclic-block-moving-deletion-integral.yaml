@@ -1,0 +1,24 @@
+id: astra-l-cyclic-block-moving-deletion-integral
+kind: conclusion
+title: The block cost gives an explicit triangular moving-deletion integral
+claim: With the same full original Gram/current/output law and D(t)=A_t[||Δ_C||²_HS+||Δ_D||²_HS], BGL18 gives ∫₀ᵀ(T−t)D(t)dt≤(C_G²−1)(1+10ρT)+C_G²[4T+(20ρ+9)T²]≤(C_G²−1)(1+10T)+C_G²(4T+29T²) for every finite T≥0. This applies the inherited GDB16 identity to BGL’s paid moments. It is deliberately nonsharp near zero for C_G>1 and supplies a triangular time integral, not a prescribed-time D(t) bound or the signed inverse-Gram moving tensor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md#5-actual-common-output-mass-and-deletion-budgets
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p74-original-gram-likelihood-at-a-finite-cyclic-block-cost.md
+  note: 'BGL18: exact constant-dependent integral; no fresh GDB mechanism or pointwise-time conclusion.'
+relation_list:
+- type: use
+  target_id: astra-l-cyclic-block-original-gram-moment-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md#5-actual-common-output-mass-and-deletion-budgets
+- type: use
+  target_id: astra-l-gram-deletion-triangular-integral
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md#5-actual-common-output-mass-and-deletion-budgets
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

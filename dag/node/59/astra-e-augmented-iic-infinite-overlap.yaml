@@ -1,0 +1,23 @@
+id: astra-e-augmented-iic-infinite-overlap
+kind: conclusion
+title: Two independent augmented current IICs have infinite overlap
+claim: In the critical free state on Z³, let Q_x=μ_{x∞}⊗μ_empty and sample Q_x⊗Q_y, with all four currents independent. For every fixed x,y, including x=y, the full marked components satisfy P(|C_x∩C′_y|=∞)≥1/2048. Infinite overlap means infinitely many common vertices; connected intersection and probability one are not asserted. The source also gives the finite-radius lower estimate AO16 once the actual bubble is sufficiently large. It does not make that observation radius comparable to the root separation or turn four-current overlap into a physical two-source fourth-defect floor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md#1-state-current-laws-and-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md#7-what-the-finite-radius-comparison-controls
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-augmented-iic-infinite-overlap.md
+  note: AO1–AO18; fixed roots and the four-current experiment.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md#1-state-current-laws-and-theorem
+  note: AO4 采用增广单目标恒等式；两目标界和实际 bubble divergence 另保留其原输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

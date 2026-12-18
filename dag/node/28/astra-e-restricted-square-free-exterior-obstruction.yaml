@@ -1,0 +1,22 @@
+id: astra-e-restricted-square-free-exterior-obstruction
+kind: conclusion
+title: A four-cycle gives a nonzero exact free-exterior replacement error
+claim: For homogeneous four-cycle H, t=tanh K∈(0,1), D={0,1}, root 0 and exposed restricted component S=D, P(C_0=D)=t²(1+t²)/(1+t⁴). On the remaining edge 23 the conditional odd probability and exact TV from its vacuum law are t²/(1+t²)>0. At t=3/5 these are 9/34 and the component probability is 153/353. This refutes the free-exterior substitution, not the mixed triangle inequality or the critical infinite-lattice target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/restricted-component-boundary-sources.md#4-a-four-cycle-counterexample-at-every-positive-finite-coupling
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/restricted-component-boundary-sources.md#6-verification-provenance-and-remaining-task
+  note: 'Source reports exact spin-partition and zero/positive-even/odd all-multiplicity current oracles: complete exterior identities, disjoint parity-sector TV, special-case guards and contact inclusion. This is self-review with finite independent calculations, not an independent review.'
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/restricted-component-boundary-sources.md#3-an-exact-measure-of-the-failed-replacement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/restricted-component-boundary-sources.md#3-an-exact-measure-of-the-failed-replacement
+  note: Excludes replacing the restricted-component exterior by a sourceless free law while discarding nonempty parity sectors; the desired mixed triangle bound is not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

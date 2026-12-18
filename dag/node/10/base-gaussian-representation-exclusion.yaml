@@ -1,0 +1,36 @@
+id: base-gaussian-representation-exclusion
+kind: conclusion
+title: Gaussian representation exclusion under the Ising bounds
+claim: |-
+  The candidate handoff establishes three distinct exclusions, each with its own assumption.
+
+  * If the conditional law given a latent variable \(H\) is centered Gaussian, then \(\mathbb EX^4=3\mathbb E Q_H^2\), where \(Q_H=\mathbb E[X^2\mid H]\). Equation (1) forces \(\operatorname{Var}Q_H=0\). Apply this to a countable dense family of positive tests and their sums, then polarize and use covariance continuity. The conditional covariance is deterministic, so the complete law is Gaussian. This checks the random-amplitude and random-orientation exclusions without assuming rotation invariance beforehand.
+  * If all finite-dimensional distributions are infinitely divisible with finite fourth moments, their Lévy measures have nonnegative fourth cumulants along each positive coordinate. Equation (1) forces the one-dimensional Lévy measure to vanish. The vector Lévy measure is then supported on the intersection of all coordinate hyperplanes, which is \(\{0\}\), and therefore vanishes. Positive compact tests span the compact test space; approximation extends Gaussianity to Schwartz tests.
+  * If a positive smear belongs to a finite sum of Wiener chaoses, its projection onto a suitable one-dimensional Gaussian direction is a polynomial of the same highest nonzero degree. A degree of at least two contradicts (2) by conditional Jensen. This uses the projection identity recorded in Malicet–Nourdin–Peccati–Poly, §3.5; it can also be derived directly by orthogonal projection of the symmetric chaos kernel onto the tensor power of that direction.
+
+  If \(Q\ge2\), the Gaussian integral of \(e^{tP(Z)^2}\) diverges for every \(t>0\). This contradicts \(\mathbb Ee^{tP(Z)^2}\le\mathbb Ee^{tX^2}\). Consequently \(X\) is affine Gaussian, and centering removes its constant part.
+
+  In particular, the field exclusion needs no common finite chaos-degree bound over all tests. On a common Gaussian probability space, each nonnegative compact smear can have its own finite degree: the argument puts each of them in first chaos, differences give every real compact smear, and Schwartz approximation finishes the field statement. The conclusion does not exclude infinite-chaos constructions. It also does not assert that arbitrary limits of finite-chaos laws have a common finite-chaos representation.
+
+  Conditional centering in the first exclusion is essential. For independent standard Gaussian \(Z\) and fair sign \(\varepsilon\),
+
+  \[
+  Y=bZ+a\varepsilon,\qquad a\ne0,
+  \]
+
+  is a non-Gaussian mixture of Gaussian locations, with \(\kappa_4(Y)=-2a^4\). Its odd moments vanish, and expanding each even moment using independence and \(\mathbb E\varepsilon^{2j}=1\le(2j-1)!!\) proves all the bounds in (1), with \(v=a^2+b^2\). Thus the positive-test inequalities do not exclude general Gaussian location mixtures. This is a scalar logical counterexample, not an Ising field or a counterexample to the research problem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/handoff-construction-audit.md#checked-construction-exclusion
+- research/critical-3d-ising-conformal-limit/handoff/candidate-construction.md#centered-gaussian-covariance-mixture
+- research/critical-3d-ising-conformal-limit/handoff/candidate-construction.md#infinitely-divisible-field
+- research/critical-3d-ising-conformal-limit/handoff/candidate-construction.md#finite-wiener-chaos
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/handoff-construction-audit.md#consequence-for-the-active-problem
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

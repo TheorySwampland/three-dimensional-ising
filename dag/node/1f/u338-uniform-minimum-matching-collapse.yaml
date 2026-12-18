@@ -1,0 +1,40 @@
+id: u338-uniform-minimum-matching-collapse
+kind: conclusion
+title: Uniform collapse over every deleted graph and marked set
+claim: In the original critical cubic model, let λ(w)=F_*²/V and ε(w)=w_*W/V. For the supremum U(w)=sup_{H⊂E}sup_{A finite even}E_{φ_H}m_A^H(w)/V, with H,A chosen before fresh FK sampling, U(w)≤min{1,C_lin mλ+2Mε+√[3(e^{−κm}+p_M/ζ)]} for integers m,M≥1 (UG5); p_M is the ordinary full critical FK cardinality tail. Thus λ(w_N),ε(w_N)→0 imply U(w_N)→0 (UG6). The original Gaussian pays both conditions, uniformly over all finite K and all finite labels, so every actual vacuum/history average and dominated mixed matching cost vanishes (UG17–18). The true parity-conditioned merger cost and outside response are not bounded above by this minimum.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniform-parity-matching-collapse-batch-41.md#1-statement-and-relation-to-the-preceding-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniform-parity-matching-collapse-batch-41.md#5-the-original-gaussian-and-the-actual-vacuum-average
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/uniform-matching-transfer.md#2-the-precise-imported-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/uniform-matching-transfer.md#3-full-gaussian-ratios-through-every-real-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/uniform-matching-transfer.md#4-uniform-transfer-to-all-finite-vertex-obstacles
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/uniform-matching-transfer.md#5-random-selection-before-the-fresh-fk-experiment
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-uniform-parity-matching-collapse-batch-41.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch34-uniform-matching-transfer-review.md
+  note: One review of UMT1–16's exact application and normalization, not a new discovery or second review vote for the original UG41 theorem.
+relation_list:
+- type: use
+  target_id: u338-linear-parity-matching-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniform-parity-matching-collapse-batch-41.md#6-canonical-limits-sources-and-remaining-research
+  note: UG9 adopts PMB’s linear small-mark bound and its graph scope.
+- type: use
+  target_id: u338-pinned-prefix-quadratic-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniform-parity-matching-collapse-batch-41.md#5-the-original-gaussian-and-the-actual-vacuum-average
+  note: UG16 uses PB25–31 to pay the two original Gaussian dimensionless source conditions.
+- type: rule_out
+  target_id: u338-parity-matching-positive-average-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniform-parity-matching-collapse-batch-41.md#6-canonical-limits-sources-and-remaining-research
+  note: Reviving a macroscopic minimum-matching lower witness by changing finite label placement or the deleted graph; the uniform theorem covers all such pre-sample choices.
+- type: rule_out
+  target_id: u3310-finite-obstacle-parity-mass-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/uniform-matching-transfer.md#6-limit-order-significance-and-source-depth
+  note: Only the original-vacuum/fresh-FK raw fixed-window matching route, including finite obstacle choices made before fresh FK sampling, is ruled out. OP20 cumulative current-domain jump certificates remain open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

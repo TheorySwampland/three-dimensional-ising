@@ -1,0 +1,25 @@
+id: u339-far-complement-response
+kind: conclusion
+title: 删除亏损可局域到离分量较远的源点对
+claim: 保持删除图 K，仅擦除 K 的 r 邻域内源权，剩余协方差响应 R_K(K^[r]) 满足 2J_H≤K₄-2E_Q R_K/V≤4E_Qp(K^[r])。r=o(√N) 时误差消失。补图协方差差仅逐项非负，三顶点路径给其不为半正定且二阶耦合 Taylor 项不是全耦合下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/complement-response.md#3-the-response-can-be-observed-away-from-the-component
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-complement-response.md
+relation_list:
+- type: use
+  target_id: u339-current-tube-source-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/complement-response.md#3-the-response-can-be-observed-away-from-the-component
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_id: u339-surviving-complement-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/complement-response.md#3-the-response-can-be-observed-away-from-the-component
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

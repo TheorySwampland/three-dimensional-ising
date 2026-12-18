@@ -1,0 +1,25 @@
+id: defect-packet-amplification-budget
+kind: conclusion
+title: The positive packet and arbitrary-hub amplification ceiling
+claim: For the original four independently smeared source legs, the strongest positive source-root star certificate \(\mathcal S_a^*\) and arbitrary-hub envelope \(\mathcal H_a^*\) satisfy \(\mathfrak D_a\ge\mathcal H_a^*\ge\mathcal S_a^*\ge0\), but \(\mathcal S_a^*/\mathcal V_a\le Ca\) and \(\mathcal H_a^*/\mathcal V_a\le C\chi_R/R^3\le Ca\), \(R\asymp a^{-1}\). Thus positive packet refinement and arbitrary hub selection cannot keep these certificates positive after standardization. The ceiling bounds these certificates, not the actual fourth deficit; it assumes no critical exponent, pure-power normalization, field tightness, or unique scaling limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/packet-amplification-budget.md#result
+- research/critical-3d-ising-conformal-limit-defect/msg/hub-current-bound.md
+- research/critical-3d-ising-conformal-limit-defect/msg/packet-star-budget.md
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/hub-packet-review.md
+  - research/critical-3d-ising-conformal-limit-defect/msg/packet-star-budget.md#scope-and-verification
+  note: The hub review covers the arbitrary-hub seed, MMS O(a) ceiling, and tree accounting; the packet-star source records its separate packet and response-seed review.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/packet-amplification-budget.md#result
+  note: 采用既有 source-window star response seed 并在本稿式 (18)–(20) 归回预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

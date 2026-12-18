@@ -1,0 +1,17 @@
+id: u334-signed-subgaussian-obstruction
+kind: conclusion
+title: 有符号系数必须使用绝对包络
+claim: 任意实系数自旋和 X=∑v_xσ_x 满足 E exp(tX)≤exp(t²V_|v|/2)，其中 V_|v|=E(∑|v_x|σ_x)²。不能用 Var X 任意替换 V_|v|：实际有限铁磁二自旋模型中，X=σ₁−σ₂ 的第四累积量为 4(1−ρ)(3ρ−1)，ρ>1/3 时为正。 另有 ρ_n=1−n^{-2}、X_n=n²(σ₁−σ₂) 依概率趋零而 EX_n²=2n²→∞，说明单个有符号探针紧性不足以控制方差。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md#2-有符号系数必须使用绝对包络
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-block-moment.md
+  note: Complete independent bridge review of block-amplitude and moment-transfer; law convergence implies all fixed mixed Schwartz moments for this Ising class. Preserve the nonzero variance condition for transferring a normalized non-Gaussian deficit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

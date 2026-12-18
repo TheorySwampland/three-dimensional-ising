@@ -1,0 +1,29 @@
+id: u339-unicyclic-current-overlap
+kind: conclusion
+title: 单环图与固定环核心的同源 current 比较
+claim: 每个正耦合连通分量为树或恰一环的有限铁磁图，同源原实验 δ≤I≤9δ；纯环常数5。任意固定正连通核心 Γ 加任意树枝可用 I≤2γ_Γ^(-1)δ，但常数依赖核心最小四点核。保留 source-bearing 叶的精确源/四 cumulant/余项递推，不给随立方核心增长一致常数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cycle-response.md#result
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-cycle-response.md
+relation_list:
+- type: use
+  target_id: u339-same-source-forest-overlap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cycle-response.md#result
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cycle-response.md#result
+  note: 采用第四 Ursell 的有限耦合单调性；不同于全部高阶或首零点单调。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-linear-unicyclic-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cycle-response.md#result
+  note: 仅采用 UC15–16 的双切口相关覆盖构造。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

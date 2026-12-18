@@ -1,0 +1,28 @@
+id: astra-e-cycle-noise-conditioning-obstruction
+kind: conclusion
+title: The uncorrected squared-bond comparison fails on a square
+claim: For a free nearest-neighbor square, a nonnegative two-site source on adjacent vertices, and observation of only their overlaps, the true information exceeds the coefficient-one independent squared-bond expression for every 0<tanh K≤1/3. At t=1/3 the difference is 208216736/10510676073>0. The corrected theorem retains its cycle-sector factor; this illustrative finite coupling is not identified with the infinite model’s critical temperature. For homogeneous cubic boxes at each fixed 0<t<1, the stated all-positive cycle-syndrome conditioning cost is at least exponential in volume. A separate four-vertex path has independent parity groups whose joint prediction can exceed the sum of their separate information by an unbounded factor. Its particular partition has probability ε⁴(1−r²), which must remain in any averaged estimate; neither example rejects a more localized or fully averaged comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#3-a-finite-nearest-neighbor-square-disproves-the-uncorrected-cycle-extension
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#4-the-conditioning-cost-grows-exponentially-on-cubic-boxes
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#5-independent-parity-groups-can-cooperate-strongly
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md
+  note: Finite exact checks; the interval conclusion uses the displayed formulas.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-syndrome-information-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#3-a-finite-nearest-neighbor-square-disproves-the-uncorrected-cycle-extension
+  note: 校准带 cycle-sector cost 的比较范围。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#3-a-finite-nearest-neighbor-square-disproves-the-uncorrected-cycle-extension
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#3-a-finite-nearest-neighbor-square-disproves-the-uncorrected-cycle-extension
+  note: Rules out the coefficient-one squared-bond extension to cycles with the cycle-sector correction omitted; the corrected comparison is not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

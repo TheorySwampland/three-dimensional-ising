@@ -1,0 +1,21 @@
+id: defect-junction-overlap-derivative
+kind: conclusion
+title: Weighted finite-cylinder junction identity
+claim: For a finite free transverse set W containing the selected bond and invariant under the two specified reflections, keep the critical longitudinal couplings and vary the selected transverse coupling h∈[−βc,βc]. Let O_W(h)=⟨ψ_h,ψ_−h⟩ be the affinity of the full physical stationary slice laws and K_W,h(k) the actual −h/+h junction covariance. For 0<h≤βc, −∂h log O_W(h)=tanh h+2sinh(2h)∑k≥1 kK_W,h(k). Integration gives −log O_W(h)=log cosh h+2∫₀ʰsinh(2u)∑k≥1kK_W,u(k)du. The integral is O(1+log|W|) at βc; this does not bound the endpoint derivative uniformly in width or give positive limiting overlap. No sign is imposed on cross-spectral coefficients.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-conditional-response.md#weighted-finite-cylinder-identity
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-conditional-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-conditional-response.md
+  note: integrated bound使用原physical affinity下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

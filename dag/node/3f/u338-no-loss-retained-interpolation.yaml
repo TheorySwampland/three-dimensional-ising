@@ -1,0 +1,37 @@
+id: u338-no-loss-retained-interpolation
+kind: conclusion
+title: 'No-loss retained-edge interpolation: an absolutely continuous sum rule'
+claim: On the nearest-neighbor graph of Z^3, fix a finite K, H=E minus K, and a nonzero nonnegative summable source w. The full FK law phi_{K,j} is the increasing free-box limit with couplings beta_c on K and j on H; S_H uses only H connections. Put F_K(j)=phi_{K,j}S_H and g_K(j)=sum_{e in H} Cov_{phi_{K,j}}(S_H,omega_e)/(1-exp(-2j)). Then F_K belongs to AC[0,beta_c] and F_K(b)-F_K(a)=2 integral_a^b g_K(j) dj for all 0<=a<=b<=beta_c. The integrand is the entire SI52 sum A_{K,e}/tanh(j)+B_{K,e}; there is no residual singular-continuous part or endpoint atom. This proves neither a finite derivative at beta_c nor a positive bypass contribution, and concerns one fixed physical source at a time, not convergence of the physical scale orbit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#1-result-and-the-new-input-relative-to-si52
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#5-both-parameter-endpoints-and-absence-of-singular-mass
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#6-identification-of-the-three-si52-channels
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-53.md#检查与证据
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#9-source-and-review-boundary
+  note: The exact finite regression covers 52 parameterized models, 17,152 FK configurations and 128 retained-edge checks, plus both conditional marginals, order and exterior agreement for 64 revealing couplings. It does not validate sharpness or the infinite-volume passage.
+relation_list:
+- type: use
+  target_id: u338-synchronous-three-channel-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#9-source-and-review-boundary
+  note: SI52's three-channel algebra is a credited input; NL14 identifies precisely SI3 and SI7, and NL3 upgrades SI8 from an inequality to equality for the entire integrand.
+- type: use
+  target_location: https://arxiv.org/html/1502.03050v3
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#9-source-and-review-boundary
+  note: 'Duminil-Copin–Tassion, Theorem 2.1(2): homogeneous susceptibility is finite for b<beta_c. The displayed theorem bounds plus-state correlations, which dominate free-state correlations. No uniform critical rate is adopted.'
+- type: close
+  target_id: u338-synchronous-no-loss-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#8-what-this-result-does-and-does-not-close
+  note: The specific infinite-volume loss and potential singular measure left open by SI52 are explicitly removed for the stated finite-defect synchronous path.
+- type: use
+  target_id: u338-subcritical-finite-defect-majorant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#4-exact-derivative-passage-on-a-compact-subcritical-interval
+  note: NL8 is the explicitly cited summable volume-independent majorant paying dominated convergence of the edge sum and parameter integral.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

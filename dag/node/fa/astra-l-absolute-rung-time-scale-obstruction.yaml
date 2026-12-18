@@ -1,0 +1,23 @@
+id: astra-l-absolute-rung-time-scale-obstruction
+kind: conclusion
+title: The absolute-rung majorant loses the quadratic time scale
+claim: On the n-vertex free path with J_n=2log n, w_i=1 and u_i=n⁻¹/², the actual allocation observation has 0≤M≤I and A_n→1. For the off-diagonal signed-clock majorant B_i in the full doubled positive graph with rungs |u_iO_i(t)|, SG11–12 give EΣ_iB_i²→4 and ∫₀ᵗEΣ_iB_i²ds→4t for each fixed t>0. Yet the true even-posterior variance is O(n⁻³), uniformly in t. Hence no universal EΣB_i²≤KtA estimate holds for this majorant, even after removing diagonal source terms. Couplings vary with n; this does not refute the actual posterior bound or a fixed-coupling critical cubic theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/absolute-rung-clock-majorant.md#positive-comparison-layers-align-at-every-fixed-time
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/absolute-rung-clock-majorant.md#exact-finite-family
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p26-source-capacity-information.md
+  note: SG1–SG12 only.
+relation_list:
+- type: rule_out
+  target_id: astra-l-gap-uniform-even-posterior-time-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/absolute-rung-clock-majorant.md#scope-and-usable-consequence
+  note: Obtaining the uniform quadratic-time estimate by replacing every Gaussian rung with its absolute value in SG2 and then integrating that majorant.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,66 @@
+id: base-loss-biased-deletion-identity
+kind: conclusion
+title: Exact deletion-loss identity and loss bias
+claim: |-
+  There is also a finite-graph constraint that does not require the Coulomb hypothesis. In a finite free ferromagnetic graph, take \(M=\sum_v f_v\sigma_v\), \(f_v\ge0\), \(f\not\equiv0\), and use
+
+  \[
+  \chi=\mathbb EM^2,\quad U=-\kappa_4(M),\quad
+  F_v=\mathbb E[M\sigma_v],\quad
+  D_v=-\kappa_4(M,M,M,\sigma_v),\quad a_v=f_v/F_v
+  \]
+
+  on \(f_v>0\), with \(a_v=0\) otherwise. Under two sourceless currents let \(C_v^0\) be the component of \(v\), and let
+
+  \[
+  L_v=\chi-\chi_{V\setminus C_v^0},
+  \]
+
+  where the second variance uses the original weights restricted to the induced free complement. Write \(\mu_v\) and \(Q^{\mathcal E}\) for the unnormalized visitation mass and conditioned four-source law in the visitation identity, and \(S_C=\sum_va_v\mathbf1_{\{v\in C\}}\) under that law.
+
+  The exact identities are
+
+  \[
+  E_0L_v=F_v^2,\qquad
+  E_0L_v^2=\frac{2F_vD_v-\mu_v}{3},\qquad
+  \boxed{
+  \sum_va_vE_0L_v^2=\frac U6\bigl(4-E_{Q^{\mathcal E}}S_C\bigr).
+  }
+  \tag{19}
+  \]
+
+  Introduce the loss-biased probability law
+
+  \[
+  d\widehat P_f(v,n,m)=\frac{a_vL_v}{\chi}\,
+  dP^{\varnothing,\varnothing}(n,m).
+  \tag{20}
+  \]
+
+  It has mass one because \(\sum_va_vE_0L_v=\sum_vf_vF_v=\chi\), and its root marginal is \(f_vF_v/\chi\). Equation (19) gives
+
+  \[
+  \boxed{
+  E_{\widehat P_f}\frac{L_v}{\chi}
+  =\frac{U}{6\chi^2}\bigl(4-E_{Q^{\mathcal E}}S_C\bigr)
+  \le\frac{2U}{3\chi^2}.
+  }
+  \tag{21}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#an-exact-deletion-loss-identity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#an-exact-deletion-loss-identity
+  note: 直接改写访问方差恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

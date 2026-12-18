@@ -1,0 +1,25 @@
+id: u336-sl-hardy-condition
+kind: conclusion
+title: The exact missing Hardy control
+claim: The original susceptibility satisfies H_N asymptotic to χ_N/(N+1)+Σ_{k<N}χ_k/(k+1)² (SL12). The sufficient all-scale estimate is Σ_{k<N}χ_k/(k+1)²≤K_Hχ_N/(N+1) for all large N; it would give the desired χ_N≥cN^(3/2) at every large integer and real scale. A uniform relative-growth bound χ_k≤A((k+1)/(N+1))^pχ_N with p>1 would suffice. It is an additional hypothesis. The paid sliding infrared comparison has the opposite direction and does not provide this upper control on smaller-scale mass.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-susceptibility-amplitude.md#3-the-exact-missing-hardy-control
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch23-review-susceptibility-amplitude.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-sl-susceptibility-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-susceptibility-amplitude.md
+  note: §3 使用相同 SL2–3 原态输入，明确新的额外预算。
+- type: assume
+  target_id: u336-susceptibility-hardy-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-susceptibility-amplitude.md#3-the-exact-missing-hardy-control
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

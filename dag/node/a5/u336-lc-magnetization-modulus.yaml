@@ -1,0 +1,26 @@
+id: u336-lc-magnetization-modulus
+kind: conclusion
+title: An explicit magnetization lower scale for the deficit
+claim: Set h_R⁰=W_R/C_R and m_R=m_c(h_R⁰)→0 at all real scales. Fix 0<η<1. At every scale satisfying 2m_R≤η, every finite S with r_S≥η obeys δ_S≥3C_S/(4m_R²W_R²) (LC10). The original full source satisfies δ_R≥3C_R/(4m_R²W_R²) for every sufficiently large real R (LC11). The function m_R is a deterministic observable of the original model, not a selected subsequence or an assumed power law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md#3-an-explicit-magnetization-lower-scale-for-the-deficit
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-relative-deficit-capture-review.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-mr-all-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md
+  note: §2–3 采用 MR12 及 Lee–Yang Jensen 全振幅响应。
+- type: use
+  target_id: u336-lc-jensen-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md
+  note: 原文明确使用LC7全振幅Jensen响应下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

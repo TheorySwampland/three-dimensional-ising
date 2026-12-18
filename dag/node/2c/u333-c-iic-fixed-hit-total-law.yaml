@@ -1,0 +1,24 @@
+id: u333-c-iic-fixed-hit-total-law
+kind: conclusion
+title: The total current law conditioned on a fixed IIC hit
+claim: Let $\mathsf I^a=\mathsf J^a\otimes Q^\varnothing$, $N=n_1+n_2$, and let $C_a$ be its complete positive-union root component. For fixed $a,y$, independently sample $k\sim Q^{ay}$ and $\ell\sim\mathsf J^y$. Then $\mathcal L_{\mathsf I^a}(N\mid y\in C_a)=\mathcal L(k+\ell)$ on the full countable product of total integer counts (HR3). The conditioning has probability $G(y-a)>0$. No equality of the original ordered color arrays is asserted; repeated physical marks cancel only in the parity source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hit-conditioned-iic-total-law-and-restart-boundary.md#1-laws-and-the-conditional-total-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hit-conditioned-iic-total-law-and-restart-boundary.md#4-passing-both-sides-including-the-complete-conditioning-event
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-hit-conditioned-iic-total-law-and-restart-boundary.md
+relation_list:
+- type: use
+  target_id: u333-c-source-averaged-return
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hit-conditioned-iic-total-law-and-restart-boundary.md#4-passing-both-sides-including-the-complete-conditioning-event
+- type: use
+  target_id: u333-c-iic-one-point-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hit-conditioned-iic-total-law-and-restart-boundary.md#4-passing-both-sides-including-the-complete-conditioning-event
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

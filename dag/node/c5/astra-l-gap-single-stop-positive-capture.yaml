@@ -1,0 +1,23 @@
+id: astra-l-gap-single-stop-positive-capture
+kind: question
+title: 原 single-stop law 的正捕获均值
+claim: 对 SP18 的单侧充分路线，所缺输入是原 single augmented-stopped law 下真实单删图非负 cone-projection 比例 q_β 的尺度一致正均值 E_qsh q_β。若走 EJ 双侧路线，还须先证明同一 single shadow 好事件有固定正概率，并支付 probes 在共同真实残图中的能量／跨协方差保留。完整 augmented 分量的 occupation 或低能量界没有自动传给较小 stopped set；EJ19 仅支付同时好事件的组合。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md#8-对低能量自捕获路线的具体意义与剩余缺口
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md#6-bridge-comparison-and-the-remaining-boundary
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md#6-consequence-for-the-original-active-research-question
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-boundary-trial-memo.md#5-attempts-that-did-not-supply-a-further-lower-bound
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: astra-l-original-ns-same-score-joint
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md#8-对低能量自捕获路线的具体意义与剩余缺口
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md#8-对低能量自捕获路线的具体意义与剩余缺口
+  note: 原文明确引用 SP18 的单侧充分条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

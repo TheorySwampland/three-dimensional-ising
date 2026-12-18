@@ -1,0 +1,30 @@
+id: u336-hc-pressure-volume-obstruction
+kind: conclusion
+title: pressure-times-volume 松弛无法关闭缩小场窗口
+claim: HC3–5、§6–7：真实 subcritical susceptibility current row 的压力体积 Laplace upper certificate B_{β,R}(h)≥1/(s+2a)，a=hλ_R=u√q_R。用于 MUI 时要么正分母条件失败，要么 critical upper value≥1/(2a)，所以a→0（包括 FC grid）不能由此获得有界响应。只是候选上证书下界，不是磁化下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-critical-homogeneous-normalizer.md#6-an-exact-first-moment-obstruction-on-the-actual-endpoint-mixture
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch21-review-critical-normalizer.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-hc-critical-normalizer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-critical-homogeneous-normalizer.md
+  note: §5 将精确 ratio 松弛为压力×组件体积。
+- type: use
+  target_id: u336-fc-quadratic-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-critical-homogeneous-normalizer.md
+  note: §7 明确比较 FC 固定 grid 的幅度范围。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-critical-homogeneous-normalizer.md
+  note: 原稿明确采用MUI的实际homogeneous exponent-field规范、6(β_c−β)χ≥1及positive-denominator thermal transfer；并保留各自场窗口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

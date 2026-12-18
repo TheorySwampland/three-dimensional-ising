@@ -1,0 +1,29 @@
+id: defect-nonplanar-loop-bound
+kind: conclusion
+title: 任意闭合 cubic twist 的近线性自由能上界
+claim: 任意有限闭合 dual Z₂ 1-chain（可非平面、自交或不连通）、总支持边长 ℓ，bare critical twist free energy ≤4βK_IRℓ[3m+(log2)m(m+1)/2]，m=ceil(log₂ℓ)，故 O(ℓlog²(2+ℓ))；对不同 components 距离一致。结合已有 cycle-toggle 下界位于 cℓ 与该上界之间；不识别 linear counterterm 或 continuum loop。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md#composition-and-planar-input
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md#composition-and-planar-input
+  note: 使用 finite signed partition ratio 的 submultiplicative free-energy composition。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md#composition-and-planar-input
+  note: 每个 dyadic rectangle 使用 perimeter-logarithm bound。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/lattice-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md#composition-and-planar-input
+  note: 使用完整 flux gauge 等价保证 sheet choice 无关。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: base3-boundary-bulk-response-image
+kind: conclusion
+title: Signed critical half-space image comparison
+claim: On H={x₁≥1}, R_H(x,y)=G_Hᶠ(x,y)−G_c(x−y)+G_c(x−ϑy) is a positive semidefinite kernel. Thus every signed finite source has free-half-space variance at least its full-space variance minus its reflected covariance. Moreover |R_H(x,y)|²≤G_c(x−ϑx)G_c(y−ϑy). The exact interface-integral remainder retains finite-volume exhaustion outside the integral; no interchange with an infinite-plane sum or thermodynamic limit is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/boundary-bulk-response.md#critical-half-space-passage
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md#exact-inverse-response
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-bulk-response.md#actual-reflected-interface
+  note: 采用固定 marked pair 的四阶亏损矩阵正半定
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

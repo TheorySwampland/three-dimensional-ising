@@ -1,0 +1,29 @@
+id: u337-m-quadratic-source-change
+kind: conclusion
+title: Quadratic consistency under a change of source
+claim: 'For fixed smooth h>=0 with fh nonzero, define T_h nu=h nu/nu(h). The heat law for fh is the squared-mass tilt of the law for f followed by T_h: P_(sigma,fh)(F)=(z_(sigma,f)/z_(sigma,fh)) E[nu(h)^2 F(T_h nu)]. The same identity holds for actual finite-mesh marking, with zero weighted integrand at nu(h)=0. Under H2, 1/2<Delta<3/4, and a chosen base-law subsequential limit, the changed-source law converges on that same sequence to the corresponding tilted image, without identifying the base law with the heat model.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#8-exact-quadratic-consistency-under-a-change-of-source
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-marked-intensity-smooth-realization.md
+relation_list:
+- type: use
+  target_id: u337-m-smooth-intensity-realization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#8-exact-quadratic-consistency-under-a-change-of-source
+  note: heat family 逐 latent 点的精确变换。
+- type: use
+  target_id: u337-m-agreement-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#8-exact-quadratic-consistency-under-a-change-of-source
+  note: 真实有限源版本由 MIO 簇权重直接得到。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#8-exact-quadratic-consistency-under-a-change-of-source
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

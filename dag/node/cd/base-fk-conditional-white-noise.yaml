@@ -1,0 +1,69 @@
+id: base-fk-conditional-white-noise
+kind: conclusion
+title: Conditional white noise given FK geometry
+claim: |-
+  Use the exact critical free nearest-neighbor Ising state on \(\mathbb Z^3\), with its Edwards–Sokal coupling \((\omega,\sigma)\). Critical magnetization continuity implies that all FK clusters are finite almost surely; conditional on \(\omega\), their signs \(\varepsilon_C\) are independent and fair. Write
+
+  \[
+  b_N=(N^3\chi_N)^{-1/2},
+  \qquad
+  X_N(f)=b_N\sum_x f(x/N)\sigma_x,
+  \qquad
+  m_{N,C}(f)=b_N\sum_{x\in C}f(x/N).
+  \tag{1}
+  \]
+
+  All limits below are along a sequence \(N\to\infty\) whose normalized covariance measures satisfy
+
+  \[
+  \nu_N=\chi_N^{-1}\sum_xG(x)\delta_{x/N}
+  \longrightarrow\delta_0
+  \quad\text{locally weakly}.
+  \tag{2}
+  \]
+
+  This is the white covariance hypothesis in the contact criterion. No prior identification of the limiting field law is needed in this note.
+
+  For compact smooth real tests, set
+
+  \[
+  Q_N(f,g)=\sum_Cm_{N,C}(f)m_{N,C}(g),
+  \qquad
+  R_N(h)=\sum_Cm_{N,C}(h)^4\quad(h\geq0).
+  \tag{3}
+  \]
+
+  Then
+
+  \[
+  \mathbb E R_N(h)\longrightarrow0,
+  \qquad
+  Q_N(f,g)\longrightarrow\int f(x)g(x)\,dx
+  \quad\text{in }L^2(\phi).
+  \tag{4}
+  \]
+
+  Consequently, for any fixed tests \(f_1,\ldots,f_k\), the conditional law
+
+  \[
+  \mathcal L\bigl((X_N(f_1),\ldots,X_N(f_k))\mid\omega\bigr)
+  \]
+
+  converges weakly in probability to the centered Gaussian law with covariance matrix \((\int f_if_j)_{i,j}\). This is a statement about finite collections of smears, not an asserted conditional strong-\(\mathcal S'\) limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md#setting-and-statement
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md#review
+relation_list:
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md#setting-and-statement
+  note: 仅白协方差序列为前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

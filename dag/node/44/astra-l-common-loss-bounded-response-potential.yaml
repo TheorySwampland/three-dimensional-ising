@@ -1,0 +1,22 @@
+id: astra-l-common-loss-bounded-response-potential
+kind: conclusion
+title: The common alive loss pays a bounded-response potential
+claim: In the original completed mismatch experiment, Q_k=R_k−κ_k≥0, f_k=Q_k/(1+Q_k), L_k≤R_k≤1+Q_k and λ_k=L_k−L_(k+1)≥0. For Φ(z)=0 at z≤1 and Φ(z)=z−1−log z at z>1, PQ10 gives 0≤Φ(L_k)−Φ(L_(k+1))≤λ_kf_k≤λ_kQ_k, also at most λ_k. Thus PQ12 gives H_E(Q)≥H_E(f)≥EΦ(1_Aξ)−EΦ(L_ν)−D_A(E^c). The discarded cost is its actual disagreement mass, with no Λ or query-count factor. The answered loss stays on the original completion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md#2-the-common-alive-density-pays-a-convex-potential-pathwise
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p44-bounded-response-and-common-potential.md
+  note: PQ1–PQ26 only.
+relation_list:
+- type: use
+  target_id: astra-l-common-prefix-finite-disagreement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md#1-original-laws-observation-and-exact-response
+  note: PQ5–7 use FD’s unchanged common density and answered completion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

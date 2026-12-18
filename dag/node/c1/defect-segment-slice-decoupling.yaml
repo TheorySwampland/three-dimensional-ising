@@ -1,0 +1,80 @@
+id: defect-segment-slice-decoupling
+kind: conclusion
+title: Weak-segment decoupling from the complete physical slice
+claim: |-
+  Use the canonical straight state \(\mu_0\), \(\beta=\beta_c\), the folded allocation \(\alpha=\sigma\tau\), and \(q_k=(0,1,k)\). Set
+
+  \[
+  a_k=\alpha_{q_k}-\mu_0(\alpha_{q_k}),
+  \qquad
+  b_E=8K_{\rm IR}\sqrt{\pi^2/3-1},
+  \qquad
+  L_N=2\beta b_E\sqrt{2N+1},
+  \tag{1}
+  \]
+
+  \[
+  B_N=2\beta\sum_{k=-N}^Na_k,
+  \qquad
+  \theta_N=\frac{t}{L_N},
+  \qquad
+  \frac{d\mu_{\theta_N,N}}{d\mu_0}
+  =\frac{e^{\theta_N B_N}}{M_N(\theta_N)},
+  \qquad
+  M_N(\theta)=\mu_0(e^{\theta B_N}).
+  \tag{2}
+  \]
+
+  For \(0\le\theta\le1\), this changes the indicated rungs from \(-\beta\) to \(-\beta+2\beta\theta\). Centering \(B_N\) has no effect on the normalized tilt. Let \(P_{\theta_N,N}\) and \(P_0\) be the marginals on the entire physical spin plane \(z=0\), on both sides of the spatial fold. Write
+
+  \[
+  d_N(t)=\operatorname{TV}(P_{\theta_N,N},P_0),
+  \qquad
+  \mathcal A_N(t)=\int\sqrt{dP_{\theta_N,N}\,dP_0},
+  \tag{3}
+  \]
+
+  **Theorem.** For every \(N\ge1\) and \(|t|\le1/4\),
+
+  \[
+  \boxed{\quad
+  d_N(t)\le \sqrt{e_N(t)}+\frac{\beta|t|}{L_N},
+  \qquad
+  1-\mathcal A_N(t)
+  \le e_N(t)+\frac{2\beta^2t^2}{L_N^2}.
+  \quad}
+  \tag{5}
+  \]
+
+  In particular, uniformly for \(|t|\le1/4\),
+
+  \[
+  d_N(t)=O\!\left(\left(\frac{\log(2N)}N\right)^{1/4}\right),
+  \qquad
+  1-\mathcal A_N(t)
+  =O\!\left(\sqrt{\frac{\log(2N)}N}\right).
+  \tag{6}
+  \]
+
+  Both relative entropies tend to zero as well.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/segment-slice-decoupling.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/segment-slice-decoupling-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-segment-amplitude.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/segment-slice-decoupling.md#statement
+  note: 采用源 Laplace 与能量凸序输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/segment-slice-decoupling.md#statement
+  note: 式(10)采用完整平面的 Fisher 估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

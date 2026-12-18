@@ -1,0 +1,72 @@
+id: base2-erasure-baseline-resolvent-growth
+kind: conclusion
+title: Resolvent lower bound at every finite erasure baseline
+claim: |-
+  Keep the finite graph and notation of (17), including \(G_\Pi\), \(K=1+\kappa_\Pi\ge1\), \(F\ge0\), and \(A_U=\|F\|_2^2\). For \(A_U>0\), introduce a deterministic nonnegative plane source before any observation:
+
+  \[
+  r=\left(I-\frac{G_\Pi}{2K}\right)^{-1}F,
+  \qquad L_r=\sum_{z\in\Pi}r_z\sigma_z,
+  \qquad
+  r\ge F,\quad \|r\|_2\le2\sqrt{A_U},\quad
+  G_\Pi r=2K(r-F)\le2Kr.
+  \tag{26}
+
+  Use the exponential reveal clocks with rate \(a>0\), write \(Y_\lambda\) for their complete record at strength \(\lambda\), and set \(p_\lambda=1-e^{-a\lambda}\). Define
+
+  \[
+  \begin{aligned}
+  B_r(\lambda)^2
+  &\le\left(\mathbb E\sum_zr_z^2\mathbf1_{\{z\text{ unpinned at }\lambda\}}\right)
+         \left(\mathbb E\sum_zc_z(Y_\lambda)^2\right)
+   =e^{-a\lambda}\|r\|_2^2\,
+         \mathbb E\sum_zc_z(Y_\lambda)^2,\\
+  \boxed{\quad
+  \mathbb E\sum_zc_z(Y_\lambda)^2
+  \ge\frac{A_U}{4}e^{-a(4K-1)\lambda}
+  \qquad(0\le\lambda<\infty).
+  \quad}
+  \end{aligned}
+  \tag{29}
+  \]
+
+  For a further strength \(t\ge0\), let \(q_t=1-e^{-at}\). Apply the conditional projection (20) after \(Y_\lambda\) and average (29). The ancillary flags and union identity from (19) identify the terminal posterior with the strength-\(\lambda+t\) record, including overlap. Consequently
+
+  \[
+  \boxed{
+  \begin{aligned}
+  \mathcal P_U(p_{\lambda+t})-\mathcal P_U(p_\lambda)
+  &\ge\frac{A_U}{4}e^{-a(4K-1)\lambda}
+         \frac{q_t}{1+q_t\kappa_\Pi}\\
+  &\ge\frac{aA_U}{4}e^{-a(4K-1)\lambda}
+         \frac{t}{1+aKt}
+  \qquad(0\le\lambda,t<\infty).
+  \end{aligned}
+  }
+  \tag{30}
+  \]
+
+  The new retention estimate is positive at every finite baseline, but its strength dependence is integrable. It refers to the original influence mass \(A_U\), not a function of the remaining conditional cross covariance. Neither the fresh increment nor its reflected critical consequence proves residual coercivity or convergence of that remaining covariance to zero as \(\lambda\to\infty\). There is still no boundary-saturation theorem, Gaussian contradiction, or bridge to the separate fixed-source current-query history. The dependency snapshot for this dated extension is 4ed9ab75e9af1c18a3b1684746be01d52e81bcf6; the previous proof and review hashes retain their historical meaning.
+
+  On the selected critical scales, reflection-matched positive sources have normalized cross increment at least c_f exp(−C_fλ)t/(1+C_ft). An unmatched extension requires coefficientwise domination of a common reflected positive subsource. The finite-baseline lower bound is not coercivity in the remaining nonlinear covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#resolvent-baseline-supplement-2026-10-07
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md#resolvent-baseline-supplement-review-2026-10-07
+relation_list:
+- type: use
+  target_id: base2-erasure-baseline-local-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#resolvent-baseline-supplement-2026-10-07
+  note: 采用实际 generator (23)、fresh projection (20) 和 union law，而改进影响保留下界。
+- type: use
+  target_id: base2-native-record-increment-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md#resolvent-baseline-supplement-2026-10-07
+  note: 原稿 (27) 明确采用 signed-field covariance comparison，经单站 retuning 控制 binary slope。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

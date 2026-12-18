@@ -1,0 +1,61 @@
+id: base-fk-mass-fluctuation-gap
+kind: conclusion
+title: FK mass cancellation
+claim: |-
+  Another proposed route is to prove that some critical FK cluster has a positive rescaled mass. The exact fourth moment shows the additional control this requires. Derive (10)-(13) in a finite free box first. For each fixed \(a\) and finitely supported weight, masses and moments are bounded by deterministic powers of \(A_a\sum_x f_x\). Under the monotone free FK coupling, the cluster partition restricted to that finite weighted support converges as the box grows. Hence these identities pass to the infinite-volume free state, justifying the notation below. For a nonnegative finitely supported test weight \(f_x\), include \(A_a=c\,a^{3-\Delta}\) in
+  \[
+  w_C=A_a\sum_{x\in C}f_x,\qquad
+  M_2=\sum_Cw_C^2,\qquad M_4=\sum_Cw_C^4.
+  \]
+  In the Edwards-Sokal coupling, conditional on the FK partition the cluster signs \(\varepsilon_C\) are independent symmetric signs, and
+  \[
+  X=\Phi_a(f)=\sum_C\varepsilon_C w_C.
+  \]
+  Expanding these independent signs gives
+  \[
+  \mathbb E[X^2\mid\mathrm{FK}]=M_2,\qquad
+  \mathbb E[X^4\mid\mathrm{FK}]=3M_2^2-2M_4,
+  \]
+  and therefore the exact identity
+  \[
+  \kappa_4(X)=3\operatorname{Var}(M_2)-2\mathbb E M_4.
+  \tag{10}
+  \]
+  Combining (10) with the weighted current identity of the first note gives
+  \[
+  2V_a(f)^2\overline p_a(f)
+  =2\mathbb E M_4-3\operatorname{Var}(M_2).
+  \tag{11}
+  \]
+  The negative contribution of large clusters can be canceled by fluctuations in the conditional variance.
+
+  For example, let \(Z\) be a standard normal variable and choose one abstract cluster weight \(w=|Z|\), independently of a symmetric sign \(\varepsilon\). Then \(X=\varepsilon w\) is exactly Gaussian, its cluster weight exceeds any fixed positive threshold with positive probability, and
+  \[
+  \mathbb E M_4=3,\qquad\operatorname{Var}(M_2)=2,
+  \qquad\kappa_4(X)=0.
+  \]
+  This example only concerns a random-sign cluster representation; it is not an FK-Ising construction. It proves that positive macroscopic mass plus that representation alone cannot rule out Gaussianity.
+
+  A sufficient additional estimate is, for some fixed \(\varepsilon,\delta>0\),
+  \[
+  \operatorname{Var}(M_2)
+  \le(2/3-\varepsilon)\mathbb E M_4,
+  \qquad
+  \mathbb E M_4\ge\delta V_a(f)^2.
+  \tag{12}
+  \]
+  Then (11) yields \(\overline p_a(f)\ge3\varepsilon\delta/2\). A mass event
+  \(\mathbb P[\max_Cw_C\ge r\sqrt{V_a(f)}]\ge q\)
+  implies the second estimate with \(\delta=qr^4\), but supplies no bound for the first. Lebowitz's inequality supplies only the endpoint coefficient \(2/3\), at which cancellation remains possible. This identifies the precise extra fluctuation estimate needed by a large-cluster approach.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#fk-mass-cancellation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u332-l-boundary-parity-cost
+kind: conclusion
+title: Boundary-parity probability for the overlapping-domain partition ratio
+claim: On a finite zero-field ferromagnetic graph, fix K subset A subset H, put S=A minus K and D=H minus A, and sample independently n^(1) with law P_H^empty and n^(2) with law P_S^empty at the actual couplings. The event E_(A,K) requires zero M-count on K–D edges and even total M-count toward D from every component of M[S], including isolated vertices. The exact finite identity is p_A^H(K)=P(E_(A,K))=Z_A Z_(H minus K)/(Z_H Z_S) (ABP4). It is valid for arbitrary K subset A; when interpreted as an FK root-set completion cost, K is restricted to the positive support of that FK law. The actual FK root-set completion fee is the direct crossing-edge cost minus log p_A^H(K). At fixed box and fixed K the identity passes through original critical free outer exhaustion; the event depends on finitely many coordinates, and no scale-uniform fee bound is obtained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-boundary-parity-completion.md#2-a-probability-for-the-overlapping-domain-partition-ratio
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-boundary-parity-completion.md#3-binding-to-the-actual-fk-completion-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-boundary-parity-completion.md#4-a-finite-coordinate-event-survives-the-outer-box-limit
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-actual-boundary-parity-completion.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-boundary-parity-completion.md#2-a-probability-for-the-overlapping-domain-partition-ratio
+  note: 采用 FBR5 与固定盒实际补全比的极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

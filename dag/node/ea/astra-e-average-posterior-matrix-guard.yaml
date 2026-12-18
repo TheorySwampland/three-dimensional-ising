@@ -1,0 +1,22 @@
+id: astra-e-average-posterior-matrix-guard
+kind: conclusion
+title: An averaged covariance cannot control the random-gradient form
+claim: For the four-vertex complete graph at tanh K=1/2, matched replicas, q=81/100, and the displayed even polynomial, E[g_fᵀΣ(U)g_f]−||EΣ(U)||E_p(f)=497636235922461187/16157870168680895400>0. This rejects the unrestricted substitution of the averaged posterior covariance into the Bochner gradient form. It does not refute a small-noise or critical-model-specific averaged-gradient estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-posterior-bochner.md#5-why-the-ordinary-averaged-posterior-covariance-is-insufficient
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-common-posterior-bochner.md
+  note: Finite exact regressions.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-posterior-bochner.md#5-why-the-ordinary-averaged-posterior-covariance-is-insufficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-posterior-bochner.md#5-why-the-ordinary-averaged-posterior-covariance-is-insufficient
+  note: Rules out replacing the common-posterior random-gradient covariance form by ||EΣ|| times its Dirichlet energy without further conditions. Small-noise or critical-model-specific gradient estimates remain open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

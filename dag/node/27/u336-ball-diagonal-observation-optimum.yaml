@@ -1,0 +1,21 @@
+id: u336-ball-diagonal-observation-optimum
+kind: conclusion
+title: Ball diagonal observation weights cannot improve the spatial order
+claim: On the stated observation ball, A_ad is comparable to A_unif, and every admissible diagonal choice satisfies A(u)≤Cλ_R²/[R³ B(2R)]. The feasible uniform choice attains the same order. The spatial ratio is comparable to χ_E(R)²/[N_R B(R)]=1/[N_RΣ_xν_R(x)²], where ν_R(x)=G(x)1_{|x|≤R}/χ_E(R). A positive lower bound is therefore equivalent up to constants to Σ_xν_R(x)²≤C/N_R. Ordinary Cauchy–Schwarz gives the reverse inequality, and finite-ratio mass doubling does not provide this estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md#4-diagonal-observation-weights-cannot-improve-the-order
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch10-spatial-response-review.md
+relation_list:
+- type: use
+  target_id: u336-gaussian-source-observation-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md
+  note: SP3 采用原 Gaussian 卷积源比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

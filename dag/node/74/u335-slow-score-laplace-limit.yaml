@@ -1,0 +1,21 @@
+id: u335-slow-score-laplace-limit
+kind: conclusion
+title: 充分慢的局部层次保留全部有限实响应
+claim: 可在实际谱 Gram 层次选确定充分慢的 d(N)→∞、d(N)≤log N，使 D_N*=P_(d(N))(H)F_N 对所有有限固定源的复 MGF 在全部有限复参数紧集上一致趋于强度 τ∞ 的 Gaussian MGF。所有固定阶 score 导数、实指数加权 score 矩、固定正负 likelihood 矩、双向相对熵及完整配置 TV 极限随之保留。在已有联合 law 子列上，实 score 源只将独立白噪声平移为 W_(τ∞)+tτ∞h；增长层通常不再有显式 N⁻¹ 速率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md#6-充分慢的局部层次可保留全部有限实响应
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#7-慢次数抽出全部-tau_infty并保留全部矩
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md#6-充分慢的局部层次可保留全部有限实响应
+  note: 在已有慢次数强 law/矩构造上增加 Laplace 阈值。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: base3-bulk-observation-response-posterior
+kind: conclusion
+title: Random posterior law at weak fixed strength
+claim: At the same fixed strength below the white L² threshold, the conditional law of every fixed finite original classical source vector given the complete record converges in every expected finite-order Wasserstein distance to N(m(W)+V_θt,V_θ), uniformly on compact magnetic parameter sets. The random posterior mean and covariance converge in all finite L^p under the actual output laws. V_θ may be singular; sources outside the observation box use the general Schur covariance. The residual centered by its actual posterior mean has conditional bounded-Lipschitz expectations converging in L¹ to N(0,V_θ). It therefore factors stably against every bounded scale-dependent statistic of the complete record, uniformly on the same compact magnetic parameter sets.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/bulk-observation-response.md#random-posterior-law
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_id: base3-bulk-observation-response-white-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/bulk-observation-response.md#random-posterior-law
+  note: 采用完整源似然的白 L² 收敛并在实际输出律中消除 Bayes 分母
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

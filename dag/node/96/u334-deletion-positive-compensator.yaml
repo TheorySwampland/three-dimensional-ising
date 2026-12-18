@@ -1,0 +1,21 @@
+id: u334-deletion-positive-compensator
+kind: conclusion
+title: A positive matrix compensator in the original normalization
+claim: In the exact deletion experiment, use the fixed original source coordinates and freeze D and ψ at time zero as in (3.1). Theorem 1 gives ‖ψ‖₂=1, B₀ψ=ψ, 0⪯B_j⪯I, R_j(x,y)≥0 and S_j⪰0. Also v_j≤Tr S_j≤1_{j<τ}; B_k+C_k is a positive-matrix martingale and EC_τ=B₀. In particular EΣ_{j<τ}v_j≤r_w:=Tr B₀=Σ_xw_x/F_x≤Eτ.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-clock-bridge.md#3-a-positive-matrix-compensator-in-the-original-normalization
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-deletion-clock-bridge.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-clock-bridge.md#3-a-positive-matrix-compensator-in-the-original-normalization
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

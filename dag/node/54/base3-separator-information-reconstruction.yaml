@@ -1,0 +1,22 @@
+id: base3-separator-information-reconstruction
+kind: conclusion
+title: A common reconstruction kernel
+claim: For disjoint finite interiors with no edge between them, observe all exterior neighbors and all source vertices outside the interiors. Normalize X=M/√V and let B=V^{−1}∑E_{D_i}^fM_i². The single kernel K=P(·|F) reconstructs the full magnetic law P_t from its actual observed marginal with both relative entropies at most Bt²/2 and TV at most |t|√B/2. The same conclusion holds for fixed finite signed-source families using a common nonnegative envelope. The scalar nonlinear predictor Y=E[X|F] itself admits the single parameter-independent kernel K_Y=P(·|Y). For P̃_t=P_t^YK_Y, χ²(P_t‖P̃_t)≤exp(2Bt²)−1 and χ²(P̃_t‖P_t)≤exp(Bt²)−1; hence BT²→0 permits uniform reconstruction on |t|≤T. This statement does not approximate Y by a fixed smooth trace observable.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/separator-information.md#a-common-reconstruction-kernel
+- research/critical-3d-ising-conformal-limit-3/work/separator-information.md#compression-to-the-nonlinear-predictor
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_id: base3-boundary-response-actual-exterior
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/separator-information.md#a-common-reconstruction-kernel
+  note: 采用 actual signed boundary conditional curvature framework
+- type: use
+  target_location: https://arxiv.org/html/2107.09243v3#S1
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/separator-information.md#a-common-reconstruction-kernel
+  note: 采用 DSS free induced-domain covariance 上界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

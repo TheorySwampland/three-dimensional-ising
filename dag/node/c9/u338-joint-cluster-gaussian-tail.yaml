@@ -1,0 +1,28 @@
+id: u338-joint-cluster-gaussian-tail
+kind: conclusion
+title: Finite-J Gaussian replacement with the full random tail covariance
+claim: Order the nonzero cluster vectors by decreasing norm and retain the first J colors. Replacing the tail by a Gaussian with covariance T_{N,J} preserves the conditional covariance pathwise, including the N-versus-2N cross block. For H ∈ C_b⁴(R^d), the expectation error is at most M₄(H) K₂/[6(J+1)]. The same bound allows any bounded observable of the actual FK environment and retained signs; the Gaussian tail covariance remains coupled to the cluster geometry. For the actual joint cluster-vector record and its top-J-color/conditional-Gaussian-tail replacement, the first two moments match exactly and every fixed polynomial F has |E F(Z_N)−E F(Ztilde_NJ)|≤C_F/(J+1) (BC19–20). Odd total moments vanish. The conditional even-direction increase is bounded by (2k−1)!! binom(k,2) r_uJ q_u^(k−2), retaining full random geometry. For 2J independent equally weighted spins at zero coupling, the fourth-moment difference is exactly 1/(2J), so this order cannot be improved from the stated moment information alone. Delete full clusters of diameter∞≤r from the actual joint N,2N field. The retained field is an exact conditional expectation and E||Z_N−Z_N^>r||²≤Cχ_r/χ_N (BC23–26). For any upper bound 0<η≤1 on the omitted trace mean, stable C_b² error is ≤M₂η/2 and fixed degree≤2k polynomial error is ≤C_Fη[1+log(1/η)]^(k−1) (BC27a–d). Combining with top-J Gaussianization adds C/(J+1) (BC30). The stated logarithmically reduced dyadic cutoffs make these errors summable; this approximates each unknown law and does not prove the hybrid sequence Cauchy. For sharp-box reference variance, q_N=1−(Γ_N^>r/Γ_N)²≤64χ_r/χ_N (BC32). Whenever q_N→0, log(Γ_N/Γ_N^>r)→0, so full and retained pure-power normalizers have exactly the same finite positive amplitude limits (BC35). Their dyadic signed scale defects differ by the exact endpoint coboundary η_2N−η_N (BC34), absolutely summable at the specified cutoffs; endpoint convergence alone suffices for equivalence of the signed defect series. This localizes the unresolved amplitude to retained FK geometry without estimating it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md#3-an-unconditional-finite-j-gaussian-replacement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md#4-every-fixed-mixed-moment-has-the-same-1j-rate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md#5-remove-genuinely-short-fk-clusters-with-a-summable-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md#6-the-deleted-cluster-contribution-cannot-drive-an-amplitude-drift
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-block-mechanism.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md#1-result-and-increment-over-the-existing-fk-argument
+  note: 采用 FK 颜色及四阶质量平衡。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md#1-result-and-increment-over-the-existing-fk-argument
+  note: 已有条件颜色及 Gaussian 噪声表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

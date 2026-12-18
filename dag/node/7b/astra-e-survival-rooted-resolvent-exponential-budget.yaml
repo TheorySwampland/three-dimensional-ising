@@ -1,0 +1,25 @@
+id: astra-e-survival-rooted-resolvent-exponential-budget
+kind: conclusion
+title: The weighted mixed and same-domain occupations have rooted exponential budgets
+claim: For a deterministic h≥0 and any first-record choice0≤h_r₀≤h made before auxiliary currents, set Z=Σ_(x∈K)h_r₀,x, B_h=Σ_xyh_xh_yG_H(x,y)², b_h=√B_h and A_h=V^−1Σh_xF_x²≤b_h. The survival-weighted probability experiments satisfy E_PM[Z cosh(Z/(2b_h))]≤18A_h and E_PA[Z cosh(Z/(2b_h))]≤4A_h (5). The additional three-plus-one Gaussian majorant is F₄(t)=(3t/V²)(V+t²aᵀPR_ta)(aᵀR_ta)det(I−t²P²)^−1/2, P=√hG√h,a=√hF,R_t=(I−t²P²)^−1 (12). It follows from rooted four-source switching and ordinary Wick domination, with no Gaussian Ising premise or quantitative all-order Wick-defect input.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md#4-rooted-source-coloring-and-the-gaussian-majorant
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-survival-weighted-occupation-transport.md
+relation_list:
+- type: use
+  target_id: astra-e-survival-four-source-submeasure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md#4-rooted-source-coloring-and-the-gaussian-majorant
+  note: Uses the positive four-source restriction and same-configuration component inclusion.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md#4-rooted-source-coloring-and-the-gaussian-majorant
+  note: Credits the determinant-resolvent mechanism; the new insertion is the three-plus-one source polynomial.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

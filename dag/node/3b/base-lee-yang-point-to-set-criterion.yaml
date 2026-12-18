@@ -1,0 +1,53 @@
+id: base-lee-yang-point-to-set-criterion
+kind: conclusion
+title: A point-to-set input sufficient for non-Gaussianity
+claim: |-
+  Let
+
+  \[
+  b(R)=\langle\sigma_0\rangle^+_{\Lambda_R,\beta_c,0}.
+  \]
+
+  There is an exact finite-size bound
+
+  \[
+  m_c(h)\leq b(R)+h\chi_R.
+  \tag{18}
+  \]
+
+  Assume the critical covariance power upper bound \(G(x)\leq C(1+|x|)^{-2\Delta}\), with \(0<\Delta<3/2\), and add the unproved boundary estimate
+
+  \[
+  b(R)\leq CR^{-\Delta}.
+  \tag{19}
+  \]
+
+  Then \(\chi_R\leq CR^{3-2\Delta}\). Choosing \(R\asymp h^{-1/(3-\Delta)}\) in (18) proves
+
+  \[
+  m_c(h)\leq Ch^{\Delta/(3-\Delta)}.
+  \tag{20}
+  \]
+
+  Together with the matching variance lower bound, this proves non-Gaussianity through (13). Equation (19), an upper bound on the center's response to a distant fixed plus boundary, is the precise point-to-set input missing from this route.
+
+  GHS alone does not provide (19). The planar proof [Camia–Garban–Newman, Section 2, Proposition 2.1 and Section 4](https://arxiv.org/html/1205.6612v4) combines the same response argument with first- and second-moment estimates supplied by planar RSW. Remark 2.3 explains why one cannot replace the plus box by an infinite-state block and vary the exterior homogeneous field as though it were fixed. The source explicitly distinguishes the dimension-independent GHS step from the planar moment comparison.
+
+  The covariance-to-boundary inequality available in general dimensions points the other way: \(G(2Re_1)\leq b(R)^2\), up to the harmless boundary convention. See [Tasaki, Appendix A](https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/tasaki.pdf). Thus a covariance lower power bound gives \(b(R)\geq cR^{-\Delta}\), not (19).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#point-to-set-input-sufficient-to-close-this-route
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#review-and-remaining-input
+relation_list:
+- type: use
+  target_id: base-lee-yang-defect-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lee-yang-route.md#point-to-set-input-sufficient-to-close-this-route
+  note: 响应缺陷用于判别非 Gaussian。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: astra-e-fixed-count-source-product-obstruction
+kind: conclusion
+title: Fixed-count summation does not preserve the tree source-product bound
+claim: Take the induced lattice tree formed by a plane path of m=2n+1 vertices and two opposite normal arms, at one fixed positive coupling, with nonnegative sources on opposite arms. For full-support activity sums K₁ at plane count one, K₁(u,v)K₁(p,p)/[K₁(u,p)K₁(v,p)]=m−2+2/(1−t²), t=tanh β. Hence no finite graph-uniform constant closes the summed-port product inequality, even with a plane separator and reflected sources. Yet the count-one bulk likelihood tends to (1+t)/(1−t), so this is not an entropy blow-up or a full critical-lattice counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-count-source-comparison-audit.md#3-a-coordinate-plane-separator-and-its-exact-count-one-sums
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-count-source-comparison-audit.md#5-this-is-not-an-entropy-blow-up-or-an-original-model-counterexample
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fixed-count-source-comparison-audit.md#review-object-and-verdict
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fixed-count-source-comparison-audit.md#4-count-entropy-and-original-model-scope
+  note: FC1–FC16 at frozen SHA256 f54b1d519be51f01e8209388729d4c641a7024ddb8e3f778704c7ed044317bb8, matching current bytes; complete tree-support sums, conditional covariance, and bounded count-one contribution.
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-fixed-count-joint-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-count-source-comparison-audit.md#3-a-coordinate-plane-separator-and-its-exact-count-one-sums
+  note: Rules out replacing the sum of support-likelihood products at a fixed count by a bounded constant times the product of their count projections.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

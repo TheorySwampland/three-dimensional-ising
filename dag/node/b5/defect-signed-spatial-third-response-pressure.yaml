@@ -1,0 +1,21 @@
+id: defect-signed-spatial-third-response-pressure
+kind: conclusion
+title: 行协方差 Lipschitz 与软化压力三阶收敛
+claim: 原临界支配行的 covariance 算子对行耦合 sup 范数 Lipschitz；软化参数 [0,1] 的实际压力 p 属 C³，p(t)=8βc³∑cum(X0,Xj,Xk)，有限宽和真实有限段压力都在 C³ 收敛。原附加界还给 C^(3,1/11) 和低于该指数的范数收敛；端点导数单侧，未给第四导数或解析性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md#third-derivative-of-the-softened-pressure
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/signed-row-pressure-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md#third-derivative-of-the-softened-pressure
+  note: 采用已有 C² 压力与 p″=4β²χ 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

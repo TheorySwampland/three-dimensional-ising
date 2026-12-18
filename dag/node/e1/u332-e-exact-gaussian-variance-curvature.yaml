@@ -1,0 +1,17 @@
+id: u332-e-exact-gaussian-variance-curvature
+kind: conclusion
+title: Exact Gaussian variance curvature and three-scale comparison
+claim: For the original critical Gaussian variance, set $F(s)=V_{\sqrt s}/[(2\pi)^3s^3]$ and $k_N=\tfrac12\partial_{\log N}\log V_N$. There are model constants $d_0>0,N_0,c,C$ such that $(\log F)\prime\prime(s)\ge d_0/s^2$ for $s\ge N_0^2$. If $M\ge N\ge N_0$ and $L^2=(N^2+M^2)/2$, then $V_L\le\sqrt{V_NV_M}(L^2/NM)^{3-d_0}$. The actual normalized source overlap is at most $\operatorname{sech}(\log(M/N))^{d_0}+Ce^{-cN^2}$, and $\dot k_N\ge2k_N-6+2d_0$, $0\le k_N\le3-d_0$. These statements assume no covariance tangent or power law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md#1-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p87-failed-spectral-curvature-selection.md#3-the-concrete-contraction-step-fails-at-its-direction
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-variance-coercivity-full-sequence.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

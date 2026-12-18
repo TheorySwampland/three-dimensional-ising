@@ -1,0 +1,59 @@
+id: base2-interface-information
+kind: conclusion
+title: Interface estimate
+claim: |-
+  Let \(\mu\) be the zero-field nearest-neighbor Ising law with coupling \(\beta>0\) in a finite rectangular subset of \(\mathbb Z^3\), with free boundary condition. Partition the box into \(L\) and \(R\) across a flat interface containing an \(N\times N\) square of crossing bonds. Put
+
+  \[
+  v_\beta=\operatorname{sech}^2(6\beta),
+  \qquad
+  c_\beta=\frac{\beta^2v_\beta^4}{2}.
+  \tag{1}
+  \]
+
+  Choose crossing bonds on one tangential checkerboard class. Their endpoints form an induced matching of size \(m\ge\lfloor N^2/2\rfloor\). Write \(M_L\subset L\), \(M_R\subset R\) for the two sets of endpoints and \(O=(L\setminus M_L)\cup(R\setminus M_R)\) for their complement.
+
+  For every observation record \(Y\) generated from the spin configuration,
+
+  \[
+  \boxed{
+  I_\mu(\sigma_L;\sigma_R\mid Y)
+  \ge m c_\beta-I_\mu(\sigma;Y).
+  }
+  \tag{2}
+  \]
+
+  In particular, the following bounds hold.
+
+  * For independent Gaussian observations \(Y_i=\sqrt{s_i}\,\sigma_i+Z_i\), with \(s_i\ge0\) and independent standard normal \(Z_i\),
+
+      \[
+      I_\mu(\sigma_L;\sigma_R\mid Y)
+      \ge m c_\beta-\frac12\sum_i s_i.
+      \tag{3}
+      \]
+
+  * For an independent random set \(A\) of exact pins, with record \(Y=(A,\sigma_A)\),
+
+      \[
+      I_\mu(\sigma_L;\sigma_R\mid A,\sigma_A)
+      \ge m c_\beta-(\log2)\,\mathbb E|A|.
+      \tag{4}
+      \]
+
+  Independence among individual pin indicators is unnecessary for (4); the random set only needs to be independent of the spins.
+
+  The induced-matching argument also holds for finite windows of the actual infinite Gibbs state by DLR. At natural slab precision with p<2 and α_N=o(N^(2−p)), it retains an area-order conditional information lower bound. This microscopic interface statement gives no lower bound for smooth sources kept away from the interface.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/entropy-interface-bound.md#interface-estimate
+- research/critical-3d-ising-conformal-limit-2/msg/entropy-interface-bound.md#infinite-gibbs-state
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/entropy-interface-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

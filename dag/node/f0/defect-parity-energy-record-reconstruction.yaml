@@ -1,0 +1,25 @@
+id: defect-parity-energy-record-reconstruction
+kind: conclusion
+title: Exact energy and quantized-record reconstruction
+claim: Choose the additional record \(Z=E\). The tilt is constant on every parity-and-energy fiber, so \(L_u^E=L_0^E\), \(\widehat\nu_u^E=\nu_u\), and the Fisher gap is zero throughout \(0\le u\le s_R\). The conditional energy entropy is at most \(\log(2|W_R|+1)\). For \(Z_\Delta=\lfloor(E-g(p))/\Delta\rfloor\), both reconstruction KL divergences are at most \(u^2\Delta^2/8\), total variation is at most \(u\Delta/4\), and the physical-coordinate Fisher gap is at most \(\Delta^2/4\). Both entropy directions use the same endpoint record law. The decoder is a specified baseline regular conditional kernel; no efficient conditional sampling algorithm is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-energy-record-reconstruction.md#exact-energy-and-quantization
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-energy-record-reconstruction-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-energy-record-reconstruction.md#exact-energy-and-quantization
+  note: 使用 source density 对 parity 可测而在 conditional fiber 中消去。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-conditional-information-floor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-energy-record-reconstruction.md#exact-energy-and-quantization
+  note: 使用 common continuous conditional versions。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

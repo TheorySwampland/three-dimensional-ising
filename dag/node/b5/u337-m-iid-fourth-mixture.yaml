@@ -1,0 +1,23 @@
+id: u337-m-iid-fourth-mixture
+kind: conclusion
+title: The exact annealed fourth cumulant and Gaussian-mixture criterion
+claim: For the normalized iid mixture, kappa_4^ann(X_R)=3 Var(s_R)-E d_(4,R), with 0<=d_(4,R)<=epsilon_R, the original reference fourth deficit. Under the additional unproved assumption epsilon_R->0, convergence of the variance laws to Pi gives annealed limit integral N(0,s) Pi(ds). Under that same assumption, X_R converges to N(0,v) exactly when E s_R->v and Var(s_R)->0, including v=0. The finite-scale cumulant identity itself needs no vanishing-deficit assumption.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#9-the-exact-annealed-fourth-cumulant-and-the-old-cdg-mixture-input
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-iid-dilution-field-collapse.md
+relation_list:
+- type: use
+  target_id: u337-m-lower-gaussian-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#9-the-exact-annealed-fourth-cumulant-and-the-old-cdg-mixture-input
+- type: use
+  target_id: u337-m-random-lower-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#9-the-exact-annealed-fourth-cumulant-and-the-old-cdg-mixture-input
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

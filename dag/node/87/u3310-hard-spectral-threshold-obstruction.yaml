@@ -1,0 +1,22 @@
+id: u3310-hard-spectral-threshold-obstruction
+kind: conclusion
+title: A small positive operator change does not control a fixed hard projection
+claim: Even in one dimension, A=h+ε/2 and B=h−ε/2 satisfy A−B=ε>0 and ε/h→0, while their projections above the preselected threshold h differ by one. Thus buffers cannot be removed from the fixed-threshold comparison merely using small positive operator deletion; a small frame suboperator also need not have a small span projection. This is a finite spectral interface example, not an Ising Gram counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#5-hard-thresholds-a-buffered-estimate-and-the-missing-gap
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response.md#4-what-the-comparison-does-and-does-not-say-about-the-spectrum
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response-review.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#5-hard-thresholds-a-buffered-estimate-and-the-missing-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#5-hard-thresholds-a-buffered-estimate-and-the-missing-gap
+  note: Replacing the proved buffered comparison at an arbitrary preselected hard threshold by an unbuffered same-threshold bound without an actual spectral gap.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u335-cubic-boundary-prediction
+kind: conclusion
+title: 有限三次边界修正的四阶接口
+claim: 固定 Y=Ψ(h)、V=EY²、Q=Y³−3VY、v=EQ²，并取固定有限线性预测器 ℓ。令 δ_ℓ²=||ℓ−L_lin||²、b=E[(X⁺−ℓ)Q]=κ₄(X⁺−ℓ,Y,Y,Y)，则预测误差 E_Φ(ℓ+uQ)=d+δ_ℓ²−2ub+u²v。若实际模型中 v>0 且 b²>vδ_ℓ²，取 u=b/v 即低于阈值 d；这一条件 (BC) 尚未证明。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-prediction.md#52-一个有限三次修正的四阶接口
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-boundary-prediction.md
+relation_list:
+- type: use
+  target_id: u335-gaussian-plane-residual
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-prediction.md#52-一个有限三次修正的四阶接口
+  note: 采用同二点核确定的线性残差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

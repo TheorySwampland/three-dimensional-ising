@@ -1,0 +1,26 @@
+id: u339-gaussian-growing-pin-relative-density
+kind: conclusion
+title: Growing pin sets in the original critical Gaussian observation
+claim: Keep the prescribed critical zero-field free state and q_x=w_R(x)/λ_R, with w_R(x)=exp(−|x|²/(2R²)), λ_R=Σ_x w_R(x)G(x), B_R=Σ_x w_R(x)G(x)² and δ_R=B_R/λ_R→0. The unchanged infinite λ_R is used in every finite free domain, and H_q^V(A)≤|A|²δ_R. The density moment bounds pass at fixed R,t first to the infinite prior with finite observation coordinates, then to the full countable spin/noise output. For arbitrary finite A_R and normalized nonnegative f_R, t_R|A_R|²δ_R→0 implies D_{f_R}→1 in actual-output L² and every fixed positive/inverse moment tends to one. No infinite current or Gram probability is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-local-prior-likelihood-transfer.md#2-original-critical-gaussian-application-and-actual-infinite-output
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-local-prior-likelihood-transfer-full-review.md
+  note: GPL1–21 and the unnumbered statements; the infinite-volume conclusion is fixed-R,t spin/noise output, and the actual Gram bound is restricted to the specified geometric sector.
+relation_list:
+- type: use
+  target_id: u339-local-prior-output-density-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-local-prior-likelihood-transfer.md#2-original-critical-gaussian-application-and-actual-infinite-output
+  note: GPL3 and GPL7 pass to the genuine infinite spin/noise output at fixed R,t.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-pin-information.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-local-prior-likelihood-transfer.md#2-original-critical-gaussian-application-and-actual-infinite-output
+  note: The already closed SFA/GPI deterministic bounds give d_q^V(a)≤δ_R and δ_R≤min(1,Cλ_R^(−1/2))→0.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

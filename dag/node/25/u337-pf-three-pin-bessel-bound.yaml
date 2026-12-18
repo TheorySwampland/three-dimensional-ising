@@ -1,0 +1,23 @@
+id: u337-pf-three-pin-bessel-bound
+kind: conclusion
+title: A uniform Bessel bound for the actual separated three-pin family
+claim: Fix three nonzero nonnegative compact smooth plane weights with pairwise separated supports. With actual eight-mode residual H_K=X₁X₂X₃−q_KᵀC_K⁻¹X_K, v_K=EH_K², ν_a(K)=a⁶Π_rh_r(az_r), define (A_aV)(K)=〈V,a^(−3Δ)H_K/√v_K〉. Under G(x,y)≤C₀(1+|x−y|)^(−2Δ), 1/2<Δ<1, ||A_aV||²_L²(ν_a)≤B_h||V||² for every real V∈L²(μ), uniformly in small real a. The adjoint has the same norm bound; shared-pin contacts are included.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#theorem-pf1-uniform-bessel-bound
+source_label: PF1
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-pin-frame.md
+  note: Author v2, PF10–PF13; the reviewed summation-command and covariance-notation repairs are closed.
+relation_list:
+- type: use
+  target_id: u337-af-three-pin-four-source-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#1-original-objects-weights-and-imported-statements
+  note: PF3–PF4 explicitly retain AF7 actual residual characters and weights.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: astra-l-finite-probe-remeshing-likelihood
+kind: conclusion
+title: Observed remeshing at the prescribed normalization
+claim: 'With b_a=ca^(3−Δ), c>0, 1/2<Δ<1, a fixed probe list and fixed positive Gaussian noise, ORR18 gives q_a=CM_a⁴a^(5−2Δ). If M_a⁴a^(3−2Δ)→0, then ||(R_a−1)/a||_2≤CM_a²a^(3/2−Δ)→0 and ||(R_a−1−A_a)/a²||_2≤CM_a⁴a^(3−2Δ)→0. The remaining bound ||A_a/a²||_2≤CM_a²a^(1/2−Δ) does not pay the conditional first response. Before the pure-power specialization, arbitrary numbers of disjoint finite blocks of side at most M_a obey the finite bound q=Cb_a²M_a⁴a^(−1)/η²≤1/8: both χ² and KL directions are O(q), the actual likelihood difference is O(√q), and its remainder after the first Gaussian term is O(q). The probes and positive noise are fixed.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-remeshing-response-v1.md#5-the-prescribed-normalization-and-the-unclosed-first-term
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-remeshing-response-v1.md#3-exact-projected-likelihood-and-its-quadratic-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-remeshing-response-v1.md#2-the-already-paid-original-source-bound-in-its-needed-exponential-form
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p86-observed-remeshing-response-v1.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/dense-remeshing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-remeshing-response-v1.md#5-the-prescribed-normalization-and-the-unclosed-first-term
+  note: ORR6–9 明确采用 DR11–16 的块零电荷源与额外网格增益。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-remeshing-response-v1.md#5-the-prescribed-normalization-and-the-unclosed-first-term
+  note: ORR §0、3 明确采用 projected-ward-score (3)–(8) 的 Gaussian 投影表示与第一分量分离。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

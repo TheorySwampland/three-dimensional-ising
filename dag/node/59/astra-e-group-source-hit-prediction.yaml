@@ -1,0 +1,26 @@
+id: astra-e-group-source-hit-prediction
+kind: conclusion
+title: Group source hit controls positive-target prediction with coefficient2
+claim: For the same finite double-vacuum clearing, nonnegative b on B has e_b(A)=E(E[M_b|σ_A])²≤H_b(A)=bᵀ(G−E G_R_A)b≤V_b(L+h)≤2V_bh (GP16). Hence for real a on A and b≥0, h≥e_b(A)/(2V_b)≥(aᵀGb)²/(2V_aV_b), and maximizing a gives the full linear covariance projection. The actual port quantities0≤r_+≤η_lin≤η_pred≤1 satisfy h≥max{g(r_+),η_pred/2}; their maxima are measurable on each finite record (GP19–22). No pathwise PSD deletion or signed target-b extension is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/stopped-source-hit-comparison.md#4-the-group-source-hit-comparison
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-stopped-source-hit-comparison.md
+  note: The independent review accepts the final369-line GP1–GP36 version, including normalization, free-times-plus identification, finite-deletion reweighting and threshold-atom corrections.
+relation_list:
+- type: use
+  target_id: astra-e-first-hit-cross-potential-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/stopped-source-hit-comparison.md#linear-and-full-prediction-consequences
+  note: Combines the group prediction bound with the distinct g(r) first-hit bound.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/stopped-source-hit-comparison.md#the-two-inherited-identities-and-their-proof-roles
+  note: Credits the conditional vacuum rank-one identity and positive-source full-prediction comparison; the remainder is entrywise positive, not asserted PSD.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

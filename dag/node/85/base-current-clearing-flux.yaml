@@ -1,0 +1,29 @@
+id: base-current-clearing-flux
+kind: conclusion
+title: Critical flux after clearing the observed current component
+claim: On a finite graph agreeing with the lattice on a cube and its neighbors at β_c, clear the components of the observed set in two sourceless currents. The remaining-domain critical flux equals the one-unit insertion pivotal mass in (22); nonnegative target weights give the severed-component identity (24). Dropping the pivotal indicator gives the N³ fourth-cumulant majorant (27), whose numerical right side diverges along the white sequence and is therefore vacuous.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#current-interface
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#current-interface
+  note: 采用清除与带符号场分量恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-boundary-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#current-interface
+  note: 采用源簇删除恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md#current-interface
+  note: 采用自亏损下界以展示 N³ 损失。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

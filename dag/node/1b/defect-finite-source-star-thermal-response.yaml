@@ -1,0 +1,18 @@
+id: defect-finite-source-star-thermal-response
+kind: conclusion
+title: An endpoint star has a degree-uniform thermal response
+claim: In a finite free zero-field ferromagnet, let x≠y, deg(x)≤d, every coupling incident to x equal β>0, and all remaining couplings be arbitrary nonnegative. With c_d(β)=2d/sinh(2dβ), ∑_(e∋x)∂_(K_e)G_K(x,y)≥c_d(β)G_K(x,y); the isolated case is zero and d can be replaced by deg(x). For a window containing every edge incident to the third nonnegative source support, the same coefficient lower-bounds its total response of C₃₄, without a star-overlap divisor. Writing F_i(z)=〈M_iσ_z〉 and H_e=F₁(e_−)F₂(e_−)+F₁(e_+)F₂(e_+), the collective response satisfies A_ℰ≥(βc_d(β)/2)(min_e H_e)C₃₄, or βc_d(β)mC₃₄ with m the minimum endpoint product. Cubic free-box constants are uniform at boundary sites and through 0<β≤B.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/star-response-lower.md#finite-local-response
+- research/critical-3d-ising-conformal-limit-defect/msg/star-response-lower.md#source-window-consequence
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/star-response-lower.md
+  note: The opening records a nonauthor audit of the actual exterior FK marginal, multiplier, association step and constant in the endpoint-star lemma.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

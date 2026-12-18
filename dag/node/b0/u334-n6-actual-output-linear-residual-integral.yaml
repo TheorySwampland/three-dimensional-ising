@@ -1,0 +1,16 @@
+id: u334-n6-actual-output-linear-residual-integral
+kind: conclusion
+title: The nonlinear excess is an exact original-output covariance integral
+claim: For finite centered bounded signal ξ=√Qσ_I and targetZ, K=Covξ, v=Cov(Z, ξ), fixterminal t>0 and r_t=(I+tK)^(−1)v. Under the true time-consistent observationO_s=sξ+B_s, P_G(t; Z)−t⟨v, r_t⟩=∫₀ᵗE_original‖Cov_(h_s)(Z−(t−s)r_t·ξ, ξ)−r_t‖²ds. The time-dependent corrected target can be signed and both the correction and r_t are essential. This needs no SQ or positive-target assumption, admits singular K and zero rates, and uses no deleted law or likelihood-square escort. For the complete critical plane, first take free outer volume at fixed R, t, I, then exhaust I; the limit of entire nonnegative integrals equals N_G(R, t)=P_G−L_R. Neither integrands nor differences are claimed monotone in I, and no derivative-limit interchange is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-output-linear-response-budget-batch16.md#4-finite-original-gaussian-outputs-the-exact-remaining-response-integral
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-output-linear-response-budget-batch16.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

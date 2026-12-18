@@ -1,0 +1,25 @@
+id: u335-mcc-fixed-matrix-gradient-continuity
+kind: conclusion
+title: Actual fixed-matrix gradient and finite-time continuity
+claim: On the MCC graph class under the stated original adaptation, A_k=2f_kE_Qk[R_C²B_C] retains fixed zero-field matrices. The actual full gradient satisfies E‖∇A‖²_HS/T₀≤2√[d(ρ)L(t)]≤12. Both E‖A(O_t)−A(0)‖²/T₀ and E∫_0^t‖∇A(O_s)‖²ds/T₀ are at most (t/2)√d(ρ)≤3t, with max{0,1−t√d(ρ)}≤L(t)≤1. These do not identify A with the moving posterior tensor or prove time monotonicity of L.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/marked-current-coordinate-concavity.md#10-integrated-gradient-and-fixed-matrix-continuity
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-marked-current-coordinate-concavity.md
+  note: MCC40–MCC44
+relation_list:
+- type: use
+  target_id: u335-mcc-triangle-block-coordinate-curvature
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/marked-current-coordinate-concavity.md#10-integrated-gradient-and-fixed-matrix-continuity
+- type: use
+  target_id: u335-tg-original-gram-fee-propagation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/marked-current-coordinate-concavity.md#10-integrated-gradient-and-fixed-matrix-continuity
+  note: MCC41–MCC43 retain the inherited TG fixed-matrix comparison and original Gram mass fee.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

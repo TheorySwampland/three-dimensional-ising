@@ -1,0 +1,25 @@
+id: u3310-loop-gaussian-contact-bridge
+kind: conclusion
+title: Exact Gaussian deconvolution at raw stress scale
+claim: For the actual loop stress, Gaussian conditioning gives the exact identity (G15), including the linear and quadratic source contacts. At imaginary source i b_af_a, the deconvolved characteristic response differs from the original-spin stress response by at most C(|b_a|a⁻¹ᐟ²+b_a²a⁻¹), without the field moment premise (M). For each fixed Gaussian normal product, the corresponding comparison under (M) costs O(a²+b_a²a⁻¹), including overlapping sources. The deterministic Gaussian factor is retained; no raw-stress moment limit is inferred.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md#3-exact-gaussian-deconvolution-at-raw-stress-scale
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-gaussian-loop-bridge.md
+relation_list:
+- type: use
+  target_id: exact-auxiliary-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md
+  note: §1采用3.3.5精确辅助场。
+- type: use
+  target_id: u3310-loop-bilinear-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md
+  note: G7沿用L17–19同一实际张量和commutator。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u332-l-gaussian-current-two-capacity-windows
+kind: conclusion
+title: Full Gaussian occupation gives two distinct capacity windows
+claim: For the same Q, put F_0=Σg_βw_R, F₂=Σg_βw_R², B_w=Σg_β²w_R, Z_h=Σ_(u∈S)h_u and H_w=Σ_(u,v∈S)w_R(u)w_R(v)G_β(u,v). Then E_QH_w≤2F_0B_w, E_QZ_w=F_0, E_QZ_w²≤2F_0², E_QZ_(w²)=F₂ and E_QZ_(w²)²≤2F₂². Each event {Z_w≥F_0/2,H_w≤32F_0B_w} and {Z_(w²)≥F₂/2,H_w≤32F_0B_w} has Q-mass ≥1/16. On the first, cap_G(S)≥F_0/(128B_w)≥F_0/(128L_AR); on the second, cap_(G,w)(S)=sup_(a≥0,supp a⊂S,a≠0)(a·w)²/(aGa)≥F₂²/(128F_0B_w) (OC28–OC31). The test numerators are respectively Z_w² and Z_(w²)². A joint event with Z_w≥F_0/2,H_w≤64F_0B_w,T_S≤64F_0² also has mass ≥1/16. Small touch is not small full deletion loss.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md#6-full-gaussian-energy-and-two-distinct-capacities
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-current-energy-capacity-and-hitting-windows.md
+relation_list:
+- type: use
+  target_id: u332-l-original-endpoint-occupation-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md#6-full-gaussian-energy-and-two-distinct-capacities
+- type: use
+  target_id: u332-l-original-current-energy-capacity-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md#6-full-gaussian-energy-and-two-distinct-capacities
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

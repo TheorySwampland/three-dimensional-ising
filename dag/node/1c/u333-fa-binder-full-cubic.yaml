@@ -1,0 +1,29 @@
+id: u333-fa-binder-full-cubic
+kind: conclusion
+title: Binder-sensitive complete full-mask cubic gain
+claim: In the prescribed infinite critical free Ising state, use the original Gaussian source, full independent mask π_x=(αw_x/λ)/(1+αw_x/λ), all absence flags and all raw monomials of degrees at most three. Let Δ_N,α be the annealed cubic gain over the linear projection. On the strict record indices R of χ_n/n^{4/3}, there are model constants C,α₀,N₀ such that 0≤Δ_N,α/(α³V)≤C(δ_N^{8/13}+N^{−1/2}) for N∈R, N≥N₀ and N/λ_N≤α≤α₀ (BCU4). This includes α_N=N^{−1/4} eventually. The record sequence need not intersect a separately prescribed unbounded sequence. BCU13–BCU14 also supply the recorded positive tensor square budgets while retaining all Bernoulli overlap layers of the complete linear regression. No positive cubic-gain lower bound or complete degree tail is obtained. The later FA theorem removes the strength floor as a separate strengthening on this same record selector.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md#1-actual-objects-theorem-and-credited-inputs
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-binder-sensitive-full-mask-cubic.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md#1-actual-objects-theorem-and-credited-inputs
+  note: FC 完整三次 Gram、Neumann envelope 和原 mask 碰撞预算。
+- type: use
+  target_id: u333-fa-all-degree-schur
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md#1-actual-objects-theorem-and-credited-inputs
+  note: DS3 给实际完整三次 Schur 下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md#1-actual-objects-theorem-and-credited-inputs
+  note: 原 χ_n/n^(4/3) 严格增长给无界确定 record 尺度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

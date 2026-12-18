@@ -1,0 +1,43 @@
+id: base2-native-boundary-potential
+kind: conclusion
+title: Exact boundary-edge identity
+claim: |-
+  For a crossing edge \(e=(x,y)\), oriented with \(x\in D,y\in S\), define
+
+  \[
+   E_{u,e}=\{x\in K_u,\ n_e+m_e>0\}.
+  \]
+
+  Then
+
+  \[
+   \boxed{
+   \mathbb P(E_{u,e}\mid r)
+   =t_eG_D(u,x)G_H(u,y).
+   }
+   \tag{2}
+  \]
+
+  For u in the actual deleted domain D, summing the exact accessible crossing-edge probabilities defines J_u(S), the conditional mean number of accessible open crossing edges, and P(u∈𝒜|r)≤J_u(S). Set J_u=0 when u∈S. Averaging gives E_Q J_u≥F_u²/V−q_u. J_u need not be at most one, and the deleted-domain correlation factor is retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#exact-boundary-edge-identity
+- research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#boundary-potential-and-source-average
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential-review.md
+relation_list:
+- type: use
+  target_id: base2-mixed-sign-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#exact-boundary-edge-identity
+  note: 原稿 (3) 明确采用混域共同区域 switching。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#original-law-and-conditional-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#original-finite-law
+  note: 采用原完整记录的精确条件分解。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: defect-softened-pressure-regularity-fluctuation
+kind: conclusion
+title: Uniform energy fluctuations along the softened seam
+claim: In the homogeneous softened states, Z_(N,t)=N^(−1/2)∑_(k=1)^N[X_k−m(t)] converges to the centered Gaussian of variance χ(t), uniformly in t∈[0,1] in distribution functions and in every moment. For each finite T, the exponential moments converge uniformly over t∈[0,1] and |λ|≤T to exp(λ²χ(t)/2). This includes sequences approaching either endpoint at arbitrary rates.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md#uniform-energy-fluctuations
+- research/critical-3d-ising-conformal-limit-defect/msg/softened-energy-fluctuation.md
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/softened-pressure-regularity-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md#uniform-energy-fluctuations
+  note: 同构铁磁层折叠给能量行 association。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md#uniform-energy-fluctuations
+  note: 端点 Gaussian 行列式比较支付指数矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

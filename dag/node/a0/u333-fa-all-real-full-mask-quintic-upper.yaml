@@ -1,0 +1,28 @@
+id: u333-fa-all-real-full-mask-quintic-upper
+kind: conclusion
+title: The complete quintic class has the original real-scale alpha-cubed budget
+claim: For every deterministic nonnegative summable spin-linear target X in the original critical free state and unchanged full rational Gaussian mask, 0≤Q_(≤5,N,α)(X)−Q_(≤1,N,α)(X)≤CV_X[α³(1+ε_N)+α²N/λ_N] for all sufficiently large real N and 0<α≤α₀, where ε_N→0 (QF1). Constants and threshold are independent of X and α, and arbitrary complete-mask coefficients are permitted. On N/λ_N≤α≤α₀ this is Cα³V_X, including α_N=N^(-1/4) (QF2). Both lower-degree eliminations and the bad-mask cost are retained, the latter charged once. It is not O(α⁵) for the complete fifth increment and requires no SQ or other record selector.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#complete-quintic-prediction-under-the-original-full-gaussian-mask
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#7-original-critical-gaussian-geometry-and-all-real-scales
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-quintic-budget.md
+relation_list:
+- type: use
+  target_id: u333-fa-complete-fifth-schur-correction-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#6-then-remove-every-cubic-feature-exact-fifth-schur-step
+- type: use
+  target_id: u333-fa-all-real-full-mask-cubic-upper
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#9-attribution-exact-source-identities-and-remaining-degree-gap
+- type: use
+  target_id: astra-e-direct-fifth-six-point-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#7-original-critical-gaussian-geometry-and-all-real-scales
+  note: QF32 independently states this same direct term, before the cubic correction; its source is proposed as an addition to the existing FS result.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

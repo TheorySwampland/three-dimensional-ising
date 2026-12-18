@@ -1,0 +1,21 @@
+id: u333-c-all-strength-quotient-quadratic-projection
+kind: conclusion
+title: The actual quotient retains the conditional quadratic projection
+claim: For independent original replicas and noises, let $O_t$ be the full coordinatewise magnitude/sign-product quotient, or a measurable coarsening and source-independent garbling. With the original allocation source functions $m=E[X^2/V\mid q^{\rm alloc}]$ and $d=E[XX'/V\mid q^{\rm alloc}]$, AE25 gives $E[m-1\mid O_t]=E[Q_t/V\mid O_t]$ and $E[d\mid O_t]=E[\mu_t\mu'_t/V\mid O_t]$. The new even comparison is $\sup_{t<\infty}E|E[m-1\mid O_t]-E[(\mathcal L_t^2-p_t)/V\mid O_t]|^2\le a_R$ (AE26). The quadratic remains conditioned under the actual original law; its off-diagonal terms are not dropped, and no small bound on that projection or general WA0 budget is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md#5-what-genuinely-passes-to-the-original-allocation-quotient
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-even-quadratic-prediction.md
+relation_list:
+- type: use
+  target_id: u333-c-raw-even-quadratic-all-strength
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md#5-what-genuinely-passes-to-the-original-allocation-quotient
+  note: AE26 explicitly contracts the AE8 error through the genuine quotient conditional expectation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

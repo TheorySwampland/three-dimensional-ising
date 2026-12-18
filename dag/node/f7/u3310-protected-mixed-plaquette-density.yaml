@@ -1,0 +1,23 @@
+id: u3310-protected-mixed-plaquette-density
+kind: conclusion
+title: Protected anchors give many actual mixed plaquettes
+claim: For O_(R,N)=O^(α/R)∩A_N, every occupied anchor x with x+e₁ and x+e₁+e₂ globally vacant supplies a distinct mixed elementary plaquette of the actual incident-edge deletion. Thus X_N^(B_mix)≤M(O_(R,N)). Uniformly over deterministic cube/ball radii δR≤N≤TR, conditional on a hit, M/Y_N≥d_mix−h with probability tending to one and M≥N^r for every 0<r<2. No monotonicity of total M, convergence of M/Y_N, or Ising response lower bound follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/protected-obstacle-patterns.md#6-a-protected-mixed-plaquette-in-the-actual-vertex-deleted-graph
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch35-protected-obstacle-patterns-review.md
+relation_list:
+- type: use
+  target_id: u3310-deterministic-window-protected-pattern-ratio
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/protected-obstacle-patterns.md#6-a-protected-mixed-plaquette-in-the-actual-vertex-deleted-graph
+- type: use
+  target_id: u3310-ordinary-pattern-capacity-increment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/protected-obstacle-patterns.md#6-a-protected-mixed-plaquette-in-the-actual-vertex-deleted-graph
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

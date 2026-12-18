@@ -1,0 +1,30 @@
+id: defect-skeleton-contact-entropy
+kind: conclusion
+title: Exact skeleton contact transform
+claim: |-
+  In a finite free zero-field ferromagnetic graph with four fixed nonnegative source weights of disjoint support, cool the tangents in a finite window W by t_e(u)=t_e(0)e^(−u). For the complete internal nonzero-residue source-skeleton record with law η₀, Q_τ/Q₀=Eη₀[e^(−τT_W)Φ_{G∖K}(τ)/Φ_G(τ)]. The exterior quotient is at least one, hence Eη₀e^(−τT_W)≤Q_τ/Q₀. On the cubic lattice, T_W≤6N_W^sk and Eη₀e^(−6τN_W^sk)≤Q_τ/Q₀, where N_W^sk=|K∩V(W)|. There is no current-magnitude Jensen step or filled-component decoration term.
+
+  On the proved thermal-shell staircase, the original critical skeleton law satisfies P(N_R^sk≤log R/(3τ_R))≤CR^(−2), with N_R^sk counting vertices in the fixed source-excluding physical shell. The finite entropy chain is B_p=K+E_(η₀)B₀^(G∖K); its endpoint certificate subtracts the actual original skeleton deletion mean, not the full-window vacuum entropy. No proved estimate makes the corresponding critical endpoint lower bound uniformly positive at a useful continuum scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md#exact-skeleton-contact-transform
+- research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md#critical-compact-skeleton-contact
+- research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md#entropy-chain-rule
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-response-localization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md
+  note: 采用精确 charged residue representation。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md
+  note: 临界紧 shell 接触使用 unchanged thermal staircase。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

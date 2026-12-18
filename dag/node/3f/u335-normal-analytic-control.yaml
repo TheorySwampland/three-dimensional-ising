@@ -1,0 +1,25 @@
+id: u335-normal-analytic-control
+kind: conclusion
+title: 正转移给实际法向全阶解析界
+claim: 全尺度 G(x)≲(1+|x|)^−2Δ 下，实际正收缩转移给两组分离点沿同一原生法向刚性位移的任意阶差分阶乘界 N2。完整固定光滑多项式包在指定 law 子序列有唯一法向解析极限；本稿该局部结论不独自控制组内/横向微分。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md#1-输入定量结论及适用几何
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-normal-regularity.md
+relation_list:
+- type: assume
+  target_id: u337-critical-two-point-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md#1-输入定量结论及适用几何
+  note: 仅记录本定理在原题 1/2<Δ<1 范围的 N1 前提；定理本身允许 0<2Δ<3，其他指数的条件不并入此 gap。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md#2-有限-ising-图上的-gaussian-上界
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md#1-输入定量结论及适用几何
+  note: 采用包括重复标签的配对界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

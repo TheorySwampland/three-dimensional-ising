@@ -1,0 +1,21 @@
+id: base3-collective-composite-response-even-insertion
+kind: conclusion
+title: A sign-controlled local even insertion
+claim: For every endpoint of the cooled-edge set, retain the actual conditional influence M_{y,i,θ} and define T_θ=−∑_{y,i}M_{y,i,θ}, with coefficients fixed in covariance derivatives. At sufficiently small θ, its response to every positive pair-heating observable is nonnegative, and 2d_*S_θ≤Cov_θ(T_θ,X²)≤4S_θ. Through the actual crossover, ∫Cov_θ(T_θ,X²)dθ≥d_*(1−b_*)/(15β_c)−12d_*θ_N*/(5τ), giving a positive limiting quadratic response. For fixed ε>0, its actual noisy posterior additionally satisfies liminf_N∫₀^{θ_N*}||E_θ[T_θ−E_θT_θ|X+εG]||₂dθ≥d_*(1−b_*)/[15√2β_c(1+ε²)]. This comes from pairing with Z² and supplies no residual lower bound after quadratic regression.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#a-sign-controlled-local-even-insertion
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-local-mass.md#positive-nonlinear-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#a-sign-controlled-local-even-insertion
+  note: 严格 local DLR coefficient。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#uniform-sign-at-boundary-stars
+  note: 全边界固定 coefficient 的 raw fourth/sixth Wick response。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

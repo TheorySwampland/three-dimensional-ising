@@ -1,0 +1,52 @@
+id: base2-posterior-offsite-response
+kind: conclusion
+title: The exact offsite response
+claim: |-
+  The problem changes when the additional observation is at \(j\ne i\). Let a current posterior be tilted by \(e^{H\sigma_j}\), put
+
+  \[
+  t=\tanh H,\qquad \lambda=\frac{t}{1+m_jt},
+  \]
+
+  and denote its covariances by \(C\), and its centered third cumulant by \(T\). Since \(\mathbb E'F=\mathbb EF+\lambda\operatorname{Cov}(F,\sigma_j)\), direct expansion gives
+
+  \[
+  \boxed{
+  C'_{Ui}=C_{Ui}+\lambda T_{Uij}-\lambda^2 C_{Uj}C_{ij}.}
+  \tag{10}
+  \]
+
+  The same issue appears without a finite-tilt denominator in Brownian filtering. Keep all observations outside a set \(W\) fixed and reveal the channels in \(W\) over precision time \(0\le t\le s_a\). With innovation Brownian motions \(\widehat B_j\),
+
+  \[
+  dC_{Ui}(t)
+  =\sum_{j\in W}T_{Uij}(t)\,d\widehat B_j(t)
+  -\sum_{j\in W}C_{Uj}(t)C_{ij}(t)\,dt.
+  \tag{11}
+  \]
+
+  This formula is for the actual posterior fields; it does not invoke a replica measure or a signed spatial projection.
+
+  Association gives a useful graph-general bound for three individual spins in arbitrary signed fields:
+
+  \[
+  |\kappa_h(\sigma_x,\sigma_i,\sigma_j)|
+  \le2\min\{\operatorname{Cov}_h(\sigma_x,\sigma_i),
+  \operatorname{Cov}_h(\sigma_x,\sigma_j),
+  \operatorname{Cov}_h(\sigma_i,\sigma_j)\}.
+  \tag{14}
+  \]
+
+  After source contraction, the available bound only gives the divergent fixed-physical-radius majorant (15). It does not supply the same-output plane-cavity spatial modulus. Repeated labels are permitted in the third-cumulant estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-spatial-response.md#the-exact-offsite-response
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/posterior-spatial-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

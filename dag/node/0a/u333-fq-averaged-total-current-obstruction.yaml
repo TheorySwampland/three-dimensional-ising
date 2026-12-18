@@ -1,0 +1,22 @@
+id: u333-fq-averaged-total-current-obstruction
+kind: conclusion
+title: Source averaging does not repair the fixed-total rail obstruction
+claim: 'In the finite induced cubic rail family of MC with m squares per rung, L rungs and positive endpoint source weights, let 𝒩 be the all-ones total of the three original currents. Averaging all 24 admissible ordered physical marks preserves the obstruction: for p=(2/3)^m and L=⌊1/(mp)⌋, P(D|𝒩)→0 and P(E|𝒩)→1−e^−1/2>0 (AMT3). Thus correctly averaging the marks at the same complete total current does not yield a uniform vanishing conditional modulus. D and E retain their original MC2 roles, with unconditioned probabilities δ and ε_T.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-averaging-and-original-delta-payment.md#3-conditioning-only-on-the-total-still-has-no-vanishing-modulus
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-averaging-and-original-delta-payment.md#1-fixed-geometric-endpoints-and-the-complete-original-sum
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-averaging-and-original-delta-payment.md
+relation_list:
+- type: rule_out
+  target_id: u333-fq-unconditioned-extra-collision-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-averaging-and-original-delta-payment.md#3-conditioning-only-on-the-total-still-has-no-vanishing-modulus
+  note: Proving the averaged extra-collision bound through a uniform vanishing bound on every complete-total-current conditional experiment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

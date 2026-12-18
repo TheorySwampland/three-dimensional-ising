@@ -1,0 +1,24 @@
+id: u332-l-weighted-inverse-loss-magnetic
+kind: conclusion
+title: Exact magnetic integral for a source-weighted inverse-loss row
+claim: Fix 0<β<β_c in the cubic free model and a summable f≥0 with f₀>0. Under μ_(β,f)(F)=Σ_y f_yG_β(0,y)E_β^(empty,{0}△{y})F(y,C), retain the complete positive-support root component and its actual full induced-complement loss Δ_(β,C)(f). Then μ_(β,f)(R_(tf)²)=M_f′(t), where M_f(t)=E_(β,tf)^fσ₀, and ∫₀^∞μ_(β,f)(R_(tf)²)dt=1 (EG5–6). Together with exp(−t²Δ)≤R², this gives μ_(β,f)(Δ^(−1/2))≤2/√π (EG7). The measure has mass F₀(f), retains the endpoint coefficient f_y, and differs from the susceptibility row.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md#1-a-source-weighted-row-has-an-exact-magnetic-integral
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-endpoint-confinement-and-original-inverse-loss-bound.md
+relation_list:
+- type: use
+  target_id: u332-l-positive-clock-laplace-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md#1-a-source-weighted-row-has-an-exact-magnetic-integral
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md#1-a-source-weighted-row-has-an-exact-magnetic-integral
+  note: 采用 EFNR14、18–20 同一完整 current 分量 covariance 表示与 passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

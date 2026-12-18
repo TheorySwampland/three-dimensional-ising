@@ -1,0 +1,22 @@
+id: astra-e-polynomial-tilt-energy-comparison-obstruction
+kind: conclusion
+title: A cubic polynomial tilt can destroy the original pair-comparison control
+claim: For four independent fair spins, p=σ1σ2σ3+aσ1σ2σ4 has p²/Ep²=1+cσ3σ4, c=2a/(1+a²)>0, introducing a pair coupling not dominated by original J=0; the raw Hessian still cancels exactly to zero. For five spins, p=σ1σ2σ3+aσ1σ4σ5 produces 1+cσ2σ3σ4σ5, a full-support non-pair law with all off-diagonal two-point correlations zero but Cov(σ2σ3,σ4σ5)=c. Applying the zero-field energy comparison after this tilt with original J=0 is invalid. Both original independent-spin raising commutators are zero; these are not counterexamples to a true raising bound or lower bounds on the fifth-correction cardinality cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/signed-raising-bound-and-polynomial-tilt-obstruction.md#4-exact-third-layer-witnesses-against-polynomial-tilting
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md
+  note: Complete nonauthor SR1–SR19 PASS; observed-marginal first-layer, fully observed reciprocal and polynomial/pinning obstruction scopes remain distinct.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/signed-raising-bound-and-polynomial-tilt-obstruction.md#4-exact-third-layer-witnesses-against-polynomial-tilting
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/signed-raising-bound-and-polynomial-tilt-obstruction.md#4-exact-third-layer-witnesses-against-polynomial-tilting
+  note: Excludes silently applying the original signed/positive pair-energy comparison after the p² tilt with unchanged comparison graph; actual raising bounds are not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

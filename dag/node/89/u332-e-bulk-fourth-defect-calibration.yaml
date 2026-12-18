@@ -1,0 +1,26 @@
+id: u332-e-bulk-fourth-defect-calibration
+kind: conclusion
+title: All-scale calibration of the original fourth defect
+claim: For the calibrated reveal score S_N(α)=6r_N^{−3}α^{−3}𝔊_N^R(α), |S_N(α)−B_N²|≤C(αB_N²+ε_N/α+B_Nd_N/α²) (BG25). At α_N=N^{−1/6}, the error is at most C N^{−1/6}, and its dN/N integral from N₀ is at most C N₀^{−1/6} (BG26–28). A positive tail lower bound for this score is equivalent to one for the original B_N; neither is proved. The expected physical reveal count is comparable to α/d_N. At each fixed scale and 0<α≤1/3, the corresponding Gaussian cubic gain is strictly positive and comparable to α³B_N². The absolute approximation error does not supply a relative error bound when the original amplitude B_N may vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md#7-all-scale-calibration-physical-cost-and-remaining-amplitude
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md#4-exact-resolvent-and-self-source-fourth-signal
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-bulk-gaussian-reveal-calibration.md
+relation_list:
+- type: use
+  target_id: u332-e-all-scale-cubic-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md#7-all-scale-calibration-physical-cost-and-remaining-amplitude
+  note: §1/§5 采用 AL16–21 的 Bernoulli 条件累积量计算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md#7-all-scale-calibration-physical-cost-and-remaining-amplitude
+  note: §1 采用有限 Gaussian resolvent/cubic 代数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

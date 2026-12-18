@@ -1,0 +1,21 @@
+id: defect-long-odd-chain-source-scale-gap
+kind: question
+title: Source-scale control of long odd chains
+claim: In the unchanged source-excluding thermal shell enlarged by \(O(\log R)\), total-odd occupation exceeds \(c\log R/\tau_R\) with probability \(1-O(R^{-2})\), and it can include attached vacuum odd components. The even-component cardinality estimate controls every even bridge at logarithmic scale, but neither result controls the number or macroscopic organization of long odd chains, compares the new contact scale with \(R\), or proves source-scale tightness.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+topic_list:
+- defect
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-profile-odd-occupation.md#fixed-law-and-exact-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+  note: 'Next estimate, paragraph 9: the source uses this result to delimit the remaining estimate.'
+- type: refer
+  target_id: defect-even-component-logarithmic-size
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+  note: 'Next estimate, paragraph 9: the source uses this result to delimit the remaining estimate.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u3310-iid-fourth-deficit-response-scale
+kind: conclusion
+title: The fourth-deficit scale calibrates iid deletion loss
+claim: For the complete Gaussian at fixed 0<β_*≤β_c, let ε_*=−κ₄(U_w)/V_*² and L_R=R⁵ε_*^{2/3}/V_*. The adopted IT bound and actual attenuation give A_R^iid(u)≤max{√(ε_*/ε₀),[1+c h_{β_*}(u)/L_R]^{−3/7}}, h_β(u)=β−atanh(e^{−u/3}tanhβ). Under IID15's small-deficit and small-L_R conditions, u_R=B_{θ,β_*}L_R yields A_R^iid(u_R)≤θ<1. Vanishing deficit alone supplies no rate for L_R.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#5-the-sufficient-deletion-intensity-and-the-true-source-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#1-exact-independent-dilution-conclusion
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch28-iid-dilution-review.md
+relation_list:
+- type: use
+  target_id: u3310-iid-variance-attenuation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#1-exact-independent-dilution-conclusion
+  note: IID5 composes IID2 with the already proved IT3 theorem.
+- type: use
+  target_id: u3310-integrated-homogeneous-temperature-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#1-exact-independent-dilution-conclusion
+  note: IT3–4 supply the original Gaussian temperature/deficit estimate and its constants.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

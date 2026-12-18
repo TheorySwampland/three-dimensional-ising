@@ -1,0 +1,55 @@
+id: base-covariance-only-rotation-ward
+kind: conclusion
+title: A covariance-only rotation defect vanishes
+claim: |-
+  There is also a consequence that does not assume convergence of the full field law. Suppose only that the covariance of the problem's prescribed pure-power fields \(\Phi_a\), at a fixed \(\Delta\in(1/2,1)\), converges as \(a\downarrow0\) for every pair of Schwartz tests to a finite nonzero covariance form. The homogeneous covariance bridge and mirror radiality identify that covariance with \(A|x-y|^{-2\Delta}\). The uniform variance and pairing bounds give tightness and convergence of all moments along any convergent field subsequence by the compactness theorem.
+
+  Every such field limit therefore has the same global contact-free covariance and satisfies the present theorem. Consequently, for every fixed \(m\), rotation \(R\), and real Schwartz tests \(f_1,\ldots,f_m\), putting \(f_j^R(x)=f_j(Rx)\) gives
+
+  \[
+  \lim_{a\downarrow0}
+  \left(
+  \mathbb E\prod_{j=1}^m\Phi_a(f_j^R)
+  -
+  \mathbb E\prod_{j=1}^m\Phi_a(f_j)
+  \right)=0.
+  \tag{21}
+  \]
+
+  If this failed, a sequence with a nonzero defect would have a further convergent field subsequence; its moment convergence and rotation-invariant limit would force the defect to vanish, a contradiction. This proves a rotation identity at every fixed moment order under full covariance convergence. It does not show that different subsequential field laws have identical moments or that the full field limit exists.
+
+  \[
+  \lim_{a\downarrow0}
+  \sum_{i=1}^m
+  \mathbb E\left[
+  \Phi_a(B_af_i)\prod_{j\ne i}\Phi_a(f_j)
+  \right]=0.
+  \tag{22}
+  \]
+
+  Both (21) and (22) also hold with the corresponding joint cumulants in place of joint moments, because each fixed cumulant is a finite polynomial in lower moments. The fourth-order signed current cancellation in the cited note remains a consequence, now within an all-order hierarchy of tested rotation identities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#a-covariance-only-rotation-defect
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#review
+relation_list:
+- type: use
+  target_id: base-higher-rotation-bootstrap
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#a-covariance-only-rotation-defect
+  note: 每个紧性子序列的极限均欧氏不变。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/homogeneous-spectral-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#a-covariance-only-rotation-defect
+  note: 纯幂协方差识别。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#a-covariance-only-rotation-defect
+  note: 由协方差界提取全矩收敛子序列。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

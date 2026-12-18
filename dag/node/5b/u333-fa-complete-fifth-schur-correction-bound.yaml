@@ -1,0 +1,25 @@
+id: u333-fa-complete-fifth-schur-correction-bound
+kind: conclusion
+title: The full fifth Schur step retains and pays the cubic correction
+claim: On the original full good mask, put Y₁=X−P_(≤1,B)X, u₃=P_(≤3,B)X−P_(≤1,B)X and Δ₃,B=‖u₃‖². With the actual Appell polynomial A_S, the exact fifth response is r_(5,S)=κ₆(Y₁,σ_S)−⟨u₃,A_S⟩ (QF28). The full lower-degree Schur bound and synthesis norm give Δ₅,B≤2c⁻⁵[Σ_(|S|=5)κ₆(Y₁,σ_S)²+a₅Δ₃,B], c=2⁻⁷e^(−12β_c), a₅=120g₀⁻⁵ with g₀=1−q₀>0 the full good-mask heat-bath gap (QF29). This pays the correlated cubic correction by the actual cubic gain without assuming regression coefficient signs; it does not give an alpha-fifth bound on that correction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#6-then-remove-every-cubic-feature-exact-fifth-schur-step
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#4-the-full-good-mask-gap-and-the-credited-appell-norm-bound
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-quintic-budget.md
+relation_list:
+- type: use
+  target_id: u333-fa-all-degree-schur
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#6-then-remove-every-cubic-feature-exact-fifth-schur-step
+- type: use
+  target_id: u333-fa-appell-layer-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#9-attribution-exact-source-identities-and-remaining-degree-gap
+  note: QF19–QF22 explicitly adopt AP5–AP9 full synthesis norm, retaining AP authorship and the separate AP review.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

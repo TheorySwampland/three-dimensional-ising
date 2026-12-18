@@ -1,0 +1,19 @@
+id: u332-e-flat-dlr-score-intensity-floor
+kind: conclusion
+title: A sparse-site bound makes the DLR covariance sum positive
+claim: For D_x=σ_x−tanh(β_cΣ_(y∼x)σ_y) in the prescribed free critical cubic state, put v_*=sech²(6β_c), q_*=(1+exp(12β_c))⁻¹ and s_D=Σ_zE[D_0D_z]. Selecting 4ℤ³ sites whose neighbors remain inside a large cube gives Var(Σ_(y∈Λ_L)D_y)≥#selected·v_*q_*²⁴/16 and therefore s_D≥v_*q_*²⁴/1024>0 ((10)–(11)). This flat-weight positivity certificate uses no critical covariance decay or spin scaling premise; the separate support-uniform signed-weight coercivity proof remains distinct.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dlr-score-stein-and-sources.md#1-exact-single-site-calculus-and-contact-covariance
+topic_list:
+- moment
+verification:
+  status: no_check
+relation_list:
+- type: refer
+  target_id: u332-e-dlr-score-coercivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dlr-score-stein-and-sources.md#11-independent-audit-of-score-coercivity-and-scalar-drift
+  note: The source expressly distinguishes its alternative flat-weight positivity proof from the separately audited stronger signed-weight coercivity theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

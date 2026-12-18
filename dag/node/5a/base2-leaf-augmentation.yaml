@@ -1,0 +1,69 @@
+id: base2-leaf-augmentation
+kind: conclusion
+title: Exact transformation under source-bearing leaves
+claim: |-
+  Let the core H carry integer source weights `k_i>=0`, not all zero. Hidden zero-source core vertices remain present. Define
+
+  \[
+  n=\sum_i k_i,\quad Y=\sum_i k_i\sigma_i,\quad
+  U=\mathbb E_HY^2,\quad D=-\kappa_{4,H}(Y),\quad
+  F_i=\sum_jG_H(i,j)k_j,
+  \]
+
+  and let `delta=D/(2U^2)` and A denote the core source quantities. At every core vertex i attach `k_i` distinct leaves, each by one edge with `t=tanh K in [0,1)`. Put unit source weight on every leaf and zero source weight on every core vertex in the enlarged graph. Thus the same leaf source is used in both endpoint pairs.
+
+  Write
+
+  \[
+  r=t^2,\quad V=n(1-r)+rU,\quad
+  \eta=\frac{rU}{V},\qquad
+  X=\sum_i k_i(F_i-1)^2.
+  \tag{2}
+  \]
+
+  At zero external field, summing out the leaf spins multiplies the core partition function by a constant. Hence the core Gibbs marginal, and all core quantities just defined, remain exactly the original ones.
+
+  **Proposition 1.** The enlarged leaf-source model satisfies
+
+  \[
+  \boxed{
+  D_{\mathrm L}=r^2D+2(1-r)[n(1-3r)+4rU],
+  \qquad
+  \delta_{\mathrm L}
+   =\eta^2\delta+
+   \frac{(1-r)[n(1-3r)+4rU]}{V^2}.
+  }
+  \tag{3}
+  \]
+
+  Its augmentation correction is exactly
+
+  \[
+  \boxed{
+  A_{\mathrm L}-\delta_{\mathrm L}
+   =\eta^2(A-\delta)
+     +\frac{2r^2(1-r)}{V^2}X.
+  }
+  \tag{4}
+  \]
+
+  For `t>0`, its marked augmented component reaches the core with probability eta. Conditional on reaching it, the projected core component has precisely the original core law `Q_k`. Every component not reaching the core is a singleton leaf, with probability `(1-r)/V` for each specified leaf.
+
+  The repeated-label estimate D≥12X+2U further yields A_L/δ_L≤A/δ+(1−t²)/3. Thus a single arbitrarily large attached leaf layer cannot produce unbounded ratio amplification. It does not control infinitely many successive layers or establish a universal coefficient-two comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/cyclic-augmentation.md#exact-transformation-under-source-bearing-leaves
+- research/critical-3d-ising-conformal-limit-2/msg/cyclic-augmentation.md#the-additional-correction-cannot-grow-arbitrarily-in-one-layer
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/cyclic-augmentation-review.md
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/articulation-current-transfer.md
+  note: 叶计算为既有一顶点组合规则的明确特化
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-structured-loop-bound
+kind: conclusion
+title: 固定坐标曲面复形上闭 loop 的一对数界
+claim: 原临界模型闭 dual Z2 链 γ 位于固定有限坐标 cubical 2-complex K 的任意整数伸缩细网格上，则 F(γ)=O_K(ℓ log(2+ℓ))，常数不依赖伸缩且无需同调限制。三共点坐标平面、一个连接平面加任意多平行叶平面有统一更小常数；O(ℓ) plaquette filling 的局部修改保持参考长的界，不能只凭 Hausdorff 接近。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/structured-loop-bound.md
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/structured-loop-bound.md
+  note: 规范化 disorder composition 汇总平面链成本，并控制任意 admissible signed 背景。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/structured-loop-bound.md
+  note: 采用平面 prism 自由能估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

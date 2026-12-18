@@ -1,0 +1,30 @@
+id: u333-fa-actual-plane-raw-gram-degeneration
+kind: conclusion
+title: Raw linear–cubic Gram degeneration in the actual critical model
+claim: For the original critical free-box Ising state, the raw Gram of all observed linear and distinct cubic monomials has λ_min≤C log(e+R)/R² on the deterministic planar sets B_R, uniformly for containing boxes (RG8). For the exact independent mask π_a,z=1−exp[−αc²a^{2−s}ρ(az)], fixed s∈(1,2), a mask event of probability at least 1−exp(−c₄a^{2−2s})−exp(−c₅a^{−s}) has λ_min≤Ca^{2s−2}log(e+a⁻¹) (RG14). Thus the raw inverse is not bounded in probability. Fixed-mesh passage gives the same conclusion in the infinite critical state. Highest-degree Schur coercivity and normal-ordered inverse bounds remain compatible.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-plane-raw-gram.md#5-high-probability-degeneration-for-the-exact-sparse-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-plane-raw-gram.md#1-model-and-the-precise-intermediate-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-plane-raw-gram.md#3-deterministic-planar-counterexample-in-actual-free-boxes
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-plane-raw-gram.md#4-the-actual-sparse-mask-contains-many-observed-edges
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-plane-raw-gram.md#6-why-this-does-not-contradict-a-normal-ordered-inverse-bound
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-plane-raw-gram.md
+  note: RG1–RG16; the reviewer had earlier checked the deterministic construction.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-plane-raw-gram.md#1-model-and-the-precise-intermediate-statement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-plane-raw-gram.md#5-high-probability-degeneration-for-the-exact-sparse-experiment
+  note: A size-independent lower eigenvalue, or an inverse bounded in probability, for the complete raw linear–cubic Gram in its canonical un-normal-ordered coordinates.
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/top-degree-coercivity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-plane-raw-gram.md#6-why-this-does-not-contradict-a-normal-ordered-inverse-bound
+  note: The highest-degree Schur bound and possible normal-ordered inverse remain compatible with raw Gram degeneration.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: astra-e-conditional-local-window-field-transfer
+kind: conclusion
+title: The selected local thermal window preserves existing field limits
+claim: In the prescribed critical free state, take a fixed smooth source f≥1 on [−2,2]³ supported in [−3,3]³, with M_N normalized by (N³χ_N)^(−1/2), original variance V_N, and ε_N=(3V_N²−EM_N⁴)/V_N²→0. On selected scales assume χ_r≤C₀χ_N(r/N)^a for 1≤r≤N with 3/2<a<2 and χ_6N≤C₁χ_N. For a deterministic 0≤b_e≤1 on bonds inside D_N, let Q_* bound (2N)³χ_N^(−2)max_{i∈D_N}Σ_{j∈D_N}G(i,j)², fix 0<η<1/8 and set κ_*=6(1+√Q_*), 0<γ<1 and T_N=(γ/κ_*)log log(1/ε_N). Under the same selected-scale signed-window premises and repaired finite comparison, any fixed smooth probes supported in the plateau admit a common coupling with total normalized mean-square cost ≤Cε_N^(1/4−η). Cell-smoothed cutoff fields have the corresponding local H^(−s) squared-distance bound for s>3/2; existing subsequential local field limits and fixed mixed moments are preserved. An externally random profile is conditioned on before fresh spin sampling; adaptation to the same spin realization is outside the statement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/free-state-local-thermal-window.md#3-conditional-free-state-conclusion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-clock-registry-scope-revised.md#5-what-signed-windows-means-and-exactly-what-remains-conditional
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/free-state-local-thermal-window.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fourth-clock-registry-scope.md#1-frozen-versions-and-correction
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fourth-clock-registry-scope.md#5-fc7fc10-and-the-legacy-implication-boundaries
+  note: The independent review passes the revised FC1–FC10 memorandum after the explicit FC8 range correction 0<ε<1, and checks the identified legacy fourth-order steps and implication boundaries. It does not recertify every primary theorem, historical computation, general CJN7, sixth-sign theorem or critical-scale premise.
+relation_list:
+- type: refer
+  target_id: astra-e-conditional-local-signed-thermal-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/free-state-local-thermal-window.md#3-conditional-free-state-conclusion
+- type: use
+  target_id: defect-signed-energy-product-ursell
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-clock-registry-scope-revised.md#5-what-signed-windows-means-and-exactly-what-remains-conditional
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

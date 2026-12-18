@@ -1,0 +1,23 @@
+id: u3310-partial-parity-saturation-finite-budget
+kind: conclusion
+title: Partial parity saturation bounds loss with an explicit coefficient tail
+claim: For finite removed K in the original cubic model, let H=E\K and let F be a deterministic family of feasible parity labels containing ∅. Set d_F=Σ_(B∈F)t^|B|, T_F=d_K−d_F and C_K^F(z)=φ_H(S_H(z)|every F-label saturated)−φ_HS_H(z). For z≥0 summable supported in one deterministic H-component, 0≤G_E(z,z)−G_H(z,z)≤C_K^F(z)+(T_F/d_F)Q(z), Q(z)=‖z‖₁²−‖z‖₂². Minimizing these costs together with the genuine all-repair-open cost gives a source-monotone budget B_K no larger than either full-saturation budget. The family is selected before fresh FK; its coefficient law is not the actual vacuum law. A finite square shows strict improvement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#2-feasible-labels-and-positive-conditioning-events
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#4-partial-saturation-comparison-and-finite-optimization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#8-exact-finite-calibration-strict-reduction-is-possible
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-fk-saturation-upper-increments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#4-partial-saturation-comparison-and-finite-optimization
+  note: PPS retains the same genuine CWC full-saturation and all-repair-open options, adding partial-family coefficient tails.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

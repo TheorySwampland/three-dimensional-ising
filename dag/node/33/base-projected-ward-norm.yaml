@@ -1,0 +1,23 @@
+id: base-projected-ward-norm
+kind: conclusion
+title: Strong L² limit of the projected Ward score
+claim: Suppose (X_k,U_k) converges jointly in law and {|U_k|²} is uniformly integrable. For fixed η>0, the Gaussian-smoothed weighted score q̄_k/√p̄_k converges strongly in L². For the Ising sequence, joint field and moment convergence and fourth-moment control give q_a/√p_a→q/√p in L², with q=−div j and I_(a,η)→∫(div j)²/p<∞. No Euclidean rotation or conformal invariance is used. For fixed Gaussian noise η and a fixed finite probe family, H_a=U_a·G/η+R_a with ||R_a||₂≤Ca^(3−2Δ), and the projected norm has the stated uniform second-moment bound. In the field limit its zero norm is equivalent to the cylinder, characteristic-function and polynomial Ward identities, for one and hence every fixed positive η. For polynomials, |E[W_aP(X_a)]|≤(E[(e^(−η²Δ_z/2)P)(Z_a)²])^(1/2)I_(a,η)^(1/2); the converse after convergence uses Ising exponential moments. Neither fixed-noise boundedness nor this equivalence proves symmetry.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#limit-theorem
+- research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#ultraviolet-bound
+- research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#what-vanishing-means
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#remaining-estimate-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md#limit-theorem
+  note: 采用精确有限自旋翻转得分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

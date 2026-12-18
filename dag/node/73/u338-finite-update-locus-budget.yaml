@@ -1,0 +1,26 @@
+id: u338-finite-update-locus-budget
+kind: conclusion
+title: The finite update locus controls response for every elapsed time
+claim: For A=V(J), the source square away from A is outside-J measurable, so B_{K,J,T}≤φ_EQ_A^E≤V for every T≤∞ (FU13–14). The rooted bound Eφ_E M_u²≤√3F(u)√V gives B/V≤min{1,√3∑_{u∈A}F(u)/√V}≤min{1,√3|A|/√n_eff} (FU17–18). For preselected finite J(h) under unchanged histories, this cap averages without count moments. In the original Gaussian, |V(J_N)|/√N→0 in ν_N probability forces the chosen finite-update mean to vanish for arbitrary running times (FU22–23); a positive mean δ requires original locus-profile mass ≥δ√V/(2√3) on probability ≥δ/2 (FU24). This does not upper-bound the whole response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/finite-update-response-kernels-and-locus-budget-batch-48.md#3-the-update-locus-controls-every-elapsed-time
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/finite-update-response-kernels-and-locus-budget-batch-48.md#4-original-history-and-all-real-gaussian-consequences
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-finite-update-response-kernels-and-locus-budget-batch-48.md
+relation_list:
+- type: use
+  target_id: u338-finite-conditional-response-matrix
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/finite-update-response-kernels-and-locus-budget-batch-48.md#3-the-update-locus-controls-every-elapsed-time
+  note: FU13–14 use the same unchanged exterior and finite source-square decomposition.
+- type: use
+  target_id: u338-pinned-prefix-quadratic-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/finite-update-response-kernels-and-locus-budget-batch-48.md#4-original-history-and-all-real-gaussian-consequences
+  note: FU22 explicitly adopts PB25–31’s paid n_eff,N≥c_eff N source normalization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

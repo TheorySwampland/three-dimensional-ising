@@ -1,0 +1,20 @@
+id: u332-l-fk-cut-only-cost
+kind: conclusion
+title: Exact FK completion-cost interpolation on root cut edges
+claim: For fixed K in the positive root-set support, keep all internal K couplings and multiply only its full-lattice cut edges by u while crossing B_T couplings carry tβ_c. Common-edge couplings are utβ_c, with u derivative tβ_c. The finite identity is L_(B_T)^H(K)=β_cN_T(K)+∫₀¹∫₀¹Σ_(e∈∂_EB_T)Σ_(f∈∂_EK)β_cJ_f(t)Cov_(H,t,u;K)(τ_e,τ_f) du dt (NBB9). For fixed T,K the free outer limit gives L_T(K)=β_cN_T(K)+C_T(K), C_T≥0 (NBB10). The original-G cut-edge majorant satisfies 0≤L_T(K)≤B_T^cut(K) (NBB12), using a smaller edge list than all incident edges.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md#2-the-exact-cut-edge-interpolation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fk-cut-edge-response-and-boundary-density.md
+relation_list:
+- type: use
+  target_id: u332-l-fk-completion-laplace-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md#2-the-exact-cut-edge-interpolation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

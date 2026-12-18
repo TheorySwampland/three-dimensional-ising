@@ -1,0 +1,27 @@
+id: astra-e-native-parity-saturation-budget
+kind: conclusion
+title: Native saturation is completely alternating and has a shared-background budget
+claim: For an independent original sourceless parity graph η, F(A)=E_ηℓ(sat_ηA)=Q_native(C∩A≠∅) is normalized, increasing, and completely alternating. For k iid original native seeds, all independent of the same η, b_k=E[1−(1−r(C))^k] and (2/3)δ≤b₁≤b_k≤1−(1−δ)^k≤min{1,kδ}. This concerns one shared saturation background and does not repair arbitrary successive-deletion or weakened-coupling bounds. With θ=E r and q₂=E r², the same independent-background experiment has b_k≥kθ²/[θ+(k−1)q₂], interpreted as zero when θ=0. Raw deletion need not be submodular. An η-adaptive seed fails the stated independent-background identity, so this result does not supply arbitrary adaptive-history or weakened-coupling defect domination.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-parity-saturation.md#2-complete-alternation-after-saturation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-parity-saturation.md#3-iid-native-seeds-in-one-shared-background
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-parity-saturation.md#4-two-exact-scope-guards
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-native-parity-saturation.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-parity-saturation.md#2-complete-alternation-after-saturation
+  note: Proposition1 native vacancy identity。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-parity-saturation.md#2-complete-alternation-after-saturation
+  note: 完整同源 pairing 给 2δ/3≤θ≤δ。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

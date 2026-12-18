@@ -1,0 +1,21 @@
+id: astra-l-bounded-pool-weak-prediction
+kind: conclusion
+title: Quadratic prediction at a bounded pool gate
+claim: In the unchanged original experiment, put X=W_E/λ and j_L=j1_{X≤L}, with 0≤j≤B. For every finite B,L and deterministic α≥0, QPE7 gives E_j,L(α)≤Bα²L²[√f(s)+2√2√f(t)]²≤Bα²L²(1+2√3)²f(s), where s=υ+δ, t=3υ/2+δ and f(x)=x[1+2log(96/x)]. No positive-mass premise is needed. Fixed B,L and s_R→0 imply E_j,L(α_R)/α_R²→0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md#1-original-experiment-and-theorem
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p64-prediction-at-weak-observation-strength.md
+relation_list:
+- type: use
+  target_id: astra-l-original-pool-optimal-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md#1-original-experiment-and-theorem
+  note: QPE16、18–19 采用 P62 的分量对后验展开及精确 source bias 支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

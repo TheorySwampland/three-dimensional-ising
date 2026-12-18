@@ -1,0 +1,32 @@
+id: defect-charge-stopping-core
+kind: conclusion
+title: Charge-stopping core for the original four-profile law
+claim: |-
+  Retain the four original nonzero nonnegative smooth profiles with disjoint compact supports, their weights and the prescribed critical nearest-neighbor free state. In a finite free graph, reveal edges from the first residual charge q=p+div(r|F) mod 4, using fixed vertex and edge orders, and stop when q=0. The complete record includes queried zero residues. Its active vertex set A is connected and satisfies {x₁,…,x₄}⊂A⊂K_sk⊂K, F⊂{e:e∩A≠∅}, U=V(F)⊂𝒩₁(A), |U|≤7|A| and |F|≤6|A|. The core can contain cycles and depends on the fixed query rule.
+
+  Conditional on the complete finite-volume record α, including queried zero residues, r restricted to H=G∖F has the unrestricted vacuum residue-flow law ν_H^0. In the actual critical law, D=d_H^(∞)(K,A) satisfies P_(R,crit)(D≥L|α)≤min{1,84K_*|A|/L} for L≥2. The exact full-component support kernel remains explicitly finite-volume; the conditional point and radius bounds hold critically. The size of A remains uncontrolled, so source-scale tightness is not established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#fixed-law-and-stopping-rule
+- research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#exact-vacuum-remainder
+- research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#conditional-excursion
+- research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#verification-and-remaining-problem
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/charge-stopping-core-review.md
+  note: 有限抽样 kernel 的 actual-file 检查。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md
+  note: 采用精确 charged-flow 与原端点权重。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#a-free-graph-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md
+  note: 条件 excursion 使用恢复至完整盒后的 diagonal screen。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: u337-pk-independent-gaussian-residual
+kind: conclusion
+title: 原非线性余量的独立 Gaussian 极限
+claim: 在 H2＋G 下，令 N_a=E[U_a|B]−P_LU_a，Z_a 为已审 LS 的显式线性 decoder。则对每个固定有限 smooth trace 向量 Y_a，(N_a,Y_a)⇒(N,Y)，E N_aN_aᵀ→R=C−L，N∼N(0,R) 独立于 (Z,Y)。源线性独立时 R≻0；likelihood 分解为独立的 exp(uᵀZ−uᵀLu/2) 与 exp(uᵀN−uᵀRu/2)。只声称残差 law 与二矩，不额外声称全部高矩。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#9-固定光滑迹的联合极限与独立-gaussian-余量
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
+  note: 冻结 v1，PK48–PK50；固定有限 trace 的独立性及残差二矩。
+relation_list:
+- type: use
+  target_id: u337-pk-joint-trace-kernel-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#9-固定光滑迹的联合极限与独立-gaussian-余量
+  note: 原非线性余量段采用 PK-F 与 decoder 的一致 L² 尾截断。
+- type: use
+  target_id: u337-e-optimal-microscopic-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#9-固定光滑迹的联合极限与独立-gaussian-余量
+  note: 明确采用 LS33–LS36 decoder 近似。
+- type: use
+  target_id: u337-e-macroscopic-nonlinear-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#9-固定光滑迹的联合极限与独立-gaussian-余量
+  note: 正余量与 strict signed 结论归 LS39–LS44。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

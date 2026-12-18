@@ -1,0 +1,27 @@
+id: u332-l-vertex-hole-parity-matching
+kind: conclusion
+title: 完整顶点洞的 touch 加奇偶匹配下界
+claim: 有限齐次自由铁磁图中，完整顶点删去损失 Δ_C=T_C+d_C，T_C 保留所有触及洞的有序源对；将 peer PM 真正边删除匹配定理施于 f1_{Cᶜ} 得 T_C+M_C≤Δ_C，其中 M_C 是真实辅助匹配的条件均值。固定洞、完整 ℓ¹ 源及原次临界 current 行可传递，不能用一次辅助匹配样本替代 M_C。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-current-deletion-parity-matching-bridge.md#1-finite-graphs-full-vertex-deletion-and-the-exact-touch-term
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-current-deletion-parity-matching-bridge.md#3-exact-alignment-with-the-surviving-pair-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-current-deletion-parity-matching-bridge.md#4-fixed-holes-in-the-actual-infinite-free-state
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-current-deletion-parity-matching-bridge.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-current-deletion-parity-matching-bridge.md#1-finite-graphs-full-vertex-deletion-and-the-exact-touch-term
+  note: 采用 PM1–20 原 FK 插入密度、奇偶簇匹配定理；不重新登记 peer 定理。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-current-deletion-parity-matching-bridge.md#1-finite-graphs-full-vertex-deletion-and-the-exact-touch-term
+  note: 采用 EFNR3、22 完整源 touch 分解与固定次临界 passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

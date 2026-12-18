@@ -1,0 +1,23 @@
+id: u332-e-centered-scale-forcing
+kind: conclusion
+title: Centered scale forcing and its limitation
+claim: For the original variance-normalized Gaussian source, ∂_τδ_N=2⟨s_N,g_N⟩ with g_N=Q_{f_N}P_{f_N}1 (AC20). The positive compressed block gives ‖g_N‖²≤δ_N/2 and |∂_τδ_N|²≤4δ_N⟨s_N,T_{f_N}s_N⟩≤2δ_N‖s_N‖² (AC20b). This bounds the variation speed of √δ_N where δ_N>0, rather than giving infinite-scale integrability. The bounded compressed Poisson solution supplies no scale transition, telescoping identity or integrable forcing.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/centered-endpoint-contraction.md#5-why-this-is-not-yet-a-scale-convergence-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-centered-endpoint-contraction.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-frontier-review.md#endpoint-compression
+  note: The review explicitly checks the centered additive compression, endpoint resolvent/forcing and signed radial equation, and keeps the full-pair negative direction outside the protected additive subspace.
+relation_list:
+- type: use
+  target_id: u332-e-centered-endpoint-compression
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/centered-endpoint-contraction.md#5-why-this-is-not-yet-a-scale-convergence-estimate
+  note: AC20b 使用正压缩 AC16。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

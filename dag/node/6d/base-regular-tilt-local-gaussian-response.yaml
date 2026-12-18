@@ -1,0 +1,76 @@
+id: base-regular-tilt-local-gaussian-response
+kind: conclusion
+title: Uniform local Gaussian response under continuum tilts
+claim: |-
+  Fix a real \(f\in C_c^\infty\), a compact cube \(K\) containing its support, and \(x_0\in\mathbb R^3\). Let
+
+  \[
+  f_\varepsilon(x)=\varepsilon^{-3/2}f((x-x_0)/\varepsilon),
+  \qquad
+  r_\varepsilon=C_0(|f_\varepsilon|,|f_\varepsilon|).
+  \tag{27}
+  \]
+
+  With \(d=\operatorname{diam}_\infty K\) and \(I(r)=\int_{|z|_\infty\le r}C_0(z)\,dz\), the support geometry gives
+
+  \[
+  r_\varepsilon\le\|f\|_\infty^2|K|I(d\varepsilon)
+  \longrightarrow0.
+  \tag{28}
+  \]
+
+  Let \(X^h\) denote the limiting field tilted by \(e^{X(h)}\). Equations (16), (21), and (22) imply the uniform susceptibility interval
+
+  \[
+  \boxed{
+  c\|f\|_2^2
+  \le\operatorname{Var}_{X^h}X(f_\varepsilon)
+  \le c\|f\|_2^2+r_\varepsilon,
+  \qquad h\in\mathcal S(\mathbb R^3;\mathbb R).
+  }
+  \tag{29}
+  \]
+
+  The quantifier covers every real continuum background source; no sign or size bound on \(h\) is needed. Apply (22) also at each background \(h+t f_\varepsilon\), and integrate the scalar log-partition Hessian along this source line. The centered residual is uniformly sub-Gaussian with variance proxy \(r_\varepsilon\). Independence of the tilted Gaussian factor then gives, for all real \(t\),
+
+  \[
+  \boxed{
+  0\le
+  \log\mathbb E_{X^h}\exp\!\left(t[X(f_\varepsilon)-\mathbb E_{X^h}X(f_\varepsilon)]\right)
+  -\frac{ct^2}{2}\|f\|_2^2
+  \le\frac{r_\varepsilon t^2}{2}.
+  }
+  \tag{30}
+  \]
+
+  Couple the centered variable to its independent white summand. The quadratic Wasserstein distance consequently satisfies
+
+  \[
+  \sup_{h\in\mathcal S(\mathbb R^3;\mathbb R)}
+  W_2\!\left(
+  \mathcal L_{X^h}(X(f_\varepsilon)-\mathbb E_{X^h}X(f_\varepsilon)),
+  N(0,c\|f\|_2^2)
+  \right)
+  \le\sqrt{r_\varepsilon}\longrightarrow0.
+  \tag{31}
+  \]
+
+  This is a local continuum response statement after the tangent has been constructed. It remains valid for \(\varepsilon\)-dependent continuum sources of arbitrary size. It is not a uniform lattice estimate for a source growing with \(j\). For every real Schwartz source g, the regular law ν^g remains associated on nonnegative probes and its covariance has density 0≤k_g(x,y)≤C₀(x−y). The full field retains the same contact coefficient c. This is an entrywise measure bound, not positive-semidefinite operator order.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#uniform-local-response
+- research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#association-and-source-comparison
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#review
+relation_list:
+- type: use
+  target_id: base-gibbs-source-entropy-splitting
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#uniform-local-response
+  note: 采用外源 Gaussian 因子独立性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

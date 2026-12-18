@@ -1,0 +1,21 @@
+id: u332-e-occupation-laplace-measurable-dirichlet-factor
+kind: conclusion
+title: An actual occupation Laplace law forces a Dirichlet form on a measurable factor
+claim: Let 0≤K≤I be a real self-adjoint operator on L²(R²,dx), h∈L² strictly positive almost everywhere, and assume an actual finite positive random Radon measure has Laplace functional 1−⟨√g h,(I+√gK√g)⁻¹√g h⟩ for every nonnegative bounded continuous g. Compactness and an integral kernel are not assumed. Then h∈Ran K^(1/2), Eμ(dx)=h²dx, and P(μ=0)=1−||K^(−1/2)h||². With U f=hf and Π the projection onto (ker K)⊥, U⁻¹ΠU is conditional expectation onto a relatively complete measurable factor Σ₀. On L²(Σ₀,h²dx), E(f)=||K^(−1/2)(hf)||² with its square-root range domain is a dense closed Dirichlet form, E≥||f||², 1 has energy 1−p₀, and E(1,f)≥0 for nonnegative finite-energy f. The Ising application needs the same NKO defect-zero branch; no locality, regularity, process realization or L² vector K⁻¹h follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupation-laplace-dirichlet-factor.md#1-statement-and-its-original-model-input
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-occupation-laplace-dirichlet-factor.md
+  note: Opening complete ICM1–ICM34 pass; the abstract nullspace/noncompact setting and conditional Ising application remain separate.
+relation_list:
+- type: refer
+  target_id: u333-fi-pmf-faithful-plane-dirichlet-form
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupation-laplace-dirichlet-factor.md#1-statement-and-its-original-model-input
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

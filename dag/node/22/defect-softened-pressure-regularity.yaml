@@ -1,0 +1,25 @@
+id: defect-softened-pressure-regularity
+kind: conclusion
+title: C² regularity of the softened-seam pressure
+claim: For the canonical softened straight row with coupling β(2t−1), t∈[0,1], the susceptibility χ(t)=C_t(0)+2∑_(j≥1)C_t(j) converges uniformly and is continuous. The pressure satisfies p∈C²([0,1]), p″=4β²χ, c_β≤χ≤χ_*, and both finite-width and actual finite-segment pressures converge in C². Also ∫₀¹χ(t)dt=a_β/β and −2β²χ_*t(1−t)≤p(t)≤−2β²c_βt(1−t).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md#regularity-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/softened-pressure-regularity-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md#regularity-theorem
+  note: 统一有符号能量比较给 susceptibility 可和控制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-shift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md#regularity-theorem
+  note: 采用实际压力构造与 C¹ 几何对称。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

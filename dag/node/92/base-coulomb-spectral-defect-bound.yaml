@@ -1,0 +1,54 @@
+id: base-coulomb-spectral-defect-bound
+kind: conclusion
+title: A quantitative Coulomb covariance bound
+claim: |-
+  Strict positivity and continuity on intermediate compact intervals therefore supply \(a_\lambda>0\) with
+
+  \[
+  d_\lambda(m)\ge a_\lambda\min(m,1).
+  \tag{13}
+  \]
+
+  In particular,
+
+  \[
+  c\le\frac{D_\lambda}{1-\lambda^{-2}},
+  \qquad
+  w([b,\infty))\le
+  \frac{D_\lambda}{a_\lambda\min(b,1)}
+  \quad(b>0).
+  \tag{14}
+  \]
+
+  For a signed Radon measure \(\eta\), write
+  \(\|\eta\|_{-4}=\int(1+|x|)^{-4}\,d|\eta|(x)\).
+  There is an absolute finite constant \(A\) such that
+
+  \[
+  \|\mu_m-\mu_0\|_{-4}\le A\min(m,1).
+  \tag{15}
+
+  \[
+  \boxed{
+  \|C_\mu-C_{\mathsf G}\|_{-4}
+  \le B_\lambda D_\lambda(\mu).
+  }
+  \tag{16}
+  \] For a fixed positive-half-space compact test g and positive-half-space polynomial A, the reflected Laplacian norm is ≤B_λL_gD_λ and |E[(ΘY(Δg))A]|≤sqrt(B_λL_gD_λ)||A||_OS. This is O(sqrt D_λ) for fixed A, not a small ordinary variance. Fixed-test lattice comparisons are only asymptotic and do not assert total-variation convergence of atomic lattice covariances to a continuous density.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#a-quantitative-covariance-bound
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#remaining-normalization-problem-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#a-quantitative-covariance-bound
+  note: 采用正质量谱表示与 Yukawa 混合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

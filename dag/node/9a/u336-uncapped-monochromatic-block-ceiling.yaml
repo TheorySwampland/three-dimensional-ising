@@ -1,0 +1,25 @@
+id: u336-uncapped-monochromatic-block-ceiling
+kind: conclusion
+title: 固定 corridor 下 uncapped block 的真实最优响应上界
+claim: UB3–22：固定原 IRM corridor，任意 pre-color 0≤j≤ξ（无需常数 cap）具有 uniform selected |U|、U² 矩；保持真正 selected posterior 后，MB 的 block 最优响应/energy 公式继续成立。若 block mass≤R，则响应/α=O_D(R^(-1/2))、energy/α²=O_D(R^(-1))，任意有限正强度适用，无相对速度假设。UB9、UB18 支付同 observer 的 density 截断通过；不声称 uniform energy 通过速率或整个池的上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-uncapped-block/uncapped-original-monochromatic-block-ceiling.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch34-uncapped-block/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-monochromatic-block-optimum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-uncapped-block/uncapped-original-monochromatic-block-ceiling.md
+  note: UB §3–4 在保留真 Bayes quotient 与 uncapped moment 后采用 MB9–17 的实际 binary block posterior/optimum。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-uncapped-block/uncapped-original-monochromatic-block-ceiling.md
+  note: UB4、UB7–9 采用 CMU 的 corridor likelihood exponent<2 与原 colored-field factorial moment。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

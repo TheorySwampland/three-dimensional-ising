@@ -1,0 +1,22 @@
+id: u335-op-sparse-complete-gain
+kind: conclusion
+title: A complete posterior bound from the actual sparse mask
+claim: For the complete original erasure gain 𝒢∞ above its maskwise optimal linear predictor, 0≤𝒢∞−𝒟_m≤V(αW/λ)^(2m+1)/(2m+1)!. Combining this with OP17 gives OP20 without a raw-degree-tail hypothesis. Fixed ε>0, m>1+3/(2ε) and α_R≤(λ_R/W_R)^(1+ε) give 𝒢∞=o(α_R³V) if δ_R→0 on the same SQ radii.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md#6-a-complete-posterior-bound-from-the-actual-sparse-mask
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md#8-复核有限校准与失败记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-review.md
+relation_list:
+- type: use
+  target_id: u335-op-growing-degree-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md#6-a-complete-posterior-bound-from-the-actual-sparse-mask
+  note: OP20 将真实 mask 基数余项与 OP17 组合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

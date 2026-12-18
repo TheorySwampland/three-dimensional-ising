@@ -1,0 +1,27 @@
+id: u336-complete-cycle-baseline
+kind: conclusion
+title: 任意有限非均匀环的完整 native 系数和外部基线
+claim: CM49–50：有限自由零场铁磁简单环、任意有限 J_e≥0、任意根与 even-even 字符，原双副本下 native 双倍耦合核的系数非负；全部原乘积 weak box 亦非负。CM51–54 将其用于固定非负源：保留原内部环的任意有限外部延伸下，native 方差≥原自由环方差/2，并可作固定环局部极限。该比较不排序任意中间外部律，不包含重叠环核心。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-complete-cycle-coefficient.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch30-review-complete-cycle.md
+relation_list:
+- type: use
+  target_id: u336-cycle-endpoint-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-complete-cycle-coefficient.md
+  note: §1 CM8 重建 GC7 的系数残差；§8 支付原十六端点。
+- type: refer
+  target_id: u336-cycle-single-lower-endpoint
+  note: 单 lower 端点是先前较弱结果，完整 CM 原稿保留其来源与版本。
+- type: refer
+  target_id: u336-articulation-baseline
+  note: B30 报告明确将 CM 的完整环 property P 与 BG 单顶点拼接组合应用；CM 本稿不以 BG 为证明前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

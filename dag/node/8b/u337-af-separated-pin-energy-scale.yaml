@@ -1,0 +1,27 @@
+id: u337-af-separated-pin-energy-scale
+kind: conclusion
+title: 分离三 pin 能量与原四源平方的同尺度比较
+claim: 假设原二点包络 G(x,y)≤C₀(1+|x−y|)^(−2Δ)，1/2<Δ<1。固定原规范 U_a(f)、实离面紧支光滑 f，三个 pin 的物理位置在固定紧集内且彼此距离≥δ>0，则 |a^(−6Δ)||N_Ka[U_a]||²−[a^(−3Δ)κ(U_a,τ_z1,τ_z2,τ_z3)]²|≤C_{f,δ}a^(2Δ)。对全部充分小实网格及该分离紧集内三元组一致。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#定理-af3分离三-pin-能量与原四源平方同尺度
+source_label: AF3
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md
+  note: AF v2，AF11–AF14；仅需两点包络，不需 G。
+relation_list:
+- type: use
+  target_id: u337-af-three-pin-four-source-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#3-宏观分离的三个-pin屏蔽误差确实低阶
+  note: AF11–AF14 明确使用 AF7 的屏蔽修正。
+- type: use
+  target_id: u337-af-four-source-current-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#3-宏观分离的三个-pin屏蔽误差确实低阶
+  note: AF13 明确采用第5节有限 current 恒等式及固定源体积极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

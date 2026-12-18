@@ -1,0 +1,29 @@
+id: u333-fa-actual-output-chi-square
+kind: conclusion
+title: Complete countable actual outputs have two-way χ² bounds
+claim: At fixed R,t, P₀,t is the actual product-coordinate Gaussian observation law of the original critical spin state, and P_C,t uses the genuine free spin state on Z³∖C with zero signals at deleted coordinates and the same noises and rates. For the joint measures with common original geometry marginal Q_R in DX19, DX20 gives sup_{0<t≤t_*} t⁻²χ²(P₁,t‖P₀,t)≤ε_R→0 and the reverse bound when δ_R→0 on the same SQ. Coordinate subexperiments inherit the bound; no infinite-dimensional whitening is assumed. The experiment keeps the full original Gaussian spin source and bulk rates q=w_R/λ_R. DX21–DX22 additionally give the corresponding damped-likelihood-excess and independently sampled native-record added-prediction-energy bounds after Gaussian observation. The full countable output is constructed by the actual L² likelihood martingale; neither existence of the collapse branch nor a positive native lower bound is proved, and fixed natural-plane strength is outside this bulk window.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md#7-complete-countable-actual-outputs-without-infinite-whitening
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-original-current-output-chi-square.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-genuine-deletion-output-relative-entropy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md#7-complete-countable-actual-outputs-without-infinite-whitening
+  note: DO 匹配密度矩/逆矩估计。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md#7-complete-countable-actual-outputs-without-infinite-whitening
+  note: GE 提供原律静态指数尾，原稿 §5 采用。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md#7-complete-countable-actual-outputs-without-infinite-whitening
+  note: ID 的固定尺度完整组件律与有限孔洞极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

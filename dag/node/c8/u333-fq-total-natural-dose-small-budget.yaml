@@ -1,0 +1,24 @@
+id: u333-fq-total-natural-dose-small-budget
+kind: conclusion
+title: Small total natural dose has no plane-count constant
+claim: On the original SQ with the full Gaussian source and original ordered pair-source-plus-vacuum component C, let π be any finite-support probability on heights |s|≤KR, K≥1, ζ_R(u)=e^(−|u|²/(2R²)), Λ_R the original Gaussian plane norm and q_π(s,u)=π_sζ_R(u)/Λ_R. For the actual original and genuinely deleted complete Gaussian outputs, H_π−L_π=D_π+E_π≥0, where H is the normalized complete linear residual, L=E_Qe^(−tm_π), D is nonlinear-minus-linear gain and E=E_Q[e^(−tm_π)χ²(P_C,t‖P_0,t)]. With d̄_K=min{1,e^(2(K+1)²)δ_R}, 0≤H_π(t)−L_π(t)≤Ct²d̄_K^(1/68) for 0≤t≤t₀ (NDT5). Constants ignore π’s support size and copied plane count. Copies with strengths α_j aggregate exactly into total dose S=Σα_j and their weighted π, even at repeated planes sharing the same spins.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/total-natural-dose-and-growing-plane-comparison.md#2-the-small-total-dose-estimate-has-no-support-size-constant
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-total-natural-dose-and-growing-plane-comparison.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/total-natural-dose-and-growing-plane-comparison.md#7-order-credit-and-open-boundaries
+  note: The existing exact current/output and deletion-semigroup interfaces are adopted with normalized mixture geometry.
+- type: use
+  target_id: u333-fq-summable-critical-deletion-process
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/total-natural-dose-and-growing-plane-comparison.md#3-actual-complete-outputs-and-one-ray-spectral-probabilities
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

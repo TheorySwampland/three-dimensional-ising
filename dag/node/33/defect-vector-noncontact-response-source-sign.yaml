@@ -1,0 +1,29 @@
+id: defect-vector-noncontact-response-source-sign
+kind: conclusion
+title: 实际弱源 contact 减除的非随机场符号约束
+claim: 若 |t_a|^(4/3)[1+log(1/|t_a|)]^(2/3)=o(a)，实际唯一 Schwartz 源的 log partition 除 t_a² 再减 χ∑|f|²/2 沿谱子序列趋 −E_k(f)/2，实有限维紧集一致。非零 E_k 时 exp(−E_k/2) 不是中心随机分布的实 Laplace 泛函，特征源继续亦有符号障碍；不排除其他 renormalized response。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md#controlled-real-source-functional
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md#controlled-real-source-functional
+  note: 初始 source Taylor 实现。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md#controlled-real-source-functional
+  note: 绝对可和固定 mesh 真实源 Gibbs 唯一性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response.md#weak-source-after-contact-subtraction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md#controlled-real-source-functional
+  note: 式(20)明确采用独立记录的 symmetry source-window 强化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

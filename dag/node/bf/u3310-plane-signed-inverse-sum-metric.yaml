@@ -1,0 +1,21 @@
+id: u3310-plane-signed-inverse-sum-metric
+kind: conclusion
+title: Actual signed quadratic response has an inverse covariance-sum bound
+claim: For any real Z∈L² and a finite plane pair collection E, let r_e=Cov(Z,σ_iσ_j) and R its symmetric zero-diagonal matrix. The exact quadratic projection has squared norm rᵀΓ_E⁻¹r≤v_β⁻¹⟨R,T_E⁻¹R⟩_F, where T_E is (GA+AG)/2 restricted to the allowed pair space. For all distinct pairs, ⟨R,T_0⁻¹R⟩=Σ_(k,l)2|R̂_kl|²/(λ_k+λ_l)−bᵀQ⁻¹b, with Q=D*𝒯_G⁻¹D and b=D*𝒯_G⁻¹R. The actual signed covector and diagonal Schur correction remain; entrywise attachment bounds cannot be pushed through this inverse.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-nonlocal-response.md#4-the-actual-signed-variational-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-nonlocal-response.md#5-explicit-inverse-sum-and-the-diagonal-schur-correction
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-nonlocal-plane-review.md
+relation_list:
+- type: use
+  target_id: u3310-plane-pair-row-covariance-gram
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-nonlocal-response.md#4-the-actual-signed-variational-response
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

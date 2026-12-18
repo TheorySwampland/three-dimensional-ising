@@ -1,0 +1,25 @@
+id: base-coulomb-boundary-saturation
+kind: conclusion
+title: 任意 Coulomb 切线的真实半空间条件 Gaussian 饱和
+claim: 沿任意易感性规范 Coulomb 场切线，对固定正半空间紧支光滑探针向量，给定全部对侧闭半空间的真实条件均值可由固定光滑负半空间线性探针逼近；减去该均值后的条件特征函数和多项式矩在 L² 收敛到 Dirichlet Gaussian 值，对全部有界外部记录渐近独立。无需额外选择尺度包络；不是条件强 S′ 断言。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md#conditional-dirichlet-law
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md#verification
+relation_list:
+- type: use
+  target_id: base-halfspace-prediction-image
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md#exact-lattice-upper-bound
+  note: 采用真实格点反射预测上界。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md#setting
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md#setting
+  note: 同序列 Coulomb Gaussian 全矩极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

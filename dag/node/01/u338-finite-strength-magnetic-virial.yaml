@@ -1,0 +1,27 @@
+id: u338-finite-strength-magnetic-virial
+kind: conclusion
+title: Finite-strength magnetic deficit comparison across real scales
+claim: For the Gaussian source with the fixed original reference normalizer, let R_L and E_L be the pressure and source-relative-entropy deficits. For every A > 0, both deficits satisfy F_M(θ) ≥ (M/L)³(Γ_L/Γ_M)⁴ F_L(θ) exp(−C_A exp(−c_A L)) for M ≥ L ≥ 2 and 0 < |θ| ≤ A. The constants are independent of M/L and of the nonzero strength within the interval. An exponentially corrected Γ_L⁴L⁻³F_L(θ) is nondecreasing in real L. The finite-strength virial retains a center error that decays exponentially in L, uniformly on every fixed bounded interval of real magnetic strength. The magnetic virial retains the nonnegative covariance-deficit separation moment W=θ²Σ_{x,y}a_xa_y[G−Cov_{θa}](x,y)|x−y|²/L² and the exponentially small center error. Its scale comparison concerns the corrected Γ_L⁴L^{−3}F_L, not monotonicity of F_L itself.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-center-virial-batch-05.md#1-original-state-fixed-reference-and-the-new-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-center-virial-batch-05.md#23-fourier-decay-and-the-fourth-order-center-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-center-virial-batch-05.md#3-the-physical-virial-identity-with-the-true-covariance-deficit
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-center-virial-batch-05.md
+relation_list:
+- type: use
+  target_id: u338-real-magnetic-fisher-deficit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-center-virial-batch-05.md#1-original-state-fixed-reference-and-the-new-comparison
+  note: 采用真实磁压力/熵亏损与有限强度响应。
+- type: use
+  target_id: u338-retained-curvature-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-center-virial-batch-05.md#1-original-state-fixed-reference-and-the-new-comparison
+  note: 明确继承已固定径向不增参考，给 k_L≥0。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

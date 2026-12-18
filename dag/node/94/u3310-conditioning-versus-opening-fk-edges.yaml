@@ -1,0 +1,21 @@
+id: u3310-conditioning-versus-opening-fk-edges
+kind: conclusion
+title: Conditioning repair edges open differs from opening them deterministically
+claim: For an actual finite NN cycle of perimeter length L+1, odd L≥3, with the specified two-site source and one repair edge P, the conditional increment and deterministic-wiring gain satisfy C_P/A_P=(1+t)/(1+t^L)>1, t=tanhβ. Both have the same finite FK law as their starting measure. Thus the raw local-wiring budget is not identified with the conditional budget; the example proves no constant-factor failure for the separate full-lattice selector.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md#81-conditioning-and-opening-fixed-edges-are-different-operations
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch37-conditional-wiring-cavity-review.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md#81-conditioning-and-opening-fixed-edges-are-different-operations
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md#81-conditioning-and-opening-fixed-edges-are-different-operations
+  note: Replacing the genuine conditional all-open FK increment by the raw deterministic-opening gain as an identity or an already proved true-response upper budget.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

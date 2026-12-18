@@ -1,0 +1,27 @@
+id: astra-e-fifth-joint-selected-scale-budget
+kind: conclusion
+title: The original fifth correction has an explicit selected-scale spatial cost
+claim: For the original Gaussian-profile Bernoulli mask and either the Gaussian target or a fixed nonzero nonnegative compact smooth target f, on the strict record set of χ_n/n^(4/3) used by UB and uniformly 0<α≤α₀/2, C₅^f/(α⁵V_f)≤C_f[L_N²δ_f^(8/13)+1+αL_N+(W_NN/λ_N²)²], with L_N=W_N/λ_N. There is no lower strength floor, but the spatial coefficient is not uniformly bounded. The compact target does not change the Gaussian mask or original variance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#4-compose-with-the-actual-binder-sensitive-cubic-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#1-exact-object-and-the-two-conclusions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-correction-joint-budget.md#1-exact-object-and-review-boundary
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-correction-joint-budget.md#5-what-the-bound-does-and-does-not-close-cj16-and-the-final-scope
+  note: CJ1–CJ16 at frozen SHA256 e45e60b7285b96cc9e9bba55af76e75de1e9ed0ea280d23aca0942fba3ea44c1, matching current source bytes; finite joint bound and selected-scale upper bound with explicit spatial losses.
+relation_list:
+- type: use
+  target_id: astra-e-fifth-joint-strength-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#4-compose-with-the-actual-binder-sensitive-cubic-estimate
+- type: use
+  target_id: astra-e-all-strength-target-cubic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#4-compose-with-the-actual-binder-sensitive-cubic-estimate
+  note: CJ14 uses the UB good-mask original-target cubic budget on its own record set.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

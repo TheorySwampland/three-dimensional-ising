@@ -1,0 +1,25 @@
+id: u338-energy-temperature-integral
+kind: conclusion
+title: Squared energy-response budgets up to the critical endpoint
+claim: For β_*≤β₁<β₂<β_c, ∫_{β₁}^{β₂}[p″(b)]²db≤C[(β₂−β₁)+log(χ_{β₂}/χ_{β₁})] (SR18). Using the explicitly adopted susceptibility upper bound χ_{β_c−ε}≤Cε^{−2}, the truncated integral is at most C[1+log(ε₀/ε)] and ∫_{β_*}^{β_c}(β_c−b)^α[p″(b)]²db<∞ for every fixed α>0 (SR18b–c). This does not prove unweighted endpoint integrability or finiteness of p″(β_c).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md#5-temperature-budget-and-the-critical-endpoint
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spectral-response-batch-14.md
+relation_list:
+- type: use
+  target_id: u338-subcritical-energy-spectrum-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md#5-temperature-budget-and-the-critical-endpoint
+  note: Integrates SR15, retaining the actual logarithmic susceptibility ratio.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md#5-temperature-budget-and-the-critical-endpoint
+  note: SR18a explicitly credits the already recorded susceptibility upper bound (5)–(7); it is not re-registered as new.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

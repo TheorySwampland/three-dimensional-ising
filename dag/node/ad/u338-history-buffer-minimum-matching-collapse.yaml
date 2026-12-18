@@ -1,0 +1,30 @@
+id: u338-history-buffer-minimum-matching-collapse
+kind: conclusion
+title: The whole minimum-matching certificate vanishes near actual histories
+claim: For the original source/history law, let Ξ_{d,w}(h)=V^{−1}max_{A⊂V_h+B_d, |A| even}E_{φ_{E∖K_h}}m_A^H(w), a maximum of fresh expectations chosen before sampling (MC4). The stated bound is EνΞ≤min{1,C_lin m/n_eff+2√θ_{d+r}(w)+√[3(e^{−κm}+p_r/ζ)]}, where p_r is the original critical FK diameter tail (MC7). For every deterministic integer d_N=o(√N), Eν_NΞ_{d_N,w_N}→0 at all real Gaussian scales (MC10). Consequently the entire actual vacuum-label matching mean and dominated mixed costs vanish (MC30). This bounds a lower certificate, not the complete response or loss.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/minimum-parity-matching-collapse-batch-40.md#1-result-and-its-precise-object
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/minimum-parity-matching-collapse-batch-40.md#6-actual-vacuum-labels-and-dominated-mixed-probes
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-minimum-parity-matching-collapse-batch-40.md
+relation_list:
+- type: use
+  target_id: u338-history-surface-buffer-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/minimum-parity-matching-collapse-batch-40.md#1-result-and-its-precise-object
+  note: MC5 adopts MB7–8’s original history-buffer hit bound.
+- type: use
+  target_id: u338-linear-parity-matching-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/minimum-parity-matching-collapse-batch-40.md#7-finite-proof-canonical-limits-sources-and-remaining-task
+  note: MC24 adopts the reviewed PMB uniform small-mark budget.
+- type: rule_out
+  target_id: u338-parity-matching-positive-average-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/minimum-parity-matching-collapse-batch-40.md#6-actual-vacuum-labels-and-dominated-mixed-probes
+  note: Positive macroscopic original Gaussian response obtained through the complete minimum-matching lower witness, including dominated far probes; MC30 proves that witness vanishes.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

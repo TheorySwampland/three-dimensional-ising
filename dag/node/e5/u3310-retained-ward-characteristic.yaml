@@ -1,0 +1,25 @@
+id: u3310-retained-ward-characteristic
+kind: conclusion
+title: Unconditional characteristic bridge with raw stress weight
+claim: For every fixed finite p≥2, ‖e^{q/2}C_a(f;O)−e^{iΨ_a(f)}‖_p≤C[b_a²a⁻²+|b_a|³a⁻³]. Hence any retained-record X_a∈L² and bounded retained multiplier H_a satisfy the weighted comparison (RW14) with the same error times ‖X_a‖₂. No field moment premise, source separation or residual uniform integrability enters. Under (M), the same weighted error extends to every fixed Gaussian normal product. The full fixed-degree retained-law Ward bridge (RW29), including its source and Z-weighted tensor terms, has error O(a²+b_a²a⁻³+|Z|[b_a²a⁻²+|b_a|³a⁻³]); the remaining Ward cancellation in (RW30) is still unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-ward-response.md#3-unconditional-characteristic-bridge-with-raw-stress-weight
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-retained-ward-response.md
+relation_list:
+- type: use
+  target_id: u3310-same-tensor-contact-subtraction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-ward-response.md
+  note: RW4–5使用同一投影张量。
+- type: use
+  target_id: u3310-loop-full-potential-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-ward-response.md
+  note: RW22采用G28真实循环特征源恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

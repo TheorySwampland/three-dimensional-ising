@@ -1,0 +1,25 @@
+id: u335-energy-spectral-bound
+kind: conclusion
+title: 中心化键能量的差分与半阶谱预算
+claim: 原临界自由态真实键能量向量有全部固定两端差分协方差界 r^−2−m−n，具有 L¹ Fourier 密度，且几乎处处 c_β I≼F_ε(p)≼Cϑ(p)⁻¹I。故任意有限 signed 源享有 ED23 半阶预算；不把能量谱当成有界 ℓ² 乘子。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/energy-descendant.md#52-点态谱上界与正性
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-energy-descendant.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md#2-全柱函数的原生对角正收缩
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/energy-descendant.md#52-点态谱上界与正性
+  note: 仅用实际原生正转移。
+- type: use
+  target_id: u335-finite-range-pair-noise
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/energy-descendant.md#52-点态谱上界与正性
+  note: 谱下界复用有限能量方差下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

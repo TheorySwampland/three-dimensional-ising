@@ -1,0 +1,16 @@
+id: u339-prediction-deletion-direction
+kind: conclusion
+title: The covariance predictor does not lower-bound free deletion
+claim: Conditioning on σ_A gives V−V_{H∖A}(w)=P(A)−A(A)≤P(A), where P(A)=Var(E[M|σ_A]) and A(A)=V_{H∖A}(w)−E Var(M|σ_A)≥0. Although P(A)≥F_AᵀG_A^{-1}F_A, this does not lower-bound deletion without control of A(A). A dimer with tanh J=1/2 and source (1,1) has deletion loss 2 but predictor 9/4; with source only on the surviving vertex, deletion loss is zero and the predictor is 1/4.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/deletion-geometry.md#7-the-covariance-predictor-does-not-lower-bound-free-deletion
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-deletion-geometry.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

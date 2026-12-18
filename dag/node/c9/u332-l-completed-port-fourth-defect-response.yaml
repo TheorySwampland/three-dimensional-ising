@@ -1,0 +1,27 @@
+id: u332-l-completed-port-fourth-defect-response
+kind: conclusion
+title: Fourth-defect control of the complete port response
+claim: Let H be a finite loopless zero-field free Ising graph with finite nonnegative pair couplings, S nonempty, D its full induced complement, f≥0 literally restricted after deletion, and distinct actual cut edges p_i a_i with 0≤q_i≤tanh J_i; physical endpoints may repeat. Put F_i=E_D(σ_ai X_fD), P_S=Σ_ij q_iq_j G_S(p_i,p_j)F_iF_j, L_S=Σ_ij q_iq_j G_S(p_i,p_j)G_D(a_i,a_j), and U_S=Σ_ij q_iq_jG_S(p_i,p_j)(−κ₄,D(σ_ai,σ_aj,X_fD,X_fD)), including both index diagonals. The actual MP numerator satisfies N₂=P_S−U_S/2≥[P_S−√(K_H(f)/2)L_S]_+ (DPB13). The same completed cost pays the true loop normalizer and gives d_H,S≥N₂/[√2(1+2L_S)] (DPB17). For C≥V_H(f), ε=K_H(f)/(2C²), b_S=P_S/[C(1+2L_S)], and ζ_S=L_S/(1+2L_S)<1/2, d_H,S/C≥[b_S−√ε ζ_S]_+/√2≥[b_S−√ε/2]_+/√2 (DPB20). These assertions pass for each fixed finite subcritical cubic-lattice hole and fixed nonnegative ℓ¹ source. No ambient potential replaces the true hole potential, and MP’s zero-diagonal matrices are not asserted to be PSD.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-defect-and-boundary-potential-response.md#5-the-same-two-point-cost-controls-the-full-mp-loop-series
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-defect-and-boundary-potential-response.md#4-complete-response-and-all-coincidence-cancellations
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-defect-and-boundary-potential-response.md#6-fixed-subcritical-holes-and-the-full-source
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fourth-defect-and-boundary-potential-response.md
+relation_list:
+- type: use
+  target_id: u332-e-fourth-cumulant-psd
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-defect-and-boundary-potential-response.md#1-finite-model-and-the-precise-fourth-order-inputs
+  note: DPB3 uses the fixed-pair fourth matrix for arbitrary signed test directions; the port contraction uses nonnegative sources.
+- type: use
+  target_id: u332-l-multiport-alternating-loop-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-defect-and-boundary-potential-response.md#5-the-same-two-point-cost-controls-the-full-mp-loop-series
+  note: The accepted MP9 true common-denominator loop theorem is applied after a legal cut reduction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

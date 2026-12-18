@@ -1,0 +1,22 @@
+id: defect-signed-energy-product
+kind: conclusion
+title: 任意有符号零场图的尖锐能量乘积界
+claim: 任意有限自由零场 Ising 图、有限实耦合 κ 及完整正比较 J≥|κ|，任意可重复顶点的 |Covκ(σxσy,σuσv)|≤GJ(x,u)GJ(y,v)+GJ(x,v)GJ(y,u)，系数一尖锐。通过 canonical 唯一性延伸至 |κe|≤βc 的临界有符号背景；比较图保持完整耦合，不得换成独立半图。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md#theorem
+- research/critical-3d-ising-conformal-limit-defect/msg/covariance-product-check.md#constant-and-limit
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md#theorem
+  note: 无限体积部分采用 canonical signed-state 唯一性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

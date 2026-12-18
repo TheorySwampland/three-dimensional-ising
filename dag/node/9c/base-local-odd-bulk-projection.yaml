@@ -1,0 +1,32 @@
+id: base-local-odd-bulk-projection
+kind: conclusion
+title: Variance-normalized bulk field of a fixed local odd observable
+claim: For the prescribed critical free Ising state, let ψ≥0 be fixed, smooth, compactly supported, and at least one on a unit cube. Put V_a=E[(Σ_x ψ(ax)σ_x)²], b_a=V_a^(−1/2), X_a(f)=b_aΣ_x f(ax)σ_x, and Y_a^O(f)=b_aΣ_x f(ax)O_x for a fixed local odd spin observable O. For every Schwartz test f, Y_a^O(f)−λ_O X_a(f)→0 in every finite L^r, r≥1, where λ_O is the local odd-observable correlation coefficient. Along every bulk scaling subsequence of X_a, every finite collection of these fields converges jointly with all moments to λ_O X. This does not identify the law of X or replace variance normalization by a pure power.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#unconditional-bulk-field-identification
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#10-every-fixed-local-odd-field-has-the-same-normalized-scaling-family
+topic_list:
+- local-projection
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#verification
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-odd-field-projection.md
+  note: The separate review covers (6)–(16), including overlapping supports, shifted-spin normalization, all-direction uniformity, and the bulk and plane L^r passages. The added local-odd review covers the finite-Lp and fixed mixed-moment bulk projection at the positive-reference variance normalization.
+relation_list:
+- type: use
+  target_id: base-local-odd-correlation-projection
+  evidence_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#unconditional-bulk-field-identification
+  note: The bulk passage explicitly uses the residual covariance estimate (2).
+- type: use
+  target_id: base-one-test-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#unconditional-bulk-field-identification
+  note: The specified compactness-route envelope gives sup_a E X_a(|f|)^2<∞.
+- type: use
+  target_id: base-susceptibility-four-thirds
+  evidence_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md#unconditional-bulk-field-identification
+  note: The cited susceptibility bound supplies b_a≤Ca^(13/6).
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

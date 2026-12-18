@@ -1,0 +1,24 @@
+id: u3310-frontier-error-past-loss-obstruction
+kind: conclusion
+title: Earlier full loss cannot universally absorb frontier four-point error
+claim: For the defined leading remainder M_e=A_e−T_e, no fixed κ<1 and finite K can universally make C_e≥M_e−E_e with E_e≤κM_e+K L_past over the stated finite induced graphs and adapted nonnegative sources. The examples have C_e=0, M_e>0 and L_past=0 or L_past/M_e→0, including strictly positive restricted Gaussian weights and a cyclic frontier of degree two. The all-real-R far-tail example is o(V_R), so it does not refute a macroscopic estimate allowing a separate o(V_R) error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-error-absorption-obstruction.md#1-precisely-limited-question
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-error-absorption-obstruction.md#3b-the-same-exact-obstruction-with-r-tending-to-infinity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-error-absorption-obstruction.md#4-a-finite-induced-example-with-a-cycle-and-frontier-degree-two
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/exploration-frontier-error-absorption-v2-review.md
+  note: The complete exact v2 exploration §§1–6, including §3b and the finite cyclic case; it is distinct from the B45–B48 objects.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-error-absorption-obstruction.md#1-precisely-limited-question
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-error-absorption-obstruction.md#6-current-conclusion-and-remaining-research
+  note: The universal local absorption E_e≤κM_e+K L_past with κ<1, using only earlier full loss and no separate additive error. It does not rule out the allowed macroscopic o(V_R) payment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

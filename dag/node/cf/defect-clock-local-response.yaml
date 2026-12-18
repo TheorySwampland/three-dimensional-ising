@@ -1,0 +1,25 @@
+id: defect-clock-local-response
+kind: conclusion
+title: Local derivative of the connected four-leg response
+claim: |-
+  In a finite free zero-field Ising graph, fix four nonnegative smearings and Q_L=−cum_L(M₁,M₂,M₃,M₄). For J≥|κ|, including J_e=0, |D_eQ_κ|≤D_eQ_J+4G_eQ_J. The positive derivative satisfies D_eQ_J≥0. If J_e>0, then 0≤D_eQ_J≤2(coth J_e−G_e)Q_J and |D_eQ_κ|≤2(coth J_e+G_e)Q_J. When Q_J>0, 0≤D_e log Q_J≤2(coth J_e−G_e)≤4/sinh(2J_e).
+
+  When one edge is weakened from J_e to K_e>0, the exact finite bound retains the vacuum normalizer: [(s/t)(1+mt)/(1+ms)]²Q_J≤Q_K≤Q_J. For four distinct source vertices and positive fully connected double-current mass, 2J_eG_e≤E_(ν_J^conn)(n_(1,e)+n_(2,e))≤2J_e coth J_e. The upper bound is sharp on the stated two-hub tree. It controls local multiplicity, not the geometry or spatial size of the connected component.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md#local-derivative
+- research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md#finite-weakening-and-current-intensity
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/clock-response-comparison-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md
+  note: 采用 normalized 四态 clock character comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

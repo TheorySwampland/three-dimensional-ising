@@ -1,0 +1,25 @@
+id: defect-polynomial-sparse-plane-transport
+kind: conclusion
+title: 稀疏对称 profile 的完整 physical plane 等价和两向熵
+claim: reflectively paired line changes δ_j at ±a_j、actual canonical |κ|≤β_c，q_n=2K²Σ_{i,j>n}|δ_iδ_j|/(a_i+a_j)²。q_0<∞ 推两 complete-plane laws 互相绝对连续、H²≤q_0；Σ_nq_n<∞ 推两向 KL 的式 (5) 界。a_j=Dceil(j^s) 时 s>1 给等价，s>3/2 给两向 KL=O(D⁻²)。只是 observed plane，非 entire Gibbs configurations；log-density moments 不等同 Rényi>1。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/polynomial-sparse-plane-transport.md#physical-profile-and-quadratic-budget
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/polynomial-sparse-plane-transport-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/polynomial-sparse-plane-transport.md#physical-profile-and-quadratic-budget
+  note: 使用 whole-profile reflected finite-source affinity。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/polynomial-sparse-plane-transport.md#physical-profile-and-quadratic-budget
+  note: 两向实际 square-root density limit 通过 canonical local stability 识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

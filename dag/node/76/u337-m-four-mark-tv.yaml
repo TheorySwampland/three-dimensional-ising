@@ -1,0 +1,25 @@
+id: u337-m-four-mark-tv
+kind: conclusion
+title: 真实双源律的四标记 TV 上界
+claim: 每个具有至少两个正源点的固定非负有限上半源，对真实同几何双平方源律与独立单源律施加相同的每扇区两枚有序标记观测，所得 alpha、beta 满足 TV(alpha,beta)≤delta=1−E(Q²R²)/(E Q² E R²)∈[0,1)。依据是保留重复标记的逐项正四点支配，不是被 FPO 否证的 signed matrix order。H2 加 G 支付 delta_a→0，但整个簇律仍可保持 MIO 的正 TV 差。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#2-exact-positive-domination-and-normalized-total-variation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-actual-marked-joint-limit.md
+relation_list:
+- type: use
+  target_id: u337-m-actual-double-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#1-the-actual-component-law-and-its-four-mark-observation
+  note: 采用 MIO25–27 的真实双源 normalization 与 changed marginal；不依赖 MIO 条件性 overlap 定理。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-product-domination-obstruction.md#2-the-valid-positive-coefficient-statement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#2-exact-positive-domination-and-normalized-total-variation
+  note: 只采用 FPO6 正系数四点界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

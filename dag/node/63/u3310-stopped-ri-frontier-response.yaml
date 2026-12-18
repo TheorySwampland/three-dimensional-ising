@@ -1,0 +1,29 @@
+id: u3310-stopped-ri-frontier-response
+kind: conclusion
+title: Stopping after the threshold-crossing query retains a true RI response certificate
+claim: 'In a finite original box, stop the boundary BFS only after executing the predictable query that first makes its nonseed thermal proposal sum reach εV_R. With U=4(1−t²)/t, h_R=sup_vF_R(v)²/V_R and hit event H, ε≤F_stop/V_R≤ε+Uh_R on H, and EΘ_stop≥εV_RP(H)/36. The actual static retained response satisfies E d_E/V_R≥εP(H)/(36U)−E_N(w_R)/V_R−2p_u. No seed fee is subtracted: omitted seed losses are nonnegative. If E_N/V_R≤ε/[576(log2)U], an event of probability at least P(H)−exp[−ε/(288Uh_R)]−1152(log2)Up_u/ε has d_E/V_R≥ε/[144(log2)U].'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s1-predictable-threshold-stopping
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s2-pathwise-transfer-of-a-stopped-budget
+source_label: S1
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch48-stopped-bfs-geometric-transfer-review.md
+  note: All S0–S7 of the exact 131-LF frozen main; the positive certificate hypothesis remains unproved.
+relation_list:
+- type: use
+  target_id: u3310-critical-ri-boundary-bfs-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s0-exact-objects-and-the-provisional-finite-interfaces
+- type: use
+  target_id: u3310-critical-gaussian-query-diffuseness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s0-exact-objects-and-the-provisional-finite-interfaces
+- type: use
+  target_id: u3310-critical-uniform-induced-domain-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s0-exact-objects-and-the-provisional-finite-interfaces
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

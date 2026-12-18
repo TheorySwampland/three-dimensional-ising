@@ -1,0 +1,22 @@
+id: u337-m-critical-shell-variance
+kind: conclusion
+title: 原临界自由态壳层质量与完整 Gaussian 方差下界
+claim: 由 DCT finite criterion，原临界自由两点函数每个 l1 半径 n≥1 壳层和≥1/(6tanh beta_c)，因此自由 susceptibility 无穷；不需要临界 plus/free 识别。完整 Gaussian source w_R=e^(−|x|²/(2R²))、N_R=Σw_R²、V_R=E U_w² 对全部实 R≥1 有 V_R/N_R≥gamma0 R/(12tanh beta_c)，gamma0=e^−(15/2)/(1+sqrt(pi))³。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#4-critical-free-shell-mass-from-the-primary-sharpness-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#5-the-full-gaussian-source-and-its-original-variance
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-iid-dilution-field-collapse.md
+relation_list:
+- type: use
+  target_location: https://www.ihes.fr/~duminil/publi/sharpness%20perco%20Ising.pdf
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#4-critical-free-shell-mass-from-the-primary-sharpness-theorem
+  note: Duminil-Copin–Tassion Theorem 2.1(2) 与完整 Lemma 2.7；原稿保留 plus 与 finite free 因子区别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u333-b-exterior-kernel-cardinality
+kind: conclusion
+title: The actual exterior pair kernel has a polynomial cardinality bound
+claim: At the original critical free state with the full Gaussian at every real $R\ge1$, fix a finite supported complete root set $D$, let $B_D=\partial_{\rm out}D$, $b_D=|B_D|$, and use RPC18’s actual exterior double-vacuum colored kernel $g_{R,t}(D)$. BCR’s complete-root conditioning gives the genuine law $\mathcal B_{G\setminus D}$; its exterior component masses satisfy $E W_{C_z}\le\lambda_R$ and $E W_{C_z}^2\le W_R\lambda_R$. With the original comparison $V_R\ge c_G\lambda_RW_R$, RCE14 states $0\le g_{R,t}(D)\le b_D^2W_R\lambda_R/(2V_R)\le b_D^2/(2c_G)\le18|D|^2/c_G$, uniformly in supported $D$, real $R$ and deterministic $t\in[0,\infty]$. On an arbitrary finite ferromagnetic graph the stated bound instead retains $b_DW(2V)^{-1}\sum_{z\in B_D}F_G(z)$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#5-the-actual-exterior-pair-kernel-has-a-polynomial-cardinality-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/rce/reviewer/complete-independent-review.md#1-verdict-and-exact-object
+relation_list:
+- type: use
+  target_id: u333-b-complete-root-vacuum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#5-the-actual-exterior-pair-kernel-has-a-polynomial-cardinality-bound
+  note: RCE11 uses BCR5’s complete-root exterior vacuum law and its restricted physical kernel.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/root-parity-connectivity-conditioning-of-selected-boundary-weights.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#5-the-actual-exterior-pair-kernel-has-a-polynomial-cardinality-bound
+  note: The exterior pair/cut kernel is exactly RPC18’s g.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#5-the-actual-exterior-pair-kernel-has-a-polynomial-cardinality-bound
+  note: RCE14 adopts the original all-real SSG31 comparison V_R≥c_G λ_R W_R.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

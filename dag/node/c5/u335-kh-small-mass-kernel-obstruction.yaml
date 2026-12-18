@@ -1,0 +1,21 @@
+id: u335-kh-small-mass-kernel-obstruction
+kind: conclusion
+title: Small component mass does not bound an individual original kernel
+claim: For every fixed t>0, an explicit sequence of finite connected ferromagnets with strictly positive full sources, original rates q=w/max F and qF≤w has supported root-component pairs C=D with q(C)+q(D)→0 but the exact original RP5 kernel Ψ_(k,C,C)(t)→+∞. The same pair can have Π₀-weighted contribution tending to zero. Thus a mass cutoff does not give a dimension-independent componentwise kernel bound, without refuting the Π₀-averaged budget.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-truncation-kernel-obstruction.md#1-the-finite-connected-family-and-its-original-full-source
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mass-truncation-kernel-obstruction.md
+relation_list:
+- type: rule_out
+  target_id: u335-rp-joint-kernel-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-truncation-kernel-obstruction.md#1-the-finite-connected-family-and-its-original-full-source
+  note: 排除用质量cutoff获得逐组件RP5核的一致上界；不改变Π₀平均gap状态。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

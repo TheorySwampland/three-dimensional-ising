@@ -1,0 +1,22 @@
+id: astra-e-fixed-repeated-pair-bridge-obstruction
+kind: conclusion
+title: Fixed repeated endpoints admit unbounded conditional bridge multiplicity
+claim: On a path of L edges with fixed tanh K=t∈(0,1), condition the source pairs to (x,x) and (y,y) at opposite endpoints. Both parities are empty, Θ(λ)=(λt²)^L and E[B_sep|meeting]=L. This excludes a constant bridge-count bound uniform over all fixed endpoint choices at bounded degree and fixed coupling. It does not disprove a bound after the required complete nonnegative common-source average.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#33-pivotal-multiplicity-is-not-endpoint-uniform
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#evidence
+  note: Independent spin/subset-convolution, parity/Bernoulli and total-2K-current constructions verify the response polynomial, pivotal counts, integral and finite guards exactly; all multiplicities are summed by parity classes, without cutoffs.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-bridge-contact.md#3-exact-contact-to-defect-ratio-and-what-it-requires
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#33-pivotal-multiplicity-is-not-endpoint-uniform
+  note: A bridge-count bound uniform over every fixed repeated-endpoint choice; the complete source-averaged bridge target is expressly not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

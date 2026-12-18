@@ -1,0 +1,31 @@
+id: u333-c-fixed-clock-power-record-rate
+kind: conclusion
+title: 每个固定完成 clock 幂在可选原记录族上的速率
+claim: GRC11–14 在同一扩展 E_eta 同时支付原 p_R 初始 likelihood 的 $p_0<3/(3-η)$ 矩与原 Q 根 $q<2+2η/(3-2η)$ 矩，复用 CET 误差转移。每个固定有限 r、κ<1/3 可选一个正上对数密度族得 $\int(1+a_j^r)d|\widehat{\mathfrak L}-\mathfrak L|=O(R^{-κ})$；正下密度只含 r<10、κ<4(10−r)/135。族依参数选择，非一个族同时承载所有端点，不给原物理响应消失。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#6-original-completed-losses-and-the-inherited-transfer
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#7-parameter-choices-a-concrete-lower-density-case-and-limits
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md
+relation_list:
+- type: use
+  target_id: u333-c-extended-gaussian-record-density
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#5-original-initial-likelihood-and-proper-root-moments
+- type: use
+  target_id: u333-c-proper-q-general-envelope-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#5-original-initial-likelihood-and-proper-root-moments
+- type: use
+  target_id: u333-c-same-record-completed-clock-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#6-original-completed-losses-and-the-inherited-transfer
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md#5-original-initial-likelihood-and-proper-root-moments
+  note: SUI 的 annular/axial/积分论证，用 GRC onsite 修补后延至新的参数范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

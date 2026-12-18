@@ -1,0 +1,25 @@
+id: u337-e-infinite-upward-field-window
+kind: conclusion
+title: 真正无限上侧 Gibbs 态的全场温度窗口
+claim: 任意已经取无限体积的 β_c+δ 零场 Gibbs 态，其Λ_R边缘相对实际外环境混合的临界条件核 λ 满足 χ²≤exp(72δ²S_R)−1（δ√S_R≤1/100），λ通常非自由盒。R_N/N→∞、δ_N√S_RN→0、(N³/Γ_N)a_floor(R_N/2)→0 时与原临界场具有同强 S′ 极限/子序列集，全部实 Schwartz 固定混合矩及整个变换接近。必须保留未知正边界模量，不把 δ_NN²→0 的有限盒窗口升级。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-localization.md#7-整个场律混合矩及整个变换
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-localization.md
+relation_list:
+- type: use
+  target_id: u337-e-arbitrary-field-thermal-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-localization.md#7-整个场律混合矩及整个变换
+  note: 用任意真实外符号的条件 likelihood。
+- type: use
+  target_id: u337-e-upward-box-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-localization.md#7-整个场律混合矩及整个变换
+  note: 使用既有共同场拓扑/矩框架，新增真实无限态环境费用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

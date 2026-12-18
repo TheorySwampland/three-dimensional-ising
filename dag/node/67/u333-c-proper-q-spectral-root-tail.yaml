@@ -1,0 +1,26 @@
+id: u333-c-proper-q-spectral-root-tail
+kind: conclusion
+title: Two-regime root-mass tails and loss-weighted squares
+claim: For every $u\ge0$, $Q(M_a\ge u)\le\min\{1,21\exp[-\tfrac18\min\{u^2/B,u/f\}]\}$ (QBT11). This does not itself make $M_a/f$ uniformly square integrable when $B/f^2$ grows. On any actual conditional extension of the original Q sample, every measurable $0\le U\le1$ with $q=E_QU>0$ satisfies $E_Q[M_a^2U]\le512q[B\log(21/q)+f^2\log^2(21/q)]$ (QBT13). At $q=0$ both sides are zero. No independence, predictability or finite horizon is required for U. The setting is a finite zero-field free ferromagnetic graph, possibly disconnected, with the actual proper-Q law; $f=\max Gw$ and $B=\sum_{i,j}w_iw_jG_{ij}^2$. The $X^4$-tilted replica-color relation preserves these operator scales and does not identify the auxiliary colors with already conditioned physical spins.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/operator-sensitive-proper-q-root-tails-and-terminal-transport.md#3-two-regime-tails-and-loss-weighted-squares
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/operator-sensitive-proper-q-root-tails-and-terminal-transport.md#2-a-spectral-exponential-bound-in-the-genuine-replica-color-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-operator-sensitive-proper-q-root-tails-and-terminal-transport.md
+relation_list:
+- type: use
+  target_id: u333-o-proper-q-replica-overlap-tilt
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/operator-sensitive-proper-q-root-tails-and-terminal-transport.md#2-a-spectral-exponential-bound-in-the-genuine-replica-color-law
+  note: The formal note explicitly adopts QOM’s four-mark X^4-tilted coloring identity; its separate repeated-label moment input maps below.
+- type: use
+  target_id: u333-o-weighted-replica-overlap-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/operator-sensitive-proper-q-root-tails-and-terminal-transport.md#2-a-spectral-exponential-bound-in-the-genuine-replica-color-law
+  note: The same existing formal note separately names the repeated-label Wick/Gaussian majorant; it is not replaced by QOM’s final root-mass theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

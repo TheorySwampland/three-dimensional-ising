@@ -1,0 +1,25 @@
+id: u334-bond-source-spectral-budget
+kind: conclusion
+title: Reflection budgets and exact compensated outgoing sources
+claim: Fix a native reflection and a compact test supported at positive physical distance from its plane. For unnormalized sources B15, the squared OS norms are O_f(N) for symmetric and midpoint sources and O_f(N²) for outgoing sources. The fixed tangential seed measures satisfy μ_sym{E≤ε,|p|≤ε}≤Cε⁵ and μ_out{E≤ε,|p|≤ε}≤Cε⁴. No sixth-power bound or positive response is obtained. The finite local correction B25 has the exact observable identity Σ_{x,i}f_i,N(x)B̄_i(x)=Σ_{x,i}h_i,N(x)K_i(x)=Q(h_N), with no change of measure and no nonlocal inverse of a source filter. For the standard local Hq=(partial_1−partial_2,partial_2−partial_0,partial_0−partial_1)q profile, both the compensated outgoing source and the stated uncompensated Hq outgoing profile retain an O(N) squared OS budget and O(N^(-2)) covariance error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-source-limit.md#5-reflection-budgets-and-exact-compensated-outgoing-sources
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-bond-source-limit.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hq-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-source-limit.md#5-reflection-budgets-and-exact-compensated-outgoing-sources
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-reflection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-source-limit.md#5-reflection-budgets-and-exact-compensated-outgoing-sources
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

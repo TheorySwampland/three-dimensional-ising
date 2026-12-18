@@ -1,0 +1,21 @@
+id: u3310-full-cut-final-edge-cost-obstruction
+kind: conclusion
+title: The generic final-edge sum needs its 1/m cost
+claim: The exact restoration gives d_{H,S}≥max_eδ_e(E\{e})≥m⁻¹Σ_eδ_e(E\{e}). On an actual even-length m Ising path, deleting the odd vertices and using only the two endpoint source weights gives d_{H,S}=δ_e(E\{e})=2t^m for every cut edge. Hence no positive constant independent of m can replace 1/m using only finite partition algebra and positivity. This is a finite-path example, not a full-Gaussian RI counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-full-cut-restoration.md#2-order-averaging-exact-continuous-averaging-and-a-sharp-generic-cost
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch44-critical-full-cut-restoration-review.md
+relation_list:
+- type: rule_out
+  target_id: u3310-full-cut-positive-margin-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-full-cut-restoration.md#2-order-averaging-exact-continuous-averaging-and-a-sharp-generic-cost
+  note: Summing separately selected final-edge lower certificates without the explicit 1/m cost, based only on generic finite positivity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u334-fixed-schwartz-detector
+kind: conclusion
+title: One fixed Schwartz probe detects every non-Gaussian limit
+claim: Let h_*(x)=exp(−|x|²−x₁^{-2}) for x₁>0 and zero otherwise, and d(P)=−κ₄(X(h_*),X(h_*),X(θh_*),X(θh_*)). Then d is continuous and nonnegative on K, and P is non-Gaussian if and only if d(P)>0. The actual statistic d_L=2r_{*,L}²−Var(E[M_{*,L}²|σ_B]) has liminf equal to min_K d and limsup equal to max_K d. No positive geometric buffer or division by r² is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#23-one-fixed-explicit-schwartz-probe-detects-every-non-gaussian-limit
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-reflection-deficit.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#23-one-fixed-explicit-schwartz-probe-detects-every-non-gaussian-limit
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#23-one-fixed-explicit-schwartz-probe-detects-every-non-gaussian-limit
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/reflection-deficit.md#23-one-fixed-explicit-schwartz-probe-detects-every-non-gaussian-limit
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

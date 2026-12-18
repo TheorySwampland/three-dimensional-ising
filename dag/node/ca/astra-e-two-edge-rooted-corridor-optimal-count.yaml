@@ -1,0 +1,17 @@
+id: astra-e-two-edge-rooted-corridor-optimal-count
+kind: conclusion
+title: The at-most-two-optional-edge corridor count is explicit
+claim: For distinct mandatory marked components A0,C0, let k1 count direct optional edges and k2=Σ_(B≠A0,C0)min{|E(A0,B)|,|E(B,C0)|}. Fixed pairing in each intermediate component gives the maximum number of edge-disjoint paths of at most two optional edges. At common coupling t their exact union-success functional is 1_(A0≠C0)[1−(1−t²)^k1(1−t⁴)^k2]. Unequal-coupling packing is valid without weighted optimality; a shared-tail witness quantifies the invalid independence correction p^5(1−p)>0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/rooted-parity-corridors.md#3-a-rooted-finite-energy-certificate-with-an-explicit-packing-statistic
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/rooted-parity-corridors.md#5-checks-provenance-and-self-review
+  note: Source reports exact spin/current/parity reconstruction, all optional configurations, source normalization, affine-cycle orbits and raw link-color fibers; all-size cubic bounds are written algebra. No independent-agent or formal certification, and the old bundled allocation theorem is not reaudited.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

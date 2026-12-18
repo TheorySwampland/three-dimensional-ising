@@ -1,0 +1,27 @@
+id: u333-fa-edge-occupation-zero-order
+kind: conclusion
+title: The global one-edge occupation covariance vanishes at zeroth order
+claim: For a nearest-neighbor edge e={u,v}, set L_e=n₁,e/(β_cρ), ρ=G(v−r)/G(u−r), and E={r↔s in n₁+n₂}. With u,v in a fixed inner window, W=Λ_{N+1} and r,s,t∉Λ_L, O7 gives |Cov^{ur,st}(L_e,1_E)|≤ε+C(|∂_inΛ_{N+1}|+1)(L−N−1)^{−1/191}. First L→∞, then ε↓0, proves that this actual global occupation covariance tends to zero. O7 does not give a pointwise signed o(1/L) estimate; control of the signed conformal response remains missing. O2–O7 also give the exact decomposition into the source-moved connection-probability difference and a nonnegative added-edge correction. The complete infinite-current statement is justified by the single-edge exponential tail and measure identity, so it is not restricted to local connection observables.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md#4c-the-global-one-edge-occupation-covariance-vanishes-at-zeroth-order
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-annealed-local-response.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-bridge-escape.md
+  note: The additional uniform-bridge review §7 checks the same global one-edge occupation response; its weaker bridge-escape statement remains a different scope.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md#4c-the-global-one-edge-occupation-covariance-vanishes-at-zeroth-order
+  note: O2 采用已有精确单边 factorial 源移动恒等式。
+- type: use
+  target_id: u333-fa-annealed-source-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md#4c-the-global-one-edge-occupation-covariance-vanishes-at-zeroth-order
+  note: 源移动及参考命中概率控制 O6。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

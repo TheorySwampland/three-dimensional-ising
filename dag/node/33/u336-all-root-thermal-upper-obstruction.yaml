@@ -1,0 +1,25 @@
+id: u336-all-root-thermal-upper-obstruction
+kind: conclusion
+title: 六根最小化仍丢失真实热响应抵消
+claim: RU1–6 在六形式根上先取最小、删源对角并保留负四累积项，得到真实 R_+ 的逐点上界 ℛ，且连通分量归约成立。显式正耦合树及有限诱导立方 comb 上 ‖ℛ‖²/A 随规模发散，而真实 R_+=0。只否定这个修补中间上界的统一 A 预算，不否定四阶单调性或原临界模型结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-thermal-rooted-upper-attempt.md#5-exact-divergence-under-admissible-covariance-normalization
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-thermal-rooted-upper-review.md
+relation_list:
+- type: use
+  target_id: u336-directional-allocation-laplace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-thermal-rooted-upper-attempt.md
+  note: RU2 从 DL7 的首根配对上界得到。
+- type: use
+  target_id: u336-source-thermal-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-thermal-rooted-upper-attempt.md
+  note: RU3–6 使用原热导数的规范化累积量减项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

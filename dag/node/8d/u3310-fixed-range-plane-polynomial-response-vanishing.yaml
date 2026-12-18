@@ -1,0 +1,28 @@
+id: u3310-fixed-range-plane-polynomial-response-vanishing
+kind: conclusion
+title: Fixed-range local plane functions cannot supply the normalized response
+claim: Under the original sampled one-bump bound, fixed smooth signed bulk sources separated from the plane, and one fixed physical plane patch, every finite sum of local plane functions whose squarefree monomials have fixed lattice diameter ≤r satisfies |Cov(B_(U_aV_a),W_a)|/√Var W_a≤CM²q_a²/a. Coefficients, term count, signs and mixed degrees may vary with the mesh. At the target 1/2<Δ<1 this vanishes as a^(2Δ−1). Finite Walsh expansion includes arbitrary fixed-range local functions, but a nonlinear function of a macroscopic spin sum need not belong to this class.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#0-result-and-relation-to-the-existing-plane-interface
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#5-fixed-physical-patch-and-the-original-sampled-mesh-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#6-conditional-interpretation-local-functions-and-precise-limits
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch18-local-polynomial-review.md
+relation_list:
+- type: use
+  target_id: u3310-local-plane-polynomial-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#5-fixed-physical-patch-and-the-original-sampled-mesh-bound
+- type: use
+  target_id: u3310-even-plane-monomial-two-attachments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#5-fixed-physical-patch-and-the-original-sampled-mesh-bound
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md#5-fixed-physical-patch-and-the-original-sampled-mesh-bound
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

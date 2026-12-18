@@ -1,0 +1,24 @@
+id: u3310-deterministic-window-protected-pattern-ratio
+kind: conclusion
+title: Protected patterns have a deterministic conditional proportion
+claim: Fix a finite nonempty pattern B excluding 0 with κ_B=cap_g(B∪{0})−cap_g(B)>0. At u=α/R, let Y_N count occupied vertices in the deterministic centered cube or ball A_N and X_N^B those with globally vacant translated pattern. Uniformly for δR≤N≤TR, P(Y_N>0,|X_N^B/Y_N−γκ_B|>h)→0 for every h>0; the conditional-on-hit version also holds. Moreover P(0<Y_N,X_N^B<N^r)→0 for each 0<r<2. These are deterministic-radius probabilities, distinct from the later common-event adaptive-window theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/protected-obstacle-patterns.md#1-actual-ordinary-law-and-the-local-composition-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/protected-obstacle-patterns.md#5-conditional-local-composition-and-its-quantifiers
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch35-protected-obstacle-patterns-review.md
+relation_list:
+- type: use
+  target_id: u3310-protected-pattern-centered-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/protected-obstacle-patterns.md#5-conditional-local-composition-and-its-quantifiers
+- type: use
+  target_id: u3310-ordinary-positive-trace-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/protected-obstacle-patterns.md#5-conditional-local-composition-and-its-quantifiers
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

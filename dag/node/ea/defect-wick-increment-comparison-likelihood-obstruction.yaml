@@ -1,0 +1,21 @@
+id: defect-wick-increment-comparison-likelihood-obstruction
+kind: conclusion
+title: The correlated-reference denominator remains in likelihood control
+claim: For finite observed marginals \(P_i\), the Walsh expansion relative to the independent fair-spin law \(P_*\) gives \(\mathbb E_{P_*}(f_1-f_0)^2\le\sum_{B\ne\varnothing,\ |B|\ \mathrm{even}}[\Delta W(B)]^2\) and the corresponding total-variation bound. The actual correlated-reference likelihood instead has \(\chi^2(P_1\Vert P_0)=\mathbb E_{P_*}(f_1-f_0)^2/f_0\) and Jeffreys divergence \(\mathbb E_{P_*}[(f_1-f_0)\log(f_1/f_0)]\). Neither identity removes the denominator or logarithm. The disjoint-pair example has squared pair budget \(1/n\) and Jeffreys divergence tending to zero while the fair-reference density-difference norm grows exponentially; it is not a counterexample to a possible entropy estimate for actual ordered pair-Ising marginals.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md#what-the-increment-bound-pays-for-a-finite-observation
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/wick-increment-comparison-review.md
+relation_list:
+- type: rule_out
+  target_id: defect-complete-plane-likelihood-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/query-information-integration-review.md#root-information-and-even-increments
+  note: The excluded shortcut removes the actual correlated-reference denominator or logarithm merely by a finite Walsh/Parseval bound relative to fair spins. The example does not refute a possible entropy estimate for actual ordered pair-Ising marginals.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

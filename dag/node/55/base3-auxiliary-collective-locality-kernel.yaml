@@ -1,0 +1,21 @@
+id: base3-auxiliary-collective-locality-kernel
+kind: conclusion
+title: Two fixed separator kernels
+claim: For the exact lift at fixed λ>6β_c, a finite separator S, separated finite interiors I, and arbitrary signed source coefficients in I∪S, the zero-field kernels K₀ from auxiliary record to spins and R₀ in the reverse direction are independent of the magnetic parameter t. Their total-variation errors are at most |t|√A_S/2 and |t|√B_I/2, respectively, where A_S=Σ_Sa_s² and B_I=36β_c²/(λ−6β_c) times the actual free-boundary potential-square sum. The first direction is exact when the source vanishes on S; the second generally is not.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-locality.md#two-fixed-kernels-and-their-error
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-instability.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-locality.md#two-fixed-kernels-and-their-error
+  note: 采用固定精确辅助 lift
+- type: use
+  target_location: https://arxiv.org/html/2107.09243v3#S1
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-locality.md#two-fixed-kernels-and-their-error
+  note: 采用 DSS 任意外场下相对实际自由诱导内部图的 covariance 上界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u337-pf-tangential-coercivity-obstruction
+kind: conclusion
+title: Tangential translation rules out geometry-independent coercivity
+claim: Keep the three separated probe blocks fixed and translate a fixed positive compact upper source tangentially by R. Under the original two-point envelope, E_a[f_R;h₁,h₂,h₃]≤CR^(−4Δ) uniformly for large R and small real a. Under full H2, for each fixed R, ||N_a[f_R]||²→R_Δ(f_R)=R_Δ(f)>0; hence lim_{R→∞}limsup_{a↓0}E_a[f_R]/||N_a[f_R]||²=0. Geometry-dependent bounds in a fixed matched arrangement remain open.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#theorem-pf3-tangential-translation-estimate
+source_label: PF3
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-pin-frame.md
+  note: Author v2, PF40–PF43; original positive source and all-real-mesh limits at each fixed R.
+relation_list:
+- type: use
+  target_id: u337-e-macroscopic-nonlinear-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#52-an-original-positive-source-obstruction-to-geometry-independent-coercivity
+  note: PF42 explicitly imports the LS nonlinear residual limit.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#52-an-original-positive-source-obstruction-to-geometry-independent-coercivity
+  note: Rules out a positive lower coefficient uniform over arbitrary relative tangential source/probe displacement, with the stated order of limits.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

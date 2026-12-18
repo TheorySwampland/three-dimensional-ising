@@ -1,0 +1,21 @@
+id: astra-e-all-plus-pin-gaussian-schur-comparison
+kind: conclusion
+title: All-plus conditioning is bounded by the Gaussian Schur complement
+claim: From any nonnegative-field reference q, conditioning a finite set S to plus gives C_(q|S+)⪯C_q−C_q(:,S)C_q(S,S)^(−1)C_q(S,:). For zero reference and finite field h1_S, replace C_q(S,S) by G_SS+sinh^(−2)h I. For signed source w with original variance V and F_S=G_SI w, the actual connected variance ratio is at most 1−F_Sᵀ[G_SS+sinh^(−2)h I]^(−1)F_S/V. The source states valid successive Schur minimization; this is not free vertex deletion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#3-complete-plus-pins-and-an-iteration-that-is-valid
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#6-verification-and-route-decision
+  note: Source reports exact finite-spin probabilities, rational inverses/Schur pivots, hidden vertices, positive reference fields, pin/deletion guards, packing and star calibration. Actual all-scale lattice response uses its stated MMS/sliding/divergence inputs; no new independent review.
+relation_list:
+- type: use
+  target_id: astra-e-schur-field-covariance-inverse-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#3-complete-plus-pins-and-an-iteration-that-is-valid
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

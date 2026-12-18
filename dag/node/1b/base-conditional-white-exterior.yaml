@@ -1,0 +1,37 @@
+id: base-conditional-white-exterior
+kind: conclusion
+title: Conditional white law given the entire cube exterior
+claim: Along a hypothetical white covariance tangent, fixed smooth compact probes supported a positive macroscopic distance inside a cube satisfy E[F(V_N)|E_N]→EF(V) in L² for every bounded coordinatewise Lipschitz F, where E_N contains every exterior spin and V is the white Gaussian vector. Conditional laws converge weakly in probability; for every fixed polynomial P, the conditional moments converge in every finite L^p.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#white-sequence-consequence
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#review
+relation_list:
+- type: use
+  target_id: base-reflected-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#white-sequence-consequence
+  note: 采用本稿六面筛选与非线性包络。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#white-sequence-consequence
+  note: 采用白切线分离点小量。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#white-sequence-consequence
+  note: 采用白场识别。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#white-sequence-consequence
+  note: 采用统一全部矩。
+- type: assume
+  target_id: base-reflected-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md#white-sequence-consequence
+  note: 假设存在白协方差切线，测试支撑离边界保持正宏观距离。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

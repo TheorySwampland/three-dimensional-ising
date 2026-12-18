@@ -1,0 +1,27 @@
+id: u335-pair-contact-decomposition
+kind: conclusion
+title: 指定纯幂 law 子列的完整配对接触分解
+claim: 固定 c₀>0、Δ∈(1/2,1)，假设实际 Φ_a(f)=c₀a^(3−Δ)Σ_zσ_zf(az) 沿指定 a_j↓0 在 S′ 收敛，允许零极限。二点测度唯一分为 dx[bδ₀(d(y−x))+k(y−x)dy]，b≥0、k≥0 局部可积且离零实解析。完整矩测度等于所有不交部分配对的 b^|π|δ_π 与剩余离对角密度之和；k 本身普通正定，正规矩有多项式 RP，正规与完整 OS 空间有三角酉识别。不由此得到全部正规矩的普通正性或独立白噪声分解。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#1-精确输入和结论
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-pair-fusion.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-transfer.md
+  note: review-pair-fusion 核查 §§1–7；review-contact-transfer 核查正规协方差和 OS 接口。
+relation_list:
+- type: use
+  target_id: u335-full-separated-analytic-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#1-精确输入和结论
+  note: 采用同 law 子列全部离对角解析性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#1-精确输入和结论
+  note: 原稿 §12 复用并重建配对接触方法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

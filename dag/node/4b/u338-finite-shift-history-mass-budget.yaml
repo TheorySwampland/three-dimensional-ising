@@ -1,0 +1,21 @@
+id: u338-finite-shift-history-mass-budget
+kind: conclusion
+title: A finite-shift budget under the original history law
+claim: In the translation-invariant original infinite state, let w≥0 be summable, V=E X², F(a)=∑_xw_xG(a,x), F_*=sup_aF(a), and ν the original ordered source-pair/complete-history law. If Y(h)≥0 satisfies Y(h)≤F_*∑_{a∈V_h}∑_{δ∈D}c_δw_{a+δ} for fixed finite shifts with c_δ≥0, then E_νY≤(∑_δc_δ)F_*²=C_DV/n_eff (BH10–13). No bound on the unweighted expected number of visited vertices or summability of the critical covariance is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#22-translation-and-the-shifted-source-covariance
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-block-history-obstruction-batch-26.md
+relation_list:
+- type: use
+  target_id: u3310-history-four-attachment-locality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#2-the-original-hit-bound-and-a-weighted-visit-lemma
+  note: The manuscript explicitly adopts the original SP/HS source-pair hit inequality before optional M0 premises; BH12 uses that exact history law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

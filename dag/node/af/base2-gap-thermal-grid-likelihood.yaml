@@ -1,0 +1,18 @@
+id: base2-gap-thermal-grid-likelihood
+kind: question
+title: Retained grid likelihood at the continuum observation scale
+claim: The finite-grid theorem supplies a precise microscopic reconstruction for the thermal experiment. Its next useful input would identify or bound the retained grid likelihood at the continuum observation scale; simply shrinking the number of observed sites does not supply this. Keep the exact conditional exponential and the actual perturbed grid marginal.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#next-investigation
+- research/critical-3d-ising-conformal-limit-2/output/status.md#current-investigation
+topic_list:
+- thermal
+relation_list:
+- type: refer
+  target_id: base2-thermal-grid-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#next-investigation
+  note: 'Next investigation, paragraph 8: the finite-grid reconstruction leaves the retained continuum-scale likelihood to be controlled.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

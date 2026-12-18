@@ -1,0 +1,21 @@
+id: defect-stopping-query-response-information
+kind: conclusion
+title: 包含初始源混合的顺序熵与 Fisher 分解
+claim: 原记录 KL=初始 endpoint KL+各查询条件 KL 之和≤2|W|τ；prefix 版本保留非零 residual charge 对数规范比。Fisher=初始 endpoint variance+查询条件 Fisher 和=Var(S_N)≤|W|²。neutral plaquette 与双路径校准显示正查询信息不等于原源运输，较小首次连通几何也不保证较小真空成本。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/stopping-query-response.md#sequential-entropy-and-information
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/stopping-query-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-query-response.md#sequential-entropy-and-information
+  note: 采用固定窗口真实记录及其 bounded-density passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

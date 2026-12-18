@@ -1,0 +1,21 @@
+id: u333-fa-independent-spin-radial-budget-obstruction
+kind: conclusion
+title: Gaussian geometry and heat comparison alone do not force a Binder floor
+claim: For independent zero-field spins on Z³, V_N=Σw_N² and K_N=2Σw_N⁴ give B_N=(1/(√2π^(3/2)))N⁻³[1+O(e^(−cN²))] and j_N^rad=−3+O(N²e^(−cN²)) (GHSC33). Their positive source laws have the same Gaussian-tail bounds, and the positive heat comparison still applies, while the radial primitive tends to minus infinity. This is outside the critical interacting model and excludes only an inference from those general positivity, tightness and heat bounds alone.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#6-what-estimate-is-still-genuinely-missing
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-heat-scale-bridge.md
+relation_list:
+- type: rule_out
+  target_id: gaussian-fixed-time-positive-heat-bracket
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#6-what-estimate-is-still-genuinely-missing
+  note: Deriving the critical lower primitive using only the displayed positivity, Gaussian source tails and heat-scale comparison, without another actual critical property.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u336-active-source-block-cancellation
+kind: conclusion
+title: 每点正源响应下的噪声块抵消
+claim: n 条独立铁磁边、每点单位原源及源适配二元观察下，AB2/6/8 给 δ_n=δ₀/n、A_n=A₀/n、Var m_t=(rℓ)²/[n(1−z²)]；所有点响应均正。分母倒数与未加权分子仍指数增长，实际后验保持正确 1/n 量级。该原模型构造只加强拆分估计障碍，不否定统一后验界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-active-blocks.md#4-actual-output-factorization-and-posterior-variance
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/weak-observation-active-blocks-review.md
+relation_list:
+- type: use
+  target_id: u336-fixed-source-block-cancellation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-active-blocks.md
+  note: 沿用单边精确输出密度及分子。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

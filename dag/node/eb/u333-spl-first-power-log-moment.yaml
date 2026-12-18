@@ -1,0 +1,36 @@
+id: u333-spl-first-power-log-moment
+kind: conclusion
+title: Original first-power mixed costs have logarithmic all-real bounds
+claim: For the unchanged two-prior sourced-plus-vacuum experiment and nominal ordinary pool, set $X_R=W_E/\lambda_R$, $\rho_R=V_R^{-1}\sum_CW_C^2$ for the complete physical colored field, and retain the original likelihood $\xi_R$. For each separately fixed real $b,c\ge0$, SPL2/23 gives $E_{\bar P_R}[\xi_RX_R^b\rho_R^c]\le C_{b,c}(1+\log\mathfrak L_R)^{2b+c}\le C_{b,c}(1+\log R)^{2b+c}$ at every real $R\ge1$. The likelihood power is exactly one; no bound uniform in moment order is asserted. Domination gives the same bound for any original precolor $0\le j_R\le\xi_R$. In particular the actual whole-pool upper cost is $0\le\mathcal J_R(j)\le C(1+\log R)^3$, while $E[\xi_RX_R^2\rho_R^2]\le C(1+\log R)^6$ (SPL27). No positive response or scale-independent endpoint follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#1-result-and-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#6-original-first-power-via-its-exact-pair-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#8-actual-j-cost-limiting-order-and-unresolved-endpoint
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-response-2026-10-13/all-real-logarithmic-original-likelihood-costs.md#4-target-summation-converts-this-growth-into-a-logarithmic-joint-scale
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-review/complete-independent-review.md#1-整篇结论与准确对象
+relation_list:
+- type: use
+  target_id: u333-spl-all-real-static-pair
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#6-original-first-power-via-its-exact-pair-comparison
+  note: SPL23 uses the paid original pair second moment.
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#5-exponential-controls-in-the-actual-unselected-joint-law
+  note: SPL17 adopts GRM14–15’s ordinary-pool hyperbolic-cosine bound.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/referenced-objects/8db784d19087441bbf6d270010073eaace32a3c7-CMU-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#5-exponential-controls-in-the-actual-unselected-joint-law
+  note: SPL18 retains CMU5’s actual full-field marginal and factorial moments.
+- type: refer
+  target_id: u333-fpm-first-power-cost-reduction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md#1-result-and-scope
+  note: The source explicitly improves FPM22’s square-root dependence on the sufficient static pair test to logarithmic dependence; it does not replace or retract FPM.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

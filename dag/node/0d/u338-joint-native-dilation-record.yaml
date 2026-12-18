@@ -1,0 +1,25 @@
+id: u338-joint-native-dilation-record
+kind: conclusion
+title: Integrable joint information error from a native count record
+claim: For a fixed finite family of positive Gaussian profiles, queried from one original spin configuration, and a fixed compact positive noise interval, the corrected joint count score satisfies ||H_{t,N}−a_{t,v}(Z)||₂ ≤ C B^(−η) and |sqrt(E H_{t,N}²)−sqrt(J_v(t))| ≤ C B^(−η). Constants and η > 0 are independent of real scale and integer count vector. One admissible exponent is v₋/[128m(K+v₊+1)], and B² is comparable to L³/χ_floor L ≥ cL. For the fixed finite positive Gaussian family, evaluate derivatives at the fixed integer vector N_i(t)=floor(B_i(t)²/v₀), never differentiating the staircase. The integrable count-score error gives ∫||H_{t,N(t)}||₂dt<∞ iff ∫√J_{v₀I}(t)dt<∞ (JN24). Either condition yields joint unsmoothed convergence and all mixed moments. Requiring this for each finite subfamily of a countable Schwartz-dense Gaussian collection gives a field-level sufficient criterion; no growing-family uniformity is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-native-record-batch-12.md#4-an-integrable-native-information-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-native-record-batch-12.md#5-fixed-noise-actual-count-scheduling-and-joint-uniqueness
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-joint-native-record-batch-12.md
+relation_list:
+- type: use
+  target_id: u338-query-dilation-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-native-record-batch-12.md#1-scope-and-original-model
+  note: 明确采用 DI11 的标量固定计数校正及局部二项估计。
+- type: refer
+  target_id: u338-joint-native-score-length-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/joint-native-record-batch-12.md#5-fixed-noise-actual-count-scheduling-and-joint-uniqueness
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

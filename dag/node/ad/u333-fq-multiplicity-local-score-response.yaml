@@ -1,0 +1,24 @@
+id: u333-fq-multiplicity-local-score-response
+kind: conclusion
+title: Bounded local-score response with an explicit exterior remainder
+claim: For an edge e={u,v}, t=tanh J_e and r=f_v/f_u, define Ψ_e=t^(1−2(n_Au(e) mod 2)) under Q_Au. Then t≤Ψ_e≤t^−1 and EΨ_e=r. The parity-resampling kernel gives Ω_v−Ω_u=Cov_QAu(Ψ_e,K̂_W)/r+E_uM_W−E_vM_W (23W). In the actual critical geometry W=Λ_R and P⊂Λ_Lᶜ, the signed remainder has absolute value at most C_κR² binom(k,2)(L−R)^−κ for 0<κ<1/3 (25W), while r≥G_uv>0. The remaining bounded local/exterior covariance is under the actual odd nearby-source law and is not estimated or shown to cancel.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md#6-exact-bounded-local-scoreexterior-covariance-and-its-remainder
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-multiplicity-response.md
+  note: Cross-review of the combined argument with disclosed contributions to the wired exterior and port-partition refinement; not wholly independent of every construction.
+relation_list:
+- type: use
+  target_id: u333-fq-multiplicity-exterior-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md#6-exact-bounded-local-scoreexterior-covariance-and-its-remainder
+- type: use
+  target_id: u333-fq-nonroot-source-hit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md#6-exact-bounded-local-scoreexterior-covariance-and-its-remainder
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

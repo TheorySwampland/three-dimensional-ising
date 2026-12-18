@@ -1,0 +1,25 @@
+id: astra-e-positive-capacity-small-loss-coexistence
+kind: conclusion
+title: Positive-capacity charge can coexist with vanishing complete deletion loss
+claim: With ℓ_N the whole marked-component source loss and δ_N=Eℓ_N, the same occupation hypotheses give P(μ_N(E)≥m_-/2, I_s(μ_N)≤2e_s/p₀, ℓ_N≤ε)≥p₀/2−δ_N/ε (9). If additionally C(x)=c/|x| and δ_N→0, the companion loss-to-operator theorem makes both normalized random-deleted spin and pointwise-squared-kernel overlap operators converge in mean to the operators with kernels C and C(x−y)², with its stated Schatten-four strengthening at a>15/8, while this positive-capacity event persists. This conditional coexistence supplies no reverse capacity-to-loss lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md#3-what-a-vanishing-defect-coulomb-branch-would-now-imply
+topic_list:
+- deletion
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md
+relation_list:
+- type: use
+  target_id: astra-e-source-occupation-capacity-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md#3-what-a-vanishing-defect-coulomb-branch-would-now-imply
+  note: Uses the event9.
+- type: use
+  target_id: astra-e-source-current-random-deleted-operator-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md#3-what-a-vanishing-defect-coulomb-branch-would-now-imply
+  note: The completed next7 record supplies the mean spin/overlap operator passage and its stated a>15/8 Schatten-four scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,18 @@
+id: u337-riesz-boundary-rank
+kind: conclusion
+title: Riesz 反射协方差的严格秩层级与有限 Gaussian 状态障碍
+claim: P14–21：每个非零切向频率和任意 N 个不同正高度的反射 Gram 矩阵、减去 scalar trace 后的残差矩阵均严格正定，并给显式行列式和最小特征值下界。有限维联合 Gaussian 状态不能分隔相应两组 N>m 变量；按频率的 m 个边界通道版本另需平稳可分解的谱投影。不能排除任意非Gaussian编码或无限Gaussian通道。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md#6-strict-rank-hierarchy-and-quantitative-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+  note: 独立解析检查覆盖投影常数、秩界、Gaussian 实现及 decoder 界方向；范围不包括原 Ising 无限体积边界充分性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

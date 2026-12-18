@@ -1,0 +1,22 @@
+id: u335-ti-entropy-source-obstruction
+kind: conclusion
+title: Positive microscopic entropy does not force source gain
+claim: For n isolated zero-coupling spins and their actual uniform-source native law, the marked odd set is one uniformly chosen singleton. Its full trajectory trace is 2log2, but the normalized source covariance-difference integral is 1/n and the expected squared full-time posterior supremum is at most 4/n. This excludes a graph-uniform lower transfer using only positive hard-record entropy; it is not a critical cubic or same-SQ counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/trajectory-information-source-gap.md#3-an-exact-original-native-finite-benchmark
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-18.md#7-证明来源与实际计算
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-trajectory-information-source-gap.md
+relation_list:
+- type: rule_out
+  target_id: u335-npg-positive-original-witness-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/trajectory-information-source-gap.md#4-what-a-successful-lower-bound-route-would-still-need
+  note: 排除仅用正 microscopic entropy、eventual decoding 或 trace 替换 source-direction integral 的通用推断。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

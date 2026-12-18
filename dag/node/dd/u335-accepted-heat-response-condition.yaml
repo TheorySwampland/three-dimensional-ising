@@ -1,0 +1,29 @@
+id: u335-accepted-heat-response-condition
+kind: conclusion
+title: 原源接受实验的严格热转接
+claim: 按先自由盒 M→∞、再源截断 S→∞、最后 N→∞ 的顺序定义原根标记接受实验的 h⁻_(N,t) 与 J⁺_(N,t)，则实际原源满足 δ_N≥c_χt^(3/2)b_N(t)[h⁻_(N,t)−2J⁺_(N,t)]₊。固定充分小 t₀>0；若全部充分大 N 上 h⁻_(N,t₀)−2J⁺_(N,t₀)≥ε>0，则 δ_N 有固定正下界。只沿一列满足该条件时，只得同一列的见证。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md#5-不建立无限簇配分商的严格热转接
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-positive-response-transfer.md
+relation_list:
+- type: use
+  target_id: u335-accepted-law-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md#5-不建立无限簇配分商的严格热转接
+  note: 接受律费用下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md#5-不建立无限簇配分商的严格热转接
+  note: 采用原完整 Gaussian 源的 GH 线性热证书。
+- type: assume
+  target_id: u335-gap-accepted-heat-positive-difference
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md#5-不建立无限簇配分商的严格热转接
+  note: 固定 t₀ 的实际 h−2J 统一严格正差仍为前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

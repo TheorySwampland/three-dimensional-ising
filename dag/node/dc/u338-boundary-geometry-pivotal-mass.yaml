@@ -1,0 +1,23 @@
+id: u338-boundary-geometry-pivotal-mass
+kind: conclusion
+title: Two positive contributions to the conditional geometry covariance
+claim: For a fixed grid boundary τ, condition on all spins and set β_x = E_ω[b_x|σ] = σ_x θ_x. The geometry covariance has the exact split J^τ = B^τ+H^τ, where B^τ = E_{μ_C^τ} Cov_ω(b_x,b_y|σ) and H^τ = Cov_{μ_C^τ}(β_x,β_y). Thus Q^τ = K^τ+B^τ+H^τ. All three terms are positive semidefinite and entrywise nonnegative for every fixed grid boundary. With the actual cell spin law fixed, first-order projection onto independent agreeing-edge Bernoulli coins gives Var(b_a|F_r=τ)≥p(1−p)∑_e E_τ[1_agree I_e(a;σ)²] (CL12). For a≥0, I_e is the expected mass of the hidden component made visible by opening e. The vector version retains signed edge differences. This is a lower Bessel bound, not a temperature or physical-dilation derivative. For boundary edge {u,v}, E[1_agree I_e(1;σ)]=A_r(u)/[2(1−p)], where A_r(u)=E_φ[|K(u)|;K(u)⊂C_r] (CL14). Hence g_r≥p/[4(1−p)π_c] r^{-3}∑_{boundary edges}A_r(u)² (CL16), retaining multiplicities. Finite energy yields the explicit positive order-r^{-1} bound CL18; no critical growth of the boundary trace is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-localization-batch-04.md#2-two-positive-contributions-to-the-geometry-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-localization-batch-04.md#3-a-frozen-spin-first-order-bond-projection
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-localization-batch-04.md#4-a-boundary-susceptibility-trace-squared-controls-g_r
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-contact-localization-batch-04.md
+relation_list:
+- type: use
+  target_id: u338-contact-mass-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-localization-batch-04.md#1-a-finite-cell-version-inside-the-original-state
+  note: 明确加强旧稿仅 PSD 的余核结论，保留原稿版本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

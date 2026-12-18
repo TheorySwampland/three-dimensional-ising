@@ -1,0 +1,25 @@
+id: base-positive-capacity-reflection-barrier
+kind: conclusion
+title: 正容量及六面反射上界的通量障碍
+claim: 原临界态内立方体正容量为 N³/χ_N，外边界正容量为 N²/h_N（上下常数比较）。对所有非负体权重，六面反射上界 U_M 乘边界总自旋方差再除总权重平方至少 cN；优化权重仍不足以验证现有通量准则。此为上界表达式的障碍，不是实际预测量的下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/actual-boundary-response.md#positive-capacity
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/actual-boundary-response.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/actual-boundary-response.md#reflection-barrier
+  note: 采用 P_M≤U_M。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/annular-growth-refinement.md#a-necessary-white-noise-boundary-budget
+  evidence_location: research/critical-3d-ising-conformal-limit/work/actual-boundary-response.md#reflection-barrier
+  note: 采用 q(10N)≥c/(Nh_N)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

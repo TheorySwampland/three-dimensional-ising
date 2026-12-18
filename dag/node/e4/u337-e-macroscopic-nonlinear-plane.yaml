@@ -1,0 +1,35 @@
+id: u337-e-macroscopic-nonlinear-plane
+kind: conclusion
+title: H2 强制原边界预测的正宏观非线性余量
+claim: 非零实光滑紧支源严格在平面上方，完整边界条件磁化与最优线性预测之差平方范数趋 R_Δ(f)=Q(f,θf)−L_Δ(f)>0。额外 Gaussian bulk law 假设下，此余量对每个固定有限 smooth trace 的有界连续或多项式测试渐近不可见；不构成四阶亏损正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md#8-a-macroscopic-nonlinear-boundary-response-in-the-original-state
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#1-对象量词与已审输入
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#1-original-objects-weights-and-imported-statements
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-linear-screening.md
+relation_list:
+- type: use
+  target_id: u337-e-optimal-microscopic-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md#8-a-macroscopic-nonlinear-boundary-response-in-the-original-state
+  note: 使用 LS1 上确界极限。
+- type: use
+  target_id: u337-e-plane-conditional-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md#8-a-macroscopic-nonlinear-boundary-response-in-the-original-state
+  note: 使用 IF 原临界无限平面条件乘积。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md#8-a-macroscopic-nonlinear-boundary-response-in-the-original-state
+  note: LS §8 使用既有连续正法向谱表示证明 R_Δ 严格正。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md#8-a-macroscopic-nonlinear-boundary-response-in-the-original-state
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u338-gaussian-defect-signed-transfer
+kind: conclusion
+title: Gaussian-window estimates for every real Schwartz probe
+claim: Put δ_L = −κ₄(X_L(exp(−|u|²))) > 0 and Λ_L = 1+log(C*/δ_L), with fixed sufficiently large C*. For arbitrary fixed real Schwartz probes f₁,…,f_m and each fixed integer N ≥ 1, the mixed-moment difference between X_L and the matching Gaussian field Z_L is at most C Λ_L^(−N). For all real t_i, the characteristic-function difference is at most C[Σ_i|t_i|+(Σ_i|t_i|)⁴]Λ_L^(−N). Constants are uniform on bounded sets of the required Schwartz seminorms, and are not asserted uniform over the entire Schwartz space. If L_n→∞ and the Gaussian-probe fourth defect δ_{L_n}→0, every strong-S′ law subsequential limit of X_{L_n} is a centered Gaussian random tempered distribution, with all fixed Schwartz moments equal to Wick moments. Common weighted-Hilbert compact tightness and the actual covariance subsequence are retained. The theorem neither creates a vanishing-defect branch nor selects its covariance. The same Gaussian comparator retains the complete cross-scale covariance on each fixed compact physical-scale interval. All prescribed finite characteristic-response and moment-response jets obey C_N[1+log(C_*/δ_R)]^{−N} bounds for every fixed N, uniformly on that interval and fixed Fourier compact sets.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/gaussian-defect-transfer-batch-04.md#5-every-real-schwartz-probe-a-quantitative-gaussian-window-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/gaussian-defect-transfer-batch-04.md#7-whole-tempered-field-consequence-and-its-precise-logical-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/gaussian-defect-transfer-batch-04.md#6-joint-physical-scale-record-and-all-fixed-response-orders
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-gaussian-defect-transfer-batch-04.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md#2-the-four-point-measure-and-its-exact-laplace-transform
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/gaussian-defect-transfer-batch-04.md#1-state-reference-and-one-common-gaussian-comparator
+  note: 采用正亏损和固定倍率/源包络估计。
+- type: use
+  target_id: u338-fk-scale-trajectory
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/gaussian-defect-transfer-batch-04.md#1-state-reference-and-one-common-gaussian-comparator
+  note: 采用光滑规范和源 jet 预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

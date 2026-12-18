@@ -1,0 +1,24 @@
+id: u333-fi-signed-zero-response-obstruction
+kind: conclusion
+title: Zero-field signed orthogonality does not control actual-lattice observation responses
+claim: For the deterministic residual $R_{a,N}=X_a-L_{a,N}$, every zero-field covariance with a plane spin is zero. Subject to LP1, the fixed product packet satisfies $\lim_{a\downarrow0}\lim_{N\to\infty}\int_0^\infty\mathbf E_N\sum_{z\in B_N}\operatorname{Cov}_{N,Y(s)}(R_{a,N},\sigma_{(0,z)})^2\,ds=d_f>0$. Thus the actual critical boxes refute LP39 for all their signed linear residuals with a finite coefficient almost everywhere in time, even if it depends on the residual. This is a limit of complete finite integrals and does not exchange the limit with the time integral.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md#8-an-actual-lattice-consequence-for-signed-observation-responses
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-plane-projection.md
+relation_list:
+- type: use
+  target_id: u333-fi-nonlinear-plane-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md#8-an-actual-lattice-consequence-for-signed-observation-responses
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md#8-an-actual-lattice-consequence-for-signed-observation-responses
+  note: GF5–7 有限真实观察 martingale 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

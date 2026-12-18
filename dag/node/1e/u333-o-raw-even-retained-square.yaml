@@ -1,0 +1,27 @@
+id: u333-o-raw-even-retained-square
+kind: conclusion
+title: The raw even posterior retains its actual quadratic posterior-mean term
+claim: Let $\mu_t=E[X\mid\mathcal O_{\rm all}(t)]$, $P_t=E\mu_t^2$, and $Q_t=E[X^2\mid\mathcal O_{\rm all}(t)]-V$. The exact identity is $Q_t-(\mu_t^2-P_t)=H_{\rm all}(t)+P_t$, so AH18 is equivalently $\sup_{0\le t<\infty}E|[Q_t-(\mu_t^2-P_t)]/V|^2\to0$ on the same conditional branch. At each fixed $R$, $H_{\rm all}(t)\to-V$ in $L^2$ and $E|Q_t/V|^2\to2-2\delta_R$. A legitimate allocation-only quotient inherits AH19's error by conditional-expectation contraction, with its projected centered $\mu_t^2$ term retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#5-the-raw-even-posterior-retains-its-quadratic-term
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/innovation-flow-poincare-and-centered-source-variance.md#1-exact-experiment-and-conclusions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-strength-even-continuation/ah/review/review-all-strength-raw-hessian-via-innovations.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-innovation-flow-poincare-and-centered-source-variance.md
+  note: The added IFP review covers IFP7 for the raw-even posterior and the centered posterior-mean square on the stated complete-bulk branch.
+relation_list:
+- type: use
+  target_id: u333-o-all-strength-centered-hessian
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#5-the-raw-even-posterior-retains-its-quadratic-term
+- type: use
+  target_id: u333-o-raw-even-allocation-curvature-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#5-the-raw-even-posterior-retains-its-quadratic-term
+  note: PAI/RG 的合法 quotient 投影，不能据此产生额外时间幂。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u332-e-old-core-reflection-bound
+kind: conclusion
+title: A reflected-current bound for the old-core future record
+claim: Use exactly the native model, sampled first-exit history, count-dependent erasing rules and complete future revealed-record laws of NH1–NH4, with deterministic K₀⊂E(Λₙ), m=|K₀|≥1 and R>n≥1. For J=β_c and t=tanh J, the actual mean future-record TV is at most min{1,12m(J+2)C_IR[(1+t)^m+2mt(1+t)^(m−1)]/(1+2R−n)}. There is no path-length factor in n; the exponential cost in m remains, and the record contains only the revealed backbone and the counts it tests.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-source-reflection.md#1-result
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-finite-source-reflection.md
+relation_list:
+- type: use
+  target_id: u332-e-finite-source-reflected-hit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-source-reflection.md#1-result
+  note: FS6 代入 NH 辅助源集合。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-history-forgetting.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-source-reflection.md#1-result
+  note: FS1 保持 NH1–4 的历史/未来记录对象与擦除规则。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

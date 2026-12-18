@@ -1,0 +1,30 @@
+id: u336-ea-equal-arc-three-source
+kind: conclusion
+title: 等 transmission 三位置 cycle 的任意权重系数二
+claim: EA1–2：有限正 Ising cycle 的三个源位置分割出相等弧 transmission（等价三对相关相等）时，对任意非负源权、任意观察集 E_I+D₀≤2K；三权严格正时积分包络有严格明确余量。按实际有效源条件可拼接 cactus；未解一般不等弧三源情形。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-three-source-sharpness.md#1-one-original-law-source-and-normalization
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch19-review-three-source.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-cm-two-source-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-three-source-sharpness.md
+  note: §3 采用已证两源 endpoint margin。
+- type: use
+  target_id: u336-cb-physical-source-cone
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-three-source-sharpness.md
+  note: §2 使用保持原源的 source-free refinement envelope。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-three-source-sharpness.md
+  note: §6 使用 CC 原 block 加法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

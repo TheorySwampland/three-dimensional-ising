@@ -1,0 +1,25 @@
+id: u3310-whole-cut-fk-severing-capacity
+kind: conclusion
+title: 整组删点的 FK 精确分解与 RI 切断下界
+claim: 固定真实有限图 H、删点集 C 和在 C 上为零的非负源 z。真实保留源损失精确等于同一自由 FK 配置被 C 实际切断的源对质量，加上闭 cut 边条件化产生的非负余项。对给定整个过去后的独立 RI 增量，保留端点 x,y 的 vacancy 并命中内部顶点枢轴集 P_xy 的概率精确为 e^(−u cap_g{x,y})−e^(−u cap_g({x,y}∪P_xy))，给切断质量的充分下界 B_H。真实无限域 D 的自由诱导盒 H_N 满足 E_I d_∞≥limsup_N B_HN 及 E_past,I d_∞≥limsup_N E_past B_HN；不交换期望和 limsup，不构造无限枢轴律。单点枢轴命中不是全部同时分割事件。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-53.md#1-新增接口
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-53.md#2-独立-ri-与精确端点费用
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-53.md#3-真实无限域的受控极限
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/whole-cut-fk-severing-capacity.md#c3-exact-whole-cut-decomposition-and-both-nonnegative-terms
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/whole-cut-fk-severing-capacity.md#c5-internal-pivotal-vertices-and-the-exact-capacity-difference
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/whole-cut-fk-severing-capacity.md#c6-why-pivotal-hitting-is-not-the-severing-event
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/whole-cut-fk-severing-capacity.md#c7-free-box-passage-to-a-genuine-infinite-domain-without-inventing-an-infinite-pivotal-law
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-53.md#4-已绕开的步骤与仍未解决的估计
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/continuation-after-batch-55.md#本次已发布的自然研究批次
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/whole-cut-fk-severing-capacity-independent-review.md
+  note: 有限精确恒等式、独立 RI 下界与受控自由盒极限；未覆盖临界 FK 切断几何的宏观下界。 Current main blob 0eef8bd9e09edaf19c7d22c2b10b890a1ec87062 exactly matches the 155-LF complete C0–C9 review. Its historical no-review header is preserved; the reviewed scope includes the finite square limitation and the finite-FK limsup passage.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

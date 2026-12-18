@@ -1,0 +1,21 @@
+id: defect-slab-shape-response
+kind: conclusion
+title: 增长物理 slab 的弱形变完整律解耦
+claim: 实际直 twist 的 2N+1 长段采用 θ=t/L_N、L_N∝√N。固定 c<1/√2、|t|≤c√R_N 且 h=o(N/log N) 时，完整 slab 总变差和双向熵趋零、affinity 趋一；固定紧 t 区间只需 h=o(N)。原定理允许两种 θ 符号，不声称窗口最优。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/slab-shape-response.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/slab-shape-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-shape-response.md#statement
+  note: 继承中心化源、矩行列式方法及规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

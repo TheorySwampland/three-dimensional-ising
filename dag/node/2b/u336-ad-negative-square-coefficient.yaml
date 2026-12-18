@@ -1,0 +1,24 @@
+id: u336-ad-negative-square-coefficient
+kind: conclusion
+title: A negative opposite-pair Fourier coefficient on the square
+claim: For the uniform four-cycle at t=tanh(2J)>0, the coefficients of η₂η₄ and η₁η₂η₃η₄ in the opposite-pair native kernel K₁₃ equal −t⁶/[4(1+t⁴)]<0 (AD17). Thus monotonicity of each individual G_H(A)² does not by itself compare the opposite-pair expectation. The adjacent-pair expansion has nonnegative coefficients and its expectation is monotone under arbitrary original exterior ferromagnetic extensions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-forest-and-two-terminal-cycle-comparison.md#4-four-cycle-kernels-and-the-negative-coefficient
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch27-review-actual-domain.md
+relation_list:
+- type: refer
+  target_id: u336-ad-forest-two-terminal
+  note: 解释为何双端原边际识别需保留joint结构。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-forest-and-two-terminal-cycle-comparison.md#4-four-cycle-kernels-and-the-negative-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-forest-and-two-terminal-cycle-comparison.md#4-four-cycle-kernels-and-the-negative-coefficient
+  note: Proving the opposite-pair square exterior comparison solely from termwise GKS monotonicity of each G_H(A)².
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

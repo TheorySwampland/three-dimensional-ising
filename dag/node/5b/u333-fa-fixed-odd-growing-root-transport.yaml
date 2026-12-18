@@ -1,0 +1,23 @@
+id: u333-fa-fixed-odd-growing-root-transport
+kind: conclusion
+title: Fixed odd sources have quantitative growing-root exterior transport
+claim: Fix odd k and 0<a<1/36. For h=floor(N^a), a suitable s=floor(N^b), u,v∈Λ_h and k distinct ports P outside Λ_N, |g_({v}∪P)/g_({u}∪P)−1|+|Ω_u−Ω_v|+TV(Law_(ν_u)(N_tot outside E(Λ_s),R_u),Law_(ν_v)(N_tot outside E(Λ_s),R_v))≤C_(k,a)/log N (GO5). Here ν_x is the original vacuum-plus-{x}∪P total law, Ω_x is its mean number of ports in the root component, and R_x is the complete connectivity partition of P plus the marked root. Far ports need no mutual separation or diameter bound. k is fixed, and no joint local/exterior independence is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#1-main-statement-and-convention
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-growing-odd-source-factorization.md
+relation_list:
+- type: use
+  target_id: u333-fa-growing-root-pair-exterior-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#4-the-exact-odd-source-mixture-closes-the-source-ratio-gap
+- type: use
+  target_id: u333-fi-odd-total-finite-exterior-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md#4-the-exact-odd-source-mixture-closes-the-source-ratio-gap
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

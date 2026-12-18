@@ -1,0 +1,21 @@
+id: u338-single-edge-relaxation-nonadditivity
+kind: conclusion
+title: Separate original-law single-edge limits can overcount the full response
+claim: On the finite rectangle cycle with an L-edge retained path and unit sources at its two terminal vertices, B_{K,J,T}=2t^(L+1)[1−(t+(1−t)e^(−T))^|J|]/(1+t^(L+1)) (FU28–29). Each one-edge limit equals 2t^(L+1)(1−t)/(1+t^(L+1)), and their sum divided by R_K is L(1−t)/(1−t^L)→∞ (FU30). Alternating edges with disjoint endpoints also overcount. The actual evolving-density time integral pays the repeated response; separately computed one-edge limits do not. This finite endpoint-source example does not settle the original cubic Gaussian-history response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/finite-update-response-kernels-and-locus-budget-batch-48.md#6-separate-single-edge-limits-are-not-additive
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-finite-update-response-kernels-and-locus-budget-batch-48.md
+relation_list:
+- type: rule_out
+  target_id: u338-finite-retained-response-positive-average-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/finite-update-response-kernels-and-locus-budget-batch-48.md#6-separate-single-edge-limits-are-not-additive
+  note: Adding separately computed original-law infinite-time single-edge certificates, even for disjoint endpoints, without evolving the density or paying overlap.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u333-c-same-record-completed-clock-transfer
+kind: conclusion
+title: A higher original completed-loss clock tail and transfer
+claim: 'Fix $2<q<p_*(\gamma)$ on $\mathcal H_{A_0,\gamma}$, or $2<q<p_*(\eta)$ on the same $E_\eta$, with $E_QZ_w^q\le K$ and $D=3\,6^qK$. Then for $0\le r<q$, $\int a_j^r\,d|\widehat{\mathfrak L}_R-\mathfrak L_R|\le(1+q/(q-r))D^{r/q}m_R^{1-r/q}$ (CET31). Only the first observed pre-answer clock hit is transferred; no P continuation is changed to a Q continuation. A score bounded by $1+a_j^r$ has error at most $2m_R$ plus this bound, with a fixed controlled extension on Q-supported counts. A q-tail alone is not called a finite q-moment. On one unchanged $E_\eta$, $0<\eta<1$, choose $\max(2,r)<q<2+2\eta/(3-2\eta)$ and $1<p_0<3/(3-\eta)$. CET32–CET33 then give $O(R^{-\beta_0(1-r/q)})$, where $\beta_0=(2/3)(1-1/p_0)$, for the retained NWA natural-input sampler and original full-current completed-loss measures. The square clock is included: $\eta=1/2$, $p_0=7/6$, $q=12/5$ give $O(R^{-1/63})$ (CET34).'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#7-a-higher-original-completed-loss-clock-tail
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#8-rates-on-one-unchanged-e_eta-including-the-square-clock
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-cycle-moments-and-completed-clock-transfer.md
+relation_list:
+- type: use
+  target_id: u333-c-proper-q-general-envelope-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#7-a-higher-original-completed-loss-clock-tail
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#6-preserve-nwas-actual-sampler-and-full-current-error-measures
+  note: 保持 NWA 的原 sampler、两误差测度、off-support 延拓和实际原 completion。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#7-a-higher-original-completed-loss-clock-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#7-a-higher-original-completed-loss-clock-tail
+  note: 采用 LC 的原 pre-answer 首 hit 可观测柱密度，仅换这一停时事件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

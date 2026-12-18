@@ -1,0 +1,22 @@
+id: u335-bsr-exact-endpoint-bridge
+kind: conclusion
+title: An exact endpoint and common Gaussian bridge retain every original current factor
+claim: The original coefficient Θ_n has BSR13–14's endpoint representation with a common centered Brownian bridge O_v=(v/t)z+β_v. Its weight retains W_k(C)W_k(D), one initial Gram factor, the original Gaussian factor and Z_(V\C)(h)²Z_(V\D)(h)²/[Z_V(0)Z_V(h)³]. The F_k and zero-field α_C normalizers cancel exactly. The endpoint component product is before the Gram factor, and the damping still depends on the full shared path.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction.md#2-exact-endpoint-current-weights-and-a-gaussian-bridge
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-bridge-score-reduction.md
+  note: BS1–36、BS21a–c和BS27a–b完整有限范围；BS26及BS27b的相对HS前提仍未证。
+relation_list:
+- type: use
+  target_id: u335-pvu-original-gram-coefficients
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction.md#2-exact-endpoint-current-weights-and-a-gaussian-bridge
+  note: BS13是原Θ_n的完整endpoint/bridge身份。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

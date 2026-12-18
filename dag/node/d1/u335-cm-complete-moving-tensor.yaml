@@ -1,0 +1,29 @@
+id: u335-cm-complete-moving-tensor
+kind: conclusion
+title: Complete terminal-calibrated tensors and an exhaustion-independent budget
+claim: For each fixed original R, the global terminal resolvent b_T=(1+TA)⁻¹f gives the actual complete linear predictor and a deterministic moving source. The finite-window moving tensors converge in L²(Ω;ℓ²), uniformly over 0≤u≤T≤1 in the supremum-of-norms sense, to the complete tensor. Their integrated budgets converge along every deterministic exhaustion, identifying PM's liminf with one complete budget and retaining the PM/PP conversion bounds.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-moving-posterior-budget.md#4-complete-terminal-calibrated-tensors-and-the-time-integral
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-complete-moving-posterior-budget.md
+relation_list:
+- type: use
+  target_id: u335-pm-integrated-fourth-conversion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-moving-posterior-budget.md#4-complete-terminal-calibrated-tensors-and-the-time-integral
+  note: CM20先证积分预算收敛，随后CM21识别PM的下极限。
+- type: use
+  target_id: u335-pp-parity-budget-conversion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-moving-posterior-budget.md#4-complete-terminal-calibrated-tensors-and-the-time-integral
+  note: CM21固定源转换采用已付PP常数一。
+- type: use
+  target_id: u333-o-complete-fourth-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-moving-posterior-budget.md#4-complete-terminal-calibrated-tensors-and-the-time-integral
+  note: CM12–15 explicitly adopt PFT3/PFT7 and the fixed-source 26/75 tensor completion; CM17 and CM21 insert that completion into the moving-source and integrated budget. The separate PFT6 small-strength SQ estimate is not a premise.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

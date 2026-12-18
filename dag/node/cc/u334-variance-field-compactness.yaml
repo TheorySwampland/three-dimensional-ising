@@ -1,0 +1,25 @@
+id: u334-variance-field-compactness
+kind: conclusion
+title: Tight nonzero limits of the block-variance field
+claim: The laws of Ψ_L, normalized by Γ_L² = Var(∑_{x∈Q_L}σ_x), are tight in H^{-6} and hence in the strong dual Schwartz space S′(R³). Every sequence L→∞ has a subsequence converging in law to a nonzero real random tempered distribution Ψ; all fixed real Schwartz mixed moments converge along that same subsequence. The real-mesh family with L=⌊1/a⌋ has the same subsequential limits; no fixed pure-power normalization, uniqueness or non-Gaussianity is established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md#2-an-explicit-hilbert-space-tightness-proof
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-variance-field.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-amplitude.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md#2-an-explicit-hilbert-space-tightness-proof
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md#2-an-explicit-hilbert-space-tightness-proof
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

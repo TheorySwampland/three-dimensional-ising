@@ -1,0 +1,23 @@
+id: astra-e-critical-collision-occupation
+kind: conclusion
+title: Conditional physical collision occupation is at least susceptibility
+claim: For the original critical free state and a fixed nonzero nonnegative compact smooth source f(x/R), choose a hub cube within a positive core of f. In the actual two-sourced-current experiment with original ordered source weights, let C_{n,R} count the full union component in that hub conditional on all four physical marks connecting. For every sufficiently large real R, liminf_{n→∞}C_{n,R}≥c_fχ_R. No Binder lower bound or pure-power susceptibility hypothesis is used. The ordinary bubble in a fixed enlarged source box satisfies B_{AR}≤C_A√χ_R, so the conditional union occupation divided by that bubble diverges. The statement does not concern individual-current intersections or pivotal counts.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md#4-actual-conditional-occupation-is-at-least-susceptibility
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md#5-the-ordinary-bubble-is-smaller-in-the-actual-critical-model
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-critical-collision-occupation-budget.md
+  note: OC1–OC15 in the specified source class.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md#2-exact-occupation-identity-and-the-sharper-peer-seed
+  note: OC6 明确采用 sharper ½F(z)L(z) localization；只用 product F⁴ 不足以推出占用下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

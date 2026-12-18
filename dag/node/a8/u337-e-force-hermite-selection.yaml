@@ -1,0 +1,21 @@
+id: u337-e-force-hermite-selection
+kind: conclusion
+title: Fixed Hermite-degree selection in the force response
+claim: For the original force and common Gaussian source profile, uniformly on compact complex source sets, E[R_Ne^(zY_N)]=α_N[zM_N(z)−M_N′(z)]+O(α_NN^(−1/2)), E[(R_N²−1)e^(zY_N)]=C_N(z)+O(α_NN^(−1/2)), and E[H_k(R_N)e^(zY_N)]=O_k,z(α_NN^(−1/2)) for every fixed k≥3. For fixed nonnegative ℓ, E[H_k(R_N)Y_N^ℓ]/α_N=O_k,ℓ(N^(−1/2)). The odd first-order response is carried by force degree one; the even degree-two modulation remains.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md#103-cauchy-differentiation-and-fixed-hermite-degree
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/cubic-amplitude-review.md
+relation_list:
+- type: use
+  target_id: u337-e-bounded-force-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md#103-cauchy-differentiation-and-fixed-hermite-degree
+  note: 扩展 CA6 并使用 weighted entire remainder。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

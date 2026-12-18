@@ -1,0 +1,22 @@
+id: u337-wc-schwartz-attachment-envelope
+kind: conclusion
+title: A complete Schwartz attachment and signed-source exponential envelope
+claim: 'Assume E_Δ: G(x,y)≤C₀(1+|x−y|)^(−2Δ), 1/2<Δ<1, with fixed c>0 and U_a(f)=ca^(3−Δ)Σf(ax)σ_x for any real Schwartz f. Uniformly for 0<a≤1, b_z(U_a)≤C_fa^Δ(1+|az|)^(−2Δ), Σ_{z∈P}b_z²≤C_fa^(2Δ−2), and B_a(f)=Σ|u_axu_ay|G(x,y)≤C_f. Hence E exp(qU_a)≤exp(q²B_a(f)/2) for every real q. Sources may cross the plane; exact contacts and infinite Schwartz tails are included.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#5-complete-schwartz-source-lattice-estimate
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC23–WC28; the two-point envelope remains an assumption.
+relation_list:
+- type: use
+  target_id: u337-wc-signed-field-original-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#5-complete-schwartz-source-lattice-estimate
+  note: WC28 explicitly integrates the WC14 source-field covariance bound after ℓ¹ truncation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

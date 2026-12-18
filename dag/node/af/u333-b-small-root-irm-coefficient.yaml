@@ -1,0 +1,29 @@
+id: u333-b-small-root-irm-coefficient
+kind: conclusion
+title: Small complete roots have a constant-42 coefficient bound for the fixed IRM selectors
+claim: In the original critical full Gaussian experiment, keep the specified original bounded IRM selectors with fixed $0\le j_R\le B$. For deterministic real $h\ge1$, the analytic contribution of complete raw roots with $|K|\le h$ satisfies $0\le\mathcal J_R^{\le h}\le42Bh/\lambda_R$ (RCE9). On any prescribed scale family, if $h_R=o(\lambda_R)$ and $\liminf\mathcal J_R=j_0>0$, then $\mathcal J_R^{\le h_R}\to0$ and $\liminf\mathcal J_R^{>h_R}\ge j_0$ (RCE10). These are coefficient contributions, not ordinary root-size probability estimates or newly admissible observer/selection gates. For $m_R>0$, the normalized bound is exactly $42(B/m_R)h/\lambda_R$; a uniform normalized version requires an actual lower mass bound on the same family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#4-small-complete-roots-cannot-carry-the-whole-coefficient
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/rce/reviewer/complete-independent-review.md#1-verdict-and-exact-object
+relation_list:
+- type: use
+  target_id: u333-b-whole-pool-four-sign
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#4-small-complete-roots-cannot-carry-the-whole-coefficient
+  note: RCE7 explicitly adopts WPV9’s complete-field first-sign bound.
+- type: use
+  target_id: u333-b-full-colored-field-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#4-small-complete-roots-cannot-carry-the-whole-coefficient
+  note: RCE8 explicitly adopts WPV12–14’s source-biased output marginal and its second moment.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#1-the-unchanged-experiment-and-the-exact-selectors
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-cardinality-and-exponential-fee-response-obstructions.md#3-a-nearest-neighbor-bound-on-the-actual-pool
+  note: RCE5 retains the original nominal pool inclusion in the complete raw root plus its nearest neighbors.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

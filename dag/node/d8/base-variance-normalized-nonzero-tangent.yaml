@@ -1,0 +1,21 @@
+id: base-variance-normalized-nonzero-tangent
+kind: conclusion
+title: 固定正测试方差规范的非零子序列场
+claim: 将非负紧支测试 ψ 的方差设为一，b_a=Var(Σσ_xψ(ax))^{-1/2}，任意趋零网格序列可提取强 S′ 非零场极限，ψ 方差仍为一，全部 Schwartz 混合矩收敛。继承平移、立方对称、坐标反射正性；协方差衰减则所有多项式矩聚类。未识别纯幂规范、唯一性或非 Gaussian 性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/compactness-route.md#unconditional-nonzero-subsequence
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/compactness-route.md#status-and-verification-boundary
+relation_list:
+- type: use
+  target_id: base-one-test-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md#unconditional-nonzero-subsequence
+  note: 方差规范支付单测试界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

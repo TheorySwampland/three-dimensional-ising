@@ -1,0 +1,22 @@
+id: u337-folded-prefix-tail
+kind: conclusion
+title: 固定原源的有限 membership 前缀误差界
+claim: FE23：有限 q 观测 F 与任意有界 agreement 观测 W，2E|Cov(F,W|D∩H_R)|≤osc(W)Σ_x α_x(F)m⁺_{Ω_{R−1}}(x)/2，α_x 是固定 membership 下 sign flip 振荡。固定源由原临界 plus 磁化消失而误差趋零；增长纯幂源和平面平方观测仍带 a^{-4Δ} 费用，只有未定量对角半径存在，未得 R(a)=O(a⁻¹)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-boundary-exhaustion.md#4-a-quantitative-finite-prefix-tail-without-an-invented-critical-rate
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-folded-boundary-exhaustion.md
+  note: 独立完整审稿覆盖最终 credit v2；数学范围为 FE1–35。
+relation_list:
+- type: use
+  target_id: u337-disagreement-shell-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-boundary-exhaustion.md#4-a-quantitative-finite-prefix-tail-without-an-invented-critical-rate
+  note: FE19 任意函数耦合振荡界经 shell 平均。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

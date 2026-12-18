@@ -1,0 +1,25 @@
+id: u336-scalar-bounded-observer
+kind: conclusion
+title: First-moment control and a pooled scalar bounded observer
+claim: In the original selected experiment, (2/π)J≤B≤√(2/π)√(S₁J), where S₁=E[jXρ] (BSC6). The actual pooled sign/tanh test satisfies |R_ψ(α)/α−c_ψ²J|≤2E[jXρ min(αX,1)] (BSC12) without using the hidden conditional matrix in its formula. Uniform linearization requires both bounded S₁ and the uniform weighted tail E[jXρ1_{X>L}]→0; bounded S₁ alone does not supply that tail.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-bounded-observer/bounded-response-and-scalar-pool-observer.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch37-bounded-observer/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-positive-matrix-scalar-control
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-bounded-observer/bounded-response-and-scalar-pool-observer.md
+  note: BSC3–6采用PMS完整kernel平均后的entrywise sign、b²≤H≤Lb与真条件密度。
+- type: use
+  target_id: u336-whole-pool-weak-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-bounded-observer/bounded-response-and-scalar-pool-observer.md
+  note: BSC10–13采用WD actual numerator低/高剂量余项；只在L1响应积分中消去likelihood denominator。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

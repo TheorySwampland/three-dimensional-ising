@@ -1,0 +1,23 @@
+id: astra-e-finite-twist-spin-affinity
+kind: conclusion
+title: A finite planar twist has area-order full-spin separation
+claim: In the actual critical free state, flip the signs of a fixed finite planar patch of crossing bonds. Let F_S=log Z_+−log Z_S and F₀,S=log Z_+−log Z₀ for the twisted and bond-deleted laws. The complete spin affinity is exactly exp(−F₀,S+F_S/2), while |S|log cosh β≤F₀,S≤β|S|. The adopted perimeter-log twist bound therefore makes affinity decay at least exp[−(log cosh β)N²/2] on large N-square patches, and total variation tends to one. Fixed patches remain mutually absolutely continuous.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-twist-affinity-obstruction.md#3-exact-affinity-and-quantitative-separation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-twist-affinity-obstruction.md#2-the-deletion-cost-is-extensive
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-finite-twist-affinity-obstruction.md#bound-manuscript-and-result
+  note: TA1–TA11 and full-spin scope at frozen SHA256 87eff4c688a8c6ef145e112f5915d868397f27355c8b335aba6899b9fc718003, matching current bytes; nonempty-patch and empty-patch clarification was read back.
+relation_list:
+- type: use
+  target_id: defect-planar-prism-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-twist-affinity-obstruction.md#3-exact-affinity-and-quantitative-separation
+  note: TA6 explicitly adopts the finite-patch perimeter-log bound at the fixed peer checkpoint.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

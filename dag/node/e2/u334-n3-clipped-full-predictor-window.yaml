@@ -1,0 +1,19 @@
+id: u334-n3-clipped-full-predictor-window
+kind: conclusion
+title: A clipped full predictor square works on countable source windows
+claim: For the original critical full Gaussian source X, variance V, original Gaussian outputs on a deterministic finite or countable I and any predetermined finite strength, let L be the full-target optimal linear predictor, r=E(X−X_I)²/V and Q=E[X²|Z_I]−V. Define T_M=min{L²,MV}−Emin{L²,MV}, A_M(r)=2√(Mr)+4κ_*e^(−M/(4κ_*)). On the same specified SWQ branch, ‖Q−T_M‖₂/V≤√(2a_R^s+24r)+A_M(r), with explicit energy error |ET_M²/V²−2(EL²/V)²|≤A_M(8κ_*+A_M)+c_R^s+8√r. For r≤ε_R→0 and M_R=2κ_*log(1/ε_R), the squared error is ≤4a_R^s+32κ_*ε_Rlog(1/ε_R)+(48+64κ_*²)ε_R→0, uniformly over those deterministic windows and finite strengths. There is no cardinality restriction. The true center, deterministic clipping and countable completion remain; this is not the raw square L²−EL².
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-predictor-window-square-batch34.md#5-a-clipped-full-predictor-square-for-every-swq-source-window
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-predictor-window-square-FWQ-priority-supplement-batch34.md#3-what-remains-separate-in-the-frozen-fpw-package
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-predictor-window-square-late-scope-batch34.md#3-disposition-and-immutable-status
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-predictor-window-square-batch34.md
+  note: Recorded PASS binds the main together with both compulsory scope/priority supplements. Raw finite-window conclusions are credited to prior FWQ; this record is the separate clipped interface.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

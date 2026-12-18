@@ -1,0 +1,21 @@
+id: astra-e-overlap-tangent-source-ratio
+kind: conclusion
+title: The smooth source ratio has a positive geometric limit
+claim: For the fixed nonnegative plateau source under the covariance-tangent hypotheses, u_N(x)=χ_N^−1Σ_zG(⌊Nx⌋−z)f(z/N) converges uniformly on compact sets to u_f=C*f. With v_f=∫f(C*f), a_f=∫_D u_f⁴ and b_D=||T||, the original ratio r_N=A_N/(B_NV_N²) tends to a_f/(b_Dv_f²)∈(0,1]. Only second-moment convergence and the squared-kernel envelope enter. On a Coulomb tangent the amplitude cancels, while B_N≈b_Dχ_N²/N³ may still contain slowly varying factors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-tangent.md#4-the-smooth-source-profile-converges-as-well
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-tangent.md#evidence
+  note: Exact checks cover discrete embeddings, source normalizations, finite fourth traces and cutoff bookkeeping. Operator and Schatten convergence use the stated cutoff arguments; no critical covariance tangent or infinite spectrum is computationally certified.
+relation_list:
+- type: use
+  target_id: astra-e-overlap-complete-operator-tangent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-tangent.md#4-the-smooth-source-profile-converges-as-well
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

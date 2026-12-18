@@ -1,0 +1,39 @@
+id: base-reflection-odd-local-multiplet
+kind: conclusion
+title: Reflection-odd local multiplet components vanish
+claim: |-
+  Consider, therefore, a genuinely local finite-dimensional field multiplet with an orthogonal cubic representation \(U(g)\), positive matrix spectral density \(F(k)\), cubic covariance \(F(gk)=U(g)F(k)U(g)^*\), and reflection positivity in which reflection also acts on its labels by \(U(\theta_n)\). Here the full covariance is represented by the stated density; no extra spectral component is allowed. Suppose \(F\) is continuous off zero and
+
+  \[
+  0\le F(k)\le A|k|^{-2s}I,\qquad 0<s<1.
+  \tag{9}
+  \]
+
+  For a label \(v\) with \(U(\theta_n)v=-v\), the scalar fiber \(v^*F(qn+k)v\) is even, nonnegative, bounded, and vanishes at infinity. Its reflected form has the negative sign. It therefore vanishes. Positivity of the matrix then gives \(F(k)v=0\). Applying this to all coordinate and diagonal mirrors shows
+
+  \[
+  \operatorname{ran}F(k)\subset V^{\rm cub},
+  \qquad
+  V^{\rm cub}=\bigcap_n\ker(U(\theta_n)-I).
+  \tag{10}
+  \]
+
+  The mirrors generate the cubic group. On \(V^{\rm cub}\) the label action is trivial, so each scalar polarization satisfies the scalar mirror theorem. Polarization makes the surviving matrix covariance radial. This argument does not assume that a nontrivial label rotates trivially; it proves that all such label components vanish under (9). The density assumption can be removed for a scalar reflection-odd component: if its positive-definite covariance distribution is represented by a real function |C(x)|≤A|x|^(−P), 0<P<3, is mirror-invariant, and its reflected quadratic form has the negative sign, then C=0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#reflection-odd-vanishing
+- research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#a-measure-version-below-the-contact-threshold
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#review
+relation_list:
+- type: use
+  target_id: base-decaying-mirror-fiber
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#reflection-odd-vanishing
+  note: 使用反射符号相反的衰减纤维论证。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

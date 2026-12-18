@@ -1,0 +1,21 @@
+id: astra-e-star-attached-component-transfer
+kind: conclusion
+title: One-attachment components preserve the actual star information normalization
+claim: Suppose removing the star core edges leaves finite components H_v each containing exactly one core vertex. Observations stay on the core; nonnegative source weights may lie anywhere. With β_v=Σ_(x∈H_v)w_xG(x,v), the exact conditional square is E[M²|core]=Σ_v(c_v−β_v²)+(Σ_vβ_vσ_v)². The core law remains a free star, and observed-site F_u,G_uv, Bcal_D and R_D(0) are unchanged. Thus the complete star bounds transfer, allowing cycles inside H_v. Source- and observation-free subdivisions of core arms also transfer with product tanh reliability; arbitrary internal arm probes are not covered.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/star-overlap-information.md#7-attached-components-and-subdivided-arms
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-star-information.md
+relation_list:
+- type: use
+  target_id: astra-e-complete-star-overlap-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/star-overlap-information.md#7-attached-components-and-subdivided-arms
+  note: Uses exact preservation of the original target/source profiles after conditional core compression.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

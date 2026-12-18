@@ -1,0 +1,24 @@
+id: u333-fa-bounded-domain-response
+kind: conclusion
+title: A common reference measure for both source positions
+claim: On a finite connected zero-field ferromagnetic graph with positive couplings, fix B={s,t} and let C be its union-current component under P_G^{∅,B}. For a disjoint pair A, set h_A(C)=1_{C∩A=∅}g_A(G∖C)/g_A(G), with 0≤h_A≤1. Formula (2) gives 1−p_A=E_G^{∅,B}h_A(C) and p_A′−p_A=E_G^{∅,B}[h_A(C)−h_A′(C)]. The identity is exact in every dimension and at every positive coupling. Its right side can have either sign; boundedness alone does not supply the required cancellation. At each fixed mesh, free-box exhaustion can define the stated critical limit through the four-point spin identity; it does not first require constructing a random infinite-hole law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-domain-conformal-response.md#1-the-same-reference-measure-for-both-source-positions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md#observable-specific-interpretation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-domain-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md#bounded-response-and-remaining-cancellation
+  note: Checks the bounded common-reference domain representation, pair-fixing Möbius reduction and rare deleted-hole denominator; no signed cancellation or growing-hole mixing follows.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-domain-conformal-response.md#1-the-same-reference-measure-for-both-source-positions
+  note: 原 source-path note 的有限源 partition 和组件因子化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

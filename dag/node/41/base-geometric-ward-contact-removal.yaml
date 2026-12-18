@@ -1,0 +1,64 @@
+id: base-geometric-ward-contact-removal
+kind: conclusion
+title: Contact removal for a geometric Ward operator
+claim: |-
+  Let \(v\) be a smooth vector field on \(\mathbb R^3\), and put
+
+  \[
+  \mathcal V=\sum_i v(x_i)\cdot\nabla_i,
+  \qquad
+  a_v=\frac{\Delta}{3}\sum_i\operatorname{div}v(x_i),
+  \qquad
+  L_v=\mathcal V+a_v.
+  \tag{15}
+  \]
+
+  This includes translations, rotations, dilations, and (8). For the last case,
+  \(v(x)=2x_\mu x-|x|^2e_\mu\) has \(\operatorname{div}v=6x_\mu\). Only boundedness and a Lipschitz bound for \(v\) on the compact set under consideration enter the following argument; a polynomial conformal field needs no global cutoff here.
+
+  \[
+  \boxed{
+  \left|\langle L_vS_n,f\rangle
+  -\langle L_vS_n,\chi_\epsilon f\rangle\right|
+  \le C_f\epsilon^{3-2\Delta}\longrightarrow0.
+  }
+  \tag{21}
+  \]
+
+  Since \(\chi_\epsilon f\) has compact support inside the distinct-point configuration space, the second pairing in (21) equals the integral of the classical separated-point defect against \(\chi_\epsilon f\). Consequently,
+
+  \[
+  \boxed{
+  (L_vS_n)|_{\operatorname{Conf}_n}=0
+  \quad\Longleftrightarrow\quad
+  L_vS_n=0\text{ as a distribution on }(\mathbb R^3)^n.
+  }
+  \tag{22}
+  \]
+
+  In particular a conformal Ward defect supported only on contact sets must vanish. More generally (21) recovers the actual distributional defect from its separated-point values through these cutoffs.
+
+  This conclusion does not assert that the separated-point derivative \(L_vS_n\) is locally integrable, or that the cutoff integrals converge absolutely. It does not give a general classification of singular distributions arising from differentiation. Its precise content is the weak recovery (21) and the absence of a contact-supported defect when the separated-point defect is zero. No pointwise derivative estimate was used.
+
+  The same geometric argument needs only local integrability to obtain qualitative convergence: the right side of (20) is bounded by a constant times the mass of a shrinking collision neighborhood. With (2), the quantitative exponent is \(3-2\Delta\), and this part of the argument works throughout \(0<2\Delta<3\). The stricter target interval is not needed for contact removal itself.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#contact-removal-for-a-geometric-ward-operator
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/correlation-measure.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#setting
+  note: 采用矩密度与配对支配。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#setting
+  evidence_location: research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#setting
+  note: 完整欧氏和尺度协变、无接触 Riesz 协方差为前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

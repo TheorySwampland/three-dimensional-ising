@@ -1,0 +1,25 @@
+id: u333-fa-bounded-profile-smooth
+kind: conclusion
+title: Bounded-profile finite smooth record sufficiency
+claim: Use the prescribed critical free Ising state and same SQ list, with r=r₀1_Ω, bounded nonnegative globally Lipschitz r₀ and fixed Ω an intersection of finitely many open affine halfspaces of nonempty interior; r has positive Gaussian mass. For any finite bounded Lipschitz target-profile vector, no support inclusion in Ω is required. For fixed M<∞ and the original Gaussian or rational erasure channel, RP8 gives a fixed countable family h_j∈C_c^∞ such that lim_{J→∞}lim_{ε↓0}limsup_R sup_{0<α≤M}sup_{F∈BL₁}[P_Y(F)−P_{Z^{J}+εη_J}(F)]=0 on every same-SQ subsequence with original δ_R→0. The family is independent of R,α,F. RP18–RP21 also give the weighted-resolvent spatial compactness with the stated weak-L² kernel control at the hard boundary. Fixed positive-thickness strips are covered; the microscopic natural-plane profile is not.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md#1-exact-model-profile-class-and-two-assertions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-profile-retained-smooth-sufficiency.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md#1-exact-model-profile-class-and-two-assertions
+  note: SA 的完整原 bulk 记录/有限噪声组合机制，profile 部分由本稿扩展。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md#1-exact-model-profile-class-and-two-assertions
+  note: GLM 的 same-SQ kernel 和协方差平方预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: astra-e-finite-degree-cumulant-prediction
+kind: conclusion
+title: Mixed cumulant tensors bound every fixed polynomial prediction space
+claim: For a finite-support vector X, centered square-integrable target H and Y_s=√sX+Z, define Γ_k=κ(H,X^⊗k) by the local generating germ. For every finite d and s≥0, the complete centered degree-≤d polynomial projection obeys I_≤d(s)≤Σ_(k=1)^d s^k||Γ_k||F²/k!, with all ordered/repeated indices and arbitrary signed coefficients. The exact source identity is Cov(H,P(Y_s))=Σ s^(k/2)Γ_k:E[D^kP]/k!. No small strength, dimension factor, Ising assumption or global Taylor expansion is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#1-a-finite-degree-theorem-for-a-general-gaussian-channel
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#5-dependency-audit-and-checks
+  note: Exact full polynomial Gram matrices, mixed-cumulant source identities and simultaneous regressions, independent Gaussian-Hermite leading residuals, repeated-index tanh coefficients, and direct BMS resummation/tail checks; no all-order convergence is inferred.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

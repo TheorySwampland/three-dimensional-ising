@@ -1,0 +1,22 @@
+id: u339-local-prior-output-density-moments
+kind: conclusion
+title: Local prior changes under the original output law
+claim: Let μ be a finite free pair-ferromagnetic Ising prior with finite nonnegative couplings and arbitrary finite real base fields, deterministic q_i≥0, and O_t=t(√q_i σ_i)_i+B_t. For a predetermined finite physical set A and f≥0 depending on σ_A with E_μ f=1, D_f(t)=E_μ[f|O_t] satisfies E D_f^p≤exp[2p(p−1)tH_q(A)] and E D_f^(−p)≤exp[2p(p+1)tH_q(A)] for every p≥1 and finite t≥0, where H_q(A)=(Σ_{a∈A}√(Σ_i q_i G^0(i,a)^2))². The expectations retain the original output law. Zeros of f are allowed, and the bounds contain neither a minimum pin-event probability nor the reweighting amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-local-prior-likelihood-transfer.md#1-finite-original-channel-and-local-perturbations
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-local-prior-likelihood-transfer-full-review.md
+  note: GPL1–21 and the unnumbered statements; the infinite-volume conclusion is fixed-R,t spin/noise output, and the actual Gram bound is restricted to the specified geometric sector.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-pin-information.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-gaussian-local-prior-likelihood-transfer.md#6-credit-source-depth-and-remaining-tensor-boundary
+  note: GPI4 supplies the exact single-pin statement with mixed earlier pins; the old actual innovation calculus is an input.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

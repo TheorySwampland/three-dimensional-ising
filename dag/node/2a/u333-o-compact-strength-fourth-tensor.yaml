@@ -1,0 +1,26 @@
+id: u333-o-compact-strength-fourth-tensor
+kind: conclusion
+title: Actual fourth tensors vanish uniformly on compact strengths and deterministic windows
+claim: For fixed T>0, h∈(0,1), integer n≥0, $B_n=1+h(2^{n+1}-1)$ and $r_T=T/(1+T)$, PAT4 bounds the supremum over finite I and 0<t≤T by $C_h[\sqrt{\eta_R(B_n,T+h)}+hr_T^{n+1}]^2$. The same bound holds for the complete tensor. On exactly the stipulated UT SQ branch with δ_R→0, first R→∞ at fixed n and then n→∞ give PAT5’s compact-strength vanishing, including t=0. This retains the actual tensor square and deterministic target/window class; it does not claim a fixed algebraic defect rate or branch existence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md#1-original-quantities-and-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-posterior-appell-transfer-and-all-strength-tensors.md
+relation_list:
+- type: use
+  target_id: u333-o-reverse-channel-fourth-tensor-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md#5-the-correction-norm-and-uniform-target-approximation
+- type: use
+  target_id: u333-c-gaussian-envelope-target-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md#5-the-correction-norm-and-uniform-target-approximation
+- type: use
+  target_id: u333-o-complete-fourth-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md#6-complete-records-zero-strength-and-the-large-strength-bulk-tail
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

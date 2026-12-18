@@ -1,0 +1,25 @@
+id: u332-l-same-coupling-golden-width-loss-bridge
+kind: conclusion
+title: A golden-ratio width change preserves two thirds of the original union mean
+claim: 'Let φ=(1+√5)/2. At one fixed 0<β<β_c, every R>0 and ρ=native or bare, 3A_ρ(φR;β)≥2A_union(R;β)+Rcal_ρ(R;β) (PR31), equivalently E_QΔ_R(C_ρ)≥(2/3)E_QΔ_(R/φ)(C_union)+Rcal_ρ(R/φ)/(3χ). The pointwise inputs are T_R(C)≤Δ_(φR)(C) and Δ_R(C)≤Δ_(φR)(C). In LNR variables the smaller-width loss is still at β_R(s), divided by C_R and integrated in ν_R^s=χQ/λ_R; neither β_(R/φ)(s) nor C_(R/φ) substitutes. The factor φ is optimal for this termwise Gaussian majorization: if α<φ no finite K bounds w_R(i)w_R(j−i) by K w_(αR)(i)w_(αR)(j) for all i,j. It is not claimed optimal for the actual averaged Ising loss.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/polarized-root-loss-and-gaussian-width-bridge.md#5-a-two-thirds-bridge-with-a-precisely-retained-gaussian-width-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/polarized-root-loss-and-gaussian-width-bridge.md#6-literal-lnrmd-normalizations
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-polarized-root-loss-and-gaussian-width-bridge.md
+  note: The complete PR author-v2 received independent PASS after the overstrong v1 scope sentence was corrected and the whole v2 reread; no formula changed. Same-beta width and transported-probe scopes are retained.
+relation_list:
+- type: use
+  target_id: u332-l-polarized-probe-original-row-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/polarized-root-loss-and-gaussian-width-bridge.md#5-a-two-thirds-bridge-with-a-precisely-retained-gaussian-width-cost
+- type: use
+  target_id: u332-l-polarized-native-bare-four-slot-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/polarized-root-loss-and-gaussian-width-bridge.md#5-a-two-thirds-bridge-with-a-precisely-retained-gaussian-width-cost
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

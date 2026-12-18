@@ -1,0 +1,19 @@
+id: u334-n3-unmarked-three-neighbor-elimination
+kind: conclusion
+title: Unmarked vertices with at most three current neighbors eliminate exactly
+claim: In a finite zero-field ferromagnetic pair-Ising graph, an unmarked vertex with at most three distinct current neighbors can be integrated out while preserving every moment of the remaining physical marks and retaining nonnegative pair couplings. For three incident couplings a,b,c≥0, K₁₂=¼log{[cosh2(a+b)+cosh2c]/[cosh2(a−b)+cosh2c]}≥0, cyclically, and existing pair couplings are added. Therefore a tuple-specific sequence of such eliminations reaching at most six vertices inherits the six-vertex Harnack result, even with unbounded original cycle rank. Every fill edge affects later degrees; canceled physical occurrences remain marked. This is not a bounded-degree or treewidth theorem for all graphs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-six-core-batch18.md#5-exact-elimination-of-unmarked-degree-at-most-three
+topic_list:
+- current
+verification:
+  status: no_check
+  note: New analytic marginalization claim in the author-checked S6 continuation; no separate nonauthor review is recorded.
+relation_list:
+- type: use
+  target_id: u334-n3-six-vertex-rank-four-source-harnack
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-six-core-batch18.md#5-exact-elimination-of-unmarked-degree-at-most-three
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

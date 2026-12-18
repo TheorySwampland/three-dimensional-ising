@@ -1,0 +1,23 @@
+id: base3-native-energy-curvature-energy
+kind: conclusion
+title: Full-spin cooling entropy
+claim: Assume A_c>0 and let E_B be β_c times the sum over all native edges meeting the buffered source cube, including its boundary. For Q_θ∝e^{−θE_B}μ and Y_N=N^{−2}(E_B−μE_B), write ε_N=μY_N²→0. The actual cooling path gives log μe^{−sY_N}≤Cs²/2 for 0≤s≤N². For 2t≤N², the sum of the two relative entropies between μ and Q_{t/N²} is at most t√ε_N e^{Ct²}; hence both vanish at fixed t. Assume A_c>0. Let E_B=β_cΣ_(e∩B_N≠∅)σ_e, including every crossing edge, and let the fixed smooth nonnegative plateau envelope X_N^env have its own original critical variance one. With D_N^env=3−E(X_N^env)⁴ and A_N^env=Cov((X_N^env)²,E_B), Var_μ(E_B)≤CN³√(1+A_N^env)≤C[N³+N⁴(D_N^env)^(1/4)]. The stated near–far bound is CN³[R+A_N^env/R] for every R≥1. Hence the centered energy divided by N² tends to zero in L² with variance at most C[N^(−1)+(D_N^env)^(1/4)]. This is a bound for the specified native energy, not arbitrary slow even observables. The same negative-exponential budget allows t_N²=o(log(1/[N^(−1)+(D_N^env)^(1/4)])), a sufficient growing full-spin entropy window.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md#full-spin-cooling-entropy
+- research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md#nearfar-energy-estimate
+- research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md#actual-energy-and-inherited-input
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-collective-shape-response-clock
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md#actual-energy-and-inherited-input
+  note: 采用原 envelope thermal response 上界。
+- type: use
+  target_id: u332-e-fourth-cumulant-psd
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md#actual-energy-and-inherited-input
+  note: 原稿 actual-energy-and-inherited-input 明确采用 DSS marked-pair matrix，借 native-scale-comparison 回指原 3.3.2 定理；不是采用其 inverse resolvent 结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

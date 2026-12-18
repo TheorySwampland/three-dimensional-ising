@@ -1,0 +1,68 @@
+id: base-higher-point-analyticity
+kind: conclusion
+title: Real analyticity of separated higher moments
+claim: |-
+  Let \(\Phi\) be a real stationary random tempered distribution on \(\mathbb R^3\), with continuous tempered moment distributions \(S_m\) of every order. Suppose its odd moments vanish and its covariance is
+
+  \[
+  C=c\delta_0+C_0(x)\,dx,\qquad c\ge0,
+  \tag{1}
+  \]
+
+  where \(C_0\ge0\) is continuous away from zero and
+
+  \[
+  M(r):=\sup_{|x|\ge r}C_0(x)<\infty
+  \qquad(r>0).
+  \tag{2}
+  \]
+
+  Assume reflection positivity of the full polynomial field algebra for every normal in
+
+  \[
+  \mathcal N=\{e_i:1\le i\le3\}
+  \cup\{(e_i\pm e_j)/\sqrt2:1\le i<j\le3\}.
+  \tag{3}
+  \]
+
+  The reflections themselves preserve the law. Reflection positivity uses polynomial observables whose test functions are supported strictly inside the positive half-space. Finally, assume the Ising pairing bound: for nonnegative real test functions \(f_1,\ldots,f_{2m}\),
+
+  \[
+  0\le \mathbb E\prod_{j=1}^{2m}\Phi(f_j)
+  \le \sum_{\pi\in\mathcal P_2(2m)}
+  \prod_{\{i,j\}\in\pi}\mathbb E[\Phi(f_i)\Phi(f_j)].
+  \tag{4}
+  \]
+
+  Then, for every \(m\), the restriction of \(S_m\) to
+
+  \[
+  \operatorname{Conf}_m(\mathbb R^3)
+  =\{(x_1,\ldots,x_m):x_i\ne x_j\text{ for }i\ne j\}
+  \tag{5}
+  \]
+
+  has a real-analytic representative. The same holds for the truncated moment distributions there. Neither radial covariance nor homogeneous scaling is an assumption of this statement.
+
+  The existing field tangents satisfy these hypotheses. Their covariance has the form (1), with \(C_0\) locally Lipschitz away from zero and \(C_0(x)\le A/|x|\) for \(|x|\ge1\); their moment convergence supplies (4) and the polynomial reflection positivity. See the tangent construction, the arbitrary tangent covariance result, and the moment and tightness argument. Thus the statement applies also to a tangent with a contact contribution, including a pure-contact covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md#statement
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md#statement
+  note: 原 Ising 切线应用中的协方差条件。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md#statement
+  note: 原 Ising 切线应用中的矩界与紧性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

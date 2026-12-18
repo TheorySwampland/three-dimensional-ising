@@ -1,0 +1,28 @@
+id: u338-positive-defect-scale-flow
+kind: conclusion
+title: Fourth-defect comparison at different physical scales
+claim: For 1 < b < B and θ = (b⁻²−B⁻²)/(1−B⁻²), the raw Gaussian-source defect satisfies K(L) ≤ K(bL) ≤ K(L)^θ K(BL)^(1−θ). Its normalized defect obeys c_b Δ(L) ≤ Δ(bL) ≤ C_{b,B} Δ(L)^θ uniformly over real L ≥ 2. Thus Δ(L_n) → 0 if and only if Δ(bL_n) → 0 for every fixed b > 0. This preserves a vanishing-defect branch across fixed physical ratios without proving that such a branch exists. For every fixed j≥0, |∂_{log L}^jΔ(L)|≤C_jΔ(L)[1+log(C_*/Δ(L))]^j (RF18). The first-order Osgood bound propagates Δ→0 uniformly over every compact logarithmic interval, with all prescribed finite jets (RF21–22). This is a response estimate in the actual critical state and concerns the Gaussian probe’s fourth cumulant. For P=E[X_L(g)|F_r], Q=Var(X_L(g)|F_r), D=v_L−Q, define J=6E(P²D)−EP⁴−3ED². Exactly Δ=J−4E(PT₃)−ET₄ and |J−Δ|≤C_g q^{3/2}(r/L)^{3/2} (RF24–26). The positive part J_+ inherits the two-sided fixed-ratio comparisons RF27 for any endpoint grids, without nesting. The random covariance is retained, and no distance between complete joint laws is claimed. Hold one grid r fixed over L=Re^t on a compact interval. Every fixed derivative of J(Re^t,r)−Δ(Re^t) is bounded by C_{j,b}ε_{R,r} (RF28), hence |∂_t^jJ|≤C_jΔ[1+log(C_*/Δ)]^j+C_{j,b}ε (RF29). If Δ(R_n)→0 and r_n=o(R_n), all fixed J jets vanish uniformly. This constrains the signed combination, not its individual terms or covariance fluctuations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md#3-actual-comparisons-between-different-physical-scales
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md#4-every-fixed-dilation-derivative-becomes-small-with-the-defect
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md#5-a-bulk-joint-functional-of-the-predictor-and-random-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md#6-the-retained-physical-scale-response-inherits-the-damping
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-joint-flow-batch-04.md
+relation_list:
+- type: use
+  target_id: u338-fk-scale-trajectory
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md#1-the-original-normalizer-is-retained
+  note: 采用参考方差和源 jet 包络。
+- type: use
+  target_id: u338-cell-scale-path
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-joint-flow-batch-04.md#6-the-retained-physical-scale-response-inherits-the-damping
+  note: 将四阶 jet 转移到保留 bulk 组合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

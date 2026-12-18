@@ -1,0 +1,18 @@
+id: astra-l-fixed-observer-quadratic-response
+kind: conclusion
+title: Fixed-observer prediction controls complete quadratic boundary response
+claim: For a finite free ferromagnet, nonnegative w and observer B, let m=E(M_w|σ_B), P=Em², V=EM_w² and Z_B=E(M_w²|σ_B)−V. The stated DSS covariance input yields Z_B=m²−d, 0≤d≤V and Ed=P. Hence sup_(|F(σ_B)|≤1)|Cov(M_w²,F)|=E|Z_B|≤2P, and for even S⊂B, 0≤Cov(M_w²,σ_S)≤2P. The same input gives E Z_B²/V²≤min{2,16χ(P/V)}, χ(x)=x log(e/x), χ(0)=0. These are fixed-graph boundary-test bounds; the normalized even-source response still divides by g_H(S).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-nonlinear-square-response.md#2-dss-controls-the-entire-quadratic-boundary-response-on-a-fixed-graph
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-nonlinear-square-response.md#3-a-complete-squared-response-bound-from-the-same-dss-input
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p42-terminal-square-response-and-transfer.md
+  note: 'P42 NQ7–14: entrywise DSS input, full L1/L2 response and zero-P convention; no Loewner claim.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

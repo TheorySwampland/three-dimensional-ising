@@ -1,0 +1,24 @@
+id: u332-l-squared-port-original-small-loss-reduction
+kind: conclusion
+title: The squared port cost pays one bad event in the original small-loss reduction
+claim: With original Gaussian, β_R(s), critical C_R and ν=D_χQ unchanged, J≤B_∂=ν√[C_R/(T_S+c_∂)] (PH15), and both actual finite-row integrals converge at fixed parameters. If r_S=Δ_S/C_R≤η, then T_S≤ηC_R and N₂(q;w_R)≤e^(1/2)(1+2E_∂)(ηC_R−T_S). Hence for L>0, Q(r_S≤η)≤min{1,72q²χD₃/L}+Q(T_S≤ηC_R,N₂≤e^(1/2)(1+2L)(ηC_R−T_S)) (PH29–PH30). Equality atoms are retained. The first cost is paid at its explicit susceptibility scale; the joint response probability and bottom-tail integral are still unestimated.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md#4-the-original-current-law-full-gaussian-and-actual-row-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md#8-what-this-pays-in-the-actual-small-loss-event
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-port-hilbert-schmidt-loop-cost-and-original-row.md
+relation_list:
+- type: use
+  target_id: u332-l-squared-port-cost-joint-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md#8-what-this-pays-in-the-actual-small-loss-event
+- type: use
+  target_id: u332-l-original-squared-port-cost-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md#8-what-this-pays-in-the-actual-small-loss-event
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

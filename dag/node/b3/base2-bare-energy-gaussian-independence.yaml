@@ -1,0 +1,59 @@
+id: base2-bare-energy-gaussian-independence
+kind: conclusion
+title: Gaussian-branch bare-energy independence
+claim: |-
+  Let \(P_c\) be the actual infinite-volume free, zero-field, nearest-neighbor critical Ising state on \(\mathbb Z^3\), and write \(G_c(x-y)=E_c[\sigma_x\sigma_y]\). Assume
+  \[
+   c(1+|z|)^{-p}\le G_c(z)\le C(1+|z|)^{-p},
+   \qquad 1<p<\frac32,
+   \qquad \chi_N=N^{3-p}.
+   \tag{1}
+  \]
+  The lower bound can be replaced throughout the stability and independence argument by the positive-source variance lower bounds used in the native thermal theorem. Both bounds in (1) are hypotheses, not results about the three-dimensional critical exponent.
+
+  Define the spin field by
+  \[
+   \Phi_N(f)=\frac1{\sqrt{N^3\chi_N}}
+                  \sum_{x\in\mathbb Z^3}f(x/N)\sigma_x,
+   \qquad f\in\mathcal S(\mathbb R^3).
+   \tag{2}
+  \]
+  Consider a sequence \(N\to\infty\) along which \(\Phi_N\) converges in law in \(\mathcal S'\) to a centered Gaussian field \(\Phi\). The critical envelope and ordinary Ising pairing domination give uniform moments of every fixed smeared field, so this convergence also gives all fixed mixed spin moments. In particular, for every nonzero nonnegative \(f\in C_c^\infty\), the original critical normalized fourth defect \(\delta_N(f)\) from the native theorem tends to zero. There is no assumption about a fourth defect after changing the couplings.
+
+  For a deterministic bond profile \(b_N=(b_{N,e})\), set
+  \[
+   Z_N(b_N)=\frac1{\chi_N}\sum_{e=uv}b_{N,e}
+                     [\sigma_u\sigma_v-G_c(u-v)].
+   \tag{3}
+  \]
+  The initial argument uses profiles with one fixed bound \(\sup_{N,e}|b_{N,e}|\le B<\infty\), supported on edges whose endpoints lie in one fixed macroscopic box \(\Lambda_{LN}\). The weighted extension below allows the more general bound \(|b_{N,\{x,x+e_\nu\}}|\le B(1+|x|/N)^{-m}\) for some fixed \(m>3\), including every fixed Schwartz profile. Profiles may depend on \(N\), need not be smooth, and may have either sign. They are actual nearest-neighbor bond observables with fixed normalization \(\chi_N\); the decaying-profile series is absolutely convergent at each fixed \(N\).
+
+  The following conclusions hold along the Gaussian sequence.
+
+  * For every finite family of the compact or decaying profiles, the energy vector is tight and has a uniform exponential moment on a two-sided neighborhood of zero. Every joint subsequential limit of that vector and \(\Phi_N\) has independent energy and spin coordinates. All fixed mixed polynomial moments of the energy vector and smeared spin variables converge along that joint subsequence.
+  * The three cell energy fields defined below are tight in \((\mathcal S')^3\), and locally in \(H^{-s}\) for every \(s>p\). Every joint field subsequential limit has independent energy and spin sigma-fields, with convergence of all fixed mixed Schwartz energy and spin moments. The exponential-moment assertion for Schwartz energy tests uses the additional weighted matrix argument below; covariance tightness alone would not give it.
+  * For any fixed signed compact or decaying profile sequence \(b_N\), there is \(\eta>0\), depending only on its common profile bounds, \(p\), and the envelope constants, such that the actual Ising laws at \(K_e=\beta_c+\lambda b_{N,e}/\chi_N\) have the same spin-field limit and all fixed smeared spin moments whenever \(|\lambda|<\eta\). For \(b_N\ge0\), the conclusion for weakening \(K_e=\beta_c-tb_{N,e}/\chi_N\) holds for every fixed \(t\ge0\). No uniform-temperature change of the whole lattice is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#hypothesis-and-statement
+- research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#native-stability-gives-a-factorized-mixed-transform
+- research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#actual-signed-thermal-tilt
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence-review.md
+relation_list:
+- type: use
+  target_id: base2-native-fourth-root-window
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#native-stability-gives-a-factorized-mixed-transform
+- type: use
+  target_id: base2-bare-energy-integrability
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#actual-signed-thermal-tilt
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/energy-independence.md
+  note: 较早 CJN-free 独立与紧支弱化结论的原来源；参数范围并不相同。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

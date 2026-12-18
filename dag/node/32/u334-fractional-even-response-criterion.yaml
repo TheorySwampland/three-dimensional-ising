@@ -1,0 +1,23 @@
+id: u334-fractional-even-response-criterion
+kind: conclusion
+title: A spectral estimate in a physical-scale Dirichlet box
+claim: Fix nonzero nonnegative g∈C_c^∞(R³), w_N,x=g(x/N)², and a fixed R≥1 with supp g strictly inside (−R,R)³. Let H_N=N²Δ^D_{Λ_N}, Λ_N={−⌈RN⌉,…,⌈RN⌉}³. For integers N≥N_g and 0<s≤1, E_N,s=Tr(H_N^sA_N) satisfies δ_N≥c_{R,s}(1+E_N,s)^{−3/(2s)}, with c_{R,s}>0 independent of N. The Ising moments defining A_N remain those of the infinite critical state. The energy has the exact decomposition into a uniformly bounded geometric term and the nonnegative original even response T_N,s of (3.5), retaining all source weights. A uniform upper bound on that response would give the positive deficit, but is not proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md#2-a-spectral-estimate-in-a-physical-scale-dirichlet-box
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md#3-exact-decomposition-into-geometry-and-a-positive-pair-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md#4-uniform-control-of-the-geometric-term
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-deletion-transfer.md
+relation_list:
+- type: assume
+  target_id: u334-gap-weighted-fractional-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md#2-a-spectral-estimate-in-a-physical-scale-dirichlet-box
+  note: 原 (3.5) 带全部 w/F 权重的分数响应一致有界仍是前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

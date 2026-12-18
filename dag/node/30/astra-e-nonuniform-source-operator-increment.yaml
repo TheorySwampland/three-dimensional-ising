@@ -1,0 +1,17 @@
+id: astra-e-nonuniform-source-operator-increment
+kind: conclusion
+title: A positive source response controls every local covariance mode
+claim: On an arbitrary finite free pair ferromagnet, choose b_e≥0 on existing edges, endpoint set D of size n, degree budget d=max_iΣ_jb_ij, K_e≥ab_e and χ>0. Normalize the fixed nonnegative source once by E₀M²=1 and require ω=min_{i∈D}√(nχ)w_i>0. For K(t)=K+tb/χ, use v=E_tM², D₄(t)=3v²−E_tM⁴, r=||Γ_t||/χ, q=max_i(n/χ²)Σ_jΓ_ij², u=max_i√(n/χ)E_tMσ_i and m=χ²/n. Let z(t)=d∫₀ᵗq(s)ds. Then 0≤G_t(i,j)−G₀(i,j)≤(χ/n)z(t) entrywise, and ||(Γ_t−Γ₀)/χ||op≤||(Γ_t−Γ₀)/χ||F≤√(z(t)[v(t)−1])/ω. The difference matrix need not be PSD and has zero diagonal; entrywise positivity and the positive source coefficient floor are the inputs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/nonuniform-thermal-bootstrap.md#3-scalar-source-loss-controls-the-full-local-covariance-increment
+topic_list:
+- thermal
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/nonuniform-thermal-bootstrap.md#7-evidence-and-missing-input
+  note: Finite nontransitive and punctured examples check row smoothing, source/Schur bounds, sixth-cumulant contractions, first-crossing and signed endpoint arithmetic using exact rationals or rigorous intervals. The opening distinguishes the controlled strengthening model from qualified signed conclusions; finite tests do not certify CJN.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

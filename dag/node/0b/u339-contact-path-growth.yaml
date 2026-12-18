@@ -1,0 +1,21 @@
+id: u339-contact-path-growth
+kind: conclusion
+title: Path growth lower bound for actual Gaussian-source contact
+claim: For the original complete Gaussian source, V_N=E M_N², W_{2,N}=Σw_N² and λ_N=V_N/W_{2,N}. The actual response-root contact q_N(u) uses the complete physical-current component and residual odd ghost set. With m_N=⌊(λ_N/108)^(1/3)⌋, q_N(u)≥¼exp(−25−u²/2)u²m_N/V_N. Hence, for every fixed U>0, inf_{0<u≤U}q_N(u)V_N/u²→∞ through all real N, and eventually q_N(u)≥c_Uu²λ_N^(1/3)/V_N. The parameterized bound CPG5 assumes no endpoint separation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/contact-path-growth.md#1-original-quantities-and-the-statement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/contact-path-growth-review.md
+relation_list:
+- type: use
+  target_id: u339-gaussian-response-center
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/contact-path-growth.md#1-original-quantities-and-the-statement
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

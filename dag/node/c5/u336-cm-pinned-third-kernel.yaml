@@ -1,0 +1,22 @@
+id: u336-cm-pinned-third-kernel
+kind: conclusion
+title: cycle pinned 三源非负核与逐系数路线障碍
+claim: CM24–25 给 cycle 在单点正 pin 后三阶负 cumulant 的显式非负四弧乘积，以及 K−D₀ 的非负源收缩；§6.2 展示双源混合单项式的 H 系数为零而 D 系数严格正，故任何有限倍逐单项式比较均失败。此障碍针对逐系数证明路线，不反驳物理双源补偿。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-cactus-endpoint-margin.md#61-a-positive-pinned-three-source-kernel
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch17-review-cactus-two-source.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-cm-two-source-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-cactus-endpoint-margin.md
+  note: §6.2 使用 CM15 双源展开解释正源之间的交叉补偿。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

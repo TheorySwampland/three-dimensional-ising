@@ -1,0 +1,25 @@
+id: defect-as-relative-strength-boundary
+kind: conclusion
+title: A fixed-scale relative-strength boundary
+claim: At every fixed \(R\), \(\lim_{t\to\infty}t[H_R(t)-L_R(t)]=\sup_{0<t<\infty}t[H_R(t)-L_R(t)]=1/r_R\ge1\), and \(L_R/H_R\to0\). No Binder-zero hypothesis is used. Through AS's exact identity this also describes \(t(\Delta_R+E_R)\); it does not lower either summand separately or contradict the Binder-zero conditional absolute all-strength conclusion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/as-source-law-transfer-boundary.md#a-fixed-scale-relative-strength-boundary
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/as-source-law-transfer-boundary-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md#3-exact-current-decomposition-and-the-linear-resolvent
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/as-source-law-transfer-boundary.md
+  note: 输出差 corollary 采用 AS18 的真实全记录恒等式。
+- type: rule_out
+  target_id: defect-as-original-cost-comparison-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/query-information-integration-review.md#as-source-law-boundary
+  note: 'The excluded route is an unrestricted vanishing relative gap over all positive strengths: at each fixed scale \(\sup_{t>0}t[H_R(t)-L_R(t)]=1/r_R\ge1\). The absolute Binder-zero theorem and declared finite strength windows are not excluded.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

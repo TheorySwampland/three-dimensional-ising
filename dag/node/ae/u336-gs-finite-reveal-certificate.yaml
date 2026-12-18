@@ -1,0 +1,26 @@
+id: u336-gs-finite-reveal-certificate
+kind: conclusion
+title: The finite-reveal fourth-deficit certificate
+claim: With physical field h=u/√C, let E_{R,L}(u)=∫₀ᵘ(u−v)B_{R,L}(v)dv. Then 0≤C_{R,L}(u)=3E_{R,L}(u)/[u²(u−E_{R,L}(u))]≤F_C(M;u/√C)≤δ (GS26). Its loss from the full response is at most 3√2(1+u²/3)²(15e_{m,L}(u)/8)^(1/4)/u (GS27). The finite reveal means remain expectations in the actual infinite source-field state. This is a finite-observation target, not a claim of a scale-controlled finite computation or a positive lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md#6-the-original-finite-field-fourth-deficit-target
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-gs-gaussian-spatial-reveal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
+  note: §6 对 GS5 作双积分。
+- type: use
+  target_id: u336-fc-quadratic-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
+  note: GS26–27 采用 FC reciprocal-response 与 Jensen denominator。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

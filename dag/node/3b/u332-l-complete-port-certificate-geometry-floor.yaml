@@ -1,0 +1,26 @@
+id: u332-l-complete-port-certificate-geometry-floor
+kind: conclusion
+title: Geometry required for the complete DPB certificate to vanish
+claim: In the original fixed-subcritical Gaussian setting, retain critical C_R and λ_R=C_R/W_R, ε=K_β(w_R)/(2C_R²)>0, D_χ=χ/λ_R, the unchanged complete-component probability Q, b_S=P_S/[C_R(1+2L_S)], and κ_S=max_(p∈S)Σ_(v∈S)G_S(p,v), M=E_Qκ_S. For u≥2, x>0, T≥εu⁴/6, define U=D_χ[Q{b_S≤√ε/2+x}+a e^T/(u√x)], a=√π 2¹ᐟ⁴/2. GBN8 gives min{D_χ,U}≥c_*D_χ/√M, c_*=min{1/2,a6⁻³ᐟ⁴}>0. The paid original-Q geometry M≤C_IRχ²ᐟ³ then gives min{D_χ,U}≥(c_*/√C_IR)χ²ᐟ³/λ_R (GBN10). Thus convergence of this capped scalar certificate to zero requires χ=o(λ_R³ᐟ²) (GBN11). This is a lower bound on an upper certificate, not on the true response, and is neither a proof that the necessary condition fails nor sufficient to close the route.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/geometry-budget-and-complete-port-certificate.md#3-lower-bound-on-a-specified-scalar-upper-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/geometry-budget-and-complete-port-certificate.md#4-insert-only-already-paid-original-q-geometry
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-geometry-budget-and-complete-port-certificate.md
+relation_list:
+- type: use
+  target_id: u332-l-boundary-potential-magnetic-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/geometry-budget-and-complete-port-certificate.md#3-lower-bound-on-a-specified-scalar-upper-certificate
+  note: U is exactly the DPB33 scalar upper expression, including its full exponential fee.
+- type: use
+  target_id: u332-l-internal-susceptibility-port-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/geometry-budget-and-complete-port-certificate.md#2-a-physical-link-between-b-and-epsilon
+  note: Uses ISC2 with the actual induced susceptibility; the source separately applies DPB5 to a repeated spin.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

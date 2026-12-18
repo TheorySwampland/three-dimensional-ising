@@ -1,0 +1,22 @@
+id: base3-source-visible-response-hidden-information
+kind: conclusion
+title: Extensive information remains hidden after noise
+claim: On the actual compensated path with tq_N≤M and fixed ε>0, inf_k E Var(E_B−kX_N²|X_N+εG)≥c_{ε,f,M}N³, without a Gaussian-limit premise. For the actual thermal regression coefficient, full-spin Fisher information minus noisy-record Fisher information is at least cN³θ′(t)². Thus in the θ parameter the lost information is at least cN³; no fixed fraction of all thermal information is claimed. On the actual compensated path with tq_N≤M and fixed ε>0, retain the inverse conditional-density parity insertion T_e=σ_uσ_v/[4p_e(σ_u,σ_v|σ_(e^c))] with p_e≥δ_(f,M)>0. Its actual noisy projection satisfies ||E_t[T_e|X_N+εG]||₂≤a_ua_v/[√δ_(f,M)ε²]. The source constructs a balanced sum H=Σ_eα_eT_e with Cov(H,X_N²)=0, Cov(H,E_B)≍_fN³ and Var H≤C_fN³, yet ||E_t[H|X_N+εG]||₂≤C_(ε,f,M)q_N→0. The inherited parity extraction is credited; the statement does not cover vanishing noise or an exact unnoised scalar encoding.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#extensive-information-remains-hidden-after-noise
+- research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#direct-visibility-of-the-parity-witness
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: base3-intermediate-compensation-energy-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#extensive-information-remains-hidden-after-noise
+  note: 继承原 parity coefficient extraction。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/metric-source-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#direct-visibility-of-the-parity-witness
+  note: 采用 MP25–MP26 inverse conditional-density 方法，新增 posterior/noisy contraction。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

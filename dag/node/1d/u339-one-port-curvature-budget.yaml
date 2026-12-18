@@ -1,0 +1,25 @@
+id: u339-one-port-curvature-budget
+kind: conclusion
+title: 完整单端口正钉曲率修正在原尺度消失
+claim: 有限正钉曲率 b=-κ₃(M|σ_u=+) 满足0≤b≤2F(V-F²)，且精确严格正性等价于 pin 所在正耦合组件有未钉正源。任意单端口分支/核心固定分解的完整额外 clock 修正 B_H≤2(max根F_+²)C，C为真实条件方差预算≤V_N；原图统一 B_H/V_N²≤C_fχ_N/N³≤C_f/N。此前 CCR9 的正幅度目标在原分配范围内因此被排除，核心自身增量未被上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/pinned-curvature.md#4-uniform-original-scale-theorem-including-arbitrary-outer-depth
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-pinned-curvature.md
+relation_list:
+- type: use
+  target_id: u339-articulation-clock-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/pinned-curvature.md#4-uniform-original-scale-theorem-including-arbitrary-outer-depth
+  note: 原稿明确采用的前项或来源。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/collective-clock-response.md#4-original-scale-cost-and-the-remaining-pinned-response-input
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/pinned-curvature.md#5-the-previous-ccr9-target-is-now-rigorously-excluded-in-its-full-stated-class
+  note: 'Rules out the CCR9 route seeking a positive original-scale amplitude from the allocated single-port pinned-curvature contribution: PC16 bounds that contribution by C_f/N. The finite articulation identities and the core’s own fourth response are not excluded.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u335-eb-endpoint-bochner-equivalence
+kind: conclusion
+title: The full moving-HS fee is equivalent to an exact endpoint scalar variance
+claim: For each original pair endpoint law ν∝p_tR_C²R_D², set Q_t=t⁻¹I+3C−2C_C−2C_D and g_E=−M_E+(z/t+μ_E+2d_C+2d_D)·d_E. Bochner gives E_ν||Δ_E||²_HS=E_νg_E²−E_ν[d_EᵀQ_td_E]. Under the unchanged original pair average, H_d(t)≤Gscript(t)≤[(2−ρt)/(1−4ρt)]H_d(t) for 0<t<1/(4ρ). Thus a relative scalar-variance payment would suffice, but it is not established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/endpoint-bochner-local-taylor-payment-boundaries.md#3-full-hs-energy-is-exactly-an-endpoint-scalar-variance-minus-curvature
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-endpoint-bochner-local-taylor-payment-boundaries.md
+relation_list:
+- type: use
+  target_id: u335-bsr-two-time-score-hs
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/endpoint-bochner-local-taylor-payment-boundaries.md#3-full-hs-energy-is-exactly-an-endpoint-scalar-variance-minus-curvature
+  note: EB12–13采用BSR对角odd-score界完成定量等价。
+- type: refer
+  target_id: u335-bsr-diagonal-hs-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/endpoint-bochner-local-taylor-payment-boundaries.md#3-full-hs-energy-is-exactly-an-endpoint-scalar-variance-minus-curvature
+  note: 以原endpoint标量variance改写同一未付对角比值；不是支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

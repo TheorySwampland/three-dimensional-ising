@@ -1,0 +1,17 @@
+id: astra-e-gaussian-covariance-error-evolution
+kind: conclusion
+title: The nonlinear excess has an exact positive covariance-error integral
+claim: For scalar intensity s, set B_s=G(I+sG)⁻¹, C_s the actual Gaussian-channel posterior covariance and N_s=B_s−EC_s. Then (I+sG)N_s(I+sG)=∫₀ˢ(I+tG)E[(C_t−B_t)²](I+tG)dt. Equivalently N_s(u)=∫₀ˢE||(C_t−B_t)(I+tG)(I+sG)⁻¹u||²dt. Matrix squares are ordinary products; no commutation of C_t with G is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#3-an-upper-criterion-for-the-entire-nonlinear-predictor
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#7-verification-boundary
+  note: Exact finite signed-field Ising covariances check log-Hessian identities, norm bounds, Bayesian covariance drift and noncommutative algebra, with Gaussian calibrations and negative controls. The global transport/functional inequalities rely on the written ODE argument and cited DSS/Gaussian inputs.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

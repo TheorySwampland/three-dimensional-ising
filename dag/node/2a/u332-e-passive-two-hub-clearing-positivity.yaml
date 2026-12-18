@@ -1,0 +1,27 @@
+id: u332-e-passive-two-hub-clearing-positivity
+kind: conclusion
+title: Uniform two-hub clearing positivity survives passive decorations
+claim: For m leaves with equal coupling J≥0 on every spoke to two zero-source/zero-query hubs, arbitrary nonnegative leaf coefficients and any finite passive zero-source/zero-query two-terminal decoration between hubs, B_f(H)≥Σ_i f_i⁶ and every leaf-source degree-six coefficient is nonnegative. The extra effective hub edge has arbitrary finite coupling L≥0; the established KH coefficient certificate applies at c=cosh(2J)>1,x=e^(2L)c^m≥1, with J=0 treated directly. For nonuniform inactive leaves, exact reduction adds L_I=Σ_i atanh(tanh J_i tanh K_i), reducing a degree-six coefficient to at most six active leaves and two hubs. No positivity for unequal active spokes or positive hub coefficients follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/two-terminal-current-trace-and-clearing.md#4-uniform-two-hub-graphs-with-an-arbitrary-hub-edge
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/two-terminal-current-trace-and-clearing.md#5-an-exact-reduction-for-nonuniform-spokes-without-a-sign-conclusion
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-two-terminal-current-trace-and-clearing.md
+  note: Complete TR1–TR23 nonauthor review and final canonical PASS adopt the exact KH formal coefficient domain without claiming a new generator execution; author root’s reachable-history contributions remain disclosed.
+relation_list:
+- type: use
+  target_id: u333-fq-uniform-two-hub-clearing-positivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/two-terminal-current-trace-and-clearing.md#4-uniform-two-hub-graphs-with-an-arbitrary-hub-edge
+  note: TR adopts the peer’s complete formal KH coefficient identities on independent c,x and verifies its new edge/decoration substitution.
+- type: use
+  target_id: u332-e-two-terminal-current-clearing-intertwining
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/two-terminal-current-trace-and-clearing.md#4-uniform-two-hub-graphs-with-an-arbitrary-hub-edge
+  note: TR4 reduces passive decorations to the explicit extra hub edge while retaining the genuine clearing law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

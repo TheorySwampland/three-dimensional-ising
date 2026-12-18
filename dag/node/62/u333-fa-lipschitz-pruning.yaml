@@ -1,0 +1,21 @@
+id: u333-fa-lipschitz-pruning
+kind: conclusion
+title: Exact posterior budgets for Lipschitz targets under row pruning
+claim: For a finite zero-field ferromagnetic pair Ising law, take Ψ=Φ(X₁,…,X_m) with coordinate Lipschitz constants l_k, signed spin-linear X_k, and positive coefficient envelope Z=Σ_k l_kX_k^abs. Use original independent mask B and retained T={i∈B:Y_i≤q}, with m=max_iEY_i<q, δ=q−m>0 and v=max_iVar(Y_i). BL5 gives E|M_B^Ψ−M_T^Ψ|²≤(v/δ²)Var_μ(Z)‖Π^{1/2}G_IΠ^{1/2}‖. BL6 bounds both full posterior energy above the mean and retained Dirichlet energy by Var_μ(Z)‖Π^{1/2}G_IΠ^{1/2}‖. Retained indicators are not treated as independent. Under the stated actual compact-plane small-strength calibration, the all-real-scale loss is at most C_ρα²ε_N Var(Z), with ε_N→0. BL13–BL16 additionally preserve the whole conditional laws of the declared countable tanh encoding and finite target vectors in their fixed weak bounded-Lipschitz metric, together with the corresponding Lipschitz Bayes risks and fixed-polynomial posterior means. These are not microscopic TV or finite-smooth-record sufficiency statements.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-lipschitz-posterior-pruning.md#2-exact-finite-posterior-budgets
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-lipschitz-posterior-pruning.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-lipschitz-posterior-pruning.md#2-exact-finite-posterior-budgets
+  note: CR1–30 的原独立 mask、行方差删除概率和真实 rank-one 协方差预算；retained flags 不独立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

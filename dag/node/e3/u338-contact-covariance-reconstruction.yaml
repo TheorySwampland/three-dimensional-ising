@@ -1,0 +1,29 @@
+id: u338-contact-covariance-reconstruction
+kind: conclusion
+title: Contact expansion of the residual covariance
+claim: The averaged residual covariance satisfies |R_{L,r}(f,g)−L³m_r∫fg| ≤ C_{f,g} L³m_r ρ² and the second-order expansion R_{L,r}(f,g) = L³m_r∫fg − (L b_r/2)∫∇f·∇g + O_{f,g}(L³m_r ρ⁴), where 0 ≤ b_r ≤ r²m_r. Every fixed dilation jet has the corresponding remainder estimate. The truncated expansion is not asserted to be a positive covariance on all Schwartz functions; the full convolution retains positivity. At fixed grid r, split reference variance V=W+R into predictor and residual components and put d=R/V. Their log-standard-deviation slopes satisfy k=(1−d)k_P+dk_R and exactly k′=(1−d)c_P+dc_R+2d(1−d)(k_P−k_R)² (6.3–6.4). With d≤d_*<1, the residual contact asymptotic gives k′=(1−d)c_P+[2d/(1−d)](k−3/2)²+O(d(r/L)²) (6.6). Without the lower predictor-variance bound the stated error retains 1/(1−d). The positive mixture square does not force either remaining curvature to vanish. Adding the positive continuum residual convolution to the predictor reconstructs the original covariance slope and curvature at every sublinear grid spacing r=o(L). White-contact reconstruction has normalized error O(ϑ_{L,r}(r/L)²), with ϑ_{L,r}=m_r/χ_⌊L⌋≤1; no decay of the surviving curvature is established. For nested r|s, J_{r,s}(x,y)=E Cov(P_rσ_x,P_rσ_y|F_s) is positive semidefinite, entrywise nonnegative and supported within coarse cells. Its contact mass is m_s−m_r≥0, and the corresponding increment budgets telescope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/curvature-batch-02.md#4-contact-expansion-and-its-first-correction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/curvature-batch-02.md#6-the-leading-curvature-bias-has-an-exact-mixture-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/curvature-batch-02.md#5-native-covariance-and-curvature-reconstruction-at-every-sublinear-spacing
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/curvature-batch-02.md#3-a-positive-continuum-convolution-restores-the-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/curvature-batch-02.md#7-a-positive-native-covariance-increment-and-its-contact-mass
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-curvature-batch-02.md
+relation_list:
+- type: use
+  target_id: u338-grid-field-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/curvature-batch-02.md#1-convention-and-source
+  note: 采用条件胞结构与方差比较。
+- type: use
+  target_id: u338-retained-curvature-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/curvature-batch-02.md#1-convention-and-source
+  note: 采用固定网格的尺度 jet 约定。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

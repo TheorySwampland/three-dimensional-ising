@@ -1,0 +1,21 @@
+id: astra-e-gaussian-posterior-covariance-upper-criterion
+kind: conclusion
+title: Posterior covariance error controls the entire nonlinear excess
+claim: For a real source u on the observed set, put R=I+AGA, B=G−GAR⁻¹AG and ℓ(Y)=(R⁻¹AGu)ᵀY. With actual field covariance C_Ay, the full-output nonlinear excess N_A(u)=E(E[uᵀσ|Y]−ℓ(Y))²=uᵀ(B−EC_AY)u satisfies N_A(u)≤exp(κ)E||A(C_AY−B)u||². The actual random covariance remains inside the square. This uses the unchanged source and all output information, with no degree truncation or fourth-defect-only upper bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#3-an-upper-criterion-for-the-entire-nonlinear-predictor
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#7-verification-boundary
+  note: Exact finite signed-field Ising covariances check log-Hessian identities, norm bounds, Bayesian covariance drift and noncommutative algebra, with Gaussian calibrations and negative controls. The global transport/functional inequalities rely on the written ODE argument and cited DSS/Gaussian inputs.
+relation_list:
+- type: use
+  target_id: astra-e-gaussian-output-all-strength-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#3-an-upper-criterion-for-the-entire-nonlinear-predictor
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

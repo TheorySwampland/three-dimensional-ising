@@ -1,0 +1,21 @@
+id: u335-gaussian-plane-residual
+kind: conclusion
+title: Riesz Gaussian 场的严格平面预测残差
+claim: 三维单位 Riesz Gaussian 场、1/2<Δ<1，对指定正时间包 X±，给定完整平面迹后跨半空间 Schur 协方差 d_(Δ,r,g)>0，见式 (4.2)。实际 Ising 候选若有同二点核且某固定平面多项式对微观条件均值的均方误差严格低于 d，则非 Gaussian；该误差输入未证。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-prediction.md#4-给定完整平面迹后两侧仍有正协方差
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-boundary-prediction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md#1-前提与结论
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-prediction.md#4-给定完整平面迹后两侧仍有正协方差
+  note: 同序列体/迹联合矩转移。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

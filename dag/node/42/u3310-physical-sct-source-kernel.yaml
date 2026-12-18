@@ -1,0 +1,29 @@
+id: u3310-physical-sct-source-kernel
+kind: conclusion
+title: The SCT kernel is one physical source pairing
+claim: Under the original-mesh premise M0, compact sources enclosed by the actual SCT shell satisfy |μ[T_a⁰(F_R^ε(·−c))Φ_a(f)Φ_a(g)]|≤C|p|a⁻¹ᐟ²R¹ᐟ² for ε∈{0,a}. A source-coordinate Fourier expansion retains the complete physical pairing. Each odd center term of order 2k+1 has corrected-to-continuous error C_k|p|a³ᐟ²R^{−2k−3/2}, with an analogous complete-remainder bound. The fixed-R negative mesh power does not establish signed-shell vanishing. Every retained center term and the complete remainder has its Wick part paid separately. The Wick corrected-to-continuous errors in (SK29) are bounded by C|p|a⁷b_a⁻²R for the reconstructed kernel, C_k|p|a⁷b_a⁻²R^{1−2k} for term k, and C_N|p|a⁷b_a⁻²R^{1−2N} for the remainder.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-kernel-response.md
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-kernel-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-sct-pair-center-expansion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-kernel-response.md
+  note: SK22–26保持SR实际中点奇项和完整余项。
+- type: use
+  target_id: u3310-full-traceless-os
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-kernel-response.md
+  note: SK15真实OS配对用DO24。
+- type: use
+  target_id: u3310-connected-shell-reduction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-kernel-response.md
+  note: SK19–21使用SC15–22同一Wick去除。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

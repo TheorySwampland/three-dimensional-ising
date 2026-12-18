@@ -1,0 +1,27 @@
+id: u335-het-hub-edge-cubic-six
+kind: conclusion
+title: 带非负铁磁枢纽边的两枢纽图三槽六界
+claim: 在严格K₂,n加一条h₁h₂边的图族中，叶的两边耦合可任意不平衡且有限正，hub边J₀≥0有限。原完整K(q)对所有有限q≥0及所有物理根逐项非负，适配完整源的每个F_k>0根得到保留三阶费用≤6，允许q_k=0。证明保留e^{4J₀}−1的非负补偿余量，但不声称K随J₀单调；额外叶边、多端口或一般core未覆盖。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ferromagnetic-hub-edge-cubic-six.md#1-原图族完整三槽矩阵与结论
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-ferromagnetic-hub-edge-cubic-six.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-73.md#6-接受范围身份与未付部分
+  note: HE1–22完整有限范围PASS；最终读回/作者接收记录保留严格正叶边与J₀≥0范围。
+relation_list:
+- type: use
+  target_id: u335-uth-arbitrary-core-root-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ferromagnetic-hub-edge-cubic-six.md#5-转移任意物理根及支付原完整源
+  note: HET采用UTH原物理根转移以覆盖全部根率。
+- type: refer
+  target_id: u335-uth-unbalanced-two-hub-cubic-six
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ferromagnetic-hub-edge-cubic-six.md#1-原图族完整三槽矩阵与结论
+  note: 明确保留UTH无hub边优先权，新增J₀≥0图族与余量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-fq-heatbath-degree-noninvariance
+kind: conclusion
+title: Small marginal influence does not preserve raw polynomial degree
+claim: Take four disjoint coordinate arms of length L from one center in an induced finite cubic graph at fixed coupling K₀>0, and retain their endpoints. With t=(tanh K₀)^L, endpoint pair correlations are t² and Dobrushin rows are at most 3t². Nevertheless the observed-marginal generator satisfies L_Tσ₁=−σ₁+A(σ₂+σ₃+σ₄)+Bσ₂σ₃σ₄, with A=t²(1+t²)/(1+3t²) and B=−2t⁴/(1+3t²)≠0 (TR28–TR29). Degree one is not invariant even with large separation and arbitrarily small influence. This obstructs identifying heat-bath spectral degree with raw degree; it does not disprove TR27.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#7-why-the-heat-bath-energy-is-not-yet-a-polynomial-degree-theorem
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-pin-trimming.md
+relation_list:
+- type: rule_out
+  target_id: u333-fq-trimmed-raw-degree-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#7-why-the-heat-bath-energy-is-not-yet-a-polynomial-degree-theorem
+  note: Inferring a raw-polynomial degree theorem by identifying heat-bath spectral subspaces with polynomial degree.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

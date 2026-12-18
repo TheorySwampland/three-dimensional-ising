@@ -1,0 +1,22 @@
+id: astra-e-two-source-deletion-wasserstein-sharpness
+kind: conclusion
+title: Both constant one and the one-source square-root cost are sharp
+claim: For n independent equal-source spins, one actual source deletion gives W2²=1/n=√(δ_uδ_v), while the two scalar laws have TV one by opposite parity. For k³+1 independent spins with u0=k, others one, and v=e0, δ_u=1/[k(k+1)],δ_v=1 and the squared W2 cost is 1/(k+1)∼√δ_u. Thus constant one and a bound depending only on √δ_u cannot be uniformly improved to smaller order. These are finite independent-spin calibrations, not critical examples.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#sharpness-and-the-distinction-from-total-variation
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#7-evidence-and-maintenance
+  note: Source reports independent spin and all-multiplicity current reconstructions of positive-source Hölder and mixed deletion, plus exact rational nested-FK flow/sign-selector checks of both spin marginals, error kernels and sharpness calibrations. Self-review and finite independent calculations only.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#sharpness-and-the-distinction-from-total-variation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#sharpness-and-the-distinction-from-total-variation
+  note: Excludes replacing W2 source stability by scalar TV convergence or improving the arbitrary-second-envelope squared cost to o(√δ_u).
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

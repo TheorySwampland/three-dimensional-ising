@@ -1,0 +1,25 @@
+id: astra-e-native-separated-port-decoupling
+kind: conclusion
+title: Separated native ports give an exterior-uniform critical decoupling rate
+claim: If J is any finite free nearest-neighbor subgraph of Z³ with couplings≤β_c and m≥2 terminals separated by distance≥R, while K is any finite ferromagnetic exterior sharing exactly those terminals, then |δ_H−δ_K|+|A_H−A_K|≤min{2,Cm(m−1)/(1+R)} (20). The original-denominator and hidden-meeting errors have the same order. The two-terminal hidden-contact parameter satisfies h_J≤C/(1+R), without a comparison to g_J; at three terminals spin-equivalent projected replacement costs O((1+R)^−3), without lower correlation bounds. The source is zero inside J. Dense ordinary box boundaries are outside the small-error regime; infinite physical exteriors pass by spin moments, while full A additionally needs its own complete-current exhaustion premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#4-a-native-critical-lattice-interface-estimate
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md
+relation_list:
+- type: use
+  target_id: astra-e-sparse-block-physical-decoupling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#4-a-native-critical-lattice-interface-estimate
+  note: Applies the native infrared bound, Wick pairing count and full hidden-intersection convolution to12–15.
+- type: use
+  target_id: astra-e-source-averaged-signature-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#4-a-native-critical-lattice-interface-estimate
+  note: The three-port O(R^−3) corollary uses the 6abc estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

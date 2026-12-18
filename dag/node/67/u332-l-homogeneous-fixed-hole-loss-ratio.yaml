@@ -1,0 +1,24 @@
+id: u332-l-homogeneous-fixed-hole-loss-ratio
+kind: conclusion
+title: A summable homogeneous deletion loss and a genuine local normalizer
+claim: At fixed 0<β<β_c on the cubic lattice and fixed finite C, extend the free induced-complement covariance by zero on C. The nonnegative difference d_β,C(i,j)=G_β(i,j)−G_(β,Z³∖C)(i,j) is absolutely summable, and Δ_β,C^hom=Σ_ij d_β,C(i,j) is the limit of finite homogeneous variance differences, with |C|≤Δ_β,C^hom≤|C|+2β|E_C|χ_β² (HU6), where E_C contains each edge incident to C once. For U_C=βΣ_(ab∈E_C)σ_aσ_b and S_C=Σ_(x∈C)σ_x, the actual normalized homogeneous-field ratio is R_β,h(C)=E_(β,h1)^f exp(−U_C−hS_C)/E_(β,0)^f exp(−U_C) (HU8). The accepted finite CP comparison gives 0≤log(1/R_β,h(C))≤h²Δ_β,C^hom/2 and exp(−h²Δ_β,C^hom)≤R_β,h(C)²≤1 for finite h≥0 (HU10). No two infinite homogeneous variances or infinite partition functions are divided or subtracted, and no critical homogeneous-source or infinite-hole theorem is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/homogeneous-deletion-loss-inverse-half-row.md#3-passing-the-finite-cp-comparison-without-an-infinite-source-product
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/homogeneous-deletion-loss-inverse-half-row.md#1-fixed-subcritical-law-and-a-summable-deletion-kernel
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/homogeneous-deletion-loss-inverse-half-row.md#2-the-actual-homogeneous-field-ratio-has-a-local-expression
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-homogeneous-deletion-loss-inverse-half-row.md
+  note: Accepted HU author-v2 uses the separately accepted finite CP comparison.
+relation_list:
+- type: use
+  target_id: u332-l-positive-clock-laplace-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/homogeneous-deletion-loss-inverse-half-row.md#3-passing-the-finite-cp-comparison-without-an-infinite-source-product
+  note: Uses the separately accepted exact finite CP full-hole comparison, then fixed finite-hole homogeneous passage.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

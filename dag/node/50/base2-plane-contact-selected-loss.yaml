@@ -1,0 +1,75 @@
+id: base2-plane-contact-selected-loss
+kind: conclusion
+title: Contact selection and bulk variance loss
+claim: |-
+  Date: 2026-10-07. Two natural selections of an original bulk component also have small variance loss when its fourth defect is small: weighting by its number of plane contacts, and conditioning on hitting the independent plane marks. The latter bound is uniform over every strength \(\lambda>0\). These estimates concern the loss of the selected bulk component itself and require no coverage of the mark set.
+
+  First work in a finite free graph \(H\), with the same disjoint nonnegative sources \(w^+,w^-\), \(w=w^++w^-\), and positive cross covariance \(C_H\) as in (4). Use the original \(V,D,\delta,F_H\) from (17), and define
+  \[
+  U_H(z)=-\kappa_{4,H}(M_w,M_w,M_w,\sigma_z),\qquad
+  \ell_H(K)=1-\frac{V_w(H\setminus K)}{V},\qquad
+  M_R(K)=|K\cap\Pi_R|.
+  \]
+
+  Define the contact-size-biased component law by its exact density
+  \[
+  \boxed{
+  \frac{dQ^*_{\times,H}}{dQ_{\times,H}}(K)
+  =\frac{M_R(K)}{E_{Q_{\times,H}}M_R},
+  \qquad
+  E_{Q^*_{\times,H}}\ell_H\le C\delta_H.
+  }
+  \tag{28}
+  \]
+
+  For the other selection, let \(q_\lambda(K)=1-e^{-\lambda a_RM_R(K)}\), and condition the cross-pair component to hit the independent marks with probability (8). Averaging the mark seed gives the exact law
+  \[
+  \boxed{
+  \frac{dQ^{\mathrm{hit},\lambda}_{\times,H}}{dQ_{\times,H}}(K)
+  =\frac{q_\lambda(K)}{E_{Q_{\times,H}}q_\lambda},
+  \qquad
+  \sup_{\lambda>0}E_{Q^{\mathrm{hit},\lambda}_{\times,H}}\ell_H
+  \le C\delta_H.
+  }
+  \tag{29}
+  \]
+
+  To state the passage precisely, first fix the selected radius \(R\), use \(a_R\) from the original infinite state, and perform each finite experiment with its own original variance and defect. The uniform finite-tail estimates and \(\delta_H\to\delta_R\) give
+  \[
+  \boxed{
+  \limsup_{H\uparrow\mathbb Z^3}E_{Q^*_{\times,H}}\ell_H
+  \le C\delta_R,\qquad
+  \limsup_{H\uparrow\mathbb Z^3}\sup_{\lambda>0}
+  E_{Q^{\mathrm{hit},\lambda}_{\times,H}}\ell_H
+  \le C\delta_R.
+  }
+  \tag{30}
+  \]
+  Only afterward does \(R\) vary along the selected sequence. No outer-box threshold uniform in \(R\) is asserted, and no infinite adaptive history is needed.
+
+  The selection changes the component law by exactly the displayed density, while retaining the original source coefficients, couplings, and loss normalizer. Consequently these two selections have vanishing mean bulk loss on any branch with \(\delta_R\to0\), despite the positive marked-plane clearing loss in (16). This is a restriction on contact-size bias and independent-mark-hit conditioning. It supplies no conclusion about arbitrary event tilts, different component couplings, or other subsets selected for their covariance-loss contribution.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#contact-selection-and-bulk-variance-loss
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md#contact-selection-supplement-2026-10-07
+relation_list:
+- type: use
+  target_id: base2-plane-marked-clearing-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#contact-selection-and-bulk-variance-loss
+  note: 采用 SQ 接触均值、分位数与原双块方差比较。
+- type: use
+  target_id: base2-gaussian-core-loss-profile
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#contact-selection-and-bulk-variance-loss
+  note: 采用条件损失和紧支源 U_R 空间界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#contact-selection-and-bulk-variance-loss
+  note: 采用正 fourth-root norm 与有限平移覆盖。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

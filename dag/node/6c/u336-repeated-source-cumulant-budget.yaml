@@ -1,0 +1,25 @@
+id: u336-repeated-source-cumulant-budget
+kind: conclusion
+title: Repeated-index budget in the next connected source tensor
+claim: For Z_i=u_iq_i, M_ij=E(Z_iZ_j), H_ij=E[(m−1)Z_iZ_j] and L_ijkl=cum(m,Z_i,Z_j,Z_k,Z_l), the repeated-index identities (RN1) imply S_rep≤96‖H‖_HS²≤384A for the actual Ising source. Thus ‖L‖_HS²=S_rep+S_dist and the fourth derivative V_m^(4)(0)≤S_dist+576A. No bound S_dist≤K_dist A or uniform Taylor remainder is proved. The algebra also applies at a fixed finite observation window and fixed nonnegative summable source in the actual critical law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-repeated-indices.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-cumulant-repeated-indices-review.md
+relation_list:
+- type: use
+  target_id: u336-connected-observation-hierarchy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-repeated-indices.md
+  note: RN1 由 CH15 的精确累积量展开，RN5 使用 CH14。
+- type: use
+  target_id: u336-gaussian-allocation-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-repeated-indices.md
+  note: RN4 使用 ‖H₀‖²≤4A。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

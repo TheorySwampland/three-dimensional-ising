@@ -1,0 +1,25 @@
+id: u336-forest-linear-source-budget
+kind: conclusion
+title: 任意有限森林的线性源预算与有界捕获
+claim: 自由零场有限铁磁森林、任意非负原源，令 K=δC²、p_i=F_i²、c=G∘G，则 LF2 给 K≤pᵀc⁻¹p≤2K 且 c⁻¹p≥0。任意子窗对角 A≤2δ；原对齐 logistic θ=1/3 有 b²≤2δ/9，完整森林上的规范最优非负探针另满足 4δ/81≤b_*²≤2δ/9。保留有限森林及完整原源范围，不外推临界循环图。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md#1-physical-normalization-and-theorem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-linear-forest-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md
+  note: LF1 使用原 allocation 归一化。
+- type: use
+  target_id: u336-directional-allocation-laplace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md
+  note: LF21–22 采用 DL7 的源三阶系数比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-series-parallel-vacuum-intersection
+kind: conclusion
+title: 全部有限两端串并联网络的四真空 current 交会包络
+claim: 对按两端串联、并联递归定义的任何有限网络，任意有限非负边耦合下，四份独立同耦合 sourceless currents 的根簇交会概率 A 与 r=G_ac 满足 r²≤A≤1−(1−r)⁴≤4r。常数与边数、最大度、回路数、递归深度及耦合值无关；并联端点奇偶标签的完整配分函数保留。原三维临界最近邻全图不属于这里假定的有限递归网络；不证明原物理平面的响应正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/series-parallel-current-reverse-modulus.md#1-结论对象与量词
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-series-parallel-current-reverse-modulus.md
+relation_list:
+- type: use
+  target_id: u337-series-parallel-exact-recursion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/series-parallel-current-reverse-modulus.md#6-包络在两种组合下闭合
+  note: SPR §6 将两种精确递推用于包络闭合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

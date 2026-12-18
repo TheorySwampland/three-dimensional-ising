@@ -1,0 +1,22 @@
+id: u332-l-gaussian-sublinear-query-relative-deficit
+kind: conclusion
+title: Fewer than the reconstruction-scale queries preserve the calibrated Binder numerator
+claim: For the original critical full Gaussian, b_R=W_R²/C_R, δ_R and m_R=m_c(W_R/C_R) obey the credited δ_Rb_R≥3/(4m_R²), b_R→∞ and m_R→0. Thus T_R=(b_R²/δ_R)^(1/3)≤(4/3)^(1/3)b_Rm_R^(2/3)=o(b_R). For 0<γ<2/3, N_R=ceil(b_Rm_R^γ) is o(b_R), tends to infinity, and V_(N_R)²δ(Z_(N_R))/δ_R=1+O(m_R^(2−3γ)) (SRT23). Nevertheless V_(N_R)≈m_R^(−γ), δ(Z_(N_R))/δ_R≈m_R^(2γ)→0, and E(Z_(N_R)−X_R)²≈m_R^(−γ)→∞. At N_R/b_R→ρ>0, δ(Z_(N_R))/δ_R→[ρ/(1+ρ)]². The exact population numerator statement does not reconstruct the original normalized field.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/relative-binder-random-spin-queries.md#4-application-to-the-original-critical-gaussian-source
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/relative-binder-random-spin-queries.md#5-fewer-than-b_r-queries-and-the-reconstruction-distinction
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-relative-binder-random-spin-queries.md
+  note: Complete SRT v2 and actual canonical binding received PASS; fixed 0<η<1 is part of the reviewed domain theorem. These are population-moment claims.
+relation_list:
+- type: use
+  target_id: u332-l-random-spin-relative-binder-threshold
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/relative-binder-random-spin-queries.md#4-application-to-the-original-critical-gaussian-source
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

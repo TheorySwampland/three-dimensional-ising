@@ -1,0 +1,28 @@
+id: base-adaptive-thermal-stability
+kind: conclusion
+title: Adaptive dilution thermal-response inequality
+claim: On a finite free zero-field ferromagnetic graph, let M be a nonnegative spin sum, U=−κ₄(M), R=Σ_eq_e∂_(K_e)E[M²], λ=max(q_e/K_e), and Q=Σ_(e,d)q_eq_dS_ed² for positive weights on positive-coupling edges. Then R²≤U[λΣ_eq_e+4Q]. No minimum of the covariance profile, profile comparability, translation invariance or volume-dependent constant occurs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/thermal-stability.md#adaptive-dilution-theorem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/thermal-stability.md#limitation-and-review
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cjn-free-response-repair.md#4-a-stronger-inherited-instantaneous-rate-without-a-source-potential-floor
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cjn-free-response-repair.md#5-reproduction-and-scope
+  note: The added reconstruction covers the finite instantaneous adaptive inequality (12) with the predecessor constant. Along a weakening path it retains D4(K(t)); it does not check the replacement by D4(K(0)). Its finite certificate checks have that same instantaneous scope. The added reconstruction records no independent-agent review.
+relation_list:
+- type: use
+  target_id: base-current-hessian-bound
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#adaptive-dilution-theorem
+  note: 采用独立八链 weighted Hessian 常数2。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/thermal-response-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#adaptive-dilution-theorem
+  note: 采用精确当前源簇损失及占据恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

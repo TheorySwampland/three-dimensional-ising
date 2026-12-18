@@ -1,0 +1,23 @@
+id: u338-full-fk-history-loss-potential
+kind: conclusion
+title: Full FK clusters give an upper bound for the complete history loss
+claim: For T=V(K), the complete variance loss obeys 0≤R_K(w)≤L_K(w)≤E_{φ_E}∑_C M_w(C)²1_{C∩T≠∅} (FH20). Under the original history and an independent full FK sample, EνR_K≤EνL_K≤Q_w:=E_{φ_E}∑_C M_w(C)²q_w(C)≤V, where q_w(C)=min{1,V^{−1}∑_{a∈C+B₁}F(a)²} (FH23–24). For the original variance-one Gaussian and every real N≥4, Q_w≤7M/(c_eff N)+T_w(M), T_w(M)=E∑_C M_w(C)²1_{|C|>M} (FH30). Infinite clusters belong to the tail. These are upper bounds on the complete physical loss and response, not on lower certificates only.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-fk-cluster-response-batch-34.md#4-clusters-avoiding-all-deleted-endpoints-lose-probability
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-fk-cluster-response-batch-34.md#6-the-original-history-average-and-its-paid-cluster-potential
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-fk-cluster-response-batch-34.md#7-all-real-gaussian-scales-and-the-remaining-mass-requirement
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-full-fk-cluster-response-batch-34.md
+relation_list:
+- type: use
+  target_id: u338-history-surface-buffer-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-fk-cluster-response-batch-34.md#6-the-original-history-average-and-its-paid-cluster-potential
+  note: FH22 retains MB4’s queried-endpoint inclusion and the original SP/HS hit law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

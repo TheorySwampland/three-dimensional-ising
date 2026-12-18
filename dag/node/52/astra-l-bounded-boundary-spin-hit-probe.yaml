@@ -1,0 +1,23 @@
+id: astra-l-bounded-boundary-spin-hit-probe
+kind: conclusion
+title: A bounded boundary-spin test for true hit mass
+claim: For every boundary-spin function |F|≤1, CB7 gives |μ_L(σ_zF(σ_A))|≤B_L(C_Ω(z)∩A≠∅). The positive-coefficient collective covariance quotient Q_L^+(A;f) therefore satisfies 0≤c_τQ_L^+(A;f)≤T_L(A;f) and Q_L^+(A;f)≤√μ_L(M_f²). For a single anchor, Q_L^+=T_L=Σ_zf_zG_L(z,u). For 0<τ<√(2log2), the bounded sine probe obeys E[M_f sin(τM_a/√Var M_a)]≥c_τCov(M_f,M_a)/√Var M_a. The positive-coefficient collective quotient, combined with the paid cut comparison, supplies the sufficient mixed-response certificate CB15. Its positive lower bound is unpaid, and the auxiliary boundary spins are not the actual pool observer.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bounded-boundary-spin-probes-and-actual-hit-mass.md#2-from-a-bounded-spin-test-to-the-true-hit-mass
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bounded-boundary-spin-probes-and-actual-hit-mass.md#1-the-finite-boundary-test
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bounded-boundary-spin-probes-and-actual-hit-mass.md#3-application-only-through-the-actual-paid-cut-comparison
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-bounded-boundary-spin-probes-and-actual-hit-mass.md
+relation_list:
+- type: use
+  target_id: astra-l-finite-hole-cut-covariance-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bounded-boundary-spin-probes-and-actual-hit-mass.md#2-from-a-bounded-spin-test-to-the-true-hit-mass
+  note: CB15 在 FCB 的原 hit-mass 乘积下界中代入 CB10，保留 colored closing factor。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: base-kelvin-law-dichotomy
+kind: conclusion
+title: 完整尺度协变场的 Kelvin 律二分
+claim: 假定已有全律欧氏不变且精确尺度协变 Ising 类场，协方差 A|x−y|^{-2Δ}、1/2<Δ<1，并有继承关联与矩条件，则其去原点分布与 Kelvin 变换律相等或互相奇异。全律单向绝对连续即迫使相等，进而有限域 Möbius 协变。逐有限维边缘绝对连续不够。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/kelvin-law-dichotomy.md#equality-or-singularity
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/kelvin-law-dichotomy.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/kelvin-law-dichotomy.md#equality-or-singularity
+  note: 用于目标全纯幂极限的欧氏性输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/conformal-bridge.md#finite-möbius-lemma
+  evidence_location: research/critical-3d-ising-conformal-limit/work/kelvin-law-dichotomy.md#equality-or-singularity
+  note: 从 Kelvin 等式到完整有限 Möbius 域。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

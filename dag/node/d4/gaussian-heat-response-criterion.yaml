@@ -1,0 +1,33 @@
+id: gaussian-heat-response-criterion
+kind: conclusion
+title: Fractional response and the surviving-pair lower criterion
+claim: For $0<s\le1$, with $\mathcal T_{N,s}^{\chi}$ defined by GH14, $\delta_N\ge c_{\chi,s}(1+\mathcal T_{N,s}^{\chi})^{-3/(2s)}$. All magnetic-source entries in this bound are the full original Gaussian ones. Every surviving-pair response allowed by H28–H35 satisfies $\Gamma_N^{\mathrm{surv}}\ge c_{\chi,s}(1+\mathcal T_{N,s}^{\chi})^{-3/(2s)}-C/N$. A uniform bound on one $\mathcal T_{N,s}^{\chi}$ would therefore give both the missing uniform Gaussian fourth deficit and a positive surviving-pair response for all sufficiently large scales. No such bound has been proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#4-fractional-response-heat-trace-and-the-actual-surviving-pair-lower-criterion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#2-a-deterministic-observation-cutoff-with-a-positive-trace-mass
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-observation-heat-criterion.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#1-actual-gaussian-quantities-and-the-infinite-trace-class-matrix
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#4-fractional-response-heat-trace-and-the-actual-surviving-pair-lower-criterion
+  note: 原稿 §§1–3 的正 Hessian／迹质量界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/true-deletion-horizon.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#4-fractional-response-heat-trace-and-the-actual-surviving-pair-lower-criterion
+  note: 原稿采用的实际存活对响应定理。
+- type: assume
+  target_id: gaussian-fractional-response-uniform-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#4-fractional-response-heat-trace-and-the-actual-surviving-pair-lower-criterion
+  note: 分数阶响应全尺度一致有界，仍是前提。
+- type: refer
+  target_id: gaussian-subsequence-criterion
+  note: 可组合应用，不是原稿依赖；本稿 δ_N=B_N/2，一致响应界仍未建立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

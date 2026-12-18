@@ -1,0 +1,22 @@
+id: defect-clearing-subtraction-factor-two-ceiling
+kind: conclusion
+title: Retaining the scalar clearing subtraction gains at most a factor two
+claim: For the exact source-component union numerator, put U=C₁₂H₃₄+C₃₄H₁₂ and J=E^(0,0)[ΔC₁₂ΔC₃₄], where 0≤ΔC_ij≤C_ij are the actual pair losses. Then 0≤J≤min{C₁₂H₃₄,C₃₄H₁₂}≤U/2, so U/2≤U−J≤U. Keeping this negative term alone can improve that union-hitting certificate by at most a factor two. A new critical radius power or source-scale estimate requires information beyond the scalar subtraction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness.md#why-the-direct-clearing-improvement-stops
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness.md#verification
+  note: The source records reconstruction of the scalar subtraction and mirrored-tree calculation; the separate independent escape audit expressly excludes these contributor-developed route calculations.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness.md#why-the-direct-clearing-improvement-stops
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness.md#why-the-direct-clearing-improvement-stops
+  note: Obtaining a new escape power merely by retaining the negative scalar term in the exact union numerator.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

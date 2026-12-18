@@ -1,0 +1,26 @@
+id: u333-fq-bulk-linear-finite-noisy-record
+kind: conclusion
+title: Finite noisy smooth records for the bulk linear-target MP interface
+claim: In the actual critical Ising law, suppose δ_R→0 along a subsequence of the same fixed SQ list and fix sufficiently small α>0. For the normalized positive bulk spin-linear target, combining MP with the smooth-score approximation and the fixed-k noise estimate gives lim_(k→∞) lim_(ε↓0) limsup_R (P_R^•−P_R,k,ε)/(α³V_R)=0, for •=G,E (LC29). The scale limit precedes noise removal and then k→∞. No Binder-vanishing subsequence is asserted to exist, no fast decreasing α_R is allowed, and the result does not establish the broader retained-plane/boundary CP17 or all bounded-Lipschitz targets.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md#8-precisely-the-bulk-linear-target-consequence-of-mp
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md#7-adding-a-fixed-finite-amount-of-noise
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-smooth-common-linear-record-compactness.md
+  note: LC27–LC30 and MP scope were checked; the reviewer supplied the LC25–LC26 noise interface before authorship, so that portion is not a wholly nonparticipating review.
+relation_list:
+- type: use
+  target_id: u333-fq-smooth-common-linear-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md#8-precisely-the-bulk-linear-target-consequence-of-mp
+- type: use
+  target_id: u333-fi-complete-posterior-binder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md#8-precisely-the-bulk-linear-target-consequence-of-mp
+  note: LC27 imports the existing fixed-strength MP2–MP3 conclusion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

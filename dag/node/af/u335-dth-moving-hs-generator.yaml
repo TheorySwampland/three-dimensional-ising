@@ -1,0 +1,21 @@
+id: u335-dth-moving-hs-generator
+kind: conclusion
+title: An exact moving-HS generator with a nonnegative cancellation correction
+claim: Under the one original filtering generator, DH22 keeps the full weighted evolution of K||Δ_C||²_HS. Adding E_C=d_CᵀC_Cd_C≥0 cancels its ambient third-tensor HS pairing and yields DH24 with a remaining directional cubic, score/matrix terms and positive ||∇Δ_C||² production. For t<1/(4ρ_*), the original average of KΣ(J_C+E_C) lies between H_d(t) and [1+ρ_*t/(1−4ρ_*t)]H_d(t). The remaining production is not paid uniformly.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-deletion-tensor-hs-hierarchy.md#4-exact-original-moving-hs-evolution
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-deletion-tensor-hs-hierarchy.md
+relation_list:
+- type: use
+  target_id: u335-bsr-two-time-score-hs
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-deletion-tensor-hs-hierarchy.md#4-exact-original-moving-hs-evolution
+  note: DH25采用BSR21c支付非负correction的比较，不支付HS总量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

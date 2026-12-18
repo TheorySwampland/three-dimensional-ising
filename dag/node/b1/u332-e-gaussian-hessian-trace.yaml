@@ -1,0 +1,22 @@
+id: u332-e-gaussian-hessian-trace
+kind: conclusion
+title: A trace-one Gaussian fourth-cumulant Hessian
+claim: For the actual full Gaussian source M_N, let L_N(x,y)=−κ₄(M_N,M_N,σ_x,σ_y)/(2V_N), F_N(x)=E[M_Nσ_x] and 𝒜_N(x,y)=√[w_N(x)w_N(y)/(F_N(x)F_N(y))]L_N(x,y). Then 𝒜_N is a positive trace-class operator on ℓ²(ℤ³), Tr𝒜_N=1 and ‖𝒜_N‖²_HS≤δ_N. In particular δ_N>0 at every fixed N. A smooth cutoff acting only on observation coordinates retains uniformly positive trace mass. The full original Gaussian magnetic source and variance are unchanged; this is not a newly truncated-source model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#1-actual-gaussian-quantities-and-the-infinite-trace-class-matrix
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#2-a-deterministic-observation-cutoff-with-a-positive-trace-mass
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-observation-heat-criterion.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#1-actual-gaussian-quantities-and-the-infinite-trace-class-matrix
+  note: GH3 采用有限源DSS-Hessian证明，经真实自由体积和ℓ¹源极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

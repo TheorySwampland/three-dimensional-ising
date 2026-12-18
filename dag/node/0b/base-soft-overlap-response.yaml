@@ -1,0 +1,28 @@
+id: base-soft-overlap-response
+kind: conclusion
+title: Initial curvature of the soft overlap response
+claim: For the complete sitewise overlap observation response, write E=(M²+M′²)/2, O=MM′ and S_D=(V′_O−V′_E)/4. At zero time, parity gives S_D″(0)=(||Q||²+6fᵀC²f+6Tr(J²C))/4≥0, and the source obtains 0≤S_D″(0)≤66 B_D² S_D(0). These are derivatives at zero; they do not establish positive-time convexity or control the third derivative on a growing observation set. Complete sitewise Gaussian overlap observation preserves the conditional color signs, gives S_D(t)≥0 and −κ₄(M)≥8∫₀^T S_D(t)dt (equality as T→∞ when all vertices are observed), and satisfies S_D(0)=Σ_zF_z⁴/4 with −6B_DS_D(0)≤S_D′(0)≤0. Its positive current likelihood is e^(−t|D|/2)∏_C cosh(y_C), with the marked source factor replaced by e^(±y_C). These formulas use the complete microscopic channel; positivity alone does not control the color/geometry cancellation at positive rescaled time.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#initial-curvature
+- research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#finite-observation
+- research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#initial-slope
+- research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#positive-source-likelihood
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#initial-curvature
+  note: 采用颜色 log-supermodularity 与旋转探针符号。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#initial-curvature
+  note: 采用正源颜色似然表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

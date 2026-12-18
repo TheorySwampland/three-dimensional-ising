@@ -1,0 +1,29 @@
+id: u3310-surrounding-shell-phase-transfer
+kind: conclusion
+title: Complete surrounding-shell phase transfer for the actual traceless tensor
+claim: For the actual pointwise-tracefree tensor in the original critical free nearest-neighbor law, a complete surrounding SCT shell is split into six coordinate caps with strict full-endpoint separation from the compact central probes and record. Both retained-mean and original-spin characteristic phases can be transferred to the linear odd field. For the physical corrected shell compared with the continuous one, the error is C|p|[|b_a|a⁻²R³ᐟ²+√(aR)]; fixed polynomial probes additionally require (M). At the target powers the error vanishes for each fixed R, so the natural signed condition lim_{R→∞}limsup_{a→0}|S^Φ_{a,R}|=0 is equivalent to its Ξ version. The signed shell response and the fixed-R Ward condition remain unproved. The support argument covers compact central probes and records, not general Schwartz tails across the shell.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conformal-shell-phase.md
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-conformal-shell-phase.md
+relation_list:
+- type: use
+  target_id: u3310-full-traceless-os
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conformal-shell-phase.md
+  note: SH18六帽各用DO24完整张量坐标OS界。
+- type: use
+  target_id: u3310-odd-field-linearization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conformal-shell-phase.md
+  note: SH19–20采用原Φ/Ψ/Ξ的Lp差。
+- type: use
+  target_id: u3310-full-strain-conformal-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conformal-shell-phase.md
+  note: SH修正SCT stencil采用CW31。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

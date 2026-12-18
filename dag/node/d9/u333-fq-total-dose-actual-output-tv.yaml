@@ -1,0 +1,23 @@
+id: u333-fq-total-dose-actual-output-tv
+kind: conclusion
+title: An explicit total-dose bound for actual complete output variation
+claim: For NDT’s original probability mixture, put d_K=e^(2(K+1)²)δ_R. When 0<d_K<1 and N=⌊log(1/d_K)/(136log7)⌋≥2, sup_(t≤S)(H_π−L_π)≤C√[(1+S)/N]+C7^−N (NDT20). The joint original-current/output laws obey sup_(t≤S)TV(Q_RP_C,t^π,Q_RP_0,t^π)≤C(1+S)^(1/4)N^−3/16+CN^1/16·7^−N/2+C[(1+S)/log N]² (NDT22). In particular S=o(log N) suffices for vanishing. Other parameter branches retain trivial bounds; δ_R=0 gives equality at every fixed finite strength. The likelihood-square estimate remains survival weighted, and neither undamped χ² nor relative-entropy convergence follows from this bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/total-natural-dose-and-growing-plane-comparison.md#5-explicit-total-dose-and-actual-tv-bounds
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-total-natural-dose-and-growing-plane-comparison.md
+relation_list:
+- type: use
+  target_id: u333-fq-total-natural-dose-small-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/total-natural-dose-and-growing-plane-comparison.md#5-explicit-total-dose-and-actual-tv-bounds
+- type: use
+  target_id: u333-fq-quantitative-probability-laplace-continuation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/total-natural-dose-and-growing-plane-comparison.md#5-explicit-total-dose-and-actual-tv-bounds
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

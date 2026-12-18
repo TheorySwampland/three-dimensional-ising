@@ -1,0 +1,21 @@
+id: u338-multi-edge-bypass-loss-obstruction
+kind: conclusion
+title: Fixed bypass lengths do not give a uniform multi-edge loss comparison
+claim: Join n articulation modules in series, each with one deleted edge and a retained path of fixed length ℓ≥2, and use the two endpoint spins as source. With q=t^ℓ, r=(t+q)/(1+tq) and q′=q(1+t)/(1+tq), the exact losses are D_K=2(rⁿ−qⁿ), R_K=2((q′)ⁿ−qⁿ), and R_K/D_K→0 (BP25–26). For ℓ=3 the modules embed in a finite cubic subgraph. This rejects a graph-uniform multi-edge comparison based solely on a bounded bypass length; it is not a full-lattice Gaussian or original-history counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md#6-why-the-single-edge-comparison-does-not-sum-into-r_kasymp-d_k
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-bypass-source-mass-batch-33.md
+relation_list:
+- type: rule_out
+  target_id: u338-original-history-positive-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md#6-why-the-single-edge-comparison-does-not-sum-into-r_kasymp-d_k
+  note: Summing the single-edge bypass comparison into a uniform R_K≥cD_K for arbitrary deleted sets solely from a fixed bound on bypass length.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: defect-finite-cylinder-signed-gap
+kind: conclusion
+title: Full signed transfer gap in a finite free cylinder
+claim: Fix finite nonempty transverse W with free boundary, L=⌈2K_IR|W|⌉ and ρ=2^(−1/L). The physical transfer matrix may have longitudinally constant signed vertical couplings of magnitude at most βc; it is real symmetric with strictly positive entries, though some eigenvalues may be negative. If Λ is its Perron eigenvalue and ψ its unit Perron vector, every non-Perron eigenvalue satisfies |λ|/Λ≤ρ and ‖(T/Λ)^N−ψψᵀ‖₂→₂≤ρ^N. Arbitrary physical slice observables satisfy |Cov(F₀,G_N)|≤ρ^N√(Var F Var G), without a support-size factor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md#full-signed-transfer-gap
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cylinder-kink-response-review.md
+relation_list:
+- type: use
+  target_id: defect-signed-local-probe-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md#full-signed-transfer-gap
+  note: 采用 Newman/Walsh 比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/free-cylinder-spin-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cylinder-kink-response.md
+  note: 正自由 cylinder 的 Simon contraction。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

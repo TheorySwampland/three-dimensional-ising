@@ -1,0 +1,29 @@
+id: defect-legal-query-arm-response
+kind: conclusion
+title: 合法 query 的实际 squared-bias 四臂响应证书
+claim: 有限自由 cubic 图原 two-replica allocation/双 FK、四个原独立加权 marks 下，合法 allocation query 有非负运输/插入分解；eligible plus-edge query 在其原 closed child 的单个未观察 pivot 四臂事件上给 αd_e≥cβα²θ。式 (17)–(18) 将 deficit 下界写成实际 α²-biased source history 的 arm 平均；依原 nonpercolation 通过固定源的临界极限。未证明该 arm 频率的正下界，亦无所有 pivot 的无权求和或任意 policy 统一正响应。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/legal-query-arm-response.md#actual-information-weighted-certificate
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/legal-query-arm-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/legal-query-arm-response.md#actual-information-weighted-certificate
+  note: 使用早期两邻居 insertion inequality。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/legal-query-arm-response.md#actual-information-weighted-certificate
+  note: 使用合法历史、实际 drift equality 与 query budget。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/legal-query-arm-response.md#actual-information-weighted-certificate
+  note: 固定源临界 passage 使用 typed cluster 全变差收敛。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

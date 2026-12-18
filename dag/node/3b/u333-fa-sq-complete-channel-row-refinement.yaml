@@ -1,0 +1,30 @@
+id: u333-fa-sq-complete-channel-row-refinement
+kind: conclusion
+title: The complete channel error has the sharper SQ row calibration
+claim: For any deterministic nonnegative summable spin-linear X with V=EX², original rational erasures and matched sitewise Gaussian observations satisfy |P_E−P_G|≤Cα²Vmin{R/λ,λL_R/W}≤Cα²V√L_R/R on the same SQ, with the imported finite-channel condition max_i s_i≤1 (GLM11). Fixed bounded strength intervals satisfy that condition on a sufficiently large tail. The sharpened lower side remains P_E−P_G≥−Cα²V/λ. Dividing the absolute estimate by α³V gives a vanishing error when αR/√L_R→∞. The schedule α_R=b/√L_R also keeps every fixed inverse likelihood moment, and each fixed allowed positive moment eventually, uniformly bounded. This does not couple posterior random variables or discard a full Hermite tail.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md#6-consequence-for-complete-erasuregaussian-posterior-energies
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md#7-a-compatible-mesoscopic-strength-and-the-remaining-task
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md
+  note: 'Scoped review (research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md): New complete independent review of EG1–EG16 and GLM1–GLM12 at the stated published versions. Frozen archive-to-publication transformations are explicitly only navigation/status changes. Upstream SQ/SB/GHSC/AL and DSS retain the stated bounded read depths; PT’s new OU tail is separate.'
+relation_list:
+- type: use
+  target_id: u333-fa-sq-gaussian-covariance-square-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md#6-consequence-for-complete-erasuregaussian-posterior-energies
+- type: use
+  target_id: u333-fa-erasure-gaussian-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md#6-consequence-for-complete-erasuregaussian-posterior-energies
+  note: The separately reviewed EG complete-channel telescope is the finite input.
+- type: use
+  target_id: u333-fa-countable-gaussian-noise-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md#7-a-compatible-mesoscopic-strength-and-the-remaining-task
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

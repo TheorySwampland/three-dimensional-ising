@@ -1,0 +1,27 @@
+id: defect-energy-comparison-subdivision-closure
+kind: conclusion
+title: Subdivision preserves a uniform signed energy comparison
+claim: Let P(G) assert the coefficient-one full-positive-reference energy-product bound on a finite loopless graph G for every finite signed coupling assignment κ, every J≥|κ| and every pair of disjoint probe edges. If P(G) holds, it holds on every subdivision of G formed by finite simple replacement paths whose interiors are mutually disjoint and have no additional edges. Uniformity over all core couplings is essential. Combined with the K4 and block results, every graph whose blocks are K4-minor-free or subdivisions of K4 satisfies the bound. Articulation gluing and tree attachments are allowed; arbitrary edges between replacement-path interiors are not supplied by this closure argument.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/energy-product-subdivision.md#closure-statement
+- research/critical-3d-ising-conformal-limit-defect/msg/energy-product-subdivision.md#consequence-and-scope
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/energy-positive-class-review.md
+  note: The actual-file audit separately covers cofacial/block algebra, K4 analytic and exact certificate arguments, and subdivision closure with zero couplings and repeated core endpoints.
+relation_list:
+- type: use
+  target_id: defect-k4-signed-energy-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/energy-product-subdivision.md#consequence-and-scope
+  note: The K4 consequence explicitly adopts the separate theorem uniform over the full coupling domain.
+- type: use
+  target_id: defect-cofacial-signed-energy-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/energy-product-subdivision.md#consequence-and-scope
+  note: The source explicitly uses the earlier articulation/block argument for the mixed block class.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

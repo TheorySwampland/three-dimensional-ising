@@ -1,0 +1,26 @@
+id: astra-e-gaussian-output-posterior-guards
+kind: conclusion
+title: Finite Gaussian channels reject three covariance shortcuts
+claim: One fair spin has C_s(0)=1>B_s=1/(1+s), with nonconstant posterior covariance, despite the all-strength functional inequality. A ferromagnetic edge with tanh K=1/2 and tanh h=(1/2,−1/2) gives Var_h(σ₀−σ₁)=54/49>1=Var₀(σ₀−σ₁), rejecting C_h⪯G at arbitrary signed fields. Two independent spins observed through one dense sum have induced posterior coupling −a² at output zero, rejecting the pure-field likelihood reduction for dense readouts.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#6-exact-guards-and-research-verdict
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#7-verification-boundary
+  note: Exact finite signed-field Ising covariances check log-Hessian identities, norm bounds, Bayesian covariance drift and noncommutative algebra, with Gaussian calibrations and negative controls. The global transport/functional inequalities rely on the written ODE argument and cited DSS/Gaussian inputs.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#3-an-upper-criterion-for-the-entire-nonlinear-predictor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#6-exact-guards-and-research-verdict
+  note: Dropping the random posterior covariance error inside its squared norm, imposing pointwise C_s≤B_s, or replacing the signed-field norm majorant by C_h⪯G.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#1-the-actual-likelihood-and-a-uniform-log-hessian-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#6-exact-guards-and-research-verdict
+  note: Extending the coordinatewise pure-field likelihood argument unchanged to dense linear readouts.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

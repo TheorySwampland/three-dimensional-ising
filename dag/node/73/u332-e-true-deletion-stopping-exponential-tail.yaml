@@ -1,0 +1,18 @@
+id: u332-e-true-deletion-stopping-exponential-tail
+kind: conclusion
+title: A genuine fixed-fraction deletion stopping time has a Poisson-type exponential bound
+claim: In the finite actual chain that redraws Q_w,A on each induced remainder with unchanged source, let γ₀=V₀/W₀², τ_a=inf{j:V_j≤(1−a)V₀}, 0<a<1, and r_a=[(1−a)γ₀]⁻¹. Then Ee^(θτa)≤exp[r_a(e^θ−1)] for θ≥0 and P(τ_a≥m)≤exp[−r_a H(m/r_a)] for integer m>r_a, H(x)=xlogx−x+1. For fixed Gaussian width, outer-box then source-cutoff limsups retain the same bound with r_a,N=W_N²/[(1−a)V_N]≈N³/χ_N. Only subsequently may widths/horizons grow. This strengthens the old mean-time estimate, not the source-uniform mδ→0 horizon; τ_a is not asserted Poisson and no unique infinite deletion history is identified.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md#3-exponential-moments-for-the-genuine-deletion-history
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-clock-source-mass.md#4-the-original-gaussian-source-at-every-scale
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-clock-source-mass.md
+  note: Recorded WC1–WC21 PASS covers weighted clocks, reciprocal moments, the true-chain exponential estimate and fixed-width Gaussian passage. The Poisson expression is only an exponential-moment upper bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,53 @@
+id: base2-native-record-increment-dose
+kind: conclusion
+title: Gaussian precision increment
+claim: |-
+  For this section the original prior is zero field, and \(G(x,i)\) denotes its two-point function. The baseline remains arbitrary. Add independent Gaussian site records
+
+  \[
+  Z_i=\sqrt{t_i}\sigma_i+N_i,\qquad t_i\ge0,
+  \qquad
+  F_i=\sum_xw_xG(x,i).
+  \tag{4}
+  \]
+
+  Every intermediate posterior retains the original ferromagnetic couplings and has only added signed fields and pins. The established arbitrary-field covariance comparison bounds
+  \(0\le\operatorname{Cov}(\sigma_x,\sigma_i\mid Y,R[0,u])\le G(x,i)\).
+  It follows that
+
+  \[
+  \boxed{\qquad
+  \rho_M\le D(t):=\sum_i t_iF_i^2.
+  \qquad}
+  \tag{6}
+  \]
+
+  This estimate also holds conditionally on every compatible baseline output. Its proof is the same finite Brownian identity and DSS comparison used in [boundary-information](boundary-information.md), equations (6)–(7), now started after a native baseline. No conditional zero-field or conditional GHS assertion is involved. Pins are handled by field limits; deleting pinned sites only decreases the zero-field comparison covariance.
+
+  To compare two ordered precision profiles \(s_i\le t_i\), use common Brownian channels \(B_i(v)=v\sigma_i+W_i(v)\). Observing their paths up to \(s_i\) and \(t_i\) gives nested records. Each path has its endpoint as a sufficient statistic, and the later increment is an independent Gaussian site channel of precision \(t_i-s_i\), conditionally on the spins. Thus (6) holds with \(D=\sum_i(t_i-s_i)F_i^2\). This specifies the coupling of the two posterior laws; independently generated terminal records would not give the same comparison.
+
+  For profiles not ordered coordinatewise, compare both with the common profile \(\min(s_i,t_i)\), using the same Brownian paths. Two applications of the estimates below and the Wasserstein triangle inequality give stability whenever \(\sum_i|s_i-t_i|F_i^2\to0\).
+
+  For an added independent erasure record with probabilities p_i, the same native-baseline estimate is ρ_M≤Σ_ip_iF_i². Ordered masks use common uniforms and the difference of reveal probabilities; arbitrary profiles can be compared through their common minimum. No uniform positive lower bound on conditional spin variances is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#gaussian-precision-increment
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#erasure-increment
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/product-record-stability-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#gaussian-precision-increment
+  note: 实际 Brownian 过滤与 DSS 比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/boundary-saturation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md#erasure-increment
+  note: 采用 DSS finite-change pinning 版本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

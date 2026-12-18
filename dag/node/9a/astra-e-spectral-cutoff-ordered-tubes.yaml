@@ -1,0 +1,25 @@
+id: astra-e-spectral-cutoff-ordered-tubes
+kind: conclusion
+title: Spectral cutoffs construct full ordered scalar and vector tubes
+claim: Under the stated regular moment/Wick/Coulomb-tail hypotheses and full polynomial round-cone support E≥|p| on each coordinate-time OS Hilbert space, every strictly time-ordered s_n extends holomorphically to the full ordered round tube Re z⁰>|Im z⊥|. Positive-time point-cluster vectors have Hilbert-valued holomorphic continuations with exact Gram identity ⟨V_k(w),V_k(z)⟩=s_2k(θw̄_k,…,θw̄₁,z₁,…,z_k) (14), without residual heat slack. These are limits of bounded spectral-cutoff products, not unjustified products of unbounded insertions. The full polynomial cone is an explicit hypothesis, not a deduction from radial two-point data.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md#4-constructing-the-full-ordered-tubes-by-cutoff-limits
+topic_list:
+- regularity
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md
+relation_list:
+- type: use
+  target_id: astra-e-real-point-insertion-spectral-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md#4-constructing-the-full-ordered-tubes-by-cutoff-limits
+  note: Uses uniform real point-vector tails.
+- type: use
+  target_id: astra-e-holomorphic-smallness-propagation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md#4-constructing-the-full-ordered-tubes-by-cutoff-limits
+  note: Propagates cutoff differences into each complex compact.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

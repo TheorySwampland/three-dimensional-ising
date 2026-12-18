@@ -1,0 +1,24 @@
+id: u336-four-terminal-refinement-obstruction
+kind: conclusion
+title: 四端星形图的 averaged refinement 增量反例
+claim: TI23–28：原有限四叶正耦合 star，保留四叶并消去中心，K12 与 K34 的完整 native covariance 为零，但特定 retained overlap fiber 的条件 covariance<0，平均 covariance 增量亦严格负，coarse covariance>0。该 nearest-neighbor 子图可嵌入 Z³；只否定无条件按 terminal 数扩展到四端，不否定更强结构假设下的四端结论或一般完整 covariance 非负。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-three-terminal/three-terminal-native-refinement.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch33-three-terminal/independent-review.md
+relation_list:
+- type: refer
+  target_id: u336-native-three-terminal-refinement
+  note: 同稿§7给三端定理的精确边界。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-three-terminal/three-terminal-native-refinement.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-three-terminal/three-terminal-native-refinement.md
+  note: Extending entrywise native covariance refinement solely by allowing four attachment terminals, without extra structural hypotheses.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

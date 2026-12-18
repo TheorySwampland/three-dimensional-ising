@@ -1,0 +1,25 @@
+id: u338-coarse-cluster-cardinality-obstruction
+kind: conclusion
+title: The coarse cardinality certificate tends to one even after optimization
+claim: For the original Gaussian source-square FK tail, 1−T_N(M)≤Md_N and T_N(M)≥[1−C_dM/Γ_N]_+ (HI24). Thus T_N(M_N)→1 for every M_N=o(Γ_N), including all o(N) cutoffs in FH32. If U_N^coarse(M)=min{1,7M/(c_eff N)}[1−T_N(M)]+T_N(M), then 1−c_eff Nd_N/28≤inf_M U_N^coarse(M)≤1 and this infimum tends to one (HI26). This prevents a useful fixed macroscopic improvement from that coarse relaxation; it is not a lower bound for Q_N or R_N. The exact F_max version needs the additional unpaid condition Γ_N/N^{3/2}→∞.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/history-avoidance-cluster-budget-batch-35.md#8-what-the-cardinality-cutoff-can-and-cannot-establish
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-history-avoidance-cluster-budget-batch-35.md
+relation_list:
+- type: use
+  target_id: u338-full-fk-history-loss-potential
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/history-avoidance-cluster-budget-batch-35.md#8-what-the-cardinality-cutoff-can-and-cannot-establish
+  note: Keeps FH25–29’s full-FK source-square tail and coarse N-based cutoff.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-fk-cluster-response-batch-34.md#7-all-real-gaussian-scales-and-the-remaining-mass-requirement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/history-avoidance-cluster-budget-batch-35.md#8-what-the-cardinality-cutoff-can-and-cannot-establish
+  note: Obtaining a useful macroscopic upper improvement from the coarse cluster-cardinality relaxation alone, even after optimizing its cutoff.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

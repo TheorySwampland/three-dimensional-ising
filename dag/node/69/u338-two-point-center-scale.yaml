@@ -1,0 +1,26 @@
+id: u338-two-point-center-scale
+kind: conclusion
+title: Root-mean-square consistency for two Gaussian widths
+claim: For arbitrary L,M ≥ 2, C_g(L,M) = [2LM/(L²+M²)]³ V_g(sqrt((L²+M²)/2))[1+ε(L,M)], with |ε(L,M)| ≤ C exp(−c min(L,M)²). The value estimate is uniform over every positive ratio M/L. Every fixed pair of logarithmic derivatives has the same exponential form on a fixed bounded ratio interval. If V_g(bL)/V_g(L) → b^(2κ), the normalized covariance tends to sech(log b)^(3−κ); this last assertion is conditional on that ratio limit. For the positive spatial Gaussian-weighted covariance law ν_L and the full periodically extended spectral law ζ_L, EνT+EζS=3/2, while E exp(qT) and E exp(qS) are each ≤(1−q)^{-3/2} for 0≤q<1 (TP6–8). Also VarνT−EνT=VarζS−EζS (TP10). All spectral aliases are retained; positivity alone gives no sign to the common centered variance. Every fixed logarithmic-scale derivative of the Gaussian center correction is O(e^{−cL²}), with the full spectral aliases retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/two-point-scale-response-batch-05.md#4-root-mean-square-consistency-for-two-different-widths
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/two-point-scale-response-batch-05.md#2-two-positive-radius-laws-and-an-exact-dimension-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/two-point-scale-response-batch-05.md#32-uniform-derivative-estimate
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-two-point-scale-response-batch-05.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/two-point-scale-response-batch-05.md#1-source-scope-and-the-fixed-reference
+  note: 采用正谱与 Poisson 的既有 Gaussian 方差比较，本文重构约定。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md
+  note: 全实倍率方差界是祖先，不作为本文新增。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

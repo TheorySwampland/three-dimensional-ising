@@ -1,0 +1,28 @@
+id: u333-fa-continuous-noisy-cubic-gram
+kind: conclusion
+title: Full coercivity of the continuous noisy linear–cubic Gram
+claim: Fix one actual centered spin-flip trace law, H=L²(ρdz), H₃=Sym³H with ordered-product norm, and independent isonormal W. Assume the stated same-law moments and bounded cumulant operators, set A=αT+√αW and Q(h)=:A^⊗3:_V(h)/6 with full covariance V=αI+α²C. For fixed α>0, CG19 gives E|A(g)+Q(h)|²≥α‖g‖²+α³‖h‖²/6, hence ‖Γ⁻¹‖≤max{α⁻¹,6α⁻³}. The feature image is the closed smooth-test degree-one/three prediction space; its exact improvement is the source Schur form CG24. All operators belong to the same law. This does not prove a microscopic cubic limit or a nonzero residual source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md#5-full-coercivity-and-the-complete-inverse
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md#1-fixed-law-inputs-hilbert-spaces-and-the-factor-six
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md#2-sufficient-cumulant-operator-inputs
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md#6-dense-finite-tests-a-closed-cubic-prediction-space-and-scope
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-continuous-noisy-cubic-gram.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md#2-exact-inherited-setup
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md#1-fixed-law-inputs-hilbert-spaces-and-the-factor-six
+  note: CP3 and the same-law trace passage fix the actual joint law and normalization.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md#7-source-and-verification-record
+  note: AS16 supplies same-law separated point-kernel convergence; no ancestral proof chain was expanded.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

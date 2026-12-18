@@ -1,0 +1,23 @@
+id: u332-e-true-output-radial-budget-identity
+kind: conclusion
+title: The covariance-deletion budget has an exact centered radial derivative
+claim: In the finite actual channel Y_t=tξ+√t Z with ξ=√Qσ_I, d=number of positive-rate coordinates and q_tot=Σq_i, let F(y)=Σ_Cρ_C(y)Γ_C(y), J(t)=V⁻¹E_pF(Y_t), with fields √Qy. Holding this unstandardized y fixed, ∂t log p_t(y)=½(|y|²/t²−d/t−q_tot), of mean zero. Therefore J′(t)=Cov_p(F(Y_t),|Y_t|²)/(2t²V). When J(t)>0 and dΠ_t/dp_t=F/(VJ), J′/J=[E_Π|Y_t|²−td−t²q_tot]/(2t²). This identifies the actual energy-biased radial excess needed for a growth bound. At J=0 the undivided formula applies; no t=0 or critical-limit derivative interchange is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/true-output-radial-and-divergence-identities.md#1-finite-model-actual-law-and-coordinates
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/true-output-radial-and-divergence-identities.md#2-a-complete-scalar-radial-identity
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-true-output-radial-and-divergence-identities.md
+  note: Complete independent JI1–JI16 PASS and final canonical decision retain the unstandardized coordinate, centered radial term and unpaid weighted covariance; no mathematical correction.
+relation_list:
+- type: refer
+  target_id: u332-e-gap-posterior-tensor-score-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/true-output-radial-and-divergence-identities.md#2-a-complete-scalar-radial-identity
+  note: JI6 identifies the corresponding actual radial excess needed for a differential J′≤LJ bound; it does not prove that bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-e-radial-zero-variance
+kind: conclusion
+title: 原耦合整数 pinning 的零点承载方差与浓度缺口
+claim: 偶整数 pinning 的非负源标准 MGF 有 Gaussian 因子 γ_b 和零点权 λ_j，γ_b+2Σλ_j=1，D=12Σλ_j²>0，并有 RM18 的 matching 系数公式。原 β_c 有限任意包含集、任意非负源的 γ_b≤O(1/n) 一致，但零点总质量不提供集中；独立点 triangular array 可 γ→0 同时全矩 Gaussian。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-matching.md#5-at-the-original-couplings-the-gaussian-variance-fraction-vanishes-uniformly
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-matching-review.md
+relation_list:
+- type: use
+  target_id: u337-e-integer-radial-matching
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-matching.md#5-at-the-original-couplings-the-gaussian-variance-fraction-vanishes-uniformly
+  note: 使用 RM13–20 的 canonical-product 及系数身份。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

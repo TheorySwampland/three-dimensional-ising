@@ -1,0 +1,22 @@
+id: u337-af-single-pin-noisy-obstruction
+kind: conclusion
+title: 单 pin 的正 noisy 超额不等于真实非线性余量
+claim: 原态只保留一个 pin X=τ_z，取 U=σ_x、x 在上半空间、g=G(x,z)>0。则 E[U|X]=gX，N_{z}=0；但每个 t>0 的 noisy 超额 F_U(t)=g²[E tanh²(√tY_t)−t/(1+t)]>0，且 F_U(t)→0。其弱观测首项 (2/3)g²t³ 完全来自重复标签 cumulant −2g。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#9-已排除的推理捷径与最小未付输入
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md
+  note: AF v2，§9 原单 pin 解析校准。
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#8-弱观测系数与正积分明确-pin-数依赖
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#9-已排除的推理捷径与最小未付输入
+  note: 排除 noisy 超额随强度单调、或正弱 detector 即给真实 pin 非线性余量的路线；单 pin 接触项已构成原态反例。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,18 @@
+id: u3310-gaussian-ri-scale-interval-transfer
+kind: conclusion
+title: Full variance loss transfers a Gaussian response across an entire scale interval
+claim: For λ≥1 and 1≤r≤R≤λr, the original Gaussian variances satisfy V_r≤V_R≤V_(λr)≤λ⁶V_r. Under the genuine labeled RI coupling, full loss is monotone in both its nonnegative source and cut, giving E d_E(O^(α/R);w_R)/V_R≥λ⁻⁶E d_E(O^(α/(λr));w_r)/V_r−2p_(α/R). This exact infinite-domain comparison has no domain-cutoff error and keeps the weaker grid intensity. It uses full-loss monotonicity, not monotonicity of retained response or of local thermal weights in their background graph.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s4-a-substantive-mesh-transfer-using-full-loss-only
+source_label: S4
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch48-stopped-bfs-geometric-transfer-review.md
+  note: All S0–S7 of the exact 131-LF frozen main; the positive certificate hypothesis remains unproved.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

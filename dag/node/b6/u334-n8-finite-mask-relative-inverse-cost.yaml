@@ -1,0 +1,17 @@
+id: u334-n8-finite-mask-relative-inverse-cost
+kind: conclusion
+title: The complete mask-dependent linear optimum has an exact relative inverse cost
+claim: In a finite free critical cubic graph, G_B⪰ηI for η=½sech²(6β_c). For independent heterogeneous masks π_i∈[0,1], let [(I−Π)+GΠ]u=F, q=FᵀΠu and L_B=F_BᵀG_B^(−1)σ_B. Then Q_B^av−q=E|L_B−Σ_(i∈B)u_iσ_i|²=E r_BᵀG_B^(−1)r_B≥0, and it is at most η^(−1)β_IΣ_jπ_j(1−π_j)u_j²≤η^(−1)β_I q, β_I=max_jΣ_(i≠j)π_iG_ij². The deterministic-mask first bound vanishes. The matched Gaussian noise variance (1−π_i)/π_i has complete linear energy exactly q. Arbitrary whole-mask-dependent coefficients are allowed, but no complete nonlinear posterior equivalence follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md#2-a-finite-relative-bound-for-the-complete-mask-dependent-linear-class
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-sparse-observation-equivalence.md
+  note: SO's reviewed correction restores exp(−|x|²/(2N²)) and restricts plane calibration to sufficiently large N. The batch-10 ledger binds current adopted bytes to the reviewed freeze by a status-line-only change; the reviewer contributed the plane patch mechanism.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

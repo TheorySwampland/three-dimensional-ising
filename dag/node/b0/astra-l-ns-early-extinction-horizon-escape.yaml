@@ -1,0 +1,26 @@
+id: astra-l-ns-early-extinction-horizon-escape
+kind: conclusion
+title: An original early-query extinction bound
+claim: In the auxiliary first-kill representation, killing by query n forces one of the four cross-mark distances to be at most 2n. The resulting original-law expectation in ME28 satisfies E_μL X_1^≤n/V_L≤4χ_2n/Θ_L+C(n+1)³/L³, where X_1^≤n sums only the first n query drifts. This is a query-count statement and does not bound the completed core radius or assume independence between a queried island and its target marks. The early-query bound vanishes for fixed n at all real critical scales, and the adopted susceptibility input permits n=o(L^(2/3)). On the same δ_L→0 family, total first-color extinction divided by V tends to two, so almost all its weight lies beyond those horizons. A fixed-L killed-tail statement is not a uniform growing-scale truncation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md#6-an-early-killing-must-be-near-a-cross-pair-of-marks
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md#7-all-real-scale-consequences-and-the-failed-uniform-tail-inference
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p23-marked-island.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-marked-extinction-cross-wick
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md#6-an-early-killing-must-be-near-a-cross-pair-of-marks
+  note: ME27–28 由四 marks 的 cross-Wick 支配及早 kill 的 cross-mark 几何得到。
+- type: use
+  target_id: astra-l-ns-two-color-extinction-balance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md#6-an-early-killing-must-be-near-a-cross-pair-of-marks
+  note: ME31 合用 SE7–8 的总质量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

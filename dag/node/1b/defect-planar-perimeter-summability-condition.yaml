@@ -1,0 +1,43 @@
+id: defect-planar-perimeter-summability-condition
+kind: conclusion
+title: Conditional perimeter estimate under bulk summability
+claim: |-
+  This note proves a quantitative upper bound for the original planar twist free energy in the prescribed critical three-dimensional Ising model. For every nonempty finite planar plaquette set \(S\subset\mathbb Z^2\), let \(A=|S|\), let \(P=|\partial_{\mathrm e}S|\) count nearest-neighbor planar edges with exactly one endpoint in \(S\), and let
+
+  \[
+  F(S)=-\log\frac{Z^S}{Z^+}.
+  \]
+
+  The defect flips the bonds between \((0,y,z)\) and \((1,y,z)\) for \((y,z)\in S\). As before, its ratio is the expectation of this finite insertion in the critical free state. Write \(\beta=\beta_c\), and use the established spatial infrared bound
+
+  If the additional, currently unproved bulk summability condition
+
+  \[
+  \sum_{r\ge0}G_c(2r+1,1,0)<\infty
+  \tag{16}
+  \]
+
+  holds, then (13) with \(R\to\infty\) gives the perimeter estimate
+
+  \[
+  F(S)\le2\beta P\sum_{r\ge0}G_c(2r+1,1,0).
+  \tag{17}
+  \]
+
+  Here \(S\) is kept finite during that limit, and the cap term vanishes by the infrared bound. Condition (16) is unnecessary for the unconditional result (1). The present argument determines neither a perimeter counterterm nor a continuum limit after subtracting it, and it makes no claim about nonplanar loops or the bulk non-Gaussian conformal limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md#optimization-and-strip-pressure
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md#review
+relation_list:
+- type: assume
+  target_id: defect-planar-bulk-propagator-summability-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md#optimization-and-strip-pressure
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

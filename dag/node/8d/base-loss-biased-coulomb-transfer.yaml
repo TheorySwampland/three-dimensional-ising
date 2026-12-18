@@ -1,0 +1,75 @@
+id: base-loss-biased-coulomb-transfer
+kind: conclusion
+title: Transfer after the loss-biased deletion
+claim: |-
+  The same deleted component is asymptotically invisible to every fixed compact spin probe, including probes outside the support of the test defining its loss bias. First this is a finite-graph estimate. Add a nonnegative test \(g\), put \(h=f+g\), and attach the test name as a subscript to \(\chi,F,U,L,a\). Suppose
+
+  \[
+  K(f,g)=\max_{v:f_v>0}\frac{F_h(v)}{F_f(v)}<\infty.
+  \]
+
+  \[
+  \boxed{
+  E_{\widehat P_f}L_g
+  =\frac1{\chi_f}\sum_va_f(v)E_0[L_f(v)L_g(v)]
+  \le\frac{K(f,g)}{4\chi_f}\sum_va_h(v)E_0L_h(v)^2
+  \le\frac{K(f,g)U_h}{6\chi_f}.
+  }
+  \tag{24}
+  \]
+
+  The notation \(L_g(v)\) means the variance loss of test \(g\) upon deletion of the same sourceless component \(C_v^0\); no second component is sampled.
+
+  For the common selected normalization and fixed nonnegative smooth compact \(f\not\equiv0,g\), the ratios \(K(f,g)\) stay bounded after finite-volume exhaustion. Indeed, convolution with the locally integrable selector envelope gives locally uniform convergence
+
+  \[
+  \frac{F_f(\lfloor Nx\rfloor)}{\sqrt{\chi_N/N^3}}
+  \longrightarrow(C*f)(x).
+  \]
+
+  The function \(C*f\) is continuous and strictly positive on the compact root support, while \(C*(f+g)\) is bounded there. Also \(\chi_f\to\operatorname{Var}(\Phi(f))>0\) and \(U_h\to0\). Thus (24) tends to zero for every such \(g\).
+
+  For clarity about the volume quantifier, these are first finite-box statements. At each selected \(N\), exhaust the free box so that its finitely many spin moments and potential ratios approximate those of the prescribed infinite state. Then let \(N\to\infty\). Equivalently choose a sufficiently large diagonal box for the first \(k_N\) compact test envelopes, with \(k_N\to\infty\) slowly; the diagonal is fixed by finite-spin convergence, not by an unproved uniform rate in the box size. No limiting law of a global current component is required.
+
+  Let \(Z_N^D\) denote the fresh free-complement field, with the same coefficients as \(Y_N\) and zero contribution from deleted vertices. For each fixed finite family \(g_1,\ldots,g_m\) and \(\mathbf t\in\mathbb R^m\), the conclusion is the conditional statement
+
+  \[
+  \boxed{
+  E_{\widehat P_f}
+  \left|
+  \mathbb E\!\left[e^{i\sum_jt_j Z_N^D(g_j)}
+  \mid\mathcal R\right]
+  -\mathbb E e^{i\sum_jt_j\Phi(g_j)}
+  \right|\longrightarrow0.
+  }
+  \tag{26}
+  \]
+
+  Its meaning is the preceding iterated limit, or an adequate diagonal. The characteristic-function bound follows from (25), Cauchy–Schwarz, and critical finite-probe convergence. Uniform Ising moment bounds and the same coupling also give convergence in \(L^1(\widehat P_f)\) of every conditional mixed compact-probe moment to its Gaussian value: expand the difference of products and apply Cauchy–Schwarz with the uniform higher moments.
+
+  Critical domination gives the common Schwartz seminorm bounds for the zero-extended free-complement fields. Therefore their annealed laws converge in strong \(\mathcal S'\) to \(\Phi\), with all mixed Schwartz moments. They are also asymptotically independent of any uniformly bounded observable of the auxiliary record: multiply the error in (26), or the conditional moment error, by that observable. This assertion does not require that the record itself have a limit, and does not assert convergence of the deleted domains. It is an actual deletion comparison, including zero couplings, derived from the loss bias rather than a logarithmic thermal budget.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#transfer-after-the-loss-biased-deletion
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#review
+relation_list:
+- type: use
+  target_id: base-loss-biased-deletion-identity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#transfer-after-the-loss-biased-deletion
+  note: 损失偏置与跨探针亏损上界。
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#transfer-after-the-loss-biased-deletion
+  note: 保留 fresh-sign 删除质量的 FK 包络耦合。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#selected-scale-hypothesis
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#transfer-after-the-loss-biased-deletion
+  note: 选定 Coulomb 场极限和小尺度包络。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

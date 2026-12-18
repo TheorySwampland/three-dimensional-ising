@@ -1,0 +1,21 @@
+id: u336-noncollision-bounded-pool-response
+kind: conclusion
+title: 原非碰撞路径上的显式有界池响应
+claim: NPR2、NPR13–19：在 PGR 已给定的固定正质量、有界 pre-color cap 的原 completed family 中，使用同一记录可见的 monochromatic block 与原 Gaussian 池构造 [0,1] tanh 测试，响应≥C_F α_R/V_R，适用于每个充分大实半径和 0<α_R≤α0，无相对速度要求。原 PGR 已支付对应 energy 尺度；本条未构造正质量 family 或正极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-noncollision-path-bounded-response.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch31-noncollision-response/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-path-growth-and-native-gaussian-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-noncollision-path-bounded-response.md
+  note: NPR1、NPR7–12 采用 PGR 的原可见路径增长、选择保留和原核系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

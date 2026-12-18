@@ -1,0 +1,22 @@
+id: u339-finite-complex-zero-transfer
+kind: conclusion
+title: Finite contour certificate for original-state zeros
+claim: Choose a disk centered at iy₀ with radius 0<ρ<y₀ and S=y₀+ρ. If the finite free function f has m≥1 zeros in the disk, counted with multiplicity, and its contour minimum d_* exceeds (εS²/2)exp[(1+ε)S²/2], the original-state function F has exactly m zeros there. These zeros give K_{μ_c}≥12m/(S⁴q²)≥12m/[S⁴(1+ε)²]. No simplicity or zero monotonicity is required. With L(z)=E exp(zM), L_f(z)=E_A^f exp(zM), v=E_A^fM² and ε=B²/v, put F(ζ)=L(ζ/√v), f(ζ)=L_f(ζ/√v). The entire comparison is |F(ζ)−f(ζ)|≤exp(|ζ|²/2)[cosh(√ε|ζ|)−1]. The simpler condition f(it)+(εt²/2)exp[(1+ε)t²/2]<0 gives an original zero before t and K≥12/[t⁴(1+ε)²], but this sign test need not detect an even-multiplicity zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/complex-boundary-transfer.md#2-the-finite-contour-certificate
+topic_list:
+- lee-yang
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-complex-boundary-transfer.md
+  note: Cross-check of the completed derivation.
+relation_list:
+- type: use
+  target_id: u339-boundary-even-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/complex-boundary-transfer.md#2-the-finite-contour-certificate
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

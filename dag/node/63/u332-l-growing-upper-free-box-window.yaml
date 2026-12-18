@@ -1,0 +1,28 @@
+id: u332-l-growing-upper-free-box-window
+kind: conclusion
+title: Signed Schwartz moments and entire transforms in heated free boxes
+claim: For a fixed finite list of real Schwartz probes and a nonnegative Schwartz envelope r, retain the original critical normalization Γ_N and H_N(r)=V_c(r_N)/Γ_N²≤C_r. The heated free-box mixed moment differs from the critical full-source moment by at most H_N(r)^m[√((4m−1)!!)ε_(R,δ)+m(2m−1)!!e_N(r;R)] (HF19). Odd total degrees vanish. For complex z and a=Σ_i|z_i|, the entire-transform error is at most ε_(R,δ)e^(a²H_N(r))+(a²H_N(r)/2)e_N(r;R)e^(a²H_N(r)/2) (HF20). It converges uniformly on fixed complex compact sets when both errors vanish. The free-box fields are tight in S′ and share each already convergent critical subsequence’s limit under those conditions; different critical tangents are not identified. The explicit simultaneous schedule is H(N)=inf_{r≥N}h(r), u_N=max{1,s_N}=o(H(N)), δ_N=s_N/N² and R_N=⌈N(H(N)/u_N)^(1/4)⌉. It makes both errors vanish and also transfers the complete marked native parity record in TV, while retaining the original full-source variance. A fixed box ratio leaves boundary error; no infinite homogeneous supercritical law is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md#5-all-fixed-signed-schwartz-moments-and-entire-transforms
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md#6-simultaneous-free-box-growth-with-every-parameter-explicit
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-upper-coupling-free-box-window.md
+relation_list:
+- type: use
+  target_id: u332-l-growing-local-heating
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md#5-all-fixed-signed-schwartz-moments-and-entire-transforms
+- type: use
+  target_id: u332-l-full-current-fk-thermal-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md#5-all-fixed-signed-schwartz-moments-and-entire-transforms
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md#5-all-fixed-signed-schwartz-moments-and-entire-transforms
+  note: 采用原 native complete-record free-box 局域化与精确 deletion 比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

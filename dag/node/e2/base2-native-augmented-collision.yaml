@@ -1,0 +1,70 @@
+id: base2-native-augmented-collision
+kind: conclusion
+title: Physical avoidance and collision
+claim: |-
+  Conditional on the first native record, the first current on \(D\) is sourceless and its crossing counts to \(S\) are independent even Poisson counts, with zero probability \(\operatorname{sech}K_e\). The second sourced current retains its original full-domain source law.
+
+  A complete mixed component inside \(D\) has relative weight \(a_S(K)\) under \(A_D\), and the additional even first-current crossings avoid \(S\) with probability \(b_S(K)\). Consequently the exact physical avoidance formula is
+
+  \[
+  1-\rho(S)=(1-\ell(S))E_{A_D}[a_S(K)b_S(K)].
+  \tag{7}
+  \]
+
+  This is the nonmeeting source-transfer identity with its explicit complete-record factorization. It does not identify the two physical laws on meeting configurations.
+
+  Let \(h(S)=P_{A_H}(K\cap S\ne\varnothing)\). Equation (5) gives
+
+  \[
+  1-h(S)=(1-\ell(S))E_{A_D}a_S(K)^2.
+  \tag{8}
+  \]
+
+  Thus, for \(\ell<1\),
+
+  \[
+  \boxed{
+  \rho\le h\le1-\frac{(1-\rho)^2}{1-\ell}
+  \le2\rho-\rho^2.
+  }
+  \tag{9}
+  \]
+
+  The cemetery branch has \(h=\rho=1\). Averaging (9) proves (1), because \(E\rho^2\ge(E\rho)^2\).
+
+  A stronger form retains the mean variance loss \(\bar\ell=E_{Q_w}\ell\). If \(\bar\ell<1\), weighted Cauchy–Schwarz gives
+
+  \[
+  E\frac{(1-\rho)^2}{1-\ell}
+  \ge\frac{(1-\delta_{w,v})^2}{1-\bar\ell},
+  \qquad
+  \boxed{\theta_{w,v}^{\rm na}
+  \le1-\frac{(1-\delta_{w,v})^2}{1-\bar\ell}.}
+  \tag{10}
+  \]
+
+  The integrand is assigned zero where \(\ell=1\), since then \(\rho=1\). If \(\bar\ell=1\), both \(\delta_{w,v}\) and \(\theta_{w,v}^{\rm na}\) equal one.
+
+  For fixed nonzero nonnegative sources w,v, averaging gives δ_(w,v)≤θ_na≤2δ_(w,v)−δ_(w,v)². With the first native record retained, θ_na is exactly the TV distance between the independent full-domain augmented record and the augmented record on its actual deleted domain, using a cemetery output when the surviving source variance is zero. Fixed finite sources are held fixed through free-box exhaustion before the source scale grows. The equality compares one native component with one independent augmented component, not two augmented components.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#physical-avoidance-and-collision
+- research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#exact-total-variation-and-critical-passage
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md
+relation_list:
+- type: use
+  target_id: base2-native-boundary-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#physical-avoidance-and-collision
+  note: 采用非交会换源式 (6)，推广至不同非负源和非齐次耦合。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-controlled-native-hole-neutrality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#exact-total-variation-and-critical-passage
+  note: 采用受选穿孔电流的完整记录极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

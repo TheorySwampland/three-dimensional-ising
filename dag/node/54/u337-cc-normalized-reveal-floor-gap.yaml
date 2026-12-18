@@ -1,0 +1,22 @@
+id: u337-cc-normalized-reveal-floor-gap
+kind: question
+title: A positive normalized finite-reveal floor
+claim: For fixed original nonnegative macroscopic upper sources U_a,V_a, choose finite nonnegative even plane observables W_a and finite reveal orders such that liminf_{a↓0} 2Σ_{k≤m_a}E[p_{a,k}(1−p_{a,k})δa_{a,k}δb_{a,k}]/√Var_π(W_a)>0. The two nonnegative response effects must occur together with enough macroscopic normalized weight. CC24 supplies only a lower witness, and does not prove CC26.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#7-a-normalized-original-model-target-for-conditional-fluctuations
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-014.md#5-证据如何改变后续投入
+topic_list:
+- response
+relation_list:
+- type: refer
+  target_id: u337-cc-finite-reveal-lower-witness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#7-a-normalized-original-model-target-for-conditional-fluctuations
+  note: CC26 is the expressly unpaid scale lower bound for the finite reveal sum.
+- type: refer
+  target_id: u337-pk-conditional-variance-floor-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#7-a-normalized-original-model-target-for-conditional-fluctuations
+  note: Paying CC26 would force a positive conditional-covariance variance floor.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

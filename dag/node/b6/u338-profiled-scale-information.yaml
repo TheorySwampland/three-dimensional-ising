@@ -1,0 +1,27 @@
+id: u338-profiled-scale-information
+kind: conclusion
+title: Exact physical scale-speed identity with an integrable lattice error
+claim: For the unit-variance Gaussian-source field, s(t) = E Z_{e^t}² and k(t) = ∂_t log A(e^t) satisfy s(t) = 3−k(t)+k′(t)/2+e(t), with |e(t)| ≤ C exp(−c exp(2t)). Hence for M ≥ L ≥ 2, (1/2)log(M/L)−C₀ ≤ ∫_(log L)^(log M) s(t)dt ≤ (3/2)log(M/L)+C₀. The constants are uniform in the starting scale and endpoint ratio; the lower estimate is not a pointwise lower bound on s. On each physical interval retain the full grid or its continuous Gaussian predictor path. Its physical/magnetic Fisher loss is ≤ε_q(θdot²+θ²tdot²), q=χ_r/χ_R, and the profiled physical information retains the PR27 lower bound. With r≤R^{2/3−δ} on geometric intervals, errors are summable and liminf T^{-1}∫J^U(t,θ)dt≥½θ²e^{−A₀²} (PR29). Amplitude paths bounded away from zero retain the integrated bound PR30; no pointwise speed lower bound is inferred here. For two genuine normalized Gaussian tilts, both KL directions and squared Hellinger have lower bounds in terms of Q=E₀(θY_L−ηY_M)² (PR32–33). At a sufficiently large fixed ratio, one common retained predictor-pair record with small q has squared Hellinger, TV and both KL distances ≥c_{A₀}(θ²+η²) (PR37). Optimizing bounded η leaves a positive θ² floor. These are laws on one actual record, not TV comparisons of continuum fields at different meshes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#3-an-exact-scale-speed-identity-up-to-an-integrable-lattice-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#5-the-profiled-response-remains-in-an-actual-retained-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#6-fixed-large-scale-ratios-remain-distinguishable-after-retention
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-physical-response-batch-08.md
+relation_list:
+- type: use
+  target_id: u338-two-point-center-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#3-an-exact-scale-speed-identity-up-to-an-integrable-lattice-error
+  note: 明确采用 TP26–TP28 对角附近的完整双宽度导数。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#2-the-all-ratio-input-its-original-state-proof-and-prior-credit
+  note: SG3 真实跨尺度 overlap 估计作为既有输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

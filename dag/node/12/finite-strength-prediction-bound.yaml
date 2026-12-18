@@ -1,0 +1,28 @@
+id: finite-strength-prediction-bound
+kind: conclusion
+title: A complete cubic prediction upper bound at every real scale
+claim: In the prescribed three-dimensional critical free state, let w_R(x)=exp(−|x|²/(2R²)), X_R=Σ_xw_R(x)σ_x, V_R=E X_R², λ_R=(G*w_R)(0), and q_(R,x)=w_R(x)/λ_R. For the complete Gaussian observation Y_x(t)=√(tq_(R,x))σ_x+Z_x, the nonlinear prediction excess satisfies 0≤(P_G−P_lin)/V_R≤t³J₃(R)+2t⁴ for every real R≥1 and t≥0. J₃ is the source energy defined in FD14; the same constant is not asserted for arbitrary observation rates.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md#4-the-exact-cancellation-and-the-cubic-upper-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md#1-exact-finite-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md#3-averaging-in-the-unchanged-original-current-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md#5-every-real-critical-scale-and-the-full-record
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-finite-strength-deletion-energy.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md#3-averaging-in-the-unchanged-original-current-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md#4-the-exact-cancellation-and-the-cubic-upper-bound
+  note: 原稿采用的原电流占用恒等式。
+- type: use
+  target_id: u335-fd-actual-likelihood-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md#4-the-exact-cancellation-and-the-cubic-upper-bound
+  note: Adopts FD12’s explicit lower remainder through its original-law average FD16; the exact coefficients enter the FD18–19 cancellation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

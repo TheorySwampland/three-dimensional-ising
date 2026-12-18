@@ -1,0 +1,25 @@
+id: u334-lee-yang-fourth-gaussian-repair
+kind: conclusion
+title: A Lee–Yang fourth-defect bound with the Gaussian spectator
+claim: For a finite nonnegative Ising source Y, v=EY² and q=−κ₄(Y), 0≤(2m−1)!!v^m−EY^{2m}≤binom(2m,4)(2m−5)!!v^{m−2}q for m≥2. Moreover |M(z)−exp(vz²/2)|≤q|z|⁴exp(v|z|²/2)/24 and, for real z, 0≤vz²/2−log M(z)≤qz⁴/24. The inequalities pass to the actual infinite free state and field subsequences; positive envelopes give signed mixed-moment bounds and P is Gaussian if and only if Q_{4,P}=0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md#3-a-scalar-all-order-bound-with-the-correct-spectator
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-detection-repair.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md#3-a-scalar-all-order-bound-with-the-correct-spectator
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md#3-a-scalar-all-order-bound-with-the-correct-spectator
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

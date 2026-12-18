@@ -1,0 +1,21 @@
+id: astra-e-sparse-block-physical-decoupling
+kind: conclusion
+title: A sparse block has distinct full physical and augmented-contact errors
+claim: Let q_J=Σ_(u<v∈B)g_uv² and I_J=Σ_(u≠v∈B)Σ_(x∈J∖B)G_J(u,x)²G_J(v,x)². For every source-bearing exterior K, |δ_H−δ_K|≤1−(1−q_J)_+/(1+b_J)² and |A_H−A_K|≤1−(1−2q_J−I_J)_+/(1+b_J)^4, where A is full augmented-component collision (12–13). With original H denominator, |D_H−D_K|/(2v_H²)≤e_δ+1−(1+b_J)^−2. In H, full collision minus collision projected onto K is between0 and min{1,1−(1+b_J)^−4+I_J} (14–15). Hidden interior meetings are retained; these are absolute differences, not raw-cumulant monotonicity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#3-full-hidden-intersection-and-physical-defect-decoupling
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md
+relation_list:
+- type: use
+  target_id: astra-e-source-averaged-boundary-sectors
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#3-full-hidden-intersection-and-physical-defect-decoupling
+  note: Uses the different empty-sector masses for the two physical experiments.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

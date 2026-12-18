@@ -1,0 +1,18 @@
+id: base3-magnetic-route-threshold
+kind: conclusion
+title: Finite-rank Gaussian threshold in the Ising class
+claim: Suppose finite-source vectors X_n of zero-field ferromagnetic Ising laws converge to N(0,C), with covariance convergence, and let A≥0, B=C^(1/2)AC^(1/2). For the exact tilt e^(X_nᵀAX_n/2), nonnegative spin-pair coefficients and λmax(B)<1 give bounded L^p likelihoods, the Gaussian limit with covariance C^(1/2)(I−B)^(−1)C^(1/2), and mutual contiguity. If λmax(B)≥1 and each normalizer is finite, the normalizer diverges, source mass escapes every fixed ball, and total variation tends to one. The Gaussian premise is hypothetical. In the strict subcritical regime λ_max(B)<1 with nonnegative actual spin-pair coefficients, the quadratic normalizers converge to det(I−B)^(−1/2). A p>1 determinant bound gives the required uniform integrability; the resulting Gaussian tilted limit and complete-law contiguity retain the original covariance and normalization.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/magnetic-route.md#finite-rank-gaussian-threshold-in-the-actual-ising-class
+- research/critical-3d-ising-conformal-limit-3/work/magnetic-route.md#subcritical-threshold
+topic_list:
+- information
+relation_list:
+- type: use
+  target_id: base3-conformal-route-parity
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/magnetic-route.md#finite-rank-gaussian-threshold-in-the-actual-ising-class
+  note: subcritical 阶段明确使用有限图含重复点 Wick 界支付一致可积。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

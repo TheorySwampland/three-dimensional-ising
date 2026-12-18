@@ -1,0 +1,25 @@
+id: u337-finite-plane-weakening-cost
+kind: conclusion
+title: 原平面有限弱化的实际响应与必要似然费用
+claim: LPR6–7：任意有限原最近邻平面边弱化量 0≤t_e≤β_c（可完全删除），真实密度 e^{−W_t}/E e^{−W_t}，固定实上源 U,V 的条件 covariance 改变量≤Σt_e[b_i(U)b_j(V)+b_j(U)b_i(V)]；D=log(1+χ²)≥sech⁴(6β_c)Σt_e²/4。平方似然的加倍区间可含负耦合，费用通过有限能量证明，未误用铁磁性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-plane-response.md#0-result-prior-result-and-the-new-finite-change
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-local-plane-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-plane-response.md#0-result-prior-result-and-the-new-finite-change
+  note: CC 供给真实条件核不变及有限倾斜接口，泛型 χ² 界属其先例。
+- type: use
+  target_id: u3310-plane-polynomial-derivative-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-plane-response.md#0-result-prior-result-and-the-new-finite-change
+  note: §7 采用 NP 两色有限度方差下界方法，扩为加倍似然的 signed 区间。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u333-fa-full-strip-inverse-precision-barrier
+kind: conclusion
+title: 完整 Gaussian strip 的逆精度 envelope 严格发散
+claim: 对统一 β>0 的坐标平行无限 strip，q_z=w_zr_z/λ_R、0<r_z≤L，且外侧半空间含某个 b_x>0 的目标点，原 free-exterior 路径比较给 c_z≥b_x(tanh β)^(C_R+|z|₁)。因此每个固定 R 上 c_z²/q_z≥(λ_Rb_x²/L)(tanh β)^(2C_R+2|z|₁)e^(|z|²/(2R²))→∞，HG11 的 K=∞（HG19）。这只排除该逆精度预算，不证明真实预测能量差不趋零。仅补揭有限 B′ 仍留下 P_H(F)−P_(Y,σ_B′)(F)≥0（HG20）；未估计它便不能声称整面恢复。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-versus-gaussian-exterior-energy.md#6-完整-gaussian-strip-的空间尾与剩余量
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-hard-versus-gaussian-exterior-energy.md
+  note: 独立非作者完整复核覆盖 HG1–HG20；root 冻结前的 Riccati 重算与 patch/whole-boundary 范围建议属于作者侧参与，不另计独立复核。
+relation_list:
+- type: rule_out
+  target_id: u333-fa-scale-first-hard-record-recovery-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-versus-gaussian-exterior-energy.md#6-完整-gaussian-strip-的空间尾与剩余量
+  note: 以此完整 strip 的 free-exterior 逆精度 envelope K 直接支付原 hard／Gaussian 恢复；不排除实际随机补揭和的累计屏蔽。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

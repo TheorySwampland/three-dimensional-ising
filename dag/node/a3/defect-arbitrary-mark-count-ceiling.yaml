@@ -1,0 +1,22 @@
+id: defect-arbitrary-mark-count-ceiling
+kind: conclusion
+title: Dependent marks cannot evade a cardinality-based capture ceiling
+claim: Let a random finite mark set B on a plane be independent of the source component K, while its marks may be arbitrarily dependent. Put k=E|B|, p=P(K∩B≠∅), and q*=max_zP(z∈K). The disjoint-component packing budget is k, and p²/(4k)≤q*/4, with value zero at k=0. The bound is sharp for a uniformly chosen singleton component and all vertices marked. For the source laws and selected-scale estimates used by the audited plane bridge, q*≤Cχ_R/R³≤C′/R, so the supremum of this counting certificate over all such marking laws vanishes. This excludes nonuniform or correlated marks as a repair of that cardinality method; it does not upper-bound the actual fourth deficit or exclude a different component functional with a smaller proved packing cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/collective-route-audit.md#general-mark-count-obstruction
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/collective-route-audit.md#review
+  note: Independent draft checks cover the weighted dilution constants, mixed exchange/accepted-law normalization and total variation, arbitrary marking and selected-scale endpoint scope.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/collective-route-audit.md#general-mark-count-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/collective-route-audit.md#general-mark-count-obstruction
+  note: Rescuing the plane capture-to-deficit conversion by tuning the independent-of-component marking law while retaining expected mark cardinality as the packing budget.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

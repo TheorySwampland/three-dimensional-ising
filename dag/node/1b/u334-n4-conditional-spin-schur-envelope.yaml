@@ -1,0 +1,21 @@
+id: u334-n4-conditional-spin-schur-envelope
+kind: conclusion
+title: The true averaged conditional covariance controls arbitrary source products
+claim: For the zero-field graph D and endpoint pins u,v, K_sz=E Cov(σ_s,σ_z|σ_u,σ_v) is PSD and entrywise nonnegative, with endpoint rows zero and exact Schur form K=G_D−G_D(·,{u,v})G_D({u,v},{u,v})^(−1)G_D({u,v},·). Thus 0≤K_sz≤G_D(s,z). Conditional FKG applied to four monotone envelopes gives |Cov(σ_S,σ_xσ_y|pins)|≤Σ_{s∈S\{u,v}}Σ_{z∈({x}△{y})\{u,v}}Cov(σ_s,σ_z|pins), including mixed pin-induced fields and all overlaps. Consequently |W_xy|≤(a+b)Σ_{s∈S\{u,v}}(K_sx+K_sy). If deleting u,v separates the remaining source and target supports, the actual E,F,W vanish. This uses true two-spin conditional regression, not a Gaussian approximation or a general high-cumulant sign.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/general-source-conditional-residual-batch25.md#4-the-exact-conditional-covariance-matrix
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-source-conditional-residual-batch24.md#3-a-product-observable-bound-from-a-real-monotone-spin-coupling
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-general-source-conditional-residual-batch25.md
+relation_list:
+- type: use
+  target_id: u334-n4-arbitrary-source-conditional-residual
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/general-source-conditional-residual-batch25.md#4-the-exact-conditional-covariance-matrix
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

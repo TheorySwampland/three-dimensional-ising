@@ -1,0 +1,25 @@
+id: u3310-microscopic-spin-path-entropy
+kind: conclusion
+title: Fixed auxiliary variance gives extensive microscopic path entropy
+claim: For the actual minimal full process and its pure reversible compensation, both started from the original law, fixed nonzero v and fixed λ give c_va⁻³(1−e^{−C_vT/a})≤H(P_a^c|P_a^r)≤C_vTa⁻⁴. On a time interval θa the entropy is already at least c_{v,θ}a⁻³. This is microscopic path information and does not prove a difference of normalized field paths.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md#5-actual-microscopic-path-entropy-is-large-at-fixed-auxiliary-variance
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-spin-drift-response.md
+relation_list:
+- type: use
+  target_id: u3310-positive-spin-score-process
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md
+  note: 同一SS最小速率与其纯可逆部分。
+- type: refer
+  target_id: u3310-projected-process-freezing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md
+  note: 固定λ常数不统一于mesh-dependentλ；两范围不矛盾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

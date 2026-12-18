@@ -1,0 +1,21 @@
+id: base-polynomial-round-cone
+kind: conclusion
+title: 全多项式 OS 空间的完整正能量锥
+claim: 在坐标谱锥相同假设下，联合谱加强为 E≥|p|，任意 OS 向量的平移矩元在 Re z0>|Im z⊥| 形成有界全纯 round tube。证明保持观测及其有限立方轨道固定，不先假设连续旋转；谱支持结论独立于完整矩层级旋转或共形性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md#consequence-and-limit
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md#review
+relation_list:
+- type: use
+  target_id: base-polynomial-coordinate-cone
+  evidence_location: research/critical-3d-ising-conformal-limit/work/polynomial-round-cone.md#consequence-and-limit
+  note: 采用其两侧 normal branch、共同盘与正卷积恢复。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

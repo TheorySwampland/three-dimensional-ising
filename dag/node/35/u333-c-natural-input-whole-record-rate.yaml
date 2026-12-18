@@ -1,0 +1,26 @@
+id: u333-c-natural-input-whole-record-rate
+kind: conclusion
+title: An all-real Q-exact whole-record natural-input approximation
+claim: With the unchanged complete Gaussian mark priors, the attained whole-mixture optimum is $\inf_K(E_P^K+E_Q^K)=V_R^{-2}\sum_UW_4(U)\min(u,1/c_R)d_U$ (GN12), where $u=G(x,y)$ and every tuple-dependent deficiency remains inside the sum. A single common full-colored-FK kernel has $E_Q^K=0$ and $E_P^K\le C(\lambda_R^{-1/2}+\lambda_R/R^3)\le CR^{-2/3}$ at all real $R\ge1$ (GN18–GN19), including nonrepeated marks. It samples the declared target record probabilities using auxiliary randomness. No H/SQ or deficit-collapse premise is used, but no causal current reconstruction, physical spin-channel identification, weighted completion estimate, or $o(\delta_R)$ error is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md#3-exact-original-mixture-optimum-including-the-nonrepeated-sector
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md#4-all-real-quantitative-decay-in-the-actual-critical-model
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md#5-passage-and-the-still-missing-physical-interface
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-general-mark-overlap-and-gaussian-record-approximation.md
+relation_list:
+- type: use
+  target_id: u333-c-general-mark-overlap-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md#3-exact-original-mixture-optimum-including-the-nonrepeated-sector
+- type: refer
+  target_id: u333-c-local-prefix-error-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md#5-passage-and-the-still-missing-physical-interface
+  note: GN explicitly retains NA’s positive fixed-R local discrepancy; approximate whole-record error can vanish while that local exact obstruction persists.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

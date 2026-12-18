@@ -1,0 +1,24 @@
+id: u333-o-proper-q-overlap-scale-root-moments
+kind: conclusion
+title: Every integer proper-Q root-mass moment is bounded at the weighted overlap scale
+claim: On a finite free zero-field pair ferromagnet with nonnegative finite couplings and source w≥0, let $\mathcal B(w)=\sum_{i,j}w_iw_jG_{ij}^2$. QOM3 gives $E_QM_a^p\le(\sqrt{105}/c)(2p-1)!!\,\mathcal B(w)^{p/2}$ for each integer p≥1; M_a+M_b adds factor 2^p. For any actual measurable selection 0≤U≤1 and p>k≥1, QOM4 adds $(E_QU)^{1-k/p}$ to the corresponding kth-mass bound. The fixed-source critical/full-summable-source passage is retained. No inverse remaining-source denominator or switched probability substitutes for Q.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-moments-through-replica-overlap.md#1-exact-experiment-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-moments-through-replica-overlap.md#4-critical-full-source-passage
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-moments-through-replica-overlap.md
+relation_list:
+- type: use
+  target_id: u333-o-proper-q-replica-overlap-tilt
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-moments-through-replica-overlap.md#3-the-finite-spin-and-gaussian-moment-comparison
+- type: use
+  target_id: u333-o-weighted-replica-overlap-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-moments-through-replica-overlap.md#3-the-finite-spin-and-gaussian-moment-comparison
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: base3-low-frequency-energy-conditional-face
+kind: conclusion
+title: Conditional face concentration
+claim: Assume A_c>0 and χ_∂(L)=o(L) for the actual critical free half-space. Condition any actual cooled law Q_θ, 0≤θ≤1, on all spins outside a cube D_N of side O(N). For every real coefficient vector c on one face, every exterior configuration and all t∈R, the centered conditional MGF is at most exp[t²χ_∂(CN)||c||₂²/2]. A classical face source with ||c||₂²=O(N^{−1}) has variance proxy o(1). This bounds fluctuations around the random conditional mean.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md#conditional-face-concentration
+topic_list:
+- field
+relation_list:
+- type: use
+  target_id: base3-deletion-weighted-response-potential
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md#conditional-face-concentration
+  note: 实际 free-half-space susceptibility 小量。
+- type: use
+  target_location: https://arxiv.org/html/2107.09243#S1.Thmcor1
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md#conditional-face-concentration
+  note: 原稿采用 DSS 任意 field 的 centered spin covariance domination；仅自旋范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

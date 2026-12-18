@@ -1,0 +1,23 @@
+id: u333-fq-separating-cycle-port-ratio
+kind: conclusion
+title: 真实分离平面记录排除统一树端口乘积界
+claim: 一个cycle加两树branch且query为整个cycle，全部正源求和后A_uv A_p/(A_up A_vp)=n/R_n→∞。可实现为原βc、固定光滑宏观源、实际平面与horizon-small contact的正概率完整记录；高branch comb版密度→1/4仍失败。其单记录原law entropy和所列低阶moments却指数消失，不反驳HE平均预算或低branch定理。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separating-cycle-port-obstruction.md#4-an-exact-separating-set-counterexample-with-whole-source-sums
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separating-cycle-port-obstruction.md#6-its-entropy-and-low-moment-masses-nevertheless-vanish
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separating-cycle-port-obstruction.md#7-a-high-branch-density-variant-outside-the-new-low-branch-class
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separating-cycle-port-obstruction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/connected-support-separator-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separating-cycle-port-obstruction.md#9-provenance-and-checking-scope
+  note: 原稿明确已有peer connected-current color count/cycle公式；新范围是无界比与宏观source sums。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

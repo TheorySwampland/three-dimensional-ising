@@ -1,0 +1,26 @@
+id: u333-fi3-axial-obstruction-contact-factor-compatibility
+kind: conclusion
+title: 合法联合 jet 障碍兼容正独立白噪声因子
+claim: 对既有辅助场 Q^(κ)=P(E+√κ H)，E_i=−Δ_iφ、H_i 为无向边独立 Gaussian 的对称平均，N^(−3/2) 规范下 GFF Hessian 部分方差为 O(N^(−2))，边部分趋于协方差 κ〈Ph,Pg〉的白噪声。它与任何仅由 φ 形成且已有极限的标量场联合收敛，并独立于该标量极限。取 κ=4>v，再将 W_4 分为独立 W_(4−v)+W_v，便满足 CN2/CN5 类型的正因子要求，同时原 AJ 联合二阶 jet 仍失败。该辅助场不声称保留 Ising 乘积恒等式、DLR 四态概率或完整 current 结构。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md#73-已有合法-jet-例与-cn2--cn5-兼容
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md
+  note: §7.3 记录审阅者对既有 AJ 比较场的新增规范极限与独立性计算；未另记录其独立审稿。
+relation_list:
+- type: use
+  target_id: u333-fa-axial-joint-jet-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md#73-已有合法-jet-例与-cn2--cn5-兼容
+  note: 明确使用 AJ17、AJ19–AJ22 的合法边 Gaussian 补项和 κ=4 联合 jet 失败。
+- type: refer
+  target_id: u335-independent-contact-noise
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md#73-已有合法-jet-例与-cn2--cn5-兼容
+  note: 比较的是 CN 正因子要求的逻辑强度，不把辅助 Gaussian 模型当作实际 Ising law。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

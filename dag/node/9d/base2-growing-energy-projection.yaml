@@ -1,0 +1,66 @@
+id: base2-growing-energy-projection
+kind: conclusion
+title: Growing-energy odd projection
+claim: |-
+  Use the actual infinite-volume free critical nearest-neighbor Ising state \(P_c\) on \(\mathbb Z^3\). Assume
+  \[
+   c(1+|x|)^{-p}\le G_c(x)\le C(1+|x|)^{-p},
+   \qquad 1<p<\frac32,\qquad
+   \chi_R=R^{3-p},\qquad A_p=\frac{1728p^2}{(p-1)^7}.
+   \tag{1}
+  \]
+  For an integer \(R\ge1\) and real bond coefficients \(|b_e|\le B\), supported on edges with both endpoints in \(\Lambda_R\), define
+  \[
+   Z_R(b)=\chi_R^{-1}\sum_e b_e[\sigma_{u_e}\sigma_{v_e}-G_c(u_e-v_e)],
+   \qquad O_R=\sigma_0Z_R(b).
+   \tag{2}
+  \]
+  Centering is always in the original critical state. Coefficients may vary arbitrarily with \(R\) and with the observation scale.
+
+  Let \(\mathbf P_c^S\) denote the original current law with even source set \(S\). These are full integer current counts, not parity configurations and not a component with sourceless augmentation. Set
+  \[
+   U_R(n)=\frac1{\beta_c\chi_R}\sum_e b_e[n_e-\beta_cG_c(u_e-v_e)],
+   \qquad \lambda_R=\mathbf E_c^{0\infty}U_R,\qquad
+   D_R=O_R-\lambda_R\sigma_0.
+   \tag{3}
+  \]
+  The IIC expectation exists and satisfies \(|\lambda_R|\le C_B\), uniformly in \(R,b\). The count centering in (3) is the original sourceless mean \(\beta_cG_c(e)\), not generally the mean under the sourced law.
+
+  For every fixed Schwartz \(f\), all sufficiently large real \(N\), and
+  \[
+   1\le R\le N^{1/(4A_p)},\qquad
+   \mathcal D_{N,R}(f)=N^{-3+p/2}\sum_x f(x/N)\tau_xD_R,
+   \tag{4}
+  \]
+  one has
+  \[
+   \boxed{
+   E_c|\mathcal D_{N,R}(f)|^2
+   \le C_{B,f}\left[
+   N^{-(3-p)/2}+
+   \frac{(1+\log\log N)^2}{\sqrt{\log N}}\right].
+   }
+   \tag{5}
+  \]
+  The translation \(\tau_x\) moves the whole block observable. Constants are uniform in the allowed radius and coefficient array. For every family \(R=R_N,b=b_N\) obeying (4), the residual tends to zero in every finite \(L^q\) on each Schwartz test, all fixed mixed residual moments vanish, and the residual fields converge in law to zero in strong \(\mathcal S'(\mathbb R^3)\). Neither convergence of the spin field nor convergence of \(\lambda_{R_N}\) is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md#statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#energy-exponential-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md#statement
+  note: 采用原能量指数矩及固定基数源响应输入
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/quantitative-current-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md#quantitative-separated-window-estimate
+  note: 采用两窗口定量 current 混合；保持 A_p 与增长窗口限制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

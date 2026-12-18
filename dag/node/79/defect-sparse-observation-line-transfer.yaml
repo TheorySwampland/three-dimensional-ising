@@ -1,0 +1,25 @@
+id: defect-sparse-observation-line-transfer
+kind: conclusion
+title: Conditional spatial budget for sparse physical observation
+claim: For the actual homogeneous softened-line family μ_θ, 0≤θ≤1, and distinct planar observation sites in deterministic order, the spatial budget Γ_j in (1) bounds every history-conditioned log-probability derivative. Hence each directed Rényi divergence of the first n spins is at most (α/2)|t−s|²∑_(j≤n)Γ_j² for α>1, with coefficient 1/2 for KL. Square summability gives mutual absolute continuity on the full countable record; summability gives a bounded log-density ≤|t−s|∑Γ_j.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/sparse-observation-line-transfer.md#conditional-spatial-budget
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/sparse-observation-line-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-pattern-line-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-observation-line-transfer.md#conditional-spatial-budget
+  note: 采用实际齐次 pin 图式导数与 ghost pinning。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-observation-line-transfer.md#conditional-spatial-budget
+  note: 保留磁化空间因子的正参考能量比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

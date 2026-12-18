@@ -1,0 +1,22 @@
+id: u333-fi-schur-auxiliary-closure
+kind: conclusion
+title: Schur 余量是到两个辅助通道闭包的距离
+claim: 令 $\mathcal S_{\mathrm{aux}}$ 为 $\{T^nU_zs,T^nU_zb_0:n\ge0,z\in\mathbb Z^2\}$ 的闭线性包，$r=(I-\Pi_{\mathrm{aux}})q$。则 $\mu_*(A)=\|\mathsf E(A)r\|_\theta^2=\inf_{P_1,P_2}\|\mathsf E(A)\{q-P_1(T,U)s-P_2(T,U)b_0\}\|_\theta^2$，其中 $P_i$ 遍历非负法向次数与切向 Laurent 项的有限和，系数和不受限制。证明非零余量需要证明 $q$ 不属于此闭包，窗口下界需要定量控制带限投影距离；局部或固定有限系数集上的普通 Gram 正定性不能替代这个无限闭包距离。 窗口比较需要 SP18 的定量谱角度缺口；要由此得到非零质量，还必须另外知道 $\mu_q(W_\epsilon)>0$。本次局部条件投影不补充这两个输入中的任意一个，也没有获得更便宜的原始有限键源证书。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-innovation-schur-gap.md#5-余量的精确实际含义两个辅助通道的闭包
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-innovation-schur-gap.md#6-真正仍缺的窗口角度式
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-innovation-schur-gap.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-bond-gram-residual.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-innovation-schur-gap.md#5-余量的精确实际含义两个辅助通道的闭包
+  note: 原实际联合矩阵谱与 PSD Schur 配方。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,56 @@
+id: defect-local-noise-obstruction
+kind: conclusion
+title: Concentration theorem for a local slice observable
+claim: |-
+  Let \(\mu\) be any nearest-neighbor zero-field Ising Gibbs state on \(\mathbb Z^3\) with deterministic couplings satisfying \(|\kappa_e|\le K<\infty\). In particular, \(\mu\) may be the actual critical straight-twist state, with \(K=\beta_c\).
+
+  Fix a nonempty finite transverse set \(A\subset\mathbb Z^2\) and a nonconstant real function
+
+  \[
+  F:\{-1,1\}^{A}\longrightarrow\mathbb R.
+  \]
+
+  Use the same function and support at every longitudinal location,
+
+  \[
+  F_k(\sigma)=F\bigl((\sigma_{(x,y,k)})_{(x,y)\in A}\bigr).
+  \]
+
+  The state need not be translation invariant. Since \(F\) has finite domain, it is bounded. For a nonzero real Schwartz function \(h\), a real exponent \(\Delta\), and \(a>0\), define
+
+  \[
+  T_a(h)=a^{1-\Delta}\sum_{k\in\mathbb Z}h(ak)F_k.
+  \tag{1}
+  \]
+
+  The sum is absolutely convergent at each fixed \(a\). There are constants \(C<\infty\) and \(a_0>0\), depending on \(K,A,F,h\) but not on the Gibbs state, the centering, or \(M\), such that for every \(M\ge0\),
+
+  \[
+  \boxed{
+  \sup_{c\in\mathbb R}\mu\bigl(|T_a(h)-c|\le M\bigr)
+  \le C\bigl(\sqrt a+M a^{\Delta-1/2}\bigr),
+  \qquad 0<a<a_0.
+  }
+  \tag{2}
+  \]
+
+  The bound is allowed to exceed one; it is useful when its right side is small. In particular, if \(\Delta>1/2\), then for every deterministic sequence \(c_a\) and every fixed finite \(M\),
+
+  \[
+  \mu\bigl(|T_a(h)-c_a|\le M\bigr)\longrightarrow0.
+  \tag{3}
+  \]
+
+  Thus no deterministic additive centering makes these smears tight. At displacement dimension \(\Delta=2\), (2) becomes \(C(\sqrt a+Ma^{3/2})\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/local-noise-obstruction.md#concentration-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/local-noise-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

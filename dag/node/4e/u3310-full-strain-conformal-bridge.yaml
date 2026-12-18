@@ -1,0 +1,29 @@
+id: u3310-full-strain-conformal-bridge
+kind: conclusion
+title: Full strain, Weyl contact, and the same-tensor conformal response
+claim: The actual full strain can be generated for arbitrary compact smooth v and replaced by its continuum strain with unconditional O(√a) error. An auxiliary dilation score has the original-spin Weyl contact as its characteristic response. For the same Q⁰ and one amplitude Z, (CW28) identifies the complete auxiliary Ward response with ZT_a⁰(C(v))+iΦ_a(L_v^Δf), with error O(√a+|b_a|a⁻¹ᐟ²+b_a²a⁻³). Neither vanishing nor a common nonzero amplitude is proved. The actual nearest-neighbor strain and half-density matrices have slow-source legs H C f_a=a²(g_a)_a and H_w C f_a=a²(ĝ_a)_a. Their characteristic comparison, including the scalar trace, costs C(|b_a|a⁻¹ᐟ²+b_a²a⁻¹) without (M). Under (M), the complete fixed-normal-product Ward bridge costs O(√a+a²+b_a²a⁻³). The corrected strain is exactly zero in the interior SCT geometry (CW31); this is not a zero-strain assertion for arbitrary compact v.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/trace-conformal-response.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-trace-conformal-response.md
+relation_list:
+- type: use
+  target_id: traceless-source-variance-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/trace-conformal-response.md
+  note: CW10–11采用D11，并以四阶标量系数校准支付trace误差。
+- type: use
+  target_id: u3310-loop-gaussian-contact-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/trace-conformal-response.md
+  note: CW16–17采用实际Gaussian慢外腿比较。
+- type: use
+  target_id: u3310-weyl-local-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/trace-conformal-response.md
+  note: CW22–23采用原精确flip得分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

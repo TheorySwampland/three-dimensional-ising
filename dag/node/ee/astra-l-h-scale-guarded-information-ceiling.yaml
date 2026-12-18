@@ -1,0 +1,24 @@
+id: astra-l-h-scale-guarded-information-ceiling
+kind: conclusion
+title: The guarded information ceiling retains its covariance scale
+claim: Let m_A=Γ_E(A), Θ_R=(G*w_R)(0), S_R=log(2+R³/Θ_R). At every real scale the full-Gaussian mark bound gives C_A^σ≤m_Alog(1/ρ)+C_tR+Γ(A)/e. Under exactly IM-H, GI24 instead gives C_A^σ≤2m_AS_R+m_Alog(1/ρ)+C_H uniformly over initial A and admitted guarded observations. For all marks and 0<δ≤1/2 this is at most 4S_R+2log(1/ρ)+C_H. The bound uses the original-lattice covariance envelope only for G₀, never for a deleted graph. It is not a sublogarithmic information payment as δ→0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#5-original-gaussian-mark-tails-and-the-h-scale-ceiling
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p32-guarded-information.md
+relation_list:
+- type: use
+  target_id: astra-l-guarded-fixed-scale-history-integrability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#5-original-gaussian-mark-tails-and-the-h-scale-ceiling
+- type: use
+  target_id: astra-l-h-envelope-relative-lower-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#5-original-gaussian-mark-tails-and-the-h-scale-ceiling
+  note: GI23 explicitly adopts the original IM13 relative lower envelope from the prior patch.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

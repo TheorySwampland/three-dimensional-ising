@@ -1,0 +1,18 @@
+id: u3310-critical-gaussian-query-diffuseness
+kind: conclusion
+title: 原临界 Gaussian 单点热权重与适应抽样误差消失
+claim: 对所有实数 R→∞，h_R=sup_v F_R(v)²/V_R=F_R(0)²/V_R→0，不需临界幂指数或谱密度。所有真实 BFS 历史及 hypothetical query 一致有 τ_i/V_R≤U_βh_R。若 Y_N=ΣX_iτ_i/V_R、A_N=Σp_iτ_i/V_R，则 E|Y_N−A_N|²≤U_β²h_R→0，对盒 N 一致；还存在(BE27)的指数单侧界。该结论不产生固定正 proposal 事件。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/boundary-bfs-critical-thermal.md#be14-完整-gaussian-的最大单点权重趋零
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/boundary-bfs-critical-thermal.md#be15-适应抽样误差在-l²-中一致消失
+source_label: BE14
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch47-boundary-bfs-critical-thermal-recovery-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

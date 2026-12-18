@@ -1,0 +1,22 @@
+id: defect-boundary-step-allocation-transport
+kind: conclusion
+title: Exact allocation transport cost for a one-step translation
+claim: |-
+  There exists a coupling (A⁰,A¹) of the complete infinite allocation fields ν₀,ν₁ with A⁰⊂A¹ almost surely. For any deterministic weights w_r≥0, the exact optimal expected cost on one longitudinal slice is inf_couplings E∑r≥0,y∈ℤ w_r|I¹_{r,y,0}−I⁰_{r,y,0}|=∑r≥0 w_r g_r, as an identity of extended nonnegative numbers. Taking w_r=1_{r≤R} gives ∑r=0ᴿG_c(2r+1,0,0)≤K_IR[1+½log(2R+1)]. This concerns allocation variables in the specified fold; it is not a gauge-independent transportation distance between physical spin fields and gives no global Radon–Nikodym density for the infinite defects.
+
+  For allocation marginals p_D,q_D on a transverse slice through depths 0≤r≤R, uniformly in the finite longitudinal window, Ent(p_D|q_D)+Ent(q_D|p_D)≤24βΣ_(r=0)^R g_r and affinity≥exp[−6βΣ_(r=0)^R g_r]≥e^(−6βK_IR)(2R+1)^(−3βK_IR), where g_r=G_c(2r+1,0,0). These bounds also hold on the entire infinite longitudinal strip at each fixed finite R. They do not lower-bound the affinity of the full physical-spin laws.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md#exact-allocation-transport-cost
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md#relative-entropy
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md#exact-step-profile
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md#exact-step-profile
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md
+  note: 采用阶跃 profile 的精确总变差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

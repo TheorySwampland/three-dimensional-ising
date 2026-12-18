@@ -1,0 +1,25 @@
+id: astra-e-small-local-field-overlap-inflation
+kind: conclusion
+title: A leaf cloud retains logarithmic inflation with vanishing local fields
+claim: Attach m=L² leaves at the same K to every subdivided-torus vertex. With a=tanh²K, the zero-field overlap covariance obeys 1+ma²≤B^(m)≤16(1+ma²)+(1−a²). A field ε=L^(−1/2) on leaves of original backbone vertices induces exact core field m atanh(a tanh ε), while un-tilted midpoint leaf clouds amplify midpoint covariance. Thus |V_L|=3L²(1+L²), B_L≍L² and ||C_h||/B_L≥c′log L−O(1), with ||h||∞→0 and ||h||∞²B_L≍L. Degrees grow as L²; this does not refute a bounded-degree shrinking-window critical estimate or the actual Gaussian-output spectral-gap criterion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#5-a-leaf-cloud-turns-the-large-collective-field-into-small-local-fields
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#7-checks-and-evidence
+  note: Exact finite-spin enumeration checks subdivision marginals, pinned overlap/energy covariance, finite fields and leaf identities. The square-torus logarithmic energy asymptotic is an explicitly cited external input; exploratory floating optimizations are excluded from proof evidence.
+relation_list:
+- type: use
+  target_id: astra-e-bounded-degree-overlap-covariance-inflation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#5-a-leaf-cloud-turns-the-large-collective-field-into-small-local-fields
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#6-consequence-for-the-research-route
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#6-consequence-for-the-research-route
+  note: Repairing the all-ferromagnet fixed-factor operator bound merely by requiring vanishing maximum field, even when its squared size times B dominates log volume; the growing degree remains part of this example.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

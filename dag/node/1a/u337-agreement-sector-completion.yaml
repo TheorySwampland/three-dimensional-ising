@@ -1,0 +1,29 @@
+id: u337-agreement-sector-completion
+kind: conclusion
+title: agreement 随机图唯一性及原两 sector 条件核完成
+claim: FSC6、12–15：同一实际 D，agreement 图上 HH/HP 边 2β_c、PP 边 β_c；对称正物理外壳场给平均边界磁化≤原 plus 磁化。因此几乎每个 D 的 agreement Gibbs 核唯一，原完整条件律精确为 ν_D^q⊗ν_D^t，二者均为原相应自由极限。固定目标近似保留 sign 振荡及原 plus 磁化费用。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md#4-identification-of-the-actual-agreement-law-and-the-joint-product
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-folded-sector-completion.md
+relation_list:
+- type: use
+  target_id: u337-disagreement-quenched-uniqueness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md#4-identification-of-the-actual-agreement-law-and-the-joint-product
+  note: FE 已支付 q-sector 唯一性与条件独立；本稿识别剩余 agreement 核。
+- type: use
+  target_id: u337-disagreement-shell-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md#4-identification-of-the-actual-agreement-law-and-the-joint-product
+  note: FSC 同一物理壳方法的对称正场延伸，domain order 反向。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md#4-identification-of-the-actual-agreement-law-and-the-joint-product
+  note: 精确混合耦合、plane 边只计一次及 base FKG 来自 CC。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

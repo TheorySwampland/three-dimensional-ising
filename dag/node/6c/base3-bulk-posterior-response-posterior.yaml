@@ -1,0 +1,21 @@
+id: base3-bulk-posterior-response-posterior
+kind: conclusion
+title: Random posterior law at every fixed strength
+claim: At every fixed finite θ, the complete-record posterior of a fixed finite original source vector converges in every expected W_p^p, p<∞, to N(m_θ(W)+V_θt,V_θ), uniformly on compact magnetic parameter sets. Random posterior means and covariances converge in every finite L^p under the actual output laws. For sources inside D, V_θ,ij=〈f_i,C(I+θC)^(−1)f_j〉. Auxiliary readout strength is fixed during each lattice limit and removed only afterward; no growing-strength theorem is included.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/bulk-posterior-response.md#random-posterior-law
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_id: base3-bulk-posterior-response-all-strength
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/bulk-posterior-response.md#random-posterior-law
+  note: 采用完整 all-strength 联合记录 Gaussianization
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/bulk-posterior-response.md#random-posterior-law
+  note: 继承附加原生对角观察的源读出机制，并升级条件律
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

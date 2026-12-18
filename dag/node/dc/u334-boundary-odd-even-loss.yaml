@@ -1,0 +1,27 @@
+id: u334-boundary-odd-even-loss
+kind: conclusion
+title: 一般真实边界的协方差损失与奇到偶响应界
+claim: 有限零场二体铁磁 D–B–O 图、非负自旋和 M_i，令 m_i=E[M_i|B]、r_i=Em_i²、R=Em₁m₂、V_i=EM_i²、C=EM₁M₂。定义 d=c₀−c(B)、δ=Ed，则 u=E[M₁M₂−C|B]=(m₁m₂−R)−(d−δ)，0≤d≤c₀、δ=R−(C−c₀)∈[0,R]。对 θ=√((r₁/V₁)(r₂/V₂))>0，Q/(V₁V₂)≤min{1+C²/(V₁V₂),θ[√(6log(4/θ)+8)+1]²}；θ=0 时 Q=0。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md#3-一般边界的显式奇到偶响应界
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/even-response-adoption-review.md#general-boundary-comparison
+  note: Explicit general actual-boundary comparison, including the corrected replica denominator and zero cases. The site-product extension is recorded separately in this omission artifact.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md#3-一般边界的显式奇到偶响应界
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-boundary.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md#3-一般边界的显式奇到偶响应界
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

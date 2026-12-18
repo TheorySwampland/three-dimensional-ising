@@ -1,0 +1,21 @@
+id: astra-e-gaussian-output-all-strength-transport
+kind: conclusion
+title: Complete Gaussian outputs admit an all-strength bi-Lipschitz transport
+claim: For the same actual coordinate output law μ₀, the heat-flow map Ψ pushes standard Gaussian measure to μ₀ and satisfies Lip(Ψ)≤exp(κ/2), Lip(Ψ⁻¹)≤1; both maps are odd. Consequently Var_μ₀F≤exp(κ)E|∇F|² and Ent_μ₀(F²)≤2exp(κ)E|∇F|². For even F, the variance constant improves to exp(κ)/2. There is no κ<1, likelihood-L² or observation-count condition. This is output-law transport, not critical Ising Glauber dynamics or an optimal transport claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#2-a-bi-lipschitz-heat-flow-map-without-a-small-strength-restriction
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#7-verification-boundary
+  note: Exact finite signed-field Ising covariances check log-Hessian identities, norm bounds, Bayesian covariance drift and noncommutative algebra, with Gaussian calibrations and negative controls. The global transport/functional inequalities rely on the written ODE argument and cited DSS/Gaussian inputs.
+relation_list:
+- type: use
+  target_id: astra-e-gaussian-output-uniform-log-hessian
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#2-a-bi-lipschitz-heat-flow-map-without-a-small-strength-restriction
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

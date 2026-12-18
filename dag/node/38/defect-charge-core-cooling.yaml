@@ -1,0 +1,30 @@
+id: defect-charge-core-cooling
+kind: conclusion
+title: Cooling and compact contact of the charge-stopping core
+claim: |-
+  Cool a finite edge window by t_e(u)=t_e(0)e^(−u), keeping the query rule and source coefficients fixed. With T_F,W=∑e∈F∩W h(η_e), the original stopping law satisfies D_τ/D₀=Eζ₀[e^(−τT_F,W) Φ_{G∖F}(τ)/Φ_G(τ)] and Eζ₀e^(−6τ|A∩V(W)|)≤Eζ₀e^(−τT_F,W)≤D_τ/D₀. On the unchanged compact source-excluding thermal shell, its softening staircase gives Pcrit(|A∩V_R|≤log R/(3τ_R))≤CR⁻² and Ecrit|A∩V_R|≥(4log R−log C)/(6τ_R). No comparison of this lower scale with R is claimed.
+
+  The ordinary vacuum fiber gives δ₀≥[(L(τ)+K(τ))/τ−E_(ζ₀)M_W(0,F)]_+, retaining K(τ)=D_KL(ζ₀‖ζ_τ). Moreover 0≤M_W(u,F)≤M_G(u)−M_(G∖A)(u)≤M_G(u)−M_(G∖K_sk)(u). These entropy and deletion-cost formulas are finite-volume statements; this note claims no unbounded critical relative-entropy limit. Its later scope paragraph identifies the separate fixed-R,finite-window critical stopping-cost extension.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#cooling-and-compact-core-contact
+- research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#entropy-and-deletion-cost
+- research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#verification-and-remaining-problem
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/charge-stopping-core-review.md
+relation_list:
+- type: use
+  target_id: defect-charge-stopping-core
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#cooling-and-compact-core-contact
+  note: 使用完整停止记录的精确 vacuum fiber。
+- type: use
+  target_id: defect-skeleton-contact-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md#entropy-and-deletion-cost
+  note: 比较先前完整 skeleton 的费用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

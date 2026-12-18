@@ -1,0 +1,21 @@
+id: base3-auxiliary-collective-locality-sparse-network
+kind: conclusion
+title: Unconditional vanishing-density separator reconstruction
+claim: For diffuse positive sources normalized by their actual critical variance, and any deterministic T_N≥1 with T_N²=o(χ_N), a slowly growing deterministic cube radius gives a separator S_N with |S_N|/N³→0. Uniformly for |t|≤T_N, its complete spin and auxiliary records randomize to one another with vanishing total-variation error, and the auxiliary record reconstructs the full source-tilted spin law by fixed zero-field kernels. The lift is fixed, every source spin is retained, and no power law or scaling-limit premise is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-locality.md#an-unconditional-vanishing-density-construction
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-auxiliary-collective-locality-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-locality.md#an-unconditional-vanishing-density-construction
+  note: 采用有限通道预算
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/separator-information.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-locality.md#an-unconditional-vanishing-density-construction
+  note: 采用原自旋分隔记录重建与 susceptibility 比较
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

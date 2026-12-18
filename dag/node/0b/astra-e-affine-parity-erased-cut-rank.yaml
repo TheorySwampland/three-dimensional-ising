@@ -1,0 +1,17 @@
+id: astra-e-affine-parity-erased-cut-rank
+kind: conclusion
+title: Erased affine-parity cuts require both cycle rank and source feasibility
+claim: 'For fixed support ω and feasible parity source set A, let r_ω(F)=|F∩ω|−k(ω∖F)+k(ω) and ε_A(ω,F)=1 exactly when every component of ω∖F contains an even number of A marks. A uniform affine parity graph satisfies P(η∩F=∅|ω,A)=ε_A2^(−r_ω(F)). For two conditionally independent supports the factors multiply. Multiple cut events require the union of their edge sets: edge-disjoint cuts need not be independent, and rank alone omits feasibility.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#3-exact-erased-edge-probabilities-reveal-the-missing-information
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#6-route-decision-sources-and-verification-boundary
+  note: Exact affine-space, erasure/rank and complete source-weighted FK enumerations verify conditional cut certificates and direct-spin comparisons, including repeated marks, unequal/disconnected supports, comb source averages and ladder plaquette pairs; no growing critical typicality is tested.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

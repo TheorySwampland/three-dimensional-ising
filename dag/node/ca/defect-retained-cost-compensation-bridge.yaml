@@ -1,0 +1,46 @@
+id: defect-retained-cost-compensation-bridge
+kind: conclusion
+title: Exact bridge credit
+claim: |-
+  Let \(\mathcal B(F)\) be the bridges of \(H=\mathbb Z^3\setminus F\), and put \(b_W=|\mathcal B(F)\cap W|\). This set is finite. Every bridge shares an elementary plaquette with a deleted edge, because an intact plaquette would supply an alternative path between its endpoints. Hence all bridges lie in the finite plaquette neighborhood of \(F\).
+
+  In each sufficiently large free box, every such edge is a bridge too. The even-subgraph polynomial is independent of its tangent, so its vacuum residue is zero and its endpoint correlation is exactly that tangent. Deleting all these bridges leaves the vacuum polynomial and its cooling ratios unchanged. Pass these finite facts through the fixed local tilts; no global infinite vacuum law is needed.
+
+  Consequently, at a queried edge or an unqueried bridge, the deleted mean is zero for every \(u\), and its contribution to the signed compensated cost is exactly \(\epsilon_e\). If
+
+  \[
+  \mathcal M_W^{\mathrm{cyc}}(F)
+  =\mathcal M_W^{\mathrm{ret}}(F)-v_cb_W,
+  \qquad
+  \mathfrak R_W^{\mathrm{cyc}}(F)
+  =\mathfrak R_W(F)-v_cb_W,
+  \]
+
+  then \(0\le\mathcal M_W^{\mathrm{cyc}}\le\mathfrak R_W^{\mathrm{cyc}}\). The coarser homogeneous comparison gives the bridge-refunded certificate
+
+  \[
+  \boxed{
+  \delta_0\ge
+  \left[S(\tau)-\mathbb E\mathfrak R_W^{\mathrm{cyc}}(F)
+  -\epsilon\,\mathbb E(N+b_W)\right]_+.}
+  \tag{RC17}
+  \]
+
+  Its interior bracket exceeds the former \(S-\mathbb E\mathfrak R_W-\epsilon\mathbb EN\) by \(\bar v_c(\tau)\mathbb E b_W\). The original record, policy, and \(S\) are not changed; bridge zeros are inferred properties of its vacuum remainder, not additional queries. Any retained nonbridge has a positive cavity correlation and hence positive mean by (RC3), so no further edge can be deleted for free by this zero-degree argument. The general cap (RC7) already includes the exact bridge credit and also treats nonbridge edges.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/retained-cost-compensation.md#exact-bridge-credit
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/retained-cost-compensation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/retained-cost-compensation.md#exact-bridge-credit
+  note: RC17 以原观察者与熵项为基准。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

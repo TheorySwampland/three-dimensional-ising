@@ -1,0 +1,26 @@
+id: defect-cubic-three-leg-cooling-obstruction
+kind: conclusion
+title: A source-excluding cubic cut increases the full three-leg response
+claim: On the single induced cubic calibration graph with four fixed source leaves, all initial couplings β_c, and a complete cooled cut touching no source leaf, set P(u)=∏_{j=2}⁴G₁j(J(u)) along tanh J(u)=tanh β_c e^(−u). Throughout cooling from β_c to β_c/2, δ_star(u)=−d log P(u)/du=∑_{j=2}⁴δ₁j(u) has δ_star′(u)>0, and log[P(0)/P(u)]>uδ_star(0) for u>0. Thus coefficient-one endpoint transport fails for the three-leg product itself. This is a finite structural counterexample and does not exclude controlled growth or a theorem using the actual infinite critical collar.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/pair-cut-response-nonmonotonicity.md#three-leg-response
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/pair-cut-response-nonmonotonicity-review.md
+  note: Complete nonauthor review covers all thirteen equations, including the three-leg extension and fixed-source/cut scope.
+relation_list:
+- type: refer
+  target_id: defect-cubic-cooling-transport-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/pair-cut-response-nonmonotonicity.md#three-leg-response
+  note: The same graph's pair response is already formal; the three-leg product and its endpoint inequality are a different conclusion.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/pair-cut-response-nonmonotonicity.md#three-leg-response
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/pair-cut-response-nonmonotonicity.md#scope-and-review
+  note: Using only a critical initial coupling, fixed source leaves and a complete source-excluding cut to assert nonincreasing three-leg tangent response or coefficient-one initial-endpoint transport.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

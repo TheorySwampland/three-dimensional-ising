@@ -1,0 +1,25 @@
+id: base3-native-local-mass
+kind: conclusion
+title: A strict local mass in the critical DLR decomposition
+claim: In the prescribed critical free nearest-neighbor state, an exact regrouping of the single-site conditional identity gives (I−αA)G=κδ₀+R, with R(x)≥c₀G(x)³ and 0<α<1/6. Thus m_loc=1−6α>0 is a coefficient in the local decomposition. It is not the physical inverse correlation length or a positive spectral gap; the nonlinear remainder retains the critical singularity. Neither the sign of A_c nor the anomalous normalization is determined. The same original decomposition has R(x)/G(x)→1−6α=m_loc>0. Thus its nonlinear remainder retains the critical long-range singularity; the positive local coefficient is not the physical mass.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-local-mass.md
+topic_list:
+- field
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/multi-port-budget.md#2-a-strict-critical-transmission-bound-with-the-original-normalization
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-local-mass.md#adopted-input
+  note: 采用严格 tanh βc<1/4 证书。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-matching-sixth-ursell-and-initial-fourth-budget.md#2-the-inherited-replica-sign-mechanism-with-the-required-charges
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-local-mass.md#adopted-input
+  note: 采用含重复标签的 U6≥0，仅六阶。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#single-spins-and-translations
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-local-mass.md#remaining-spectral-question
+  note: 尾部比率使用 fixed-shift correlation ratio。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

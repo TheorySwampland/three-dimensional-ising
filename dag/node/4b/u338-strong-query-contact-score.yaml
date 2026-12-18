@@ -1,0 +1,28 @@
+id: u338-strong-query-contact-score
+kind: conclusion
+title: Strong finite-count approximation of the contact projection
+claim: For all sufficiently large real L and integer N ≥ 4, Theorem QS-A gives the uniform bound (QS10) for ||Q_N−R_N(Z_N)||₂, where Q_N = E₀[T|Z_N] and R_N(z) = v⁻¹E₀[Z_N−X|Z_N=z], v = B²/N. In particular, if 0 < v₋ ≤ B²/N ≤ v₊ < ∞, the error is O(ε_L) = O(L^(−1/2)). The estimate concerns projection onto the scalar Z_N and does not automatically apply to the full location-and-answer record. If v=B²/N≤v_+ and N=o(B⁴), then ||Q_N−R_N(Z_N)||₂→0 along all real scales (QS25). The example N=⌈B_L²log(2+L)⌉ has v→0 with subvolume original queries. This same-scale comparison does not produce an unsmoothed limiting density score or bounded limiting Fisher information. For the same source normalization and sampling profile, R_N(z_k)=(2/B)[k−N(k+1)p_{N+1,k+1}/((N+1)p_{N,k})] wherever p_{N,k}>0 (QS28). The identity uses integer count indices across different displayed Z grids. It does not assert that the unknown count distributions can be estimated from one record without cost. If B_j²/N_j→v₀∈(0,∞) and X_j⇒X∞, then ||Q_{N_j}−s∞(Z_{N_j})||₂→0, the pair converges in quadratic Wasserstein to (Z∞,s∞(Z∞)), and EQ²→I(p∞)∈[1/(1+v₀),1/v₀] (QS41–42). Here Z∞=X∞+√v₀G. Local binomial posterior convergence pays the conditional-expectation passage; no all-score-moment claim follows. This closes the earlier weak conditional-mean gap for this scalar record.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-score-batch-10.md#2-the-strong-finite-count-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-score-batch-10.md#3-a-range-with-vanishing-endogenous-sampling-noise
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-score-batch-10.md#4-the-finite-approximation-is-determined-by-two-adjacent-count-laws
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-score-batch-10.md#6-global-quadratic-convergence-and-exact-limiting-fisher-information
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-query-score-batch-10.md
+relation_list:
+- type: use
+  target_id: u338-projected-contact-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-score-batch-10.md#1-original-state-source-and-the-actual-record
+  note: 采用 LE09 的 DLR 插入、局域自平均和原有限查询对象。
+- type: use
+  target_id: u338-critical-query-noise-channel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-score-batch-10.md#5-local-kernel-convergence-at-native-query-density
+  note: 固定查询密度的真实二项→Gaussian 通道。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

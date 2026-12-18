@@ -1,0 +1,21 @@
+id: astra-e-series-parallel-uniform-log-modulus
+kind: conclusion
+title: Every two-terminal series-parallel network retains a uniform logarithmic envelope
+claim: For networks built recursively from finite nonnegative edges by the stated series or parallel port identifications, the opposite repeated-root experiment obeys q≤η≤min{1,q[1+6log(1/q)],2√q−2q^(3/2)+q²}, with zero convention at q=0. Constants are independent of graph size, cycles and construction depth; six is not claimed optimal. The explicit pendant-source extension is included, but arbitrary four endpoints or common-source averages are not.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#5-a-uniform-bound-on-every-two-terminal-series-parallel-network
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#7-verification-and-maintenance-boundary
+  note: Independent full-current oracles verify the series/parallel formulas and small networks including pendant sources; exact rational certificates handle the six-cycle and block-evaluated common-source witness. Uniform envelopes use analytic induction.
+relation_list:
+- type: use
+  target_id: astra-e-two-terminal-parallel-current-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#5-a-uniform-bound-on-every-two-terminal-series-parallel-network
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

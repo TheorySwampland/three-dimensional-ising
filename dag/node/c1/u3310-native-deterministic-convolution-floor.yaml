@@ -1,0 +1,24 @@
+id: u3310-native-deterministic-convolution-floor
+kind: conclusion
+title: A deterministic convolution gives a native capacity and Binder floor
+claim: With the finite-graph NSR objects K=G², H=2G²/(1+G) and r=F²/V, every deterministic h≥0 satisfies (h·r)²≤E_Q[Cap_G(F;S)/V](Kh)ᵀH(Kh). Taking h_x=w_x/F_x on positive source support gives mean capacity ≥1/I and δ≥1−√(1−1/I)≥1/(4hᵀK³h), I=(Kh)ᵀH(Kh). The cube is an ordinary matrix product. Infinite sums must be finite for a quantitative conclusion; IR alone does not pay their far-scale cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md#4-deterministic-convolution-lower-bounds
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch20-native-spatial-review.md
+relation_list:
+- type: use
+  target_id: u3310-native-source-potential-cancellation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md#4-deterministic-convolution-lower-bounds
+- type: use
+  target_id: base2-decoration-upper
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md#4-deterministic-convolution-lower-bounds
+  note: NSR19 adopts ND8's native bubble-convolution inequality r≤Kq, as identified in NSR12.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

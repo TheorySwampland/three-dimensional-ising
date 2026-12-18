@@ -1,0 +1,28 @@
+id: u338-ordered-root-transport
+kind: conclusion
+title: Complete ordered-root transport controlled by covariance
+claim: For comparable nonnegative summable sources 0 ≤ a ≤ b, the ordered inverse-square roots satisfy Σ_j|r_j(b)−r_j(a)| = [V(b)−V(a)]/2. For arbitrary nonnegative summable a,b, Σ_j|r_j(a)−r_j(b)| ≤ Cov₀(S_{a+b},S_{|a−b|})/2 ≤ sqrt(V(a+b)V(|a−b|))/2. Uniformly in real center and L,M≥2, ∑_j|λ_j(M,c)−λ_j(L,c)|≤Cmin(1,|log(M/L)|) (RD20), including small roots and multiplicities. The compact variance-weighted root probabilities inherit a W₁ bound (RD22–23). Therefore convergence on a sequence with logarithmic mesh gaps tending to zero extends to every real scale for (v_L,Π_L); no ℓ¹ limiting root vector or nonzero-root floor is required. For Gaussian dilation, every ordered bare root r_j(t) is locally absolutely continuous and on one common full-measure set r_j′≥0 with ∑r_j′=V′/2 (RD26–27). Normalized roots satisfy λ_j′=b_j−2k_Γλ_j, ∑b_j=B=V′/(2Γ²)>0 and ∑|λ_j′|≤C (RD29). The infinite tail is fully paid; only bare velocities are positive. The almost-everywhere measure Ω=B^{-1}∑b_jδ_{λ_j} extends uniquely to a weakly continuous probability family at every real scale. It represents [∂_tp(θ)+k_Γθ∂_θp(θ)]/(θ²B)=∫(1+θ²λ)^{-1}Ω(dλ) and has no finite-scale zero atom (RD31). The exact fourth-defect equation is δ′+4k_Γδ=24B∫λΩ(dλ) (RD36). Positivity is compatible with all normalized roots vanishing.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/root-dilation-batch-09.md#3-complete-ordered-root-transport-paid-by-the-original-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/root-dilation-batch-09.md#theorem-rd4-complete-normalized-roots-are-lipschitz-in-logarithmic-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/root-dilation-batch-09.md#theorem-rd5-the-positive-velocity-budget-has-no-missing-root-tail
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/root-dilation-batch-09.md#theorem-rd6-actual-positive-dilation-response-is-a-stieltjes-transform
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-root-dilation-batch-09.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#1-original-source-and-adopted-antecedent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/root-dilation-batch-09.md#1-original-model-and-adopted-interface
+  note: 采用有限正可和源的根因子化与总根质量。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/capacity-record-batch-08.md#4-a-uniform-original-two-point-response-including-all-signed-schwartz-probes
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/root-dilation-batch-09.md#1-original-model-and-adopted-interface
+  note: 采用 CR23–CR36 的有号 Schwartz 源包络和实际参考导数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

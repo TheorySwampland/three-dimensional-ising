@@ -1,0 +1,70 @@
+id: base-sparse-plane-predictor-recovery
+kind: conclusion
+title: Sparse plane observation
+claim: |-
+  The same predictor can be recovered from a thinning of the actual microscopic plane. Enlarge the probability space by independent Bernoulli variables \(B_{N,z}\), independent of the spins, with parameter \(p_N\in(0,1]\). Suppose
+
+  \[
+  \frac{p_N\chi_N}{N}\longrightarrow\infty.
+  \tag{18}
+  \]
+
+  Let \(\mathcal O_N=\sigma(B_{N,z},B_{N,z}\sigma_{(0,z)}:z\in\mathbb Z^2)\) contain the mask and every observed plane spin. The observable
+
+  \[
+  T_N^{p}(h)=\frac1{p_N\sqrt{N\chi_N}}
+  \sum_zB_{N,z}h(z/N)\sigma_{(0,z)}
+  \]
+
+  has the exact sampling error
+
+  \[
+  \boxed{
+  \mathbb E|T_N^{p}(h)-T_N(h)|^2
+  =\frac{1-p_N}{p_NN\chi_N}\sum_zh(z/N)^2
+  \le C_h\frac N{p_N\chi_N}\longrightarrow0.
+  }
+  \tag{19}
+  \]
+
+  Consequently, for the same fixed bulk vector and every real bounded continuous or polynomial \(F\),
+
+  \[
+  \boxed{
+  \left\|
+  \mathbb E[F(U_N)\mid\mathcal O_N]
+  -\mathbb E[F(U_N)\mid\mathcal B_-]
+  \right\|_2\longrightarrow0.
+  }
+  \tag{20}
+  \]
+
+  Put \(m_N^{\mathcal O}=\mathbb E[U_N\mid\mathcal O_N]\). Applying the tower property and the same mean-replacement argument as in (12) gives
+
+  \[
+  \mathbb E\left|
+  \mathbb E[e^{it\cdot(U_N-m_N^{\mathcal O})}\mid\mathcal O_N]
+  -e^{-t^{\mathsf T}Dt/2}\right|^2\longrightarrow0,
+  \tag{21}
+  \]
+
+  and the corresponding conditional polynomial moments converge in \(L^2\). These are assertions on the joint spin-mask probability space. Since \(\chi_N/N\to\infty\), the sufficient density in (18) can tend to zero. Neither necessity of that density nor a statement for every deterministic sparse plane subset is proved. The complementary reveal bound proves vanishing centered Lipschitz prediction from a fixed macroscopic plane patch when \(p_N\chi_N/N\to0\); its fixed-patch scope does not establish a necessary density for observing the entire infinite plane.
+
+  The new plane conclusions are necessary behavior of the selected Coulomb branch. They neither identify the zero-field free-half-space limit nor prove a nonzero regression defect. The non-Gaussian conformal-limit objective remains unresolved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#sparse-plane-observation
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#review
+relation_list:
+- type: use
+  target_id: base-selected-coulomb-plane-trace
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#sparse-plane-observation
+  note: 固定平面涂抹近似完整预测。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

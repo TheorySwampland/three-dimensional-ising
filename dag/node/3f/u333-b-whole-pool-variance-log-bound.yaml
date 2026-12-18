@@ -1,0 +1,30 @@
+id: u333-b-whole-pool-variance-log-bound
+kind: conclusion
+title: A logarithmic full-pool bound from the existing factorial moments
+claim: Put $s=\upsilon+\delta$, $t=3\upsilon/2+\delta$ and $h(0)=f(0)=0$, $f(x)=x[1+2\log(96/x)]$, $h(x)=\min\{\sqrt{24x},f(x)\}$ for $0<x\le3/2$. The source-biased cutoff and the same Cauchy step give $|\mathcal J|\le BL_E[\sqrt{h(s)}+2\sqrt{h(t)}]$ (WPV22), retaining the exact finite pool norm. With $C_4=1+2(3/2)^{1/4}$ and $C_{\log}=1+2\sqrt{3/2}$, WPV23 gives $|\mathcal J|\le BL_E\min\{24^{1/4}C_4s^{1/4},C_{\log}\sqrt{f(s)}\}$. The value at $s=0$ is zero; no formula is asserted for an unspecified large argument. In the original critical full-Gaussian model at every real $R\ge1$, the credited PPD pool budget gives $L_{E,R}\le\sqrt2/p_{\rm D}$, so WPV27 replaces $BL_E$ by $\sqrt2B/p_{\rm D}$ in the same logarithmic bound. This all-real specialization preserves the original two priors and unselected parity-padding field.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#6-a-logarithmic-improvement-from-the-already-available-moments
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#5-roots-source-biased-cauchy-bound-for-the-entire-coefficient
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#7-the-exact-original-pool-cost-at-criticality
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whole-pool-response-and-colored-fk-variance.md#1-完整结论与独立身份
+relation_list:
+- type: use
+  target_id: u333-b-whole-pool-four-sign
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#5-roots-source-biased-cauchy-bound-for-the-entire-coefficient
+- type: use
+  target_id: u333-b-full-colored-field-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#4-the-original-base-law-source-bias-and-full-field-moment-budget
+  note: WPV13–16 明写并重证所需完整字段矩，保留一份输出 source-bias rho。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#7-the-exact-original-pool-cost-at-criticality
+  note: PPD19/GM 原临界池矩预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u339-nearly-linear-entire-transfer
+kind: conclusion
+title: 方差损失的近线性整函数模量
+claim: 原稿的有序铁磁图/非负源比较、分别自身方差规范，d=1-v_-/v_+∈[0,1)，任意固定 T 有 sup_|z|≤T|Ee^{zX}-Ee^{zY}|≤(5/2)T²d exp[T²+T√(2log(2/d))]，d=0 取零。证明使用正源 martingale 与 stop-loss 尾，补图应用保持同一幸存源及两个零场 normalizer。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/complement-response.md#each-source-normalized-by-its-own-variance
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-complement-response.md
+relation_list:
+- type: use
+  target_id: u339-physical-box-scalar-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/complement-response.md#each-source-normalized-by-its-own-variance
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

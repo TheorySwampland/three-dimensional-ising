@@ -1,0 +1,25 @@
+id: u338-exact-sum-rule-bypass-obstruction
+kind: conclusion
+title: Exactness does not give a positive critical bypass density
+claim: The bypass channel A/t is only one nonnegative part of NL14. For K empty it is identically zero, while F_empty(beta_c)-D=V-D can be positive; the other two channels account for the exact sum rule. Therefore exactness does not give a positive critical bypass density, a positive original outside response R_K, or a lower bound on the fourth cumulant deficit. Integral densities may concentrate near beta_c as N grows; no cross-N uniform integrability has been proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#8-what-this-result-does-and-does-not-close
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#9-source-and-review-boundary
+relation_list:
+- type: refer
+  target_id: u338-no-loss-retained-interpolation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#8-what-this-result-does-and-does-not-close
+  note: The sum rule concerns all three nonnegative channels, so its exactness does not isolate bypass response.
+- type: rule_out
+  target_id: u338-critical-response-localization-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#8-what-this-result-does-and-does-not-close
+  note: Using exactness of the total three-channel sum rule alone to infer positive critical bypass density, positive original outside response R_K, or a lower bound on the fourth cumulant deficit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

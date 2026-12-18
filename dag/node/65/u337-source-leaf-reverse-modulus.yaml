@@ -1,0 +1,21 @@
+id: u337-source-leaf-reverse-modulus
+kind: conclusion
+title: 真实四源叶边变换与非线性逆模量
+claim: 在原网络端点 a、c 外接严格正耦合叶边 ab、cd，真正的 ab、cd、空、空四份独立 current 限制到原网络后，恰为四份独立同耦合 vacuum currents。故 q_true=r²、q_aug=A，并有 q_aug≤1−(1−√q_true)^4，q_true≥[1−(1−q_aug)^(1/4)]²。若 q_aug≥η，则 q_true≥η²/16；截断四点函数仍须保留真正的规范化因子 2G_abG_cd。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/series-parallel-current-reverse-modulus.md#7-真实四源叶边变换与非线性逆模量
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-series-parallel-current-reverse-modulus.md
+relation_list:
+- type: use
+  target_id: u337-series-parallel-vacuum-intersection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/series-parallel-current-reverse-modulus.md#7-真实四源叶边变换与非线性逆模量
+  note: 精确源叶边 law 给 q_true=r²、q_aug=A 后使用定理 A。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

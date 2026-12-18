@@ -1,0 +1,26 @@
+id: u335-cv-fixed-strength-lower
+kind: conclusion
+title: A fixed-strength lower response in terms of initial cubic energy
+claim: For every original real scale and 0<t<1, c(t)J₃(R)≤N_R(t)/(t³V_R)≤J₃(R)+2t, where c(t)=(1−t)²/[(1+t)³+2t³]. The refined error lies between −5tJ₃ and 2t. The calibrated actual cubic predictor has normalized squared error at most 2t+5tJ₃≤16t/3. The upper error is additive and does not establish a relative upper response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cubic-variance-cancellation.md#5-the-response-lower-bound-at-fixed-positive-strength
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cubic-variance-cancellation.md
+  note: CV1–27获PASS；CV28上向相对预算不在无条件通过范围。
+relation_list:
+- type: use
+  target_id: u335-cv-multiplicative-cubic-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cubic-variance-cancellation.md#5-the-response-lower-bound-at-fixed-positive-strength
+  note: CV22使用指定立方统计量的乘法方差界。
+- type: use
+  target_id: finite-strength-prediction-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cubic-variance-cancellation.md#6-scalar-refinements-and-a-calibrated-actual-predictor
+  note: 上向加性误差仍由既有FD界支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

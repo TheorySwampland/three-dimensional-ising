@@ -1,0 +1,20 @@
+id: u334-n3-gap-general-raw-predictor-square
+kind: question
+title: The untruncated full predictor square still needs a general source-window bound
+claim: For deterministic windows with only r_R(I)=E(X−X_I)²/V→0, the raw full-predictor approximation Q≈L_full²−EL_full² remains open without a cardinality or row-cost condition. The reviewed FWQ finite-window theorem already covers FPW's stronger √(|I|+1)r→0 class; the clipped countable-window theorem does not pay an untruncated fourth moment. Block covariance positivity only factors the missing covariance through K_I^(1/2), and finite-energy control of coefficient ℓ² still leaves the conversion to a signed-source fourth-moment cost. No inverse-covariance sign rule or own-variance subGaussian bound for arbitrary signed Ising forms is available here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-predictor-window-square-batch34.md#6-fixed-source-construction-limits-and-scope-of-the-unpaid-part
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-predictor-window-square-FWQ-priority-supplement-batch34.md#3-what-remains-separate-in-the-frozen-fpw-package
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: u334-n3-clipped-full-predictor-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-predictor-window-square-batch34.md#6-fixed-source-construction-limits-and-scope-of-the-unpaid-part
+- type: refer
+  target_id: u333-c-full-target-window-fourth-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-predictor-window-square-FWQ-priority-supplement-batch34.md#2-direct-overlap-and-the-stronger-peer-estimate
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

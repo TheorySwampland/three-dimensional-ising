@@ -1,0 +1,26 @@
+id: u333-fq-pair-iic-larger-window
+kind: conclusion
+title: Larger pair-source observation windows
+claim: For every fixed 0<δ<1/9, the complete first-color counts in the inner window satisfy sup_(1≤n≤⌊N^δ⌋,x∈Λ_n,p∉Λ_N) TV(μ_xp|E(Λ_n),μ_x∞|E(Λ_n))≤C_δ(log N)^−1/2 for all sufficiently large N. Section 7 obtains this from (34)–(39), uniformly over every remote endpoint, along the full range of sufficiently large outer radii rather than a selected subsequence. The enlarged polynomial window exponent does not change the existing logarithmic χ² exponent in (40).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md#7-substitution-into-the-frozen-pair-current-proof
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-regular-annuli-susceptibility-upgrade.md
+  - research/critical-3d-ising-conformal-limit-2/msg/conformal-frontier-review.md
+  note: The review explicitly names and checks this pinned finite-cap/pair/annular/three-port statement in its complete-input table and accompanying scope discussion. It does not certify every result or later supplement in those peer files.
+relation_list:
+- type: use
+  target_id: u333-fq-regular-annulus-abundance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md#7-substitution-into-the-frozen-pair-current-proof
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md#7-substitution-into-the-frozen-pair-current-proof
+  note: 复用冻结 pair-current 完整计数比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

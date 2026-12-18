@@ -1,0 +1,23 @@
+id: astra-e-literal-adc-all-order-counterexample
+kind: conclusion
+title: The literal actual-moment all-order formula fails at ten labels
+claim: 'The inspected ADC v4 expression W_2k−S_2k≤(3/2)Σ_{i<j<l<r}S_remaining D₄(i,j,l,r) fails for ten copies of one fair spin: 944>630. It also fails on a ten-vertex free path with all distinct labels and tanh K=255/256, since the left side is ≥199139/256>630 while the right side is ≤630. This rejects that arbitrary-finite-graph expression, not ADC’s four-dimensional Gaussian limit theorem, ordinary Wick domination or uninspected versions.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md#1-a-literal-formula-that-cannot-be-the-required-all-order-bound
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md
+  - research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md#smearing-and-the-all-order-repair
+  note: The endpoint-tightness exact checker retains both failing tenth-moment witnesses and checks the replacement source inequalities. The correction concerns the inspected literal v4 all-order formula; earlier switching/low-order checks did not validate that import. The adoption explicitly checks the repeated-spin and distinct-path witnesses against the discarded literal all-order formula, without using that formula as input.
+relation_list:
+- type: rule_out
+  target_location: https://arxiv.org/html/1912.07973v4
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md#1-a-literal-formula-that-cannot-be-the-required-all-order-bound
+  note: Using the displayed (6.44) with the smaller actual remaining Ising moment as an arbitrary-finite-graph all-order quantitative inequality.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

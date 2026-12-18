@@ -1,0 +1,30 @@
+id: base-local-fisher-length-obstruction
+kind: conclusion
+title: Local Fisher length does not control the extrapolation
+claim: |-
+  Replacing this all-forward majorant by the instantaneous actual curvature requires a new argument. In an infinitesimal step of length \(\delta\), the optimizing exponent is typically \(q\asymp\sqrt{\ell}/(\delta\sqrt D)\); the extrapolated distance \(q\delta\) does not tend to zero. Local curvature alone does not control that extrapolation.
+
+  There is a simple obstruction for general exponential measures. Take a Bernoulli statistic \(T\in\{0,1\}\) with \(\mathbb P_0(T=0)=\varepsilon\in(0,1/2)\), tilt by \(e^{-tT}\), and use the event \(T=0\). Its probability rises to \(1/2\) at \(t_*=\log((1-\varepsilon)/\varepsilon)\). Nevertheless its Fisher length is
+
+  \[
+  \int_0^{t_*}\sqrt{B''(t)}\,dt
+  =2\left(\arcsin\sqrt{1/2}-\arcsin\sqrt\varepsilon\right)
+  <\frac\pi2,
+  \tag{22}
+  \]
+
+  whereas the decrease of \(\sqrt{\log(1/p(t))}\) diverges as \(\varepsilon\downarrow0\). This is a method-level example, not an Ising counterexample.
+
+  The obstruction proved here concerns Hölder applied to the full current likelihood ratio and then composed without additional event information. The scale comparison concerns the stated uniform-weakening endpoints; it does not rule out a different anisotropic endpoint with an independently proved variance collapse and a smaller budget. Integrating out current magnitudes, exploiting the connection event under a parity coupling, or finding a different Ising comparison can lie outside this class. Neither fourth-cumulant coupling monotonicity nor its negation has been established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md#curvature-metric-and-limitation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md#curvature-metric-and-limitation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

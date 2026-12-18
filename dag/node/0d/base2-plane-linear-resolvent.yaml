@@ -1,0 +1,51 @@
+id: base2-plane-linear-resolvent
+kind: conclusion
+title: The Gaussian source posterior remains meaningful without a global density
+claim: |-
+  For clarity, the failure of a complete white-noise-reference likelihood does not make the desired source posterior ill-defined. Assume in addition to (2) the local uniform directional asymptotic
+
+  \[
+  c^2a^{-2\Delta}\tau(x_a)\longrightarrow|v|^{-2\Delta}
+  \quad\text{whenever }ax_a\longrightarrow v\ne0.
+  \tag{18}
+  \]
+
+  On the fixed patch let \(K_D\) be the positive bounded operator with kernel \(|z-w|^{-2\Delta}\), and set
+
+  \[
+  u(z)=\int f(x)|x-(0,z)|^{-2\Delta}\,dx.
+  \tag{19}
+  \]
+
+  Therefore the optimal linear predictor from all native Gaussian outputs has explained variance converging to
+
+  \[
+  q_\alpha=\alpha\langle u,(I+\alpha K_D)^{-1}u\rangle.
+  \tag{20}
+  \]
+
+  This follows by the finite normal equations and positive resolvent continuity. If \(f\ge0\) is nonzero, then \(u\ne0\), so \(q_\alpha>0\). The natural scale is thus informative and attains the budget order forced by (11), at least at the level of this necessary lower order. No full posterior claim has been used.
+
+  Under a jointly Gaussian bulk/trace hypothesis, define the generalized observation \(Y_\alpha(h)=\sqrt\alpha T(h)+W(h)\), with an independent isonormal \(W\) on \(L^2(D)\). Its covariance is \(I+\alpha K_D\). The conditional mean of \(U=\Phi(f)\) is
+
+  \[
+  \mathbb E[U\mid Y_\alpha]
+  =\sqrt\alpha\,Y_\alpha((I+\alpha K_D)^{-1}u),
+  \tag{21}
+  \]
+
+  and its explained variance is (20). This is Gaussian Hilbert-space projection and needs no density relative to white noise. An eigenbasis construction gives all of these variables directly from independent Gaussian coordinates.
+
+  Under the same directional Riesz asymptotic with 1/2<Δ<1, the plane step-covariance operators converge in operator norm and the separated-source cross kernels converge in L². On the fixed patch, the complete continuum Gaussian plane record can be defined by Hilbert-space projection even though, at every fixed positive strength, its law is mutually singular with the complete white-noise reference. None of this alone identifies the original nonlinear posterior.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md#the-gaussian-source-posterior-remains-meaningful-without-a-global-density
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/boundary-information-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

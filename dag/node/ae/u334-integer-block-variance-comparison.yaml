@@ -1,0 +1,17 @@
+id: u334-integer-block-variance-comparison
+kind: conclusion
+title: 箱平均方差的整数倍率比较
+claim: 固定一个在 Z^d 上平移不变、均值为零且两点函数非负的无限体积状态，令 g_L=Var(L^{-d}∑_{x∈{0,…,L−1}^d}σ_x)。对每个整数 m≥1，有 m^{-d}g_L≤g_{mL}≤g_L；所列一般假设下两端常数精确。此式不比较不同有限自由盒状态，也不推断任意尺度的全序单调性或幂律。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-amplitude.md#6-箱平均方差的整数倍率比较
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-block-moment.md
+  note: Complete independent bridge review of block-amplitude and moment-transfer; law convergence implies all fixed mixed Schwartz moments for this Ising class. Preserve the nonzero variance condition for transferring a normalized non-Gaussian deficit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

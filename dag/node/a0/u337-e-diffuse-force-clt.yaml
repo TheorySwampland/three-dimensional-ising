@@ -1,0 +1,22 @@
+id: u337-e-diffuse-force-clt
+kind: conclusion
+title: A diffuse-force central limit theorem and slow-source factorization
+claim: In the original critical free state, let X_b=Σ_xb_x(σ_x−m_x) for real ℓ¹ vectors. If EX_b_n²=1 and sup_x|b_n,x|→0, then X_b_n converges to a standard Gaussian with every moment. For any fixed finite family of linear spin sources whose coefficient ℓ² norms tend to zero, EM16 gives factorization of the joint characteristic function. Every joint subsequential limit is the product with a standard Gaussian; mixed-moment factorization additionally requires the stated uniform moment bounds.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/effective-memory.md#theorem-em2
+source_label: EM2
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/effective-memory-review.md
+relation_list:
+- type: use
+  target_id: u337-e-microscopic-force-spectrum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/effective-memory.md#theorem-em2
+  note: 使用 κ>0 和原闭生成元。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

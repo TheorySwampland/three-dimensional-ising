@@ -1,0 +1,27 @@
+id: u334-n7-selected-plane-row-tail
+kind: conclusion
+title: 原选定尺度上的行值尾与全部物理近对角平方质量受控
+claim: 保留原临界自由二维平面观察、固定非负光滑窗口及原完整 Gaussian 正磁源的 Gamma_floor(N) 归一化。对每个固定 0<theta≤1/2，RC6 由原 H_n 选择同一整数列 N_j，使 H_m/H_Nj≤C_theta(m/N_j)^theta；选择不依赖外盒、观察强度或优化器，不保证与另一指定列相交。RC11 给 r_theta(M)≤C M^(−theta/(2−theta))，RC11b 给任一对距离≤L 的完整有序三次源平方质量≤C((L+1)/N_j)^theta，含重复坐标。相应 Gaussian far-triple 压缩误差≤C{alpha+((L+1)/N_j)^theta}。端点 theta=1/2 保留已披露的形成贡献；这些不是全实尺度行尾结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md#3-离散行值尾包括单点与小阈值
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md#2-从实际二点函数选择尺度
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md#1-实际对象与采用接口
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-regular-scale-cubic-source.md
+  note: The reviewer explicitly disclosed proposing the endpoint bounded/unbounded alternative and physical close-pair corollary before the final manuscript; retain that contribution scope rather than label the whole endpoint result an independent nonparticipant review.
+relation_list:
+- type: use
+  target_id: u334-n7-all-real-plane-square-root
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md#3-离散行值尾包括单点与小阈值
+- type: refer
+  target_id: u334-n5-mesoscopic-cubic-close-pair-exclusion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md#3-离散行值尾包括单点与小阈值
+  note: RC explicitly distinguishes its selected-scale physical-distance exclusion from MC’s earlier all-scale lattice-distance estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: astra-e-native-critical-free-box-localization
+kind: conclusion
+title: Uniform free-box localization of the native critical component
+claim: 'In the actual critical infinite free state, every nonzero nonnegative source supported on Λ_N has native escape e_{N,R}(w)≤min{1,AN/(R−N)} for R≥2N, with A=324000K² from the sliding susceptibility bound. The complete marked native record satisfies ||Q_w−Q_{D_R,w}||TV=e_{N,R}(w). Thus at R=LN the distance tends to zero uniformly over N and all such sources as L→∞, without a critical-exponent assumption. The localization also gives ordinary free-spin variance capture, W₂ transport for dominated probes, fixed mixed-moment error, and fourth-defect difference O(L^(−1)(1+log L)). These are additive errors: they are not automatically small relative to a vanishing original defect. This free-spin result by itself does not prove the distinct comparison with actual colored-FK fragment mass.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md#4-a-uniform-critical-escape-estimate-without-a-critical-exponent
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md#a-native-meeting-computation-can-now-be-localized
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md#deterministic-free-box-variance-capture-is-unconditional
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md#fixed-mixed-moments-and-the-fourth-defect
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-native-component-localization.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/reflected-current-screen.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md#4-a-uniform-critical-escape-estimate-without-a-critical-exponent
+  note: §2 重建 predecessor reflected screen，另用 sliding-scale infrared。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md#4-a-uniform-critical-escape-estimate-without-a-critical-exponent
+  note: §5 spin-field coupling 推论采用 source-specific FK transport。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

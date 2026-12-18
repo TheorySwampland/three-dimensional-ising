@@ -1,0 +1,30 @@
+id: u335-r-fw-odd-quartic-strength-remainder
+kind: conclusion
+title: Actual oddness gives the FW quartic-strength remainder
+claim: Under the original finite model and source cube, actual-law parity, Poincaré and two Itô decompositions give F₅(t)≤256α²T₀t+Dρ⁷V exp(2ρt)t³ and F₄(t)≤exp(Λ_(α,ρ)(t))[T₀(1+128α²t²)+(D/4)ρ⁷V exp(2ρt)t⁴]. Here D=4A₇²/3+8B₅²/3+(A₅+B₅)² and all constants are the explicit FW constants. These estimates hold for each finite t≥0. The gradient-generator commutator acts only on the new derivative slot. The additive V term remains and does not become a T₀-relative fixed-strength estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/drafts/batch54-fifth-energy-window.unfrozen.md#5-actual-oddness-improves-the-remainder-to-t4j
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/batch56-intake.json
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/reviews/batch54-independent-review.md
+  note: The final v3 pass includes the new odd-Poincaré extension, source cube, all finite times and new-slot commutator.
+relation_list:
+- type: use
+  target_id: u335-r-full-source-hilbert-field-cap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/drafts/batch54-fifth-energy-window.unfrozen.md#5-actual-oddness-improves-the-remainder-to-t4j
+- type: refer
+  target_id: u335-r-fw-intermediate-cubic-strength-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/drafts/batch54-fifth-energy-window.unfrozen.md#8-scope-and-remaining-gap
+  note: The T³/J statement is retained as an intermediate estimate, not retracted.
+- type: use
+  target_id: u335-r-monotonicity-free-sixth-source-cube
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/batch56-intake.json
+  note: 精确字段FW13_input_replacement只以R6-14/R6-25替代FW13既有S6与初始64源cube输入；其他FW前提和常数不变。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: defect-parity-pair-determinant-transfer
+kind: conclusion
+title: ordinary pair-energy 的 determinant 下证书及 collar 限制
+claim: 实际 finite ferromagnetic current switching 给 Cov(σ_aσ_b,σ_uσ_v)≥|G_auG_bv−G_avG_bu|；保持原 independent profile smearing 后仍≥对应 smeared determinant，三个 pair-products 给第四响应的有效下证书。另一个 Newton-kernel radial 外源诊断使全部 outside-outside determinants 在 inner collar 消失，说明已有 propagator envelopes/分离本身不足；不是 Ising 反例或原 profile 的替换。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/parity-pair-determinant-transfer.md#four-source-partition
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md#2-four-distinct-marks-and-every-repeated-label-case
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-source-transport-review.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch43-sequential-path-response-certificate-review.md
+  note: The older defect review covers its original distinct-label object; the B43 review covers the reconstructed inequality including repeated labels.
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md
+  note: 后稿进一步用 actual Ising reflected geometry 在原 collar 获得 polynomial floor，不能由本 determinant 证书单独推。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: astra-l-matched-short-detour-information-payment
+kind: conclusion
+title: Matched and vacuum-side short queries have an original mean payment
+claim: With MC’s same stopped observation and genuine shortest alternate path, let K_D=log(1+t^(−(D+1))). The matched sector of detour at most D costs at most 2√M(4+K_D)ℓ_R and the vacuum-side sector at most K_Dℓ_R. Counting their union once gives [8√M+(2√M+1)K_D]δ_R (MC26–29). Choosing M=2,D=ceil(1/δ_R) makes this O(1); choosing D=ceil(log(1/δ_R)^α/δ_R), α<1, makes it o(log(1/δ_R)). These payments require no H-family upper estimate and do not bound unmatched or long-detour queries.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-matched-likelihood-censoring.md#6-paying-retained-matched-and-vacuum-side-queries
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p29-matched-likelihood-censoring.md
+  note: 'P29 MC: exactly the retained matched/vacuum-side union and stated cutoffs.'
+relation_list:
+- type: use
+  target_id: astra-l-matched-censor-retained-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-matched-likelihood-censoring.md#6-paying-retained-matched-and-vacuum-side-queries
+- type: use
+  target_id: astra-l-actual-detour-information-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-matched-likelihood-censoring.md#6-paying-retained-matched-and-vacuum-side-queries
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

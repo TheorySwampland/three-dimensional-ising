@@ -1,0 +1,17 @@
+id: u339-gap-positive-normalized-fourth-amplitude
+kind: question
+title: 原正归一化第四幅度
+claim: 原正归一化第四幅度仍未闭合。DGN也不支付SFA另一个R³B/λ²项；本批局部改权与初始归一化结果尚未给原三维临界非Gaussian极限所需的正幅度。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-49.md#6-下一段真实缺口
+topic_list:
+- moment
+relation_list:
+- type: refer
+  target_id: u339-gaussian-full-tensor-port-normalization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-49.md#6-下一段真实缺口
+  note: DGN支付的是原Gaussian完整初始张量的确定性归一系数，不是正第四幅度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

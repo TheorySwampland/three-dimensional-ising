@@ -1,0 +1,28 @@
+id: u332-l-microscopic-response-floor
+kind: conclusion
+title: A microscopic lower bound on the actual response
+claim: For the actual root mean m₀(u)=E_(β,b^(u))σ₀, finite energy gives 0≤m₀(u)≤tanh(u/√C_R+6β). Retaining the actual y=0 term gives S_R(u)≥(1−m₀(u)²)/λ_R≥λ_R^(−1)sech²(u/√C_R+6β) (MO6). Integrating yields I_R≥(1−tanh(6β))√C_R/λ_R (MO7). Both sides are finite. The coefficient is 1/λ_R; multiplying it by χ_β would be unjustified. At the original critical Gaussian scales the full-amplitude lower certificate is at least c√R, and the optimized scalar small-loss certificate also diverges. Deleting any fixed finite endpoint set and fixed finite collection of complete components does not remove this obstruction. This does not prove divergence of the true inverse-loss moment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md#2-a-lower-bound-on-the-actual-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md#3-growth-on-the-original-all-real-scale-tail
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md#4-amplitude-optimization-retains-a-microscopic-floor
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md#5-fixed-finite-sector-removal-does-not-repair-the-obstruction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md#a-microscopic-obstruction-in-the-actual-localized-response-integral
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-actual-localized-response-microscopic-obstruction.md
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md
+  note: CP 仅用于识别真实逆损失矩之上的响应证书；响应下界本身不依赖 CP。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-field-removal.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md#2-a-lower-bound-on-the-actual-response
+  note: 采用 GFR14、17、18 的原 Gaussian 源全尺度 W_R 与 λ_R 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

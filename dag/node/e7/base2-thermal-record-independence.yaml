@@ -1,0 +1,103 @@
+id: base2-thermal-record-independence
+kind: conclusion
+title: Thermal-record independence on the Gaussian subsequence
+claim: |-
+  Retain the actual infinite-volume free critical Ising state \(P_c\), the hypotheses, and the Gaussian subsequence of [the native energy theorem](native-energy-independence.md#hypothesis-and-statement):
+  \[
+   c(1+|z|)^{-p}\le G_c(z)\le C(1+|z|)^{-p},
+   \qquad 1<p<\frac32,\qquad \chi_N=N^{3-p},
+   \qquad
+   \Phi_N(f)=\frac{\sum_x f(x/N)\sigma_x}{\sqrt{N^3\chi_N}}
+   \ \Longrightarrow\ \Phi.
+   \tag{1}
+  \]
+  Here \(\Phi\) is centered Gaussian. The lower power assumption may be replaced by the positive-source variance lower bounds in the native theorem. The power and Gaussian branch remain hypotheses.
+
+  Let \(b_N^1,\ldots,b_N^k\) be a fixed finite family of deterministic bond-profile sequences, and put
+  \[
+   E_N^j=\frac1{\chi_N}\sum_{e=uv}b_{N,e}^j
+                [\sigma_u\sigma_v-G_c(u-v)],
+   \qquad \mathbf E_N=(E_N^1,\ldots,E_N^k).
+   \tag{2}
+  \]
+  The energy centering is always the original critical one. Each profile has a common bounded amplitude and either support in a fixed macroscopic box or the bound
+  \[
+   |b_{N,\{x,x+e_\nu\}}^j|
+         \le B(1+|x|/N)^{-m},\qquad m>3.
+   \tag{3}
+  \]
+  The profiles may depend on \(N\), need not be smooth, and may have either sign. At each \(N\), the decaying-profile sums are absolutely convergent.
+
+  For one fixed bounded bulk region \(I\), observe the complete finite vector
+  \[
+   Y_{N,x}=a_{N,x}\sigma_x+\xi_x,\qquad x\in I_N\subseteq NI\cap\mathbb Z^3,
+   \qquad 0\le a_{N,x}\le A\chi_N^{-1/2},
+   \tag{4}
+  \]
+  where the \(\xi_x\) are independent standard Gaussians, independent of the spins. The region and \(A<\infty\) are fixed as \(N\to\infty\). In particular \(a_{N,x}=\sqrt{\alpha g(x/N)/\chi_N}\), for bounded nonnegative \(g\) and fixed finite \(\alpha\), is allowed. Every microscopic coordinate in (4) is retained.
+
+  For each polynomial \(P:\mathbb R^k\to\mathbb R\) and every finite \(q\ge1\),
+  \[
+   \boxed{\quad
+   \left\|E_c[P(\mathbf E_N)\mid Y_N]
+                     -E_cP(\mathbf E_N)\right\|_{L^q(P_c^Y)}
+         \longrightarrow0.
+   \quad}
+   \tag{5}
+  \]
+  In particular, each critically centered energy score has conditional mean tending to zero in \(L^2\). More generally, for every \(1\le r<\infty\),
+  \[
+   \boxed{\quad
+   E_{P_c^Y} W_r^r\!\left(
+         \mathcal L_c(\mathbf E_N\mid Y_N),\,
+         \mathcal L_c(\mathbf E_N)\right)\longrightarrow0.
+   \quad}
+   \tag{6}
+  \]
+  No convergence or uniqueness of the energy marginal itself is required.
+
+  There is also a direct likelihood conclusion. For any nonnegative profile \(b_N\) in this class and every fixed \(t\ge0\), let \(E_N=Z_N(b_N)\), \(Z_N(t)=E_ce^{-tE_N}\), and let \(P_{N,t}\) be the actual free state at couplings
+  \[
+   K_{N,e}=\beta_c-\frac{t b_{N,e}}{\chi_N}.
+  \]
+  For all sufficiently large \(N\) these are ferromagnetic. Its output law under the unchanged observation channel satisfies
+  \[
+   \frac{dP_{N,t}^Y}{dP_c^Y}
+     =\frac{E_c[e^{-tE_N}\mid Y_N]}{Z_N(t)}
+     \longrightarrow1
+         \quad\hbox{in every finite }L^q(P_c^Y).
+   \tag{7}
+  \]
+  The parameters \(t\), \(A\), the number of profiles, and their common bounds are held fixed. The theorem also permits arbitrary deterministic arrays in (4) within that bound; it does not allow \(A=A_N\to\infty\).
+
+  For signed profiles there is a bounded-radius counterpart. If \(E_c\exp(\eta\sum_j|E_N^j|)\le C\), then for fixed \(\boldsymbol\lambda\in\mathbb R^k\) and \(1\le q<\infty\) with \(q\|\boldsymbol\lambda\|_\infty<\eta\),
+  \[
+   \frac{E_c[e^{\boldsymbol\lambda\cdot\mathbf E_N}\mid Y_N]}
+              {E_c e^{\boldsymbol\lambda\cdot\mathbf E_N}}
+         \longrightarrow1\quad\hbox{in }L^q(P_c^Y).
+  \]
+  This is the actual output likelihood for \(K_{N,e}=\beta_c+\chi_N^{-1}\sum_j\lambda_jb_{N,e}^j\), eventually ferromagnetic. Thus sufficiently small signed thermal changes also become invisible in output total variation. The radius decreases with \(q\); every finite \(q\) at one arbitrary fixed heating parameter is not asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-noisy-record.md#statement
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/thermal-noisy-record-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-noisy-record.md#actual-cooled-covariance
+  note: 采用真实弱化保留 Gaussian 场矩及能量指数矩。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-noisy-record.md#complete-output-comparison
+  note: 采用原/真实冷却两种原对角信号的全输出 matched-Hessian 比较。
+- type: refer
+  target_id: base2-thermal-noisy-reconstruction
+  note: 增长 α_N/N^p 的重建属于另一个极限范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

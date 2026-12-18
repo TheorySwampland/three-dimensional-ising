@@ -1,0 +1,26 @@
+id: u333-fa-binder-matched-output
+kind: conclusion
+title: Binder-sensitive density bound for the complete matched Gaussian output
+claim: For the original infinite critical free Ising state on exactly the SQ list, let p_R,α be the complete output Y_x=√(αw_x/λ)σ_x+Z_x and Q_R,α=N(0,I+√SG√S) its covariance-matched reference on the same countable coordinates. For each fixed integer m≥2 and 0<α≤α₀, BD3 gives χ²(p_R,α‖Q_R,α)≤C_mα⁴δ^{1/(m+1)}+Cα³3^{−(2m+1)}. Thus sup_{0<α≤α₀}χ²→0 on every Binder-vanishing subsequence of the same SQ list. This does not concern the unsmoothed spin law, erasure law in TV, or a boundary-plane experiment with another precision. On that same Binder-vanishing SQ branch the complete countable outputs converge uniformly over 0<α≤α₀ also in total variation and both directions of relative entropy. This does not identify latent-target posterior sufficiency.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-output-density.md#bd1-statement-same-scale-and-same-law
+source_label: BD1
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-binder-sensitive-output-density.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-output-density.md#bd1-statement-same-scale-and-same-law
+  note: FO20 的绝对 cumulant 质量和 FO10–16 的固定阶几何高可积性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-output-density.md#bd1-statement-same-scale-and-same-law
+  note: MG 的完整匹配密度正/逆矩及较强观察的三角迹界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

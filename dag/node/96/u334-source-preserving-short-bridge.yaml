@@ -1,0 +1,21 @@
+id: u334-source-preserving-short-bridge
+kind: conclusion
+title: A source-preserving short-bridge lemma
+claim: For independent finite currents with k_e≥k_*>0, take deterministic edge-disjoint candidate paths of at most L edges. Let m_ext count paths whose endpoints are connected to the marked roots after all candidate edges are removed. With q_*=1−sech k_*, P^{A,B}(x↔y)≥E[1−(1−q_*^L)^{m_ext}]≥[1−(1−q_*^L)^m]P(m_ext≥m). All changes preserve original source parity. A candidate family may be selected by independent vacuum currents before conditioning. The augmented infinite-overlap theorem does not presently establish a scale-uniform positive probability of external certification at physical scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/augmentation-transfer.md#7-a-source-preserving-short-bridge-lemma
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-augmentation-transfer.md
+relation_list:
+- type: assume
+  target_id: u334-gap-certified-short-bridge-probability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/augmentation-transfer.md#7-a-source-preserving-short-bridge-lemma
+  note: 要获得宏观正响应，仍需固定 L 的 externally certified 短桥有尺度统一正概率。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

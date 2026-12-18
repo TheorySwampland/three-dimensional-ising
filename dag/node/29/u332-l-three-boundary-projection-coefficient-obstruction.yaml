@@ -1,0 +1,22 @@
+id: u332-l-three-boundary-projection-coefficient-obstruction
+kind: conclusion
+title: Three source-boundary vertices can break the positive coefficient premise
+claim: On the stated six-vertex induced cubic tree with edges bc,ca,bx,by,az at one β>0, take A={a,x,y,z} and absent pair probe a,b. Summing c gives E[σ_aσ_b|σ_A]=σ_a tanh(hσ_a+βσ_x+βσ_y), h=½log cosh(2β)>0. Its unique multilinear coefficient of σ_xσ_y is −sinh(2h)sinh²(2β)/{[cosh(2h)+cosh(4β)][cosh(2h)+1]}<0. Every source configuration has positive probability, so no alternative almost-sure positive quadratic representation repairs this coefficient. This refutes the two-boundary coefficient premise when extended this way to three boundaries; it does not refute TB2, which the tree theorem proves by a separate leaf argument.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md#2-a-positive-quadratic-conditional-projection-is-sufficient
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/two-boundary-formation/three-boundary-positive-quadratic-projection-obstruction.md#3-a-strictly-negative-physical-pair-coefficient
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md
+  note: Complete unchanged TB v1 received independent PASS and actual author acceptance. Arbitrary probes on unicycles, edge probes on two-cycle blocks, and fixed ℓ¹ countable passage have distinct stated scopes.
+relation_list:
+- type: refer
+  target_id: u332-l-two-boundary-positive-projection-recursion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/two-boundary-projection-unicycle-recursion-and-bicyclic-block-laplace.md#2-a-positive-quadratic-conditional-projection-is-sufficient
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

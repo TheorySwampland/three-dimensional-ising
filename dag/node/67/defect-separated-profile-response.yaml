@@ -1,0 +1,29 @@
+id: defect-separated-profile-response
+kind: conclusion
+title: Uniform signed-amplitude factorization for separated energy profiles
+claim: For two nonzero nonnegative finite disjoint rung profiles in the actual straight critical state, normalize X,Y by b_E times each profile’s ℓ² norm. Let 0<r̄<1 bound Cov(X,Y), R=log(1/r̄), and δ=max{||T_w||,||T_v||} for the weighted kernels (7). If R→∞ and Rδ²→0, then the mixed logarithm tends uniformly to zero and the connected partition ratio to one on t²+s²≤c²R for every c<1/√2. Both errors are O(r̄^(1−√2c−ζ)) for 0<ζ<1−√2c, allowing independent signs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/separated-profile-response.md#uniform-amplitude-window
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/separated-profile-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/separated-profile-response.md#uniform-amplitude-window
+  note: Gaussian bilinear moment comparator。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-segment-amplitude.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/separated-profile-response.md#uniform-amplitude-window
+  note: 能量凸序与规范 b_E。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/separated-profile-response.md#uniform-amplitude-window
+  note: 原 endpoint 能量 inverse-square covariance。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

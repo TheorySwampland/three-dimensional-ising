@@ -1,0 +1,18 @@
+id: base3-native-instability-entropy
+kind: conclusion
+title: Macroscopic translation with the original normalizer
+claim: For the actual auxiliary law and a finitely supported shift tv, relative entropy is t²〈v,C_λv〉/2−Σ_xE[log cosh(φ_x+tv_x)−log cosh φ_x]. At a fixed representation with δ_λ>0 and v_{N,x}=N^(−Δ)f(x/N), p=2Δ∈(1,3/2), it equals δ_λt²N^(3−p)∫f²/2−a₄,λt⁴N^(3−2p)∫f⁴/24+o(1). The quartic correction is negative and diverges; the positive quadratic cost has strictly larger order. Under the unchanged auxiliary law ν_λ, put L_j(h)=Σ_xh_x^j(log cosh)^(j)(φ_x) for a finitely supported source h, and a_(4,λ)=E_νλ(log cosh)⁽⁴⁾(φ₀). The actual magnetic normalizer is E_μe^(h·σ)=E_νλ exp(Σ_x[log cosh(φ_x+h_x)−log cosh φ_x]). Its fourth cumulant equals a_(4,λ)Σ_xh_x⁴+4Cov(L₁,L₃)+3Var(L₂)+6κ(L₁,L₁,L₂)+κ₄(L₁). For h≥0 the four connected terms are at most −a_(4,λ)Σ_xh_x⁴. This retains the exact magnetic normalizer and explains a required cancellation; it neither determines an effective quartic coupling nor gives a positive original fourth-deficit floor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-instability.md#a-macroscopic-translation-with-the-original-normalizer
+- research/critical-3d-ising-conformal-limit-3/work/native-instability.md#what-the-calculation-does-and-does-not-convert
+topic_list:
+- information
+relation_list:
+- type: use
+  target_id: base3-native-instability-quartic
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-instability.md#a-macroscopic-translation-with-the-original-normalizer
+  note: 使用固定表示的 q_λ、a₄,λ 与其符号。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

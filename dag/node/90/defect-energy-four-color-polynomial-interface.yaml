@@ -1,0 +1,18 @@
+id: defect-energy-four-color-polynomial-interface
+kind: conclusion
+title: Signed energy domination has an exact grouped four-color polynomial criterion
+claim: For J=|κ|, η=sgn κ and r_e=(e^(2J_e)−1)/2, let F_A^η(r)=2^(−|V|)∑_σσ_A∏_{e=ij}[1+r_e(1+η_eσ_iσ_j)]. With T={x,y,u,v}, define Q_ε=(F_∅^η)²(F_xu^+F_yv^++F_xv^+F_yu^+)+ε(F_∅^+)²(F_T^ηF_∅^η−F_xy^ηF_uv^η). The coefficient-one signed energy product bound is equivalent to Q_±≥0 on the nonnegative orthant. Each edge degree is at most four, and the source gives its exact grouped four-color coefficient sum with cycle-rank weights and signed balancedness/source characters. Coefficientwise positivity is stronger than the equivalent pointwise criterion. A fixed coloring on two disconnected edges has bracket −1 although the full polynomial is zero, so positivity cannot be imposed coloring by coloring. The later clock theorem proves pointwise positivity; no coefficientwise theorem is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface.md#exact-fk-polynomial
+- research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface.md#pointwise-polynomial-criterion
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/energy-four-replica-interface-review.md
+  note: The independent review certifies the algebraic interface and local obstruction; it does not certify the general comparisons, which this source explicitly attributes to the later clock theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: astra-e-bridge-gram-positivity
+kind: conclusion
+title: The rooted Gram condition gives a positive bridge increment
+claim: For two finite rooted ferromagnetic components with Gram-admissible source profiles U_i≥0 and Δ_i=4m_iU_i−C_i²≥0, joining their roots by a bridge of tangent t gives F_H−F₁−F₂≥2t(1−t)²(1+t)m₁²m₂²≥0. Zero source potentials are treated without division. This compares with the disconnected background; it does not establish monotonicity between arbitrary positive bridge strengths. Nonnegative source loading at the root and transport of the root over a fresh source-free edge preserve the stated Gram condition. The comparison does not cover adding an edge in an already connected background.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md#3-a-positive-bridge-increment-from-the-rooted-gram-condition
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md#bridge-response-positivity-transport-without-an-edge-monotonicity-premise
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md#4-root-loading-and-root-transport-preserve-the-certificate
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md
+  note: Finite spin/current checks and replay of the inherited cube certificate.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/articulation-current-transfer.md#1-definitions-and-the-root-polynomial
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md#3-a-positive-bridge-increment-from-the-rooted-gram-condition
+  note: 采用已得 root profile exact identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u338-nonlinear-prediction-entropy-response
+kind: conclusion
+title: Nonlinear regression, relative Fisher information, and signed entropy response
+claim: Under NI1–3, a second fixed source vector W dominated by the same r satisfies E|E[W|U]−E[WXᵀ]Σ^{−1}U|²≤K d², and the spatial relative Fisher information is at most Kd², d=min(1,Δ_h) (NI9). If the true source path is locally C¹ in ℓ¹ and r_t also dominates its velocity V, the entropy derivative is the exact pairing of the nonlinear velocity regression residual with the relative score, hence |∂_t E_D^+(X_t)|≤K d_t² (NI10–11). Its quartic expansion retains the actual covariance drift (NI12–13).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md#1-exact-measures-normalization-and-statements
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md#9-complete-finite-schwartz-vectors-and-the-remaining-scale-gap
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-information-response-batch-14.md
+relation_list:
+- type: use
+  target_id: u338-joint-moving-covariance-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md#9-complete-finite-schwartz-vectors-and-the-remaining-scale-gap
+  note: NI63 uses JI30–31 to cover fixed finite real Schwartz vectors and their true velocities at every real scale.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

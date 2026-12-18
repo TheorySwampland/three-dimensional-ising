@@ -1,0 +1,26 @@
+id: u337-pk-joint-trace-kernel-limit
+kind: conclusion
+title: 条件核与固定光滑 trace 的联合 Gaussian 极限
+claim: 在 H2＋G 下，固定有限离面源族及有限实 Schwartz 平面测试向量 Y_a，有 (M_a,Y_a)⇒(N(G,V−C),Y)、(m_a,Y_a)⇒(G,Y)。其中 (G,Y) 联合中心 Gaussian，covariance 为 [[C,A],[Aᵀ,S]]，A 是原 bulk/trace covariance 极限，S 为 trace covariance；likelihood 坐标也在每个固定 Cᵏ(K_T) 中联合收敛。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#9-固定光滑迹的联合极限与独立-gaussian-余量
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
+  note: 冻结 v1 的 PK-F；固定有限 trace 坐标。
+relation_list:
+- type: use
+  target_id: u337-e-joint-bulk-plane-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#9-固定光滑迹的联合极限与独立-gaussian-余量
+  note: PK44–PK47 明确采用 BS4 的原 bulk/固定 trace 联合 Gaussian 极限。
+- type: use
+  target_id: u337-pk-original-kernel-multipage-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#9-固定光滑迹的联合极限与独立-gaussian-余量
+  note: PK-F 使用已识别的 PK27 条件核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

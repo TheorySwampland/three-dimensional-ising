@@ -1,0 +1,23 @@
+id: base3-angular-subquadratic-information-gap
+kind: question
+title: Subquadratic information for the combined native angular score
+claim: For the compactified candidate with the stated Riesz covariance and full-law similarity invariance, fixed ε>0 and complete degree-L harmonics, prove liminf_{L→∞}L^(−2)limsup_{a→0}I_{a,L}=0. Even a subquadratic subsequence suffices by the proved quadratic alternative. The microscopic scalar and transport terms must be combined before the mesh and physical-cutoff limits; each separate squared posterior norm already has a positive L² lower bound. No bound improving the covariance estimate O(L⁵) for the combined score is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#remaining-estimate
+- research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#a-quadratic-lower-bound-from-one-fixed-defect
+- research/critical-3d-ising-conformal-limit-3/work/angular-cancellation.md#what-this-excludes
+topic_list:
+- conformal
+relation_list:
+- type: refer
+  target_id: base3-angular-posterior-quadratic
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#remaining-estimate
+  note: Related proved criterion or differently scoped existing obligation; this link does not assert closure or identical hypotheses.
+- type: refer
+  target_id: base3-angular-posterior-separate
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#remaining-estimate
+  note: Related proved criterion or differently scoped existing obligation; this link does not assert closure or identical hypotheses.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u3310-critical-endpoint-stieltjes-restoration
+kind: conclusion
+title: Endpoint-pair Stieltjes response is equivalent to the full-cut limit
+claim: For each endpoint pair, the actual retained loss satisfies d_xy(u)=∫_(0,u]e^{−c_xy(u−s)}dI_xy(s), with positive atomless response measure dI_xy and actual two-point capacity c_xy. For every fixed nonnegative summable source, e^{−2u/γ}F_w(u)≤d̄_w(u)≤F_w(u), where d̄_w is the limit of expected complete finite-window cut sums and F_w=I_w/V_w. The separate supremum outside expectation differs from F_w by at most 1−e^{−2u/γ}. No response density or monotonicity of the unweighted static loss is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-full-cut-restoration.md#7-resolve-the-true-response-by-endpoint-pairs
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch44-critical-full-cut-restoration-review.md
+relation_list:
+- type: use
+  target_id: u3310-obstacle-retained-response-measure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-full-cut-restoration.md#7-resolve-the-true-response-by-endpoint-pairs
+  note: ORM3/17/20 supply the actual continuous cumulative retained-response measure and endpoint split.
+- type: use
+  target_id: u3310-exact-full-cut-restoration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-full-cut-restoration.md#7-resolve-the-true-response-by-endpoint-pairs
+  note: The true finite-window sum is the complete-restoration quantity carried through the fixed-source limit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

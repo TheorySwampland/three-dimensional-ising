@@ -1,0 +1,25 @@
+id: defect-junction-plane-response
+kind: conclusion
+title: junction 每个深度平面的精确响应质量
+claim: 在物理折叠坐标 α_{r,x,z}、X_1 下，实际 unit junction 正响应 R_r 满足 Σ_zR_r(x,z)=d_r(x)/s、Σ_{x,z}R_r=2G_c(0,2r+1,0)/s，s=sinh(2β_c)。横向尾由 critical plus magnetization 模数控制；式 (5)–(8) 是固定 junction 结论，不是 softened 参数积分。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-plane-response.md#fixed-junction-plane-sum
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-plane-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-plane-response.md#fixed-junction-plane-sum
+  note: 使用有限 relocation density 及正 susceptibility。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-plane-response.md#fixed-junction-plane-sum
+  note: 使用两端 profile 及其横向 telescope。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

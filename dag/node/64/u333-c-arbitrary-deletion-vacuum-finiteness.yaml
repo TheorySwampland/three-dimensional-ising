@@ -1,0 +1,25 @@
+id: u333-c-arbitrary-deletion-vacuum-finiteness
+kind: conclusion
+title: Vacuum finiteness on every critical retained graph
+claim: Let $H$ be any deterministic vertex/edge subgraph of the nearest-neighbor lattice $\mathbb Z^3$, with coupling $\beta_c$ on retained edges and free hole boundaries. The finite free integer-current laws have a unique local-count limit on $H$. Its independent pair satisfies $Q_H^{00}(C_x\not\subset\Lambda_L)\le m_L(x)^2$ (DV2). Thus every positive-union component is almost surely finite. For any fixed finite set of physical marks, complete two-color integer component records in $H_N$ converge in total variation to those under $Q_H^{00}$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md#1-statement-and-exact-laws
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md#4-integer-current-construction-and-the-infinite-event
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-pinning-and-deleted-domain-vacuum-finiteness.md
+relation_list:
+- type: use
+  target_id: u333-c-vacuum-boundary-set-hit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md#3-arbitrary-retained-inner-geometry
+- type: use
+  target_id: u333-o-uniform-critical-retained-spin-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md#4-integer-current-construction-and-the-infinite-event
+  note: 采用 UC 的原临界零 plus 磁化与任意 H 自由 spin 极限；保留先固定图/marks 后外盒再截断盒的次序。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u3310-odd-field-linearization
+kind: conclusion
+title: 条件均值与线性奇场的尖锐距离
+claim: 原临界态Ψ=E[Φ|O]与Ξ=2b_aΣ_(x∈O)σ_xf(ax)满足每个有限Lp的‖Ψ−Ξ‖p+‖Φ−Ξ‖p≤C|b_a|a⁻³ᐟ²；非零f的第一项L²有同阶正下界（RT13–14）。标量Ward外腿的重叠特征响应替换误差O(|b_a|a⁻³ᐟ²+b_a²a⁻⁴)。分离raw非对角剪切加权相位误差O(|b_a|a⁻²)，须完整端点与源有严格物理间隙。 在M下Ξ继承同阶统一矩，三种场的所有固定混合矩之差也趋零。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-transport-response.md#3-条件均值与线性奇场的全固定-lp-距离和-sharpness
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-retained-transport-response.md
+relation_list:
+- type: use
+  target_id: u3310-local-averaging-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-transport-response.md
+  note: RT2–4采用series-decoration的零总荷Gaussian domination。
+- type: use
+  target_id: u3310-third-normal-cubic-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-transport-response.md
+  note: RT18–19第三法向raw剪切预算采用ST8。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

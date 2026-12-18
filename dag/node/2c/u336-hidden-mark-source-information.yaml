@@ -1,0 +1,27 @@
+id: u336-hidden-mark-source-information
+kind: conclusion
+title: Constant information ceiling for the hidden-mark allocation source
+claim: For a finite free zero-field ferromagnet with finite nonnegative pair couplings and a nonzero nonnegative source, let μ be the allocation law and μ_A=fμ. With δ=(3C²−E X⁴)/(2C²)=1−E(fg), (8)–(10) give Var_μ f≤2−δ, D(μ_A‖μ)≤log(3−δ)≤log 3, E f^k≤(2k−1)!! for k≥2, and E exp(λf)≤(1−2λ)^(−1/2) for 0≤λ<1/2. The same holds for g. For different nonnegative smearings with C₁₂>0, (11) gives D(f₁₂μ‖μ)≤log(2+C₁₁C₂₂/C₁₂²), requiring a bounded correlation ratio for source-scale uniformity. The same fixed-source statements pass to the actual critical free state, with the finite source held fixed during the volume limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#constant-information-ceiling
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#normalization-and-delayed-mark
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#exact-passage-to-the-actual-critical-state
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-bridge-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#constant-information-ceiling
+  note: 原稿式 (9) 明确采用重复标签 Wick 支配。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#source-ledger
+  note: 临界全 allocation 分解采用该非渗流输入；不是直接交换条件期望与弱极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

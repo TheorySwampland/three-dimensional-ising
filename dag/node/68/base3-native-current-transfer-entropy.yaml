@@ -1,0 +1,21 @@
+id: base3-native-current-transfer-entropy
+kind: conclusion
+title: Exact cost of the replica perturbation
+claim: For the fixed replica perturbation dP_{N,r,z}=e^{zH_{N,r}}d(μ⊗μ)/Ξ_{N,r}(z), put u=zL_{N,r}. There are positive constants ε₀,κ,c,C depending only on f, its chosen plateau and the fixed pair-load constants such that δ_N(N/r)³≤ε₀ implies D(μ⊗μ||P_{N,r,z})=log Ξ_{N,r}(z)≥cu/δ_N²−C/δ_N for every z≥0. No source or pair coefficient is updated after tilting.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-current-transfer.md#exact-cost-of-the-replica-perturbation
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: base3-native-current-transfer-finite-field
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-transfer.md#exact-cost-of-the-replica-perturbation
+  note: 采用实际 finite magnetic trial law 与 matching
+- type: use
+  target_id: base3-gram-response-fisher
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-transfer.md#exact-cost-of-the-replica-perturbation
+  note: 采用 response normalization L_N,r
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

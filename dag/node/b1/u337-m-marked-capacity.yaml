@@ -1,0 +1,25 @@
+id: u337-m-marked-capacity
+kind: conclusion
+title: 条件实际源簇的 Riesz 容量与极限维数下界
+claim: 固定离平面正距离的非负光滑紧支源、H2 与 E_Delta，d*=3−2Delta。对每个 0<s<d*，实际源簇 C 的源部分 A_C 满足 E Cap_s(A_C)^−1≤C_s a^s，故 P(a^s Cap_s≤epsilon)≤C_s epsilon；端点只有 a^d* log(2/a) 成本。任意 mark 概率测度子列极限均各低阶 Riesz 能量可积、无原子，且同一满概率事件上支撑维数至少 d*；不主张极限唯一或维数上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-capacity.md#4-conditional-finite-mesh-capacity-bounds
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-capacity.md#5-subsequential-laws-of-the-mark-probability-measures
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-marked-source-capacity.md
+relation_list:
+- type: use
+  target_id: u337-m-marked-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-capacity.md#4-conditional-finite-mesh-capacity-bounds
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-capacity.md#4-conditional-finite-mesh-capacity-bounds
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

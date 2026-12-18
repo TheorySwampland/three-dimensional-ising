@@ -1,0 +1,21 @@
+id: u339-polynomial-zero-boundary-cost
+kind: conclusion
+title: An explicit polynomial boundary-cost threshold for zero transfer
+claim: For T≥√2, a finite free normalized first zero y₁,N,R^f≤T together with δ_{N,R}≤[10T⁴log(4T)]^{−1} implies K_N≥6/T⁴ and y₁,N≤T². A sufficient physical-radius condition is R/N≥max{L_f,10C_fT⁴log(4T)}. The transfer requires the finite zero bound and changes its radius from T to T².
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-boundary-transfer.md#3-explicit-polynomial-threshold
+topic_list:
+- lee-yang
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-04.md
+relation_list:
+- type: use
+  target_id: u339-physical-box-scalar-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-boundary-transfer.md#3-explicit-polynomial-threshold
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

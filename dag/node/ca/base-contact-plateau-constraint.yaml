@@ -1,0 +1,55 @@
+id: base-contact-plateau-constraint
+kind: conclusion
+title: Necessary plateau behavior for contact covariance
+claim: |-
+  If a sequence has pure-contact covariance \(\nu_{N_j}\to\delta_0\), convergence of cube masses gives, for every fixed \(r>0\),
+
+  \[
+  \frac{\chi_{\lfloor rN_j\rfloor}}{\chi_{N_j}}\longrightarrow1.
+  \tag{15}
+  \]
+
+  A sufficiently slow diagonal choice therefore yields \(A_j\to\infty\), with \(N_j/A_j\to\infty\), such that
+
+  \[
+  \frac{\chi_{\lfloor A_jN_j\rfloor}}
+  {\chi_{\lfloor N_j/A_j\rfloor}}\longrightarrow1.
+  \tag{16}
+  \]
+
+  There is no lower rate for this choice of \(A_j\). The strict susceptibility refinement and the infrared upper bound constrain its upper rate. More generally, if \(m\to\infty\), \(M\geq m\), and \(\chi_M\leq K\chi_m\) for a fixed \(K\), then
+
+  Moreover, every sequence converging to a covariance with a positive contact coefficient satisfies \(\chi_{N_j}/N_j^2\to0\). Indeed, if that coefficient is \(c>0\), then for every fixed \(r>0\),
+
+  \[
+  \liminf_j\frac{\chi_{\lfloor rN_j\rfloor}}{\chi_{N_j}}\geq c,
+  \qquad
+  \chi_{\lfloor rN_j\rfloor}\leq Cr^2N_j^2
+  \]
+
+  for large \(j\). Thus \(\limsup_j\chi_{N_j}/N_j^2\leq C'r^2/c\); let \(r\downarrow0\). In particular a white-noise sequence must obey
+
+  \[
+  N_j^{4/3}=o(\chi_{N_j}),\qquad
+  \chi_{N_j}=o(N_j^2).
+  \tag{19}
+  \]
+
+  These restrictions do not contradict the present lattice estimates. The theorem isolates eventual uniform growth under doubling as an exact missing input for contact exclusion. It proves neither that input nor uniqueness, regular variation, non-Gaussianity of every tangent, or full-field rotational invariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md#necessary-plateau-behavior
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md#necessary-plateau-behavior
+  note: 使用严格 χ_N/N^{4/3} 发散与 IR 上界限制平台。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: astra-e-gaussian-even-gap-window
+kind: conclusion
+title: An even spectral gap on one observation window bounds full information
+claim: For a finite sign-symmetric input and a target with even conditional mean, let λ_ev(s) be the Euclidean-gradient Poincaré gap on even functions of the complete Gaussian output law. If λ_ev(u)≥γ(u) almost everywhere on [s,T], then I_H(s)≤Var(H)exp{−∫_s^Tγ(u)du/u}. In particular a constant γ gives I_H(s)≤(s/T)^γVar(H). No gap hypothesis below s, global Hessian bound, or output log-concavity is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-spectral-gap-criterion.md#1-gaussian-observation-and-the-even-spectral-gap
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-spectral-gap-criterion.md#5-verification-and-scope
+  note: Finite filtering/gradient identities, source-posterior parity, odd linear projection, and constants/window algebra in (10)–(16); no large critical spectral gap is computed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

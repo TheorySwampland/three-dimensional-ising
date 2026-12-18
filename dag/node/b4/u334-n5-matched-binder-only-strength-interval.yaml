@@ -1,0 +1,28 @@
+id: u334-n5-matched-binder-only-strength-interval
+kind: conclusion
+title: The matched bound enlarges the Binder-only strength interval
+claim: Using the same-SQ native floor δ_R≥cR^(−1/2), the complete Gaussian and erasure gains of MF1 obey Δ/(α³V_R)≤Cδ_R^(2/3) throughout √(1+logR)R^(−2/3)≤α≤R^(−1/6). The deterministic schedule α_R=R^(−1/3)(1+logR)^(1/6) balances both errors at R^(−2/3)(1+logR)^(1/3)=o(δ_R^(2/3)). More generally Gaussian normalized gain vanishes if δ_R→0 and α_R→0; erasure also needs α_RR/√(1+logR)→∞. No positive gain or positive limiting deficit is obtained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/matched-cubic-complete-response.md#5-ordered-limits-and-an-enlarged-binder-only-interval
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/uniform-strength-binder-characterization.md#3-erasure-range-and-quantitative-subranges
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-matched-cubic-complete-response.md
+relation_list:
+- type: use
+  target_id: u334-n5-matched-complete-cubic-small-strength
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/matched-cubic-complete-response.md#5-ordered-limits-and-an-enlarged-binder-only-interval
+- type: use
+  target_id: u334-n5-same-sq-native-path-defect-floor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/matched-cubic-complete-response.md#5-ordered-limits-and-an-enlarged-binder-only-interval
+- type: refer
+  target_id: u334-n-binder-only-complete-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/matched-cubic-complete-response.md#5-ordered-limits-and-an-enlarged-binder-only-interval
+  note: MF12 enlarges the upper-strength endpoint by removing the older logarithmic tail loss while keeping the same source, SQ list and benchmarks.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

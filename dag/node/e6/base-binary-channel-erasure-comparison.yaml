@@ -1,0 +1,66 @@
+id: base-binary-channel-erasure-comparison
+kind: conclusion
+title: Symmetric observation is dominated by perfect reveal
+claim: |-
+  The following comparison uses no Ising assumption. Let \(X=(X_i)_{i\in D}\) have an arbitrary law on \(\{-1,1\}^D\), and let \(H\) be any square-integrable target jointly distributed with \(X\). Given the input, generate observations independently through binary-input channels. Their noise is also independent of \(H\) given \(X\).
+
+  For one channel, let \(k_+,k_-\) be its output densities relative to a common dominating measure, and set
+
+  \[
+  h=\frac{k_++k_-}{2},\qquad
+  \delta=\frac{k_+-k_-}{k_++k_-},\qquad
+  r=\int h\delta^2.
+  \tag{21}
+  \]
+
+  Assume the law of \(\delta\) under \(h\) is symmetric, as for every binary memoryless symmetric channel. Values on the zero-density set are immaterial. The scalar \(r\in[0,1]\) is the explained fraction for a uniform input.
+
+  An independent erasure channel that perfectly reveals \(X_i\) with probability \(r\) has exactly \(r\) times the perfect-reveal gain for every conditional prior. Replacing the site channels one at a time, conditioning on all other observations at each step, proves
+
+  \[
+  \boxed{
+  \operatorname{Var}(\mathbb E[H\mid(Y_i)_{i\in D}])
+  \le
+  \operatorname{Var}(\mathbb E[H\mid S,(X_i)_{i\in S}]),
+  }
+  \tag{23}
+  \]
+
+  where the sites of \(S\) are retained independently with their respective probabilities \(r_i\). The mask is observed and is independent of the entire input and target. No independence among the input coordinates and no bound on \(|D|\) is required.
+
+  For the homogeneous Gaussian channel \(Y_i=\sqrt\lambda X_i+Z_i\), with independent standard normal noise, the likelihood statistic is \(\delta(y)=\tanh(\sqrt\lambda y)\). Its uniform-input explained fraction obeys
+
+  \[
+  \begin{aligned}
+  r(\lambda)
+  &=\mathbb E\tanh^2(\lambda+\sqrt\lambda Z)
+  =\mathbb E\tanh(\lambda+\sqrt\lambda Z)\\
+  &\le\lambda,\qquad 0\le r(\lambda)\le1.
+  \end{aligned}
+  \tag{24}
+  \]
+
+  Apply (23) to \(X=\rho_D\), \(H=M^2\), and then (4) with \(s=r(\lambda)\). Whenever \(\lambda b_D<1\),
+
+  \[
+  \boxed{
+  \operatorname{Var}\left(\mathbb E\left[M^2\mid
+  (\sqrt\lambda\rho_u+Z_u)_{u\in D}\right]\right)
+  \le\frac{8\lambda^2b_D}{1-\lambda^2b_D^2}\,R_D(0).
+  }
+  \tag{25}
+  \]
+
+  In particular \(\lambda\mathcal B_D\le\alpha<1\) gives the right side \(8\lambda^2\mathcal B_D R_D(0)/(1-\alpha^2)\). The same posterior mean is obtained from the symmetric even target \((M^2+M'^2)/2\), by replica exchange. The channel comparison is valid on arbitrary graphs; the information estimate used after it is proved here only for the path class.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#symmetric-observation-is-dominated-by-perfect-reveal
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

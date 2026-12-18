@@ -1,0 +1,16 @@
+id: u333-fa-gaussian-output-logconcavity
+kind: conclusion
+title: Strong log-concavity of the actual Gaussian output
+claim: For the finite all-Gaussian experiment, with S=diag(s_i), the output density satisfies ∇²log p(y)=−I+S^{1/2}Cov_{h=√Sy}(σ_I)S^{1/2}. If κ_s=‖S^{1/2}G_IS^{1/2}‖, EG12 gives −I≼∇²log p(y)≼−(1−κ_s)I. Hence κ_s<1 implies uniformly strong log-concavity of the full output. This does not identify the prior as Gaussian or prove polynomial approximation or finite smooth-record sufficiency. The local-field DSS argument cannot automatically be applied after coarse linear compression introduces nonlocal quadratic spin terms.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md#7-a-structural-fact-about-gaussian-output-not-a-sufficiency-proof
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-posterior-energy-comparison.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

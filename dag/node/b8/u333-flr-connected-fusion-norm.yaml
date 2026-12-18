@@ -1,0 +1,21 @@
+id: u333-flr-connected-fusion-norm
+kind: conclusion
+title: Connected fusion dominates the Euclidean norm of the initial component responses
+claim: On a finite free zero-field graph with common $J>0$, nonnegative source and original variance $V$, fix a supported current sum $N$. Its unchanged colored physical kernel defines $b_N=\sum_Dq_DW_D^2$ and $r_i(N)=V^{-1}E[b_Nq_i]$ for each complete raw component, including zero-source-weight components. Let a nonempty finite collection $S$ be connected by original edges, and add positive even counts on those edges to obtain its one fused component in $N^+$. With $h_S(q_S)=E[b_N/V\mid q_S]$, FLR10 gives $r_S(N^+)\ge h_S(1_S)\ge\|h_S\|_2\ge(\sum_{i\in S}r_i(N)^2)^{1/2}$. This compares specified original kernels and preserves source parity; it does not replace the current sampling law or identify the probabilities of the different conditioning events.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/collective-root-fusion-original-kernel/author/collective-root-fusion-in-the-original-kernel.md#3-the-connected-fusion-inequality
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/collective-root-fusion-original-kernel/review/complete-independent-review.md#1-完整结论与对象
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/collective-root-fusion-original-kernel/author/collective-root-fusion-in-the-original-kernel.md#2-fixed-kernel-conventions-and-an-elementary-color-property
+  note: FLR3–5 retain RPF4’s original coefficients and the credited odd increasing color observable.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

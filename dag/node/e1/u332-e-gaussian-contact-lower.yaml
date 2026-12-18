@@ -1,0 +1,21 @@
+id: u332-e-gaussian-contact-lower
+kind: conclusion
+title: A quantitative Gaussian contact lower bound
+claim: For the actual Gaussian variance V_N and 𝒜_N=∑xw_N(x)², let H̄_N=V_N/𝒜_N, k_N=(1/2)∂log N log V_N and j_N=(1/2)∂log N log𝒜_N. At every sufficiently large real N, k_N−j_N≥cH̄_N/N²≥c′χ_⌊N⌋/N². Thus N²ᐟ³(k_N−j_N)→∞, equivalently N²ᐟ³(−E[T_NẎ_N])→∞ for the contact-normalized DLR score.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-contact-quantitative-lower-bound.md#1-result-and-definitions
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-contact-quantitative-lower-bound.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-contact-quantitative-lower-bound.md#1-result-and-definitions
+  note: §2 采用前稿的精确空间奇偶径向恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

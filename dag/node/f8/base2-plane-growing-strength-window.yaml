@@ -1,0 +1,71 @@
+id: base2-plane-growing-strength-window
+kind: conclusion
+title: The growing-strength window for loss and posterior errors
+claim: |-
+  The supremum is outside the expectation. Constants do not depend on \(T\). As elsewhere, the spatial estimates have the ordered finite-box interpretation: choose each finite deterministic \(T_R\) at fixed radius, take true free outer boxes first, and then let the selected radius grow along \(\delta_R\to0\). The finite identity (58) itself needs no critical or spatial hypothesis.
+
+  For \(T\ge1\), the large-horizon term in (59) is \(T^8\delta_R^{1/21}\). Hence the mean gap vanishes for \(T_R=o(\delta_R^{-1/168})\). An explicit rate is
+  \[
+  \boxed{
+  T_R=\delta_R^{-1/336},\qquad
+  \sup_{0\le s\le T_R}\bigl(E\ell_s-q_R(s)\bigr)
+  \le C\delta_R^{1/42}.
+  }
+  \tag{60}
+  \]
+  The exact prediction sandwich (26) now gives, separately,
+  \[
+  \boxed{
+  \sup_{0\le s\le T_R}\frac{H_s-P_s}{V}
+  \le C\delta_R^{1/42},\qquad
+  \sup_{0\le s\le T_R}\frac{E|m_s-\widehat U_s|^2}{V}
+  \le C\delta_R^{1/42}.
+  }
+  \tag{61}
+  \]
+  The corresponding positive cross-source correction follows by applying (59) to the sum source and using (28). These are direct mean-gap and posterior bounds. The following additional argument controls the actual random loss.
+
+  These estimates use the same ordered finite-box passage as (59). Thus the actual loss and its compensator converge uniformly in mean square on every interval \(T_R=o(\delta_R^{-1/168})\). At the explicit choice in (60),
+  \[
+  \boxed{
+  E\sup_{0\le t\le\delta_R^{-1/336}}|\ell_t-q_R(t)|^2
+  +E\sup_{0\le t\le\delta_R^{-1/336}}|\Lambda_t-q_R(t)|^2
+  \le C\delta_R^{1/63}.
+  }
+  \tag{65}
+  \]
+  The posterior bounds retain the sharper rate \(\delta_R^{1/42}\) in (61), since they follow directly from the mean gap.
+
+  Equation (57) controls the middle term. It does not control the difference between the integrated random ridge drift and the final deterministic bracketed term, uniformly in the selected radius. In particular, the backward ridge estimate grows with \(T\), and no estimate here permits \(T\to\infty\) uniformly. The supplement does not bound the full leakage (47), prove cumulative-loss saturation or full-plane recovery, or establish non-Gaussianity.
+
+  The earlier quantitative-strength-window statement gave T_R=o(δ_R^(−1/561)); the backward-ridge estimates displayed here improve that sufficient window to o(δ_R^(−1/168)). Both are retained with their original anchors and order of limits.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#quantitative-strength-window-2026-10-07
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#adapted-ridge-supplement-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-ridge-innovation
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  note: 使用后向 ridge 精确 gap identity (58) 与 predictable innovation bound。
+- type: use
+  target_id: base2-plane-trace-defect-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  note: 加强 trace 指数 1/7 进入 1/21 界。
+- type: use
+  target_id: base2-plane-revealed-spin-linear-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  note: 精确 sandwich (26) 将 mean gap 转为 posterior errors。
+- type: use
+  target_id: base2-plane-all-strength-scalar-variation
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  note: 式 (62),(64) 使用 scalar global bound。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

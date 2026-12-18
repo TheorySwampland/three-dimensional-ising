@@ -1,0 +1,37 @@
+id: astra-e-uniform-colored-critical-capture
+kind: conclusion
+title: Actual colored fragments uniformly capture every nonnegative critical source
+claim: In the critical infinite free state, for every nonzero w≥0 supported on Λ_N and R≥2N, let Q_R be the quadratic source mass of actual colored fragments using bonds inside D_R. Then 0≤1−EQ_R/v≤e_{N,R}(w)≤min{1,AN/(R−N)}. For R=LN this missing fraction tends to zero uniformly over all N and all such sources as L→∞. No bounded-weight or diffuse-support hypothesis is required. The adopted finite-coloring bracket gives fourth-defect error O((1+log L)/L). Actual-fragment recoloring also gives the stated L², finite-vector W₂, H^(−s) for s>3/2, and fixed mixed-moment errors. These statements retain the original normalizer and require neither a plus-boundary one-arm upper bound nor an assumed critical exponent. They do not identify the distinct stronger free-buffer comparison E Q_B≥v_B^f. The recolored pair need not be a free Ising pair or have independent replicas at finite L.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md#5-uniform-actual-critical-lattice-capture
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md#uniform-capture-by-the-actual-colored-fk-fragments
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md#6-the-finite-geometry-fourth-defect-and-field-approximations-now-have-their-missing-input
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-current-colored-capture.md
+  - research/critical-3d-ising-conformal-limit-2/msg/colored-fragment-capture-review.md#capture-and-critical-passage
+  note: Full coupling/capture proof was independently checked, retaining source-biased coloring, repeated marks and fixed-source exhaustion. This supplies approximation, not a positive meeting theorem.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md#3-source-tilted-currentoverlapcolored-coupling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md#5-uniform-actual-critical-lattice-capture
+  note: finite missing-connection bound先在fixed N,R通过free exhaustion。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md#5-uniform-actual-critical-lattice-capture
+  note: (16)明确采用 native escape bound(17)–(21)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md#5-uniform-actual-critical-lattice-capture
+  note: §6已有 geometric deficit bracket代入rho_L。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md#5-uniform-actual-critical-lattice-capture
+  note: §6已有 recoloring transport代入统一capture。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

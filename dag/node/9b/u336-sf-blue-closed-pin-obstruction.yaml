@@ -1,0 +1,24 @@
+id: u336-sf-blue-closed-pin-obstruction
+kind: conclusion
+title: 有限自由四点 path 的 blue closed-pin strong-FKG 反例
+claim: SF5–6：每个β>0的实际双 replica/blue coin四点自由path，令三连续边A,B,C，Cov(A,C|B=0)=−t³(1−t)²/[2(2−t)²]<0，all-other-edge opening probability随C增大严格下降。全外条件 finite energy不提供此单调性；本例不识别无限critical边际或 closed exterior 的条件 law，后者不等于删 spin 耦合。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-blue-fkg-boundary.md#3-the-exact-joint-probabilities
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch26-review-blue-fkg-boundary.md
+relation_list:
+- type: refer
+  target_id: u336-bt-ordinary-blue-tail
+  note: BT 证明避免 strong FKG，保持有效。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-blue-fkg-boundary.md#1-finite-graph-actual-law-and-claim
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-blue-fkg-boundary.md#3-the-exact-joint-probabilities
+  note: Strong FKG after conditioning ordinary blue edges to be closed, for the stated finite original-law class.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,65 @@
+id: base2-plane-clearing-rooted-variation
+kind: conclusion
+title: Finite variation bound
+claim: |-
+  **Theorem.** For every finite horizon \(\lambda\ge0\), set
+  \[
+  B_\lambda=\frac{2a\lambda}{3V^2}
+                   \sum_{z\in\Pi}F_H(z)U_H(z).
+  \]
+  Then
+  \[
+  \boxed{
+  E\mathcal Q_\lambda=E\mathcal M_\lambda^2
+  \le \min\{1,B_\lambda\}.
+  }
+  \tag{6}
+  \]
+  For each \(\varepsilon>0\), the following two bounds hold separately:
+  \[
+  \boxed{
+  P\!\left(\sup_{t\le\lambda}|\mathcal M_t|\ge\varepsilon\right),
+  \quad
+  P\!\left(\max_{0<t\le\lambda}\Delta\ell_t\ge\varepsilon\right)
+  \le\min\{1,B_\lambda/\varepsilon^2\}.
+  }
+  \tag{7}
+  \]
+  An empty jump maximum is zero. Also \(E\sup_{t\le\lambda}|\mathcal M_t|^2\le4\min\{1,B_\lambda\}\).
+
+  There is a direct postselection consequence. List the nonzero jumps through time \(\lambda\) as \(J_i=\Delta\ell_{t_i}\). For any random real coefficients \(c_i\), even chosen after seeing the whole history, with \(\sum_i c_i^2\le m\) pathwise,
+  \[
+  \boxed{
+  E\left|\sum_i c_iJ_i\right|
+  \le\sqrt{m\,E\mathcal Q_\lambda}
+  \le\sqrt{m\min\{1,B_\lambda\}}.
+  }
+  \tag{9}
+  \]
+  This is pathwise Cauchy--Schwarz followed by Jensen. Choosing \(c_i\) to be indicators covers any postselected collection of at most \(m\) jumps. The bound concerns their additive contributions in the actual clearing history. It does not identify those contributions with the variance loss from deleting their component union afresh without the preceding holes.
+
+  The underlying single rooted double-vacuum deletion identities are EΔV=F(z)² and E D′=D+6E(ΔV)²−4F(z)U(z), with E(ΔV)²≤2F(z)U(z)/3. In the selected critical-scale experiment, the displayed variation budget is O(λδ_R), and the postselected contribution bound is O(√(λmδ_R)). The compensator remains random; the result is about additive increments on the revealed history.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md#finite-variation-bound
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md#one-rooted-query
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md#selected-critical-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-batch-9-refresh.md#3-the-vacuum-clock-has-small-variation-but-a-random-compensator
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation-review.md
+relation_list:
+- type: use
+  target_id: base2-annealed-fourth-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md#one-rooted-query
+  note: 采用 coefficientwise mixed quartic contraction (8a)。
+- type: use
+  target_id: base2-plane-contact-selected-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md#selected-critical-scale
+  note: 采用 vacuum (27) 的原空间响应估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: astra-e-coordinate-softening-collision-laplace-comparison
+kind: conclusion
+title: Coordinate softening bounds the original collision Laplace transform
+claim: For a finite free zero-field pair ferromagnet J_e≥0, keep four nonnegative source weights fixed and Q_J=−κ₄(M₁,M₂,M₃,M₄)>0. On finite W with J_e>0, take0≤h_e<J_e, κ_e=−log(1−h_e/J_e), J′=J−h, and v_z=Σ_(e∈W,e∋z)J_e coth(J_e)κ_e. Under the original four-source collision-component vertex-set law ν_J, Q_J′/Q_J≥Eν exp[−Σ_(e∈W,e⊂K)2J_e coth(J_e)κ_e]≥Eν exp[−Σ_(z∈K)v_z] (SH5). For h_e=ta_e with a_e≥0, 0≤Σ_ea_e∂_Je log Q_J≤EνΣ_(e∈W,e⊂K)2a_e coth J_e (SH6). The degree-six critical bound6 cothβ_c EνN_R requires unit rates a_e=1. Fixed finite local windows pass to the unique critical state at fixed source scale; no growing-window interchange is made. The derivative is an upper response bound, so occupation lower bounds do not become lower endpoint responses.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-contact-b444-intake/intake-revised.md#4-coordinate-dependent-finite-extension-and-its-response-direction
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-contact-b444-intake/review-intake-revised.md#sh6-differentiation-has-the-response-upper-bound-direction
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-contact-b444-intake/review-intake-revised.md#scope-of-the-accepted-result
+  note: Nonauthor PASS SH1–SH9 on the revised manuscript after explicitly restricting the numerical uniform specialization to unit softening rates. The arbitrary-rate displayed formulas were unchanged.
+relation_list:
+- type: use
+  target_id: defect-signed-energy-product-ursell
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-contact-b444-intake/intake-revised.md#4-coordinate-dependent-finite-extension-and-its-response-direction
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

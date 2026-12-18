@@ -1,0 +1,21 @@
+id: u3310-single-deletion-neighbor-pair-equivalence
+kind: conclusion
+title: A true single deletion is equivalent to its neighbor-pair covariance budget
+claim: For an induced physical NN graph H at β_c, v∈H and a nonnegative source with z_v=0, put B_H(v;z)=Σ_{ {a,b}⊂N_H(v)}Cov_{H−v}(U_z²,σ_aσ_b). Then c_-B_H≤d_H(v;z)≤c_+B_H, with c_-=t²/(1+15t²+15t⁴+t⁶)>0 and c_+=t²(1+6t²+t⁴), t=tanhβ_c. Degrees zero or one give zero on both sides. The covariance uses the actual post-deletion graph and no unrelated-background response order.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-neighbor-pair-response-budget.md#3-exact-star-elimination-and-uniform-single-deletion-comparison
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch45-critical-neighbor-pair-response-budget-review.md
+relation_list:
+- type: use
+  target_id: u3310-even-product-pair-covariance-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-neighbor-pair-response-budget.md#3-exact-star-elimination-and-uniform-single-deletion-comparison
+  note: CP14's upper bound explicitly applies CP4 to the exact star-elimination expansion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

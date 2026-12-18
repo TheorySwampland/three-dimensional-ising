@@ -1,0 +1,21 @@
+id: base3-separator-information-information
+kind: conclusion
+title: How much information the separator record must retain
+claim: For a bounded nonnegative source normalized to variance one, put δ=(3−EX⁴)/2 and let B be the conditional free-domain variance budget. Both observed magnetic entropies are at most t²/2; their lower bounds are (1−B)t²/2−δt⁴/4 in the forward direction and (1−B)t²/2−δt⁴/12 in reverse. If B_N→0 and δ_Nt_N²→0, both equal (1+o(1))t_N²/2. For b=1−B>0 and δt²≤3b/2, the predictor event {Y>bt/4} distinguishes the actual separator laws with the exponential errors in (16). If b=1−B>0, t²≥8log(2)/b and δt²≤3b, then P(Y≥bt/8)≥exp(−2t²)/4, with the symmetric negative-tail counterpart. This original-law requirement can be exponentially rare; it is not a fixed positive-probability predictor floor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/separator-information.md#how-much-information-the-record-must-retain
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/current-route.md#leeyang-conversion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/separator-information.md#how-much-information-the-record-must-retain
+  note: 采用 weighted Lee–Yang product 与 fourth-defect derivative bounds
+- type: use
+  target_id: base3-separator-information-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/separator-information.md#how-much-information-the-record-must-retain
+  note: 采用 conditional entropy budget 与 chain rule
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

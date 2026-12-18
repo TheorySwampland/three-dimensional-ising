@@ -1,0 +1,29 @@
+id: u335-any-positive-probe-detector
+kind: conclusion
+title: 任意预定正探针的非 Gaussian 检测
+claim: 沿已有实际固定纯幂 law 子列，对任意预先固定的四个非零非负 Schwartz 测试函数，Φ 非 Gaussian 当且仅当 −κ₄(Φ(f₁),…,Φ(f₄))>0。探针可以支撑重叠，也可以预定为正负半空间内严格分离的几何。该结论无需额外全尺度幂上界或无接触输入；不产生统一正幅度、指定点构型的逐点严格性或锐平面检测结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#7-任意预定正探针的无额外假设检测
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-pair-fusion.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#6-完整连通密度及生成函数核对
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#7-任意预定正探针的无额外假设检测
+  note: 采用完整第四 connected 无接触。
+- type: use
+  target_id: u335-full-separated-analytic-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#7-任意预定正探针的无额外假设检测
+  note: 采用解析延拓。
+- type: use
+  target_id: u335-lee-yang-all-moment-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-transfer.md#7-任意预定正探针的无额外假设检测
+  note: 采用存在一个正探针的等价证书。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u338-local-contact-query-cost
+kind: conclusion
+title: Adaptive query bound for the local residual
+claim: For a deterministic real ℓ² array a and any admissible adaptive transcript U, ||E₀[R(a)|U]||₂² ≤ 2E₀Σ_{x∈A(U)} a_x²v_x ≤ 2||a||∞² E₀τ. The transcript includes the independent seed, queried sites, answers and stop information, and τ counts distinct queried sites. Repeated queries return the same spin. The corresponding vector-weight bound holds in Loewner order. The policy may use only its recorded past and independent seed. For local contact noise W_L(f), ||E[W_L(f)|U]||₂²≤2L^{-3}||f||∞²Eτ; every o(L³) adaptive record loses asymptotically its entire nonzero limiting variance (LE20–21). The conditional-mean noise field has weighted H^{-h} second moment ≤CL^{-3}Eτ (LE23). One random record with N=⌈L^{5/3}log(2+L)⌉ reconstructs the critical field in strong S′ and all fixed moments while its predicted contact field vanishes (LE24–25). No full conditional independence is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-equation-batch-09.md#3-adaptive-query-theorem-for-the-local-residual
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-equation-batch-09.md#4-distinct-costs-of-the-critical-field-and-its-contact-noise
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-equation-batch-09.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-equation-batch-09.md#2-previously-established-local-residual-structure
+  note: 采用既有残差协方差、强制性与局域结构。
+- type: use
+  target_id: u338-random-query-field-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-equation-batch-09.md#4-distinct-costs-of-the-critical-field-and-its-contact-noise
+  note: 比较原临界场的充分查询次数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

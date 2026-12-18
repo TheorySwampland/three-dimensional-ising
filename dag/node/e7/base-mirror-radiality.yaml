@@ -1,0 +1,39 @@
+id: base-mirror-radiality
+kind: conclusion
+title: Finite-mirror reflection positivity forces radiality
+claim: |-
+  Let \(F:\mathbb R^3\setminus\{0\}\to[0,\infty)\) be continuous and invariant under signed coordinate permutations. Suppose
+
+  \[
+  F(k)\le A|k|^{-2s},\qquad \frac12<s<1,
+  \tag{1}
+  \]
+
+  and that the covariance with spectral density \(F\) is reflection positive across all mirrors with normals
+
+  \[
+  e_i,\qquad (e_i\pm e_j)/\sqrt2.
+  \tag{2}
+  \]
+
+  Then \(F\) is rotationally invariant. If in addition it is homogeneous of degree \(-2s\), then
+
+  \[
+  F(k)=a|k|^{-2s},\qquad a\ge0.
+  \tag{3}
+  \]
+
+  Homogeneity is not needed for the rotational-invariance step; the global bound (1) is sufficient. No action, stress tensor, or continuum rotation symmetry enters the assumptions. For the specified critical lattice model, a nonzero full pure-power field limit with 1/2<Δ<1 verifies the spectral-density hypotheses and therefore has covariance B₀|x|^(−2Δ), B₀>0. The same conclusion only needs the nonzero full pure-power covariance limit with finite second moments. A single field normalization sets B₀=1; no higher-point rotation or special-conformal law follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/mirror-radiality.md#analytic-theorem
+- research/critical-3d-ising-conformal-limit/work/mirror-radiality.md#ising-implication
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/mirror-radiality.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

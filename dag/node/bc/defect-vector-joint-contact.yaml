@@ -1,0 +1,30 @@
+id: defect-vector-joint-contact
+kind: conclusion
+title: Joint two-component vector contact limit
+claim: For the fixed elementary vector in the canonical straight twist, Z_a^i=√a∑_kV_i(k)δ_(ak) converges jointly to independent real white noises of intensity χ=∑_(n∈Z)C(|n|), in H_(−3)×H_(−3) and the strong Schwartz dual. All component-labeled mixed moments converge to Wick pairings, every finite positive moment of the product Hilbert norm converges, and joint moment generating functions converge locally uniformly on the full complex parameter space, including fixed exponentially weighted polynomial moments.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md#joint-limit
+- research/critical-3d-ising-conformal-limit-defect/msg/vector-energy-bundle-interface.md#joint-distribution-consequence
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/vector-joint-contact-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md#joint-limit
+  note: 四 plaquette bond bundle 含同 slice 共端点，提供联合概率输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-distribution-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md#joint-limit
+  note: 采用产品 Hilbert 紧性与更强 H_-2 矩界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md#joint-limit
+  note: 采用 covariance sampling 定量界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

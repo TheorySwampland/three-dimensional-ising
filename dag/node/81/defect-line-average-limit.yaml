@@ -1,0 +1,74 @@
+id: defect-line-average-limit
+kind: conclusion
+title: Central limit theorem for one line component
+claim: |-
+  Fix one component \(i\in\{x,y\}\) of the straight critical twist vector, and write
+
+  \[
+  X_k=V_i(k),\qquad
+  v=\frac{\sinh(2\beta_c)}q,
+  \qquad
+  \chi_V=\sum_{n\in\mathbb Z}C(|n|).
+  \]
+
+  The folding and contact theorems prove
+
+  \[
+  0<\frac{v^2}{2}\le\chi_V
+  \le v^2\left(\frac12+\frac{2\pi^2K_{\rm IR}^2}{3}\right)<\infty.
+  \tag{1}
+  \]
+
+  Then
+
+  \[
+  \boxed{\quad
+  N^{-1/2}\sum_{k=1}^{N}X_k
+  \ \xrightarrow[N\to\infty]{\mathrm{law}}\
+  \mathcal N(0,\chi_V).
+  \quad}
+  \tag{2}
+  \]
+
+  More generally, for a real Schwartz function \(f\in\mathcal S(\mathbb R)\), define
+
+  \[
+  Y_a^{(i)}(f)=\sqrt a\sum_{k\in\mathbb Z}V_i(k)f(ak),
+  \qquad a\downarrow0.
+  \tag{3}
+  \]
+
+  For any fixed finite family of real Schwartz functions \(f_1,\ldots,f_m\),
+
+  \[
+  \boxed{\quad
+  (Y_a^{(i)}(f_1),\ldots,Y_a^{(i)}(f_m))
+  \ \xrightarrow{\mathrm{law}}\
+  \mathcal N_m\!\left(0,
+  \left[\chi_V\int_{\mathbb R}f_j(t)f_k(t)\,dt\right]_{j,k=1}^m\right).
+  \quad}
+  \tag{4}
+  \]
+
+  The component \(i\) is fixed throughout each assertion (4). The separate [all-order moment theorem](line-moment-bound.md) upgrades (4) to convergence of every mixed Schwartz moment, and the subsequent [distribution-space theorem](line-distribution-limit.md) proves scalar convergence in \(\mathcal S'(\mathbb R)\). A joint Gaussian law combining both vector components and a path-space functional invariance principle are not asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md#statement
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md#statement
+  note: 使用实际 spatial fold 的 association 与可和 covariance。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md#statement
+  note: 使用已确定的正 contact susceptibility。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

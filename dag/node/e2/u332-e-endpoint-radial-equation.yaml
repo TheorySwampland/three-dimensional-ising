@@ -1,0 +1,23 @@
+id: u332-e-endpoint-radial-equation
+kind: conclusion
+title: An exact radial equation with a remaining signed covariance
+claim: Along the actual Gaussian source path, the endpoint response satisfies m_N′=3(K_N−W_N)a_N/2−m_N(K_Na_N) (ER29). The exact scalar equation is δ_N″+2δ_N′=6D_{a,N}−4δ_N 𝔅_N+4Cov_{ν_N}(m_N,a_N²), with 𝔄_N=E_{ν_N}a_N² and 𝔅_N=E(X_N′)² (ER31). Equivalently δ_N″+2δ_N′+4δ_N(𝔄_N+𝔅_N)=6D_{a,N}+4E_{ν_N}[m_Na_N²]≥0 (ER32). No sign or logarithmic-scale integrability is assigned to the covariance; no convergent scale primitive is produced.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md#5-one-exact-source-weight-cancellation-and-the-remaining-signed-term
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-endpoint-resolvent-interface.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-frontier-review.md#endpoint-compression
+  note: The review explicitly checks the centered additive compression, endpoint resolvent/forcing and signed radial equation, and keeps the full-pair negative direction outside the protected additive subspace.
+relation_list:
+- type: use
+  target_id: u332-e-endpoint-resolvent-coordinate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md#5-one-exact-source-weight-cancellation-and-the-remaining-signed-term
+  note: ER24–31 使用正确端点权与校正子坐标。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

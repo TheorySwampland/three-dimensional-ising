@@ -1,0 +1,26 @@
+id: u333-fq-native-quadratic-gain
+kind: conclusion
+title: Gaussian 观察后原生硬记录的二次预测增益界
+claim: 有限零场铁磁 Ising、非负 X=Σb_iσ_i、原精度 q_i=b_i/λ，ρ=max_i E[Xσ_i]/λ 时，独立硬记录的额外预测能量满足 NG9：J_H(t)≤J_H(0)+ρ²t²V/(1+ρt)。原临界完整 Gaussian 及真正单 sourced-current marked odd component 给 J_nat,G(t)/V≤2δ−δ²+t²/(1+t)，每个固定实尺度及 t≥0；不控制 hit-weighted likelihood 或固定正强度的消失。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md#4-the-original-linear-regression-lower-bound-and-the-difference-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md#5-the-original-native-law-and-the-initial-defect
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md#1-finite-model-actual-calibration-and-the-weighted-schur-bound
+  note: 采用已有 posterior/DSS 能量包络。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-native-initial-magnetization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md#5-the-original-native-law-and-the-initial-defect
+  note: NPR/NI 的原生初始预算，保留单 sourced-current 律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

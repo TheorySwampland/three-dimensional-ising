@@ -1,0 +1,26 @@
+id: base3-cyclic-response-allocation
+kind: conclusion
+title: Critical conditional-defect allocation
+claim: For diffuse nonnegative sources, deleting then restoring all edges incident to a containing cube gives K_N=2Σw_x⁴+Σ_e ε_eR_e+Σ_e ε_eQ_e+3Σ_eL_e², where Q_e=6g_eA_e²/(1−g_e²) and R_e=(1−g_e²)(K_{e,+}−K_{e,−})/2 are nonnegative. Uniformly over deterministic orders, 0≤1−Σ_e ε_eR_e/K_N≤Cχ_N/(N³δ_N)→0. The contrasts carry the raw deficit but give no positive multiple of V_N² as a lower bound. A deterministic spanning-tree-first plaquette-fill order has a three-edge alternative path at every subsequent cyclic step, hence g_e≥t³ with t=tanh β_c. Its cyclic steps still carry [1−o(1)]V_N and [1−o(1)]K_N. This short-cycle bound does not provide the missing source-scale contrast quotient.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#critical-contrast-allocation
+- research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#a-plaquette-fill-after-a-spanning-tree
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: base3-cyclic-response-conditioning
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#critical-contrast-allocation
+  note: 使用 C_e 的正分解。
+- type: use
+  target_id: base3-collective-boundary
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#critical-contrast-allocation
+  note: 采用平方分配 ceiling。
+- type: use
+  target_id: base3-collective-response-tree-first
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#critical-contrast-allocation
+  note: 采用树优先路径的 O(N³) 起始阶段。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

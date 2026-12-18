@@ -1,0 +1,25 @@
+id: u336-bt-ordinary-blue-tail
+kind: conclusion
+title: 原零场 ordinary-blue 的显式 logarithmic arm 上界
+claim: BT2、BT10–13：原临界双 replica disagreement-blue 单色边际，θ_R≤C/√log(2+R)，a_{m,L}≤min{1,C(24m²+2)/√log(2+L−m)}。有限能量和原两点IR为输入，不需 blue strong FKG；给任意精度的明确外半径，代入 GS 得完整 finite-observation 半径，但无多项式 L/R 预算或正响应量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-ordinary-blue-logarithmic-tail.md#1-actual-law-and-result
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch26-review-blue-tail.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-ordinary-blue-logarithmic-tail.md
+  note: BT3–5 采用整合单色边际全外条件 finite energy 与先于 nonpercolation 的连接上界。
+- type: refer
+  target_id: u336-gs-gaussian-spatial-reveal
+  note: §7 只将该独立 blue-tail theorem 代入 GS，不使 GS 成为 arm 证明前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

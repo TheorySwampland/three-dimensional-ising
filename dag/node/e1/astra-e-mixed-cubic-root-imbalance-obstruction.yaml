@@ -1,0 +1,22 @@
+id: astra-e-mixed-cubic-root-imbalance-obstruction
+kind: conclusion
+title: A six-vertex ferromagnet violates the mixed cubic shortcut C≤AB
+claim: Take H edges 01,12,23,04,43,15,52 with tangents 1/10,1/10,1/2,9/10,9/10,9/10,9/10, induced D={0,1,2,3}, root0 and h₁=h₂=h₃=1,h₀=0. For C=aᵀQPb_* one has C−AB=4479910355133/249919960205000>0 and 1.09<C/(AB)<1.1. Thus η≤1 cannot be asserted on arbitrary nested domains. This does not refute the different desired full-domain triangle estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#4-a-finite-obstruction-to-c--ab
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#7-verification-boundary
+  note: Independent integer-spin and exact mixed-current parity/support oracles check sign moments, root mean, odd moments through seven, cubic and root-Schur bounds. A separate Wick-pairing oracle checks determinant-resolvent coefficients through degree five; the six-vertex violation is exact rational.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#4-a-finite-obstruction-to-c--ab
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#4-a-finite-obstruction-to-c--ab
+  note: Dropping mixed root imbalance by asserting C≤AB or η≤1 uniformly over nested domains.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

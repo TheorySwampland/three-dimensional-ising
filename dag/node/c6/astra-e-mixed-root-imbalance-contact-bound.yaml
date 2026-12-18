@@ -1,0 +1,21 @@
+id: astra-e-mixed-root-imbalance-contact-bound
+kind: conclusion
+title: Mixed contact has a bubble bound with an explicit root-imbalance cost
+claim: For A=EZ>0 in the same restricted mixed-domain experiment, P(Z>0)≥tA/[2log(4F′(t)/A)] for every admissible t>0. With η=√[(aᵀQa)(b_*ᵀPb_*)/B]/A, P(Z>0)≥A/[4√B log(8(1+η))]. One has η≤√B/A; η≤1 is valid when D=H but not generally for nested domains. A=0 contributes zero. This bound and the earlier full-H-bubble bound need not dominate one another.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#3-contact-bounds-without-deleting-the-root-dependence
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#7-verification-boundary
+  note: Independent integer-spin and exact mixed-current parity/support oracles check sign moments, root mean, odd moments through seven, cubic and root-Schur bounds. A separate Wick-pairing oracle checks determinant-resolvent coefficients through degree five; the six-vertex violation is exact rational.
+relation_list:
+- type: use
+  target_id: astra-e-mixed-rooted-determinant-resolvent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#3-contact-bounds-without-deleting-the-root-dependence
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u338-root-mass-velocity
+kind: conclusion
+title: Comparison of root-variance and incoming-variance measures
+claim: For every real scale L ≥ 2, every real center and every Borel f:[0,K]→[0,1], c(Π_t(f)−CL⁻³)_+^(5/3) ≤ Ω_t(f) ≤ CΠ_t(f)log(e/Π_t(f)). At finite scale Ω_t is absolutely continuous with respect to Π_t and its density has a uniform exponential moment. Every simultaneous critical limiting pair obeys the same inequalities without the lattice correction, hence the measures are mutually absolutely continuous, have the same closed support, and have zero atoms that vanish together. For 0≤w_j≤1 fixed, m_w is locally absolutely continuous and −2C_ψm_w≤m_w′≤Cm_w log(M/m_w), with the corresponding absolute bound (SV29). Thus e^{−2C_ψh}m_w(t)≤m_w(t+h)≤M[m_w(t)/M]^{e^{−Ch}} (SV30). Individual roots have the relative logarithmic estimate SV31. The constants are uniform in the root weights and permit changing centers between compared intervals, while each interval holds its center fixed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-velocity-batch-10.md#5-quantitative-comparison-of-the-two-root-probabilities
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-velocity-batch-10.md#theorem-sv4-logarithmic-relative-velocity-and-bounded-ratio-propagation
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-source-velocity-batch-10.md
+relation_list:
+- type: use
+  target_id: u338-ordered-root-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-velocity-batch-10.md#1-original-model-and-precise-inherited-input
+  note: 明确采用 RD09 源序、根尺度齐次性及完整速度预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/capacity-record-batch-08.md#4-a-uniform-original-two-point-response-including-all-signed-schwartz-probes
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-velocity-batch-10.md#1-original-model-and-precise-inherited-input
+  note: 采用原二点卷积和有号 Schwartz 包络。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

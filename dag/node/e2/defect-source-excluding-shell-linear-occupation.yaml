@@ -1,0 +1,23 @@
+id: defect-source-excluding-shell-linear-occupation
+kind: conclusion
+title: A source-excluding shell forces linear conditional occupation
+claim: For the actual critical free state and the same four fixed nonnegative smooth sources, take a radial first source supported inside radius ρR and an annulus Ω_R between radii r₋R,r₊R that avoids every source. On the original four-source joining event E₄, every joining path contributes at least (r₊−r₋)R−2 annulus vertices. Thus the finite-box conditional occupation has a critical liminf at least cR. For its product-seed certificate, the normalized limsup is at most C(χ_R/R²)²≤C′. This annular conclusion gives no unconditional vanishing certificate; vanishing would require the additional χ_R/R²→0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/radial-shell-occupation.md#deterministic-crossing-bound
+- research/critical-3d-ising-conformal-limit-defect/msg/radial-shell-occupation.md#product-certificate-consequence
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/radial-shell-occupation-review.md
+  note: Passed path count, scalar witness, source normalization, product certificate and finite-box limit scope.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/shifted-current-seed.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/radial-shell-occupation.md
+  note: The four source weights and original joining-event normalization are retained from the explicitly adopted shifted seed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

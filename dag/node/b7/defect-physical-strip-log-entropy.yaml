@@ -1,0 +1,27 @@
+id: defect-physical-strip-log-entropy
+kind: conclusion
+title: Logarithmic entropy of a full physical spin strip
+claim: |-
+  Observe both physical spins at every folded site of \(D_{R,L}=\{(r,x,0):0\le r\le R,|x|\le L\}\). For the fixed-strength homogeneous endpoints, \(J(P_0^{D_{R,L}},P_1^{D_{R,L}})\le24\beta\sum_{r,r'=0}^R\sum_{|d|\le2L}G_c(d,r+r'+1,0)\le24\beta K_{\mathrm{IR}}(R+1)^2[1+2H_{2L}]\). Complete physical orientations are retained. The entropy cost is \(O_{\beta,K,R}(\log(L+1))\) at each fixed depth range; the assertion concerns the actual homogeneous endpoints.
+
+  For every deterministic row profile 0≤t_z≤1, J(P₀^(D_R,L),P_t^(D_R,L))≤12βΣ_(a,b∈D_R,L)(M_t−M₀)(a,b)≤24βΣ_(r,r′=0)^RΣ_(|d|≤2L)G_c(d,r+r′+1,0). The complete physical strip bound therefore holds uniformly for t_z=θ1_(|z|≤N), all N and 0≤θ≤1, including unit strength. The displayed double-depth sum and fixed-depth logarithmic L dependence remain, so no uniform entropy bound for the entire infinite strip or physical plane follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md#full-physical-strip-estimate
+- research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md#uniform-finite-source-consequence
+- research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md#remaining-limit-and-attribution
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/homogeneous-physical-color-transport-review.md
+  - research/critical-3d-ising-conformal-limit-defect/msg/homogeneous-physical-color-transport-second-review.md
+relation_list:
+- type: use
+  target_id: defect-physical-color-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md
+  note: 使用majority-root physical coupling。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

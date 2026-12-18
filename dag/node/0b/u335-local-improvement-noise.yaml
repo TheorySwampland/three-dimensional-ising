@@ -1,0 +1,21 @@
+id: u335-local-improvement-noise
+kind: conclusion
+title: 物理局域散度改进不能修复原始应力紧性
+claim: 若常值源内部有至少 ca⁻³ 对有限程自旋对且系数远离零，任何只依赖该区域外自旋的实随机加项都不能消除不紧性。支持半径满足 aℓ_a→0 的局域散度改进经精确分部求和成为这种外部项，即使其系数任意发散也适用。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/bulk-improvement.md#命题-22固定物理局部性的散度改进不能修复原始应力概率紧性
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-bulk-improvement.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/bulk-improvement.md#命题-11统一条件特征函数界
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/bulk-improvement.md#命题-22固定物理局部性的散度改进不能修复原始应力概率紧性
+  note: 采用有限程双点条件特征函数界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

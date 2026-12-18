@@ -1,0 +1,21 @@
+id: defect-conditional-endpoint-geometry
+kind: conclusion
+title: Conditional and relative geometry of four sources
+claim: For the original joining-conditioned endpoint law Π_R proportional to ∏i w_i,R(x_i)[−U₄(x₁,x₂,x₃,x₄)], every positive-probability conditioning on other endpoints satisfies P(X_i=x|X_J=x_J)≤C_εR^ε/χ_R, where χ_R=∑‖v‖∞≤R G(0,v). For m=1,2,3 relative vectors from any anchor, the largest atom is at most C_εR^(−α_m+ε), α_m=6m(m+1)/(2m+7). The full joint atom is at most C_εR^(−111/13+ε). These are submacroscopic power estimates; no full-dimensional continuum density, macroscopic nonconcentration or non-Gaussian field limit is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/joint-endpoint-geometry.md#result
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/joint-source-geometry-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/endpoint-diffusion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/joint-endpoint-geometry.md
+  note: 使用原endpoint归一化与固定尺度spin-moment passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

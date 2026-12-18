@@ -1,0 +1,57 @@
+id: base2-posterior-spatial-criterion
+kind: conclusion
+title: Finite conditional Poincaré estimate
+claim: |-
+  Use the actual finite marginal of the infinite critical free state, with any hidden spins retained. Let
+
+  \[
+  X=A\sigma_I,\quad Y=X+Z,\quad K=\mathbb E XX^{\mathsf T},
+  \quad \kappa=\|K\|<1,
+  \qquad m(Y)=\mathbb E[U\mid Y],
+  \]
+
+  where \(A\) is diagonal and nonnegative and \(U\) is the unchanged centered bulk source. The observation posterior only adds signed site fields. DSS and association therefore give
+
+  \[
+  0\preceq D(Y):=\operatorname{Cov}(X\mid Y)\preceq\kappa I,
+  \qquad \nabla m(Y)=\operatorname{Cov}(U,X\mid Y).
+  \tag{1}
+  \]
+
+  Let \(P\) be any orthogonal projection onto finitely many observation directions. The output density satisfies
+
+  \[
+  \nabla^2\log p_Y(y)=-I+D(y)\preceq-(1-\kappa)I.
+  \]
+
+  \[
+  \boxed{
+  \mathbb E|\mathbb E[U\mid Y]-\mathbb E[U\mid PY]|^2
+  \le\frac{1}{1-\kappa}
+  \mathbb E\|(I-P)\operatorname{Cov}(U,X\mid Y)\|^2.}
+  \tag{2}
+  \]
+
+  The conditional mean on the fiber is \(\mathbb E[U\mid PY]\) by the tower property. No Gibbs property after conditioning on \(PY\) is required: the strong log-concavity follows directly from the full output density before taking the restriction. Gaussian tails and bounded finite-spin targets justify the approximation of \(m\) by smooth truncated functions.
+
+  Thus (2) is valid for signed projections, even though a projected DSS entrywise argument would fail. The condition \(\kappa<1\) is substantive. Global output log-Sobolev control alone does not supply the corresponding conditional inequality at arbitrary strength.
+
+  For a fixed plane square and a compact bulk test separated from it, set V_a(z,Y)=√α c a^(−Δ)Cov(U_a,σ_i|Y) on the observation cells and extend it by zero. The extra hypothesis is lim_(h↓0)limsup_(a↓0)sup_(|v|≤h)E∫|V_a(z+v,Y)−V_a(z,Y)|²dz=0, using the same output realization. At sufficiently small fixed natural strength, this hypothesis and a full pure-power bulk Gaussian Riesz law limit with all moments, 1/2<Δ<1, imply E|E[U_a|Y_a]−ℓ_a(Y_a)|²→0 for the exact full optimal linear predictor. The spatial modulus remains unproved; small site fields and projected scalar Fisher comparisons do not supply it. The later matched-Hessian and auxiliary bulk-record results bypass it in 1/2<Δ<2/3.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/matched-tensor-control.md#finite-conditional-poincaré-estimate
+- research/critical-3d-ising-conformal-limit-2/msg/matched-tensor-control.md#a-single-spatial-hypothesis
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/matched-compactness-review.md
+relation_list:
+- type: assume
+  target_id: base2-gap-same-output-posterior-spatial-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/matched-tensor-control.md#a-single-spatial-hypothesis
+  note: 原稿 SC 同一输出实现上的平均空间平移模，Gaussian full bulk branch，且小固定强度 ||K||<1。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

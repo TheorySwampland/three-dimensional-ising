@@ -1,0 +1,24 @@
+id: u336-pv-ordinary-projection-gap
+kind: conclusion
+title: plane 普通L²投影小不支付实际virial OS近似
+claim: PV14–17：实际普通L²中完整有限range plane子空间投影的范数≤ε_{a,r}；全plane conditional predictor v_a 的最佳局域误差平方恰为||v_a||²−||Πv_a||²。小投影本身不控全predictor，亦不提供B22 OS40同反射范数实际virial近似；ordinary-to-OS范数方向及support不同均保留。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-range-tracked-plane-projection.md#4-the-exact-ordinary-hilbert-projection-paid-by-the-response
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch28-review-plane-projection.md
+relation_list:
+- type: use
+  target_id: u336-pv-growing-range-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-range-tracked-plane-projection.md
+  note: PV15 由uniform coefficient响应的Hilbert变分式得到。
+- type: refer
+  target_id: u336-os-virial-closure-condition
+  note: §5明确指出OS40候选与同反射范数近似未支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

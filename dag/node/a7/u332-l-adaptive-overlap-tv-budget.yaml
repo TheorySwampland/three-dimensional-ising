@@ -1,0 +1,22 @@
+id: u332-l-adaptive-overlap-tv-budget
+kind: conclusion
+title: A pathwise total-variation budget controls adaptive overlap observation
+claim: An algorithm may predictably choose a site y_k, a binary-input kernel K_k depending only on q_(y_k), or a stop, with independent seed/noise and a standard Borel complete record. Define θ_k=||K_k(·|+)−K_k(·|−)||TV, α_k=θ_ks_(y_k), β_k=θ_k(1−θ_k)s_(y_k)², zero after stopping. If Σα_k≤a and Σβ_k≤d almost surely for deterministic finite a,d, the same actual overlap posterior satisfies J(Y)≤min{1,a²+d} (RA4). At most N adaptive hard queries give N²s_*²; a pathwise TV budget T gives s_*²(T²+T). The exact common-part channel simulation preserves the original policy and separately pinned replica laws. No expected-lifetime condition is needed, but a mean budget or balanced L² reliability budget cannot replace these pathwise TV costs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md#6-adaptive-channels-a-separate-total-variation-erasure-budget
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-raw-spin-complete-overlap-budget.md
+  note: Complete corrected RS v3, RS1–28 and RA1–8, and its canonical binding received PASS. Fixed 0<η<1, finite-observer density and distinct prescribed-reliability/adaptive-TV scopes are explicit.
+relation_list:
+- type: use
+  target_id: u332-l-raw-spin-complete-overlap-erasure-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md#6-adaptive-channels-a-separate-total-variation-erasure-budget
+  note: Uses the same one-replica pin bound; the adaptive channel cost and simulation are different.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

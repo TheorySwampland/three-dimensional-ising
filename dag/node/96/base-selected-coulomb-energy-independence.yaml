@@ -1,0 +1,38 @@
+id: base-selected-coulomb-energy-independence
+kind: conclusion
+title: Independent directional energy in the selected Gaussian limit
+claim: |-
+  Define the directional bond-energy fields at the susceptibility normalization:
+
+  \[
+  \mathcal E_{N,i}(h)=\frac1{\chi_N}
+  \sum_xh\!\left(\frac{x+e_i/2}{N}\right)
+  \bigl[\sigma_x\sigma_{x+e_i}-G(e_i)\bigr],
+  \qquad i=1,2,3.
+  \tag{15}
+  \]
+
+  They are tight jointly with \(Y_N\) in the product of four strong Schwartz duals. Every joint subsequential limit has its entire energy-field vector independent of \(\Phi\).
+
+  All limiting energy evaluations are centered by (16). Convergence of their second moments and absence of additional energy randomness are not asserted. In particular, an energy limit cannot be \(Z:\!\Phi^2\!:\) for nonzero \(Z\): the Coulomb Wick square exists after testing because \(C^2\) is locally integrable, and has a nonzero covariance with suitable quadratic spin observables. An independent energy limit remains possible.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#field-transfer-and-independent-energy
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/energy-independence.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#field-transfer-and-independent-energy
+  note: 沿用能量倾斜和 Laplace 唯一性证明。
+- type: use
+  target_id: base-selected-coulomb-thermal-window
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#field-transfer-and-independent-energy
+  note: 有界局部热窗口保留自旋极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: defect-rare-hole-poisson
+kind: conclusion
+title: Quantitative rare-hole Poisson law
+claim: |-
+  For actual full-strength masks in the straight unit-shift geometry, weight a hole set J by z^|J| exp(2β∑j∉J X_j). Given the physical spins, the holes are independent Bernoulli variables with probabilities z/(e^(2βX_j)+z). Let K_n be the hole count, q=μ₁(e^(−2βX₀))=μ₀(e^(2βX₀))∈(0,1), and L_n=1+∑j=1ⁿj⁻¹. Then TV(𝓛_Qn,z(K_n),Pois(nzq))≤2D_*nz²+8βsK²zL_n, with the constants defined in the statement. In particular z=λ/n gives TV≤[2D_*λ²+8βsK²λL_n]/n for every λ≥0.
+
+  For every fixed integer r≥0, the uniform deletion average binom(n,r)^(−1)Σ_(|J|=r)H_([n]∖J)/H_n=q^r+O_r(log(n+1)/n), n≥max{1,r}. If z_n→0 and nz_n→∞, then K_n/(nz_n)→q and T_n/(nz_n)→2q in probability under Q_(n,z_n), including exterior kink transitions. The growing-hole example uses the exact pressure and does not enlarge the Poisson or linear-pressure approximation window.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/extreme-mask-boundary.md#quantitative-rare-hole-law
+- research/critical-3d-ising-conformal-limit-defect/work/extreme-mask-boundary.md#extreme-occupancy-normalization
+- research/critical-3d-ising-conformal-limit-defect/work/extreme-mask-boundary.md#growing-hole-set
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/extreme-mask-boundary-review.md
+relation_list:
+- type: use
+  target_id: defect-extreme-mask-boundary
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/extreme-mask-boundary.md
+  note: 使用精确finite mask-spin law。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

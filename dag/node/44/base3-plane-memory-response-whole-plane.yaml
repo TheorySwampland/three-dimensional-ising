@@ -1,0 +1,25 @@
+id: base3-plane-memory-response-whole-plane
+kind: conclusion
+title: Original plane predictor and its full tail
+claim: In the prescribed critical free state, let P={x₁=0} and M_N(f)=E[U_N(f)|σ_P], with a fixed real smooth compact source supported a positive distance above P. The full plane-spin differences satisfy E_π∑_{|z|∞>LN}|D_zM_N(f)|²≤C_F/L, uniformly for large N and L≥L₀. Together with the compact-patch estimate this gives e_N(f)=E_π∑_{z∈Z²}|D_zM_N(f)|²→0, retaining the original plane marginal π. In the original critical free state, set ρ_N=sup_(r≥N)χ_∂(r)/r→0. For a fixed finite family of smooth compact classical bulk sources supported a positive distance above the plane, and a bounded ℓ¹-Lipschitz function ψ of that vector, E_πΣ_z|D_zE[ψ(U_N)|σ_P]|²≤C_F Lip(ψ)²ρ_N^(1/5). The same rate gives e_N(f)≤C_Fρ_N^(1/5) for each linear predictor. The expectation uses the actual original plane marginal π, not a deletion-weighted boundary law. The rate is in the original surface quantity, not a proved power of N.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#original-predictor-and-its-full-tail
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-boundary-bulk-response-influence
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#original-predictor-and-its-full-tail
+  note: 采用 compact patch 势平方
+- type: use
+  target_id: base-two-point-additive-gradient
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#original-predictor-and-its-full-tail
+  note: 采用原两点 additive gradient 支付无限 plane tail
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-influence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#original-predictor-and-its-full-tail
+  note: 采用实际 boundary influence identity
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: defect-fused-vector-replica-channel
+kind: conclusion
+title: An actual two-replica fused-vector channel
+claim: |-
+  Take two independent configurations of the original straight-twist state and set W(k)=V⁽¹⁾(k)·V⁽²⁾(k) for its two-component vector. Then EW(k)=0, Γ(n)=E[W(0)W(n)]=2C(n)², Γ(0)=v⁴/2, and 0≤Γ(n)≤2A²n⁻⁴. Its positive spectral measure is ρ_W=2(λ,μ↦λμ)_*(ρ⊗ρ), and ∫(1−λ)^(−α)dρ_W(λ)<∞ for every 0<α<4. In particular the actual channel has finite second and third inverse-gap moments. This does not compare ρ_W from below with the native vector measure near one.
+
+  The original vector obeys the pointwise constant-length identity V_x(k)²+V_y(k)²=v². Its component-traced fused deficit is −Σ_(α,β)cum(V_α(i),V_α(i),V_β(j),V_β(j))=4C(|i−j|)², including i=j. The two-replica channel W=V^(1)·V^(2) is a different bounded observable, with covariance 2C(n)². Fusing it does not resolve the native vector's second inverse-gap endpoint or noncontact tail, and repeated microscopic legs do not supply four separately smeared bulk legs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md#an-actual-two-replica-channel
+- research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md#exact-constant-length
+- research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md#scope-and-review
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/fused-vector-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md
+  note: 采用exact component covariance diagonal和inverse-square C(n)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

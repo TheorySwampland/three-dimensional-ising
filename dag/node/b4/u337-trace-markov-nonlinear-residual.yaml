@@ -1,0 +1,23 @@
+id: u337-trace-markov-nonlinear-residual
+kind: conclusion
+title: A conditional nonlinear boundary residual
+claim: Suppose a real field with covariance P1 has an L^2 plane trace, reflection invariance, and conditional independence of its open half-fields given the completed trace sigma-field. For the mollified upper target, its conditional mean m_epsilon and linear trace projection l_epsilon satisfy ||m_epsilon-l_epsilon||_2^2=E[U_epsilon theta U_epsilon]-||l_epsilon||_2^2, tending to d_Delta(R)>0. The conditional means have an L^2 limit. Joint Gaussianity contradicts this residual; the additional boundary assumptions are not proved for the Ising scaling limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md#4-conditional-nonlinear-boundary-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+  note: 独立解析检查覆盖投影常数、秩界、Gaussian 实现及 decoder 界方向；范围不包括原 Ising 无限体积边界充分性。
+relation_list:
+- type: use
+  target_id: u337-riesz-plane-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md#4-conditional-nonlinear-boundary-response
+  note: P11 代入精确线性投影常数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

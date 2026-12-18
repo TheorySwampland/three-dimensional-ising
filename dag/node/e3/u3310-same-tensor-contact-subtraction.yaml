@@ -1,0 +1,25 @@
+id: u3310-same-tensor-contact-subtraction
+kind: conclusion
+title: The same traceless tensor after conditional contact subtraction
+claim: 'Conditional expectation over the even checkerboard spins gives an explicit local retained version of the same full traceless tensor Q⁰. Their difference has vanishing insertions against every fixed overlapping Schwartz field product under the original field moments; the bounded joint-characteristic version is unconditional. The retained tensor keeps the ordinary variance and O(√a) strain-replacement bounds, while its calibrated loop residual remains explicit. The contact-removal error is ε_a=|b_a|a⁻³ᐟ²√log(2/a)+b_a²a⁻³: fixed polynomial insertions use (M), whereas bounded odd records times joint characteristic functions do not. The calibrated residual comparison costs C[√a+|Z|ε_a], retaining the same tensor and amplitude.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-conditional-response.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-tensor-conditional-response.md
+relation_list:
+- type: use
+  target_id: traceless-source-variance-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-conditional-response.md
+  note: TC23–24采用普通无迹方差和应变替换。
+- type: use
+  target_id: u3310-metric-field-contact
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-conditional-response.md
+  note: TC18采用原metric场接触的奇局域有符号界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

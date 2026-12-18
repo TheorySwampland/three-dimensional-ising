@@ -1,0 +1,26 @@
+id: u332-l-affinity-variance-budget
+kind: conclusion
+title: The linear query-increment payment
+claim: For every integer m, the pre-stop ratio and proper prefix density give E_PΣ_(k<m)M_ka_k≤c ε^(−1/2) B(δ) (ARV11). Monotone convergence gives the same inequality for the entire nonnegative series, with K_ε(δ)=ε^(−1/2)min{c,3(2δ−δ²)}≤6ε^(−1/2)δ (ARV12). Every tested factor is F_k-measurable. The factor c is essential because R is the density of N₁=cQ, not of Q. The bound holds on the actual infinite critical lattice at fixed R, with no source cutoff, target-sector conditioning, query-count factor or rate in the outer-volume limit. The exact budget is the terminal remainder plus the affinity-weighted predictable accumulated free-variance loss, equal to the query-increment sum. It also gives the stated Markov sector bound and fixed signed covariance-probe bounds for probes dominated by the original source. This is ordinary free covariance on the remaining graph, not spin covariance conditioned on a current record.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-retained-free-variance.md#4-the-linear-query-increment-payment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-retained-free-variance.md#5-the-product-identity-and-the-retained-variance-budget
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-affinity-retained-free-variance.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/late-source-hellinger-energy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-retained-free-variance.md#4-the-linear-query-increment-payment
+  note: 原稿明确采用此来源的相应结论。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-retained-free-variance.md#4-the-linear-query-increment-payment
+  note: 采用 QVL19 的无条件 proper-Q query 方差损失预算；保留 cV² 规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

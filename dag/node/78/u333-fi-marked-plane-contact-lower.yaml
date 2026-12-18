@@ -1,0 +1,26 @@
+id: u333-fi-marked-plane-contact-lower
+kind: conclusion
+title: The marked total component has polynomially many plane contacts on a record sequence
+claim: In the prescribed critical free model on $\mathbb Z^3$, take original independent currents $\mu_{\{x,y\}}\otimes\mu_\varnothing$ with $x\in3Re_1+\Lambda_R$ and $y\in-3Re_1+\Lambda_R$. On the deterministic record sequence $R_j$, the number $M_{R_j}$ of contacts of the marked total component with the displayed plane patch satisfies $P^{xy,\varnothing}(M_{R_j}\ge c_1\chi_{R_j}/(R_j+1))\ge c_2$ uniformly over those endpoints, for all sufficiently large $j$. The threshold is at least $cR_j^{1/3}$, and deterministic probability mixtures preserve the bound. This is a positive constant probability on a record sequence for the total component, not the pair-current component alone.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#4-even-the-marked-total-component-can-have-polynomially-many-plane-contacts
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-boundary-contacts.md
+  note: marked-plane-contact 审查范围为 SG15–SG23a。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#6-provenance-proof-scope-and-review-record
+  note: 已有 all-scale susceptibility 输入与 MMS。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-boundary-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-boundary-gluing.md#6-provenance-proof-scope-and-review-record
+  note: 既有 one/two-hit 有限 current 身份；本稿另作平面二阶矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u336-collective-boundary-mass-spread
+kind: conclusion
+title: Collective boundary mass spread gives an original scalar lower criterion
+claim: For actual boundary-touching exterior fragments, their total mass S, squared-mass sum Q and signed mass D obey Σ_{C<C′}1_same d_Cd_C′=(S²+D²−2Q)/4≥(S²−2Q)_+/4. With Ψ_R(K)=E_free-hole[(S²−2Q)_+]/V_R, J_R≥(p²η²/4)E[j_RX_RΨ_R(K)] (OWC8). A mass-spread event S≥s√V_R, Q≤θS² with θ<1/2 gives OWC10. Transferring supplied positive late mass additionally requires limsup(b_R^pool+b_R^spread)<m_*; that sufficient cost condition is unpaid.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch38-mass-spread/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-original-exterior-coalescence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md
+  note: OWC2使用OSF原coalescence定义与J≥p²C。
+- type: refer
+  target_id: u336-boundary-mass-spread-cost-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md
+- type: refer
+  target_id: u336-saturated-boundary-port
+  note: 同稿§2明确独立重建共有boundary saturation背景，不采用当时pending PB为证明前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,45 @@
+id: base-analytic-current-connection-dichotomy
+kind: conclusion
+title: A pointwise current connection dichotomy
+claim: |-
+  Suppose the limiting covariance has no contact term and is nonzero. Its function \(C_0\) is strictly positive at every nonzero point by [the positive mass representation](radial-mass-representation.md). Let \(u_4=s_4-\sum_{\pi}\prod_{\{i,\ell\}\in\pi}C_0(y_i-y_\ell)\). Write the current connection probability with the free-box exhaustion convention of [the current criterion](non-gaussian-route.md): take that limit at fixed lattice sources first. No continuity of a global connectivity event under merely local current convergence is used. The exact switching identity and (2) give locally uniform convergence of the original two-source-pair connection probability:
+
+  \[
+  \mathbf P^{x_1x_2,x_3x_4}
+  (x_1\leftrightarrow x_3\text{ in }n_1+n_2)
+  \longrightarrow
+  p(y)=\frac{-u_4(y)}
+  {2C_0(y_1-y_2)C_0(y_3-y_4)}
+  \tag{16}
+  \]
+
+  whenever \(a_jx_i\to y_i\) with distinct limits. This is the unaugmented current event of [the non-Gaussian criterion](non-gaussian-route.md). The limit \(p\) is real analytic and takes values in \([0,1]\).
+
+  In this contact-free case, either \(X\) is Gaussian and \(p\) vanishes identically, or \(p\) is positive on an open dense subset of configuration space and its zero set has Lebesgue measure zero. Indeed, pairing domination with a locally integrable covariance makes every moment measure absolutely continuous: each Wick term is a product on disjoint pairs of variables, hence locally integrable. This is the [correlation-measure argument](correlation-measure.md) with \(C_0\) in place of the Riesz kernel. Thus a nonzero fourth defect cannot be supported only on collision sets. Fourth-defect detection for Ising limits and the identity theorem on the connected space \(\operatorname{Conf}_4(\mathbb R^3)\) give the dichotomy. A nonzero real-analytic function has a null zero set.
+
+  No argument here selects either alternative or proves a positive connection probability. The result turns any future separated current estimate into a statement about the actual pointwise limiting event and prevents its nonzero analytic defect from being confined to a special open region.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#a-pointwise-current-consequence
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#review
+relation_list:
+- type: use
+  target_id: base-lattice-higher-point-convergence
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#a-pointwise-current-consequence
+  note: 使用格点高阶局部一致收敛。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md#exact-current-identity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#a-pointwise-current-consequence
+  note: 采用未增广原 current 的四阶恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#a-pointwise-current-consequence
+  note: 非零非接触协方差离零严格正。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

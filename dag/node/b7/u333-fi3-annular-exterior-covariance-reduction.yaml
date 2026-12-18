@@ -1,0 +1,27 @@
+id: u333-fi3-annular-exterior-covariance-reduction
+kind: conclusion
+title: 环带亏损由原外部端口补偿协方差控制
+claim: 在 OD7–8 的同一源律和完整环带条件下取整数 n≤s<r、W=Λ_s；删除内部边并接合 W 后的完整外部端口统计满足 K̂_W=K_u+M_W。OD9–10 保留精确 E_Q[M_WU_j]=Σ_z(a_z/A_j)E_γ_z M_W，并给 limsup_Γ|Cov_Q(K̂_W,U_j)−Cov_Q(K_u,U_j)|≤C_(k,κ)|∂_in W|N^(−κ)。定义 C_(W,P)=limsup_(Γ↑Z³)(2/L²)Σ_(j<L)(L−j)[Cov_Q_A^Γ(K̂_W,U_j^Γ)−ᾱ_j^Γ]_+，则 D_P≤C_(W,P)+C_(k,κ)(ε+|∂_in W|N^(−κ))（OD11–12）。有限取值的 K̂_W 仍是完整外部函数；没有建立其无限体积非局部连通极限或 C_(W,P) 的小性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#前批有限定理与实际预算奇数源环带亏损
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+  note: 段末的独立 source-review 范围明确覆盖 OD7–OD12 及显式端口计数和有限图 limsup。
+relation_list:
+- type: use
+  target_id: u333-fi3-annular-compensated-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+  note: OD12 uses the exact OD8 identity before taking positive parts and the finite-volume limsup.
+- type: refer
+  target_id: u333-fi-odd-annular-deficit-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+  note: 原文把既有 D_P 剩余目标改写为具体带补偿的外部端口协方差，未宣布 D_P 已趋零。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

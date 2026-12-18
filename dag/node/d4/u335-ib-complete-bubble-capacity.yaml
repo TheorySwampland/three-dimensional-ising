@@ -1,0 +1,22 @@
+id: u335-ib-complete-bubble-capacity
+kind: conclusion
+title: 双包络缩短原 complete 源容量的 bubble 区间
+claim: 同一原 complete 占据试测度的 bubble 满足 𝔅_R≤C[1+log₊(R⁴/λ_R²)]，从而 P_𝒬{Cap_R^F(C∩B_R)≥c/[1+log₊(R⁴/λ_R²)]}≥p₀/2。若另有 λ_R/R²≥c*>0，才得到固定正常数容量。该额外条件未证明，也不把 C 的下界下传到 S。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md#4-同一较小包络改善-complete-分量的原-bubble-预算
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-19.md#5-只读核对分工与提交边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mixed-envelope-capacity-bounds.md
+relation_list:
+- type: use
+  target_id: u335-rc-source-capacity-bubble
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md#4-同一较小包络改善-complete-分量的原-bubble-预算
+  note: IB15–18 直接采用 RC 原 mass/energy 共事件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

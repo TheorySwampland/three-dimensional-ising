@@ -1,0 +1,21 @@
+id: astra-e-positive-thermal-curvature-kernel
+kind: conclusion
+title: The whole scalar bond response is a positive curvature average
+claim: 'For a finite free zero-field ferromagnet, nonnegative fixed source M_w, edge B_e=σ_iσ_j and Q_e=Cov(M_w²,B_e), k_e(t)=Cov((M_w−t)_+,B_e) is nonnegative, even and supported on[−W,W]. It satisfies ∫k_e=Q_e/2 and Cov(φ(M_w),B_e)=∫φ″k_e for every real/complex C² φ; thus the absolute response is≤||φ″||∞Q_e/2 and |Cov(e^(ihM_w),B_e)|≤h²Q_e/2 (4–7). At Q_e=0 the kernel vanishes and B_e is independent of M_w in this finite model. No uniform TV conclusion follows from small positive Q_e. Nonnegative w is essential: on one t=1/2 edge, σ₀−σ₁ has Q_e=−3/2, and covariance matrix differences need not be PSD.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/thermal-curvature-kernel.md#2-the-entire-infinitesimal-response-is-a-positive-second-derivative-functional
+topic_list:
+- thermal
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/thermal-curvature-kernel.md
+relation_list:
+- type: use
+  target_id: astra-e-positive-source-weakening-convex-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/thermal-curvature-kernel.md#2-the-entire-infinitesimal-response-is-a-positive-second-derivative-functional
+  note: Differentiates scalar convex order with the source fixed; no CJN monotonicity is used.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

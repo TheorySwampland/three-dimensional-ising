@@ -1,0 +1,27 @@
+id: u333-c-iic-infinite-intersection-positive
+kind: conclusion
+title: Positive probability of infinite intersection for each fixed root pair
+claim: For every specified $x\in\mathbb Z^3$, two independent IIC samples satisfy $\mathbf P_x(|C_0\cap C_x|=\infty)\ge1/4$ (BI16). The same constant applies to each fixed $x$, but supplies no uniform radius in which intersections occur. No zero-one law is supplied here, so the result is not upgraded to probability one. Local IIC convergence cannot transfer this infinite event back to finite-source components.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#5-the-actual-implication-of-bubble-divergence-for-full-intersection
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-independent-iic-intersections-and-bubble-growth.md
+relation_list:
+- type: use
+  target_id: u333-c-iic-bubble-diagram-payment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#5-the-actual-implication-of-bubble-divergence-for-full-intersection
+- type: use
+  target_id: u333-c-critical-translation-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#5-the-actual-implication-of-bubble-divergence-for-full-intersection
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#1-law-old-inputs-and-notation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#5-the-actual-implication-of-bubble-divergence-for-full-intersection
+  note: 原文采用 Duminil-Copin–Panis v2 Theorem 1.8 的临界 bubble 发散。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

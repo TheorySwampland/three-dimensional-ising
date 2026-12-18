@@ -1,0 +1,29 @@
+id: u3310-finite-ri-thermal-history-certificate
+kind: conclusion
+title: 完整有限 RI 历史给保留所有误差的热响应证书
+claim: 在有限原盒 Λ=J_N 按确定次序查询，真实 occupation 前缀概率 ρ_i(A)及其连同当前点 occupied 的 joint 概率 π_i(A)均由原有限集避免率的完整 inclusion–exclusion 给出。令 T_Λ=Σ_(i,A)π_i(A)τ_(Λ−A,v_i)，F_Λ 为已有 occupied 邻点的同一热权重以 ρ_i(A) 求和，则 T_Λ≥F_Λ/36，且 E d_E≥T_Λ/U_β−E_N(w)−2p_uV_w。因此 T_Λ/U_β≥(ε+2p_u)V_Λ(w1_Λ)+(1+ε+2p_u)E_N(w) 足以给 E d_E/V_w≥ε；也可用 F_Λ/(36U_β)。未实际验证统一大 R 的正 ε，且不可删去交替概率项。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp11-适应热权重中另一个已支付概率因子
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp12-完全明确的有限体积联合历史证书
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp13-原无限域转移的全部误差
+source_label: TP11
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch46-star-thermal-ri-positive-budget-review.md
+relation_list:
+- type: use
+  target_id: u3310-ri-occupied-neighbor-insertion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp11-适应热权重中另一个已支付概率因子
+- type: use
+  target_id: u3310-adaptive-thermal-static-loss-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp13-原无限域转移的全部误差
+- type: use
+  target_id: u3310-critical-uniform-induced-domain-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp13-原无限域转移的全部误差
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

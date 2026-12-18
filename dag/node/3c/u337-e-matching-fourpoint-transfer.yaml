@@ -1,0 +1,25 @@
+id: u337-e-matching-fourpoint-transfer
+kind: conclusion
+title: matching crossed path 与实际四源连通的定量转移
+claim: 两个真实二 monomer matchings 的 crossed-path 概率恰为(a1²−2a0a2)/a1²。每点内部外端口配对以 O(D²/t) TV 趋均匀配对；在收缩正源实际双 current law 中 crossed 概率=(2/3)P(C4)，含重复标记。由此连续径向标准亏损与原有限 Ising 亏损误差≤3min(1,C|H|/t)；未给宏观 C4 正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md#7-quantitative-double-current-transfer-and-the-23-factor
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-matching-currents.md
+relation_list:
+- type: use
+  target_id: u337-e-folded-copy-current
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md#7-quantitative-double-current-transfer-and-the-23-factor
+  note: 使用 WC18 标记 law 及 uniform source-degree 矩界。
+- type: use
+  target_id: u337-e-radial-zero-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md#7-quantitative-double-current-transfer-and-the-23-factor
+  note: 使用 RM Gaussian 方差比例 O(1/t) 与实际亏损公式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

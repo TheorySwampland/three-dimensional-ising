@@ -1,0 +1,12 @@
+id: defect-fused-leg-counterexample
+kind: conclusion
+title: Fused-leg obstruction from independent Ising dimers
+claim: Take N independent zero-field Ising dimers with coupling K>0 and t=tanh K, and put M_N=∑i(σ_ui+σ_vi)/√[2N(1+t)]. Then Var M_N=1 and κ₄(M_N)=−(1+3t)/[N(1+t)]→0; M_N converges to N(0,1), with every fixed moment. Nevertheless ∑i[Cov(M_N²,B_i)−2Cov(M_N,σ_ui)Cov(M_N,σ_vi)]=−2t. A nonzero summed Wick-subtracted microscopic bond response thus coexists with a Gaussian macroscopic field. The example rules out an inference based on response algebra alone and is not the critical cubic lattice.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/bulk-bridge.md#fused-leg-obstruction
+topic_list:
+- defect
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

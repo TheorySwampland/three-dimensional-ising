@@ -1,0 +1,22 @@
+id: astra-e-overlap-sharp-operator-amplification
+kind: conclusion
+title: A finite overlap tilt strictly increases the covariance operator norm
+claim: On K₄₀ with uniform tanh J=9/400 and uniform overlap field tanh h=4/25, the actual matched-overlap covariance obeys ||C_h||−||C₀||>1/50. This refutes the sharp all-ferromagnet assertion ||C_h||≤||C₀||. It does not refute a larger universal factor, a specified shrinking-field window, or a critical homogeneous comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#1-the-sharp-assertion-and-a-finite-counterexample
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#4-verification-and-evidence
+  note: Exact integer occupancy sums, independent small spin-pair enumeration, complete induced cubic graph/forest/contraction checks and analytic bounded-error transfer; floating searches supply no certificate.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#3-what-this-does-and-does-not-rule-out
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#1-the-sharp-assertion-and-a-finite-counterexample
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

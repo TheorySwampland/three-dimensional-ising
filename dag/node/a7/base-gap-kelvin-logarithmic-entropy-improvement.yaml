@@ -1,0 +1,17 @@
+id: base-gap-kelvin-logarithmic-entropy-improvement
+kind: question
+title: An o(n/log n) entropy upper bound for Kelvin observations
+claim: Under the existing Euclidean, exactly scale-covariant Ising-field hypotheses with full Riesz covariance, prove for every fixed punctured compact smooth probe and fixed positive Gaussian noise that either relative-entropy direction between its n dyadic-scale observations and their Kelvin counterparts is o(n/log n). The automatic upper bound is only O(n); an unspecified sublinear bound is insufficient for the proved amplification criterion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md#entropy-consequence-and-remaining-gap
+topic_list:
+- conformal
+relation_list:
+- type: refer
+  target_id: base-kelvin-entropy-amplification
+  evidence_location: research/critical-3d-ising-conformal-limit/work/kelvin-entropy-amplification.md#entropy-consequence-and-remaining-gap
+  note: The entropy section explicitly identifies the missing logarithmic improvement beyond the automatic linear upper bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,61 @@
+id: base2-source-plane-linear-prediction
+kind: conclusion
+title: Original-source prediction from a fixed-strength plane record
+claim: |-
+  Assume hypothetically that the original critical free Ising field, with normalization \(c a^{3-\Delta}\), has the full Gaussian pure-power joint moment limit, and put
+
+  \[
+  p=2\Delta\in(1,4/3).
+  \]
+
+  Let \(D\) be a fixed bounded plane patch, let \(f\) be a real smooth compactly supported bulk test at positive distance from the plane, and retain the original source
+
+  \[
+  U_a=c a^{3-\Delta}\sum_x f(ax)\sigma_x.
+  \tag{1}
+  \]
+
+  At every fixed finite plane strength \(\alpha>0\), observe the complete natural diagonal Gaussian record on \(D\):
+
+  \[
+  Y^P_{a,i}=\sqrt\alpha\,c a^{1-\Delta}\sigma_{(0,i)}+Z^P_i.
+  \tag{2}
+  \]
+
+  Then the companion theorem, applied to the mixed observation space verified below, gives
+
+  \[
+  \boxed{
+  \mathbb E\left|\mathbb E[U_a\mid Y^P_a]-\ell_a(Y^P_a)\right|^2
+  \longrightarrow0,}
+  \tag{3}
+  \]
+
+  where \(\ell_a\) is the optimal full linear predictor for the unchanged source and all plane coordinates. This conclusion does not require the criterion SC or a marked Hessian estimate. It holds at each fixed strength directly; no uniformity as \(\alpha\to\infty\) is asserted.
+
+  The complete-record linear prediction energy converges to α〈u,(I+αK_D)^(−1)u〉. The auxiliary independent diagonal bulk record preserves the original spin marginal and supplies the joint matched-likelihood comparison; it does not change the source target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#result-and-dependency
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/source-filtering-review.md
+relation_list:
+- type: use
+  target_id: base2-wick-gaussian-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#mixed-geometric-estimate
+  note: 检查平面+体混合几何后采用全部未标记 matched 似然结论。
+- type: use
+  target_id: base2-regression-tv-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#application-to-the-unchanged-source
+  note: 式 (10) 与独立体噪声给原源式 (14)。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/matched-tensor-control.md#consequence-under-the-gaussian-branch
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#mixed-geometric-estimate
+  note: 假设 Gaussian 体场/trace 矩与所述协方差正则性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

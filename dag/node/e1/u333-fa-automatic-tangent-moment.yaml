@@ -1,0 +1,21 @@
+id: u333-fa-automatic-tangent-moment
+kind: conclusion
+title: Moment convergence along an already convergent spin tangent
+claim: Along the given strong-S′ convergent spin-field subsequence, finitely many real Schwartz tests admit one fixed nonnegative Schwartz majorant. Formula (10) gives E|X_n(h_j)|^{2m}≤(2m−1)!!V_H^m. Uniform integrability gives convergence of all mixed moments and absolute moments of any fixed positive real orders of each finite evaluation vector. The tangent has these moments, and the entire complex-source transforms converge locally uniformly. This is moment control along the given subsequence, not a proof selecting that subsequence. Here X_n(h)=d_nΣ_xσ_xh(a_nx) for arbitrary real meshes a_n↓0 and deterministic d_n>0 in the prescribed critical free state. The same theorem also gives d_n=O(a_n²); it does not construct a nonzero tangent, choose a power normalization or prove full-sequence convergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/automatic-spin-tangent-moments.md#3-fixed-schwartz-majorants-and-moment-convergence
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-automatic-spin-tangent-moments.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/automatic-spin-tangent-moments.md#3-fixed-schwartz-majorants-and-moment-convergence
+  note: 明确复用 §3 含重复标签的普通 Wick 配对/矩升级机制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

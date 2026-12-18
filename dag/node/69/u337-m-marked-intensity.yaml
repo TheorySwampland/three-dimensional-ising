@@ -1,0 +1,26 @@
+id: u337-m-marked-intensity
+kind: conclusion
+title: H2 唯一确定源簇极限的前两阶强度
+claim: 对固定上半非负紧支源 f，在 H2 下，实际 mark 概率测度的两阶矩测度沿全部实网格收敛到 M(du,dv)=f(u)f(v)[|u−v|^−2Delta−|u−theta v|^−2Delta]du dv/(2z)，一阶强度为其边缘。每个随机测度子列极限共享这两个 Borel 矩测度和协方差形式；小固定球内某个光滑 test 有严格正方差，因此极限律非确定，但完整随机测度律未被唯一识别。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md#3-h2-fixes-the-continuum-pair-measure-along-all-real-meshes
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md#4-the-same-first-two-intensities-for-every-subsequential-random-measure-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md#5-a-fixed-smooth-test-with-strictly-positive-variance
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-marked-source-limit-intensity.md
+relation_list:
+- type: use
+  target_id: u337-m-folded-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md#2-exact-finite-mesh-first-and-second-moment-measures
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md#3-h2-fixes-the-continuum-pair-measure-along-all-real-meshes
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

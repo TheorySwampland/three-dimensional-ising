@@ -1,0 +1,21 @@
+id: base3-separator-information-sparse-network
+kind: conclusion
+title: A vanishing-density record at every critical scale
+claim: In the actual critical free state, let supp w_N⊂Λ_N, 0≤w_{N,x}≤a₀ and W_N≥κN³. For any deterministic T_N≥1 with T_N²=o(χ_N), one can choose separating walls S_{N,r_N} with r_N→∞, |S_{N,r_N}|/N³→0 and B_{N,r_N}T_N²→0. The exact zero-field conditional kernel then reconstructs all full magnetic laws |t|≤T_N with vanishing TV and both relative entropies. The same holds after compressing the observed configuration to the original-law predictor Y_N.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/separator-information.md#a-vanishing-density-record-at-every-critical-scale
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_id: base3-separator-information-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/separator-information.md#a-vanishing-density-record-at-every-critical-scale
+  note: 采用完整 magnetic kernel bounds
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/current-route.md#critical-block-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/separator-information.md#a-vanishing-density-record-at-every-critical-scale
+  note: 采用 V_N≈N³χ_N 和 sliding susceptibility
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

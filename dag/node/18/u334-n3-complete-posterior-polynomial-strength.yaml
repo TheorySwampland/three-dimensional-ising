@@ -1,0 +1,25 @@
+id: u334-n3-complete-posterior-polynomial-strength
+kind: conclusion
+title: Complete posterior gains are controlled at every fixed polynomial strength exponent
+claim: On the already fixed SB/SQ radii and original full Gaussian source, use complete Gaussian precision s_i=αw_i/λ and original independent erasure probabilities π_i=s_i/(1+s_i), retaining all absence flags. For each fixed 0<ε<1, α_R=R^(−ε), the complete Gaussian gain satisfies 0≤(P_G−q_G)/(α_R³V)≤C_ε[δ_R^(2/3)+R^(−ε)]. The complete erasure gain above its mask-adaptive linear benchmark satisfies 0≤(P_E−Q₁,E)/(α_R³V)≤C_ε[δ_R^(2/3)+R^(−ε)+R^(ε−1)√(1+logR)]. At ε=1/2 the latter error is O(√((1+logR)/R)). Constants and scale threshold do not depend on δ. The amplified-channel whole Hermite tail is an explicitly credited input; q_G≤Q₁,E suffices without equality. No positive gain, all-strength or all-width result is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-posterior-cubic-reduction.md#1-statement-in-the-unchanged-critical-model
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-posterior-cubic-reduction.md
+  note: PASS for corrected PC v2. PC5 is the sum δ^(2/3)+R^(−ε)+R^(ε−1)√L_R; the old missing addition sign was corrected in the recorded review.
+relation_list:
+- type: use
+  target_id: u334-n3-gaussian-regression-cubic-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-posterior-cubic-reduction.md#6-the-compatible-scale-and-strength-limit
+- type: refer
+  target_id: u334-n-binder-only-complete-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-posterior-cubic-reduction.md#1-statement-in-the-unchanged-critical-model
+  note: 'Different strength domains and conclusions are retained: this theorem allows every fixed ε∈(0,1) with explicit scale errors, while the existing later Binder-only theorem removes those errors on its narrower specified strength window.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

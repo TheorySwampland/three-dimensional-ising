@@ -1,0 +1,26 @@
+id: base-susceptibility-profile-monotonicity
+kind: conclusion
+title: Asymptotic susceptibility-profile comparison
+claim: For the specified critical Ising model, limsup χ_(⌊λN⌋)/χ_N≤λ² for λ≥1 and liminf χ_(⌊λN⌋)/χ_N≥λ² for 0<λ≤1, with one-sided errors uniform on compact scale-ratio intervals. For h_N(R)=χ_(⌊RN⌋)/(R²χ_N), every fixed alternating finite difference has nonnegative liminf, and the midpoint log-convexity defect has nonpositive limsup. These are limiting mass-representation consequences, not exact finite-N monotonicity assertions. For a covariance tangent including its possible contact mass, M(R)=C(R[-1,1]³) satisfies that M(R)/R² is completely monotone and log convex. In particular M(λR)≤λ²M(R) for λ≥1. The representation and complete monotonicity also hold for any bounded measurable shape containing zero for which the displayed integrals are finite.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#asymptotic-lattice-comparison
+- research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#complete-monotonicity-of-the-susceptibility-profile
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#limitation-and-review
+relation_list:
+- type: use
+  target_id: base-radial-positive-mass
+  evidence_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#asymptotic-lattice-comparison
+  note: 采用本稿正质量表示。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#asymptotic-lattice-comparison
+  note: 采用全部尺度的协方差子列紧性及立方体质量收敛。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

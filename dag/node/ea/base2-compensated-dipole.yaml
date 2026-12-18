@@ -1,0 +1,80 @@
+id: base2-compensated-dipole
+kind: conclusion
+title: Compensated dipole finite identity
+claim: |-
+  Start with a finite free nearest-neighbor graph containing three distinct vertices
+
+  \[
+  u=x+e_\mu,\qquad v=x-e_\mu,
+  \]
+
+  whose two incident bonds have coupling \(\beta>0\). There is no original \(\{u,v\}\) edge. For \(|\delta|\le\beta\), set
+
+  \[
+  t=\tanh\delta,\qquad
+  \kappa=\operatorname{arctanh}(t^2),\qquad
+  s=\frac{t}{1+t^2}=\frac12\tanh(2\delta).
+  \tag{1}
+  \]
+
+  Change the couplings on \(\{x,u\},\{x,v\}\) to \(\beta+\delta,\beta-\delta\), respectively, and add the chord \(\{u,v\}\) with coupling \(\kappa\ge0\). All resulting couplings are ferromagnetic. The added chord is an auxiliary interaction of length two, so this perturbed graph is not being identified with the original nearest-neighbor model.
+
+  \[
+  D=\sigma_x(\sigma_u-\sigma_v),\qquad R=1+sD,
+  \]
+
+  the perturbed measure satisfies exactly
+
+  \[
+  \boxed{\quad
+  \frac{d\mu^\delta}{d\mu}=\frac{R}{\langle R\rangle},\qquad
+  \langle R\rangle=1+s(G_{xu}-G_{xv}).
+  \quad}
+  \tag{3}
+  \]
+
+  There is no omitted quadratic spin product in (3). Moreover,
+
+  \[
+  R\ge1-2|s|=1-|\tanh(2\delta)|>0.
+  \tag{4}
+  \]
+
+  Formula (3) retains its finite-box denominator. Only after free-box exhaustion in the homogeneous critical state on \(\mathbb Z^3\) does reflection symmetry give \(G_{xu}=G_{xv}\), and hence \(\langle R\rangle=1\).
+
+  For any source set \(A\) containing \(x\) but neither \(u\) nor \(v\), let \(A^u\), \(A^v\) replace \(x\) by the indicated vertex. The elementary identity \(\sigma_A\sigma_x\sigma_u=\sigma_{A^u}\) now proves
+
+  \[
+  \boxed{\quad
+   g_A^\delta
+   =\frac{g_A+s(g_{A^u}-g_{A^v})}
+   {1+s(G_{xu}-G_{xv})}.
+  \quad}
+  \tag{5}
+  \]
+
+  Thus in the infinite homogeneous state the numerator in (5) is already the normalized correlation. The coefficients of the two shifted correlations need not be positive; positivity is instead the exact density bound (4).
+
+  For a fixed number of separated compensated stars, the upper power envelope gives the complete source normalizer 1+O(a^(2p)). Under the stated full field-law/moment Riesz limit and the adopted first-difference theorem, (S_(n,a)^δ−S_(n,a))/a converges locally uniformly on coordinate-generic compact sets to Σ_i tanh(2δ_i)∂_(iμ_i)S_n; the weak formula against separated smooth tests also covers projection ties. Exact spatial summation by parts identifies the actual thermal flux, retaining its cutoff terms. These statements do not prove the special-conformal response vanishes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/compensated-dipole.md#finite-identity
+- research/critical-3d-ising-conformal-limit-2/msg/compensated-dipole.md#first-order-limit
+- research/critical-3d-ising-conformal-limit-2/msg/compensated-dipole.md#spatial-flux
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/compensated-dipole-review.md
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/source-bond-defect.md
+  note: 补偿旧两键扰动的接触项
+- type: use
+  target_id: base-generic-lattice-first-derivative
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/compensated-dipole.md#first-order-limit
+  note: 采用 (21a)–(21f) 真实第一差分定理；弱形式另仅用分离点值收敛。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u333-fq-fk-palm-iic-window
+kind: conclusion
+title: Fixed-cylinder IIC convergence of the root-mass FK mixture
+claim: 'The original mixture is ν_R(E)=Σ_y∈B_R [G(0,y)/χ_R]φ(E|0↔y) (FRA11). For every fixed cylinder event E, ν_R(E)→φ∞(E) (FRA12), since χ_R→∞ makes the mass in a fixed endpoint box vanish. For each fixed integer T, the root-exit event A_T has ν_R(A_T)→1. This does not settle T=⌊cR⌋: FRA12 is not uniform over that growing family, and no moving-window conclusion is extracted. With $a_R(T)=\sqrt{V_R^{\rm box}}\,\phi(A_T)/\chi_R$, the additional condition $a_R(T)\le1/8$ gives positive confinement and $m_r\ge\eta_0\chi_R/8$ for $r\ge4T+2$ (FRA9). A sufficiently small same-scale arm bound would suffice, but is not established.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-mass-fk-moments-and-current-attachment.md#3-iic-convergence-fixed-windows-do-not-settle-moving-windows
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-root-mass-fk-moments-and-current-attachment.md
+relation_list:
+- type: use
+  target_id: u333-fq-fk-root-mass-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-mass-fk-moments-and-current-attachment.md#2-an-event-comparison-and-the-exact-remaining-arm-condition
+- type: use
+  target_location: https://arxiv.org/html/2406.15243v2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-mass-fk-moments-and-current-attachment.md#3-iic-convergence-fixed-windows-do-not-settle-moving-windows
+  note: 采用固定cylinder FK IIC theorem。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

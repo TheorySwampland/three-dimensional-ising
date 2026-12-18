@@ -1,0 +1,21 @@
+id: base3-collective-shape-response-partition
+kind: conclusion
+title: A growing positive partition still has small shape length
+claim: Along the scalar compensated path, partition the nonnegative source coefficients into any finite family, allowing d_N→∞, and observe every piece with independent Gaussian noise ε>1 per coordinate. Transport Z by S_t^{−1}, where S_t′=(Γ_t′A_t^{−1}/2)S_t, A_t=Γ_t+ε²I and S₀=A₀^{1/2}. The transported covariance is exactly I and its Fisher length satisfies ∫₀ᵀ√I_tr,ε(t)dt≤C_{ε,T}D_{N,0}, independently of dimension, partition and N. No A_c>0 assumption is needed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md#a-growing-positive-partition-still-has-small-shape-length
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: base3-multisource-thermal-response-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md#a-growing-positive-partition-still-has-small-shape-length
+  note: 继承 exact transport，再以正分割消除维数因子。
+- type: use
+  target_id: base3-collective-thermal-response-curve
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md#tensor-budget-without-a-dimension-factor
+  note: 原 all-order tensor variation。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

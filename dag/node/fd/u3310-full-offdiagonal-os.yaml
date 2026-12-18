@@ -1,0 +1,29 @@
+id: u3310-full-offdiagonal-os
+kind: conclusion
+title: 三次尾质量足以给第三法向 OS Dirichlet 界
+claim: 同一原plaquette shear的三次轴质量在已证ordinary cross-form下，已足以推出任意有限实/复严格正侧profile的第三法向OS平方范数≤C D(g)，包括site/bond面；更精确为横向Dirichlet加法向n⁻²边界权（SB8–9）。在原cross-form与正尾表示前提下，该全profile界与三次质量等价，合并全部off-diagonal分量保留真实端点。无需逆三次矩有限，纠正旧导航的过强前置条件；raw体源仍只得O(R)。 常数独立于合法面位置、支撑和profile。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-boundary.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shear-spectral-boundary.md
+relation_list:
+- type: use
+  target_id: u3310-third-normal-cubic-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-boundary.md
+  note: SB5采用ST5/ST39的已证三次质量和n^-3尾。
+- type: use
+  target_id: u3310-plaquette-shear-spectral
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-boundary.md
+  note: SB3采用真实ordinary双源cross-form。
+- type: refer
+  target_id: u3310-third-normal-spectral-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-boundary.md
+  note: ordinary二次模所需逆三次矩并不是OS界的必要前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

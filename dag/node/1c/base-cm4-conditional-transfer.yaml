@@ -1,0 +1,25 @@
+id: base-cm4-conditional-transfer
+kind: conclusion
+title: Conditional Gaussian transfer under CM4
+claim: Conditionally on CM4, the fourth-cumulant coupling monotonicity assertion throughout the relevant nonnegative coupling rectangles, including repeated labels, deterministic weakening K̃≤K_c gives 0≤−κ₄,K̃(Φ_a(f))≤−κ₄,K_c(Φ_a(f)) for nonnegative compact weights. If the critical fields have a Gaussian moment limit, every weakened-model subsequential limit is Gaussian whenever its covariance converges. The source audit prevents importing CM4 as an established theorem; the comparison does not identify the weakened limiting covariances. Still conditional on CM4, for finite varied edges with 0<K_e<L_e the auxiliary-coupling comparison (19) gives Cov_K(M²,H_q)²≤(U_L−U_K)[Var_K(H_q)+Σ_eq_e²ν_e]/3, with ν_e as explicitly defined there. Its noise term diverges when L_e−K_e↓0, so it requires a strictly positive coupling margin and cannot be used at K=L=K_c. The independent Hessian repair does not establish CM4.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#source-and-monotonicity
+- research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#relation-to-the-earlier-thermal-inequality
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#review
+  note: 旧复核仅核查以 CM4 为前提的推导；CM4 仍不能当作已证输入。
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md
+  note: 原文来源更正。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md
+  note: 后续有费用的 Gaussian 转移不需要 CM4，但不认证本条强比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

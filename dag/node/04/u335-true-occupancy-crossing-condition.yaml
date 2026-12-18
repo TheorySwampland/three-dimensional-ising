@@ -1,0 +1,21 @@
+id: u335-true-occupancy-crossing-condition
+kind: conclusion
+title: 真实单簇占据一阶矩的条件交叉判据
+claim: 在全尺度两侧幂律 (PL) 与四盒几何下，令 J_R 为两个独立真实源簇在 D_R 的交集体积。待证输入 H 是：先固定 R，在充分大外盒中有与 R 无关的 c_H>0，使 EJ_R=Σ_{u∈D_R}h_ab(u)h_cd(u)≥c_HR^(3−4Δ)。若 1/2<Δ<3/4 且 (PL)、(H) 成立，则真实交叉概率有统一正下界；本稿没有证明 H。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/current-intersection.md#7-从真正单簇占据下界到非高斯性的条件命题
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: u335-augmented-intersection-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/current-intersection.md#7-从真正单簇占据下界到非高斯性的条件命题
+  note: 用真实交集≤增强交集控制二阶矩。
+- type: assume
+  target_id: u335-gap-native-occupancy-first-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/current-intersection.md#7-从真正单簇占据下界到非高斯性的条件命题
+  note: 待证真实占据一阶矩 H 与两侧幂律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

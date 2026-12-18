@@ -1,0 +1,26 @@
+id: u333-fa-boundary-source-likelihood
+kind: conclusion
+title: Deterministic-window source likelihood from boundary parity
+claim: Let W contain neighboring roots u,w and have connected positive-coupling induced graph; the exterior includes every crossing edge. The internal conditional current law is μ^W_{{u}△T_W}. For odd T, put R_W(T)=Z^W_{{w}△T}/Z^W_{{u}△T} and H_W=R_W−1. Then t≤R_W≤t⁻¹, r_P−1=E_μAᵤH_W(T_W), and the exterior likelihood dμ_Aw^out/dμ_Au^out=R_W(T_W)/r_P ((12)–(14)). These compare two roots with the same remote sources after deleting the internal window, not finite-source and IIC exterior laws. Every internal u-to-w walk’s factorial Palm weight has conditional expectation R_W(T_W), including the stated exterior-measurable countable path mixtures. This is not a Radon–Nikodym density between the mutually singular complete source-current laws.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#2-the-deterministic-window-conditional-law
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-parity-source-martingale.md
+  note: 覆盖完整 595 行；审者参与冻结前条件 law、L² 常数、TV 及曲面构造检查。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#2-the-deterministic-window-conditional-law
+  note: 任意内部 walk 的完整 factorial 计数恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/port-buffer-occupation-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#2-the-deterministic-window-conditional-law
+  note: 既有外部 sigma-field 得分投影机制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

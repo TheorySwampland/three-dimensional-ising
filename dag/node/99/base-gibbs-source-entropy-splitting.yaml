@@ -1,0 +1,79 @@
+id: base-gibbs-source-entropy-splitting
+kind: conclusion
+title: Grid marginal and entropy under a source
+claim: |-
+  Let \(\mathsf P_j\) be the original law of the grid spins. Its marginal under \(\mu_j^h\) has density
+
+  \[
+  \frac{e^{Y_j(h)}A_j(h)}{\mathbb Ee^{X_j(h)}}
+  \quad\text{with respect to }\mathsf P_j.
+  \tag{15}
+  \]
+
+  Compare it with the grid law having density \(e^{Y_j(h)}/\mathbb Ee^{Y_j(h)}\). Equations (6) and (11), followed by Hölder, show that their total variation distance tends to zero. The same holds uniformly on the compact source sets in (13). This is an asymptotic identity of two laws on the actual microscopic grid, even though that grid changes with \(j\).
+
+  Joint convergence (3) and exponential uniform integrability also show directly that under \(\mu_j^h\),
+
+  \[
+  (Z_j,Y_j)\Rightarrow(W_c+c h,Y^h),
+  \qquad W_c\perp Y^h,
+  \tag{16}
+  \]
+
+  with convergence of every mixed Schwartz moment. Here \(Y^h\) has law \(\nu^h\), and \(c h\) denotes the deterministic distribution \(f\mapsto c\int hf\). The exact limiting partition function is
+
+  \[
+  Z_X(h)=e^{c\|h\|_2^2/2}Z_Y(h),
+  \qquad Z_Y(h)=\mathbb Ee^{Y(h)}.
+  \tag{17}
+  \]
+
+  The Gaussian factor in (17) accounts both for the conditional cell partition function and for the deterministic mean shift in (16).
+
+  There is an information identity on the original spin space. For real sources \(g,h\), let \(\mathsf P_{j,\mathcal G}^g\) denote the grid marginal under \(\mu_j^g\). The conditional relative entropy between the two actual spin laws is
+
+  \[
+  \begin{aligned}
+  \mathcal D_j(g,h)
+  &:=D\bigl(\mu_j^{g+h}(\,\cdot\mid\mathcal G_j)
+  \,\Vert\,\mu_j^g(\,\cdot\mid\mathcal G_j)\bigr)\\
+  &=\partial_h\Lambda_j(g+h)-\Lambda_j(g+h)+\Lambda_j(g).
+  \end{aligned}
+  \tag{17a}
+  \]
+
+  This is a nonnegative grid-measurable random variable. Substitution of (13) cancels its entire random linear term and gives
+
+  \[
+  \boxed{
+  \mathcal D_j(g,h)\longrightarrow\frac c2\|h\|_2^2
+  \quad\text{in every finite }L^p,
+  }
+  \tag{17b}
+  \]
+
+  \[
+  \begin{aligned}
+  D(\mathsf P_{j,\mathcal G}^{g+h}\Vert\mathsf P_{j,\mathcal G}^{g})
+  &\longrightarrow D(\nu^{g+h}\Vert\nu^g),\\
+  D(\mu_j^{g+h}\Vert\mu_j^g)
+  &\longrightarrow\frac c2\|h\|_2^2+D(\nu^{g+h}\Vert\nu^g).
+  \end{aligned}
+  \tag{17c}
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#grid-marginal-under-a-source
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#review
+relation_list:
+- type: use
+  target_id: base-gibbs-conditional-response-channel
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#grid-marginal-under-a-source
+  note: 条件 Gaussian 通道经指数矩控制扩展到分配函数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

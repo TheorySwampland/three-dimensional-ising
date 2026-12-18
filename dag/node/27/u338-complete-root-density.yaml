@@ -1,0 +1,26 @@
+id: u338-complete-root-density
+kind: conclusion
+title: Complete deterministic Lee–Yang root-density limit
+claim: There is a unique locally finite measure ν_g on (0,∞) with P(u) = ∫log(1+u²λ)ν_g(dλ). As ℓ(Q) → ∞ along any real matrix sequence, the complete volume-normalized root measures ν_{Q,c} converge vaguely to ν_g, uniformly over centers modulo Z³. Their two compact weighted measures converge weakly with total masses, and the limiting measures have no endpoint atoms. The same holds for center averages. Uniformity is for each fixed continuous test, not total variation. The endpoint bounds are paid by the actual pressure in (MR25). Finite free uniform-field cubes have a unique full-sequence root measure ν_th with φ(u)=∫log(1+u²t)ν_th(dt) (MR41). The Gaussian root measure is its positive pushforward under λ=t e^{−2|y|²}; its density equals π/(√2λ)∫_[λ,∞)√log(t/λ)ν_th(dt) (MR42–43). The canonical logarithmic density is locally Hölder-1/2 even if ν_th has atoms. Fractional moments differ by the exact factor (π/p)^{3/2}, including infinite values (MR47). With H(x)=(√2/π)e^xν_g′(e^x) and I(x)=∫_x∞H(y)/√(y−x)dy, ν_th((t,∞))=−2I′_+(log t)/π and ν_th([t,∞))=−2I′_−(log t)/π (MR45). Also φ(e^x)=π^{-2}d²/dx²∫_{−∞}^xP(e^y)/√(x−y)dy (MR46). These exact inverses retain atom conventions and do not provide stability of uncontrolled finite-scale errors or control of normalized moving tails.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#4-complete-lee--yang-root-density-and-quantitative-endpoint-tails
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#8-gaussian-transform-and-recovery-of-the-equation-of-state
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-root-measure-batch-07.md
+relation_list:
+- type: use
+  target_id: u338-ellipsoid-pressure-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#1-original-source-and-adopted-antecedent
+  note: 采用 PL 椭球序及热力学 squeeze。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md#4-fixed-strength-thermodynamic-identification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#1-original-source-and-adopted-antecedent
+  note: 采用固定裸强度压力识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

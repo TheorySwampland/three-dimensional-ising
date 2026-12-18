@@ -1,0 +1,25 @@
+id: astra-e-colored-fragment-posterior-distance
+kind: conclusion
+title: Fragment capture controls distance to a posterior functional without a sign claim
+claim: For any sub-sigma-field F of the complete colored geometry making fragments measurable, let c_F=1−4E[E(X_+²|F)E(X_−²|F)]/v². Then 0≤U−c_F≤4Ψ(ε), without asserting 0≤c_F≤δ for arbitrary F. Two spins of correlation 1/2 and unit source, observing only the uncolored bond, give c_F=−1/9. Refinements decrease U and ε, but the raw lower endpoint need not increase; the maximum of previous valid lower endpoints gives a nested bracket.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#3-a-conditional-moment-gap-without-an-arbitrary-filtration-sign-claim
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#6-evidence-sources-and-research-decision
+  note: Exact integer colored-FK and independent replica/Bernoulli calculations verify moments, integer-k bounds through k=8, posterior brackets, refinements and boundary/calibration examples. Finite tests do not certify critical disintegration or growing-scale capture.
+relation_list:
+- type: use
+  target_id: astra-e-colored-fragment-defect-bracket
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#3-a-conditional-moment-gap-without-an-arbitrary-filtration-sign-claim
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#3-a-conditional-moment-gap-without-an-arbitrary-filtration-sign-claim
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#3-a-conditional-moment-gap-without-an-arbitrary-filtration-sign-claim
+  note: Treating arbitrary bond observations as positivity-preserving revelation steps or inferring a monotone nonnegative posterior lower certificate from the geometric interval.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

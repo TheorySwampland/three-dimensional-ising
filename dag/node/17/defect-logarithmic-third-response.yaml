@@ -1,0 +1,21 @@
+id: defect-logarithmic-third-response
+kind: conclusion
+title: signed 行三阶响应的对数尾和压力 C^{3,γ}
+claim: 任意 canonical |κ|≤β_c 行 energy 的三阶 cumulant 具有 ℓ² fiber O((1+log r)/r²)、双重绝对尾 O((1+logR)/√R) 与统一总和。实际 softened pressure 及 finite-width/finite-segment approximations 一致 C^{3,γ} 并在该范数收敛（每个 0<γ<1/3），第三导数模数 O(δ^{1/3}log(e/δ)^{2/3})；不声称端点 γ=1/3 或四阶可微。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md#absolute-double-tail
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/analytic-row-derivative-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md#absolute-double-tail
+  note: 使用已审阅 complex covariance disk estimate 与原 C³ 极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

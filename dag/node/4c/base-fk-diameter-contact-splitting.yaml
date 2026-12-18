@@ -1,0 +1,70 @@
+id: base-fk-diameter-contact-splitting
+kind: conclusion
+title: Diameter capture implies independent contact splitting
+claim: |-
+  Use the exact critical free nearest-neighbor Ising state on \(\mathbb Z^3\) and its free Edwards–Sokal coupling \((\omega,\sigma)\). Critical magnetization continuity excludes an infinite FK cluster, so conditional on \(\omega\), every cluster \(C\) has an independent fair sign \(\varepsilon_C\). The convention and its source are recorded in FK boundary prediction and conditional white noise.
+
+  Let \(N_j\to\infty\) be a sequence along which the susceptibility-normalized fields
+
+  \[
+  b_j=(N_j^3\chi_{N_j})^{-1/2},
+  \qquad X_j(f)=b_j\sum_x f(x/N_j)\sigma_x
+  \tag{1}
+  \]
+
+  converge to a field tangent \(X\), with all moments as in compactness. Its covariance measure has the form
+
+  \[
+  C=c\delta_0+C_0(z)\,dz,
+  \qquad c\ge0,
+  \tag{2}
+  \]
+
+  and its moment measures satisfy the Gaussian contact identity. Write \(C(0)\) for the FK cluster of the origin and define
+
+  \[
+  \kappa_j(r)
+  =\frac{1}{\chi_{N_j}}
+  \mathbb E_\phi\left[|C(0)|\,
+  \mathbf1_{\{\operatorname{diam}_\infty C(0)\le rN_j\}}\right].
+  \tag{3}
+  \]
+
+  The sufficient hypothesis is
+
+  \[
+  \boxed{
+  \lim_{r\downarrow0}\liminf_{j\to\infty}\kappa_j(r)=c.
+  }
+  \tag{4}
+  \]
+
+  Under (4), there exists a random tempered distribution \(Y\), independent of Gaussian white noise \(W_c\) of covariance \(c\int fg\), such that
+
+  \[
+  X\overset{\mathrm{law}}=W_c+Y.
+  \tag{5}
+  \]
+
+  The covariance of \(Y\) is \(C_0\), and all of its moment measures are the regular measures \(s_n(x_1,\ldots,x_n)\,dx_1\cdots dx_n\) in the contact identity. In particular that regular hierarchy is ordinarily stochastically positive under (4).
+
+  The hypothesis is about diameter-weighted cluster susceptibility, not just the mass of each individual cluster. When \(c=0\), the asserted decomposition is trivial, and (4) holds automatically by the upper bound below.
+
+  When \(C_0=0\), the existing pure-contact theorem already identifies \(X\) as Gaussian white noise without (4). The new sufficient criterion is therefore principally useful when both the contact and regular covariance parts are nonzero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-contact-splitting.md#setting-and-criterion
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-contact-splitting.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-contact-splitting.md#setting-and-criterion
+  note: 使用完整 Gaussian 接触恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

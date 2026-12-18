@@ -1,0 +1,24 @@
+id: u333-o-polynomial-core-source-kl
+kind: conclusion
+title: A reciprocal linear core compensator pays the unguarded source-square KL account
+claim: For any consistent CP target core, restoration identifies its post-query target covariance with the full lattice after N_k+1 internal nonbridge deletions. DG10–13 give $\widetilde D_k=\mathcal D_k/(1+C_k)\le2b_tB_{xy}|q_k-p_k|$, where $b_t=\log(1/t)$, $B_{xy}=|x-y|_1+2\max(1,\kappa_*^{-1})$ and $C_k\ge\kappa_*N_k$. With the actual ordinary loss submeasure, DG15 yields $E_Q\sum_{k<T,\mathrm{internal\ nb}}s_k^2\mathcal D_k/(1+C_k)\le2b_tJ_\nu/c$. No covariance guard, likelihood cap or certified-root rule is needed here. The current edge is counted through N_k+1 and the compensator is pre-query.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-finite-deletion-and-core-kl.md#4-reciprocal-linear-compensation-for-the-genuine-kl
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-finite-deletion-and-core-kl.md#3-the-original-restored-core-and-its-finite-deletion-count
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-finite-deletion-and-core-kl.md
+relation_list:
+- type: use
+  target_id: u333-o-linear-finite-deletion-distance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-finite-deletion-and-core-kl.md#3-the-original-restored-core-and-its-finite-deletion-count
+- type: use
+  target_id: u333-o-target-covariance-kl-secant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-finite-deletion-and-core-kl.md#4-reciprocal-linear-compensation-for-the-genuine-kl
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

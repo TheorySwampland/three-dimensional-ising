@@ -1,0 +1,59 @@
+id: base-finite-spin-markov-transfer-obstruction
+kind: conclusion
+title: A positive finite-spin counterexample to Markov transfer
+claim: |-
+  Even association, bounded spins, ferromagnetic pairing bounds, and joint Gaussian moment limits do not justify (5) by themselves. The following example isolates the missing uniformity while keeping exact Gibbs conditional independence.
+
+  For \(i=1,\ldots,n\), take independent three-spin columns \((b_i,s_i^+,s_i^-)\in\{\pm1\}^3\), each with probability proportional to
+  \[
+  \exp[Jb_i(s_i^++s_i^-)],\qquad J>0,
+  \]
+  and no edges between columns. The boundary spins \(b_i\) are independent symmetric signs. Given all of them, the two sides are independent, with
+  \(\mathbb E[s_i^\pm\mid b_i]=t b_i\), \(t=\tanh J\).
+  Let \(r_n=\lfloor\sqrt n\rfloor\), and define
+  \[
+  X_n^\pm=r_n^{-1/2}\sum_{i=1}^{r_n}s_i^\pm,
+  \qquad
+  Y_n(h)=n^{-1/2}\sum_{i=1}^n h(i/n)b_i.
+  \tag{15}
+  \]
+  For every fixed finite collection of smooth \(h\), the triangular-array central limit theorem gives a joint centered Gaussian limit, with
+  \[
+  \operatorname{Var}(X^+)=\operatorname{Var}(X^-)=1,
+  \quad\operatorname{Cov}(X^+,X^-)=t^2,
+  \quad\operatorname{Cov}(X^\pm,Y(h))=0,
+  \]
+  and \(\operatorname{Cov}(Y(h),Y(g))=\int_0^1h(u)g(u)\,du\). For the regression family in this example, take \(h_j(u)=u^{j-1}\) on \([0,1]\), extended smoothly outside that interval. Their span is dense in the white-noise covariance norm, and every finite limiting Gram matrix is nonsingular. To check the vanishing mixed covariance directly,
+
+  Every summand is bounded and its coefficient tends to zero; independent-column exponential bounds give uniform integrability of every moment. Hence the joint convergence includes all moments. These are genuine zero-field ferromagnetic Ising measures on finite graphs, so association and the ferromagnetic pairing inequalities also hold. They are reflection positive under exchange of the two sides: for a complex positive-side observable \(F\), conditional independence gives \(\mathbb E[\overline{\theta F}F]=\mathbb E|\mathbb E[F\mid b]|^2\ge0\).
+
+  Nevertheless,
+  \[
+  \mathbb E[X_n^+\mid b_1,\ldots,b_n]
+  =\frac{t}{\sqrt{r_n}}\sum_{i\le r_n}b_i,
+  \qquad
+  \mathbb E\bigl[\mathbb E[X_n^+\mid b]^2\bigr]=t^2.
+  \]
+  The limiting boundary white noise is independent of the limiting pair \((X^+,X^-)\), while the two sides retain covariance \(t^2\). Every fixed-degree polynomial regression on finitely many \(Y_n(h)\)'s therefore converges to zero, and
+  \[
+  \lim_{n\to\infty}D_{n,m}=t^2
+  \quad\text{for each fixed }m,
+  \qquad
+   D_{n,m}=0
+  \quad\text{for every fixed }n\text{ and }m\ge n.
+  \]
+  The last equality follows from Vandermonde inversion: the first \(n\) boundary statistics recover all \(b_i\), and the conditional mean is linear in them. The microscopic boundary information concentrated on \(r_n\) sites is lost in the limit of every fixed smooth macroscopic test but continues to mediate the cross-boundary dependence.
+
+  The graph, normalization and geometry differ from the homogeneous critical three-dimensional lattice; this is not a counterexample to the target conjecture. It is a counterexample to deriving stability of Gibbs conditional independence from the available generic moment/association properties. Even here the missing conditional mean is linear in microscopic spins: controlling only its nonlinearity would miss the concentration of its coefficients on unresolved boundary scales.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#positive-finite-spin-counterexample
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

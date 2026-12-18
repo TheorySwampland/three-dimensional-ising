@@ -1,0 +1,20 @@
+id: u332-l-native-variance-two-thirds-log-density
+kind: conclusion
+title: Native Gaussian variance recurs above the nine-halves scale with any logarithmic density below two thirds
+claim: In the prescribed critical free nearest-neighbor Ising state on Z³, for every fixed 0<ρ<2/3 there is a_ρ>0 such that liminf_(T→∞)T⁻¹∫₁^(e^T)1_{V_N≥a_ρN^(9/2)}dN/N≥ρ (VE3). The same full Gaussian variance has V_N=π^(3/2)N³H_N(1+O(e^(−cN²))). The all-ratio infrared bound supplies a(t)=e^(−2t)H_(e^t)≤A(t)=sup_(u≥t)a(u)≤C_Aa(t), with e^(−2s)A(t)≤A(t+s)≤A(t). For Y=e^(t/2)A and its retained-head exponential memory W, YW≥c_* and complete high excursions have log-memory gain ≤one quarter of their duration. This yields high-time lower density (1/2−η²/c_*)/(3/4−η²/c_*) and all real final times, tending to 2/3 as η↓0 (VE33). Threshold depends on ρ; no single threshold at density 2/3, all-tail lower bound, regular variation or field convergence is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/variance-density-envelope.md#1-result-and-its-place-in-the-original-problem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/variance-density-envelope.md#3-from-sliding-infrared-to-an-actual-future-envelope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/variance-density-envelope.md#5-exact-gain-over-a-complete-high-excursion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/variance-density-envelope.md#6-occupation-estimate-including-arbitrary-final-times
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-variance-density-envelope.md
+  note: Complete VE1–VE34 PASS. The review’s §3 reconstructs the adopted all-ratio input on a fixed small Fourier cube with the missing volume prefactor retained; it is a proof clarification of that input, not a new infrared theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

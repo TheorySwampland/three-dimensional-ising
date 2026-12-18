@@ -1,0 +1,22 @@
+id: astra-e-binary-source-spectator-guard
+kind: conclusion
+title: Independent spectators obstruct a uniform inverse-norm shortcut
+claim: For m disjoint identical Ising edges with squared overlap correlation c=t² and common squared reliability q, the complete even-subset Gram inverse has norm (1−cq)^(−m), although the overlap covariance norm is 1+c. A source supported only on the first edge has exact information d²q²/(1−c²q²), d=2t(1−t²), independent of m. Thus a worst inverse norm loses the source cancellations; the example is an auxiliary disconnected graph.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md#5-a-global-inverse-norm-shortcut-fails-even-for-independent-spectators
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md
+  note: Finite tables and rational regressions.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md#5-a-global-inverse-norm-shortcut-fails-even-for-independent-spectators
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md#5-a-global-inverse-norm-shortcut-fails-even-for-independent-spectators
+  note: Rules out obtaining a volume-uniform source-information estimate by a volume-uniform bound on the complete even-subset Gram inverse norm alone. Independent spectator likelihoods must cancel; the source-information estimate itself is not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

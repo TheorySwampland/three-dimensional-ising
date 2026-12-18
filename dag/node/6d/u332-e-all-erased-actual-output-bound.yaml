@@ -1,0 +1,17 @@
+id: u332-e-all-erased-actual-output-bound
+kind: conclusion
+title: Complete coordinate erasure has an actual Ising likelihood bound at every finite time
+claim: For a finite free zero-field pair ferromagnet, if I⊂C so every observed signal coordinate is erased, then 1≤Ξ_C(t)≤exp(t²Γ_C(0)/2) for every finite t≥0, with Γ_C(0)=‖sqrt(Q)G_Hsqrt(Q)‖²_HS. The comparison is pure noise relative to the actual Ising output. It also holds on the erased observed block when C is a union of original positive-coupling-graph components, since the exterior cancels. An ordinary full current component need not be a coupling-graph component. Conditioning on a nonzero exterior output loses the centering used here, so this result does not cover arbitrary deletions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pure-noise-erasure-and-exterior-likelihood.md#3-all-observed-coordinates-erased-a-true-ising-output-bound
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pure-noise-erasure-and-exterior-likelihood.md
+  note: Complete PN1–PN12 pass, with the arbitrary conditional prior, actual all-erasure bound and separate Gaussian reference distinguished.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

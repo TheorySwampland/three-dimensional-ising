@@ -1,0 +1,27 @@
+id: u333-c-log-free-predictor-window
+kind: conclusion
+title: Log-free fourth moments and enlarged full-predictor windows
+claim: For the original full Gaussian target and actual deterministic observation window I, put $r_I=E(X-X_I)^2/V$, $H_I=\sup_i\sum_{j\in I}G_{ij}$, $c_\beta=\tfrac12\operatorname{sech}^2(6\beta_c)$ and $\Theta_I=\max\{1,H_I/c_\beta\}$. Without a Binder hypothesis, $\sup_{t<\infty}E|L^{\rm full}_{t,I}-L^{\rm in}_{t,I}|^4/V^2\le6\Theta_Ir_I^2$ (LFR12), replacing the logarithmic FWQ budget. On exactly the old SQ branch with $\delta_R\to0$, deterministic window classes with $r_I\le\epsilon_R\to0$ and $6\Theta_Ir_I^2\le\zeta_R\to0$ have full-target raw-even quadratic error at most $2a_R(\epsilon_R)+64\ell_*\sqrt{\zeta_R}+4\zeta_R\to0$ (LFR16). Finite windows and countable windows with finite $H_I$ are covered. Cubes $\lceil R\sqrt{2\log R+\omega_R}\rceil$, for any prescribed $\omega_R\to\infty$, pay the budget (LFR20). No general row-finite assumption for every unbounded observer or existence of the collapse branch is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md#2-original-critical-state-and-deterministic-observation-windows
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md#3-the-genuinely-enlarged-full-predictor-range
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md#4-fixed-radius-completion-and-exact-limits-of-the-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/integer-translation-gaussian-tails-and-cube-windows.md#3-insert-the-tail-into-the-already-paid-actual-predictor-estimate
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-log-free-fourth-moments-and-near-critical-windows.md
+relation_list:
+- type: use
+  target_id: u333-c-signed-spin-gaussian-fourth-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md#2-original-critical-state-and-deterministic-observation-windows
+- type: supersede
+  target_id: u333-c-full-target-window-fourth-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md#2-original-critical-state-and-deterministic-observation-windows
+  note: LFR12 explicitly replaces the FWQ logarithmic fourth-moment budget by 6 Theta_I r_I^2. The replacement is the stated budget; the old manuscript/review is not retracted. This supersession records the explicitly replaced fourth-moment budget only; the old source and its centered-square consequence remain retained at their stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

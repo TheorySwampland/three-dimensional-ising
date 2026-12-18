@@ -1,0 +1,21 @@
+id: u333-fq-radius-local-density
+kind: conclusion
+title: 完整局部源-IIC 密度的半径指数上界
+claim: 原临界 Z3 中 W=Λ_R，固定奇数 k 个远端口 P⊂W外，不要求分离。内部全部整数 current 相对根 IIC 的密度准确只依赖边界 parity T，式32–38给 L≤K_k(R)=C_kR^(4k+1)t^(−13(k+1)R)、χ²≤min{K−1,K·TV}。这里只比较内部计数，不比较相互奇异的完整无限源律。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/radius-cost-local-source-density.md#5-the-exact-density-on-all-internal-counts
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-radius-cost-local-source-density.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/radius-cost-local-source-density.md#5-the-exact-density-on-all-internal-counts
+  note: 使用同一边界 parity 下的共同内部核和互斥支持。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

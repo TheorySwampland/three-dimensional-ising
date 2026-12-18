@@ -1,0 +1,37 @@
+id: u336-source-compatible-block-compensation
+kind: conclusion
+title: 源相容减项的块拼接与森林加强预算
+claim: CC定义 D₀=Σw_iF_i³，任意有限零场铁磁图 GHS 给 K≥D₀；K−D₀ 和 E−D₀ 在有效块源下无割点减项地精确相加。所有有限森林及已表示的三角cactus/三端口类有 E_I+D₀≤2K。若每个任意循环块另满足共同η补偿，则全cactus有 O_I≤δ/η，无环数损失；任意循环补偿仍为前提。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md#2-exact-block-assembly-of-both-residuals
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-cycle-source-compensation-review.md
+relation_list:
+- type: use
+  target_id: u336-articulation-energy-and-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md
+  note: CC7 迭代 AO7/AO10 的相同割点减项。
+- type: use
+  target_id: u336-cactus-positive-source-charge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md
+  note: CC3/12 用 CQ 正对比能量与障碍识别。
+- type: use
+  target_id: u336-forest-linear-source-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md
+  note: CC14–17 保留 LF 局部正余项得到加强森林预算。
+- type: refer
+  target_id: u336-cycle-common-compensation-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md#2-exact-block-assembly-of-both-residuals
+  note: CC10 is the unproved application budget; it is not a premise of the exact CC9 assembly identities.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/cactus-linear-source-budget-batch25.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md#4-proved-margin-on-forests-and-the-represented-cyclic-classes
+  note: CC18 仅采用 CT 的精确森林表示：保留全部源与观察顶点，隐藏点源为零；继承三角cactus及指定三端口类。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

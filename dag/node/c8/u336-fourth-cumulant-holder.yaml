@@ -1,0 +1,29 @@
+id: u336-fourth-cumulant-holder
+kind: conclusion
+title: A fourth-cumulant Hölder inequality for nonnegative spin sources
+claim: On a finite free zero-field ferromagnetic Ising graph, for deterministic nonnegative real sources a,b,c,d, the negative fourth cumulant satisfies 0≤K(a,b,c,d)≤[K(a,a,a,a)K(b,b,b,b)K(c,c,c,c)K(d,d,d,d)]^(1/4) (MC2). Repeated physical sites are included by multilinearity. This is a statement about the actual normalized fourth cumulant; arbitrary signed sources are outside its stated scope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#1-four-linear-holder-inequality-from-a-fixed-pair-hessian
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md#2-holder-inequality-on-the-nonnegative-source-cone
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch41-mixed-cavity-check.json
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p89-peer336-mixed-cavity-response.md
+  note: '作者证明审计及既有有限模型精确校准。 Complete independent mathematical PASS for MC1–22; no mathematical correction. External author reception was pending when the review was written and does not weaken the verdict. Only B41/MC clauses in this record. Later B42 material, if present, retains its separate evidence. N1 is a primary-access/version qualification: operative DSS v3 corollary was inspected after exact v2 endpoints failed; no proof repair or absent theorem premise.'
+relation_list:
+- type: use
+  target_location: https://arxiv.org/html/2107.09243v2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+  note: MC8采用DSS Corollary1.3式(1.4)的有限任意实场covariance ceiling。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+  note: MC §7重建Defect式(2)–(16)的raw fourth sign/coupling order，供MC2非负性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

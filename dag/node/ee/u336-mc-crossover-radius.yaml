@@ -1,0 +1,26 @@
+id: u336-mc-crossover-radius
+kind: conclusion
+title: 实际磁交叉尺度与方差定义边界半径
+claim: MC7–10：由 m_c(h)/h 的广义逆定义 h_R(θ)、u_R=√C_R h_R，给全源及方差保留域的定量 Binder 下界。MC22–26 定义原协方差预算半径 L_R，证明 c√χ(R)≤L_R≤CR，并给 δ_S≥ηq_R/(16b_{L_R}²)。未支付交叉尺度上界或边界磁化幅度。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md#2-an-exact-magnetic-crossover
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch16-review-magnetic-crossover.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-lc-magnetization-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md
+  note: MC5 采用 LC7 全振幅 Jensen 比较及 MR12 物理场支配。
+- type: use
+  target_id: u336-lc-jensen-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md
+  note: 原文明确使用LC7全振幅Jensen响应下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: base3-collective-composite-response-channel-filter
+kind: conclusion
+title: A Gaussian channel bound for the heat-bath generator
+claim: 'At each actual cooled law, let K_θ≥0 be the operator of the closed heat-bath Dirichlet form, and let Th(σ)=E_Gh(X(σ)+εG), Π_θF=E_θ[F|Z]. For every ε>0, ||K_θ^{1/2}T||op=||Π_θK_θ^{1/2}||op≤√q_N/ε, where q_N is the squared source-coefficient norm. This estimate needs neither ferromagnetic inequalities nor a Gaussian-limit premise, and assumes no spectral gap or mixing-time bound. Assume A_c>0 and keep the actual cooled laws through the fixed source-variance crossover θ_N*. Let E=E_B−E_θE_B, K_θ be the actual nonnegative heat-bath operator, P_s^θ=e^(−sK_θ), and Π_θ conditional expectation onto X+εG for fixed ε>0. With s_N=N^(1/12) and λ_N=2(log N)N^(−1/12), the slow insertion E_slow=θ_N*P_(s_N)^θ1_(K_θ<λ_N)E obeys sup_(θ≤θ_N*)||Π_θ(E_slow−θ_N*E)||₂→0. The discarded high-frequency part of the filtered energy vanishes in full L². The source also states the corresponding integrated variance-clock preservation; neither conclusion bounds the remaining slow variance or supplies a nonquadratic response floor. For the actual centered native energy, both positive heat-bath spectral moments are O(N³): the Dirichlet energy d_E≤CN³ and ∫λ²dν_E=4Var J≤7d_E, with J=K_θE/2. This is the actual local cooling generator, not a nonlocal compensated generator.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#a-gaussian-channel-bound-for-the-heat-bath-generator
+- research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#an-explicit-shrinking-spectral-sector
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: base3-collective-composite-response-crossover
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#a-gaussian-channel-bound-for-the-heat-bath-generator
+  note: 仅过滤结论采用 crossover upper bound。
+- type: use
+  target_id: base3-renormalized-thermal-response-heat-bath
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#native-spectral-moment-bound
+  note: exact all-boundary energy innovation。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

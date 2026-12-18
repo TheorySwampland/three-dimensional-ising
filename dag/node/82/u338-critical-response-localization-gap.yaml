@@ -1,0 +1,22 @@
+id: u338-critical-response-localization-gap
+kind: question
+title: 将总通道预算定位到有用的临界响应
+claim: 后续的实质困难是将总通道预算定位到有用的临界响应。精确和规则控制的是全部三个非负通道之和；K 为空时 bypass 通道仍恒零，而端点增益可以正，因此不推出正 bypass 积分、临界端点的正 outside response 或正四阶缺陷。跨 N 的密度可能集中在越来越靠近 beta_c 的窗口，尚未证明其一致可积性；耦合参数 j 也没有被识别成物理对数尺度。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-53.md#原题边界
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#8-what-this-result-does-and-does-not-close
+topic_list:
+- response
+relation_list:
+- type: refer
+  target_id: u338-no-loss-retained-interpolation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-53.md#原题边界
+  note: 本批已补上总通道求和与参数积分损失；剩余对象是有用临界响应的定位。
+- type: refer
+  target_id: u338-original-history-no-loss-sum-rule
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-53.md#原历史与物理源
+  note: 原历史平均恒等式对每个实 N 分别成立，跨 N 的一致可积性尚未证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

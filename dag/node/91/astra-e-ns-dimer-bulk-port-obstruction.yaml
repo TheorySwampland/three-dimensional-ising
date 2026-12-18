@@ -1,0 +1,22 @@
+id: astra-e-ns-dimer-bulk-port-obstruction
+kind: conclusion
+title: 原始 NS dimer 法律保留 bulk response 而 port energy 趋零
+claim: 取 N 个相同互不相连 dimer，固定 t=tanh J∈(0,1)，所有顶点 w=1。原始 δ=(1+3t)/(2N(1+t))，两个 bulk 半边相关系数为 t；实际 NS 三个 port statistics 的均值均等于 δ≤1/N。每条记录最多删两条边，残图 bulk correlation≥t(1−2/N)，确定 bulk nonlinear prediction/V=t²(1−m/N)，整 bulk 间 vacuum hit=1−(1−t²)^(N−m)。故 bulk covariance、预测及 hit 保留不足以支付随机 port 捕获；该 disconnected family 不是临界连通立方格反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#6-原始-ns-dimer-负控
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-residual-covariance-budget.md
+  note: 独立非作者复核绑定当前 396 行 RC1–RC22（含 RC15a/b、RC20a），通过有限模型与明确继承的 fixed-source localization 范围。精确有限诊断分别重放原始 ordered-source/full-support 与 NS parity/padding，未用 occupation 截断。
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#6-原始-ns-dimer-负控
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#6-原始-ns-dimer-负控
+  note: 仅凭 graph-uniform 的 bulk covariance retention、正 bulk prediction 或整 bulk vacuum hit，把随机 port 的 capture costs 置零。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

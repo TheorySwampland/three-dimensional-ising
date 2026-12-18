@@ -1,0 +1,24 @@
+id: u332-l-zero-field-component-odd-exponential-bound
+kind: conclusion
+title: Regional odd intensity gives an exponential bound on complete zero-field components
+claim: For deterministic C in the finite model, write L_D=c_DXi_D and F_(H,b)(C)=Xi_H(u1_(H∖C))/Xi_H(u), u=tanh b. The true ratio factors as R_b(C)²=e^(−2Σ_Clog cosh b)F_(H,b)(C)²D_(H,b)(C)², D=Xi_(H∖C)(u)/Xi_H(u1_(H∖C))≤1. The regional void bound gives R_b(C)²≤exp{−Σ_(z∈C)[2log cosh b_z+p_(H,b)(z)]}, p=sinh b cosh b m−sinh²b (ZCC10–ZCC12). At fixed homogeneous β∈(0,β_c],h>0, fixed-source local current construction and inner-window passage yield Γ_(β,h)(x,y)≤G_(β,0)(x,y)E_(P₀^(∅,Bxy))e^(−k|C_x^12|)≤G₀E_(P₀^Bxy)e^(−k|C_x²|), k=2log cosh h+p_(β,h) (ZCC16). Infinite components have zero exponential weight; no critical finiteness or infinite partition quotient is assumed. The domain factor D is retained in the exact formula but not estimated at the original scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md#3-the-regional-odd-estimate-can-now-be-applied-pointwise
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md#4-construct-the-original-zero-field-current-law-before-the-critical-limit
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-zero-field-complete-component-response.md
+relation_list:
+- type: use
+  target_id: u332-l-zero-field-complete-component-field-ratio
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md#3-the-regional-odd-estimate-can-now-be-applied-pointwise
+- type: use
+  target_id: u332-l-regional-source-odd-count-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md#3-the-regional-odd-estimate-can-now-be-applied-pointwise
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

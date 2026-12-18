@@ -1,0 +1,29 @@
+id: astra-e-source-averaged-signature-stability
+kind: conclusion
+title: Source averaging removes rare-sector division from current signatures
+claim: For blocks J,J′ with the same all-even boundary spin moments g_A, their normalized double-current signatures S_J(A,D;π) give projected marked-partition TV≤(1/2)Σ_(A,D,π)|S_J−S_J′|, clipped at1, for augmented and physical source-averaged experiments (7). At three terminals with a=g12,b=g13,c=g23 and τ=P_J^00(123 connected), this is≤min{1,6|τ−τ′|}. Since abc≤τ≤2abc, the spin-equivalent star replacement has TV≤6abc (8–9). Zero sectors are omitted, and conditional rare-sector TV itself need not be small; these statements alone concern projected contact.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#2-an-exterior-uniform-signature-norm-without-rare-sector-division
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md
+relation_list:
+- type: use
+  target_id: astra-e-source-averaged-boundary-sectors
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#2-an-exterior-uniform-signature-norm-without-rare-sector-division
+  note: True sector probabilities cancel the conditional signature denominator.
+- type: use
+  target_id: astra-e-three-terminal-complete-current-signature
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#2-an-exterior-uniform-signature-norm-without-rare-sector-division
+  note: Exact completed next9 table determines the τ-variation coefficients used by the source-averaged6|Δτ| bound.
+- type: use
+  target_id: astra-e-three-terminal-star-minimal-triple-connectivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-interface-current-decoupling.md#2-an-exterior-uniform-signature-norm-without-rare-sector-division
+  note: Equation9 separately uses the exact τ≥abc deletion lower bound and the spin-equivalent star calibration.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

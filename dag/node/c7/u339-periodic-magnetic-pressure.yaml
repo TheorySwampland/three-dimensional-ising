@@ -1,0 +1,25 @@
+id: u339-periodic-magnetic-pressure
+kind: conclusion
+title: Pressure and magnetization on a periodic linear trace
+claim: In the original nearest-neighbor model at β>0, let S={x:x₁+2x₂+3x₃=0 mod 7}. Per original lattice site, 0≤P_{β,S}(7h)−P_β(h)≤3h²/(7β) for every real h. At β_c, P_{β_c,S}(7h)/P_{β_c}(h)→1 and m_{β_c,S}(7h)/m_{β_c}(h)→1 as h↓0; sites outside S have the same critical asymptotic. Whenever χ_β<∞, 0≤7χ_β^S−χ_β≤6/(7β). No positive fourth-defect amplitude follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-magnetic-pressure.md#1-result-and-scope
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-magnetic-pressure-review.md
+relation_list:
+- type: use
+  target_id: u339-target-pressure-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-magnetic-pressure.md#1-result-and-scope
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_id: u339-periodic-trace-local-observable
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-magnetic-pressure.md#1-result-and-scope
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

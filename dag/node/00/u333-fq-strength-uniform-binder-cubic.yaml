@@ -1,0 +1,24 @@
+id: u333-fq-strength-uniform-binder-cubic
+kind: conclusion
+title: The Binder cubic bound has no positive strength floor
+claim: For the actual critical full-Gaussian target, its original independent rational mask and complete cubic projection above the complete linear projection, retain the strict integer record list ℛ of χ_n/n^(4/3). There are α₀>0 and N₀ such that for every N∈ℛ, N≥N₀ and every 0<α≤α₀, Δ_N,α/(α³V_N)≤C[δ_N^(8/13)+N^(−1/2)] (FA3), with constants independent of α. Arbitrarily fast vanishing strengths are allowed. This strengthens BCU by removing α≥N/λ_N; it does not identify ℛ with SQ, extend to every real scale, remove the separate α²N/λ term in the peer general-target theorem, or establish positive Binder amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-uniform-binder-cubic.md#2-original-objects-and-strengthened-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strength-uniform-binder-cubic.md
+relation_list:
+- type: use
+  target_id: u333-fa-binder-full-cubic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-uniform-binder-cubic.md#4-why-bcus-good-mask-estimate-has-no-strength-floor
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-uniform-binder-cubic.md#3-independent-reconstruction-of-the-peers-factorial-estimate
+  note: The adopted full factorial far-row bound supplies the strength-uniform bad-mask payment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,55 @@
+id: base2-native-global-mass
+kind: conclusion
+title: Original-law quantile and infinite passage
+claim: |-
+  Fix \(N\), its unchanged source, and \(s_N=1-\varepsilon_N\). In every sufficiently large free outer box \(H\),
+  \[
+  V_{H,\beta_c}(w_N)\ge\tfrac12V_c(w_N),
+  \qquad
+  V_{H,\beta_{s_N}}(w_N)\le V_{\beta_{s_N}}(w_N).
+  \]
+  Therefore the finite global attenuation ratio is at most \(1/4\). The all-edge case of [the finite Laplace comparison](native-component-laplace.md#finite-laplace-comparison) gives, under the original critical sourced parity law,
+  \[
+  \mathbb E_{Q_{H,w_N}^{\mathrm{odd}}}
+  s_N^{|E(C)|}\le\frac14.
+  \tag{23}
+  \]
+  Let
+  \[
+  k_N=\left\lfloor\frac1{4\varepsilon_N}\right\rfloor.
+  \]
+
+  \[
+  Q_{H,w_N}^{\mathrm{odd}}(|E(C)|\ge k_N)
+  \ge1-\frac{1/4}{s_N^{k_N-1}}
+  \ge\frac12.
+  \tag{24}
+  \]
+
+  The event in (24) is a cylinder event for fixed \(N\). A rooted connected occupied graph has at least \(k_N\) edges exactly when it contains a connected rooted subgraph with \(k_N\) edges. Every such subgraph lies within graph distance \(k_N\) of the root. Thus the event is determined by finitely many edge parities in the \(k_N\)-neighborhood of the finite source support.
+
+  The finite-source current weak limits recorded in [native-pairing.md](native-pairing.md#passage-to-actual-infinite-currents) therefore pass (24) to the actual infinite critical sourced parity law. The endpoint mixture is finite at fixed \(N\), and its correlation weights and normalization converge. This passage does not need a component escape bound or an absence-of-infinite-component assertion, since the threshold event itself is local.
+
+  Finally \(k_N\ge(8\varepsilon_N)^{-1}\) for large \(N\), proving (4) with \(\eta=1/2\). The limit order is fixed source scale and threshold, then outer volume, then \(N\to\infty\).
+
+  The stated critical hypotheses are G_βc(x)≤C(1+|x|)^(−p), 1<p≤3/2, divergent critical susceptibility, and an unchanged nonzero nonnegative finite source with ||w_N||₂²≤CN³ and V_c(w_N)≥cN^(6−p). The total-edge-mass threshold has order N^p below the endpoint and N^(3/2)/log N at p=3/2, with original-law probability at least one half. This does not locate the mass or establish positive meeting.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md#original-law-quantile-and-infinite-passage
+- research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md#assumption-and-conclusion
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass-review.md
+relation_list:
+- type: use
+  target_id: base2-offcritical-susceptibility
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md#deterministic-global-attenuation
+- type: use
+  target_id: base2-native-laplace-quantile
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md#original-law-quantile-and-infinite-passage
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

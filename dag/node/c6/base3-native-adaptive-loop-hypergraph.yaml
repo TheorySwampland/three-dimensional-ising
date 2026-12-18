@@ -1,0 +1,17 @@
+id: base3-native-adaptive-loop-hypergraph
+kind: conclusion
+title: Exact conditional hypergraph
+claim: Given the original marks, prescribe finitely many edge-disjoint elementary squares before inspecting the parity graph. After conditioning on outside edges and each square’s internal boundary, hide adjacent-boundary square bits. Conditional on the coarsened record, the detour bits are independent with activation probability p=t²/(1+t²). Every reference component survives, and the actual native component equals the union of reference components in the root cluster connected by active hyperedges.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#exact-conditional-hypergraph
+topic_list:
+- current
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-current-boundary-source.md#4-disjoint-plaquette-orbit
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#exact-conditional-hypergraph
+  note: 继承 disjoint-cycle conditional product；本稿扩为保留所有 reference component 的 hypergraph
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

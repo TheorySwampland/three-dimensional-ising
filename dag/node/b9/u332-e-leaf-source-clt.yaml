@@ -1,0 +1,22 @@
+id: u332-e-leaf-source-clt
+kind: conclusion
+title: A leaf-source scalar CLT with all fixed moments
+claim: For the free-root broadcasting measure on a b-ary tree at fixed tangent b⁻¹ᐟ², X_f/√V_L=Z_L/√χ_L converges to a standard Gaussian along integer depths L. The bound E exp(sZ_n/√χ_n)≤exp(s²/(2c)) supplies uniform integrability of every fixed absolute power and polynomial, so all fixed scalar moments and absolute moments converge as well. For the unchanged all-leaf source, χ_L=1+(1−1/b)L and V_L=b^Lχ_L, and the exact FB12 deficit satisfies χ_L²δ_L→1+5/b+1/b². This χ_L is the tree leaf-source potential, not the critical cubic susceptibility.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/forest-native-projection-binder-identity.md#5-a-scalar-clt-with-all-fixed-moments
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/forest-native-projection-binder-identity.md#4-the-old-leaf-source-family-and-an-exact-fourth-deficit
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-forest-native-projection-binder-identity.md
+relation_list:
+- type: use
+  target_id: u332-e-forest-native-binder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/forest-native-projection-binder-identity.md#5-a-scalar-clt-with-all-fixed-moments
+  note: FB12 使用新森林native/cumulant恒等式，并以独立moment recursion校准；CLT另用层martingale。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

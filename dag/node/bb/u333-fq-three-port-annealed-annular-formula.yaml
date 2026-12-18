@@ -1,0 +1,23 @@
+id: u333-fq-three-port-annealed-annular-formula
+kind: conclusion
+title: The three-port annular term has an exact source-preserving annealed form
+claim: In a finite connected positive-coupling graph, fix distinct remote ports P and a connected buffer B containing root u and annular markers 𝒜, disjoint from P. Put f_x=g_xP, ℓ(z)=G_uz/Σ_(𝒜)G_uz. For each p∈P with {a,b}=P∖p, use the opposite-pair hole law Q^(0,ab), D=C_a, and K_B(x,p)=E[1_(D∩B=∅)G_xp^(Γ∖D)], retaining deleted or disconnected p as zero. The original good-record term is τ_𝒜(B)=(2/f_u)Σ_pG_ab[K_B(u,p)−Σ_zℓ(z)K_B(z,p)] (11). With ω_p=G_upG_ab/f_u, ζ_p(z)=G_zp/G_up and 𝒜_B(x,p)=Q^(xp,ab)(C_a∩B=∅), it equals 2Σ_pω_p[𝒜_B(u,p)−Σ_zℓ(z)ζ_p(z)𝒜_B(z,p)] (13). Here 1≤Σ_pω_p≤3, so these are not probability weights. Exterior measurability gives |τ|≤6(e_𝒜(B)+η_𝒜) (15). Fixed sources, markers and buffers have an ordinary critical limit through complete-component convergence; no limsup-TV interchange is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-port-annealed-annular-response.md#3-the-factor-two-and-the-exact-annealed-annular-formula
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-three-port-annealed-annular-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/conformal-frontier-review.md
+  note: 'The complete manuscript check is within the disclosed collaboration: the reviewer reconstructed several finite factors and critical-passage ingredients before freeze, and another contributor supplied the cut-kernel calculation. It is not an independent-review upgrade. The review explicitly names and checks this pinned finite-cap/pair/annular/three-port statement in its complete-input table and accompanying scope discussion. It does not certify every result or later supplement in those peer files.'
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-port-annealed-annular-response.md#exterior-measurability
+  note: The bounded avoidance representation and common exterior test are inherited; their factor-two port-count application is new.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

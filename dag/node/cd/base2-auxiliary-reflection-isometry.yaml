@@ -1,0 +1,72 @@
+id: base2-auxiliary-reflection-isometry
+kind: conclusion
+title: Plane positivity and physical embedding
+claim: |-
+  Fix \(\beta=\beta_c\), \(b>6\beta\), and
+  \[
+   B=bI+\beta A,\qquad C=B^{-1},\qquad q=6\beta/b<1.
+   \tag{1}
+  \]
+  Use the inherited joint construction
+  \[
+   \phi=B\sigma+\zeta,\quad \zeta\sim N(0,B)
+   \text{ independent of }\sigma,\qquad
+   \psi=C\phi=\sigma+\eta,\quad \eta\sim N(0,C).
+   \tag{2}
+  \]
+  The critical spin state is the prescribed infinite-volume free state. The kernel and moments satisfy, uniformly in symmetric finite free boxes and after exhaustion,
+  \[
+   \sum_{\operatorname{dist}(x,y)\ge r}|C_{xy}|\le C_bq^r,
+   \qquad
+   \sup_x\|\phi_x\|_{L^k}+\sup_x\|\psi_x\|_{L^k}\le C_{b,k}
+   \quad(k<\infty).
+   \tag{3}
+  \]
+
+  Take the bond reflection
+  \(\vartheta(x_1,x_2,x_3)=(1-x_1,x_2,x_3)\), with
+  \(H_+=\{x_1\ge1\}\), \(H_-=\{x_1\le0\}\). On functions, \(\Theta\) includes reflection and complex conjugation. For positive-half observables define
+  \[
+   \langle F,G\rangle_{\mathrm{OS}}=E[(\Theta F)G].
+   \tag{4}
+  \]
+  Here “OS” denotes the plane reflection form; no spherical inversion is involved.
+
+  There is also an exact physical Hilbert embedding. For a spin cylinder \(F\), put
+  \[
+   \mathcal I F=E[F(\sigma)\mid\phi].
+  \]
+  This is a function of the same \(\phi\)-coordinates, by the conditional independent-spin law. If \(F,G\) are positive-half spin cylinders, their reflected and unreflected supports are disjoint. Conditional independence gives
+  \[
+   \boxed{
+   E_{\rm aux}[(\Theta\mathcal I F)\mathcal I G]
+   =E_{\rm spin}[(\Theta F)G].
+   }
+   \tag{5}
+  \]
+  Thus \(\mathcal I\) extends to a linear isometry from the physical spin reflection space into the auxiliary reflection space. It is not asserted to preserve products within one half: repeated spin coordinates must still be reduced before applying the conditional map.
+
+  For the separated metric-score comparison, keep a fixed positive physical reflection gap, O(a^(−3)) support and uniformly bounded bond coefficients. The positive-half truncated auxiliary score and the physical bond insertion have squared reflection-difference norm at most C a^(−6)q^(g_a)→0. This remains valid when their individual norms diverge and does not establish a bounded stress insertion. The later plane adoption retains the site-plane positive form and the corresponding half-space truncation scope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#plane-positivity-and-physical-embedding
+- research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#separated-metric-score
+- research/critical-3d-ising-conformal-limit-2/msg/plane-os-adoption-review.md#reconciliation-and-next-estimate
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-field.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#plane-positivity-and-physical-embedding
+  note: 采用精确联合构造及逆核指数尾
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#plane-positivity-and-physical-embedding
+  note: 采用条件 Gaussian 度量响应恒等式
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

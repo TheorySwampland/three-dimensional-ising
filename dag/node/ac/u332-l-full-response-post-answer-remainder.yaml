@@ -1,0 +1,31 @@
+id: u332-l-full-response-post-answer-remainder
+kind: conclusion
+title: Exact bounded post-answer split of the whole source-response score
+claim: On supported counted nonbridge prefixes, retain the whole predictable score χ and define J_R(m)=Σ_λW_λ^χ|d_λ| (FIR3). The same heavy-answer auxiliary decomposition gives Y_λ=|d_λ|−A_λ^0 and the clipped predictable fraction a_λ=min{1,A_λ^0/|d_λ|}. With the original answered-loss measure, J_R(m)=P_R^χ(m)+R_R^χ(m), where P_R^χ=Σ_λW_λ^χmin{|d_λ|,A_λ^0} and R_R^χ=Σ_λW_λ^χ[Y_λ]_+ (FIR5). The bounds are 0≤P_R^χ(m)≤t^(−2)ℓ_R and 0≤R_R^χ(m)≤J_R(m)≤3. All masks precede division; zero determinants contribute zero and no physical source law, stop or cutoff is changed. For the original full score and cap, I_R−R_R^χ(m)≤a_R(m)+2000δ_R^((1−θ)/2)+t^(−2)δ_R. Under the original H/IP-H positive-crossing conditions, this same remainder has a positive lower limit. Its signed query-root representation retains both ordered target coefficients, the original inverse-source denominator and the second source; the no-through submean has no such lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-original-response-post-answer-remainder.md#2-substitute-the-whole-bounded-score-in-the-exact-post-source-calculation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-original-response-post-answer-remainder.md#3-a-finite-remainder-carrying-the-original-conditional-positive-mass
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-original-response-post-answer-remainder.md#4-keep-the-exact-signed-query-root-representation
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-full-original-response-post-answer-remainder.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-polynomial-target-balls.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-original-response-post-answer-remainder.md#2-substitute-the-whole-bounded-score-in-the-exact-post-source-calculation
+  note: 采用 PGN 原 polynomial far 事件与严格原律条件。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-signed-post-answer-source-hit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-original-response-post-answer-remainder.md#2-substitute-the-whole-bounded-score-in-the-exact-post-source-calculation
+  note: 采用 SHR exact heavy-post split、clipping 与 signed ordered resummation。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-source-windows-and-original-prefix-loss.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-original-response-post-answer-remainder.md#2-substitute-the-whole-bounded-score-in-the-exact-post-source-calculation
+  note: 采用 SSW16 一个全实尺度 deterministic horizon，未断言任意增长 horizon。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

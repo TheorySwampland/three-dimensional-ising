@@ -1,0 +1,46 @@
+id: base2-plane-surviving-pair-loss
+kind: conclusion
+title: Surviving-pair covariance loss
+claim: |-
+  The positive mean clearing loss is mainly carried by pairs whose two source sites survive. For a realized cleared union \(S\) and \(A=H\setminus S\), decompose its normalized loss as
+  \[
+  \ell(S)=j(S)+c(S),
+  \]
+  \[
+  j(S)=\frac1V\left[
+  \sum_{x,y\in S}w_xw_yG_H(x,y)
+  +2\sum_{x\in S,\,y\in A}w_xw_yG_H(x,y)\right],
+  \quad
+  c(S)=\frac1V\sum_{x,y\in A}w_xw_y[G_H(x,y)-G_A(x,y)].
+  \tag{12}
+  \]
+
+  The final bound holds in every containing free box by covariance domination and \(a_R\asymp (R^2h_R)^{-1}\). Consequently \(E j(S(B_\lambda))\le C\lambda h_R\).
+
+  The companion clearing theorem gives \(E\ell(S(B_\lambda))\ge\kappa_f\delta_\lambda\) in the original state, where
+  \(\delta_\lambda=c_*(1-e^{-b\lambda})\) and \(\kappa_f>0\) depends only on the fixed source shapes. In the same ordered finite-box sense this proves
+  \[
+  \boxed{
+  \liminf_{H\uparrow\mathbb Z^3}E\,c(S(B_\lambda))
+  \ge \kappa_f\delta_\lambda-C\lambda h_R.
+  }
+  \tag{14}
+  \]
+  Here \(h_R\asymp\chi_R/R^3\le C/R\), so for each fixed \(\lambda>0\) the right side has a positive lower limit along the selected radii. The direct-source error vanishes without a hypothesis on \(\delta_R\). On a hypothetical branch with \(\delta_R\to0\), this positive mean covariance loss coexists with the small jump variation in (10). The estimates do not turn that coexistence into a contradiction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md#surviving-pair-covariance-loss
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation-review.md
+relation_list:
+- type: use
+  target_id: base2-plane-marked-clearing-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md#surviving-pair-covariance-loss
+  note: 采用 companion 正损失和 SQ 协方差界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

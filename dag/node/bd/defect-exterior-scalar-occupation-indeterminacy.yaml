@@ -1,0 +1,24 @@
+id: defect-exterior-scalar-occupation-indeterminacy
+kind: conclusion
+title: Scalar transport and diffusion allow both linear and volume-order collar occupation
+claim: With one scale-independent positive-semidefinite kernel g(x,y)=1/(1+||x−y||₁), one fixed collection of four disjoint smooth sources and one source-excluding collar, two scale-independent symmetric four-source envelopes obey the listed positive transport inequalities, exact repeated-label/source-inclusion values, product seed, elementary cap and factor-four shifted-deficit sandwich. Their scalar occupation p_R=2T_R/D_R nevertheless has ∑_ΩR p_R≍R in one example and ≍R³ in the other. Both have fully diffuse conditional endpoint atoms O(R⁻³), full joint atoms O(R⁻¹²), and relative-coordinate atoms O(R⁻⁹). Thus these constraints alone imply neither superlinear collar occupation nor a subvolume upper bound. No compatible Ising moment law, actual current connectivity, connected random subset or random-domain clearing law is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/exterior-occupation-envelope-review.md#verdict
+- research/critical-3d-ising-conformal-limit-defect/msg/exterior-occupation-envelope-review.md#scalar-occupation-sandwich
+- research/critical-3d-ising-conformal-limit-defect/msg/exterior-occupation-envelope-review.md#diffusion-and-scope
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/exterior-occupation-envelope-review.md#diffusion-and-scope
+  note: The source records the research lead’s independent reconstruction of both envelope geometries, repeated-label values, scalar inequalities and smeared powers.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/exterior-occupation-envelope-review.md#verdict
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/exterior-occupation-envelope-review.md#diffusion-and-scope
+  note: Inferring either superlinear exterior occupation or a subvolume upper bound solely from the enumerated scalar transport, exact seed, factor-four sandwich and diffusion inputs.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

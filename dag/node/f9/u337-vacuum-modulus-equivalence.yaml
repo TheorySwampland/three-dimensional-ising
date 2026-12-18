@@ -1,0 +1,25 @@
+id: u337-vacuum-modulus-equivalence
+kind: conclusion
+title: A uniform vacuum-intersection modulus is equivalent to a linear bound
+claim: On all finite simple zero-field free Ising graphs with finite nonnegative interactions, and separately with a fixed cap 0≤J_e≤B for B>0, let r=G(a,c) and A be the intersection probability of the root clusters of two independent double-vacuum currents. A uniform vanishing modulus, a uniform threshold r≤ε⇒A≤1/2, a uniform linear bound A≤Cr, and some uniform positive-power bound are equivalent. Reducing ε to at most 1/2, and also at most B in the capped class, gives A≤(4/ε)r. Graph size and degree are unrestricted; constants in the capped version may depend on B. No working threshold or proof of its existence is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-intersection-modulus-amplification.md#1-statement-and-unresolved-question
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-vacuum-intersection-modulus-amplification.md
+relation_list:
+- type: use
+  target_id: u337-series-parallel-exact-recursion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-intersection-modulus-amplification.md#1-statement-and-unresolved-question
+  note: §3 采用并重证 SPR041 的完整并联标签/分母机制，扩展到任意两端块；不借串并联不等式外推。
+- type: rule_out
+  target_id: u337-uniform-vacuum-linear-bound-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-046.md#1-the-proved-reduction-and-the-question-left-open
+  note: 在全部有限简单图或固定正耦合上界的完整图类内，改求较弱的正幂界不能绕过统一线性界的存在性问题；不排除原立方格的几何专用界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

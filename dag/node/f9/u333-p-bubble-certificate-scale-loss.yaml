@@ -1,0 +1,24 @@
+id: u333-p-bubble-certificate-scale-loss
+kind: conclusion
+title: Variance-loss certificate and its vanishing source coefficient
+claim: For the actual ordinary completed measure $d\mathfrak F=j\,dP$, $0\le j\le B$, and $m=\mathfrak F(1)>0$, CMS17 gives $u_2\ge m(V/W^2)^2(1-d_\ell/m)^4\ge m(V/W^2)^2(1-B\delta/m)_+^4$. For the original full Gaussian source on the actual critical state, $V_R/W_R^2\to0$ through all real scales (CMS18). Thus positive completed mass and vanishing original loss do not make this particular lower certificate scale independent; this is not an upper bound on actual $u_2$. The stronger same-measure condition $\liminf_RV_R^{-2}E_{P_R}[j_R\mathsf C_{N_R}^2]>0$ implies $\liminf_Ru_{2,R}>0$ (CMS19), and its left side remains a geometric payment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-square-and-ordinary-bubble.md#6-a-variance-loss-interface-and-its-scale-limitation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-square-and-ordinary-bubble.md#verdict-and-exact-object
+relation_list:
+- type: use
+  target_id: u333-p-ordinary-current-bubble
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-square-and-ordinary-bubble.md#6-a-variance-loss-interface-and-its-scale-limitation
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-square-and-ordinary-bubble.md#6-a-variance-loss-interface-and-its-scale-limitation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-square-and-ordinary-bubble.md#6-a-variance-loss-interface-and-its-scale-limitation
+  note: 使用原 NPF/SP 的未选择删除损失 E ell≤delta，之后才用 j≤B。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

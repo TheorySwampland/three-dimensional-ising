@@ -1,0 +1,27 @@
+id: u333-b-full-colored-field-moment
+kind: conclusion
+title: Factorial moments on the complete colored-FK base field
+claim: For CFK’s base joint law, let $\mathscr F=\sigma(q,\Omega)$, $\rho=\sum_CW_C^2/V$ and $d=\sum_Cq_CW_C^2/V$, retaining every component. The actual component-sign law gives $\rho=E[((M_w^1)^2+(M_w^2)^2)/(2V)\mid\mathscr F]$ and $d=E[U\mid\mathscr F]$. Before applying any selection or hidden-mark density, BFV6 states $E\rho^2\le2-\delta$ and $E\rho^k\le k!$ for every integer $k\ge1$. The original hidden-mark output is $\rho\mathcal B_G$, and BFV7 gives the unselected bound $E_P\bar r(K)^3\le E_Pr_K(N)^3\le E_PY_N^3\le24$. The complete-current kernel and its source-biased output remain distinct measures. With $\upsilon=\operatorname{Var}\rho$ and the original Binder deficit $\delta$, the same unselected full field also satisfies $Ed^2=\upsilon+\delta$ and $E\sum_CW_C^4/V^2=3\upsilon/2+\delta$. These are not density statements on the complete integer-current sample space.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-fragments-and-the-original-colored-fk-variance-budget.md#3-the-complete-colored-fk-field-and-its-two-replica-moments
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-fragments-and-the-original-colored-fk-variance-budget.md#5-exact-original-marked-normalization-and-the-fragment-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#4-the-original-base-law-source-bias-and-full-field-moment-budget
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-fragments-and-the-original-colored-fk-variance-budget.md#1-正式结论与精确对象
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/boundary-fragments-and-original-colored-variance/author/sources/cfk-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-fragments-and-the-original-colored-fk-variance-budget.md#3-the-complete-colored-fk-field-and-its-two-replica-moments
+  note: 采用原 colored-FK base 律和真实条件符号核。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/boundary-fragments-and-original-colored-variance/author/sources/ccs-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-fragments-and-the-original-colored-fk-variance-budget.md#3-the-complete-colored-fk-field-and-its-two-replica-moments
+  note: 把旧 CCS14–15 两副本方法直接应用于完整字段，不把较小字段界搬到较大字段。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

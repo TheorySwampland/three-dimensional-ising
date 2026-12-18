@@ -1,0 +1,22 @@
+id: u333-c-full-target-window-quadratic-posterior
+kind: conclusion
+title: Full-target quadratic posterior approximation on quantitative finite windows
+claim: On exactly the inherited SQ branch with $\delta_R\to0$, for deterministic finite $I\subset\Lambda_{L_R}$ with $r_I\le\epsilon_R\to0$, assume $\zeta_R=C_\beta\epsilon_R^2(1+L_R^2)\log(2+L_R)\to0$. Then the full raw-even posterior $Q_{t,I}=E[X^2-V\mid\mathcal O_{t,I}]$ is uniformly over all finite strengths approximated in normalized L2 by $(\mathcal L^{\rm full}_{t,I})^2-p^{\rm full}_{t,I}$, with error at most $2a_R(\epsilon_R)+64\ell_*\sqrt{\zeta_R}+4\zeta_R\to0$ (FWQ11), where $a_R$ is the inherited supported-target error of FWQ8. For the actual Gaussian source, cubes $L_R=R\sqrt{(2+\zeta)\log R}$ with fixed $\zeta>0$ satisfy the criterion by FWQ24. No relation between the deficit rate and window growth is required. The branch's existence, adaptive/countable-window upgrade, and vanishing raw even information are not asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-target-linear-square-in-logarithmic-windows.md#1-one-original-experiment-and-the-precise-upgrade
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-target-linear-square-in-logarithmic-windows.md#4-explicit-logarithmically-enlarged-cubes
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-target-linear-square-in-logarithmic-windows.md
+relation_list:
+- type: use
+  target_id: u333-c-full-target-window-fourth-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-target-linear-square-in-logarithmic-windows.md#1-one-original-experiment-and-the-precise-upgrade
+  note: FWQ7 pays the full-target square replacement used with the inherited supported-target estimate in FWQ8–FWQ11.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

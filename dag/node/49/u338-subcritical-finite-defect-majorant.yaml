@@ -1,0 +1,26 @@
+id: u338-subcritical-finite-defect-majorant
+kind: conclusion
+title: A finite defect has a summable subcritical derivative majorant
+claim: For fixed finite K and 0<a≤j≤b<β_c, G_{K,j}^Λ(x,z)≤tanh(a)^(−|K|)G_b(x,z) uniformly in free boxes (NL6). Sharpness gives χ_b<∞ and ∑_z(G_b*w)(z)=Wχ_b. Thus g_{K,e}^Λ=Cov(S_H,ω_e)/p_j is bounded by h_e=W tanh(a)^(−|K|)[F_b(u)+F_b(v)]/p_a, with ∑_{e∈H}h_e≤6W²tanh(a)^(−|K|)χ_b/p_a<∞ (NL8). This majorant is uniform in box and j on the compact subcritical interval, but may diverge at either endpoint or as |K| grows; its exponential history factor is not averaged.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#3-a-fixed-finite-defect-and-a-subcritical-summable-majorant
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#9-source-and-review-boundary
+  note: Author check only. The accompanying finite regression does not validate sharpness or the infinite-volume passage.
+relation_list:
+- type: use
+  target_id: u338-finite-fk-upper-cluster-influence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#3-a-fixed-finite-defect-and-a-subcritical-summable-majorant
+  note: NL8 applies NL5 to the truncated source and actual full finite-defect connectivity.
+- type: use
+  target_location: https://arxiv.org/html/1502.03050v3
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#9-source-and-review-boundary
+  note: Theorem 2.1(2) of Duminil-Copin–Tassion supplies finite homogeneous susceptibility below β_c; only that conclusion, not a uniform critical rate, is adopted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

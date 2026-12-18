@@ -1,0 +1,29 @@
+id: base-soft-coulomb-collapse
+kind: conclusion
+title: Soft-response collapse on the selected Coulomb branch
+claim: On the quadratic selector, set r_N(s)=S_N(s/B_N)/S_N(0). For every fixed α>0, ∫₀^αr_N(s)ds→0, while r_N≥0, r_N(0)=1, −6≤r_N′(0)≤0 and 0≤r_N″(0)≤66. Consequently min_(0≤s≤α)r_N‴(s)→−∞. Convexity or a uniform lower bound on the rescaled third derivative over an inverse-bubble interval would exclude the branch; neither is proved here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#selected-coulomb-branch
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#selected-coulomb-branch
+  note: 采用实际选择序列 bubble 比较与四阶亏损消失。
+- type: use
+  target_id: base-soft-overlap-response
+  evidence_location: research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#selected-coulomb-branch
+  note: 采用本稿积分与零时导数界。
+- type: assume
+  target_id: base-soft-overlap-response
+  evidence_location: research/critical-3d-ising-conformal-limit/work/soft-overlap-response.md#selected-coulomb-branch
+  note: 原稿指定库仑选择分支。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

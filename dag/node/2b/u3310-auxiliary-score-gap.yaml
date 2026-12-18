@@ -1,0 +1,21 @@
+id: u3310-auxiliary-score-gap
+kind: conclusion
+title: The auxiliary score has a strictly positive contact-scale covariance
+claim: The equation-of-motion score satisfies ‖r(u)‖_p≤C_p‖u‖₂ for finite p, and E[r_xr_y]=C_xy−dδ_xy with d=E sech²φ₀. For this actual auxiliary representation, α⁻¹−d>0 and E[r(u)²]≥κ_{λ,β}‖u‖₂². The lower bound does not use spin-correlation decay. For a nonzero smooth advected source v_h·∇f, (AC25) gives strictly positive initial-velocity variance of order b_a²a⁻³. This is an initial-velocity and contact-covariance statement, not a CLT or a continuum stress-limit assertion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-chain-response.md#2-the-score-has-an-exact-contact-scale-budget
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-auxiliary-chain-response.md
+relation_list:
+- type: use
+  target_id: exact-auxiliary-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-chain-response.md
+  note: 用准确条件Bernoulli和独立Gaussian构造。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

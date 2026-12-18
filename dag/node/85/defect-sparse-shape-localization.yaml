@@ -1,0 +1,25 @@
+id: defect-sparse-shape-localization
+kind: conclusion
+title: Sparse shape localization in a complete slab
+claim: For the canonical straight critical twist, change exterior rung couplings from −β_c to −β_c+2β_cw_j^± with 0≤w_j^±≤1. Let H(w,v)=∑_(i,j≥1)w_iv_j/(i+j)² and A_±=8β_c²K_IR²H(w^±,w^±). If A_±<∞, the complete slab law P_w is absolutely continuous with respect to P₀, with TV≤√(exp(A_+)+exp(A_−)−2) and affinity deficit at most half that squared bound. For one changed side, χ²≤exp(A_+)−1 and D(P_w||P₀)≤A_+; no reverse infinite-profile entropy bound is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/sparse-shape-localization.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/sparse-shape-localization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-shape-localization.md#statement
+  note: 有限反射 profile 规范化协方差采用无损 signed energy 界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/unit-shift-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-shape-localization.md#statement
+  note: 采用规范化有限源插值。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

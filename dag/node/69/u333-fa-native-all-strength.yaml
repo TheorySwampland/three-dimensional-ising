@@ -1,0 +1,29 @@
+id: u333-fa-native-all-strength
+kind: conclusion
+title: All-strength native gain on a vanishing-defect SQ branch
+claim: Use the prescribed critical free nearest-neighbor Ising state, the original Gaussian weights q_i=w_i/λ, complete bulk Gaussian record, and original ordered-pair plus vacuum component law Q_R. On any specified branch of the same SQ list with δ_R→0, AS8 gives sup_{t≥0}(Δ_R(t)+E_R(t))→0, sup_{t>0}t⁻³Δ_R(t)→0 and sup_{t>0}t⁻²E_R(t)→0. For the independently sampled original marked-odd native record U, AS9 gives sup_{t≥0}J_nat,R(t)/V→0. Every strength in these suprema is finite. None of these assertions supplies a positive native lower bound. AS31 also extends the stated native added-information conclusion to bounded-Lipschitz functions of a finite bounded-profile target vector. Existence of the specified collapse branch is not proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md#1-original-laws-normalization-and-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-native-gain-and-mass-resolvent.md
+relation_list:
+- type: use
+  target_id: u333-fa-actual-output-chi-square
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md#1-original-laws-normalization-and-statement
+  note: DX20–21 支付统一小强度 t² 似然误差。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md#1-original-laws-normalization-and-statement
+  note: 旧 native 完整律、初始 hitting 及单调目标包络。
+- type: use
+  target_id: u333-o-uniform-cubic-gaussian-envelope-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md#1-original-laws-normalization-and-statement
+  note: SHF22–25 支付小强度 t³ 非线性预测误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

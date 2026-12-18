@@ -1,0 +1,26 @@
+id: u332-l-cap-current-localization
+kind: conclusion
+title: Cap-only target-hole localization loss
+claim: For the original lifted full-current experiment, let b_R(L)=min{1,16(2L+3)³δ_R} and retain GN8/GN11’s far-target event dist_∞({x,y},C_k)>L+1. The finite-scale consequence, requiring no initial Lp assumption, is 0≤I_R−I_R^far(L)≤min{m,Λ b_R(L)} (CGL6). If the original initial condition ||ξ||_p≤B_p is separately available, 1<p<2 and r=1−1/p, the same loss is at most min{m,Λb_R(L),B_p b_R(L)^r} (CGL7). No independence between ξ and the full-current event is assumed; the full-current event need not be measurable from the terminal parity record.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/capped-current-event-localization.md#2-cap-only-target-hole-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/capped-current-event-localization.md#3-the-original-logarithmic-radius-without-the-initial-moment-premise
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-capped-current-event-localization.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/capped-current-event-localization.md#2-cap-only-target-hole-loss
+  note: 采用 CD9 原 answered 密度路径上界；不替换为可预测补偿和。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/capped-current-event-localization.md#2-cap-only-target-hole-loss
+  note: 采用 GN 同一原 full-current lift 的目标近邻概率与 genealogy 包含。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: astra-e-count-entropy-clearing-reduction
+kind: conclusion
+title: Contact-count entropy suffices for the clearing criterion
+claim: Keep the original radius, clock, plane patch, opposite bulk sources, and reference count law. The positive-contact bulk subdensity l_count(k)=μ_k/q_k is not renormalized. Its entropy gives E_{Q_uv}e^(−tX)≤C/L+2H_count/log(1+t/(32L))+(1+t/(32L))^(−1/2). If H_count=o(log(1/δ_R)) for every fixed L≥8, the prior clearing and reflection-matched conclusions follow at T_R=δ_R^(−1/336) in the same ordered limits. This sufficient rate remains unproved. The actual positive-contact count subdensity is E[L_support|M], so H_count≤H_support. If the reflection-matched Schur residual has positive lower limit η along δ_R→0, then for each sufficiently large fixed L the same clearing horizon requires liminf H_count/log(1/δ_R)≥(η−C/(2L))_+/336. The count law remains unnormalized; the stated ordinary-KL interpretation requires its total mass to be bounded away from zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#2-the-clearing-and-reflected-conclusions-are-preserved
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#5-a-positive-reflected-schur-residual-forces-logarithmic-count-entropy
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#1-the-exact-pushforward-subdensity
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-contact-count-entropy-reduction.md
+  note: C1–C16.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/horizon-entropy-clearing-criterion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#2-the-clearing-and-reflected-conclusions-are-preserved
+  note: 原 HE finite window、Laplace 与 reflection comparison 保留，只把 density 推至 count alphabet。
+- type: assume
+  target_id: astra-gap-sublog-count-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#2-the-clearing-and-reflected-conclusions-are-preserved
+  note: H_count 的特定 sublog rate 是未证明的充分前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

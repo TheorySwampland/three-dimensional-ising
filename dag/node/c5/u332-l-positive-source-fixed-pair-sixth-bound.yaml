@@ -1,0 +1,31 @@
+id: u332-l-positive-source-fixed-pair-sixth-bound
+kind: conclusion
+title: A fourth-matrix contraction bounds the positive-source mixed sixth cumulant
+claim: On a finite free zero-field pair ferromagnet with nonnegative nonzero f, put X=X_f, F_a=Eσ_aX, K=−κ₄(X)>0 and q_a=−κ₄(σ_a,X,X,X). The selected-pair derivative is ∂_(J_ab)κ₄(X)=κ₆(σ_a,σ_b,X,X,X,X)−4(F_aq_b+F_bq_a); its sign comes only from the retained fourth-order coupling theorem. The fixed-pair fourth-matrix PSD input gives 0≤q_a≤F_a√(2K). Together with the accepted DL sixth sign, 0≤κ₆(σ_a,σ_b,X⁴)≤4(F_aq_b+F_bq_a)≤8√(2K)F_aF_b (SX8). Repeated a=b is the exact constant-interaction identity, not a self-edge comparison. Fixed nonnegative ℓ¹ sources pass these spin bounds to criticality. At fixed β<β_c, the literal susceptibility row additionally satisfies Σ_yκ₆(σ₀,σ_y,X_f⁴)≤8√(2K)F_0χ_βΣf (SX11). No finite critical susceptibility row or sixth-matrix PSD is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#1-actual-finite-model-and-positive-source-quantities
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#2-the-coupling-derivative-and-the-fixed-pair-sixth-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#3-fixed-source-lattice-passage-and-the-literal-susceptibility-sum
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-susceptibility-row-sixth-cumulant-bound.md
+relation_list:
+- type: use
+  target_id: u332-e-fourth-cumulant-psd
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#2-the-coupling-derivative-and-the-fixed-pair-sixth-bound
+  note: Uses the fixed-pair fourth matrix, not its full-field extension.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-sixth-and-energy-curvature.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#7-direct-sources-bounded-comparison-and-roles
+  note: Uses Z8’s selected-pair finite derivative identity only; SX supplies its own fourth-order sign and does not import Z’s observation normalization or broader coupling premise.
+- type: use
+  target_id: u332-l-sixth-cumulant-full-deletion-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#7-direct-sources-bounded-comparison-and-roles
+  note: DL supplies the mixed sixth sign and its genuine current interpretation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u333-fa-dirichlet-green-coefficient-barrier
+kind: conclusion
+title: The Dirichlet upper certificate forces a quartic coefficient cost
+claim: For h(t,z)=tΠ^(t−1)(z)1_(t≥1), v=(0,1,−1) and any finite real trace-free symmetric-bond profile g, let B(g)=Σ_(i,x)|(g_i(x)+g_i(x+e_i))/2|. The deterministic Dirichlet energy obeys E(vh−g)≥c(1+B(g))⁻¹/² (GP29), also for absolutely summable profiles with finite coefficient mass. Thus certifying squared OS error O(R⁻²) through the existing upper bound ‖a_P−Q(g)‖_θ²≤C_HE(vh−g) requires B(g_R)≥cR⁴−1 (GP31), incompatible with CR²/χ_R. Signed profiles do not remove this barrier. It is not a lower bound on the actual Ising OS error and does not refute ES30 or every centered-bond approximation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/green-source-budget.md#41-lower-bound-on-the-cost-of-that-upper-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/green-source-budget.md#4-a-sharp-obstruction-to-using-the-dirichlet-majorant-for-this-approximation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-green-source-budget.md
+relation_list:
+- type: rule_out
+  target_id: u333-fa-actual-bond-approximation-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/green-source-budget.md#41-lower-bound-on-the-cost-of-that-upper-certificate
+  note: Using only the displayed Dirichlet upper majorant with finite trace-free symmetric-bond profiles to meet the susceptibility coefficient budget; unrestricted actual OS cancellation remains open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

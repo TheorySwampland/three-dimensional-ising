@@ -1,0 +1,61 @@
+id: base-thermal-contact-vanishing
+kind: conclusion
+title: Vanishing contact contribution
+claim: |-
+  Assume the candidate covariance upper bound
+  \[
+  G(x)\le C(1+|x|)^{-p},\qquad 0<p<3.
+  \tag{13}
+  \]
+  Take nonnegative compact smooth \(f,h\), a coordinate unit vector \(u\), and define
+  \[
+  w_x=c\,a^{3-p/2}f(ax),\qquad
+  q_z=c^2a^{3-p}h(az),\qquad
+  X_a=\sum_xw_x\sigma_x,\qquad
+  E_a=\sum_zq_z[b_z-G(u)],
+  \]
+  where \(b_z=\sigma_z\sigma_{z+u}\). Expanding the thermal response yields nonnegative terms
+  \[
+  \operatorname{Cov}(X_a^2,E_a)
+  =\sum_{z,x,y}q_zw_xw_y
+  \operatorname{Cov}(\sigma_x\sigma_y,b_z).
+  \tag{14}
+
+  Let \(\mathcal C_{a,R}\) be the contribution to (14) from tuples for which either \(x\) or \(y\) lies within lattice distance \(R\ge1\) of either endpoint of \(b_z\). For \(1\le R\le a^{-1}\),
+  \[
+  \boxed{\qquad
+  0\le\mathcal C_{a,R}\le C_{f,h}(aR)^{3-p}.
+  \qquad}
+  \tag{16}
+  \]
+
+  Consequently every shrinking physical collision neighborhood, including \(R=R(a)\to\infty\) with \(aR(a)\to0\), makes a vanishing contribution. A positive normalized thermal response must receive weight from configurations in which the energy edge remains a macroscopic distance from both external spin insertions. The fixed-support derivatives in (11) do not estimate those configurations.
+
+  The precise contact scale also follows directly. Put \(g=G(u)\). The part of (14) with \(x=z\) is exactly
+  \[
+  S_a=\sum_zq_zw_z(F_{z+u}-gF_z),
+  \tag{17}
+  \]
+  since \(\operatorname{Cov}(\sigma_z\sigma_y,b_z)=G(y-z-u)-gG(y-z)\). If in addition
+  \[
+  G(x)=A|x|^{-p}(1+o(1))
+  \quad\text{uniformly in direction},\qquad A>0,
+  \]
+  then, with \(I_pf(z)=\int |z-y|^{-p}f(y)\,dy\),
+  \[
+  S_a=c^4A(1-g)a^{3-p}
+  \int h(z)f(z)I_pf(z)\,dz+o(a^{3-p}).
+  \tag{18}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/composite-response.md#vanishing-contact-contribution
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/composite-response.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

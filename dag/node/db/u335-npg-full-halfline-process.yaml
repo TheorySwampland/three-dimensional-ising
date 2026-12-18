@@ -1,0 +1,26 @@
+id: u335-npg-full-halfline-process
+kind: conclusion
+title: 原 native 的全时间半轴 posterior 过程
+claim: 原 native hard 记录与完整 Gaussian 背景沿同一 SQ 的 δ_R→0 分支，令 θ_R=2δ_R−δ_R²、d_R 为原 complete 质量与谱指数混合的 W₁ 距离。满足高斯正包络的目标有 E sup_(t≥0)|Z_F(t)|²≤C L_F²(θ_R^(1/3)+d_R^(1/4))→0。完整 scalar posterior、固定矩、有限向量及规定的紧化可数坐标 law 也有期望内全半轴 Wasserstein 收敛。随机时刻仅评估同一过程，不额外条件化事后选时信息。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md#全半轴-posterior-过程
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-17.md#2-主稿与复核
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-process-globalization.md
+relation_list:
+- type: use
+  target_id: u335-fnc-complete-small-dose-process
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md#3-任意有限时间的完整-native-过程
+  note: NPG7–9 明确复用 FNC 未估计的普适过程界。
+- type: use
+  target_id: u332-e-original-mass-spectral-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md#1-原实验与新接口
+  note: NPG2’s d_R→0 input may expressly be supplied by SL or the earlier MS theorem for the identical original complete-component law and moving spectral mixture on the same SQ branch.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

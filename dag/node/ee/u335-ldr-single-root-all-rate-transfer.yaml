@@ -1,0 +1,21 @@
+id: u335-ldr-single-root-all-rate-transfer
+kind: conclusion
+title: 低度单根对任意另一根的原率转移与非负差
+claim: 对度≤2的物理根r和任意x≠r，source与column避开r时，同一原Q_ab下 Cov(T_rc,T_xc)=Σ_vα_rv Cov(T_vc,T_xc)，α≥0且固定有限模型的行和严格小于1。令q^(r)只把q_r置零，则LD13a精确表达K_rx(q)−K_rx(q^(r))为原raw命中积分与删域相关积分乘积的非负和；最终q,w及组件实验保留。此处没有一般条目对任意率的单调性结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six.md#3-从不观察该根到全部原率
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-low-degree-root-reduction-cubic-six.md
+relation_list:
+- type: use
+  target_id: u335-uth-arbitrary-core-root-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six.md#7-来源实际范围与未付部分
+  note: 明确采用UTH局部双邻边系数与单邻端删除分支，新增任意另一根范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

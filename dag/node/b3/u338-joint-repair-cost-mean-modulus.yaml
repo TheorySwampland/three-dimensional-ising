@@ -1,0 +1,28 @@
+id: u338-joint-repair-cost-mean-modulus
+kind: conclusion
+title: The true repair mean controls square cost and source-weighted cost
+claim: Under the unchanged history/vacuum/fresh-FK law Q (or fixed K), put z=G/V, x=S_H/V and γ_χ=E_Q[zχ] for any selector. The actual ordered enlargement has z≤y−x and E[y e^(sy)]≤(1−2s)^(−3/2). Thus E_Qχ(z²+xz)≤inf_{0<s<1/2}(γ_χ/s)log((1−2s)^(−3/2)/γ_χ)≤Ω(γ_χ), Ω(a)=4a log(2√2/a), Ω(0)=0 (VC23). Separately p_χ=E_Q[xχ] gives E_Q[xzχ]≤min{3/4,Ω(p_χ),Ω(γ_χ)} (VC26). A positive weighted-cost witness δ forces both submasses and the normalized true response to exceed Ω⁻¹(δ), but the witness is unproved (VC27). A small geometric mean is not thereby a small response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#7-localized-mean-cost-controls-a-joint-second-moment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#4-the-source-square-version-has-an-automatic-finite-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#6-a-full-source-exponential-budget-for-the-auxiliary-upper-square
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#8-combine-the-two-exact-submasses-without-reversing-an-implication
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+relation_list:
+- type: use
+  target_id: u338-rooted-true-vacuum-cost-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#4-the-source-square-version-has-an-automatic-finite-budget
+  note: VC10–13 sum the true rooted transfer with the original source to obtain an automatic finite source-square submass.
+- type: use
+  target_id: u338-rooted-fk-exponential-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#6-a-full-source-exponential-budget-for-the-auxiliary-upper-square
+  note: VC18 sums RE9 against the original source; it does not differentiate a one-sided Laplace inequality.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,20 @@
+id: u332-l-ordered-flux-pin-field-remainder
+kind: conclusion
+title: The ordered cavity flux retains a positive pin-field remainder and a negative boundary term
+claim: On the finite original zero-field graph with ordered interior seeds a_i, D_i=H∖{a_(i+1),…}, the actual conditional model after σ_(a_i)=+1 is D_(i−1) with neighbor field h_b=J_(a_i b). Thus G_Di(u,a_i)G_Di(a_i,v)=G_Di(u,v)−G_D(i−1)(u,v)+R_i, where R_i=G_D(i−1)(u,v)−Cov_(D(i−1),h)(σ_u,σ_v)≥0. With S_i=S∖{a_(i+1),…}, the ordered cut flux is exactly F_ord=B+R−E, where B=Σ_cut J_uv[G_H(u,v)−G_(H∖U)(u,v)], R=Σ_(i,cut)J_uvR_i(u,v), and E=Σ_(i,cut)J_uv[G_Di(a_i,u)−G_Si(a_i,u)]G_Di(a_i,v) are all nonnegative. Dropping R gives the wrong upper-bound direction, and an upper bound on the subtracted boundary deficit E does not pay the required cancellation. Fixed-seed free exhaustion preserves the identity, without a scale-uniform flux smaller than one.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch92-cavity-flux-diagnostic.md#2-exact-rank-one-identity-and-its-sign
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch92-cavity-flux-diagnostic.md#3-the-mixed-ordered-flux-retains-two-competing-positive-sums
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch92-cavity-flux-diagnostic.md#6-finite-to-infinite-and-averaging-order
+topic_list:
+- current
+verification:
+  status: no_check
+  note: Internal analytic route check; the parent independently reconstructed the same pin-field identity. No separate whole-review or new original quantitative payment is recorded.
+relation_list:
+- type: refer
+  target_id: u332-l-gap-ordered-cavity-root-mass-average
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

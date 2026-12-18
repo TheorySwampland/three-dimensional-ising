@@ -1,0 +1,25 @@
+id: u335-stpl-original-stopped-two-port-loss
+kind: conclusion
+title: 原一次 Gram 法的停止前两端口损失
+claim: 在原适配有限模型、完整观察谱帽0<ρ≤1和真实物理两端口条件下，取MCS的p=2零预算正回返σ_U。则E[K_(t∧σ_U)e_U(O_(t∧σ_U))|U]≤(t/2)√[η_U(η_U+ρ)]≤√6ρt/2。原一次Gram平均的真实停止前累计费E∫₀^(T∧σ_U)K_t e_U(O_t)dt≤√6ρT²/4，对全部有限T成立。pair-dependent生存条件与同一输出共同p^(−3)均保留。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-stopped-two-port-loss.md#5-原配对-l2-与损失矩的连接
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-stopped-two-port-loss.md#6-真正的确定时刻停止前部分与共同-p-3
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-stopped-two-port-loss.md
+relation_list:
+- type: use
+  target_id: u335-mcs-zero-budget-positive-return
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-stopped-two-port-loss.md#3-质量补偿的原配对停止时间
+  note: Uses precisely the p=2 first positive return and its conditional stopped L² bound.
+- type: use
+  target_id: u335-stpl-conditional-stopped-loss-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-stopped-two-port-loss.md#5-原配对-l2-与损失矩的连接
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

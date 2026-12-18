@@ -1,0 +1,20 @@
+id: u339-actual-root-score-multiplier
+kind: conclusion
+title: An actual root-score multiplier for varying matrix marks
+claim: For the unchanged finite experiment with 0<ρ≤1, set δ_ρ(t)=e^(2ρt)−1, a_ρ(t)=4ρtδ_ρ(t)/(1−ρt) and b_ρ(t)=δ_ρ(t)log2. For 0<tρ<1 and every smooth finite-energy matrix or tensor test F, E_(P_t)[||dhat_k||²||F||²]≤a_ρ(t)E||∇F||²+b_ρ(t)E||F||² (RSM10). The gradient coefficient is O(t²). The specified root-score curl block satisfies the cumulative bound RSM17 with terminal cost 8a_ρ(T)L(T), a dimension-independent integral against L, and the retained term 8∫a_ρ M₁. The actual positive-time first mass is still an unproved input; its initial bound does not pay that integral.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/actual-root-score-multiplier-and-variable-curl.md#3-a-uniform-multiplier-for-every-varying-matrix-mark
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/actual-root-score-multiplier-and-variable-curl-full-review.md
+relation_list:
+- type: use
+  target_id: u339-actual-root-covariance-inverse-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/actual-root-score-multiplier-and-variable-curl.md#3-a-uniform-multiplier-for-every-varying-matrix-mark
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

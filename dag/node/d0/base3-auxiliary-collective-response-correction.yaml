@@ -1,0 +1,21 @@
+id: base3-auxiliary-collective-response-correction
+kind: conclusion
+title: Fourth-cumulant correction in a fixed auxiliary lift
+claim: For the exact lift φ=(λI+β_c A)σ+ξ and a finitely supported nonnegative source M, let L_j=Σ_xw_x^j(log cosh)⁽ʲ⁾(φ_x), F_x=E[Mσ_x], and H=Σ_xw_x²F_x². Then |EL₄|+|Cov(L₁,L₃)|+Var L₂+|κ(L₁,L₁,L₂)|≤C_βH, hence |κ₄(L₁)−κ₄(M)|≤C_βH and 2H≤−κ₄(M). Constants are independent of the source and scale; no sign is asserted for the individual corrections.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-response.md#fixed-representation-and-statement
+topic_list:
+- field
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-instability.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-response.md#fixed-representation-and-statement
+  note: 采用精确源 normalizer 及辅助条件独立
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-collective-response.md#fixed-representation-and-statement
+  note: 采用 MI19 有限 current 局域 covariance 界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

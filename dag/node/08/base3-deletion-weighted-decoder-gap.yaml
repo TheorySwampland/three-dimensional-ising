@@ -1,0 +1,22 @@
+id: base3-deletion-weighted-decoder-gap
+kind: question
+title: Transport the actual magnetic decoder residual through deletion
+claim: For the exact auxiliary deletion law q_N=(W_{S_N}/EW_{S_N})ν, an original-boundary decoder ℓ_{N,t} with residual r_{N,t}=L_{N,t}^{S_N}−ℓ_{N,t} still requires sup_{t∈K}|E_{q_N}r_{N,t}|→0 and control of E_{q_N}ℓ_{N,t} for every compact magnetic set K. Ordinary E_ν|r|²→0 does not supply either estimate because the exact deletion density has exponential L² cost. Later shape concentration is around the actual free/full ratio a_{N,t}, so it does not identify this missing weighted mean.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/free-boundary-response.md#remaining-response-estimate
+- research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md#remaining-scalar-response
+topic_list:
+- boundary
+relation_list:
+- type: refer
+  target_id: base3-free-boundary-response-deletion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-boundary-response.md#remaining-response-estimate
+  note: Related proved criterion or differently scoped existing obligation; this link does not assert closure or identical hypotheses.
+- type: refer
+  target_id: base3-conditional-shape-response-curvature
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-boundary-response.md#remaining-response-estimate
+  note: Related proved criterion or differently scoped existing obligation; this link does not assert closure or identical hypotheses.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

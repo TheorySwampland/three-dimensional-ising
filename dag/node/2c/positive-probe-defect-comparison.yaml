@@ -1,0 +1,22 @@
+id: positive-probe-defect-comparison
+kind: conclusion
+title: The reverse comparison for every fixed positive probe
+claim: Let $f\in\mathcal S(\mathbb R^3)$ be real, nonnegative and nonzero. For all sufficiently large real $N$, the independently standardized source $Y_{f,N}=M_{f(\cdot/N)}/\sqrt{V_{f,N}}$ satisfies $c_fB_N\le3-EY_{f,N}^4\le C_fB_N$. Vanishing, a positive liminf, and a positive limsup of the standardized fourth defect are equivalent for all fixed nonzero positive Schwartz probes, with the same scale sequence in each assertion. The constants are not uniform as the positive bump degenerates.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md#21-the-reverse-comparison-for-every-fixed-positive-probe
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-defect-tangent.md
+  note: 未证明 $B_N$ 的正下极限。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md#1-purpose-and-adopted-input
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md#21-the-reverse-comparison-for-every-fixed-positive-probe
+  note: 原稿 §§1–2 的正源亏损上界与平移覆盖。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

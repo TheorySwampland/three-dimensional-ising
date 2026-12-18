@@ -1,0 +1,25 @@
+id: u332-l-cactus-scalar-hole-laplace
+kind: conclusion
+title: Full-source scalar deletion inequality on finite cactus graphs
+claim: 'Finite scalar theorem: 0≤log L_H(tf)−log L_D(tf_D)≤t²[V_H(f)−V_D(f_D)]/2 (CR5) holds for every finite cactus H, every deterministic vertex set C, D=H minus C, every nonnegative source f, and every real t. The source may occupy every physical vertex. No leaf, connected-hole or current-component assumption is used. The full positive activity denominator gives the coupling comparison (CR25); source removal is a separate GHS variation (CR26). Empty C or D, zero sources and zero couplings are covered. For a fixed nonnegative ℓ¹ source the same scalar-hole inequality passes by free exhaustion to a locally finite countable cactus, including an infinite deterministic hole. It does not give the full critical cubic graph or an original source-current weighted-row result.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cactus-raw-recursion-and-scalar-full-hole-laplace.md#7-the-full-activity-denominator-gives-the-scalar-inequality
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cactus-raw-recursion-and-scalar-full-hole-laplace.md#8-fixed-ell-one-sources-on-a-locally-finite-cactus
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-cactus-raw-recursion-and-scalar-full-hole-laplace.md
+relation_list:
+- type: use
+  target_id: u332-l-cactus-raw-recursion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cactus-raw-recursion-and-scalar-full-hole-laplace.md#7-the-full-activity-denominator-gives-the-scalar-inequality
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/five-site-scalar-deletion-laplace-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cactus-raw-recursion-and-scalar-full-hole-laplace.md#7-the-full-activity-denominator-gives-the-scalar-inequality
+  note: 采用 FS 的完整正 activity 分母方法；cactus 递推支付任意源阶。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u336-os-one-bump-decay
+kind: conclusion
+title: 单 bump 前提给全部 OS 单位向量的一致星插入消失
+claim: OS28–38：任意原 sampled mesh 集、同网格单正 bump 二阶界下，维数二星源满足 ||V_a||OS≤C K_a√(aB_{C/a})≤C K_a a⁵ᐟ⁴/√|b_a|。因此 K_a²a⁵ᐟ²/|b_a|→0 足够；有效系数核内项精确 null。无需另加 |b_a|≪a² 或高阶矩，但这不改变单独 mixed-spin/contact 定理的前提。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md#5-one-bounded-spin-variance-pays-the-os-budget
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch22-review-finite-star-os.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-os-star-null-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md
+  note: §5 使用 OS17 signed-source 能量。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md
+  note: OS29、OS32 明确采用相同 sampled mesh 的 normalization-to-bubble 机制。
+- type: assume
+  target_id: u336-target-one-bump-variance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md#5-one-bounded-spin-variance-pays-the-os-budget
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

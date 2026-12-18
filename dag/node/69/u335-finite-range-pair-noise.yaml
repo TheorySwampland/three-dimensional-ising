@@ -1,0 +1,21 @@
+id: u335-finite-range-pair-noise
+kind: conclusion
+title: 有限程自旋对的统一特征函数界
+claim: 三维有限温零场最近邻 Ising 态中，有限程无序互异自旋对系数先合并，满足距离≤R、|cₓᵧ|≤C，令 S=Σ_{x,y}cₓᵧσₓσᵧ、W=Σcₓᵧ²。则 Var(S)≥e^(−24β)W/q_R，且 |t|≤π/(2M_R) 时 |E exp(itS)|≤exp[−2e^(−24β)t²W/(π²q_R)]。R、C 固定而 W→∞ 时，任意确定性中心化均没有紧子列。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/bulk-improvement.md#命题-11统一条件特征函数界
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-bulk-improvement.md
+relation_list:
+- type: refer
+  target_id: bond-ultraviolet-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/bulk-improvement.md#命题-11统一条件特征函数界
+  note: 原最近邻障碍的扩展，仅作比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

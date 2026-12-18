@@ -1,0 +1,64 @@
+id: base2-anisotropic-contact-gradient
+kind: conclusion
+title: Gradient bound and physical source
+claim: |-
+  For a finite vector array \(h\), put
+  \[
+   \mathcal D(h)=\sum_{x,r}|h_{x+e_r}-h_x|^2,
+   \qquad Q(h)=\sum_xh_x^{\mathsf T}Q(x).
+  \]
+  Equation (30), Fourier Cauchy–Schwarz, and Parseval give the exact lattice estimate
+  \[
+   \boxed{
+   \left|\operatorname{Cov}(Q(h),Q(g))
+         -\kappa\sum_x h_x^{\mathsf T}Pg_x\right|
+   \le C\sqrt{\mathcal D(Ph)\mathcal D(Pg)}.
+   }
+   \tag{42}
+  \]
+
+  Suppose every anchor with \(Ph_x\ne0\), together with all endpoints of the local bonds used at that anchor, lies strictly on the positive side of the unchanged time plane. The reflected projected coefficient array has the same \(\mathcal D\), and its anchor support is disjoint from that of \(Ph\). Thus the contact term in (42) is exactly zero and
+  \[
+   0\le\|Q(h)\|_\theta^2\le C\mathcal D(Ph).
+   \tag{43}
+  \]
+  For \(h_x=(e_1-e_2)f(x/N)\), with fixed \(f\in C_c^1(\{y_0>0\})\), the right side is \(O(N)\). Therefore
+  \[
+   \|D_N^{\rm sym}(f)\|_\theta^2\le C_fN.
+   \tag{44}
+  \]
+
+  For a fixed \(f\in C_c^2(\{y_0>0\})\), the midpoint convention retains this order. The coefficient difference between \(\tfrac12[f(x/N)+f((x+e_i)/N)]\) and \(f((x+e_i/2)/N)\) is now \(O(N^{-2})\). The centered remainder estimate used in (29) improves to \(\operatorname{Var}R_N\le CN^{-4}N^4\le C\). Combining it with (44) in the positive reflection quotient gives
+  \[
+   \boxed{\|D_N^{\rm mid}(f)\|_\theta^2\le C_fN.}
+   \tag{45}
+  \]
+  For the common-anchor outgoing convention, the coefficient error is only \(O(N^{-1})\). Its proved conclusion from (29) and (44) is
+  \[
+   \|D_N^{\rm out}(f)\|_\theta^2\le C_fN^2
+   \qquad(f\in C_c^1(\{y_0>0\})).
+   \tag{46}
+  \]
+  The source convention, baseline centering, and positive physical support gap are retained in each statement. No replacement of the original forward source by a midpoint source is implicit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#gradient-bound-and-physical-source
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#quantitative-diagonal-reflection
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-symmetric-source.md#2-结论和实际源对象一致
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md#gradient-estimate-and-source-convention
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hq-audit.md#1-source-identity-and-certification-scope
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md
+  note: 'The added HQ audit reconstructs the frozen ebb004c0 unit-2 manuscript through (60), including its ordinary contact-gradient estimate and symmetric, midpoint, and outgoing source conventions. The separate review-hq-audit checks only new §§8–9 and is not added as a further review of this earlier theorem. Fixed ebb004c version: contact (1)–(60), core variance proof, specified auxiliary and N4–N9 transfer inputs; no thermal module or later fiber refinements certified.'
+relation_list:
+- type: use
+  target_id: base2-anisotropic-contact-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#quantitative-diagonal-reflection
+  note: 以原 κP contact 为基点，式 (30) 加强为二次余项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

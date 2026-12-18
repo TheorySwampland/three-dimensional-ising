@@ -1,0 +1,49 @@
+id: base-original-iic-occupation
+kind: conclusion
+title: Positive mass consequence for original IIC occupation
+claim: |-
+  Put \(M(R)=\sum_{|u|\le R}\alpha(u)\) and \(B(R)=\sum_{|v|\le3R}G(v)^2\). Summing (7) over \(|z|\le R\) and splitting the convolution into \(|u|\le2R\) and dyadic outer shells gives
+
+  \[
+  cR^{3-p}\le C\left[
+  M(2R)B(R)+R^3\sum_{j\ge1}(2^jR)^{-2p}M(2^{j+1}R)
+  \right].
+  \tag{8}
+  \]
+
+  The \(\alpha\) term is absorbed because \(B(R)\ge1\). When \(1<p<3/2\), \(B(R)\asymp R^{3-2p}\). If \(M(S)\le\varepsilon S^p\) for every sufficiently large \(S\), the right side is at most \(C\varepsilon R^{3-p}\), since \(\sum_j2^{-jp}<\infty\). Taking \(\varepsilon\) small contradicts (8). Thus
+
+  \[
+  \boxed{\limsup_{R\to\infty}\frac{M(R)}{R^p}\ge c>0,
+  \qquad1<p<3/2.}
+  \tag{9}
+  \]
+
+  At \(p=3/2\), \(B(R)\asymp\log R\). Apply the same argument to the hypothetical bound \(M(S)\le\varepsilon S^{3/2}/\log S\) to obtain
+
+  \[
+  \boxed{\limsup_{R\to\infty}
+  \frac{M(R)\log R}{R^{3/2}}\ge c>0.}
+  \tag{10}
+  \]
+
+  These are actual-model lower bounds at arbitrarily large scales, conditional on the two-point hypothesis. They are not pointwise occupation lower bounds and do not by themselves give positive intersection probability on every annulus. Before the mass consequence, original-current localization under the same two-sided power hypothesis gives 0≤α(z)≤G(z) and G≤α+α*H, where H(r)=β_cG(r)Σ_(δ∼0)G(r−δ). The convolution concerns the original IIC occupation after fixed-point localization; it is not a reverse pointwise comparison α≥cG.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/original-iic-mass.md#positive-mass-consequence
+- research/critical-3d-ising-conformal-limit/work/original-iic-mass.md#original-current-localization
+- research/critical-3d-ising-conformal-limit/work/original-iic-mass.md#passage-to-the-iic-in-the-convolution
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/original-iic-mass.md#verification
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/original-iic-mass.md#positive-mass-consequence
+  note: 固定源全局连接的局域化与先体积后远源的极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

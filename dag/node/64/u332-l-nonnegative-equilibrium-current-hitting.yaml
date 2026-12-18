@@ -1,0 +1,24 @@
+id: u332-l-nonnegative-equilibrium-current-hitting
+kind: conclusion
+title: Nonnegative equilibrium charges give a true current-hitting lower bound
+claim: For a finite nonempty S, the nonnegative covariance-capacity minimizer gives a charge e with Ge≥1 on S, Ge=1 on supp e and Σe=eGe=cap_G(S). For the actual translated susceptibility mixture Q^x=χ⁻¹Σ_yG_β(x,y)P_β^(∅,x△y), let U_e(x)=Σ_ue_uG_β(x,u). Its complete component obeys Q^x(C_x∩S≠∅)≥U_e(x)/2 and U_e(x)≤2 (OC34–OC35). A weighted charge e_w satisfies Ge_w≥w on S, equality on its support, and e_w·w=e_wGe_w=cap_(G,w)(S); the same hitting bound holds because w≤1. If Γ_R first selects x with probability w_R(x)/W_R then samples Q^x, Γ_R(C_x∩S≠∅)≥F_0cap_(G,w)(S)/(2W_R). Independently combining this with OC31 gives (Q⊗Γ_R)(S∈A_(w²),S∩C_x≠∅)≥F₂²/(4096W_RB_w). Γ_R is explicitly auxiliary and does not replace Q.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md#4-nonnegative-capacity-and-the-unweighted-window
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md#7-equilibrium-potentials-and-actual-current-hitting
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-current-energy-capacity-and-hitting-windows.md
+relation_list:
+- type: use
+  target_id: u332-l-gaussian-current-two-capacity-windows
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md#7-equilibrium-potentials-and-actual-current-hitting
+- type: use
+  target_id: u332-l-original-endpoint-occupation-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md#7-equilibrium-potentials-and-actual-current-hitting
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

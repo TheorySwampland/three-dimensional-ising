@@ -1,0 +1,22 @@
+id: u335-bsr-volterra-index-interface
+kind: conclusion
+title: The original two-time HS fee pays the Volterra index and tail conditionally
+claim: With H(t,v)=E_Π₀E[K_t(||Δ_C(O_v)||²_HS+||Δ_D(O_v)||²_HS)], the exact index moment satisfies Σ_nnΘ_n(t)≤(4p−1)∫₀ᵗc_(ρ_*)(v,t)H(t,v)dv. Thus the tail above N is bounded by the same integral divided by N+1. If H(t,v)≤C Ubar(t) and (4p−1)C I_(ρ_*)(t)<1, BSR27 supplies a uniform Ubar and 1/(N+1) tail bound. The relative premise is unproved; individual geometric coefficient decay is not asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction.md#4-original-averaged-volterra-index-fee-and-a-conditional-closing-criterion
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-bridge-score-reduction.md
+  note: BS1–36、BS21a–c和BS27a–b完整有限范围；BS26及BS27b的相对HS前提仍未证。
+relation_list:
+- type: use
+  target_id: u335-bsr-two-time-score-hs
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction.md#4-original-averaged-volterra-index-fee-and-a-conditional-closing-criterion
+  note: BS24使用BS21c，保留future K_t。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

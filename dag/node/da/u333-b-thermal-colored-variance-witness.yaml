@@ -1,0 +1,24 @@
+id: u333-b-thermal-colored-variance-witness
+kind: conclusion
+title: A thermal witness for the variance beyond the complete coloring field
+claim: With $u_c=E[T_c\mid Q]=E[L_c\mid Q]$, LTS17 gives $\operatorname{Var}(T_c-u_c)=2\tau_c+4Q_c-\operatorname{Var}u_c$ and $\operatorname{Cov}(\rho_w-m_w,T_c-u_c)=D_c-\operatorname{Cov}(m_w,u_c)$. Hence $v-a\ge\{D_c-\operatorname{Cov}(m_w,u_c)\}^2/(2\tau_c+4Q_c-\operatorname{Var}u_c)$, retaining the covariance correction. Also $v-a\ge(|D_c|-\sqrt{2a\tau_c})_+^2/(2\tau_c+4Q_c)$ (LTS19). On a fixed finite edge set, LTS20 gives $v\ge z^{\mathsf T}C^{-1}z$ and $v-a\ge(z-b)^{\mathsf T}(C-K_q)^{-1}(z-b)$. These optimize only the specified finite deterministic linear witness class; unknown original covariances remain in the matrices. For $D_c=\operatorname{Cov}_\mu(M_w^2,E_c)/V$, the full-field witness first gives $\operatorname{Cov}(\rho,T_c)=D_c$ and $v\ge D_c^2/(2\tau_c+4Q_c)$ (LTS15–LTS20). These are variance witnesses, not an optimal-pool prediction conclusion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#4-the-specific-gap-after-conditioning-on-all-q
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#3-exact-local-coin-noise-and-the-complete-variance-witness
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-thermal-scores-and-the-original-colored-variance-gap.md
+relation_list:
+- type: use
+  target_id: u333-b-colored-local-thermal-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#3-exact-local-coin-noise-and-the-complete-variance-witness
+- type: use
+  target_id: u333-b-full-colored-field-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#4-the-specific-gap-after-conditioning-on-all-q
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

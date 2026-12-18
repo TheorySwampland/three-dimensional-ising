@@ -1,0 +1,25 @@
+id: u334-field-clustering
+kind: conclusion
+title: Every subsequential block-variance field is mixing
+claim: Let Ψ_{L_j} converge in law to a variance-normalized field Ψ. For any square-integrable observables F,K of the canonical field, E[conj(F(Ψ))K(T_vΨ)]→E[conj(F(Ψ))]E[K(Ψ)] as ||v||∞→∞. Each limiting law is therefore ergodic under translations; this does not assert that different lattice subsequences have the same law. For fixed Schwartz products of orders m,n, the prelimit covariance is bounded uniformly in L by C[log(2+||v||∞)]^{(m+n−2)/2}/(1+||v||∞), and the limit has full-test Schwinger clustering.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md#4-every-subsequential-field-is-mixing
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-clustering.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md#4-every-subsequential-field-is-mixing
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md#4-every-subsequential-field-is-mixing
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

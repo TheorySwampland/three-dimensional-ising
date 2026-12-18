@@ -1,0 +1,29 @@
+id: u336-same-color-boundary-load
+kind: conclusion
+title: Same-color contacts require a growing source-weighted boundary load
+claim: In the actual free-hole kernel, 2E[W_CuW_Cv1_distinct1_same-color]=F_H(u)F_H(v)−E[b f_uv], with nonnegative averaged remainder (OCP8–9). Keeping every cut-edge multiplicity, a_R=λ^(−1)Σ_cut F_H(u_e) gives Ψ_R(K)≤(λ²/V)a_R² and C_R(g)≤η²λ²E[gXa_R²]/(4V). On the stipulated collapse family, δ_RL_R²→0 forces the low-load contributions to both the spread score and coalescence to vanish (OCP16). This is not an upper bound for the whole scalar J_R. For a cut-edge set chosen measurably before exposing the exterior, |I_K|<=m_R and delta_R m_R²→0 force its retained coalescence contribution to vanish on the stipulated collapse family (OCP19–20). This consequence does not bound the whole scalar J_R; the separate pre-exterior cut-edge finding retains the stronger conditional estimate and its constants.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch39-boundary-load/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-collective-boundary-mass-spread
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md
+  note: OCP11采用OWC pointwise mass-spread identity及其score定义。
+- type: use
+  target_id: u336-original-exterior-coalescence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md
+  note: OCP18用OSF7完整root-route与coalescence之差的已付vanishing界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch39-boundary-load/checkpoint-02-same-color-boundary-load.md
+  note: OCP5–9采用RPF实际complete-root vacuum disintegration、pool一阶和fixed-current product-color positivity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

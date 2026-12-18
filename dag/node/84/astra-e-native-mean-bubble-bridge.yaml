@@ -1,0 +1,26 @@
+id: astra-e-native-mean-bubble-bridge
+kind: conclusion
+title: A source-preserving bridge from native mean mass to the ordinary bubble
+claim: For a finite zero-field ferromagnet, original nonnegative source w, and deterministic nonnegative observer a supported where Gw>0, m_a=E_native,wΣ_{z∈S}a_z and B_a=Σ_{z,u}a_za_uG_zu² satisfy m_a²≤2B_a(2δ_w−δ_w²)≤4B_aδ_w. The observer does not change the source law. For the actual critical Gaussian source on the established H-regular scales, the susceptibility-normalized native mean obeys η_N²≤Cδ_N[1+log(2+N)]; a lower bound on that mean is not proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md#1-result-source-checkpoint-and-overlap-with-published-work
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-native-mean-bubble-bridge.md
+  note: NB1–NB14; finite experiments and the specified selected scales.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md#1-result-source-checkpoint-and-overlap-with-published-work
+  note: NP7/10–15 的 native prediction energy 上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md#1-result-source-checkpoint-and-overlap-with-published-work
+  note: NA 比较；不把 augmented visit identity 赋给 native。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: astra-l-ns-susceptibility-query-horizon
+kind: conclusion
+title: The ordinary susceptibility-scale query horizon
+claim: For the unweighted original completed NS record, QH20 gives μ_L(τ>sΘ_L)≤min{1,Cs^−1/2} and E_μL(τ/Θ_L)^q≤1+qC/(1/2−q) for 0<q<1/2. This holds at all real L≥L_0 without a small-deficit hypothesis. It concerns the complete ordinary lifetime; the separate response-biased result controls only its selected prefix, and neither statement estimates the full lifetime under that selected law. QH16 separately bounds the unnormalized extinction-weighted selected-prefix tail by ℓ+Cs^(−1/2). The selected-query probability divides this by its actual total mass m_L, which tends to two on the same δ_L→0 family. Neither this estimate nor the ordinary lifetime bound reaches a half-order moment or a mean lifetime.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-query-horizon.md#4-a-separate-ordinary-law-stopping-time-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-query-horizon.md#3-the-changed-killed-count-and-the-original-selected-prefix
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p24-query-horizon.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-extinction-component-clock
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-query-horizon.md#4-a-separate-ordinary-law-stopping-time-bound
+  note: QH16 用 HR5 的 first-kill 可预测分数传回原 response 法；普通 QH20 有单独直接证明。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-query-horizon.md#4-a-separate-ordinary-law-stopping-time-bound
+  note: QH4、10–20 明确采用 CT 全实尺度完整原分量 containment 和 one-visit 预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

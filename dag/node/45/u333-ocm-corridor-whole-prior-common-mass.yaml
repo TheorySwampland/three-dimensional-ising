@@ -1,0 +1,25 @@
+id: u333-ocm-corridor-whole-prior-common-mass
+kind: conclusion
+title: A fixed whole-prior corridor retains Gaussian common mass on a given collapse family
+claim: For CMU25’s genuine whole-prior rows $j\le\xi$, fix one old IRM corridor and all its parameters. For each fixed $1<t<2$, its paid moments give finite $C_{D,t}$ and $L_D$ such that OCM21 bounds the common mass below by $m-C_{D,t}\delta_R^{1-1/t}-\alpha L_D$ and the variation norm above by $C_{D,t}\delta_R^{1-1/t}+2\alpha L_D$. On a given sequence in that same corridor with $\delta_R\to0$, CMU26 supplies $\liminf m_R\ge m_*>0$; any fixed $0\le\alpha\le m_*/[2\max(1,L_D)]$ then gives $\liminf C_\alpha(1)\ge m_*/2$. If $\alpha_R\to0$, the variation distance and $m_R-C_{\alpha_R}(1)$ tend to zero. No collapse family or favorable new row is constructed, and all measures keep their original unnormalized masses.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/ocm-author/ordinary-completion-density-and-original-gaussian-common-mass.md#5-fixed-r-critical-construction-and-the-actual-paid-scale-bounds
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/ocm-review/complete-independent-review.md#1-最终结论与精确范围
+relation_list:
+- type: use
+  target_id: u333-ocm-gaussian-common-submeasure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/ocm-author/ordinary-completion-density-and-original-gaussian-common-mass.md#5-fixed-r-critical-construction-and-the-actual-paid-scale-bounds
+  note: OCM21 keeps the original finite-measure comparison.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/referenced-objects/8db784d19087441bbf6d270010073eaace32a3c7-CMU-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/ocm-author/ordinary-completion-density-and-original-gaussian-common-mass.md#5-fixed-r-critical-construction-and-the-actual-paid-scale-bounds
+  note: The same fixed corridor uses CMU7/25/26’s moments and conditional retained-mass statement.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

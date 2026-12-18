@@ -1,0 +1,73 @@
+id: base2-native-weighted-mass
+kind: conclusion
+title: Native bubble convolution
+claim: |-
+  Now let \(H\) be a finite nearest-neighbor subgraph of \(\mathbb Z^3\), with uniform positive coupling \(\beta\) on its surviving edges, and put \(t=\tanh\beta\). The proved native deletion response in [native-capacity.md, (6)](native-capacity.md#local-response-lower-bound) says, for each edge \(e=\{u,v\}\),
+
+  \[
+  q_u,q_v\ge\frac{t}{(1-t^2)V}Q_e.
+  \tag{8}
+  \]
+
+  Define
+
+  \[
+  a_z=\frac{F_z^2}{V},\qquad
+  r_x=\frac{w_xF_x}{V},\qquad
+  \sum_xr_x=1,\qquad
+  C_\beta=\frac{3\beta(1-t^2)}{t}.
+  \tag{9}
+
+  \[
+  \boxed{
+  a_z\le\sum_xG_{zx}^2\bigl(r_x+C_\beta q_x\bigr).
+  }
+  \tag{10}
+  \]
+
+  Thus the explicit source potential \(a\) is dominated by the bubble kernel acting on the true endpoint marginal and the true native occupation. Although \(a_z\) also has an augmented-current interpretation, (10) does not identify it with \(q_z\). The reviewed upper comparator \(q_z\le a_z\) from [native-capacity.md, (8)](native-capacity.md#native-second-moment) will be used only to control the remote tail.
+
+  For any deterministic finite vertex region \(D\), put
+
+  \[
+  H_D(x)=\sum_{z\in D}G_{zx}^2.
+  \]
+
+  Summing (10) gives
+
+  \[
+  \boxed{
+  C_\beta\sum_xH_D(x)q_x
+  \ge\sum_{z\in D}\frac{F_z^2}{V}
+  -\sum_xr_xH_D(x).
+  }
+  \tag{11}
+  \]
+
+  Every original edge and occupation is retained in this convolution. In particular, the sum on the left is not restricted to \(D\).
+
+  In the actual infinite critical state, two-sided power bounds with 1<p≤3/2 give a weighted native mean at least cN^p below the endpoint and cN^(3/2)/(1+log N) at p=3/2. At the endpoint this argument localizes the mass within one fixed multiple of the source scale and gives δ_N≥c/(1+log N)^5. Below the endpoint its own remote-tail estimate still needs a larger box; localization there uses the separate theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response.md#native-bubble-convolution
+- research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response.md#conditional-critical-power-law
+- research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response.md#physical-endpoint-defect
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response-review.md
+relation_list:
+- type: use
+  target_id: base2-finite-four-spin-response
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response.md#native-bubble-convolution
+- type: use
+  target_id: base2-native-local-response
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response.md#native-bubble-convolution
+- type: use
+  target_id: base2-native-capacity-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response.md#physical-endpoint-defect
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

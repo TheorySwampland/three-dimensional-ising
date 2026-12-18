@@ -1,0 +1,22 @@
+id: u333-fq-source-normalized-return-flux
+kind: conclusion
+title: Return flux with an arbitrary even source set
+claim: Let Γ be a finite zero-field free ferromagnetic graph with finite nonnegative couplings, A even with g_A^Γ>0, a∈S⊂V and finite B⊂V∖S. Put P=A△{a}. Then Q_Γ^(A,0)(a↔B)≤(g_A^Γ)^−1Σ_(u∈S,v∉S,uv∈E)tanh J_uv G^S_au g_(P△{v})^Γ (2). Neither a∈A nor A∩B=∅ is required; additional nearby sources remain on the full graph. Zero intermediate partitions use unnormalized sums. For A={a,b}, the last factor is G_vb and the bound remains valid with b∈S (10).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md#1-finite-theorem-with-arbitrary-sources
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-normalized-return-flux.md
+  note: Complete frozen-manuscript check with disclosed prior contribution to the symmetric-difference formulation and leaf-domain exit argument.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-vacuum-return-flux.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md
+  note: The opening explicitly adopts the earlier vacuum return-flux partition-sum backbone calculation; the arbitrary-source extension is the new statement.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

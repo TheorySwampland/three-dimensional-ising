@@ -1,0 +1,21 @@
+id: u338-cell-predictor-covariance-flow-gap
+kind: question
+title: The joint predictor and random conditional covariance still need scale control
+claim: The missing physical-scale estimate concerns the joint law of P_rX_L and its random conditional covariance as L changes. Even schedules r=L/(log L)^p with summable dyadic replacement error do not control this retained law. The theorem does not justify averaging its random covariance or inferring a limiting field from a summable approximation to each scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#10-relation-to-prior-results-failures-and-what-remains
+topic_list:
+- field
+relation_list:
+- type: refer
+  target_id: u338-cell-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#10-relation-to-prior-results-failures-and-what-remains
+  note: The sublinear-cell replacement retains the unestimated predictor/covariance pair.
+- type: refer
+  target_id: u338-grid-predictor-scale-law-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md#10-relation-to-prior-results-failures-and-what-remains
+  note: The Gaussianized record includes the predictor and additionally its random covariance; no exact gap identity is asserted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

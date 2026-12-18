@@ -1,0 +1,21 @@
+id: u333-o-erasure-gaussian-same-dose
+kind: conclusion
+title: Actual rational erasure and Gaussian prediction energies at the same finite dose
+claim: For the original rational record with independent retention probabilities $p_i^{\rm rat}(s)=sq_i/(1+sq_i)$, EGC17 gives $-As^2q_*/2\le P_{\mathcal H}^{\rm rat}(s)-P_{\mathcal H}^{G}(s)\le A(s\eta+s^2B)$. The original native added-information energies are $J^\bullet=P_{\mathcal H}^\bullet-P_0^\bullet$, and EGC18 gives $|J^{\rm rat}(s)-J^G(s)|\le A\{s\eta+s^2(B+q_*/2)\}$. This is a full observation-energy comparison at each finite dose; the channels are not asserted Blackwell-equivalent or close in output total variation. Use the finite free zero-field pair ferromagnet, nonnegative source X and deterministic rates q. The common initial hard record consists of independent geometry and its actual spin values. Here A=Σ_i q_i(Gw)_i², B=sup_iΣ_jq_jG_ij², q_*=sup_iq_i and η is the stated average local bias. All rational failure flags are retained; no adaptive record is included.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-erasure-gaussian-energy-and-native-comparison.md#4-complete-finite-dose-comparison-then-the-original-rational-erasure
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-erasure-gaussian-energy-and-native-comparison.md
+relation_list:
+- type: use
+  target_location: https://arxiv.org/html/2107.09243v3
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-erasure-gaussian-energy-and-native-comparison.md#2-the-normalized-single-pin-inequality
+  note: 采用 DSS Theorem 1.1 的归一单点 pin 半响应界，不能由未归一 covariance 界除小方差取得。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

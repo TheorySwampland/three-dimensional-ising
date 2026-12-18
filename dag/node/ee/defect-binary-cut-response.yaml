@@ -1,0 +1,25 @@
+id: defect-binary-cut-response
+kind: conclusion
+title: Binary cut response in the original collar
+claim: Take a complete source-excluding collar cut B separating the whole first profile from the other three, with m=|B|≥b_*R², and scale only its physical couplings by λ. Under the half-turn quotient law, F̂_λ=H tanh(2λX), ℓ̂_λ=2X tanh(2λX), and dπ̂_λ/dπ̂₀=cosh(2λX)/r_λ. At criticality, Eπ̂₁|F̂′₁|≤∏e∈B sech²J_e, and the actual tangent response differs from the normalized record covariance 𝒯_R,B by at most CR⁶e^(−cR²). For the M≍R original disjoint collar cuts, the summed error is at most CR⁷e^(−cR²). Clock positivity gives only 𝒯_R,B≥−CR⁶e^(−cR²), not a strictly positive lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md#binary-cut-response
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/charged-cut-parity-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md#four-source-normalization
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  note: 误差除以原亏损时采用正 source-star 归一化下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-residual-charge-bonus.md#endpoint-in-the-unchanged-thermal-collar
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  note: 采用未改动的 collar cut 家族。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

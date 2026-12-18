@@ -1,0 +1,17 @@
+id: u332-e-averaged-iic-history-exterior-rate
+kind: conclusion
+title: Averaged IIC history mixing retains a denominator for a single rare history
+claim: For the original rooted IIC, a measurable history H of the complete local count record in Λ_n and its complete exterior record O_N satisfy E_H TV(Law(O_N|H),Law(O_N))≤C/√log N when n≤N^(1/600). For the single zero-count deletion history D_B, the bound is instead min{1,C/[2d_Ba_B(x)√log N]}, with a_B(x)>0. The native history average cancels its own probability costs; selecting one rare history does not. The observable is the much farther exterior, not the immediate whole continuation or a kernel obtained by erasing an arbitrary old edge set.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/mixing-normalization-interface.md#2-native-averaged-histories-versus-one-selected-history
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-quantitative-current-mixing.md
+  note: The §11 audit retains the exact factor two, positive conditioning mass and original common history marginal.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: base3-free-interior-response-gradient
+kind: conclusion
+title: Tangential magnetic gradient
+claim: For a fixed signed smooth compact bulk source in the original free half-space, the actual tilted mean m_{N,t}(z) satisfies ∑_{|z|≤LN}|m_{N,t}(z+e)−m_{N,t}(z)|²=o(t²/N), uniformly on compact magnetic intervals. With any fixed w_η(y)=(1+|y|)^{−η}, η>0, the full-plane weighted mean-square sum is o(t²N), and the weighted difference-square sum is o(t²/N). The interpolation with vertex values √N m_{N,t} converges strongly in weighted H¹; this concerns the actual tilted mean profile. In the original free half-space, for each integer seam position a take its reflected source A_(N,a)=U_N(f)−U_N(f)∘ϑ_a and its own normalized tilted law. For every η>0, the actual seam means m̃_(N,a,t)(z₃) satisfy Σ_(a,z₃)w_η((a+1,z₃)/N)|m̃_(N,a,t)(z₃)|²≤C_η(t²/N)ε_N(η), where w_η(y)=(1+|y|)^(−η) and ε_N(η)=N^(−1)Σ_z w_η(z/N)F_(N,g)(z)²→0 for the fixed derivative envelope g. This holds for every real t and makes the sum vanish uniformly on |t|≤√N. It concerns means under different reflected sources at each seam, not a growing-window equivalence of magnetic experiments or their normalizers.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/free-interior-response.md#tangential-magnetic-gradient
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-deletion-weighted-response-potential
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-interior-response.md#tangential-magnetic-gradient
+  note: 采用实际 free potential-square o(N) 与源平移
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

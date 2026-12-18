@@ -1,0 +1,26 @@
+id: defect-transverse-ribbon-boundary-comparison
+kind: conclusion
+title: Uniform transverse comparison by the critical boundary modulus
+claim: For fixed longitudinal word P, every d,u∈Z³ satisfies |T_P(d−u)−T_P(d)|≤4β_c |P|·||u||₁ m_c(r_{d,u}) when r_{d,u}=⌊(δ_v(d)−C₀−||u||₁)/2⌋≥1. The same bound uses ℓ_v(u)=min_k||u−kv||₁ throughout, retaining torsion. Constants are uniform in d's direction and longitudinal component. Hence the supremum over δ_v(d)≥R and ||u||₁≤q(R)=o(R) is at most 4β_c|P|q(R)m_c(⌊R/8⌋), which tends to zero if that product does. The isolated-line translation pressure is zero for every integer u. This concerns pressures after the longitudinal limit, not a simultaneous finite-length error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-comparison.md#uniform-band-and-half-sheet-comparison
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-width-comparison.md#growing-displacement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-comparison-review.md
+relation_list:
+- type: use
+  target_id: defect-rational-line-translation-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-comparison.md#isolated-translation-pressure-including-a-torsion-phase
+  note: The transverse case p_P(u)=0 is adopted before the source explicitly extends it to parallel torsion offsets.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-comparison.md#interface-and-scope
+  note: The critical signed boundary comparison is an explicitly retained input.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: astra-e-dilute-pinning-gaussian-branch-calibration
+kind: conclusion
+title: Sparse pins may remove almost all variance on a Gaussian branch
+claim: For k disjoint m-leaf Ising stars at fixed tanh K=t∈(0,1) and source the sum of all spins, pinning their k centers gives variance ratio m(1−t²)/[(1+mt)²+m(1−t²)]→0 as m→∞ and exactly attains the Gaussian Schur loss. Yet the own-variance standardized source converges to N(0,1) whenever k→∞, uniformly with growing m. Pin density tends to zero and k is comparable to volume/effective susceptibility. This growing-degree calibration is not the critical cubic lattice and prevents inferring a defect floor solely from sparse variance suppression.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#5-calibration-sparse-pins-can-suppress-variance-on-a-gaussian-branch
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#6-verification-and-route-decision
+  note: Source reports exact finite-spin probabilities, rational inverses/Schur pivots, hidden vertices, positive reference fields, pin/deletion guards, packing and star calibration. Actual all-scale lattice response uses its stated MMS/sliding/divergence inputs; no new independent review.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#5-calibration-sparse-pins-can-suppress-variance-on-a-gaussian-branch
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#5-calibration-sparse-pins-can-suppress-variance-on-a-gaussian-branch
+  note: Excludes deriving an original defect floor from sparse variance suppression alone; the auxiliary star sequence has growing degree and is not the critical cubic model.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: defect-weighted-whole-plane-transport-truncation
+kind: conclusion
+title: Uniform finite-source convergence in the whole-plane cost
+claim: For an arbitrary profile \(0\le t_z\le1\) and its truncation \(t_z^{(N)}=t_z\mathbf1_{|z|\le N}\), \(0\le M_{\mathbf t}(a,b)-M_{\mathbf t^{(N)}}(a,b)\le8\beta K_{\rm IR}^2/N\) for every physical pair. For \(0<\eta<p-1\), the whole-plane weighted cost satisfies \(\sup_{\mathbf t\in[0,1]^{\mathbb Z}}\mathcal W_{v_{\zeta,p}}(P_{\mathbf t^{(N)}},P_{\mathbf t})\le C_{\beta,K,\zeta,p,\eta}[\log(2+N)]^{-\eta}\). The test-function corollary concerns bounded measurable globally Lipschitz tests. Weighted transport does not prove unweighted relative entropy, complete-plane likelihood control, or a finite unweighted disagreement count.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md#uniform-finite-source-convergence-in-the-whole-plane-cost
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/weighted-whole-plane-transport-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md#uniform-finite-source-convergence-in-the-whole-plane-cost
+  note: 有限源插值中的任意 probe pair 能量比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md#uniform-finite-source-convergence-in-the-whole-plane-cost
+  note: finite truncation 到实际 profile 的局域稳定。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

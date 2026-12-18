@@ -1,0 +1,25 @@
+id: u337-m-boundary-mixing
+kind: conclusion
+title: 所有完整 exterior membership 的一致边界混合
+claim: 对 DS canonical 变换 T(F) 及任意完整 exterior eta，原稿 DBM8 给 |Gamma_(H_R)T(F)(eta)−mu F|≤Σ_i delta_i F·m^+_(Omega_R)(i)。membership 柱函数的成本为 2Σ_x delta_x^D g·m^+，有限 S 的 TV≤min(1,2Σ_(x∈S)m^+)。固定支撑时对所有 exterior 一致趋零；增长源保留 A_a M(r(a)) 全成本，未给宏观固定 buffer 的消失率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-boundary-mixing.md#2-uniform-statement-at-every-complete-exterior
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-boundary-mixing.md
+relation_list:
+- type: use
+  target_id: u337-physical-membership-specification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-boundary-mixing.md#2-uniform-statement-at-every-complete-exterior
+  note: DS 的全输入 canonical 核。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-boundary-exhaustion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-boundary-mixing.md#3-one-physical-expectation-interval-with-the-correct-coefficient
+  note: 采用 FE 的物理边界共同耦合与临界 plus 磁化趋零。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

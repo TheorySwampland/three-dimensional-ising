@@ -1,0 +1,24 @@
+id: astra-l-polynomial-query-root-resummation
+kind: conclusion
+title: The polynomial-radius no-through cost retains QP’s exact two-root representation
+claim: Define the new no-through score and Far mask using PGN’s polynomial balls, leaving the original physical scale, policy, source laws, common density and completion unchanged. PGN18 gives J₀^poly≤ℓ_R+X_hit^poly, and X_hit^poly has QP’s exact two-query-root Gaussian resummation with both ordered target coefficients. Only the analytic radius, Far mask and true exterior no-through probability change; original source normalizers and exterior feasibility squares remain. The outer positive majorant may be infinite. This is a separately defined larger-radius quantity and does not assert equality or monotonicity with the frozen logarithmic-radius J₀.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-polynomial-target-balls.md#7-extend-qps-exact-resummation-without-changing-its-frozen-wording
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p48-polynomial-balls-and-post-source.md
+  note: 'P48 PGN18: exact radius-specific extension of QP, not a modification of its old object.'
+relation_list:
+- type: use
+  target_id: astra-l-polynomial-target-neighbourhood-payment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-polynomial-target-balls.md#7-extend-qps-exact-resummation-without-changing-its-frozen-wording
+- type: use
+  target_id: astra-l-gaussian-query-root-resummation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-polynomial-target-balls.md#7-extend-qps-exact-resummation-without-changing-its-frozen-wording
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

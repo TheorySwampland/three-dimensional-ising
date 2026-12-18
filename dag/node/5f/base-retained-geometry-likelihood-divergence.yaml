@@ -1,0 +1,50 @@
+id: base-retained-geometry-likelihood-divergence
+kind: conclusion
+title: Retained geometry likelihood has no uniform Lp bound
+claim: |-
+  The same exact comparison also rules out a uniform \(L^p(\mathbb P)\) bound for the retained geometry likelihood, for every \(p>1\). Here assume \(\operatorname{supp}f\subset D\), keep the prescribed broad weights, and take free outer boxes sufficiently large at each selected \(N\) that \(v=v_{H,N}\ge v_0>0\), as in (20). Write \(\mu=M_{H,N}=|C\cap D_N|/\chi_N\) in this paragraph.
+
+  Use (25) and apply Hölder to \(\mathbb Q(A_N)=\mathbb E_{\mathbb P}[\mathcal L_w\mathbf1_{A_N}]\). For every real \(p>1\) and every \(L\ge L_0\),
+
+  \[
+  \boxed{\quad
+  \mathbb E_{\mathbb P}
+  \left[\mathcal L_w(C)^p\mathbf1_{\{R_{H,N}\le L\}}\right]
+  \ge\frac{\mathbb Q(A_N)^p}{\mathbb P(A_N)^{p-1}}
+  \ge c_p\left(\frac{N^3}{\chi_N}\right)^{p-1}
+  \ge c'_pN^{p-1}.
+  \quad}
+  \tag{27f}
+  \]
+
+  In contrast, the complete noisy output density in (27) always satisfies
+
+  \[
+  \mathbb E_{P_Y}r_E^2
+  \le\mathbb E(E/v)^2
+  =\frac{\mathbb EM^4+v^2}{2v^2}\le2.
+  \tag{27g}
+  \]
+
+  Thus averaging through the conditional observation kernel is essential even after the potential cutoff. Equation (27f) is a statement about the latent component law; it gives no lower bound on the retained output information and does not contradict (27g).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#retained-geometry-likelihood
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-exact-source-background-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#retained-geometry-likelihood
+  note: 采用精确源/基线簇似然。
+- type: use
+  target_id: base-selected-source-green-potential
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#retained-geometry-likelihood
+  note: 源正质量与固定势尾截断。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

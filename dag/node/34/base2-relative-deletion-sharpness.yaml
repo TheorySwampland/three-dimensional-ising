@@ -1,0 +1,57 @@
+id: base2-relative-deletion-sharpness
+kind: conclusion
+title: Flat source and zero endpoint forcing do not extend the history horizon
+claim: |-
+  Date: 2026-10-07. This supplement strengthens the unrestricted sharpness calibration while leaving (1)--(20) unchanged. Equal bounded source coefficients on their support, even together with exactly zero forcing in the native Schur estimate, do not improve the square-root relative-history horizon. The example has a vertex of growing degree and couplings tending to zero; it supplies no counterexample for the prescribed cubic model.
+
+  Let \(H_n\) be the star with center \(o\) and \(n\ge2\) leaves. Every edge has coupling \(\beta=\operatorname{arctanh}t\), with \(0<t<1\). Give every leaf source coefficient one and the center coefficient zero, and let \(M\) be the sum of the leaf spins. Conditional on \(\sigma_o=\pm1\), the leaves are independent with means \(\pm t\). Consequently
+
+  Choose \(t=t_n=n^{-5/8}\), fixed throughout the deletion history for this model. Writing \(V_n,D_n,T_n,\delta_n\) for its original quantities, (22) gives
+  \[
+  V_n\sim n,\qquad D_n\sim2n^{3/2},\qquad
+  T_n\sim16n^{9/4},\qquad
+  \delta_n\sim n^{-1/2},\qquad
+  \frac{T_n}{D_nV_n}\sim8\sqrt{\delta_n}.
+  \tag{23}
+  \]
+
+  Thus the Schur forcing, corrector, and corrector energy all vanish exactly, even though (23) saturates the square-root order of the sixth-to-fourth ratio.
+
+  Writing \(R_j=D_j/D_n\) and retaining \(q_j\) from (3), we have proved, for every fixed \(0<\eta<1\),
+  \[
+  \begin{aligned}
+  P\!\left(\max_{j\le m_n}|R_j-1|>\eta\right)&\longrightarrow1-e^{-c},\\
+  P\!\left(\max_{j\le m_n}|q_j/\delta_n-1|>\eta\right)&\longrightarrow1-e^{-c},\\
+  m_n\sqrt{\delta_n}&\longrightarrow c,
+  \qquad m_n\delta_n\longrightarrow0.
+  \end{aligned}
+  \tag{28}
+  \]
+  The variance ratio still tends uniformly to one in probability: before the hit this follows from (22), and afterward from \(r_j/n\to1\) and \(V_n\sim n\). The example therefore respects the earlier absolute variance-loss theorem while showing failure of relative fourth-defect persistence on the square-root horizon.
+
+  Every nonextinct remainder is either an equal-coupling star with unit leaf sources or a collection of independent unit-source spins, so the same permutation argument gives zero Schur forcing, corrector, and corrector energy at every history time, with that remainder's own normalization.
+
+  This supplement excludes obtaining a stronger universal horizon merely from flat source coefficients and zero original Schur forcing. It retains genuine currents, their integer multiplicities, complete positive-support components, and unchanged sources at every step. The center has degree \(n\), the coupling \(\beta_n\) tends to zero, and the geometry is a star with an unsourced center. The result does not address bounded-degree fixed-coupling graphs or the prescribed smooth source in the critical cubic lattice. The [independent supplement review](relative-deletion-defect-review.md#supplement-review-flat-source-and-zero-endpoint-forcing) passes (21)--(28), including the exact current transition, both relative-history limits, and this scope restriction.
+
+  The earlier independent-spin example with nonuniform source weights already gives the same failure of relative persistence at m√δ→c>0 despite mδ→0. The displayed flat-source star supplement is the stronger additional calibration with zero Schur forcing; both original examples remain part of the recorded scope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#supplement-flat-source-and-zero-endpoint-forcing
+- research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#sharpness-in-the-unrestricted-source-class
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect-review.md#supplement-review-flat-source-and-zero-endpoint-forcing
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#supplement-flat-source-and-zero-endpoint-forcing
+  note: 仅用原端点算子的定义识别零 forcing。
+- type: refer
+  target_id: base2-relative-deletion-stability
+  note: 校准该时窗的适用边界；示例不依赖稳定性定理的证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

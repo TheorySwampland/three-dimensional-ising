@@ -1,0 +1,23 @@
+id: defect-two-hub-critical-scale-budget
+kind: conclusion
+title: The two-hub response majorant has only a coarse critical budget
+claim: For four fixed smooth separated sources w_i(x)=R^(Δ−3)φ_i(x/R) and an O(R)-diameter pivot region in the actual critical cubic state, the finite-volume two-hub occupation masses obey limsup_{Λ↑Z³}∑_{z,w∈W}𝒯^Λ_zw≤C[R^(4Δ+2)+R⁴𝒬^crit]. The exact local identity guarantees convergence of T+D+H, not each nonlocal current mass separately. Under the additional, explicitly conditional pure-power calibration G(x,y)≍|x−y|^(−2Δ), 4Δ<3, these second-moment budgets guarantee only a vanishing R^(−4Δ) cumulant lower certificate. Neither conclusion upper-bounds the actual cumulant or supplies the required critical conditional-occupation estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md#volume-limit
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md#critical-scale
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching-review.md
+  note: Independent partition/algebra audit covers the distinct-terminal identities and finite upper bound. The recorded research-lead review covers repeated occurrences, smearing, local-moment limit passage and critical exponents.
+relation_list:
+- type: use
+  target_id: defect-two-hub-partition-response
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md#critical-scale
+  note: The source sums the exact response upper bound with four independent source contractions before applying the infrared budget.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,31 @@
+id: defect-dense-mask-local-limit
+kind: conclusion
+title: Central occupancy normalization of dense masks
+claim: |-
+  For the actual full-strength row-mask ratios H_I, let A_n be the uniform all-mask average and A_n,m the uniform average over masks with 2|I|−n=m. Put t=tanh βc and v=1−t²+t²χ_mid. Uniformly for matching-parity |m|≤R√n with fixed R, A_n,m/A_n−v⁻¹ᐟ² exp[(m²/(2n))(1−v⁻¹)]→0. Along even n, A_n,0/A_n→v⁻¹ᐟ², with (1+4t²K²ζ(2))⁻¹ᐟ²≤v⁻¹ᐟ²≤(1+2t⁴)⁻¹ᐟ²<1. This is a finite normalization relative to the exact all-mask average; all terms remain original full-strength finite-geometry ratios.
+
+  The exact all-mask average is A_n=(coshβ)^n μ_−e^(βS_n). Under the joint law Q_n(I,dσ)∝e^(2βΣ_(j∈I)X_j)μ_−(dσ), the physical spin marginal has zero seam coupling on rows 1,…,n and the original −β exterior. For M_n=2|I|−n, the local limit is sup_(m∈2Z+n)|√n Q_n(M_n=m)−2e^(−m²/(2vn))/√(2πv)|→0, with v≥1+2t⁴>1. Its factor 2 is the parity-lattice span. Central normalization is relative to exact A_n; no constant asymptotic for e^(ρn)A_n is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md#central-occupancy-normalization
+- research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md#actual-geometry-and-exact-average
+- research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md#mask-local-limit
+- research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md#pressure-and-unresolved-boundary-term
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/dense-mask-normalization-review.md
+relation_list:
+- type: use
+  target_id: defect-strict-junction-contraction-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md
+  note: χmid严格大于1采用 actual one-step covariance。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md
+  note: physical block fluctuation 使用第三响应控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

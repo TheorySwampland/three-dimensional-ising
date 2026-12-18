@@ -1,0 +1,24 @@
+id: u333-fa-running-energy-divergence-matching
+kind: conclusion
+title: Exact divergences of structured growing energy fields retain derivative matching
+claim: Assume the original critical two-sided covariance bounds G(x)≈(1+|x|)^(−p),1<p<3/2, and use the inherited structured field O_R=σ_0 R^(−3+p)Σ_e b_e(σ_uσ_v−G(u−v)), with uniformly bounded real coefficients and R_N≤N^(1/(4A_p)), A_p=1728p²/(p−1)^7. For V_(N,j)=(τ_ej−I)O_(R_N), W_(N,j)(f)=N^(−2+p/2)Σ_x f(x/N)τ_xV_(N,j) and X_N(f)=N^(−3+p/2)Σ_xσ_xf(x/N), the note proves W_(N,j)(f)+λ_(R_N)X_N(∂_j f)→0 in every finite Lq. Exact summation by parts supplies the derivative before the projection error is used. The coefficient may fail to converge; this does not classify arbitrary growing odd vectors or prove tightness of a raw Ward representative.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-793310d.md#structured-growing-energy-odd-projection
+topic_list:
+- ward
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-793310d.md#structured-growing-energy-odd-projection
+  note: Original consequence/diagnostic stated in this adoption or source-audit note. Its author-side argument has no separately identified complete independent review; review of inherited peer inputs is not promoted to a review of this added statement.
+relation_list:
+- type: use
+  target_id: base2-growing-energy-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-793310d.md#structured-growing-energy-odd-projection
+- type: refer
+  target_id: u333-fa-odd-divergence-derivative-matching
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-793310d.md#structured-growing-energy-odd-projection
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

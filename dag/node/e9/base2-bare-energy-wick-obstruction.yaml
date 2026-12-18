@@ -1,0 +1,41 @@
+id: base2-bare-energy-wick-obstruction
+kind: conclusion
+title: Consequence for the Wick square
+claim: |-
+  The Wick square \(W(g)=:\!\Phi^2\!:(g)\) is consequently well-defined for compact smooth \(g\), by mollification in \(L^2\), and is measurable with respect to the spin field. If \(Z(g)\) is any limiting centered bare-energy statistic covered above, independence and the compact moment bounds imply
+  \[
+   E[Z(g)W(h)]=0,
+   \qquad
+   E|Z(g)-W(h)|^2
+         =E|Z(g)|^2+E|W(h)|^2.
+   \tag{31}
+  \]
+  Whenever the Wick-square variance is positive, a limiting bare-energy statistic cannot equal that Wick square. More generally, the limiting energy sigma-field contains no nonconstant variable measurable with respect to the spin field. In Gaussian covariance notation,
+  \[
+   \operatorname{Cov}(\Phi(f)^2,Z(g))=0,
+   \qquad
+   \operatorname{Cov}(\Phi(f)^2,W(h))
+               =2\int h(x)(Cf)(x)^2\,dx.
+   \tag{32}
+  \]
+  The latter is positive for nonnegative tests with nonzero form factor, as in the two-sided power setting. Bounded multiplicative renormalizations of the bare compact energy do not change this obstruction: pass to a convergent scalar subsequence and apply independence. A diverging renormalization is not excluded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#consequence-for-the-wick-square
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence-review.md
+relation_list:
+- type: use
+  target_id: base2-bare-energy-gaussian-independence
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#consequence-for-the-wick-square
+- type: use
+  target_id: base2-bare-energy-integrability
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#consequence-for-the-wick-square
+  note: 能量二阶统一可积支持极限二次恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

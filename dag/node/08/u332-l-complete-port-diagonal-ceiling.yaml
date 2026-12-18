@@ -1,0 +1,26 @@
+id: u332-l-complete-port-diagonal-ceiling
+kind: conclusion
+title: 完整 port 证书的对角费用上限
+claim: 原齐次三维次临界模型中，对任意有限洞、任意有限真实 cut-edge 选取与 0≤q_i≤tanhβ，保留重复端点和 index 对角的 DPB 振幅 b_S=P_S/[C_R(1+2L_S)]≤3χ_β(F_0^β)²/C_R，亦可取与 V_β(w)/(2C_R) 的较小值。该上限不含 port 数，不是实际删点损失上界；χ(F_0^β)²=o(C_R) 仅为证书消失的条件。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-port-diagonal-cost-ceiling.md#exact-pointwise-setup
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-port-diagonal-cost-ceiling.md#elementary-row-bound
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-port-diagonal-cost-ceiling.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-defect-and-boundary-potential-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-port-diagonal-cost-ceiling.md#exact-pointwise-setup
+  note: 采用 DPB9/19 的准确完整 port 分子、loop 分母与既有上限。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-port-diagonal-cost-ceiling.md#exact-pointwise-setup
+  note: 采用 OC25 同 β Gaussian 势最大值。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

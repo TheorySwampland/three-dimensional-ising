@@ -1,0 +1,25 @@
+id: u337-e-contact-hodge-gaussian
+kind: conclusion
+title: A Gaussian Hodge limit for the nonlocal current
+claim: For each finite family of real Schwartz tests, a^(5/2)Σ_x,i,j g_ij(ax)U_xJ_ij converges jointly to the Gaussian Hodge current J_ij=−∂_i(−Δ)⁻¹W_j, where the W_j are independent white noises of intensity λ_ρ. All mixed moments converge. The variance is the Fourier expression CH24 and may vanish for divergence-free test columns. Every limiting finite vector of the specified slow spin fields is independent of this current vector; spin convergence itself is not proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/contact-hodge.md#5-gaussian-hodge-limit-with-the-non-schwartz-tail-controlled
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/contact-hodge-review.md
+relation_list:
+- type: use
+  target_id: u337-e-contact-minimal-hodge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/contact-hodge.md#5-gaussian-hodge-limit-with-the-non-schwartz-tail-controlled
+  note: 使用最小 Hodge 乘子与谱界。
+- type: use
+  target_id: u337-e-ward-contact-noise
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/contact-hodge.md#5-gaussian-hodge-limit-with-the-non-schwartz-tail-controlled
+  note: 使用 LW 的得分 CLT，经 ℓ² 延拓。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

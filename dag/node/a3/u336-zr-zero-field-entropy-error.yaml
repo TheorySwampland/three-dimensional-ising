@@ -1,0 +1,25 @@
+id: u336-zr-zero-field-entropy-error
+kind: conclusion
+title: 原零场 finite-membership 捕获亏损的熵误差
+claim: ZR16–17：原 ordinary two-replica disagreement law，F,V为两 native 2β_c sector完整源方差，δ=−4Cov(F,V)/C²。只观察D∩B_L所得δ_L单调上升至δ；任意可观察下近似 Fhat≤F、η=E(F−Fhat)/C 给0≤δ−δ_L≤16η[1+log(1/η)]。直接零场推导，未对磁场误差求导。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-zero-field-finite-domain-capture.md#3-a-zero-field-entropy-estimate-for-the-unseen-covariance
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch27-review-zero-field-reveal.md
+relation_list:
+- type: use
+  target_id: u336-gs-gaussian-spatial-reveal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-zero-field-finite-domain-capture.md
+  note: ZR3、ZR11 采用 GS 全 conditional sector 与全部矩界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-zero-field-finite-domain-capture.md
+  note: ZR6–10 明确采用 QB 旧亏损 covariance 与正 reveal。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

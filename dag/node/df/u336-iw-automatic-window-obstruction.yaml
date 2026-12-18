@@ -1,0 +1,30 @@
+id: u336-iw-automatic-window-obstruction
+kind: conclusion
+title: The automatic temperature window is incompatible with the single-deficit quartic window
+claim: The automatic fixed-ratio temperature window τ_R≤Kh_R, bounded single-critical-deficit quartic budget d_Ru_R⁴≤A, and inverse-loss estimate J_R(s_R)=O(u_R) cannot coexist on the original scale family. Under the first two, J_R(s_R)/u_R≥(6K√A)⁻¹√(d_R/q_R^vol)→∞ (IW29). The full logarithmic upper certificate also diverges. This limits that upper-certificate scheme, not the physical response. Controlling the actual subcritical error instead would require ε_R(s_R)≤36K²B²A q_R^vol.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md#7-the-automatic-magnetic-temperature-window-is-incompatible-with-the-single-deficit-quartic-window
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch20-review-inverse-loss.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-iw-inverse-loss-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md
+  note: IW28 使用 J≥D≥1/s 及同一物理 field 规范。
+- type: use
+  target_id: u336-mr-relative-binder-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md
+  note: IW29–30 明确用 d_R/q_R→∞。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md
+  note: 原稿明确采用MUI的实际homogeneous exponent-field规范、6(β_c−β)χ≥1及positive-denominator thermal transfer；并保留各自场窗口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

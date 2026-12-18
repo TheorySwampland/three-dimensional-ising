@@ -1,0 +1,81 @@
+id: base-microscopic-overlap-information-defect
+kind: conclusion
+title: Microscopic information defect
+claim: |-
+  For this corollary, take \(D\) bounded and open, so that \(C_c^\infty(D)\) contains a countable dense family in \(L^2(D)\). Use the actual hypothetical quadratic selector from the Euclidean tangent theorem, with its prescribed normalization and subsequent Coulomb field extraction. In the notation of the replica product limit,
+
+  \[
+  \begin{gathered}
+  \chi_N=\sum_{|z|_\infty\le N}G(z),\qquad
+  X_N(f)=(N^3\chi_N)^{-1/2}\sum_z f(z/N)\sigma_z,\\
+  \Psi_N(h)=\chi_N^{-1}\sum_z h(z/N)\rho_z,\qquad
+  \rho_z=\sigma_z\sigma'_z,\\
+  E_N=\frac{X_N(f)^2+X'_N(f)^2}{2},\qquad
+  O_N=X_N(f)X'_N(f).
+  \end{gathered}
+  \tag{38}
+  \]
+
+  The cited product-limit theorem gives joint finite-probe convergence of \((X_N,X'_N,\Psi_N)\) with every mixed moment to \((\Phi,\Phi',\Psi)\). Here the constant in (1) is the one fixed by the selector's susceptibility normalization, \(A=(\int_{[-1,1]^3}|x|^{-1}dx)^{-1}\).
+
+  Fix \(\tau>0\), set \(t_N=\tau N^3/\chi_N^2\), and observe the full microscopic Gaussian channel on \(D_N=\{z:z/N\in D\}\):
+
+  \[
+  Y_z(t_N)=t_N\rho_z+\sqrt{t_N}Z_z,\qquad
+  \mathcal G_{N,\tau}=\sigma\{Y_z(t_N):z\in D_N\},
+  \tag{39}
+  \]
+
+  where the \(Z_z\) are independent standard Gaussians independent of the replicas. Every compact smooth probe \(h\) in \(D\) gives a \(\mathcal G_{N,\tau}\)-measurable observation
+
+  Let \(V_{E,\mathrm{cont}}(\tau)\) and \(V_{O,\mathrm{cont}}(\tau)\) denote the two full continuum prediction variances in (5). Finite-probe convergence (40), uniform integrability of the target, and the bounded-continuous variational characterization used in (31) imply
+
+  \[
+  \liminf_N V_{O,N}(\tau)\ge V_{O,\mathrm{cont}}(\tau).
+  \tag{42}
+  \]
+
+  First apply the variational bound to any fixed finite smooth-probe family; then exhaust the countable dense family. No convergence of the full microscopic observation sigma-field is used. Combining (41)–(42) gives the necessary information defect
+
+  \[
+  \boxed{
+  \begin{aligned}
+  \liminf_N\left[V_{E,N}(\tau)-V_{E,\mathrm{cont}}(\tau)\right]
+  &\ge V_{O,\mathrm{cont}}(\tau)-V_{E,\mathrm{cont}}(\tau)\\
+  &=\tau\|a^2\|_{L^2(D)}^2+o(\tau)
+  \qquad(\tau\downarrow0).
+  \end{aligned}
+  }
+  \tag{43}
+  \]
+
+  The \(N\)-limit is taken at each fixed \(\tau\), before the small-\(\tau\) expansion. The right side is strictly positive for every sufficiently small fixed \(\tau\). Equation (43) is a difference of optimal prediction variances in two experiments; it is not the variance of a coupled residual. In particular, the hypothetical branch cannot satisfy an information-sufficiency assertion that would identify these microscopic even-target prediction variances with those of the complete continuum channel. An independent sufficiency theorem would be needed to turn this necessary information defect into a contradiction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/continuum-overlap-information.md#microscopic-information-defect
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/continuum-overlap-information.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-continuum-overlap-information
+  evidence_location: research/critical-3d-ising-conformal-limit/work/continuum-overlap-information.md#microscopic-information-defect
+  note: 使用连续奇偶首项。
+- type: use
+  target_id: base-replica-overlap-limit
+  evidence_location: research/critical-3d-ising-conformal-limit/work/continuum-overlap-information.md#microscopic-information-defect
+  note: 采用有限探针重叠乘积极限。
+- type: use
+  target_id: base-soft-overlap-response
+  evidence_location: research/critical-3d-ising-conformal-limit/work/continuum-overlap-information.md#microscopic-information-defect
+  note: 采用完整逐点后验 FKG 和响应恒等式。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#the-quadratic-upper-growth-branch
+  evidence_location: research/critical-3d-ising-conformal-limit/work/continuum-overlap-information.md#microscopic-information-defect
+  note: 选择的 Coulomb 分支仍是条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

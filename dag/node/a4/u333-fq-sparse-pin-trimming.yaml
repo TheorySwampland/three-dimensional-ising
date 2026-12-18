@@ -1,0 +1,30 @@
+id: u333-fq-sparse-pin-trimming
+kind: conclusion
+title: Sparse pin trimming at vanishing posterior cost
+claim: Assume only the actual critical upper bound G_∞(x)≤C_G(1+|x|∞)^−p, 1<p<2. For a nonnegative smooth bulk target separated from the plane and the original exponential Bernoulli mask at small fixed α, retain only selected sites with no other selected site within r_a=⌈a^−γ⌉, 0<γ<(2−p)/2. The squared full-posterior loss is ≤Cα²a^(2−p−2γ) (TR15). One original-mask event, of complement probability ≤K_Ea^−2e^(−cr_a^p), makes every retained marginal’s row and column influence sums ≤1/2 in every free outer box (TR21). Its averaged target Dirichlet energy is O(α); fixed smooth record limits and all fixed mixed moments are preserved. No Riesz or field limit is required, and the retained set is not an independent mask.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#4-actual-critical-plane-explicit-hypotheses-and-constants
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#5-one-mask-event-controls-every-retained-row-and-every-outer-box
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#6-target-energy-limiting-order-and-the-retained-conclusion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#61-the-fixed-smooth-records-and-their-moments-are-unchanged
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-pin-trimming.md
+relation_list:
+- type: use
+  target_id: u333-fq-finite-pin-removal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#4-actual-critical-plane-explicit-hypotheses-and-constants
+- type: use
+  target_id: u333-fq-observed-marginal-influence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#5-one-mask-event-controls-every-retained-row-and-every-outer-box
+- type: use
+  target_id: u333-fq-sparse-row-moment-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-pin-trimming.md#61-the-fixed-smooth-records-and-their-moments-are-unchanged
+  note: The fixed-moment interface uses the existing SR8 moment consequence at fixed strength.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

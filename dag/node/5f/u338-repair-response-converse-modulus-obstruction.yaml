@@ -1,0 +1,33 @@
+id: u338-repair-response-converse-modulus-obstruction
+kind: conclusion
+title: No graph-uniform converse modulus bounds response by geometric repair mean
+claim: For fixed 1/2<c<1, take n complete leaves with J=c/n, a zero-source ghost joined by spokes J=log n, leaf weights 1/n, and delete all spokes (VC28). The true supported vacuum labels have even spoke count; an actual global repair obeys G≤S_H and 0<E_QG≤V_H≤1/[n(1−c)] (VC34–39). The full variance tends to one and the actual upper H marginal is within e^(2c)/n of Bernoulli(1−e^(−2c/n)) (VC41–42). Using the stated primary giant-component theorem, R_n/V_n→ρ(2c)²>0 while E_QG/V_n→0 (VC45). Thus no graph-uniform vanishing modulus controls response by repair mean across finite inhomogeneous ferromagnets; the original critical cubic/history setting remains undecided.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#14-the-one-external-input-and-its-explicit-application
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#9-a-finite-family-separating-geometric-cost-from-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#11-a-complete-internal-path-repair-costs-at-most-the-lower-square
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#12-an-elementary-high-temperature-bound-for-the-lower-variance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#13-strong-ghost-alignment-and-the-actual-upper-h-marginal
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+relation_list:
+- type: use
+  target_id: u338-inhomogeneous-vacuum-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#10-weighted-coupling-vacuum-identity-derived-in-this-finite-setting
+  note: VC33–35 supply the exact inhomogeneous q law and actual retained upper marginal.
+- type: use
+  target_location: https://arxiv.org/abs/math/0504589v3
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#14-the-one-external-input-and-its-explicit-application
+  note: VC43 explicitly applies Bollobás–Janson–Riordan Theorems 3.1 and 3.6, Remark 2.4 and Example 4.1 to the singleton-type kernel limit 2c>1.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#14-the-one-external-input-and-its-explicit-application
+  note: A graph-uniform converse modulus R/V≤f(E_QG/V), f(a)→0 as a→0, that would transfer positive true response to positive geometric repair mean; excluded only over the stated finite inhomogeneous class.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

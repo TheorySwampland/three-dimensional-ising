@@ -1,0 +1,29 @@
+id: astra-e-large-collision-small-loss-geometry
+kind: conclusion
+title: Large augmented collisions can retain small individual deletion losses
+claim: For ℓ(C)=1−V_(H∖C)/V in the genuine free induced complement, the retained exact identity E_Qℓ=δ gives P(Z≥A/(2V²), ℓ(C₁)≤ε, ℓ(C₂)≤ε)≥R/16−2δ/ε (18). Thus R_N bounded below and δ_N→0 force positive-probability large intersections with vanishing individual losses. Under the separate selected Coulomb construction R_N→R_*>1/2, the stated lower limits exceed1/8 for collision,1/32 for Z≥B_N/4 and1/20 for Bernoulli1/(6B_N) hit. These are finite outer-box/diagonal-sequence necessary events, not a limiting current law or contradiction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#5-a-precise-necessary-geometry-on-a-vanishing-defect-branch
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-cluster-collision.md
+relation_list:
+- type: use
+  target_id: astra-e-source-cluster-bubble-collision
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#5-a-precise-necessary-geometry-on-a-vanishing-defect-branch
+  note: Combines the collision bound and exact deletion identity by a union bound.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#5-a-precise-necessary-geometry-on-a-vanishing-defect-branch
+  note: The source ratio floor is only under the selected-scale hypotheses.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-tangent.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#5-a-precise-necessary-geometry-on-a-vanishing-defect-branch
+  note: The ratio R_*>1/2 is conditional on the Coulomb construction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

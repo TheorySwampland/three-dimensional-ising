@@ -1,0 +1,24 @@
+id: u334-n5-mesoscopic-cubic-optimum-compression
+kind: conclusion
+title: Removing close triples preserves the complete cubic optimum asymptotically
+claim: Keep all linear features of the actual Gaussian plane experiment and restrict only its cubic tensor to the orthogonal far-triple projection P. After eliminating the complete linear subspace, Q³_(G,far)−Q¹_G=(α³/6)⟨Pe_α,(PŜ_αP|ranP)^(−1)Pe_α⟩; this is the inverse of a compression. Consequently 0≤α^(−3)(Q³_G−Q³_(G,far))≤C_ρ[α+(L+1)²log(2+N)/λ_N²]. After the fixed-N outer limit, α_N→0 and the MC13 cutoff make the loss vanish on every real scale. The logarithmic schedule α_N=log^(−2)(2+N), L_N=λ_N/log^(3/2)(2+N) has an integrable O(log^(−2)N) error. No complete mask-cubic or nonlinear-posterior comparison is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/mesoscopic-cubic-source.md#4-orthogonal-compression-of-the-complete-cubic-optimum
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-mesoscopic-cubic-source.md
+relation_list:
+- type: use
+  target_id: u334-n5-mesoscopic-cubic-close-pair-exclusion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/mesoscopic-cubic-source.md#4-orthogonal-compression-of-the-complete-cubic-optimum
+- type: use
+  target_id: u334-complete-gaussian-cubic-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/mesoscopic-cubic-source.md#4-orthogonal-compression-of-the-complete-cubic-optimum
+  note: The original OC complete Gaussian Schur problem is restricted only in cubic coefficient space.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

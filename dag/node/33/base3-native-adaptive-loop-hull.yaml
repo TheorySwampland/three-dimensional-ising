@@ -1,0 +1,30 @@
+id: base3-native-adaptive-loop-hull
+kind: conclusion
+title: Actual critical adaptive-hull probability bound
+claim: For the original fixed smooth source on A_c>0, let δ_N=−κ₄(M_N)/(2V_N²)→0. Uniformly in the finite packing and integer k≥0, Q(cap_G(B_k∩U_N)≥cN)≤min{1,C_fc^{−1}δ_Np^{−k}} and Q(|B_k∩I_N|≥cN²)≤min{1,C_{f,L}c^{−1}√δ_N p^{−k}}. At depth k_N=⌊θlog(1/δ_N)/log(1/p)⌋, capacity is submacroscopic for 0<θ<1 and mass is o(N²) in probability for 0<θ<1/2. On A_c>0, prescribe from the source marks a finite packing with at most m distinct square vertices before parity sampling. For its complete possible-activation hull B_∞, the source gives B_∞⊆S∪T_P pathwise, where T_P is the actual union of unmarked odd components rooted at those vertices. For m≥1 and h>0, Q_w(cap_G(B_∞∩U_N)≥h)≤min{1,[C_fδ_NN+Cm log(2m)]/h}. Thus m=o(N/log N) excludes order-N capacity even at arbitrary depth. The bound uses actual unmarked components and never assigns a vacuum law to the canonical reference geometry. The original expectation bounds are E cap_G(B_k∩U_N)≤C_fp^(−k)δ_NN and E|B_k∩I_N|≤C_{f,L}p^(−k)N²√δ_N; the displayed tail estimates follow from these.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#actual-critical-probability-bound
+- research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#a-bound-at-arbitrary-depth-for-small-packings
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: base3-native-adaptive-loop-hypergraph
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#actual-critical-probability-bound
+  note: 采用准确 independent hyperedge 与每点 p^k inclusion
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-coulomb-geometry.md#actual-capacity-in-the-positive-amplitude-branch
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#actual-critical-probability-bound
+  note: 采用原 native capacity 上界
+- type: use
+  target_id: base3-collective-shape-response-clock
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#actual-critical-probability-bound
+  note: 采用原 native–augmented mass 上界
+- type: use
+  target_id: base3-native-loop-capacity-query
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-adaptive-loop.md#actual-critical-probability-bound
+  note: 任意深度小 packing 使用预设 query capacity 界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

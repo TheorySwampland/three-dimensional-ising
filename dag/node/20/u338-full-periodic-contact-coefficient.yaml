@@ -1,0 +1,29 @@
+id: u338-full-periodic-contact-coefficient
+kind: conclusion
+title: Full periodic covariance loss from the classical residue
+claim: For the same period-seven star map, trace law and source-independent coarse observable, additionally adopt N⁻²g_c(q/N) → L_c/|q|² on compact sets in distributions, with L_c ≥ 0 and its Euclidean-tangent and canonical-axis premises. Then Cov(M_N(f),M_N(g))−Cov(U_N(f),U_N(g)) = (γ+2L_c/7)N³∫fg+o(N³), with γ > 0. Every fixed logarithmic scale derivative of order j has leading coefficient 3^j(γ+2L_c/7). On the positive-residue branch the relocation contribution 2L_c/7 cannot be omitted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-contact-composition-batch-12.md#3-the-whole-coefficient-and-its-finite-scale-derivatives
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-full-contact-composition-batch-12.md
+relation_list:
+- type: use
+  target_id: u338-periodic-schur-contact
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-contact-composition-batch-12.md#1-exact-inputs-and-normalization
+  note: 采用 PC 原星图、粗场和协方差分解。
+- type: use
+  target_id: base3-native-momentum-response-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-contact-composition-batch-12.md#1-exact-inputs-and-normalization
+  note: 新增 CP2 的经典 covariance 输入，不由 PC 单独推出。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-contact-composition-batch-12.md#1-exact-inputs-and-normalization
+  note: 明确保留经典协方差的祖先范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

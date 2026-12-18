@@ -1,0 +1,24 @@
+id: astra-e-sequential-relative-defect-persistence
+kind: conclusion
+title: The actual deletion history retains defect on a square-root subhorizon
+claim: For the genuine unweighted fixed-source deletion chain, retain original D,T,V. For 0≤q<1, P(min_{j≤m}D_j≤q²D)≤min{1,(4^m−1)T/[10DV(1−q)²]}≤min{1,(4^m−1)√(2δ/3)/(1−q)²}. Hence 4^m_N√δ_N→0 preserves any fixed fraction of the original unnormalized defect through the entire history with probability→1. D_j need not be pathwise monotone; this is a narrower horizon than the prior variance-loss estimate and not a polynomial-step extension.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#5-consequence-for-genuine-sequential-deletion
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#7-evidence-and-remaining-obligation
+  note: Independent high-temperature source-XOR moments through order eight are compared with unchanged untruncated current laws. Exact checks cover vertex/source/bond weakenings, positive magnetic order, one-step and sequential destruction, eighth balance and separate calibration families; the cube is used for spin/parity weakening only.
+relation_list:
+- type: use
+  target_id: astra-e-deterministic-fourth-defect-persistence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#5-consequence-for-genuine-sequential-deletion
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-deletion-iteration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#5-consequence-for-genuine-sequential-deletion
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

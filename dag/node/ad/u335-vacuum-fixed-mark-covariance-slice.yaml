@@ -1,0 +1,19 @@
+id: u335-vacuum-fixed-mark-covariance-slice
+kind: conclusion
+title: The vacuum-root channel isolates an unpaid covariance slice
+claim: For the repeated endpoint channel Q_kk, let g_u=G_ku and b_C=B_C(i,j), with m=g_i g_j>0. PS6 gives E_(Q_kk)B_C=ggᵀ, and PS7 identifies the marked matrix's Schur residual on T=V\{k} as Cov_(Q_kk)(B_C(i,j),(B_C)_TT). Positivity of the covariance Gram matrix indexed by pairs (i,j) does not imply PSD of this reshaped fixed-pair slice. Root-coincident constant marks give a zero residual and do not settle general marks.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#4-the-vacuum-root-channel-isolates-a-covariance-slice
+topic_list:
+- current
+verification:
+  status: no_check
+relation_list:
+- type: rule_out
+  target_id: u335-pinning-schur-loewner-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#4-the-vacuum-root-channel-isolates-a-covariance-slice
+  note: The PSD covariance Gram matrix indexed by pairs does not by itself prove PSD of the reshaped fixed-pair Schur-residual slice.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u332-l-fk-cut-majorant-obstruction
+kind: conclusion
+title: The cut-edge majorant still has no bounded positive quantile
+claim: For T=cR on the original SQ list, J_T^cut(K)≥q_R b(K), q_R=d_c^cut λ_R²/R⁴ (NBB23). Under the finite-free root-mass law, ν_(R,cR)^f(J_T^cut≤M)≤min{1,C/λ_R+C_c M R⁴/λ_R³}→0 for fixed M, also after restriction to any sector with uniformly positive mass (NBB24). For α>0, E_νe^(−αJ_T^cut)≤min{1,C/λ_R+C_cα^(−1)R⁴/λ_R³} (NBB25), and every positive moment diverges with the lower bound in NBB26. These statements concern the deterministic majorant; its Laplace decay is a vanishing lower certificate for E exp(−L_T), not an upper bound on the actual factor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md#4-the-cut-edge-majorant-still-has-no-bounded-positive-quantile
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fk-cut-edge-response-and-boundary-density.md
+relation_list:
+- type: use
+  target_id: u332-l-fk-low-boundary-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md#4-the-cut-edge-majorant-still-has-no-bounded-positive-quantile
+- type: use
+  target_id: u332-l-fk-cut-only-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md#4-the-cut-edge-majorant-still-has-no-bounded-positive-quantile
+- type: use
+  target_id: u332-l-fk-majorant-quantile-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md#4-the-cut-edge-majorant-still-has-no-bounded-positive-quantile
+  note: 采用 BMQ 原 SQ lower envelope 与实际质量偏置的 scalar Laplace 机制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

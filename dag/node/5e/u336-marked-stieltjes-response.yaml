@@ -1,0 +1,23 @@
+id: u336-marked-stieltjes-response
+kind: conclusion
+title: A marked Stieltjes representation controls mixed-source response
+claim: For nonnegative detector M and field T on a finite free zero-field ferromagnet, m(t)=〈Me^{tT}〉/〈e^{tT}〉 has m(t)=t∫(1+t²r)^(−1)dμ(r), with μ≥0, total mass B=〈MT〉 and first moment K(M,T,T,T)/6 (MC12–13). Consequently tB/[1+t²K13/(6B)]≤m(t)≤tB, 0≤tB−m(t)≤t³K13/6, and 0≤B−m′(t)≤t²K13/2 for t≥0. If B=0, m=K13=0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch41-mixed-cavity-check.json
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p89-peer336-mixed-cavity-response.md
+  note: '作者审计及有限Hankel/field校准。 Complete independent mathematical PASS for MC1–22; no mathematical correction. External author reception was pending when the review was written and does not weaken the verdict. Only B41/MC clauses in this record. Later B42 material, if present, retains its separate evidence. N1 is a primary-access/version qualification: operative DSS v3 corollary was inspected after exact v2 endpoints failed; no proof repair or absent theorem premise.'
+relation_list:
+- type: use
+  target_location: https://arxiv.org/html/2102.08031v1
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+  note: MC §4引用one-variable Herglotz–Nevanlinna representation/uniqueness（式1.1、Theorem2.3的n=1）。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

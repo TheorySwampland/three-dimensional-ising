@@ -1,0 +1,22 @@
+id: u333-fa-finite-strength-common-linear-scores
+kind: conclusion
+title: Finite smooth approximation of the common regression score at bounded strength
+claim: With SA1–SA7 and any fixed M<∞, spectral polynomials approximate H_(R,α)=(I+αT_R)⁻¹T_Rφ_R in L²(μ_R) with error at most [M/(2+M)]^(N+1)‖φ‖∞. The resulting fixed smooth test family has e_J↓0 and E|m_(R,α)(Y)−m_(R,α,J,ε)(Z^(J,ε))|²≤C_Mαe_J+ε²αB₀/c_J for both original records, uniformly in 0<α≤M and sufficiently large R for each fixed J (SA14, SA21). No Binder-vanishing assumption is used. Polynomial degree is fixed before spatial approximation; no pointwise resolvent bound at α≥1 is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#2-a-spectral-polynomial-removes-the-small-strength-spatial-restriction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#3-the-full-deterministic-regression-scores-and-added-noise
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-strength-smooth-record-sufficiency.md
+relation_list:
+- type: use
+  target_id: u333-fq-smooth-common-linear-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#2-a-spectral-polynomial-removes-the-small-strength-spatial-restriction
+  note: LC supplies the covariance operator and spatial approximation; the centered spectral polynomial removes the α<1 restriction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

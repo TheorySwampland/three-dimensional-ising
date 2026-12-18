@@ -1,0 +1,58 @@
+id: defect-softened-seam-positive-cost
+kind: conclusion
+title: Softened-seam susceptibility and positive excess free energy
+claim: |-
+  There is also an integrated estimate for the real-coupling interpolation, with a precise limitation at its endpoints. For \(t\in[0,1]\), replace the coupling on \(e(k)\), at every \(k\in\mathbb Z\), by \(\beta(2t-1)\). All other couplings remain those of \(\eta\). Denote the canonical infinite-volume state by \(\mu_t\), and put
+
+  \[
+  X(k)=\sigma_{(1,0,k)}\sigma_{(1,1,k)},\qquad
+  C_t(n)=\operatorname{Cov}_{\mu_t}(X(0),X(n)),
+  \qquad
+  a_\beta=\frac{\cosh(2\beta)-q}{\sinh(2\beta)}=-\mu_0(X(0))>0.
+  \]
+
+  These are genuine nearest-neighbor real-coupling models with magnitudes at most \(\beta_c\). At intermediate \(t\), they are not specified as geometric translations of the twist.
+
+  The longitudinal transfer construction applies unchanged: all couplings crossing a longitudinal reflection plane are still positive and independent of \(t\). In particular \(C_t(-n)=C_t(n)\ge0\), and each \(C_t(n)\), \(n\ge0\), is the moment of a finite positive measure \(\rho_t\) on \([0,1]\). The integrated susceptibility satisfies
+
+  \[
+  \boxed{\quad
+  \int_0^1\left[C_t(0)+2\sum_{n=1}^\infty C_t(n)\right]dt
+  \le\frac{a_\beta}{\beta}<\infty.
+  \quad}
+  \tag{25}
+  \]
+
+  \[
+  p(t)=p(1-t),\quad p(0)=p(1)=0,\quad
+  p'(t)=2\beta\mu_t(X(0)),\quad
+  p'(0)=-2\beta a_\beta<0.
+  \tag{30}
+  \]
+
+  The function is convex. Its strict negative endpoint derivative rules out the identically zero function; convexity with equal endpoint values then gives \(p(t)<0\) for every \(0<t<1\). In free-energy language, every strictly intermediate softened seam has a positive excess free energy per unit length, although the original and completely translated straight seams have equal line pressure. This is a concrete obstruction to treating this particular coupling interpolation as a family of cost-free spatial translations.
+
+  \[
+  \boxed{\quad
+  p(t)\le-2\beta^2\operatorname{sech}^2(6\beta)\,t(1-t),
+  \qquad 0\le t\le1.
+  \quad}
+  \tag{30a}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-shift.md#softened-seam-susceptibility
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/softened-seam-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-shift.md#softened-seam-susceptibility
+  note: 使用 canonical convergence 及 common-mixture comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

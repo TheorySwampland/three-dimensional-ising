@@ -1,0 +1,63 @@
+id: base2-gaussian-reveal-covariance-order
+kind: conclusion
+title: Finite comparison of Gaussian observations and exact reveals
+claim: |-
+  Let \(\mu\) be a zero-field pair ferromagnet on a finite graph \(\Lambda\), with nonnegative couplings and
+
+  \[
+  \sup_i\sum_{j:ij\in E}J_{ij}\le J_*,
+  \qquad v_*=\operatorname{sech}^2J_*>0.
+  \tag{1}
+  \]
+
+  For the nearest-neighbor cubic model at its critical coupling, one may take \(J_*=6\beta_c\). All hidden spins are retained. Let \(I\subset\Lambda\) be the observed set, and compare two independent-coordinate records:
+
+  \[
+  Y_i=\sqrt{s_i}\sigma_i+Z_i,\qquad s_i\ge0,
+  \tag{2}
+  \]
+
+  and exact spin reveals at independent probabilities
+
+  \[
+  p_i=\frac{v_*s_i}{1+v_*s_i}.
+  \tag{3}
+  \]
+
+  The Gaussian noises are independent standard normals. The reveal mask \(A\subset I\) is independent of the spins, and the complete reveal record is \(\mathcal E=(A,\sigma_A)\).
+
+  For any two coordinatewise increasing real observables \(U,V\), association and coordinate replacement prove
+
+  \[
+  \boxed{\quad
+  0\le\mathbb E\operatorname{Cov}(U,V\mid Y)
+  \le\mathbb E\operatorname{Cov}(U,V\mid\mathcal E).
+  \quad}
+  \tag{4}
+  \]
+
+  In particular, this is an order for the actual averaged cross covariance. The entrywise cross assertion uses association; it does not follow just by polarizing a prediction-variance inequality.
+
+  For nonnegative linear sources outside the observed set, the exact-reveal side is further bounded by the convolution of the zero-field free covariance on the independently vertex-deleted graph. This finite comparison needs neither a Gaussian limit nor a critical exponent; the proposed natural-slab screening still requires the separate deleted-graph estimate (14).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/slab-channel-comparison.md#finite-comparison
+- research/critical-3d-ising-conformal-limit-2/msg/slab-channel-comparison.md#deleted-domain-consequence
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/slab-channel-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/slab-channel-comparison.md
+  note: 复用原标量二元回归及逐坐标替换；新增低密度正交叉比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md#a-slab-bypass-and-its-exact-missing-estimate
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/slab-channel-comparison.md#deleted-domain-consequence
+  note: 同一 DSS pinned-to-free 适用范围给式 (9)–(10)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

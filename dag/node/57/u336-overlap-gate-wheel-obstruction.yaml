@@ -1,0 +1,27 @@
+id: u336-overlap-gate-wheel-obstruction
+kind: conclusion
+title: An overlap gate can make wheel covariance strictly negative
+claim: On the finite wheel with positive spokes and arbitrary finite nonnegative rims, the gate w=1_{η₁=η₃=−η₂=−η₄} makes the two opposite-pair native kernels occupy mutually exclusive sectors. Both Cov(wK_A,wK_B) and Cov(K_A,K_B | w=1) are strictly negative (WE24), even when all rims are positive and unweighted covariance is positive. This excludes automatic transfer of an unweighted wheel certificate to arbitrary retained-overlap gates. The gate is chosen after colors and is not an admissible pre-color j.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch37-wheel-embedding/independent-review.md
+relation_list:
+- type: refer
+  target_id: u336-arbitrary-wheel-compensation
+  note: 与同一实际wheel的无权正covariance比较，gate计算不依赖AW符号证明。
+- type: refer
+  target_id: u336-four-terminal-refinement-obstruction
+  note: 原稿说明其opposing-color机制与TI四端边界相应。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md
+  note: Inferring nonnegative gated or conditioned native covariance for arbitrary retained-overlap gates from an unweighted wheel certificate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

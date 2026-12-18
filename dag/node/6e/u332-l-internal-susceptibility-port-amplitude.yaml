@@ -1,0 +1,23 @@
+id: u332-l-internal-susceptibility-port-amplitude
+kind: conclusion
+title: Internal susceptibility required by the completed-port amplitude
+claim: In the exact subcritical DPC setup with full Gaussian w_R, critical C_R and λ_R=C_R/W_R, retain κ_S=max_(p∈S)Σ_(u∈S)G_S(p,u) on the full induced S. The true completed-cost amplitude satisfies b_S≤3κ_S(F₀^β)²/C_R and b_S≤min{1/2,A_*κ_S/R}, A_*=3K_λ(1+√(2π))³e⁶, using the accepted λ_R≤K_λR² (ISC2–4). If the full induced S is a path, singleton or disjoint union of paths, κ_S≤(1+q_c)/(1−q_c), q_c=tanh β_c, so b_S=O(R⁻¹) uniformly in lengths, positions, number of path components and subcritical β (ISC5). Under unchanged Q, Q(b_S≤t)≥Q(κ_S≤tR/A_*) (ISC6). A backbone retained inside a general component is not such an induced S. This is a necessary condition for the certificate, not a true-response upper bound or an estimate on the original frequency of thin holes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/internal-susceptibility-and-complete-port-amplitude.md#retain-the-induced-row
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/internal-susceptibility-and-complete-port-amplitude.md#a-precise-thin-hole-example
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-port-diagonal-cost-ceiling.md
+  note: ISC1–6 conditional deduction scope; this is not a second DPC review.
+relation_list:
+- type: use
+  target_id: u332-l-complete-port-diagonal-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/internal-susceptibility-and-complete-port-amplitude.md#retain-the-induced-row
+  note: Keeps the first actual induced-row bound from DPC2 rather than replacing it by a cardinality bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

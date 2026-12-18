@@ -1,0 +1,17 @@
+id: u332-e-overlap-moment-transfer-loss-calibration
+kind: conclusion
+title: Gaussian tails delimit source-weighted error transfer from normalized moments alone
+claim: For standard Gaussian Y and F_R=1_(|Y|>R) of mean ε_R, E[Y²F_R]~2ε_R log(1/ε_R). For fixed z>0, E[Y sinh(zY)F_R]/E[Y sinh(zY)]~φ(R−z)/z~ε_R R e^(zR−z²/2)/(2z). Thus normalized Wick/subGaussian information and an arbitrary error statistic alone do not imply a Cε source-square bound, and the odd weight incurs the displayed stretched logarithmic transfer cost. These are scalar comparison examples, not counterexamples for the actual Ising boundary error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-weighted-overlap-boundary.md#9-what-the-moment-input-alone-can-support
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-nineteenth-batch-root.md
+  note: Root reconstructs the independently authored source-weighting manuscript in §§4–5, preserving the overlap law, original normalizers and the boundary criterion’s limited scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

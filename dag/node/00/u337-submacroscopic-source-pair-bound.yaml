@@ -1,0 +1,29 @@
+id: u337-submacroscopic-source-pair-bound
+kind: conclusion
+title: Submacroscopic source pairs have vanishing trace-square response
+claim: Assume G(x,y)<=C(1+|x-y|)^(-2Delta), 1/2<Delta<1, with fixed nonnegative smooth upper sources separated from the plane and a fixed nonnegative smooth plane test. Their response from bulk pairs at lattice distance at most r satisfies 0<=B_(<=r,a)<=C min{1,a^3(1+r)^3}. Thus r_a=o(a^-1) gives vanishing response, a physical cutoff epsilon costs at most C(epsilon+a)^3, and the diagonal response is O(a^3). Any positive limiting total response must therefore be carried by pairs separated by a fixed positive physical distance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#5-submacroscopic-source-pairs-cannot-pay-a-fixed-trace-square-witness
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-reveal.md
+  note: 独立完整审稿覆盖两项修订后的 author v2。
+relation_list:
+- type: use
+  target_id: u337-nonnegative-source-mask-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#5-submacroscopic-source-pairs-cannot-pay-a-fixed-trace-square-witness
+  note: DR26 求和附着上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#5-submacroscopic-source-pairs-cannot-pay-a-fixed-trace-square-witness
+  note: H2 若作为输入，其点态包络由 BS 已有结果支付。
+- type: assume
+  target_id: u337-critical-two-point-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#5-submacroscopic-source-pairs-cannot-pay-a-fixed-trace-square-witness
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

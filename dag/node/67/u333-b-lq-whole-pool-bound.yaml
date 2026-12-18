@@ -1,0 +1,25 @@
+id: u333-b-lq-whole-pool-bound
+kind: conclusion
+title: An explicit whole-pool bound for a finite original Lq density
+claim: Fix $1<q\le2$, $r>q/(q-1)$ and $p=(1-1/q-1/r)^{-1}>2$, with actual finite norms $B_q=\|j\|_{L^q(P)}$ and $K_r=\|H\|_{L^r(P)}$, $H=W_E/\lambda$. Put $n_p=\lceil p+1\rceil$, $A_p=2+2^{n_p+1}n_p!$, $\Gamma_p=1+2(3/2)^{1/p}$ and $\Psi_p(s)=\{s[1+(2\log(A_p/s))^{p-1}]\}^{1/p}$ for $0<s\le1$, with $\Psi_p(0)=0$. Then $|\mathcal J|\le\Gamma_pB_qK_r\Psi_p(s)$ (ACW9). Every norm is under the same unselected original $P$; the statement does not make the actual finite-graph norms uniform in a family. The density $j$ is nonnegative and chosen before coloring in the original complete experiment, and $s=\upsilon+\delta$. The argument retains the single factor $\rho$ from the actual output bias and does not require a pointwise upper bound on $j$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#2-a-finite-lq-whole-pool-bound-with-explicit-constants
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-attachment-cost-and-whole-pool-variance.md#1-verdict-and-exact-scope
+relation_list:
+- type: use
+  target_id: u333-b-whole-pool-four-sign
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#1-the-original-law-and-the-exact-coefficient
+  note: 以 j 截断只证明固定源可积性，不改造原实验。
+- type: use
+  target_id: u333-b-full-colored-field-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#2-a-finite-lq-whole-pool-bound-with-explicit-constants
+  note: 完整字段阶乘矩用于带 rho 偏置的指数截断。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

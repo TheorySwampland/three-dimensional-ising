@@ -1,0 +1,26 @@
+id: u333-fi3-contact-factor-nonmeasurability
+kind: conclusion
+title: 正接触因子阻止整个复合场成为自旋极限的可测函数
+claim: 在 CN 的同一联合 law 分解 (Φ,Q)=(Φ̃,Y+W)、W 独立于整个 (Φ̃,Y) 下，对 Ph≠0 及任意有限实值可测 A(Φ)，|E exp[it(Q(h)−A(Φ))]|≤exp[−vt²‖Ph‖²₂/2]<1（t≠0）。因此 Q(h) 不能是自旋极限的确定可测函数，无须 A 可积。独立 W 本身不能增加宏观自旋的条件预测；该结论不判定 SG4b、trace 存在或 continuum Markov 性，亦不排除 Gaussian 自旋 law。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md#71-它限制-raw-composite-的可测性不判定-markov-继承
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md
+  note: §7.1 是该审阅者另行写出的可测性推论；CN1–CN46 的独立来源审查不被计作这项新增推论的另一张票。
+relation_list:
+- type: use
+  target_id: u335-independent-contact-noise
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md#71-它限制-raw-composite-的可测性不判定-markov-继承
+  note: 使用同一个全场独立 Gaussian 因子，不只逐测试零协方差。
+- type: refer
+  target_id: u333-fa-hidden-boundary-energy-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md#71-它限制-raw-composite-的可测性不判定-markov-继承
+  note: 独立接触噪声不决定宏观自旋的微观平面条件均值是否可由 trace 逼近。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

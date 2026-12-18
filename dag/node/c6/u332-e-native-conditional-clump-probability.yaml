@@ -1,0 +1,25 @@
+id: u332-e-native-conditional-clump-probability
+kind: conclusion
+title: The conditional power envelope bounds probabilities of admissible native clumps
+claim: Assume the additional two-sided envelope G(x)≍(1+|x|∞)^(−p), 1<p≤3/2. For all sufficiently large real N, adaptive k-set covers have probability at most min{1,Ckε⁻²(r+N⁻¹)^(3−p)} of carrying εχ_N native Gaussian mass. Hence sets of diameter at most A₀N^(p/3) carrying at least c₁N^p mass have probability at most min{1,CkN^(3−2p−p²/3)}. At p=3/2 this is CkN^(−3/4); for fixed k it decays when p>3(√2−1). This controls the probability of the earlier admissible clump geometries, not their deterministic admissibility, and assumes a power envelope rather than deriving one.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-adaptive-cover-mass.md#4-mesoscopic-clumps-and-the-deterministic-record-calibration
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-adaptive-cover-mass.md
+  note: The review preserves NC15 as an additional hypothesis and the all-real-scale scope of NC16–NC17.
+relation_list:
+- type: use
+  target_id: u332-e-native-adaptive-cover-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-adaptive-cover-mass.md#4-mesoscopic-clumps-and-the-deterministic-record-calibration
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-adaptive-cover-mass.md#4-mesoscopic-clumps-and-the-deterministic-record-calibration
+  note: Only the stated earlier clump geometry and conditional envelope are adopted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

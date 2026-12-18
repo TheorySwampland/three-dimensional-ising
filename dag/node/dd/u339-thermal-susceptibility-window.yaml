@@ -1,0 +1,21 @@
+id: u339-thermal-susceptibility-window
+kind: conclusion
+title: 实际温度扰动的磁化率窗口
+claim: 保持原临界方差 V_N，β≤β_c、s_N=(β_c-β)χ_⌈N⌉。实际自由盒的相对方差损失≤C_f[N/R+s_NR/N]，无限自由态损失≤C_f√s_N。若 s_N→0，则同一原规范下全场加权 H^(-q) Wasserstein 平方误差 O(√s_N)，固定 Schwartz 矩及真实局域磁倾斜响应误差 O(s_N^(1/4))。不建立最优热指数或场极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/thermal-scale.md#1-main-scalar-budget-and-the-original-temperature-window
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-thermal-scale.md
+relation_list:
+- type: use
+  target_id: u339-physical-box-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/thermal-scale.md#1-main-scalar-budget-and-the-original-temperature-window
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

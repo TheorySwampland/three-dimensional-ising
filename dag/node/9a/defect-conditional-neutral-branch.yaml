@@ -1,0 +1,31 @@
+id: defect-conditional-neutral-branch
+kind: conclusion
+title: Conditional neutral branch control
+claim: |-
+  In a finite free zero-field ferromagnetic graph, keep four nonnegative source weights with pairwise disjoint supports and positive mixed fourth deficit. Under the original joint endpoint, residue and filled-current law ρ_G, let 𝒩_a be the union of components of K_sk∖{a} containing none of the four marks, with 𝒩_a=∅ when a∉K_sk. For nonempty finite F⊂V(G)∖{a}, ρ_G(F⊂𝒩_a)≤4p_G(a)ν_G⁰(F⊂C_a⁰). Conditional on a∈K, all nonnegative weighted moments are bounded by four times their vacuum-root counterparts, and E[e^(λX_a)|a∈K]≤1+4(EνG⁰e^(λY_a)−1). These are inclusion and moment comparisons, not stochastic domination of every increasing event.
+
+  In the actual critical law, for a positive-probability filled-component root event a∈K, the probability of a neutral branch of radius at least L is bounded by its expected count and by 72K_*/L. More precisely EΣ_(a∈A)λ_aN_a(L)≤(72K_*/L)EΣ_(a∈A∩K)λ_a for a deterministic finite attachment set A and deterministic nonnegative weights. The occupation budget uses the original filled K; it is not replaced by a terminal-core occupation or an arbitrarily selected random subset.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/conditional-neutral-branch.md#law-and-theorem
+- research/critical-3d-ising-conformal-limit-defect/msg/filled-root-neutral-branch.md#inclusion-and-moment-theorem
+- research/critical-3d-ising-conformal-limit-defect/work/conditional-neutral-branch.md#critical-root-estimate
+- research/critical-3d-ising-conformal-limit-defect/work/conditional-neutral-branch.md#expected-attachment-budget
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/conditional-neutral-branch-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/conditional-neutral-branch.md
+  note: 采用原 charge-flow 与 filled-current joint law。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#a-free-graph-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/conditional-neutral-branch.md
+  note: 临界 radius 用 diagonal free-graph screen。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

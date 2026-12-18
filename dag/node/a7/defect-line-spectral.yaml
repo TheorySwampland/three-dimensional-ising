@@ -1,0 +1,57 @@
+id: defect-line-spectral
+kind: conclusion
+title: Spectral representation for local slice observables
+claim: |-
+  Write lattice sites as \((x,y,z)\). Put \(\eta_e=-1\) precisely on the transverse bonds
+
+  \[
+  \{(x,0,z),(x,1,z)\},\qquad x\ge1,\ z\in\mathbb Z,
+  \tag{1}
+  \]
+
+  and \(\eta_e=1\) on every other nearest-neighbor bond. The frustrated plaquettes form the straight dual line \(x=y=1/2\), parallel to the \(z\)-axis. In particular, every bond parallel to \(z\) has positive coupling, and the entire sign pattern is independent of \(z\).
+
+  Let \(\mu_\eta\) be the unique zero-field Gibbs state for couplings \(\beta_c\eta_e\) supplied by the thermodynamic note. It is invariant under longitudinal translations and under both longitudinal site and bond reflections, since these preserve the specification and uniqueness identifies the transformed state.
+
+  Let \(F\) be any bounded real observable depending on a fixed finite subset \(A\) of the slice \(z=0\), and let \(F_n\) be its translate to \(z=n\). Write
+
+  \[
+  \overline F=F-\mu_\eta(F),\qquad
+  C_F(n)=\mu_\eta(\overline F_0\overline F_n),\quad n\ge0.
+  \tag{2}
+  \]
+
+  **Theorem.** There is a unique finite positive Borel measure \(\rho_F\) on \([0,1]\) such that
+
+  \[
+  \boxed{C_F(n)=\int_{[0,1]}\lambda^n\,d\rho_F(\lambda),\qquad n=0,1,\ldots.}
+  \tag{3}
+  \]
+
+  Here \(\lambda^0=1\), including at \(\lambda=0\). Its total mass is \(\operatorname{Var}_{\mu_\eta}F\), and
+
+  \[
+  \rho_F(\{1\})=0.
+  \tag{4}
+  \]
+
+  The state is reflection positive with respect to the two longitudinal reflections. For a standard two-component real vector of slice observables transforming covariantly under the transverse gauge-compensated \(D_4\) action, the matrix spectral measure is proportional to the identity, as made precise below.
+
+  The positivity is in this particular longitudinal channel. No corresponding conclusion for an arbitrarily bent line, a tilted reflection plane, or a general signed background follows from this argument. A general observable occupying several \(z\)-slices is also outside the direct statement (3), because overlapping translates need not have this moment representation starting at \(n=0\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md#model-and-statement
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md#scope-and-dependency
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md#model-and-statement
+  note: 使用唯一性、exhaustion convergence、clustering 和 gauge covariance。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

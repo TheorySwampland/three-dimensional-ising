@@ -1,0 +1,23 @@
+id: u333-fi-nonlinear-energy-retained-time
+kind: conclusion
+title: Positive nonlinear energy remains before the logarithmic cutoff under the Riesz premises
+claim: Additionally impose the precise same-subsequence Riesz two-point hypothesis (R) in LP1, and choose $f(t,z)=\rho(t)\psi(z)$ with nonnegative nonzero $\rho\in C_c^\infty((0,\infty))$ and real nonzero $\psi\in C_c^\infty(\mathbb R^2)$. Then $\lim_{a\downarrow0}\liminf_{N\to\infty}I_{a,N}(T_a)=\lim_{a\downarrow0}\limsup_{N\to\infty}I_{a,N}(T_a)=d_f>0$. The zero-field response vanishes at every plane site, while a positive amount of random-field response is retained before $T_a$. The cutoff does not prove macroscopic nonlinear polynomial approximation or establish a field law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md#4-the-positive-energy-remains-in-this-interval-under-the-riesz-premises
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-prediction-observation-cutoff.md
+relation_list:
+- type: use
+  target_id: u333-fi-linear-observation-log-cutoff
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md#4-the-positive-energy-remains-in-this-interval-under-the-riesz-premises
+- type: use
+  target_id: u333-fi-nonlinear-plane-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md#4-the-positive-energy-remains-in-this-interval-under-the-riesz-premises
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

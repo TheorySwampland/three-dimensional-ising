@@ -1,0 +1,22 @@
+id: defect-balanced-small-terminal-trace
+kind: conclusion
+title: Balanced hidden components with at most three terminals preserve the energy bound
+claim: In a finite signed graph, remove four distinct terminals. If every remaining connected component attaches to at most three terminals and its internal and attachment signs are gauge-equivalent to a ferromagnet, then the full signed energy product comparison holds for every terminal pairing and any positive reference J≥|κ|. Direct terminal edges are unrestricted, and different components may have incompatible gauges. Each admissible trace produces only pair terms with |κ_ij^eff|≤J_ij^eff, allowing the four-terminal theorem. This sufficient criterion does not allow arbitrary repeated elimination or frustrated component traces.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#a-sufficient-trace-criterion
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface-review.md
+  note: Independent algebra review covers the cavity and trace statements and obstructions. The symmetric-family review checked formulas, sign coverage, implementation and retained exact output, without independently regenerating coefficient lists.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/k4-energy-certificate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#a-sufficient-trace-criterion
+  note: The exact four-terminal marginal is reduced to the already established K4 signed energy theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

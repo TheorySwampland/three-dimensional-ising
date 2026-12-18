@@ -1,0 +1,22 @@
+id: astra-e-fixed-source-fan-positive-defect-bias
+kind: conclusion
+title: A fixed fan insertion creates a positive defect from a vanishing-defect Ising family
+claim: For n independent equal-source Ising spins, original δ_n=Θ_n=1/n. At fixed λ>0, the four-fan terminal physical probability tends to 1−4/(1+e^(4λ²))²=4λ²+O(λ⁴)>0. Each approximant is an actual finite pair ferromagnet; its limit auxiliary law is the four-spin complete graph with coupling λ². Thus a positive defect after fixed-strength insertion need not preexist in the core, and no graph/source-uniform o(λ²) error can replace the lifting order. This does not show sharpness of constants16/32 or refute the critical target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/uniform-source-fan-lifting.md#5-fixed-strength-insertion-produces-a-false-positive-defect
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/uniform-source-fan-lifting.md#8-executed-checks-and-publication-boundary
+  note: Source reports separate exact original/enlarged spin/current laws, integer multiplicity classes and coefficientwise minimum fan-degree weights, including repeated marks; logarithmic fan strengths use rational enclosures. The independent-spin bias limit uses its explicit transform, not a large-graph simulation.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/uniform-source-fan-lifting.md#5-fixed-strength-insertion-produces-a-false-positive-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/uniform-source-fan-lifting.md#5-fixed-strength-insertion-produces-a-false-positive-defect
+  note: Excludes transferring a positive terminal defect back through a fixed nonzero fan strength, or asserting a uniform little-o quadratic lifting error.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

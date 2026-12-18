@@ -1,0 +1,33 @@
+id: u333-fa-finite-strength-bulk-smooth-sufficiency
+kind: conclusion
+title: Uniform finite-strength smooth sufficiency for the original bulk records
+claim: For the prescribed critical free Ising state, the same SQ radii, a fixed finite bounded Lipschitz profile vector T_R=(X_(wφ_a)/√V)_a and fixed M<∞, there is a countable family h_j∈C_c^∞ independent of R,α,F such that lim_(J→∞)lim_(ε↓0)limsup_R sup_(0<α≤M)sup_(F∈BL₁)[P^•(F)−P^(•,J,ε)(F)]=0 for both complete Gaussian and rational-erasure records on every same-SQ subsequence with δ_R→0 (SA8). The tests may depend on M and the profile list. Strengths may tend to zero; the conclusion is not divided by α_R³ and does not allow unbounded strengths. It supplies bulk coarsenings, not retained separating-boundary measurability.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#1-model-records-and-the-uniform-assertion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#8-ordered-limits-source-roles-and-remaining-original-gap
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-strength-smooth-record-sufficiency.md
+  note: Complete nonauthor SA1–SA37 review; the reviewer authored upstream LC/LP, whose reuse is not another independent review.
+relation_list:
+- type: use
+  target_id: u333-fa-fisher-moment-full-output-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#8-ordered-limits-source-roles-and-remaining-original-gap
+  note: FA supplies complete output TV on bounded strength intervals.
+- type: use
+  target_id: u333-fa-finite-strength-common-linear-scores
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#7-complete-erasure-sufficiency-and-the-small-strength-endpoint
+- type: use
+  target_id: u333-fa-finite-strength-bl-channel-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#7-complete-erasure-sufficiency-and-the-small-strength-endpoint
+- type: use
+  target_id: u333-fi-latent-weak-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#8-ordered-limits-source-roles-and-remaining-original-gap
+  note: LP is used at fixed positive lower strength; SA28 separately pays the small-strength endpoint.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

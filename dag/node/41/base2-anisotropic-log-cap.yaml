@@ -1,0 +1,57 @@
+id: base2-anisotropic-log-cap
+kind: conclusion
+title: Finite logarithmic cutoff
+claim: |-
+  Fix \(a\ge2\), let \(R\ge e\), and use the Euclidean norm on \(H_j\). Define
+  \[
+   b_{N,R}(z)=
+   \begin{cases}
+   1,&|z|\le aN,\\
+   \displaystyle\frac{\log(aNR/|z|)}{\log R},
+         &aN<|z|<aNR,\\
+   0,&|z|\ge aNR.
+   \end{cases}
+   \qquad A_{N,R}^{\rm cap}=A_N(b_{N,R}).
+   \tag{92}
+  \]
+  This is an actual finite source, with its original unit amplitude on the central disk. Uniformly for real \(N\ge1\) and \(R\ge e\),
+  \[
+   \mathcal E_\perp(b_{N,R})\le\frac{C}{\log R},
+   \qquad
+   \|b_{N,R}\|_{\ell^2}^2
+   \le C_aN^2\left(1+\frac{R^2}{(\log R)^2}\right).
+   \tag{93}
+  \]
+
+  Combining (91) and (93) proves
+  \[
+   \boxed{
+   \|A_{N,R}^{\rm cap}\|_{\theta_j}^2
+   \le C_{h,a}N
+   \left[
+   d_N\left(1+\frac{R^2}{(\log R)^2}\right)
+         +\frac1{\log R}
+   \right].
+   }
+   \tag{94}
+  \]
+  In particular, any choice \(R_N\to\infty\) with \(d_NR_N^2\to0\) gives \(\|A_{N,R_N}^{\rm cap}\|_{\theta_j}^2=o(N)\). Such a choice exists because \(d_N\to0\), including when some \(d_N\) vanish. This statement alone does not compare the response of the enlarged source with that of a prescribed compact source.
+
+  For large N with 0<d_N≤e^(−4), the explicit choice R=d_N^(−1/4) gives squared norm at most C_(h,a)N/[1+log(1/d_N)]. The enlarged annulus can contribute on the original response scale, so this does not preserve a prescribed compact source’s response or establish a uniformly bounded norm for that compact insertion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#finite-logarithmic-cutoff
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md#dated-supplement-logarithmic-cutoff-and-signed-plane-response
+relation_list:
+- type: use
+  target_id: base2-anisotropic-finite-window
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#arbitrary-tangential-coefficient
+  note: 采用相同 J_N(p)、式 (86) 与 Parseval 得任意有限系数的式 (91)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

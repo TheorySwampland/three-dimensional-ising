@@ -1,0 +1,23 @@
+id: u338-random-query-field-reconstruction
+kind: conclusion
+title: All-parameter information transfer from unbiased conditional sampling
+claim: Let X have all real exponential moments and let a parameter-independent sampling kernel produce a record-measurable Z with E[Z|σ] = X and conditional subgaussian error matrix E. For every finite θ,η, the entropy lost by observing the record equals D(P_θ||K_η π_θ) and is at most (θ−η)ᵀE(θ−η)/2. The single zero-source reconstruction kernel K₀ therefore has entropy error at most θᵀEθ/2 and total-variation error at most sqrt(θᵀEθ)/2 at every real θ. A single polynomial-envelope location law gives one finite random measure Z_{L,N} for all Schwartz probes. With ε=n_*(L)/N, every fixed probe has L^p error O(√ε), and the weighted H^{-h} conditional mean-square error is ≤Cε for h>3/2 and the stated weights (RQ17–21), uniformly in the underlying spin configuration. Hence N/n_*→∞ gives strong-S′ convergence in probability and all fixed mixed-moment differences vanish. No separate record per probe is used. On L=Re^t in a fixed ratio window, sample locations once at the anchor. Both directed magnetic entropy losses are ≤C n_*(R)/N [|θ−η|+min(|θ|,|η|)|t−u|]², and mixed physical/magnetic Fisher loss is ≤C n_*/N (|θdot|+|θ||tdot|)² (RQ25–26). All finite real parameters are allowed; the common location law is not differentiated and there is no endpoint error floor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/random-query-reconstruction-batch-08.md#3-an-unbiased-conditional-sampling-theorem-for-actual-magnetic-laws
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/random-query-reconstruction-batch-08.md#4-one-finite-point-record-for-the-entire-schwartz-field
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/random-query-reconstruction-batch-08.md#5-a-common-record-on-a-physical-scale-interval
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-random-query-reconstruction-batch-08.md
+relation_list:
+- type: use
+  target_id: u338-grid-field-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/random-query-reconstruction-batch-08.md#1-fixed-original-state-and-the-query-scale
+  note: 采用已审全实尺度参考方差比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

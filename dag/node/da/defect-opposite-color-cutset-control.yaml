@@ -1,0 +1,22 @@
+id: defect-opposite-color-cutset-control
+kind: conclusion
+title: 连接 compulsory block 的 opposite-color 严格收缩
+claim: 严格正 allocation lattice-condition law 且 uniform finite energy、选定图边的 odds ratio≥R>1 时，满足全0/全1消失条件的 increasing f、decreasing g 在大小 m connected block 上有 Efg≤(1−c_m)EfEg；不交多个 blocks 给乘积因子。对原四个独立非负 Ising source legs 得 normalized deficit≥1−∏(1−c_|S|)，每个 block 必须同时挡住两对连接。宏观 3D 截面的明确证书仅 O(Re^{−cR²})，不为实际 deficit 上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/opposite-color-cutset-control.md#connected-cutset-bound
+- research/critical-3d-ising-conformal-limit-defect/msg/connected-cutset-contraction.md
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/connected-cutset-contraction-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/opposite-color-cutset-control.md#connected-cutset-bound
+  note: 使用 two-replica allocation 的 lattice condition 与 conditional independent colors。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

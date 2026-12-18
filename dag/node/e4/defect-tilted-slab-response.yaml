@@ -1,0 +1,29 @@
+id: defect-tilted-slab-response
+kind: conclusion
+title: 任意允许基线的完整 slab Fisher 与局域信息窗口
+claim: 实际软化有限段、完整 |z|≤h slab 的 Fisher≤W_N,h=O(h+log N)，对 θ∈[0,1] 统一；任意 s,t 给 affinity 缺陷≤W d²/8、TV≤√W d/2。d²(h+log N)→0 给 TV 消失，N d⁴(h+log N)→0 给双向熵消失。有限宽 refinement 用另有 moment 输入而得统一宽度界，保留熵中的 N。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/tilted-slab-response.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/tilted-slab-gluing.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-slab-response.md#statement
+  note: 允许 signed 背景的能量界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-plane-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-slab-response.md#statement
+  note: 较短反射对称参考的 Fisher 控制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-slab-response.md#statement
+  note: 实际齐次能量矩用于 canonical 四阶补丁。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

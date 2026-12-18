@@ -1,0 +1,18 @@
+id: u3310-power-star-insertion-decay
+kind: conclusion
+title: Power-normalized star insertions vanish under spin decay and moment control
+claim: In the prescribed critical free state, let $\Phi_a(f)=c_\Phi a^{3-\Delta}\sum_x\sigma_xf(ax)$ with $c_\Phi>0$ and $0<\Delta<1$. Assume $0\le G(x)\le C(1+|x|)^{-q}$ for some $q>1$ and uniform fixed-order moments for every finite list of compactly supported smooth spin tests, or the corresponding Schwartz moment bounds when Schwartz tests are used. For any uniformly bounded coefficient family in the six star multiplets, $\mathcal V_a(h)=a\sum_xh(ax)V_i^{(a)}(x)$ satisfies $|\langle\mathcal V_a(h)\prod_{r=1}^n\Phi_a(f_r)\rangle|\le C(R_q(a)+a^{1-\Delta})\to0$ for every fixed $n$ and fixed tests. Here $R_q(a)=a^{q-1}$ for $1<q<3/2$, $R_{3/2}(a)=\sqrt{a\log(1/a)}$, and $R_q(a)=\sqrt a$ for $q>3/2$. The constant is uniform over bounded coefficient families. Spin decay and moment control are hypotheses, and the assertion does not establish an actual virial representation or probability tightness of the insertion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md#theorem-51
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md#5-dimension-two-insertion-theorem
+topic_list:
+- ward
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-virial-transfer.md#3-混合插入估计
+  note: The recorded check covers the conditional mixed-insertion estimate, overlapping smearing supports, and the three q-dependent rates. Spin-decay and moment hypotheses remain unproved; it does not establish probability tightness or ordinary L² convergence of the insertion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

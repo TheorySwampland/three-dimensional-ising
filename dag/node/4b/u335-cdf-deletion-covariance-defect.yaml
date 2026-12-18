@@ -1,0 +1,21 @@
+id: u335-cdf-deletion-covariance-defect
+kind: conclusion
+title: A positive-semidefinite deletion-covariance defect
+claim: For arbitrary finite nonnegative rates, K_kx(q)=Σ_(a,b,c:G_ab>0)q_aq_bq_cG_ab² Cov_Qab(T^D_kc,T^D_xc) is PSD, with raw zero channels retained. The exact matrices satisfy V−U/4=K and R=6GD_qGD_qGD_qG−4K. For the full source, F_k E_Qk J_C−U_k/4=(Kw)_k=S_k. PSD concerns K, not B_C, and gives no entrywise sign or individual-coordinate payment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-cubic-deletion-and-forest.md#5-a-positive-semidefinite-matrix-defect-and-the-full-source-average
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-current-cubic-deletion-and-forest.md
+relation_list:
+- type: use
+  target_id: u335-oc3-original-root-retained-cubic-ten
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-cubic-deletion-and-forest.md#1-results-and-the-three-distinct-laws
+  note: CDF reuses the original OC3 exact identity before adaptation; the cubic-ten bound is not claimed anew.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

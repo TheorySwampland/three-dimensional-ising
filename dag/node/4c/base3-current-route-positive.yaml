@@ -1,0 +1,22 @@
+id: base3-current-route-positive
+kind: conclusion
+title: Conditional positive defect
+claim: Assume c_−(1+|x|)^(−p)≤G(x)≤c_+(1+|x|)^(−p), 0<p<2, and H_*=limsup_{r→∞}r³m_r²/χ_r<∞. Then liminf_{N→∞}δ_N≥c/(1+H_*)>0 for the diffuse sources, with c depending on the power bounds, p, and source constants. No field limit or non-Gaussian branch is assumed. The same conditional positive-deficit conclusion holds with the pointwise power premise replaced by χ_{⌊λN⌋}/χ_N→λ^α for every fixed λ>0 and α>1, retaining H_*<∞. No constant power amplitude or pointwise covariance asymptotic is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/current-route.md#conditional-positive-defect
+- research/critical-3d-ising-conformal-limit-3/work/current-route.md#regular-variation-extension
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: base3-current-route-block
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/current-route.md#conditional-positive-defect
+  note: 用同一分块证书及 wired 边界层求和。
+- type: refer
+  target_id: astra-gap-boundary-window-boundedness
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/current-route.md#remaining-estimate
+  note: The source explicitly retains the already registered H_* boundedness obligation; the conditional positive-deficit theorem does not prove it.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

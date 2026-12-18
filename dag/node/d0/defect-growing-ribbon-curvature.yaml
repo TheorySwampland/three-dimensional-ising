@@ -1,0 +1,35 @@
+id: defect-growing-ribbon-curvature
+kind: conclusion
+title: Growing-width curvature of rational ribbons
+claim: |-
+  For fixed nearest-neighbor words with linearly independent displacements, let F_N,M be the critical free energy of their N-by-M commutator loop. The admissible independent interpolation of the two disjoint row masks gives |F_N,M+2−2F_N,M+1+F_N,M|≤C min{N/(M+1),N²/(M+1)²}. The constant depends on the fixed words and critical comparison constants, but not on the growing side lengths. Every interpolating magnitude is at most βc, and the finite-insertion passage uses the prescribed critical free-state limit.
+
+  For bounded aspect ratio, the full-strength one-row change obeys |F_(N,M+1)−F_(N,M)|≤C_(ρ_−,ρ_+)√N log(N+2). The strip force satisfies |τ_(M+1)−τ_M|≤C′log(M+2)/√(M+1)→0. These hold for every fixed rational direction pair with nonzero cross product and a fixed word realization, including the generic (1,2,3) family, without concavity or a sign for the force. The general absolute O(ℓlog²ℓ) loop bound is unchanged; the force upper bound is not summable and does not prove boundedness or convergence of τ_M.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md#admissible-interpolation-and-curvature
+- research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md
+- research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md#strip-force
+- research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md#interpretation-and-scope
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/growing-ribbon-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md
+  note: 实际两相反edge deformation的mixed comparison。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md
+  note: 固定width strip tension存在。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/growing-ribbon-response.md
+  note: 全局nonnegative logarithm-squared bound。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

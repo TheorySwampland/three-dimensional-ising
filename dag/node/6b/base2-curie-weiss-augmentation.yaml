@@ -1,0 +1,68 @@
+id: base2-curie-weiss-augmentation
+kind: conclusion
+title: Curie–Weiss augmentation
+claim: |-
+  For a fixed real parameter \(\lambda\), let \(H_n\) be the complete graph on \(n\) vertices with zero field and dimensionless edge coupling
+
+  \[
+  K_n=\frac{1+\lambda/\sqrt n}{n}>0
+  \]
+
+  for all sufficiently large \(n\). Every induced graph inherits this same \(K_n\); its coupling is never changed to a function of its remaining vertex count. Put
+
+  \[
+  M_n=\sum_{i=1}^n\sigma_i,\qquad
+  V_n=\mathbb E M_n^2,\qquad
+  \chi_n=\frac{V_n}{n},\qquad
+  \delta_n=\frac{3V_n^2-\mathbb E M_n^4}{2V_n^2}.
+  \tag{1}
+  \]
+
+  Choose ordered endpoints \((a,b)\) with probability \(G_{ab}/V_n\), including \(a=b\). Given the endpoints, sample an independent current with boundary \(\{a\}\mathbin\triangle\{b\}\) and a sourceless current. Let \(C\) be the full component of the marked vertex \(a\) in their union. Two independent samples with this law define
+
+  \[
+  A_n=\mathbb P(C\cap C'\ne\varnothing).
+  \tag{2}
+  \]
+
+
+  Define the quartic probability measure and its second moment by
+
+  \[
+  \nu_\lambda(dy)=
+  \frac{\exp(-y^4/12+\lambda y^2/2)}
+  {\int_{\mathbb R}\exp(-z^4/12+\lambda z^2/2)\,dz}\,dy,
+  \qquad v(\lambda)=\mathbb E_{\nu_\lambda}Y^2.
+  \tag{4}
+  \]
+
+  **Theorem.** For every fixed \(\lambda\in\mathbb R\),
+
+  \[
+  \boxed{
+  \limsup_{n\to\infty}A_n
+  \le 1-e^{-v(\lambda)^2}
+  <2\delta(\lambda),\qquad
+  \delta_n\longrightarrow\delta(\lambda)
+  =\frac{3-\mathbb E_{\nu_\lambda}Y^4/v(\lambda)^2}{2}.}
+  \tag{5}
+  \]
+
+  Consequently \(A_n<2\delta_n\) for all sufficiently large \(n\), with the threshold allowed to depend on \(\lambda\). The proof separates into an exact finite exchangeability bound, the classical quartic spin limit, and a strict quartic moment inequality proved below.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/curie-weiss-augmentation.md#model-and-statement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/curie-weiss-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/curie-weiss-augmentation.md#model-and-statement
+  note: 采用原源平均与精确一访问归一化
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

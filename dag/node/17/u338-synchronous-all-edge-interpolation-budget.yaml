@@ -1,0 +1,22 @@
+id: u338-synchronous-all-edge-interpolation-budget
+kind: conclusion
+title: Synchronous interpolation bounds all retained edges under canonical free laws
+claim: Fix finite K in the original critical cubic lattice and a nonnegative summable w. Keep K at β_c and put the same j∈[0,β_c] on every H=E∖K edge, using the canonical free law at each j. For F_K(j)=ψ_jS_H, F_K(0)=D(w) and F_K is nondecreasing. Every interval satisfies ∫_a^b∑_{e∈H}A_{K,e}(j)/tanh j dj≤[F_K(b)−F_K(a)]/2≤[V−D]/2 (SI4–6). This is an all-edge simultaneous path obtained from free boxes, not an infinite density tilt or RD51’s finite-coordinate path.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/synchronous-retained-interpolation-budget-batch-52.md#2-all-edge-interval-budget-from-finite-boxes
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/synchronous-retained-interpolation-budget-batch-52.md#1-fixed-source-and-a-genuinely-different-infinite-path
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-synchronous-retained-interpolation-budget-batch-52.md
+relation_list:
+- type: use
+  target_id: u338-retained-coupling-path-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/synchronous-retained-interpolation-budget-batch-52.md#2-all-edge-interval-budget-from-finite-boxes
+  note: SI5 applies RD18–19 to each finite free box before the all-edge Fatou passage.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

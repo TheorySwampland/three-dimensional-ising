@@ -1,0 +1,48 @@
+id: base2-bare-energy-integrability
+kind: conclusion
+title: Weighted energy exponential moment
+claim: |-
+  Assume, writing each nearest-neighbor edge in one positive coordinate direction,
+  \[
+   |b_{N,\{x,x+e_\nu\}}|\le B\rho_{m,N}(x),
+   \qquad
+   \rho_{m,N}(x)=(1+|x|/N)^{-m},
+   \qquad m>3.
+   \tag{24}
+  \]
+  Compact profiles satisfy such a bound with a constant depending on their support. Cell averages of a fixed Schwartz test do too. Begin with \(b_N\ge0\), a finite edge cutoff, and a finite outer free graph. Let \(\Gamma\) be its correlation matrix restricted to the cutoff endpoints, and put
+
+  There is also a uniform tail estimate. Choose \(3<m_0<m\), and let \(b_N^{(R)}\) retain only bonds whose anchor lies in \(\Lambda_{RN}\). Then \(b_N-b_N^{(R)}\) is bounded by \(C\varepsilon_R\rho_{m_0,N}\), with \(\varepsilon_R=B(1+R)^{-(m-m_0)}\). Apply the two-sided exponential estimate to the tail divided by \(\varepsilon_R\). For every fixed \(k<\infty\),
+  \[
+   \sup_N\|Z_N(b_N)-Z_N(b_N^{(R)})\|_{L^k(P_c)}
+            \le C_k\varepsilon_R\longrightarrow0.
+   \tag{28}
+  \]
+  The constants are uniform in \(N,R\); an empty tail causes no issue. For every finite family satisfying common bounds of the form (24), the same argument gives
+  \[
+   \sup_N E_c\exp\!\left(\eta\sum_j|Z_N(b_N^j)|\right)<\infty
+   \tag{29}
+  \]
+  for some \(\eta>0\). In particular all Schwartz energy evaluations have such a finite-family exponential neighborhood.
+
+  Finally, the decaying-profile tilt is an actual free-state perturbation. At each fixed \(N\), the absolutely summable coupling changes \(\lambda b_{N,e}/\chi_N\) have a uniformly convergent total spin interaction. Approximating that interaction by a finite set, uniformly in the enclosing free box, identifies the free exhaustion with the density \(e^{\lambda Z_N(b_N)}/E_ce^{\lambda Z_N(b_N)}\). Small signed parameters are eventually ferromagnetic, as are all fixed weakenings. The spatially constant thermal perturbation is outside (24).
+
+  Under the upper envelope alone, with 1<p<3/2 and χ_N=N^(3−p), the three cell-interpolated directional energy fields are also tight in the strong Schwartz dual and in every local H^(−s), s>p. Neither these tightness statements nor the finite-family two-sided exponential neighborhood requires a Gaussian branch.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#weighted-energy-exponential-moment
+- research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#cell-energy-field-and-schwartz-scope
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence-review.md
+relation_list:
+- type: use
+  target_id: astra-e-bare-energy-two-sided-exponential-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#weighted-energy-exponential-moment
+  note: 只采用原稿有效的有限 Gaussian 行列式能量论证，不采用其有争议的自旋稳定输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

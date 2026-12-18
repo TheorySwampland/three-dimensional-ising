@@ -1,0 +1,21 @@
+id: astra-e-all-plus-posterior-slack
+kind: conclusion
+title: All-plus conditional covariance bounds the full nonlinear posterior slack
+claim: In a nonnegative background field, pin any finite set S and let I be disjoint targets. Every pattern η satisfies C_{I|S+}⪯C_{I|Sη}. With Γ the original connected covariance, L=Γ_ISΓ_SS^(−1)Γ_SI, P=Cov(E[σ_I|σ_S]), R=P−L, and 𝒮=Γ_II−L−C_{I|S+}, one has 0⪯R⪯𝒮 and 𝒮−R=E C_{I|Sη}−C_{I|S+}⪰0. Thus every real linear target has complete posterior-mean excess wᵀRw≤wᵀ𝒮w, using actual pattern probabilities. Independent masks may be averaged; spin-adaptive masks are not covered.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#2-all-plus-minimizes-covariance-among-arbitrary-many-pin-patterns
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#6-verification-boundary
+  note: Finite ghost-conditioned laws, all selected pin patterns, regression orthogonality and both PSD slack differences, spin-product and independent phase-sign sums, with exact domain guards.
+relation_list:
+- type: use
+  target_id: astra-e-arbitrary-field-envelope-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#2-all-plus-minimizes-covariance-among-arbitrary-many-pin-patterns
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

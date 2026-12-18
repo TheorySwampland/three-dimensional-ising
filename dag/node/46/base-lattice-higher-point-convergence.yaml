@@ -1,0 +1,58 @@
+id: base-lattice-higher-point-convergence
+kind: conclusion
+title: Locally uniform separated lattice higher-point convergence
+claim: |-
+  Let \(a_j\downarrow0\), let \(b_j>0\), and suppose
+
+  \[
+  X_j(f)=b_j\sum_{x\in\mathbb Z^3}\sigma_xf(a_jx)
+  \]
+
+  converges in law and with all mixed Schwartz moments to a field \(X\). The law convergence alone supplies those moment bounds by [the compactness argument](compactness-route.md). Write \(S_m\) for its limiting moment distribution and \(s_m\) for its real-analytic representative on
+
+  \[
+  \operatorname{Conf}_m(\mathbb R^3)
+  =\{(y_1,\ldots,y_m):y_i\ne y_\ell\text{ for }i\ne\ell\}.
+  \]
+
+  For a nonzero limit, comparison with a fixed positive normalization bump reduces this subsequence to one of the normalized tangents considered in the analyticity theorem. A zero limit has identically zero moments and analytic representatives as well.
+
+  For lattice configurations \(y_i\in a_j\mathbb Z^3\), define
+
+  \[
+  K_j(y_1,\ldots,y_m)
+  =\left(\frac{b_j}{a_j^3}\right)^m
+  \mathbb E\prod_{i=1}^m\sigma_{y_i/a_j}.
+  \tag{1}
+  \]
+
+  Then for every compact \(A\subset\operatorname{Conf}_m(\mathbb R^3)\),
+
+  \[
+  \sup_{y\in A\cap(a_j\mathbb Z^3)^m}
+  |K_j(y)-s_m(y)|\longrightarrow0.
+  \tag{2}
+  \]
+
+  The same conclusion holds for the piecewise constant extension using coordinatewise floors, on every such compact set. In particular, the full pure-power field limit requested in the problem, if constructed, automatically has the corresponding locally uniform separated lattice hierarchy. This result does not construct that full limit or its normalization.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#statement
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#review
+relation_list:
+- type: use
+  target_id: base-higher-point-analyticity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#statement
+  note: 极限解析代表与稳定切面论证。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#statement
+  note: 依律收敛提供矩界与统一可积。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u3310-fixed-source-fourth-deficit-monotonicity
+kind: conclusion
+title: A fixed summable source preserves unnormalized fourth-deficit monotonicity in the free limit
+claim: For 0≤β≤β*≤β_c and a fixed nonnegative summable source w, D_β(w)=3⟨U_w²⟩_β²−⟨U_w⁴⟩_β is nondecreasing along the homogeneous nonnegative-coupling free family. Finite AM59 applies to every ordered repeated-label fourth source sum. Finite-source truncation costs at most 16‖w‖₁³‖w−w_F‖₁, uniformly in the free box, so endpoint moment limits give D_β(w)≤D_β*(w) without passing a derivative through infinite volume. Each complete Gaussian w_R is fixed before this passage. Neither D/V² monotonicity nor a uniform relative scale error is asserted. The finite sign/monotonicity theorem and its alternative proof retain their original attribution.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/it-monotonicity-source-addendum.md#1-the-precise-existing-input
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/it-monotonicity-source-addendum.md#3-exact-application-to-the-it-source-and-its-limit-order
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/it-monotonicity-source-addendum-review.md#11-fixed-source-free-limits-require-no-derivative-interchange
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/it-monotonicity-source-addendum-review.md
+  note: The source-adoption review passes MS1–5 at candidate blob 2a67928200d595e246d2ef0d6d4cf8f18b681238; its explicit truncation estimate is a reviewer-supplied bounded moment-passage clause. This is no additional IT or IID proof-review vote.
+relation_list:
+- type: use
+  target_id: u335-r-marked-root-all-order-monotonicity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/it-monotonicity-source-addendum.md#1-the-precise-existing-input
+  note: MS2 explicitly adopts finite AM59 at commit 6b7e5da0cef605f91d518621e50f480cf9ab9e24, main blob 46c8717eda97e0b68b39a30870c454fee9cbeb36. MS5 uses its fourth-order specialization with every ordered repeated physical label.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

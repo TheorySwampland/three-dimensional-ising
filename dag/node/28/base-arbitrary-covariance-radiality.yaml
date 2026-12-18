@@ -1,0 +1,25 @@
+id: base-arbitrary-covariance-radiality
+kind: conclusion
+title: 任意协方差切线的径向性与矩聚类
+claim: 原临界态任意易感性或固定正测试方差规范的协方差切线均为 cδ₀+C₀(x)dx，C₀ 径向、局部可积、远处≤A/|x|；任意对应场切线的 Schwartz 多项式矩聚类。全格点族的角向误差按 χ_N/N³ 归一化趋零，非相对 G(x) 误差。允许接触项，不给高阶旋转、唯一性或纯幂振幅。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md#application-to-arbitrary-ising-tangents
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md#review-record
+relation_list:
+- type: use
+  target_id: base-two-point-additive-gradient
+  evidence_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md#application-to-arbitrary-ising-tangents
+  note: 采用离原点局部一致紧性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md#clustering-from-covariance-decay
+  evidence_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md#consequence-and-limitation
+  note: 采用关联性与统一矩将协方差衰减提升为矩聚类。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

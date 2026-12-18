@@ -1,0 +1,22 @@
+id: u333-fi2-riesz-hidden-boundary-prediction-gap
+kind: conclusion
+title: A strict reflection-minus-trace gap survives the plane occupation hypotheses
+claim: For that Riesz Gaussian field, R(f)−P(f)=∫m(p)Var_(σ_p/m(p))(A_f(·,p))dp≥0, strictly positive for the half-Gaussian source. An explicit larger Gaussian boundary recordH separates the two halves and has prediction energyR, whereas the complete physical traceT⊂H has energyP. The normalized full-Gaussian gap is4(R−P)/v>0. Thus faithfulness, the positive physical-plane occupation law and a Dirichlet form do not identify an unspecified separating record with the physical trace; no microscopic Ising boundary realization is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/physical-plane-occupation-and-hidden-boundary-gap.md#4-a-normal-mass-decomposition-of-the-reflection-gap
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/physical-plane-occupation-and-hidden-boundary-gap.md#5-an-explicit-larger-boundary-record-realizes-that-gap-as-information
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-physical-plane-occupation-and-hidden-boundary-gap.md
+relation_list:
+- type: rule_out
+  target_id: u333-fa-hidden-boundary-energy-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/physical-plane-occupation-and-hidden-boundary-gap.md#6-exact-implication-and-remaining-ising-bridge
+  note: Excludes inferring hidden-energy extinction solely from the listed covariance/occupation/Markov structure or conditional separation by an unspecified larger record. The actual Ising recovery target remains open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: astra-e-cyclic-multiport-obstruction
+kind: conclusion
+title: A cyclic plane-separated support violates the tree multiport bound
+claim: 'The induced cubic-lattice ten-cycle with one leaf, uniform edge coupling, a separating coordinate plane, and two reflected point sources satisfies A_uvA_p>2A_upA_vp whenever 0<tanh β≤1/3. The separately established β_c<13/50 places the actual critical coupling in this range. This fixed point-source support obstruction does not settle the macroscopic smooth-source averaged likelihood question. A separate four-cycle-with-leaf family with nonuniform positive couplings excludes any finite universal constant in the stated separating-port comparison: its ratio tends first to coth(2J), then diverges as J→0. The experiment retains complete connected supports and ordered diagonal plane marks. It does not settle a support-averaged entropy or low-moment bound, a comparison for macroscopic smooth sources, or a compensating average over records.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/connected-support-separator-obstruction.md#3-uniform-coupling-a-plane-separator-and-reflected-roots
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/connected-support-separator-obstruction.md#4-simpler-nonuniform-examples-and-the-lack-of-a-universal-constant
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/connected-support-separator-obstruction.md#5-consequences-and-exact-limitations
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-connected-support-separator-obstruction.md
+  note: CS1–CS20; the critical-coupling range uses a separately audited input.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md#3-exact-tree-port-comparison-including-ordered-repeated-endpoints
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/connected-support-separator-obstruction.md#3-uniform-coupling-a-plane-separator-and-reflected-roots
+  note: 排除把已证树上的 factor-2 support 比较直接推广至这里的 cyclic cubic-lattice support；不关闭宏观平均光滑源目标。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/induced-path-likelihood-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/connected-support-separator-obstruction.md#3-uniform-coupling-a-plane-separator-and-reflected-roots
+  note: §6 明确采用 IP11–15 的 βc<13/50，仅此实际耦合输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u3310-finite-pinning-field-coupling
+kind: conclusion
+title: Finite pinning retains the record while decorrelating the field
+claim: Under the original-mesh bump premise, every finite pinning pattern in a deterministic downward free state satisfies W₁(Law(Φ_a|σ_S=η),Law Φ_a;H*)≤2I_{K,a}(S;ρ_H)≤2|S|M W(ρ_H)a³/|b_a|. The cost has no inverse pattern-probability factor. Mixing conditional couplings retains the actual spin record and gives the correct unconditional field marginal. The same 2I cost applies to any normalized nonnegative density measurable on the finite spin record, including arbitrary local potentials and hard conditioning. At b_a=ca^{3−Δ}, a fixed finite record has cost O(a^Δ).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response.md#3-the-record-can-be-retained-while-the-field-is-decorrelated
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response-review.md
+relation_list:
+- type: use
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response.md
+  note: MI7使用M12第一自旋current递归，MI3用配对矩。
+- type: use
+  target_id: u3310-downward-defect-field-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response.md
+  note: 采用DS固定Hilbert空间和向下关联控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

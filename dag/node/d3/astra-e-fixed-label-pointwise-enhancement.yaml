@@ -1,0 +1,24 @@
+id: astra-e-fixed-label-pointwise-enhancement
+kind: conclusion
+title: An unconditional pointwise enhancement over four anchored stars
+claim: In the prescribed infinite critical free state on Z³, put n=min_{i<j}||x_i−x_j||∞ and P_i=∏_{j≠i}G(x_i−x_j). For every fixed 0<κ<1/3, all sufficiently separated distinct quadruples satisfy D₄(x₁,x₂,x₃,x₄)≥cκ n^κ/L_r max_i P_i≥c′κ n^κ/(1+log n) max_i P_i, with r=⌊aκ n^κ⌋ and L_r=1+2Σ_{j≤r}G(je₁). Constants are uniform in quadruple diameter and shape. This is enhancement over three correlations, not a positive Wick-scale defect.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#1-statements-in-the-specified-critical-state
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#7-verification-boundary
+  note: Independent exact spin/current calculations check fixed endpoint channels, repeated labels, zero couplings, conditional avoidance, two oriented visits and capacity trials; rational spectral-floor tests cover parameter arithmetic, not the infinite spectral input.
+relation_list:
+- type: use
+  target_id: astra-e-fixed-pair-transversal-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#1-statements-in-the-specified-critical-state
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#4-reconstruct-the-peers-critical-microscopic-regularity
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

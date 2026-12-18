@@ -1,0 +1,27 @@
+id: defect-filled-collision-thermal-contact
+kind: conclusion
+title: Thermal loss forces compact occupation of the original critical filled component
+claim: Keep the four original smooth disjoint source profiles, the source-excluding thermal window W_R and its endpoint set V_R. For N_R=|K∩V_R| under the original critical filled collision-component law, κ(s)=−log(1−s/β_c), A_c=6β_c coth β_c and 0<s≤β_c/2, E exp(−A_cκ(s)N_R)≤Q_R(s)/Q_R(0)≤min{1,CR⁸exp[−γR𝔪(s)]}. Thus P(N_R≤u)≤min{1,CR⁸exp[A_cκ(s)u−γR𝔪(s)]} and EN_R≥[γR𝔪(s)−8log R−log C]₊/[A_cκ(s)]. On the unchanged staircase, P(N_R≤2log R/(A_cκ_R))≤CR⁻² and EN_R≥(4log R−log C)/(A_cκ_R); moreover limsup E exp[−tA_cκ_R N_R/log R]≤e^(−4t) for fixed t>0. These are fixed-R critical component-set limits before scale growth, without an internal-current-record limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md#statement
+- research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md#critical-passage-and-consequence
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact-review.md
+  note: The independent actual-file audit covers equations (2)–(13), original-source normalization, occupation conversion and ordered volume/scale passage.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md#statement
+  note: The source uses the fixed original thermal shell, homogeneous subcritical mass bound and deterministic staircase.
+- type: refer
+  target_id: defect-skeleton-contact-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md#statement
+  note: This result concerns physical-coupling cooling and filled-component occupation with a current-magnitude conversion; the formal skeleton result has its different exact residue transform.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

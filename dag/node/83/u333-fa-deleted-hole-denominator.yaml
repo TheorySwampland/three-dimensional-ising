@@ -1,0 +1,20 @@
+id: u333-fa-deleted-hole-denominator
+kind: conclusion
+title: The small deleted-hole denominator in absolute mixing
+claim: For a deterministic finite hole C avoiding A,A′, let F_C be the event that every current count on an incident edge vanishes. Then δ_C=P_G^∅(F_C)=Z_∅(G∖C)/Z_∅(G) and h_A(C)=P_G^A(F_C)/δ_C (13). Formula (14) gives δ_C≤∏_{e∈E_C}sech J_e; for a reference cluster joining s,t at uniform β_c, δ_Cs≤(sech β_c)^{|s−t|₁}. An absolute source-change error ε therefore gives only ε/δ_C. This does not prove the actual source response is large or that a stronger mixing estimate is impossible; relative control or signed averaging remains needed. Equation (11) retains the normalized deleted-domain deficit on the event that the reference component avoids a deterministic connecting set. For a separated bounded-length macroscopic curve, the stated two-point assumptions give an O(a^(2Δ−1)) hit error; if the original normalized channel also tends to p_*>0, equation (12) gives the ordered finite-box-limsup limit p_*. No separate infinite-hole limit or positive p_* is proved, and this is not an unconditional lower bound for the signed conformal source response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-domain-conformal-response.md#why-absolute-mixing-does-not-directly-control-this-ratio
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-domain-conformal-response.md#4-a-curve-can-be-avoided-while-the-domain-response-remains-macroscopic
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-domain-mixing.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-domain-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md#bounded-response-and-remaining-cancellation
+  note: review-bounded-domain-mixing 覆盖小孔洞分母；review-bounded-domain-response 覆盖曲线避免条件式及有序 limsup 范围。 Checks the bounded common-reference domain representation, pair-fixing Möbius reduction and rare deleted-hole denominator; no signed cancellation or growing-hole mixing follows.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

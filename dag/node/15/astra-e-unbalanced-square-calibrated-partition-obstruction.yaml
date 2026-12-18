@@ -1,0 +1,25 @@
+id: astra-e-unbalanced-square-calibrated-partition-obstruction
+kind: conclusion
+title: An unbalanced square has a unique negative partition weight
+claim: Four-color equality partitions give a triangular system and unique signed partition weights on four vertices. At reliabilities (1/16,1/2,1/2,1/2), the sole-first-edge block weight equals −128/79507. No positive representation or fully squared-moment-calibrated coefficient-one all-prior comparator exists. Pair-only calibration, larger factors and nonnegative-square target restrictions are not excluded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#6-the-balance-obstruction-and-its-exact-scope
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#7-checks-provenance-and-the-unsolved-estimate
+  note: Exact original three-replica color/moment tables, rational all-target PSD information kernels and partial masks, plus an independently checked two-square articulation example.
+relation_list:
+- type: use
+  target_id: astra-e-partition-third-moment-dilation-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#6-the-balance-obstruction-and-its-exact-scope
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#6-the-balance-obstruction-and-its-exact-scope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#6-the-balance-obstruction-and-its-exact-scope
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

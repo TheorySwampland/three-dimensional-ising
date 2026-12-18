@@ -1,0 +1,25 @@
+id: u333-c-actual-current-deletion-square
+kind: conclusion
+title: Deletion-covariance identities in the actual infinite current law
+claim: Fix $b,q\ge0$ in $\ell^1$, with $V=V(b)>0$, and set $B_C=G-G_{\mathbb Z^3\setminus C}$, $\Gamma_C(q)=\sum_{i,j}q_iq_jB_C(i,j)^2$ and $F_i=G(b,\delta_i)$. In the actual law $\mathcal Q_b$, $\mathcal Q_b(i,j\in C)+EB_C(i,j)^2=2F_iG(i,j)F_j/V$ and $E[q(C)^2+\Gamma_C(q)]=2V^{-1}\sum_{i,j}q_iq_jF_iG(i,j)F_j$ (CT14), including repeated physical labels. For $b=w_R,q=w_R/\lambda_R$, at the original SQ radii only, $E\Gamma_C(q)\le C\min\{\sqrt{\delta_R},(R^2/\lambda_R)\delta_R^{2/3}\}$ (CT15). In that same actual infinite law, CT14 also gives $E_{\mathcal Q}B_C(i,j)=-\kappa_4(X_b,X_b,\sigma_i,\sigma_j)/(2V)$ and $E_{\mathcal Q}[V-V_{\mathbb Z^3\setminus C}(b)]=\delta_bV$. Complete-record TV and bounded-descendant passage retain all physical repeated labels.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#5-direct-use-of-the-existing-law-for-nws-deletion-covariance
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#5-direct-use-of-the-existing-law-for-nws-deletion-covariance
+  note: ID 有界 descendant 通行。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md#5-direct-use-of-the-existing-law-for-nws-deletion-covariance
+  note: 采用 NW18–21/28 旧有限恒等式与 SQ 限定预算，不扩大到全实 SQ 外。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

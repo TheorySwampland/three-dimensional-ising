@@ -1,0 +1,24 @@
+id: u333-fa-normalized-root-anomaly-budget
+kind: conclusion
+title: 原四点比值的归一化根异常与有限割集预算
+claim: 固定相邻根u,w与奇数远端口P，保持λ_p=G_up g_(P\p)/S_u、ν_P=Σλ_p μ_up及r_S=S_w/S_u，原异常δ_(P,e)=f_w/f_u−r_S精确等于两原current法则对有界根分数ξ_e的均值差（SV1–SV2）。在同根IIC有限割集参考π_W^u下，δ=〈H_W,L_W^P−Σλ_pL_W^p〉，故|δ|≤(t⁻¹−t)(η_P+η_1)，|δ|²≤2d_u,w(W)[K_k(s)η_P+K_1(s)η_1]，K_k≤C_ks^(20k+17)、K_1≤Cs^37。三端口时θ(w,P)−θ(u,P)=θ(u,P)δ/r_S；中央差分保留正负方向各自r_S，四点弱SCT目标的格点系数为a^11。SV9允许任意ν<2/135的兼容介观参数，但留下未证D_P及对数误差；既有零阶界不提供逐项绝对值所需的一阶网格因子，未否定有符号Ward抵消。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#前批共形接口两点几何响应之外的有符号异常
+topic_list:
+- conformal
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#前批共形接口两点几何响应之外的有符号异常
+  note: Status integration states capacity investigator derived SV1–SV9 and root independently recomputed them, followed by author-side reread. No standalone frozen independent review of this exact integration was identified; collaborative verification is not counted as a new independent vote.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#前批共形接口两点几何响应之外的有符号异常
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-cube-reflection-polynomial-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#前批共形接口两点几何响应之外的有符号异常
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

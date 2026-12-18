@@ -1,0 +1,25 @@
+id: u335-accepted-vertex-domain-cost
+kind: conclusion
+title: 接受 log W 的逐顶点真实删域展开
+claim: 任意不交 K,L，log W 等于直接跨边 Σlog cosh J 加逐顶点插入偶邻点多项式 S_i 的 log[S_i(E_i)/S_i(E_i\L)]。各局部损失可由同域两点差控制；对原 W² 接受次概率积分保留最终 L 抽样域，不能用部分耗尽域替换。森林公式精确，单圈给 W=1+t^ℓ。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md#3-逐顶点插入的精确相互作用
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-domain-response.md
+relation_list:
+- type: use
+  target_id: u335-spin-marginal-tv-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md#3-逐顶点插入的精确相互作用
+  note: 使用有限边缘/偶矩两点差比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md#3-实际接受律的全变差和熵本次有限图继续
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md#3-逐顶点插入的精确相互作用
+  note: 保持原接受 law 与成本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

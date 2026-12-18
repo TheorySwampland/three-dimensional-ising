@@ -1,0 +1,21 @@
+id: astra-e-pair-kernel-psd-obstruction
+kind: conclusion
+title: The entrywise positive four-label kernel need not be PSD on pair labels
+claim: On one edge with tanh K=1/2 and perfect observation of both overlaps, K on ordered pairs(00),(01),(11) is [[1,1/2,1/4],[1/2,1/4,1/2],[1/4,1/2,1]]. The pair coefficient(1,−4,1) gives quadratic form−3/2. Thus entrywise positivity gives no PSD Cauchy–Schwarz inequality for arbitrary pair coefficients; this coefficient vector is not constrained to rank-one w_aw_b.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#5-two-cautions-with-exact-small-graphs
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-resolved-response.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#4-polarization-and-signed-smearing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#5-two-cautions-with-exact-small-graphs
+  note: Excludes replacing positive-envelope domination by an unjustified PSD pair-kernel argument.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

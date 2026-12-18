@@ -1,0 +1,25 @@
+id: u335-pvu-per-record-closure-obstruction
+kind: conclusion
+title: Conditional amplification excludes uniform strict per-record Volterra contraction
+claim: For every previously fixed positive horizon and fixed p>1, the accepted CEA-capped finite class contains supported records whose genuine future-ratio insertion exceeds any prescribed L while the damped insertion is at most γ⁻¹. Consequently the supremum of the Volterra operator norms over that class is at least one and at most γ⁻¹; no uniform contraction factor below one works per record. The records may be arbitrarily rare, so this does not show divergence of the original Π₀ average.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#6-conditional-amplification-defeats-a-uniform-per-record-closure
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-positive-volterra-undamping.md
+relation_list:
+- type: use
+  target_id: u335-cea-conditional-exit-amplification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#6-conditional-amplification-defeats-a-uniform-per-record-closure
+  note: 明确只采用CEA确定时间似然放大，不转用停止时间密度或稀有事件下界。
+- type: rule_out
+  target_id: u335-pvu-unweighted-series-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#6-conditional-amplification-defeats-a-uniform-per-record-closure
+  note: 排除对每个supported record统一严格收缩闭合；不排除原Π₀平均使用稀有权的闭合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

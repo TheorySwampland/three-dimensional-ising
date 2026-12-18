@@ -1,0 +1,25 @@
+id: u332-e-regular-variation-exterior-tv
+kind: conclusion
+title: Conditional growing-scale exterior total-variation comparison
+claim: Assume all-real Gaussian regular variation V_{λN}/V_N→λ^{3+α} for each fixed λ>0, with 3/2≤α<2, and put p=3−α. Choose γ>2 and 0<ε<(p−1)/p, M_N=⌊N^ε⌋ and m_N=⌊(M_N/4)^{1/γ}⌋. For every fixed near-root bound n and all sufficiently large N, the exterior total variation between μ^{cur}_{x p_far} and μ^{cur}_{x′ p_far}, restricted outside E(Λ_N), is at most C_{n,γ,ε}/log N, uniformly for x,x′∈Λ_n and the common far endpoint p_far∉Λ_N (AT10).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/annular-current-tail.md#2-conditional-growing-scale-consequence
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: u332-e-annular-tail-majorant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/annular-current-tail.md#2-conditional-growing-scale-consequence
+  note: AT7–10 使用保留双 normalizer 的 AT4。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radial-square-convolution.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/annular-current-tail.md#2-conditional-growing-scale-consequence
+  note: AT6 采用 Gaussian 正则变动到点态比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/annular-current-tail.md#2-conditional-growing-scale-consequence
+  note: AT10 采用二次 annular 比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

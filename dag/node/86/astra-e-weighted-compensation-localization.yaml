@@ -1,0 +1,27 @@
+id: astra-e-weighted-compensation-localization
+kind: conclusion
+title: Weighted compensation tails are controlled by one-cluster escape
+claim: For the original finite common-source full-component law π_H, the disjoint switched measure has marginal Σ_Tν_H(S,T)=π_H(S)v(H\S)/v_H≤π_H(S). Its positive correction ξ_H has total mass A_H−δ_H. Both ν_H and ξ_H assign at most 2e_H(Ω) to pairs with a component outside Ω, where e_H(Ω)=π_H(C⊄Ω). No supremum bound on the partition ratio R_H is needed. For fixed sources in the critical free state, complete-root-law TV convergence and the actual local deletion ratios give ℓ¹ convergence of ν_H and ξ_H and an infinite-state correction identity with no escaped mass. This supplies no growing-source radius rate or A≤2δ estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-compensation-localization.md#2-the-weighted-marginal-identity-and-a-tail-that-does-not-use-sup-r
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-compensation-localization.md#5-the-critical-infinite-state-correction-exists-without-a-missing-mass
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-compensation-localization.md
+  note: Finite partition/current identities and exact regressions.
+relation_list:
+- type: use
+  target_id: astra-e-source-component-recurrence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-compensation-localization.md#2-the-weighted-marginal-identity-and-a-tail-that-does-not-use-sup-r
+  note: 精确 connected weight 与 compensation identity。
+- type: use
+  target_id: astra-e-fixed-source-rooted-exhaustion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-compensation-localization.md#2-the-weighted-marginal-identity-and-a-tail-that-does-not-use-sup-r
+  note: §5 采用固定 finite-source rooted law TV convergence。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

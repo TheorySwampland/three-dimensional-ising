@@ -1,0 +1,21 @@
+id: u335-boundary-relative-recovery
+kind: conclusion
+title: 相对恢复比例的零谱判据
+claim: 固定隔网宽度 w 与起点 L，记 r_L=κ−η_L、d_L=η_(2L)−η_L、θ_L=d_L/r_L。若余量尚未归零，则 r_(2L)=r_L(1−θ_L)，q∞=r_L∏_(j≥0)(1−θ_(2ʲL))。除某层 θ=1 外，q∞=0 当且仅当 ∑_jθ_(2ʲL)=∞。已得线级或面积级绝对增益沿倍增给可和的相对下界，未证明所需固定比例恢复。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md#5-相对恢复比例精确的未解条件
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-review.md
+relation_list:
+- type: use
+  target_id: u335-nested-boundary-gain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md#5-相对恢复比例精确的未解条件
+  note: 采用精确嵌套方差加法公式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

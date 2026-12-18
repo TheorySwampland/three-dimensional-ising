@@ -1,0 +1,29 @@
+id: u3310-downward-defect-field-stability
+kind: conclusion
+title: Downward bond defects preserve whole-field laws at a variance-deficit cost
+claim: Under the one-bump second-moment premise on the original mesh set, deterministic finite changes 0≤K_e≤β_c, including deletion, admit a coupling of the whole spin fields in one fixed weighted negative Sobolev space with E‖Φ_a^K−Φ_a‖²≤2D_aM²(a⁶/b_a²)W(ρ_H)². Thus D_a a^{2Δ}→0 at the target normalization transfers finite field laws and every fixed mixed moment. A current-selected graph is not thereby identified with its free conditional law. The original one-bump premise already gives tightness in S′, and downward domination gives it for the downward field family as well. No uniqueness of the scaling limit is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/deletion-stability-response.md
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-deletion-stability-response.md
+relation_list:
+- type: use
+  target_id: u3310-bounded-metric-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/deletion-stability-response.md
+  note: §2将有限metric比较改为向下monotone预算并免指数费用。
+- type: use
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/deletion-stability-response.md
+  note: DS22使用原有限图配对及同网格矩转移。
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/deletion-stability-response.md
+  note: DS1仍要求同网格单bump二阶界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

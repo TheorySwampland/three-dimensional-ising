@@ -1,0 +1,26 @@
+id: u333-fa-finite-bond-source-spectral-certificate
+kind: conclusion
+title: A finite actual-bond certificate for bounded raw reflection norm
+claim: Suppose for every sufficiently large integer R there is a finite real centered nearest-neighbor bond source b_R, with all primitive endpoints in the positive half, satisfying ‖a−b_R‖_θ≤C_*/R and Σ_e|c_R,e|≤C_*R²/χ_R (ES25). Then ‖T^Ra‖=O(R⁻¹), the normal sixth-power spectral estimate holds, and every fixed buffered smooth raw packet of q has O(1) squared OS norm on all real macroscopic scales. The finite Gram condition ES30 with M_R=ceil(R²) suffices. The certificate has not been proved and would supply only an insertion upper bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/even-sector-spectral-certificate.md#5-a-finite-actual-source-certificate-sufficient-for-bounded-raw-rp-norm
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/even-sector-spectral-certificate.md#51-a-formulation-using-finite-bond-gram-matrices-only
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-even-sector-spectral-certificate.md
+relation_list:
+- type: assume
+  target_id: u333-fa-actual-bond-approximation-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/even-sector-spectral-certificate.md#5-a-finite-actual-source-certificate-sufficient-for-bounded-raw-rp-norm
+  note: The actual susceptibility-budgeted finite approximation remains unproved.
+- type: use
+  target_id: u333-fa-even-normal-bond-series
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/even-sector-spectral-certificate.md#5-a-finite-actual-source-certificate-sufficient-for-bounded-raw-rp-norm
+  note: ES15 supplies the truncation error used in ES30.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

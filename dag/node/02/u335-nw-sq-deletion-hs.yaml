@@ -1,0 +1,22 @@
+id: u335-nw-sq-deletion-hs
+kind: conclusion
+title: 同 SQ 的原删除协方差平方预算
+claim: 原 Gaussian 源与 q_i=w_i/λ 在同一 SQ 上满足 E_𝒬||√D_q B_C√D_q||HS²≤C min{√δ,(N²/λ)δ^(2/3)}。相应 covariance-matched Gaussian 参照的平均 KL≤Ct²√δ；这不是实际 Ising 删除输出相对于原输出的 χ² 控制。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md#7-同-sq-的-csqrtdelta-删除信息预算
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-15.md#6-独立复核实际计算与错误记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-review.md
+relation_list:
+- type: use
+  target_id: u335-nw-two-visit-square-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md#7-同-sq-的-csqrtdelta-删除信息预算
+  note: NW23–26 使用 NW18 的原第四质量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

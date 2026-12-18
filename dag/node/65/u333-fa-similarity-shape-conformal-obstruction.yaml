@@ -1,0 +1,21 @@
+id: u333-fa-similarity-shape-conformal-obstruction
+kind: conclusion
+title: Smooth similarity invariance does not force conformal cancellation
+claim: On separated four-point configurations H=(Σ_(i<j)|x_i−x_j|⁴)/(Σ_(i<j)|x_i−x_j|²)² is smooth, permutation and Euclidean/similarity invariant, and lies in [1/6,1]. At (0,e₁,e₂,e₃), its special-conformal derivative is (8/243)b·(1,1,1), which is nonzero for b=e₁ (11–13). One-step source moves change its mesh restriction by O_K(a), yet the divided differences and a suitable weak test retain a nonzero limit. This is a deterministic diagnostic of the continuity/symmetry inference, not an Ising correlation or counterexample to the original problem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-order-conformal-gap.md#4-a-bounded-smooth-shape-that-retains-a-first-order-conformal-response
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-first-order-conformal-gap.md
+relation_list:
+- type: rule_out
+  target_id: base2-gap-signed-ward-cancellation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-order-conformal-gap.md#4-a-bounded-smooth-shape-that-retains-a-first-order-conformal-response
+  note: Inferring signed conformal cancellation from zeroth-order continuity plus Euclidean/similarity invariance alone.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

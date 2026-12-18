@@ -1,0 +1,23 @@
+id: astra-l-ns-sequential-far-factorization
+kind: conclusion
+title: Exact sequential factorization of the far branch
+claim: Sample a first original one-pair record β, then a color-swapped one-pair record γ on H_1=H_β. On B={dist_G(A_β,A_γ)≥3}, union is a bijection with original far NS records, preserving source pairs and the final graph. SR6 gives E_Qw[1_FarΨ]=E_β[v_βE_γ(1_BΨ(β∪γ))] for every nonnegative record functional, with the essential acceptance weight v_β=V_H1(w)/V. The first-record shadow is a subprobability dominated by the original one-pair stopped law, with missing mass ε≤p^(−2)δ; SR9 pays its complete first-record TV error. The second exploration remains on H₁ and is not an independent copy on the original graph.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#2-exact-far-branch-factorization-including-the-order-of-queries
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#3-a-bounded-total-variation-transfer-for-the-complete-first-shadow
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#6-positive-cone-approximation-and-the-survival-of-the-first-port-set
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p21-stopping-interfaces.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-active-pool-defect-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md#2-exact-far-branch-factorization-including-the-order-of-queries
+  note: SR2 使用 AB5 的 near-core 质量界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

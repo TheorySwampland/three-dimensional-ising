@@ -1,0 +1,22 @@
+id: astra-e-schur-pin-sign-and-deletion-counterexamples
+kind: conclusion
+title: Mixed-sign pinning and free deletion fail the asserted Schur upper comparison
+claim: On the three-site path with tanh K=1/2, opposite endpoint pins leave middle variance 1 while its zero-field Gaussian Schur value is 3/5; all-plus pins instead give 9/25. On one edge at the same t, free deletion leaves surviving variance 1 while plus conditioning gives the Schur value 3/4. These exact guards retain the nonnegative-field/all-plus scope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#3-complete-plus-pins-and-an-iteration-that-is-valid
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#6-verification-and-route-decision
+  note: Source reports exact finite-spin probabilities, rational inverses/Schur pivots, hidden vertices, positive reference fields, pin/deletion guards, packing and star calibration. Actual all-scale lattice response uses its stated MMS/sliding/divergence inputs; no new independent review.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#3-complete-plus-pins-and-an-iteration-that-is-valid
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#3-complete-plus-pins-and-an-iteration-that-is-valid
+  note: Excludes extending the stated all-plus Schur upper comparison to mixed-sign pins or genuine free deletion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

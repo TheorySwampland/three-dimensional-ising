@@ -1,0 +1,21 @@
+id: u332-e-noisy-score-projection-bound
+kind: conclusion
+title: A weak-strength noisy-score projection bound
+claim: For a positive spin-linear target X under the original reveal law, retain its exact score T_u, score energy q and full posterior M_B. With independent standard Gaussian η, E|M_B−E[X|T_u+εη]|²≤α² Var(X)/(1+α)+ε² (CP15), also with the stated q=0 conventions. At fixed positive α the first error need not vanish. Sending α→0 removes it but also makes the sparse record asymptotically uninformative about the normalized linear target; the estimate does not recover a nontrivial complete boundary projection.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md#5-a-genuine-but-weak-strength-consequence-of-ps
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md#5-a-genuine-but-weak-strength-consequence-of-ps
+  note: CP15 采用 PS13 的完整后验−线性能量界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: u333-fi-matching-bridge-quadratic
+kind: conclusion
+title: The exact quadratic condition for adding one matching bridge
+claim: Starting from an already coupled mirror, add a bridge increment with $t=\tanh J$, $c=g_b$ and $z=1+tc$. The updated reflected pairing difference satisfies $z^2\mathcal W(t)=A+tB+t^2C$, with the full normalizer and symmetric-difference collisions retained in (4)–(7). Nonnegativity on $0\le t\le1$ is exactly $A\ge0$, $A+B+C\ge0$, together with $4AC\ge B^2$ when $C>0$ and $-2C<B<0$. An induction hypothesis supplies only $A\ge0$; the remaining conditions are not asserted to follow from known singleton transport. Known singleton transport closes the one-bridge case, and the root bridge can be inserted last while preserving an already proved inequality. These conclusions do not pay the conditions for an arbitrary spectator bridge or the full multiple-bridge target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matching-reflection-induction-residual.md#2-exact-addition-of-one-more-matching-bridge
+topic_list:
+- conformal
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matching-reflection-induction-residual.md#1-setup-and-the-newly-verified-input
+  note: 采用 exact singleton transport，不将 G_uu′ 系数改成1。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

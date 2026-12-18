@@ -1,0 +1,22 @@
+id: defect-cylinder-entrywise-perron-gluing
+kind: conclusion
+title: Entrywise Perron settling controls arbitrary positive boundary products
+claim: For critically dominated signed transverse fields on finite W with positive longitudinal coupling β_c, put A=|W|, L=⌈2K_IRA⌉, ρ=2^(−1/L), c_β=12β_c+log2 and P_i=χ_iχ_iᵀ. If η_i=e^(c_βA)ρ^(n_i)<1, then (1−η_i)P_i≤(S_i/Λ_i)^(n_i)≤(1+η_i)P_i entrywise. For any nonzero nonnegative boundary vectors, the ratio of the actual normalized product to its Perron-projector product lies between ∏(1−η_i) and ∏(1+η_i). If η_i≤1/2, the absolute logarithmic error is at most 2∑η_i; dwell n_i≥L[c_βA+log(2m/ε)]/log2 suffices for error ε. No commutativity is assumed. The O(A²+A log(m/ε)) dwell is uniform for arbitrary positive boundaries and differs from the shorter theorem requiring Perron endpoint data.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity.md#uniform-settling-and-arbitrary-positive-boundary
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity-review.md
+  note: The independent complete-file review covers unequal pressures, both transfer conventions, the exact one-bond bridge and arbitrary-positive-boundary entrywise products.
+relation_list:
+- type: refer
+  target_id: defect-finite-cylinder-kink-gluing
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/cylinder-local-affinity.md#scope
+  note: The source explicitly distinguishes this arbitrary-positive-boundary entrywise theorem from the shorter projected gluing argument with Perron boundaries.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

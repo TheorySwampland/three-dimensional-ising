@@ -1,0 +1,52 @@
+id: base2-rare-connected-overlap
+kind: conclusion
+title: Large mean overlap with rare meeting
+claim: |-
+  Fix \(1<p<3/2\), take \(L=2^m\), and put
+
+  \[
+  w=2^{\lfloor(2-p)m\rfloor},\qquad
+  D_L=\{1,\ldots,L\}^3,\qquad N=L^2/w.
+  \tag{5}
+
+  Choose \(S\) and \(T\) independently by uniformly selecting their blocks. For every \(u\in D_L\),
+
+  \[
+  P(u\in S)=P(u\in T)=N^{-1}\asymp L^{-p}.
+  \tag{10}
+  \]
+
+  Writing \(X=|S\cap T|\), the complete intersection law is
+
+  \[
+  X=\frac{L^3}{N}\,1_{\{\text{the same block was chosen}\}}.
+  \]
+
+  In particular,
+
+  \[
+  \boxed{
+  P(X>0)=\frac1N\asymp L^{-p}\to0,\quad
+  EX=\frac{L^3}{N^2}\asymp L^{3-2p}\to\infty,\quad
+  EX^2=\frac{L^6}{N^3}.
+  }
+  \tag{11}
+
+  Thus independence, simple nearest-neighbor source paths, macroscopic source separation, a bounded macroscopic containing box, and the interior one-point occupation scale \(L^{-p}\) do not force a positive meeting probability. The divergent first moment is carried by rare intersections of size \(L^{3-p}\).
+
+  Two restrictions are essential. First, (10) holds inside \(D_L\), not throughout the exterior feeder region, where some occupations are deterministic. Second, these are artificial path laws. Each individual path can carry a current of value one with the prescribed two sources, but this support admissibility does not make the sampled law a Gibbs random-current law. The construction does not refute any estimate that uses additional Ising identities or quantitative spatial occupation correlations.
+
+  A separate sufficient condition concerns two independent native source components in a set of diameter O(L): on a central set D_L of order L³, q_i(u)≥cL^(−p) and r_i(u,v)≤CL^(−p)(1+|u−v|)^(−p), 1<p<3/2, give E|C_1∩C_2∩D_L|≥cL^(3−2p) and E|C_1∩C_2∩D_L|²≤CL^(6−4p), hence a uniform positive meeting probability. At p=3/2 the same summation loses a logarithm. No claim derives these component bounds from the Ising two-point power law alone.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-intersection-review.md#large-mean-overlap-with-rare-meeting
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-intersection-review.md
+  note: 原文 Review scope 记录人工路径构造获得独立完整推导；固定通道计算另为直接有限电流求和。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

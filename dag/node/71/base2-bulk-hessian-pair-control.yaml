@@ -1,0 +1,52 @@
+id: base2-bulk-hessian-pair-control
+kind: conclusion
+title: Bulk covariance-Wick tensor and matched likelihood control
+claim: |-
+  Let \(V_a\) be a union of full lattice cubes of side \(a\), contained in a fixed bounded region \(V\subset\mathbb R^3\). Extend all kernels by zero to \(V\). Consider the native diagonal record of a zero-field pair ferromagnet, with hidden spins retained,
+
+  \[
+  X_{a,i}=\sqrt\alpha\,c\,a^{3/2-\Delta}\sigma_i,\qquad
+  Y_a=X_a+Z_a,\qquad K_a=\operatorname{Cov}(X_a),
+  \qquad R_a=I+K_a,
+  \tag{1}
+  \]
+
+  where \(Z_a\) has independent standard Gaussian coordinates and \(0<\alpha<\infty\) is held fixed. The same argument permits a fixed bounded nonnegative amplitude multiplier depending on the observed region.
+
+  Use the orthonormal cell basis \(a^{-3/2}\mathbf1_{Q_{a,i}}\). Assume the physical covariance kernel satisfies
+
+  \[
+  0\le k_a(x,y)\le C(|x-y|+a)^{-p},
+  \qquad p=2\Delta\in(1,2).
+  \tag{2}
+  \]
+
+  Then every fixed unmarked covariance-Wick tensor has uniformly negligible spatial \(L^2\) mass on a pair diagonal. If, in addition, the normalized bulk field has Gaussian moments on a smooth nonnegative envelope dominating \(V\), at every fixed order, then every fixed nonconstant covariance-Wick tensor tends strongly to zero in spatial \(L^2\). Consequently the actual record's likelihood relative to its complete covariance-matched Gaussian satisfies
+
+  \[
+  \left\|\frac{d\mathcal L(Y_a)}{dN(0,R_a)}-1\right\|_{L^r(N(0,R_a))}
+  \longrightarrow0
+  \quad\hbox{for some }r>1.
+  \tag{3}
+  \]
+
+  The exponent and constants may depend on the fixed region and strength. No estimate uniform as \(\alpha\to\infty\) is claimed.
+
+  For the hypothetical full Gaussian pure-power bulk branch, the required covariance envelope and Gaussian envelope moments are available through the already stated native covariance argument. Thus (3) applies to every fixed bounded three-dimensional slab patch throughout \(1/2<\Delta<1\). It does not require a plane trace construction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-control.md#statement
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-control.md#statement
+  note: 采用既有得分、熵、Hermite 提取与 Gaussian 矩推论
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u338-matching-parity-window-probability
+kind: conclusion
+title: A positive matching mean requires an actual parity-count window
+claim: Under Q_N(dh,dB)=ν_N(dh)q_{K_h}(B), write u_N=|∂B|/n_N and Mbar_N=E_Q e_{∂B}. For 0<s<t, Mbar_N≤a₀s+b₀/t+C_*Q_N(s<u_N<t) (PW18). If Mbar_N≥δ>0, then Q_N(δn_N/(4a₀)<|∂B|<4b₀n_N/δ)≥δ/(2C_*), and ν_N(|K_h|>δn_N/(8a₀)) has the same lower bound (PW19–20). Conversely escape from every fixed positive finite u-window forces the matching mean to zero. Small cutoffs o(n_N) and large cutoffs much larger than n_N carry vanishing cost (PW21); none of the required probability hypotheses is established for the original critical family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md#5-cost-tails-and-actual-unweighted-window-probability
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-window-matching-budget-batch-38.md
+relation_list:
+- type: use
+  target_id: u338-two-sided-parity-cost-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md#5-cost-tails-and-actual-unweighted-window-probability
+  note: PW17–21 use the per-label small/large-count envelope and its uniform bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

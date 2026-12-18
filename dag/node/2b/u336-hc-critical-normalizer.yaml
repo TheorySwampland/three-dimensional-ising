@@ -1,0 +1,22 @@
+id: u336-hc-critical-normalizer
+kind: conclusion
+title: The critical homogeneous full-normalizer bound
+claim: For a finite deterministic deleted set A, the actual full-normalizer ratio satisfies R_{β,A}(h)²≤exp(−2|A|P_β(h)) for 0<β≤β_c and h>0. The ratio is defined by a bounded local cavity observable, and the source is the homogeneous exponent field on every original vertex. For the genuine vacuum/source-current pair, Γ_{β,h}(0,y)≤G_β(0,y)E exp(−2P_β(h)|C₀^{12}|) (HC2). The preceding identity passes to the actual critical state, where the fixed-source component is finite almost surely and its finite-free-box vertex-set laws converge in total variation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-critical-homogeneous-normalizer.md#1-results-and-exact-source-boundary
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch21-review-critical-normalizer.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-critical-homogeneous-normalizer.md
+  note: §1、§2 采用 EFNR 的有限 full-normalizer 响应，新增局域 cavity passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

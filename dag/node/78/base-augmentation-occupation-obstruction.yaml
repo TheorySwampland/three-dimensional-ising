@@ -1,0 +1,27 @@
+id: base-augmentation-occupation-obstruction
+kind: conclusion
+title: No graph-uniform reverse comparison of original and augmented occupation
+claim: |-
+  There is no graph-uniform positive constant comparing original and augmented root occupation. On a tree, choose a source path and attach a dangling spur of length \(\ell\) at the root. Every spur edge has forced even parity in the source current and in the independent sourceless current. At coupling \(K\), its original support probability is \(1-\operatorname{sech}K\); its support probability in the union is \(1-\operatorname{sech}^2K=\tanh^2K\). Independence across tree edges gives
+
+  \[
+  \frac{P^{0x}(\text{spur tip belongs to root component})}
+  {P^{0x,\emptyset}(\text{spur tip belongs to root component})}
+  =\left[\frac{\cosh K}{\cosh K+1}\right]^\ell\longrightarrow0.
+  \tag{13}
+  \]
+
+  This can be realized by finite induced nearest-neighbor trees in \(\mathbb Z^3\). It concerns the current augmentation itself, not FK sprinkling. Its scope is finite graphs/subgraphs; it does not disprove a full-critical-lattice IIC comparison using additional structure. The one-point IIC comparison and its mass consequence also allow a square-summable comparison occupation profile: α̃(z)≈(1+|z|)^(−(3−p)) for 1<p<3/2, or (1+|z|)^(−3/2)/log(e+|z|) at p=3/2. These profiles have the stated mass order and convolution order but are not asserted to be IIC laws. Thus those one-point bounds alone cannot force occupation-bubble divergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/original-iic-mass.md#direct-augmentation-countercheck
+- research/critical-3d-ising-conformal-limit/work/original-iic-mass.md#sharp-limitation-of-this-comparison
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/original-iic-mass.md#verification
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

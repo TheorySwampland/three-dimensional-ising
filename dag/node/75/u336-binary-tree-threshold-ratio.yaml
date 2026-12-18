@@ -1,0 +1,21 @@
+id: u336-binary-tree-threshold-ratio
+kind: conclusion
+title: Exact binary-tree allocation ratio at the moment threshold
+claim: For the free full binary tree of depth h with unit leaf weights, zero internal weights and fixed t=tanh J∈(0,1), the limit R(s)=lim_{h→∞}Var(f_h)/δ_h exists and is given by (A1), where s=t² and s_c=1/(2√2). It is continuous, strictly increasing below s_c and strictly decreasing above it, with supremum (32√2−33)/3. This necessary lower value for a universal comparison constant does not bound all finite depths, trees or sources. These moment-threshold statements concern finite tree Ising laws, not a full critical cubic thermodynamic transition. At s=s_c, the explicit threshold asymptotics are delta_h~[(3+6sqrt(2))/14]h/2^h and Var(m_h)~[(23−10sqrt(2))/7]h/2^h.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/tree-threshold-appendix.md#result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/tree-threshold-appendix.md#5-at-and-above-the-moment-threshold
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/tree-threshold-appendix-review.md
+relation_list:
+- type: use
+  target_id: u336-tree-source-moment-recursion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/tree-threshold-appendix.md#result
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

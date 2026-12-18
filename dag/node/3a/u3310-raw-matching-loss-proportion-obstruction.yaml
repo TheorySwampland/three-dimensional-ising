@@ -1,0 +1,23 @@
+id: u3310-raw-matching-loss-proportion-obstruction
+kind: conclusion
+title: Raw minimum matching can vanish while actual retained loss stays positive
+claim: Fix a summable nonnegative w with w_(−e)w_e>0 in the original cubic critical model. Delete O_n=J_n\{−e,e} and retain z_n=w1_(O_n^c). Restoring the two-edge path through 0 gives V_E(z_n)−V_Hn(z_n)≥2t²w_(−e)w_e>0, while the original-vacuum/fresh-deleted-FK raw minimum-matching certificate is ≤C_β‖w‖₁²/(1+|O_n|^(2/3))→0. Thus that certificate cannot uniformly bound a positive proportion of every such retained loss; the example does not exclude effective finite-window choices. On a separate finite three-vertex path, deleting the middle vertex makes this vacuum matching certificate exactly zero while the endpoint loss is positive.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md#7-an-actual-lattice-separation-from-the-raw-matching-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-parity-response.md#5-why-the-localization-and-the-lower-bound-direction-matter
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch31-local-obstacle-response-review.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch29-obstacle-parity-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-obstacle-raw-matching-decay
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md#7-an-actual-lattice-separation-from-the-raw-matching-certificate
+  note: LOR35 explicitly uses the MCD upper bound for the same full-vacuum/fresh-FK certificate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

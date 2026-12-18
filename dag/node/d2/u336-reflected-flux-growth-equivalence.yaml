@@ -1,0 +1,25 @@
+id: u336-reflected-flux-growth-equivalence
+kind: conclusion
+title: 实际反射 current 通量与严格磁化率增长等价
+claim: 原临界立方两点函数的 RF2 有向内部边通量 F_n 保留反射面上零距项，满足0≤F_n≤Cχ(n)n^−3/2√B(n)≤CB(n)。其 F_n≥aB(n) 的最终全尺度下界，与反 Cauchy 不集中、所有双尺度严格3/2+ε磁化率增长等价；既有 F_n≥c 和 B(n)≥c log n 不支付该比值。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-reflected-flux.md#1-law-geometry-and-theorem
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-spatial-reflected-flux-review.md
+relation_list:
+- type: use
+  target_id: u336-global-diagonal-observation-optimum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-reflected-flux.md
+  note: RF6–7 采用 GO 的滑动尺度空间界。
+- type: use
+  target_id: u336-susceptibility-growth-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-reflected-flux.md
+  note: RF条件2/3等价直接采用 HG Hardy 定理。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

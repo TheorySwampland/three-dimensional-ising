@@ -1,0 +1,62 @@
+id: base2-anisotropic-contact-limit
+kind: conclusion
+title: Contact covariance limit for the symmetric traceless bond field
+claim: |-
+  All expectations below are in the same critical free state \(\mu_c\). Write
+  \[
+   B_i(x)=\sigma_x\sigma_{x+e_i},\qquad
+   K_i(x)=\tfrac12[B_i(x)+B_i(x-e_i)],\qquad
+   Q_i(x)=K_i(x)-\tfrac13\sum_{j=0}^2K_j(x),
+   \tag{1}
+  \]
+  and let \(P=I-\mathbf1\mathbf1^{\mathsf T}/3\). Thus \(Q=PK\), \(\sum_iQ_i=0\), and \(E Q_i=0\). Set \(S_{ij}=K_i-K_j\).
+
+  There is a bounded matrix Fourier multiplier \(\mathsf F(k)\), \(k\in[-\pi,\pi]^3\), for the covariance of \(Q\), and a constant \(\kappa\) such that
+  \[
+   0<\operatorname{sech}^4(6\beta_c)\le\kappa<\infty,
+   \qquad
+   \underset{|k|_\infty<\delta}{\operatorname{ess\,sup}}
+   \|\mathsf F(k)-\kappa P\|\longrightarrow0
+   \quad(\delta\downarrow0).
+   \tag{2}
+  \]
+  For fixed real Schwartz vector profiles \(h,g\), define actual spin observables
+  \[
+   Z_N(h)=N^{-3/2}\sum_x h(x/N)^{\mathsf T}Q(x).
+   \tag{3}
+  \]
+  Their series converge absolutely at each fixed \(N\), and
+  \[
+   \boxed{
+   \operatorname{Cov}(Z_N(h),Z_N(g))
+   \longrightarrow\kappa\int_{\mathbb R^3}h(y)^{\mathsf T}Pg(y)\,dy.
+   }
+   \tag{4}
+  \]
+  The same conclusion holds with cell-average coefficients. In particular, the scalar difference \(S_{ij}\) has contact coefficient \(2\kappa\), since \(|e_i-e_j|^2=2\).
+
+  This is an actual covariance limit. It does not assert Gaussian field-law convergence, higher-moment convergence, or identification of the second moments of an arbitrary subsequential field law without uniform integrability.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#statement
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hq-audit.md#1-source-identity-and-certification-scope
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md
+  note: 'The added HQ audit reconstructs the frozen unit-2 manuscript through (60), including the unique actual-state contact coefficient and covariance-multiplier conclusion. It does not assert a Gaussian bond-field law; the separate §§8–9 review is not another review of this contact theorem. Fixed ebb004c version: contact (1)–(60), core variance proof, specified auxiliary and N4–N9 transfer inputs; no thermal module or later fiber refinements certified.'
+relation_list:
+- type: use
+  target_id: base2-anisotropic-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#bounded-lattice-covariance
+  note: 原各向异性普通方差论证适配相同三层支持，给式 (7)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#positive-transfer-in-the-actual-state
+  note: 仅采用 peer §2 的原临界 site/bond 正转移构造；后续 regularity 结论未用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

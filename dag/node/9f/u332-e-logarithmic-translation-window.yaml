@@ -1,0 +1,18 @@
+id: u332-e-logarithmic-translation-window
+kind: conclusion
+title: Critical two-point ratios are stable over logarithmic translations
+claim: Let R=|x|∞ and B(R)=inf_(n≥R)n²q(n)/log n, which tends to infinity by the adopted critical bound. For |h|₁≤R/2, |G(x+h)/G(x)−1|≤C|h|₁/[B(3R)log R]. Consequently, for each fixed C₀, the ratio tends to one uniformly over |h|₁≤C₀log|x|∞ and |x|∞→∞. The one-edge Poisson and incident-bond amplitude errors are o(1/log|x|). This logarithmic displacement statement does not imply a limit of G(2x)/G(x).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#7-a-growing-translation-window-from-the-inspected-critical-bounds
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-odd-field-projection.md
+  - research/critical-3d-ising-conformal-limit-2/msg/local-odd-field-adoption-review.md#additional-conclusion
+  note: The review explicitly covers arbitrary-direction telescoping and the adopted logarithmic axial lower bound. Explicit additional conclusions are the exact source-edge Poisson TV error, finite positive-bond amplitude and logarithmic translation window. They match the existing peer records.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

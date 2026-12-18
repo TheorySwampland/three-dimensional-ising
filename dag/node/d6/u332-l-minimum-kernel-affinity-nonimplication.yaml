@@ -1,0 +1,17 @@
+id: u332-l-minimum-kernel-affinity-nonimplication
+kind: conclusion
+title: Positive sequential minimum-kernel loss need not give quadratic information
+claim: For m independent Bernoulli answers with P(1)=1/2 and Q(1)=1/2+a/m, fixed a>0 and m>2a, the exact total losses are D_m=1−(1−a/m)^m→1−e^(−a)>0 and H_m=1−[(√(1+2a/m)+√(1−2a/m))/2]^m→0 (HLE40). The accumulated triangular discrimination also tends to zero. This finite probability calibration explains why positive sequential minimum-kernel loss alone does not imply HLE38; the additional terminal upper-event comparison is substantive. It is not a critical Ising counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/late-source-hellinger-energy.md#7-a-calibration-and-the-remaining-original-gap
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-late-source-hellinger-energy.md
+  note: Accepted v2 after correcting the statement about simultaneous upper and lower crossings.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

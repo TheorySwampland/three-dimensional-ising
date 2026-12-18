@@ -1,0 +1,21 @@
+id: u339-unique-cycle-even-source-response
+kind: conclusion
+title: 唯一简单环边的全偶源响应
+claim: 有限零场铁磁图选定 e=uv，删 e 后至多一条简单 u-v 路，所有偶集 A 满足 C_e(A)≤Σ_{i,j⊂A}C_e(ij)G_(A\{i,j})。u∈A 时只需含 u 的源对；删边图为树时一个实际源对足够。全偶源系数与完整分母给任意非负场支持的真实边响应及相应压力二阶预算。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/six-source-response.md#5-main-coefficient-theorems
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-six-source-response.md
+relation_list:
+- type: use
+  target_id: u339-all-even-bridge-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/six-source-response.md#5-main-coefficient-theorems
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

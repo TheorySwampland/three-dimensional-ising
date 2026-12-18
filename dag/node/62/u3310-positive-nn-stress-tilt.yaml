@@ -1,0 +1,25 @@
+id: u3310-positive-nn-stress-tilt
+kind: conclusion
+title: A positive nearest-neighbor annealed realization of the raw stress tilt
+claim: For any finite pointwise-traceless tensor array, a finite annealed coupling experiment has spin marginal exactly e^{sT_a⁰(E)}μ/μ(e^{sT_a⁰(E)}). Every conditional coupling configuration uses only original nearest-neighbor edges, with couplings in [β/2,3β/2]. The allowed interval is controlled by the maximum block weight, independently of the number of blocks and the mesh. It is a normalized joint Gibbs experiment, not a fixed external average of normalized spin laws. At s=0 the joint score has conditional mean T_a⁰(E) given the spins, so its innovation pairs to zero with every integrable spin observable. Nevertheless its variance is at least Var_μ(T_a⁰(E))+(1−κ²)/(2κ⁴)Σ_b w_b². The actual squared-weight sum must be retained for arbitrary mesh-dependent arrays; it is of order a⁻³ for a fixed nonzero continuous compact tracefree profile.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/annealed-stress-response.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-annealed-stress-response.md
+relation_list:
+- type: use
+  target_id: u3310-loop-bilinear-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/annealed-stress-response.md
+  note: AS1–2保留同一张量、真实中心及非对角双计数。
+- type: use
+  target_id: u3310-two-leg-wick-suppression
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/annealed-stress-response.md
+  note: AS27仅用WM17–20定位两腿角向响应。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

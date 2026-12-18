@@ -1,0 +1,26 @@
+id: u333-fq-raising-conditional-frame
+kind: conclusion
+title: 混合 raising 块上界推出全 raw-degree 框架尾界
+claim: 任意满支撑二值律保留同层 B_v，RY8 的各层混合块上界 L_r 若成立，给 N_i≤Σ_{r<i}(1+L_r)I。加所有 pins 下统一单点方差 c0、热浴 gap g0，RY17–20 导出 frame 与能量尾界；所需 Σd_i^−1 发散和实际全层全 pin 的 L_r 仍未证。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md#2-sufficient-off-diagonal-block-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md#3-actual-frame-and-varying-layer-bounds
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-raising-reordering-reduction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-coordinate-raising-certificate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md#3-actual-frame-and-varying-layer-bounds
+  note: RA 的单坐标 range/coercivity。
+- type: assume
+  target_id: u333-gap-all-pin-mixed-raising-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md#3-actual-frame-and-varying-layer-bounds
+  note: RY8 与所有 pin 的统一常数是附加假设。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

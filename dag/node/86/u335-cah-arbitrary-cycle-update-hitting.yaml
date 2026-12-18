@@ -1,0 +1,25 @@
+id: u335-cah-arbitrary-cycle-update-hitting
+kind: conclusion
+title: 单环任意更新的原命中、B 与 Gram 曲率
+claim: 在至少三点的有限严格正耦合简单单环上，对任意根、source、更新点和非空命中集合，原曲率严格为正；重复标签和原 full w 混合均保留。原固定 B 条目与 fixed-D 完整有序 Gram 属于同一非负 coverage 正锥，因而任意更新的曲率非负。此结论消去 CSH 全命中范围的邻根限制，未支付一般图 B/g 或移动矩阵。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cycle-arbitrary-update-hitting-curvature.md#1-原对象场和准确范围
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cycle-arbitrary-update-hitting-curvature.md
+relation_list:
+- type: close
+  target_id: u335-csh-nonneighbor-cycle-hitting-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cycle-arbitrary-update-hitting-curvature.md#1-原对象场和准确范围
+  note: CAH explicitly removes CSH’s neighboring-root restriction.
+- type: use
+  target_id: u335-csh-all-source-singleton-curvature
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cycle-arbitrary-update-hitting-curvature.md#4-单环任意更新两条开弧的分类
+  note: CAH adopts the previously proved CSH singleton theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

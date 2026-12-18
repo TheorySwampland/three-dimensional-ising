@@ -1,0 +1,27 @@
+id: reflection-half-derivative-bound
+kind: conclusion
+title: 反射奇插入的外腿半导数界
+claim: |-
+  按原稿的自由态转移构造，$T$ 为规范化正收缩转移算子，$F$ 为跨度 $\ell$ 的有界局域反射奇插入。对任意 $f,g\in\mathcal H$，其矩元满足 $|(f,W_Fg)|\le\|F\|_\infty\sqrt{\ell/2}\bigl(\|(I-T)^{1/2}f\|\|g\|+\|f\|\|(I-T)^{1/2}g\|\bigr)$。
+
+  反射奇性或真空向量为零本身不提供完整导数或交换子表示；Ising 条带反例排除的是这一通用推理。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/reflection-stress-gap.md#3-外腿半导数定理
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-reflection-stress-gap.md#verdict
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/reflection-stress-gap.md#2-真实格点-hilbert-空间与-slab-插入
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/reflection-stress-gap.md#3-外腿半导数定理
+  note: 原稿的自由态与正转移构造。
+- type: refer
+  target_id: traceless-source-variance-bound
+  note: 本半导数定理不是普通方差界的前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

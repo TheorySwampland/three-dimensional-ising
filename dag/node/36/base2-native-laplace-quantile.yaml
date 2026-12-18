@@ -1,0 +1,31 @@
+id: base2-native-laplace-quantile
+kind: conclusion
+title: Finite Laplace comparison
+claim: |-
+  The claimed distributional inequality is
+
+  \[
+  \boxed{\qquad
+  \mathbb E_{Q_w^{\mathrm{odd}}}s^{M_F}
+  \le \frac{V_H(s)}{V_H(1)},
+  \qquad 0\le s\le1.
+  \qquad}
+  \tag{3}
+  \]
+
+  At \(s=0\), use \(0^0=1\), so the left side is the probability that the native component uses no edge of \(F\). At \(s=1\), equality holds.
+
+  Only the high-temperature edge parameters on the deterministic set F are multiplied by s, with the nonnegative source fixed. If 0<ε≤1, 0<c<1, and V_H(1−ε)/V_H(1)≤1−c, then the original native law satisfies P(M_F≥c/(2ε))≥c/(2−c), with the ordinary integer-valued interpretation of a noninteger threshold. The finite comparison alone does not establish the required growing-scale critical variance drop.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md#finite-laplace-comparison
+- research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md#quantile-certificate
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

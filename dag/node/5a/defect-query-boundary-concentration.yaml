@@ -1,0 +1,25 @@
+id: defect-query-boundary-concentration
+kind: conclusion
+title: 原 query plaquette boundary 的 exponential moment 与 retained-loss 概率 floor
+claim: 原 four-profile critical 完整 adaptive stopping law、独立 policy seed 条件保留，108 disjoint box classes 给 E exp[(a_λ/108)N_deep−λB_W^square]≤1；由原 inner-band contact，原 window/staircase 的 retained loss 和 observer≥c logR/τ_R，概率≥1−O(R⁻²)，另有式 (C18) Laplace 与 C19 sharper tail。只在 guaranteed-contact scale，非 high-probability actual S 比例；不假定终止 query count 条件下的 binomial law。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/query-boundary-concentration.md#exponential-moment-and-critical-passage
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/query-boundary-concentration-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/query-retained-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/query-boundary-concentration.md#exponential-moment-and-critical-passage
+  note: 使用同 staircase 的 inner-band contact。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/retained-plaquette-cost-floor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/query-boundary-concentration.md#exponential-moment-and-critical-passage
+  note: 使用 actual retained loss≥c_square B_W^square。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

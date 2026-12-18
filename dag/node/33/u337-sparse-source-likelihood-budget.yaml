@@ -1,0 +1,29 @@
+id: u337-sparse-source-likelihood-budget
+kind: conclusion
+title: 真实反射平方源的有限与自适应信息预算
+claim: SSL5、18–29：原临界自由态、固定非负上半空间 ℓ¹ 源 Q=(U−θU)/2，以 Q²/z 倾斜。平面记录的真实似然为 E(Q²|record)/z；确定观测的方差≤25V_+Σ b_i² log(e√V_+/b_i)，并控制 χ²、TV、KL、所有有界响应。确定自适应停止树用原律期望累积成本；subGaussian MGF 另需确定的路径成本上界。无需 H2。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#4-deterministic-observations-and-the-actual-source-divergences
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-sparse-source-likelihood.md
+relation_list:
+- type: use
+  target_id: u337-m-plane-bayes-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#4-deterministic-observations-and-the-actual-source-divergences
+  note: SSL19–21 采用 PSB 的真实有限记录似然与 Bayes 响应恒等式。
+- type: use
+  target_id: u337-e-plane-conditional-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#1-the-original-source-law-and-the-information-to-be-bounded
+  note: SSL3 采用 IF 的原物理完整平面条件 iid 定理。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#1-actual-model-observations-and-the-two-assertions
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#4-deterministic-observations-and-the-actual-source-divergences
+  note: §10 明确采用 SPI 的硬 pin 影响、二元揭示恒等式与有界区间论证。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

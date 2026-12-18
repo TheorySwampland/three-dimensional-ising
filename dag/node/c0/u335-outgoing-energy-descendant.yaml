@@ -1,0 +1,25 @@
+id: u335-outgoing-energy-descendant
+kind: conclusion
+title: 前向锚点的精确能量后裔与改进
+claim: 前向键差逐配置分解 d_ij=q_ij+L_ijE+J_ij+R_ij，L_ijE 是一阶标量后裔，无需逆算子或 HQ。采用实际 HQ 后，未经改进的 d–d/d–键为 r⁻⁴/r⁻³；准确减去该后裔的有限程 H 恢复 r⁻⁵/r^−7/2 及所有固定差分。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/energy-descendant.md#7-前向锚点的精确标量后裔
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-energy-descendant.md
+relation_list:
+- type: use
+  target_id: u335-symmetric-contact-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/energy-descendant.md#7-前向锚点的精确标量后裔
+  note: HQ 的实际接入由页首及 review-energy-descendant 明确确认。
+- type: use
+  target_id: u335-dirichlet-fusion-decay
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/energy-descendant.md#7-前向锚点的精确标量后裔
+  note: 采用 Q 的固定阶融合界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

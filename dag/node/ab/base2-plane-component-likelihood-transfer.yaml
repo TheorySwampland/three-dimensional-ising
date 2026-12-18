@@ -1,0 +1,65 @@
+id: base2-plane-component-likelihood-transfer
+kind: conclusion
+title: Plane-source likelihood and bulk contact transfer
+claim: |-
+  Date: 2026-10-08. This supplement preserves equations (1)–(52) and their proofs at commit `220b5e1`. The new [plane-source lower-tail bound, flow (69)](plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08) concerns an ordered pair of plane sources. An exact component likelihood describes its possible transfer to the original bulk cross-source law. Averaged integrability of that likelihood would suffice; a uniform pointwise bound is false even for positive-mass component records of the actual nearest-neighbor critical model.
+
+  For every cutoff \(B>0\), (55)–(56) give the precise transfer inequality
+  \[
+  \boxed{
+  \begin{aligned}
+  Q_{uv}(0<aM\le\varepsilon)
+  &=E_{Q_p}\!\left[L\mathbf1_{\{aM\le\varepsilon\}}\right]\\
+  &\le E_{Q_p}\!\left[L\mathbf1_{\{L>B\}}\right]
+         +e c_pB\varepsilon.
+  \end{aligned}
+  }
+  \tag{57}
+  \]
+  Hence, along any family with bounded \(c_p\), uniform integrability of \(L\) under \(Q_p\) makes the limiting positive-contact lower tail vanish. A stronger sufficient condition is a uniform \(L^q(Q_p)\) bound for some \(q>1\): Hölder gives
+  \[
+  \boxed{
+  Q_{uv}(0<aM\le\varepsilon)
+  \le \bigl(E_{Q_p}L^q\bigr)^{1/q}
+         (e c_p\varepsilon)^{1-1/q}.
+  }
+  \tag{58}
+  \]
+  Neither averaged likelihood condition is established here. In particular, the two-hit identities (43)–(45) are not identities with an arbitrary component-event factor inserted. Their shared Green kernels do not remove the ratio of connected-support coefficients in (55).
+
+  There is also an explicit whole-plane implication. Keep \(a=a_R\), the bulk sources in (46), and for each fixed integer \(L\ge8\) take \(\Pi=\Pi_{LR}\). Denote the corresponding plane-source law and density by \(Q_{p,R,L}\) and \(L_{R,L}\). Since \(V_{p,R,L}\ge V_{p,R,1}\asymp R^4h\), one has \(c_{p,R,L}\le C L^2\), uniformly in the selected radius. Connectedness and (35) give \(Q_{uv}(M_{R,L}=0)\le C/L\): a component joining the opposite bulk blocks and contained in \(\Lambda_{LR}\) must cross this patch. Since \(M_{R,\infty}\ge M_{R,L}\),
+  \[
+  \boxed{
+  Q_{uv}(a_RM_{R,\infty}\le\varepsilon)
+  \le\frac C L
+   +E_{Q_{p,R,L}}\!\left[L_{R,L}\mathbf1_{\{L_{R,L}>B\}}\right]
+   +C L^2 B\varepsilon.
+  }
+  \tag{59}
+  \]
+  Thus uniform integrability of \(L_{R,L}\) in the selected radius for each fixed \(L\) would exclude the whole-plane limiting zero atom: first take the radius limit, then \(\varepsilon\downarrow0\), then \(B\to\infty\), and finally \(L\to\infty\). This is an unproved sufficient condition, not a new bulk lower-tail theorem.
+
+  For a component vertex set S meeting Π, its connected-support coefficients give the exact density L(S)=(V_p/C_uv)A_uv(S)/A_p(S), and the unnormalized bulk submeasure on positive contact is LQ_p. Thus E_(Q_p)L=Q_uv(M>0)≤1. This density concerns the vertex set only and does not identify marked endpoints or internal current records.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#plane-source-likelihood-and-bulk-contact-transfer
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#exact-component-likelihood
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#averaged-criterion-for-transfer
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md#component-likelihood-supplement-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-source-contact-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#averaged-criterion-for-transfer
+  note: 使用 flow (69) 的 plane-pair law lower tail。
+- type: use
+  target_id: base2-plane-whole-contact-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#averaged-criterion-for-transfer
+  note: whole-plane (59) 用 C/L 控制未触 patch 质量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

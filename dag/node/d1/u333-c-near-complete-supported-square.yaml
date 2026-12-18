@@ -1,0 +1,24 @@
+id: u333-c-near-complete-supported-square
+kind: conclusion
+title: Full-source prediction through a near-complete supported square
+claim: For the unchanged full target X on one deterministic partial record $\mathcal O_I(t)$, let $r_R(I)=\operatorname{Var}(X-X^I)/V$, and let $\widetilde L$ predict the supported target $X^I$, while L and p are the full target’s actual linear predictor and explained variance. On the same SWQ conditional branch, for every prescribed $\epsilon_R\to0$, uniformly in $r_R(I)\le\epsilon_R$ and all finite t, $\|Q-(\widetilde L^2-\widetilde p)\|_2^2/V^2\le2a_R^s+24\epsilon_R\to0$ and $\operatorname{Var}H/V^2\le2h_R^s+96\epsilon_R\to0$ (SWQ24–26); the full nonlinear-minus-linear error also vanishes. The actual energy is calibrated by $EQ^2/V^2-2(p/V)^2\to0$ (SWQ27). The quadratic uses the supported predictor; a general replacement by L squared is not proved by the L2 source comparison alone.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/observation-supported-quadratic-prediction-and-source-windows.md#5-return-to-the-unchanged-full-target-through-its-missing-source-variance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/observation-supported-quadratic-prediction-and-source-windows.md#7-countable-observers-geometric-windows-and-the-exact-remaining-boundaries
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/supported-source-quadratics-in-near-complete-records.md#1-original-quantities-and-the-two-predictors
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-observation-supported-quadratic-prediction-and-source-windows.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-supported-source-quadratics-in-near-complete-records.md
+  note: The additional NQ review covers NQ6–7/NQ18 on the same original full target and supported predictor; the original SWQ review retains its quantitative constants.
+relation_list:
+- type: use
+  target_id: u333-c-supported-target-all-strength-quadratic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/observation-supported-quadratic-prediction-and-source-windows.md#5-return-to-the-unchanged-full-target-through-its-missing-source-variance
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

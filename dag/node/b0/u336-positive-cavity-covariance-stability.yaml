@@ -1,0 +1,30 @@
+id: u336-positive-cavity-covariance-stability
+kind: conclusion
+title: Covariance stability under a positive cavity field
+claim: On a finite free zero-field ferromagnetic Ising graph with finite nonnegative pair couplings and nonnegative spin sums A,B,T, CS2 gives 0 <= Cov_0(A,B)-Cov_{tT}(A,B) <= (9/8)t^2 k_A^(1/4) k_B^(1/4) k_T^(1/2) for every t >= 0, where k_A=-cum_0(A,A,A,A), and similarly for B,T. The nonnegative source cone is part of the theorem. For the actual critical free hole H, original full Gaussian variance V_R and deficit delta_R, real detector profiles |a_x| <= C_a w_R(x), |b_x| <= C_b w_R(x), and a finite nonnegative field source T with Q=<T^2>_H, CS8 bounds the absolute covariance difference at the genuine tilt sT/sqrt(Q), divided by V_R, by (9/4)C_a C_b s^2 sqrt(delta_R). If Q=0 the difference is defined to be zero. For signed detectors only the absolute estimate is claimed; no positive-semidefinite ordering or all-Schwartz conclusion is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch42-covariance-check.json
+  note: Author test and proof audit; independent nonauthor review pending. Exact finite covariance, GHS-auxiliary and signed-detector comparisons and original-normalizer deleted-cube bounds are recorded. B41 marked-response and Holder derivations remain required candidate dependencies.
+relation_list:
+- type: use
+  target_id: u336-fourth-cumulant-holder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md#1-finite-statement-and-operative-input
+  note: CS3、§2采用MC mixed fourth Hölder。
+- type: use
+  target_id: u336-marked-stieltjes-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md#1-finite-statement-and-operative-input
+  note: CS3、§2采用MC all-amplitude marked-response remainder。
+- type: use
+  target_location: https://arxiv.org/html/0909.5162v2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md
+  note: CS4采用Section2式2.2之后的finite inhomogeneous GHS，包含重复顶点。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

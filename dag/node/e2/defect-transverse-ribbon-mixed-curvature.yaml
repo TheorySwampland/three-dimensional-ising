@@ -1,0 +1,26 @@
+id: defect-transverse-ribbon-mixed-curvature
+kind: conclusion
+title: All-direction mixed curvature of rational-ribbon pressure
+claim: Fix a periodic nearest-neighbor word P with displacement v≠0 and δ(d)=dist∞(d,Rv). The actual pressure T_P(d) exists for every integer displacement and is independent of connector and filling. There are constants depending only on P and the critical model such that |T_P(d+z−u)−T_P(d−u)−T_P(d+z)+T_P(d)|≤C_P||u||₁||z||₁/(1+δ(d)) whenever δ(d)≥c_P+2(||u||₁+||z||₁). Both offsets may grow. The longitudinal pressure limit is taken for each fixed eligible triple; no growing-offset finite-length remainder is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-curvature.md#growing-boundary-changes
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-width-comparison.md#pressure-and-geometric-comparison
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-curvature-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-curvature.md
+  note: The normalized full-flip comparison (10) is the explicitly adopted analytic input.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-curvature.md
+  note: The source identifies the underlying signed energy-product theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

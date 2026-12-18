@@ -1,0 +1,27 @@
+id: u335-one-spin-initial-wick-l2-obstruction
+kind: conclusion
+title: The actual initial-derivative Wick series fails in L² at every positive time
+claim: In the complete original one-spin model w=q=1, the exact initial deletion derivatives satisfy D^(2r)≥(2r−1)!3^(−r+1). For every fixed t>0, the squared L² norms of the orthogonal terms in the auxiliary initial Wick partial sums SW4 tend to infinity, so SW4 is not Cauchy and has no Gaussian L² limit. The actual bounded function sech²(√tG) has a convergent ordinary L² Hermite expansion with smoothed derivative coefficients. This failure coexists with the all-time true relative HS bound SW2; no pointwise divergence theorem or exclusion of other summations is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-single-spin-wick-divergence-good-hs.md#2-the-actual-initial-derivative-wick-series-fails-in-l2
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-single-spin-wick-divergence-good-hs.md#1-the-complete-original-one-spin-model
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-single-spin-wick-divergence-good-hs.md
+  note: Coauthor hand check of the one-spin coefficient argument; zero independent review votes.
+relation_list:
+- type: rule_out
+  target_id: u335-hs-smoothed-coefficient-energy-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-single-spin-wick-divergence-good-hs.md#2-the-actual-initial-derivative-wick-series-fails-in-l2
+  note: 'Rules out replacing the actual heat-smoothed Hermite coefficients by the initial deletion derivatives as a convergent Gaussian L² expansion at positive time: SW4 already fails for one spin.'
+- type: refer
+  target_id: u335-one-spin-true-hs-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-single-spin-wick-divergence-good-hs.md#2-the-actual-initial-derivative-wick-series-fails-in-l2
+  note: The source explicitly says that the auxiliary-series failure coexists with the all-time true relative HS bound SW2.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

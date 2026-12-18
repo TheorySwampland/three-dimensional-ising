@@ -1,0 +1,26 @@
+id: u335-hm-gram-second-moment
+kind: conclusion
+title: The same-component second moment under the initial Gram measure
+claim: For the original adapted finite zero-field ferromagnet, E_Π₀q(C)² and E_Π₀q(D)² are at most 2+4ρ+8ρ²≤14, and E_Π₀[q(C)+q(D)]²≤6+12ρ+18ρ²≤36. The same-component argument explicitly adopts the k=2 Camia–Jiang–Newman fourth-Ursell deletion monotonicity. These are initial-measure bounds with the full root sum, not exponential moments or positive-time kernel control.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md#8-the-same-component-second-moment-under-pi_0
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-component-second-moment.md
+  note: 完整初始矩定理及明确CJN Theorem 1 k=2前提；不含正时间后验定理。
+relation_list:
+- type: use
+  target_id: u335-hm-gram-cross-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md#8-the-same-component-second-moment-under-pi_0
+  note: HM14结合HM13与HM5；不把cross moment当same-component moment。
+- type: refer
+  target_id: u335-r-marked-root-all-order-monotonicity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/checkpoint-merge-2026-10-12/README.md#4-am59-的作用与-gmhm-的来源纠正
+  note: The later adoption explicitly pays HM6’s fourth-deletion premise with AM59, retaining the older HM proof and constant 14; no new HM review vote or historical rewrite.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

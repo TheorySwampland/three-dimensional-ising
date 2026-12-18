@@ -1,0 +1,84 @@
+id: base2-heat-bath-response-memory
+kind: conclusion
+title: Native response
+claim: |-
+  Let \(H=-L\), \(S_t=e^{-tH}\), and use
+
+  \[
+   m_x=\tanh\!\left(\beta_c\sum_{y\sim x}\sigma_y\right),\quad
+   v_x=1-m_x^2,\quad \eta_x=\sigma_x-m_x,\quad q=\mathbb E v_0.
+   \tag{2}
+  \]
+
+  \[
+   K_t(x)=-\partial_t\langle\sigma_0,S_t\sigma_x\rangle
+         =\langle\eta_0,S_t\sigma_x\rangle
+         =\mathbb E[v_0D_0S_t\sigma_x]\ge0.
+   \tag{3}
+  \]
+
+  Here \(D_0F=(F(\sigma_0=+1)-F(\sigma_0=-1))/2\). FKG, together with the zero means of \(\sigma_0\) and \(S_t\sigma_x\), gives \(C_t(x)\ge0\). Therefore
+
+  \[
+   0\le C_t(x)\le G(x),\qquad
+   D_t(x):=G(x)-C_t(x)=\int_0^tK_s(x)\,ds\ge0,
+   \qquad K_0(x)=q\mathbf1_{\{x=0\}}.
+   \tag{4}
+  \]
+
+  No monotonicity of each individual \(K_t(x)\) in time is asserted.
+
+  For finitely supported real \(h\), set \(F_h=\sum_xh_x\sigma_x\). Translation invariance and reversibility identify the quadratic forms of the convolution kernels:
+
+  \[
+   \sum_{x,y}h_xh_yD_t(y-x)=\langle F_h,(I-S_t)F_h\rangle,
+   \qquad
+   \sum_{x,y}h_xh_yK_t(y-x)=\langle F_h,HS_tF_h\rangle.
+   \tag{5}
+  \]
+
+  The block relaxation theorem and the exact bare energy \(\mathcal E(F_h,F_h)=q\|h\|_{\ell^2}^2\) imply
+
+  \[
+   0\le\langle F_h,(I-S_t)F_h\rangle
+         \le\min\{qt,Ct^{1-\nu}\}\|h\|_{\ell^2}^2.
+   \tag{6}
+  \]
+
+  \[
+   0\le\langle F_h,HS_tF_h\rangle
+         \le\min\{q,Ct^{-\nu}\}\|h\|_{\ell^2}^2.
+   \tag{7}
+  \]
+
+  \[
+   \sum_xD_t(x)=\int_0^t\sum_xK_s(x)\,ds.
+   \tag{9}
+  \]
+
+  The total response mass is nonincreasing: for each \(h_n\), \(\langle F_{h_n},HS_tF_{h_n}\rangle\) is nonincreasing by spectral calculus, and (8) passes this order to its spatial sum. The exact microscopic bound is \(\sum K_t\le q\); the power decay in (1) concerns large time.
+
+  Here ν=(p−1)/2 under G(x)≤C(1+|x|)^(−p), 1<p<3. For a joint finite-dimensional limit at a pure-power acceleration a^(−z), z>0, the source’s exclusion additionally requires a centered stationary jointly Gaussian field, covariance continuous after smooth smearing, the Markov property for its complete field, spatial translation and rotation invariance, time reversal, static multiplier A|k|^(−(3−p)) with A>0, and exact space-time homogeneity. Such a limit is constant in time; this does not exclude a Gaussian static limit. The separate continuum massive-OU construction has the stated static power and temporal memory and is not an Ising construction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md#native-response
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md#conditional-gaussian-markov-exclusion
+- research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md#local-massive-mode-comparison
+topic_list:
+- dynamic
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md#native-response
+  note: 采用块松弛与扩散前冻结
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-locality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md#native-response
+  note: 采用热浴响应约定
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

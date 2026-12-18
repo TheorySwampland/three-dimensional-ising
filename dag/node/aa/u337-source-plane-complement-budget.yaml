@@ -1,0 +1,21 @@
+id: u337-source-plane-complement-budget
+kind: conclusion
+title: A likelihood budget for a window and its countable complement
+claim: Fix a finite deterministic plane set A with c_out=sum_(i outside A)b_i^2<infinity. For 0<c_out<=V_+, put J_out=V_+c_out log(eV_+/c_out). Then s_P-s_A has conditional variance at most 16J_out and conditional sub-Gaussian proxy 16J_out. The reconstructed plane law R_A pi retains the true source A-marginal and original outside conditional law; its total-variation error is at most 2sqrt(J_out)/z. The lost chi-square information is exactly E(R_P-R_A)^2<=16J_out/z^2. Zero cost gives exact equality.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#8-a-finite-window-and-its-countable-plane-complement
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-sparse-source-likelihood.md
+relation_list:
+- type: use
+  target_id: u337-source-likelihood-whole-record
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#8-a-finite-window-and-its-countable-plane-complement
+  note: 将同一剪裁机制用于窗口条件下的可数补集 martingale。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

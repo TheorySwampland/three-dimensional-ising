@@ -1,0 +1,24 @@
+id: u333-o-fixed-profile-even-bsc
+kind: conclusion
+title: Even BSC budget with the exact coefficient of each fixed-profile window
+claim: For the fixed profile $\nu$ and the exact window coefficient $\mathcal A_{\nu,I}$, BS19 gives $E|E(m-1\mid\xi_I)|^2\le K\tau^2\mathcal A_{\nu,I}$ for $0\le\tau\le1$ and $R\ge R_0$ on the original SQ. One may take $K=20k^2\kappa^4\sup_{\rm SQ\ tail}(W_2/\lambda^2)$, with $k=1296$ and $\kappa=\pi e/2$, independent of $R,\tau,I$. The source-independent garbling has exact conditional bias $\sqrt\tau\nu_x$. Empty windows and zero coefficients have zero information, and the same bound covers the complete countable window. The fixed original allocation profile is ν=w_R/λ_R. The source uses the physical Gaussian quotient at t=(πe/2)√τ followed by independent sign garbling; the induced time-varying profile is not substituted for this fixed BSC profile. This is not general WA0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bulk-small-dose-and-source-adapted-bsc.md#5-paying-the-even-budget-with-each-windows-own-coefficient
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bulk-small-dose-and-source-adapted-bsc.md
+relation_list:
+- type: use
+  target_id: u333-o-bulk-quotient-small-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bulk-small-dose-and-source-adapted-bsc.md#5-paying-the-even-budget-with-each-windows-own-coefficient
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-physical-quotient-small-squared-dose.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bulk-small-dose-and-source-adapted-bsc.md#5-paying-the-even-budget-with-each-windows-own-coefficient
+  note: 采用 QAB5/14 并以实际平方 profile 费用支付窗口系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

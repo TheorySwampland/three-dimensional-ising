@@ -1,0 +1,26 @@
+id: astra-e-qualified-finite-bond-dilution
+kind: conclusion
+title: The finite-loss dilution formula retains its mixed-bond input qualification
+claim: Using the stated original-law Hessian bound ∂_e∂_fV≤2P_ef on the lower coupling rectangle, simultaneous weakening loses at least Σ_eL_e−Σ_{e≠f}a_ea_fP_ef. For e=ij,f=kl, P_ef=F_iF_kG_jl+F_iF_lG_jk+F_jF_kG_il+F_jF_lG_ik. Source-current averaging gives D₄≥D_site+2Σ_ep_e max(F_i²,F_j²)L_e−4Σ_{e≠f}p_ep_fa_ea_fP_efR_ef, where D_site=2Σ_iw_i²F_i² and R_ef=Σ_{x∈e,y∈f}F_xG_xyF_y. The manuscript’s written Hessian chain invokes CJN and carries its opening qualification; no later repair is silently substituted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md#4-simultaneous-finite-losses-with-the-same-mixed-bond-penalty
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md#5-the-strengthened-source-current-dilution-certificate
+topic_list:
+- current
+verification:
+  status: open_issue
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md
+  note: The opening source qualification leaves CJN coupling monotonicity (7) unresolved, not refuted. Monotone lower/square-budget conclusions importing it remain conditional; exact one-edge algebra is separate.
+relation_list:
+- type: use
+  target_id: astra-e-exact-one-bond-variance-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md#4-simultaneous-finite-losses-with-the-same-mixed-bond-penalty
+- type: refer
+  target_id: base-current-hessian-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md#4-simultaneous-finite-losses-with-the-same-mixed-bond-penalty
+  note: The registered weighted Hessian statement has the same displayed 2P_ef bound. Parent reconciliation may locate the independently repaired input; this source’s qualified proof chain is not re-audited here.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

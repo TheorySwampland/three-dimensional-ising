@@ -1,0 +1,79 @@
+id: base-innovation-white-noise
+kind: conclusion
+title: Innovation white noise and independence from the spin-field limit
+claim: |-
+  Write
+  \[
+  h_x=\beta_c\sum_{y\sim x}\sigma_y,
+  \qquad \eta_x=\sigma_x-\tanh h_x,
+  \qquad v=\mathbb E[\operatorname{sech}^2h_0].
+  \]
+  The [previous exact calculation](composite-response.md#dlr-innovation) gives
+  \[
+  \mathbb E[\eta_x\mid\sigma_y:y\ne x]=0,
+  \qquad
+  \mathbb E[\eta_x\sigma_y]=v\mathbf1_{\{x=y\}},
+  \tag{1}
+  \]
+  and
+  \[
+  \mathbb E[\eta_0\eta_x]=
+  \begin{cases}
+  v,&x=0,\\
+  -b,&|x|_1=1,\\
+  0,&|x|_1>1,
+  \end{cases}
+  \qquad m_\eta:=v-6b>0.
+  \tag{2}
+  \]
+  In particular, positivity of \(m_\eta\) is an exact-model result, not an additional nondegeneracy hypothesis here.
+
+  For every real scale \(N\to\infty\), define
+  \[
+  Y_N(f)=N^{-3/2}\sum_{x\in\mathbb Z^3}f(x/N)\eta_x,
+  \qquad f\in\mathcal S(\mathbb R^3).
+  \tag{3}
+  \]
+  Then \(Y_N\) converges in law in strong \(\mathcal S'\), with all mixed Schwartz moments, to centered Gaussian white noise \(W_\eta\) with covariance
+  \[
+  \mathbb E[W_\eta(f)W_\eta(g)]
+  =m_\eta\int_{\mathbb R^3}f(z)g(z)\,dz.
+  \tag{4}
+  \]
+
+  More generally, let
+  \[
+  X_N(g)=b_N\sum_xg(x/N)\sigma_x,
+  \qquad b_N>0,
+  \qquad N^{3/2}b_N\longrightarrow0.
+  \tag{5}
+  \]
+  Suppose along a sequence that \(X_N\) converges in strong \(\mathcal S'\), with all mixed Schwartz moments, to a field \(\Phi\), and that the uniform spin moment bounds from [the compactness argument](compactness-route.md#lattice-moment-inequality) hold. Then
+  \[
+  \boxed{\quad (X_N,Y_N)\ \Longrightarrow\ (\Phi,W_\eta),
+  \qquad \Phi\text{ and }W_\eta\text{ are independent}.\quad}
+  \tag{6}
+  \]
+  All mixed Schwartz moments converge as well. For any nonzero real Schwartz f and deterministic d_N with |d_N|N^{3/2}b_N→∞, the absolute value of d_Nb_NΣ_xf(x/N)η_x tends to infinity in probability. Thus the N² lattice-Laplacian amplification is not tight at susceptibility normalization, without a power-law assumption. For Ψ_a=c a^{3−p/2}Σf(ax)η_x, a^{−2}Ψ_a is not tight whenever p>−1. This upgrades the earlier divergent second-moment calculation using the proved nondegenerate innovation white-noise limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/innovation-white-noise.md#statement
+- research/critical-3d-ising-conformal-limit/work/innovation-white-noise.md#amplification-consequence
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/innovation-white-noise.md#review
+relation_list:
+- type: use
+  target_id: base-dlr-innovation-coercivity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/innovation-white-noise.md#statement
+  note: 采用精确有限程创新协方差及 mη>0。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md#lattice-moment-inequality
+  evidence_location: research/critical-3d-ising-conformal-limit/work/innovation-white-noise.md#statement
+  note: 混合自旋统一矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

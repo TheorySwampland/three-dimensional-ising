@@ -1,0 +1,24 @@
+id: astra-e-loop-corrected-complete-binary-gap
+kind: conclusion
+title: A retained loop factor controls complete binary-output gaps
+claim: For arbitrary observed subset and independent binary channels with squared reliabilities q_i<1, put Λ=||diag(√q)Cdiag(√q)||, q_*=max q_i and ε_q=Λ/(1−√q_*)³. If ε_q<1, the actual full/even gaps satisfy λ_full≥(1−ε_q)/Ξ and λ_ev≥2(1−ε_q)/Ξ. If Ξ<2 and Λ≤(2−Ξ)/16, then λ_ev≥1+(2−Ξ)/(2Ξ)>1. All degrees and observation marginals are included; Ξ is part of the bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#2-transfer-to-complete-binary-output-gaps
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#6-exact-checks-and-evidence
+  note: Separate spin-pair and even-edge-subset enumeration checks complete overlap/output densities and covariance/form inequalities on whole even/odd Walsh spaces. Fixtures include overlapping squares, trees, a cubic-cell marginal and zero couplings; the punctured-field guard uses the actual output law.
+relation_list:
+- type: use
+  target_id: astra-e-overlap-positive-loop-density
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#2-transfer-to-complete-binary-output-gaps
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/discrete-bochner-even-gap.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#2-transfer-to-complete-binary-output-gaps
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u333-pn-response-law-relative-cutoff
+kind: conclusion
+title: The response law has a paid relative cutoff and terminal closure
+claim: For c=2T and the first-cutoff intensity X_T, QPF24 gives E[ZX_T^n]≤n!c^(n−1)J_T. When J_T>0, its marked response law has sample density ZX_T/J_T and exponential moment at most (1−θ)⁻² for X_T/c. The second cutoff has X_(T,u)≤(u+1)c and J_T−J_(T,u)≤min(1,4e^(−u/2))J_T. Choosing u=2log(4/ε) retains fraction 1−ε and changes that marked law by TV≤ε. At a finite marked stage with the full initial data fixed, remaining q bits retain their original fair conditional law; this cancellation is not asserted for the terminal mark or after hiding those data. The response tilt is not the original completed probability.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-q-prefix-feedback-and-whole-pool-localization.md#7-b17s-moment-mechanism-with-our-genuine-terminal-closure
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-q-prefix-feedback-and-whole-pool-localization.md#8-a-second-q-prefix-cutoff-its-terminal-mark-and-exact-conditional-law
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-q-prefix-feedback-and-whole-pool-localization.md
+  note: Complete independent review of QPF1–33, both analytic localizations and the terminal mark; PASS. No positive original response is certified.
+relation_list:
+- type: use
+  target_id: u333-pn-q-prefix-exponential-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-q-prefix-feedback-and-whole-pool-localization.md#7-b17s-moment-mechanism-with-our-genuine-terminal-closure
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

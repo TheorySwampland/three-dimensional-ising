@@ -1,0 +1,26 @@
+id: u338-two-sided-parity-cost-envelope
+kind: conclusion
+title: A reciprocal large-parity bound and a uniform Gaussian label cost
+claim: For the same fresh-law mixed matching mean e_A^H, k=|A|, e_A^H≤min{1,3C₀/(k+1)}W_fW_g (PW7). Combined with PMB’s linear bound, e_A^H≤min{C₀kF_*^fF_*^g,3C₀W_fW_g/(k+1),W_fW_g} (PW8). For the unchanged Gaussian normalization let n_N=N³/Γ_N. Every actual label with u=k/n_N>0 and dominated history-dependent probes obeys e_{∂B}^{E∖K_h}≤min{a₀u,b₀/u}≤C_* independently of N,h,K,B; the zero label has zero cost (PW16). This bounds the lower-response certificate, not the response itself.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md#2-reciprocal-parity-cost-without-selecting-two-clusters
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md#4-gaussian-scale-and-a-uniform-bound-for-each-label
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-window-matching-budget-batch-38.md
+relation_list:
+- type: use
+  target_id: u338-reciprocal-odd-cluster-count
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md#2-reciprocal-parity-cost-without-selecting-two-clusters
+  note: PW4 adopts PMB’s reciprocal-count lemma.
+- type: use
+  target_id: u338-linear-parity-matching-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md#1-the-same-fresh-law-matching-cost
+  note: PW3 explicitly retains the reviewed linear matching estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

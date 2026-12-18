@@ -1,0 +1,29 @@
+id: u333-b-root-boundary-error
+kind: conclusion
+title: The complete-root response differs from its boundary-pair term by a vanishing error
+claim: In the critical infinite free nearest-neighbor state on $\mathbb Z^3$, use the full original Gaussian source at every real $R\ge1$ and fixed completion bound $j\le B$. For $q_R=\lambda_R^2/V_R$, $c_p=\sqrt2/p_{\rm D}$ and $\theta_R=(105\sqrt3)^{1/6}(2q_R)^{1/3}$, BCR20 gives $0\le\mathcal R_R-\mathcal B_R^\partial\le\varepsilon_R=c_pB(\theta_R+2\,315^{1/8}\sqrt{\theta_R})\to0$. The self term is $O(BR^{-1/3})$, the linear term and total error are $O(BR^{-1/6})$. The calculation requires neither Binder collapse nor positive completion mass. It also holds with the same deterministic gate $Z_L$ replacing $Z$, without proving that a fixed gate retains positive response. The actual unthinned same-color contact-pair quantity $\Xi_R$ satisfies $p_1^2\Xi_R\le\mathcal B_R^\partial\le\Xi_R$. It supplies a sufficient lower-bound route for the full-pool response, but positive $\Xi_R$ has not been established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#5-paying-the-first-two-terms-in-the-original-critical-model
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#6-a-precise-boundary-contact-quantity-and-the-same-observation
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md#1-完整结论与对象
+relation_list:
+- type: use
+  target_id: u333-b-root-boundary-pair
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#5-paying-the-first-two-terms-in-the-original-critical-model
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#5-paying-the-first-two-terms-in-the-original-critical-model
+  note: PPD19 的原池二阶矩。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/boundary-cluster-pairs-and-actual-root-response/author/sources/mpc-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md#5-paying-the-first-two-terms-in-the-original-critical-model
+  note: MPC31/32/36 的原 raw-score 矩与全实尺度比率。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

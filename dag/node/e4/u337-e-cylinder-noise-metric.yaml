@@ -1,0 +1,25 @@
+id: u337-e-cylinder-noise-metric
+kind: conclusion
+title: 真实 heat-bath 的 Schwartz cylinder 确定噪声度量
+claim: 以 Gaussian 参考方差 V_N 归一化，θ_N=V_N/(νN³)，实际 carré du champ 的 I_Nij 在 L² 以 O(N^(−1/2)) 趋于 ∫f_if_j。C_b² cylinder 的链式 carré 界及 C_b³ 生成元 Hessian 展开具有同阶误差；标量弱 Stein 界变为 LN9。未证明场律唯一性或动力生成元收敛。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-noise.md#6-a-deterministic-noise-metric-for-arbitrary-schwartz-cylinders
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/local-noise-review.md
+relation_list:
+- type: use
+  target_id: u337-e-local-average-rate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-noise.md#6-a-deterministic-noise-metric-for-arbitrary-schwartz-cylinders
+  note: 用 LN5 控制局域热浴系数平均。
+- type: use
+  target_id: u337-e-weak-force-stein
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-noise.md#6-a-deterministic-noise-metric-for-arbitrary-schwartz-cylinders
+  note: 标量 LN9 采用 SB24 的 trapezoidal 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

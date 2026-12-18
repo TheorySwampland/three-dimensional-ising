@@ -1,0 +1,25 @@
+id: defect-parity-source-information-transfer
+kind: conclusion
+title: 原 source family 的 Fisher/entropy 信息损失和固定核重建
+claim: 原 positive four-source lift ν_u=μ_u^src K_u、β_c/2≤J_0+ud≤β_c、有限 d 下，source 可测 score 在 full-minus-parity 中消去，Fisher gap=E_{μ_u^src}U_u。两向 entropy gap 的式 (18) 各保留对应 endpoint source law；固定 critical K_0 的双向 reconstruction 则均用同一 endpoint μ_t^src。优化 Hölder 给 density ceiling 的四次多项式而非指数代价。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md#actual-source-fisher-loss
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-source-information-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md#actual-source-fisher-loss
+  note: 使用 remainder 全阶矩及 exact projection budget。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-thermal-information-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md#actual-source-fisher-loss
+  note: 使用 vacuum density transport 和 conditional exponential-family identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: astra-l-fixed-support-terminal-trial-obstruction
+kind: conclusion
+title: A fixed number of active endpoints has vanishing capture on H scales
+claim: For the original H family, a_R=Θ_R/R³ and all actual finite deleted graphs, OT15 gives C_β≥(c_H/a_R)Σ_zp_β(z)². More generally every nonnegative vector c supported on at most N active vertices obeys C_H(w_R,c)²/[V V_H(c)]≤C_HNa_R (OT16). Since a_R≤Cδ_R, a fixed finite number of endpoints cannot give scale-uniform positive capture on the stipulated collapse family. No restriction on endpoint location is needed. Spreading the conditional trial still leaves its collision term and off-diagonal covariance with the actual source denominators to control.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md#5-why-an-individual-local-mismatch-endpoint-is-insufficient-at-these-scales
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p40-original-trial-and-source-costs.md
+  note: OT14–OT16 on the stated H family.
+relation_list:
+- type: use
+  target_id: astra-l-completed-mismatch-odd-trial
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md#5-why-an-individual-local-mismatch-endpoint-is-insufficient-at-these-scales
+- type: rule_out
+  target_id: astra-l-gap-finite-mismatch-capture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md#5-why-an-individual-local-mismatch-endpoint-is-insufficient-at-these-scales
+  note: Producing a fixed positive terminal capture from a legal nonnegative trial on only a fixed number of mismatch endpoints on the collapse family.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

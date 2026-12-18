@@ -1,0 +1,22 @@
+id: u337-pf-separated-reconstruction-criterion
+kind: conclusion
+title: A separated cubic reconstruction would force positive three-pin energy
+claim: In the H2 setup, let D_a=||(I−proj_{z_a})n_a||. Then E_a≥(D_a−η_a)_+². More concretely, deterministic coefficients t_a with ||t_a||≤L, 〈t_a,z_a〉=0 and ||A_a* t_a−N_a||₂≤ε_a satisfy E_a≥[(||N_a||²−||N_a||ε_a−Lη_a)_+]²/L², L>0. Thus bounded-cost reconstruction with limsup ε_a<√R_Δ(f) would give a positive original E_a liminf. No such coefficients or lower distance are constructed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-pin-frame.md
+  note: Author v2, PF32–PF35; sufficient inequalities, not existence of the reconstruction.
+relation_list:
+- type: use
+  target_id: u337-pf-simultaneous-decoder-replacement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+  note: PF33–PF35 explicitly project and pair PF24, retaining the decoder term.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

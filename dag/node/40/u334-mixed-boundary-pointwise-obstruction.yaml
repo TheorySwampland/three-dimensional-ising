@@ -1,0 +1,18 @@
+id: u334-mixed-boundary-pointwise-obstruction
+kind: conclusion
+title: 混号真实边界下的点态损失反例
+claim: 五点自由链 u–a–b–c–v，内部 D={a,b,c}、边界 B={u,v}，条件于实际 (+,−) 边界，取 M₁=σ_a、M₂=σ_b，则 m_b=0 而 d=c₀−c(B)>0。内外 tanh 耦合 t=s=1/2 时 d=1/10，边界概率为 15/64。故 d≤|m₁m₂| 的点态强化不成立；这不否定平均损失 δ≤R 或真实反射结构下的二次比较。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md#4-混号边界下一个正概率的点态反例
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/even-response-adoption-review.md#general-boundary-comparison
+  note: The source explicitly reconstructs the positive-probability mixed-boundary chain counterexample to pointwise loss domination.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

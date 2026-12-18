@@ -1,0 +1,25 @@
+id: base-polynomial-coordinate-cone
+kind: conclusion
+title: 全多项式 OS 空间的坐标谱锥
+claim: 平稳随机温和分布具有各阶连续有限矩、立方对称及坐标/对角多项式反射正性时，每个坐标时间 OS 空间联合谱满足 E≥max(|p1|,|p2|)，所有多项式平移矩元在 Re z0>|Im z1|+|Im z2| 全纯且为收缩。无需幂律、径向协方差或 Ising 配对；该结论本身不证明旋转。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/polynomial-coordinate-cone.md#hypothesis
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/polynomial-coordinate-cone.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/mirror-radiality.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/polynomial-coordinate-cone.md#hypothesis
+  note: 采用 separate-strip 联合连续方法。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/polynomial-coordinate-cone.md#hypothesis
+  note: 采用正矩阵 Laplace 表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

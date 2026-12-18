@@ -1,0 +1,21 @@
+id: u3310-retained-gram-rank-one-obstruction
+kind: conclusion
+title: A rank-one Gram interface can retain the negative mesh power
+claim: The finite matrix interface K=R⁻⁴Δvv*, α=v and t=a⁻¹ᐟ²R^{1/2−2Δ}v, with v a positive unit vector and max v_e≤Ca³, has the stated trace, entry scale, rank one and positive stress-extended block. Its only nonzero eigenvalue survives the GT10 cutoff, yet the retained pairing is a⁻¹ᐟ²R^{1/2−2Δ}. This is not an Ising realization; it shows that trace and rank bounds alone do not control the actual stress coupling vector.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gram-stress-response.md#7-a-small-rank-alone-cannot-pay-the-remaining-stress
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gram-stress-response-review.md
+relation_list:
+- type: rule_out
+  target_id: u3310-retained-gram-sct-bound-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gram-stress-response.md#7-a-small-rank-alone-cannot-pay-the-remaining-stress
+  note: Inferring the missing stress bound solely from the retained mode count, Gram trace, entry scale and already available block positivity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

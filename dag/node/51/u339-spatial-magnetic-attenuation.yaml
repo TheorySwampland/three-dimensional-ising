@@ -1,0 +1,21 @@
+id: u339-spatial-magnetic-attenuation
+kind: conclusion
+title: Spatial attenuation of magnetic covariance
+claim: For nonnegative spatial fields b, define d_b(x,y) as the minimum of Σ_{z∈P}log cosh b_z over positive-coupling simple paths, including endpoints. Then Γ_b(x,y)≤G_b(x,y)e^{−2d_b(x,y)}. At uniform field q on a connected finite graph this is Γ_q(x,y)≤G_q(x,y)sech(q)^{2(d_H(x,y)+1)}; the corresponding original-lattice bound also holds. The factor 2 is sharp already for one physical edge with field at one endpoint. The prefactor is the actual-field pair expectation, not G₀.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/spatial-field-response.md#5-a-nonuniform-spatial-attenuation-bound-and-its-sharp-factor
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-spatial-field-response.md
+relation_list:
+- type: use
+  target_id: u339-actual-even-ghost-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/spatial-field-response.md#5-a-nonuniform-spatial-attenuation-bound-and-its-sharp-factor
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

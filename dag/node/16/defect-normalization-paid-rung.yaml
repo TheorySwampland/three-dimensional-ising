@@ -1,0 +1,21 @@
+id: defect-normalization-paid-rung
+kind: conclusion
+title: The boundary normalization pays the rung compensation
+claim: For a finite free zero-field Ising graph \(D\) with nonnegative finite couplings and arbitrary nonnegative rungs \(B_v\), let \(W_B=\exp[-2\sum_vB_v\eta_v]\), \(\Xi_B=\mathbb E_DW_B\), and \(\mathcal R_B=H_B-G_D\). The exact unnormalized identity is \(\Xi_BH_B(z,w)=2\mathbb E_D[A^-_{zw}W_B]\), and \(0\le\Xi_B\mathcal R_B(z,w)\le(1-\Xi_B)G_D(z,w)\). The compensation is paid by a loss in the same boundary normalization that enters the full-cluster probability. The finite original-source average retains a deletion-minus-compensation term that need not be positive; no separate convergence of unrestricted infinite counterfactual sums is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/cluster-rung-compensation.md#exterior-interpolation
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cluster-rung-compensation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cluster-rung-compensation.md
+  note: 采用完整 cluster identity 与 allocation FKG。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

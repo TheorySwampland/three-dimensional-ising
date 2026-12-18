@@ -1,0 +1,31 @@
+id: u332-e-uniform-bulk-high-strength-endpoint-rate
+kind: conclusion
+title: The original bulk high-strength endpoint has a uniform all-real-scale rate
+claim: In the original complete Gaussian bulk channel at every real R≥1, retain q=w/λ, c_R=λW/V, nonlinear residual u_R, linear residual H_R, gain ε_R=H_R−u_R, original component Laplace L_R and damped actual-output excess d_R, with u_R=L_R+d_R. Let ρ(A)=1 for A≤1 and (1+log A)^(3/2)/A for A≥1. For every finite t>0, 0≤tu_R,tL_R,td_R,c_R−tH_R,c_R−tε_R,c_R−t(ε_R+d_R)≤Cρ(t/λ_R). Therefore sup_(R≥1,t≥Bλ_R) of these errors is≤C(1+log B)^(3/2)/B→0. Every finite schedule t_R/λ_R→∞ reaches both strength-multiplied endpoints c_R without assuming defect collapse or an SQ restriction. The sign decoder and checkerboard coercivity are credited inputs; this adds their uniform rate. It neither proves necessity/optimality of the window nor controls undamped likelihood excess or a plane observer.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-high-strength-original-bulk-endpoint.md#1-unchanged-experiment-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-high-strength-original-bulk-endpoint.md#5-the-two-endpoints-and-uniform-schedules
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-uniform-high-strength-original-bulk-endpoint.md
+  note: Complete QH1–QH18 mathematical PASS; final canonical binding resolves the required old SR20 Gaussian-cosh attribution. Root/branch are authors and the reviewer’s HS authorship is an adopted-input role.
+relation_list:
+- type: use
+  target_id: u332-e-fixed-scale-high-strength
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-high-strength-original-bulk-endpoint.md#3-the-hs-decoder-with-a-uniform-scale-bound
+  note: QH reuses the HS sign decoder and adds an explicit uniform Gaussian summation rate.
+- type: use
+  target_id: u332-e-finite-energy-signed-source-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-high-strength-original-bulk-endpoint.md#4-the-credited-checkerboard-bound-and-the-weighted-operator
+  note: QH14 explicitly credits SE5’s finite-support checkerboard lower bound.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-high-strength-original-bulk-endpoint.md#7-exact-inputs-duplication-scope-and-roles
+  note: The canonical’s opening attribution and final review identify QH7 as the old SR20 Gaussian-cosh lower comparison; no new claim of that input is made.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

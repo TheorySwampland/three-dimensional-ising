@@ -1,0 +1,21 @@
+id: u335-ckg-martingale-envelope
+kind: conclusion
+title: A true-martingale envelope gives full-horizon bounds for the killed Gram process
+claim: For each fixed p>1, the component-killed original Gram scalar has a continuous positive true-martingale envelope M_t with G_t^p≤M_t and EM_t=1 at every finite time. Thus P(sup_(t≥0)G_t≥u)≤min(1,u⁻ᵖ) and E(sup G_t)^r≤p/(p−r) for 0<r<p, uniformly over the stated finite models. In each fixed model G eventually vanishes and converges in L^r; changing p changes the stopping rule, and no uniform killing time or pth maximal moment is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-component-killing-martingale-envelope.md#5-continuous-martingale-envelope-and-maximal-bounds
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-component-killing-martingale-envelope.md
+relation_list:
+- type: use
+  target_id: u335-ckg-component-killing-gram
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-component-killing-martingale-envelope.md#5-continuous-martingale-envelope-and-maximal-bounds
+  note: CK18在CK15原Gram平方和组件停止上构造真鞅包络。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

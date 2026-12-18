@@ -1,0 +1,45 @@
+id: base-sparse-plane-prediction-vanishing
+kind: conclusion
+title: Sparse plane patch
+claim: |-
+  There is a useful consequence for a sampled finite plane patch. Suppose, along the sequence considered, that the susceptibility-normalized separated covariance has the locally uniform Coulomb limit
+
+  \[
+  \frac{N^3}{\chi_N}G(x_N-y_N)
+  \longrightarrow\frac{\kappa}{|x-y|},\qquad \kappa>0,
+  \tag{12a}
+  \]
+
+  uniformly when \(x_N/N,y_N/N\) range over fixed compact sets separated by a positive distance. Fix finitely many bounded bulk tests supported in a compact subset of \(\{x_1>0\}\), at positive distance from \(P=\{x_1=0\}\). Let \(B_{N,R}=P\cap[-RN,RN]^3\cap\mathbb Z^3\), for fixed \(R<\infty\), and let \(U_{N,R}\) sample each site of this patch independently with probability \(p_N\), independently of the spins.
+
+  \[
+  \boxed{
+  \operatorname{Var}\!\left(
+  \mathbb E[H(X_N(f_1),\ldots,X_N(f_q))
+  \mid U_{N,R},\sigma_{U_{N,R}}]
+  \right)
+  \le C_R\frac{p_N\chi_N}{N}.
+  }
+  \tag{12b}
+  \]
+
+  Thus \(p_N\chi_N/N\to0\) makes the sampled-patch predictor converge to its unconditional expectation in \(L^2\), for every fixed \(R\) and every \(H\) satisfying (8). This low-density conclusion uses no Gaussian identification of the bulk field beyond the stated covariance upper bound. It does not cover the entire infinite sampled plane: the constant depends on the fixed patch, and no uniform tail estimate is asserted here.
+
+  The complementary Coulomb plane-trace result proves recovery of the full half-space predictor from the sampled entire plane when \(p_N\chi_N/N\to\infty\). The two results exhibit the same density scale but concern different observation sets. They do not establish a necessary or sharp threshold for the entire plane. For a nonzero nonnegative compact bulk test, the limiting Coulomb potential on that plane decays as a positive constant times \(|z|^{-1}\); its square has a logarithmically divergent plane integral. Consequently the fixed-patch bound (12b) cannot be summed to infinity using this estimate alone.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/boundary-reveal-bound.md#sparse-plane-patch
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/boundary-reveal-bound.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/boundary-reveal-bound.md#independent-random-observation
+  evidence_location: research/critical-3d-ising-conformal-limit/work/boundary-reveal-bound.md#sparse-plane-patch
+  note: 应用随机观察上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

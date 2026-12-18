@@ -1,0 +1,22 @@
+id: u335-pm-integrated-fourth-conversion
+kind: conclusion
+title: A complete-response bound from a cumulative moving-source budget
+claim: For the original source, PM19 defines Qbar_(4,R)(T;I)=3T⁻³∫₀ᵀu²Qeff_(4,R)(T,u;I)du using the terminal- and window-dependent effective source. For every real R≥1 and 0<T<1, N_R(T)/(T³V_R)≤e^{T²/2}(1−T)⁻² liminf_n Qbar_(4,R)(T;I_n). The bound is dimension free and follows the fixed-R,T,I spin-box limit before observation exhaustion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md#4-original-source-adaptation-and-a-cumulative-criterion
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md
+  note: PM1–34、PP1–6按原条件获PASS；PM22未证，PM23为条件推论。
+relation_list:
+- type: use
+  target_id: u335-pm-terminal-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md#4-original-source-adaptation-and-a-cumulative-criterion
+  note: PM19–21采用终点校准的真实鞅与时间积分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

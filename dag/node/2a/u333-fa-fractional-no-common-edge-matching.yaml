@@ -1,0 +1,20 @@
+id: u333-fa-fractional-no-common-edge-matching
+kind: conclusion
+title: A bounded matching family replaces the disjoint-pair shortcut
+claim: For nonnegative matching weights on 2m labels and t=min_e max_(M:e∉M)ω_M>0, there is a family H of q distinct matchings with 2≤q≤m+1, empty common-edge intersection, and t²≤∏_(M∈H)ω_M^(2/q) (FO9). Consequently FO10 bounds |κ_(2m)|² by the finite sum of the associated fractional matching products. Two disjoint matchings are not required; the Petersen example is compatible with this assertion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#3-a-replacement-for-the-disjoint-matching-square-shortcut
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md
+relation_list:
+- type: use
+  target_id: u333-fa-all-order-forbidden-pair-cumulant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#3-a-replacement-for-the-disjoint-matching-square-shortcut
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: base-local-star-deletion-response
+kind: conclusion
+title: 删点响应与穿孔图局部偶对协方差双向比较
+claim: 同耦合有限自由图删除 u 后，相关损失为正星展开式(8)。最大度≤6 时与穿孔图中邻点偶对协方差和双向可比，常数 a_β=t²/(1+15t²+15t⁴+t⁶)、b_β=t²(1+6t²+t⁴)，t=tanhβ；有限多点删除按实际中间图望远镜求和。不能把穿孔协方差换为全图。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-deletion-response.md#positive-star-expansion
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-deletion-response.md#verification-and-remaining-task
+relation_list:
+- type: use
+  target_id: base-even-product-pair-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-deletion-response.md#positive-star-expansion
+  note: 用于星展开高阶项的上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

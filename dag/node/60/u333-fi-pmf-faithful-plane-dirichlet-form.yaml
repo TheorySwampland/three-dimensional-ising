@@ -1,0 +1,24 @@
+id: u333-fi-pmf-faithful-plane-dirichlet-form
+kind: conclusion
+title: Faithful natural-plane covariance and its Dirichlet form
+claim: On that same hypothetical branch, the actual spatial translation kernel and CT3 imply kerK={0}. Thus E_h(f)=||K^(−1/2)(hf)||², with domain{f:hf∈RanK^(1/2)}, is a densely defined Dirichlet form on all L²(R²,h²dx), with symmetric sub-Markov resolvent V_t. The constant1 has energy1−p₀, and E_h(1,f)≥0 for nonnegative form-domain f. No locality, hard-plane recovery, p₀=0 or L² vector K^(−1)h is required or established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-positive-resolvents-and-faithfulness.md#1-exact-existing-inputs-and-the-statement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-plane-positive-resolvents-and-faithfulness.md
+relation_list:
+- type: use
+  target_id: u333-fi-pmf-positive-plane-resolvents
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-positive-resolvents-and-faithfulness.md#6-the-resulting-dirichlet-form-and-the-finite-energy-source
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-positive-resolvents-and-faithfulness.md#7-attribution-chronology-and-the-remaining-research-obligation
+  note: PMF explicitly adopts CT3’s spatial tail in its separation argument; no ancestor theorem was re-extracted here.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

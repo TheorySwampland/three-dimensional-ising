@@ -1,0 +1,25 @@
+id: u337-e-covariance-stationary-pinning
+kind: conclusion
+title: 消去全协方差一阶变化的径向切向
+claim: 有限 Q=D−J>0，以 PT2 的有界二次修正构造全 t≥0 可积 path，t=0 全协方差一阶导数为零，而连通四点导数仍为 PT7 的负局域乘积和。硬端点保持同耦合 Ising；原 β_c 盒上的体积一致固定 cylinder TV 有 PT10 的 t^(−1/2) 与临界边界费用。只消除一阶协方差，不控制正 t 的高阶响应。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pinning-tangent.md#2-every-covariance-has-zero-first-variation
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/pinning-tangent-review.md
+relation_list:
+- type: use
+  target_id: u337-e-radial-positive-fourth-tangent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pinning-tangent.md#2-every-covariance-has-zero-first-variation
+  note: 使用 Gaussian 回归与四阶 Wick score。
+- type: use
+  target_id: u337-e-radial-local-hard-endpoint
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pinning-tangent.md#2-every-covariance-has-zero-first-variation
+  note: PT10 延用局部半径集中和原边界比较，另检查修正的体积一致性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u333-fq-sparse-mask-cubic-certificate
+kind: conclusion
+title: A fixed cubic certificate above all microscopic linear predictors
+claim: Under SM’s two-point hypotheses and the additional actual analytic body/trace law and fixed positive probes of WN, put Y=τ(ρh), n=∫ρh²>0 and A=−κ₄(Φ(f),Y,Y,Y). For WN’s fixed three-test cubic P_a,N,α and the true microscopic posterior M_a,N, SM30 gives lim_(α↓0) α^−3 lim_(a↓0)lim_(N→∞)[E|M−L_B|²−E|M−P|²]=A²/(6n³). If A>0, the cubic improves the complete mask-adaptive linear predictor at every sufficiently small fixed strength. The same quantity lower-bounds the ordered nonlinear residual liminf. The theorem proves neither A>0 for the actual law nor convergence of the complete nonlinear posterior.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md#6-consequence-for-the-fixed-cubic-certificate
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-mask-complete-linear.md
+relation_list:
+- type: use
+  target_id: u333-fq-sparse-mask-linear-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md#6-consequence-for-the-fixed-cubic-certificate
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md#6-consequence-for-the-fixed-cubic-certificate
+  note: WN17–WN24 supply the fixed polynomial and score/moment limits; WN6 is used only under its non-Gaussian actual-law premise.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

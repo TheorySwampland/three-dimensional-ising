@@ -1,0 +1,22 @@
+id: u3310-finite-folded-bayes-approximation
+kind: conclusion
+title: Finite folded Bayes approximation avoids inverse atom probabilities
+claim: Use the original membership prior ρ^[R], then the true finite free q/t kernels. For |F|≤B, the centered finite Bayes predictor satisfies ‖v_T−v̂_{R,T}‖²_{L²(π_P)}≤8BΣ_{x∈S}α_x(F)m_R(x)+8B²min(1,Σ_{z∈T}m_R(z)). No inverse minimum plane-pattern probability occurs. The same error bounds the true signed inverse pair-Gram response. For growing compact physical sources, FSP29 permits a nonquantitative all-real-mesh outer-radius choice, not a prescribed polynomial radius.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/folded-source-next.md#9-a-finite-folded-approximation-with-the-original-membership-prior
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/folded-source-next.md#10-what-the-approximation-pays-in-the-exact-np-metric
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch24-folded-source-review.md
+relation_list:
+- type: use
+  target_id: u3310-folded-plane-likelihood-predictor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/folded-source-next.md#10-what-the-approximation-pays-in-the-exact-np-metric
+  note: FSP30–31 compare the literal original predictor and its quadratic projection.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

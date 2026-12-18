@@ -1,0 +1,21 @@
+id: u3310-actual-path-effective-response
+kind: conclusion
+title: One restored original path gives an exact normalized response
+claim: Let P be a simple original NN path of length ℓ≥2 with endpoints a,b retained in a zero-field graph and all internal vertices absent from H. Keep only its path edges at β_c and give internal vertices zero source. Keep z≥0 on the original retained vertices. With τ=tanh(β_c)^ℓ, the retained spin density is (1+τσ_aσ_b)/(1+τG_H(a,b)), so ΔV=τ Cov_H(M_z²,σ_aσ_b)/(1+τG_H(a,b))≥τD_H(z;a,b)/(1+τG_H(a,b)), where D_H=Σ_xy z_xz_y|G_H(x,a)G_H(y,b)−G_H(x,b)G_H(y,a)|. Fixed-path free exhaustion and summable-source limits retain the statement on arbitrary original induced domains.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md#3-an-original-nearest-neighbor-path-produces-an-exact-effective-edge
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md#4-fixed-finite-paths-critical-free-limits-and-summable-sources
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch43-sequential-path-response-certificate-review.md
+relation_list:
+- type: use
+  target_id: defect-parity-pair-determinant-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md#3-an-original-nearest-neighbor-path-produces-an-exact-effective-edge
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

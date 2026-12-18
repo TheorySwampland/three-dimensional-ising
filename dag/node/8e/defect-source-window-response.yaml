@@ -1,0 +1,23 @@
+id: defect-source-window-response
+kind: conclusion
+title: Unconditional source-window response lower bound
+claim: The collective term A_ℰ in the four-leg dilution inequality has an unconditional lower bound for a window containing the bonds incident to one source. At criticality, ∑e∋x ∂K_e G(x,y)≥[12/sinh(12βc)]G(x,y) for x≠y. For M_a,i=b_a∑x f_i(ax)σ_x and ℰ_a,3 containing every edge incident to the third support, A_ℰ≥c b_a⁴a⁻⁶ and B_ℰ≤C b_a⁴a⁻¹² for sufficiently small a. A planar subwindow has A_𝒫≥c b_a⁴a⁻⁵ and B_𝒫≤C b_a⁴a⁻¹⁰log(2/a). The derived explicit fourth-cumulant lower bounds tend to zero at the requested normalization for Δ∈(1/2,1); no nonzero continuum fourth amplitude is established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/collective-response-transfer.md#result
+- research/critical-3d-ising-conformal-limit-defect/msg/star-response-lower.md#finite-local-response
+- research/critical-3d-ising-conformal-limit-defect/msg/star-response-lower.md#source-window-consequence
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/collective-response-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/collective-response-transfer.md
+  note: 采用四腿 dilution A/B 接口；源与归一化求导时固定。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: astra-e-nonpositive-precision-rank-obstruction
+kind: conclusion
+title: Nonpositive off-diagonal precision limits active sites and admits diagonal degradation
+claim: For PSD Q with nonpositive off-diagonal entries, let N_act count positive diagonals and D=diag Q. Then N_act≤2rank Q≤2dim Y and Q⪯2D; for r≥0, rᵀQr≤Σ_iQ_iir_i²≤||r||∞²tr Q. Disjoint coordinate differences attain factor two. After whitening, this readout is a randomized degradation of independent site observations with precision 2D, comparing each explained variance separately. The sign condition is necessary and sufficient to preserve posterior FKG uniformly over all finite ferromagnetic models, not a necessity condition on every single interacting model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#4-rank-information-budget-and-a-diagonal-comparison
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#8-verification
+  note: Independent original two-replica and induced same-color Ising tables check posterior lattice/covariance signs, singular precision ranks, cubic edge/nonedge slack saturation, the sharp four-site readout and both plaquette counterexamples. The finite-noise violation uses a rigorous Gaussian tail and rational exponential bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

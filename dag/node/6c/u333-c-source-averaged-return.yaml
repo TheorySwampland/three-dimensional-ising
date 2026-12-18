@@ -1,0 +1,21 @@
+id: u333-c-source-averaged-return
+kind: conclusion
+title: Original source-averaged return bound
+claim: For nonzero $w\ge0$ in $\ell^1(\mathbb Z^3)$, retain the original endpoint law $\pi_w(a,b)=w_aw_bG(a,b)/V(w)$. Then $\mathcal R_{w,L}(y)\le G(y)\epsilon_L(y)K_w(y)/V(w)\le2S_L(y)\le C/L$ for $L\ge2|y|_\infty+2$ (AR11). This holds for the full Gaussian law at every real $R>0$ with the same constant, and gives $\lim_{L\to\infty}\sup_{R>0}\mathcal R_{R,L}(y)=0$ for each fixed $y$. No uniform finite-box assertion for roots near its boundary is made.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md#4-original-gaussian-averaging-and-the-order-of-limits
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-short-source-switching-and-gaussian-return.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md#3-paying-the-short-current-tail-with-the-old-reflected-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md#4-original-gaussian-averaging-and-the-order-of-limits
+  note: 采用 FE4/11 的完整分量通行和旧反射屏，仅给短源 current 附加比较 vacuum；不是三 current 屏。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u333-o-proper-q-sq-log-moments
+kind: conclusion
+title: The original SQ envelope gives logarithmic proper-Q higher-moment losses
+claim: On the existing SQ radii, QOM17 gives $\mathcal B_R\le C\lambda_R^2\log(2+R)$. Hence $E_Q(M_a/\lambda_R)^p\le C_p[\log(2+R)]^{p/2}$ and the selected kth-mass version retains $(E_QU)^{1-k/p}$ (QOM18). Combining with the old uniform second moment gives, for real s>2 and integer p>s, $E_Q(M_a/\lambda_R)^s\le C_{s,p}[\log(2+R)]^{p(s-2)/(2(p-2))}$ (QOM19). This does not remove the logarithm, give uniform integrability of the normalized square, or bound DCI’s deletion-capacity remainder in the reverse direction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-moments-through-replica-overlap.md#5-what-the-actual-sq-envelope-supplies
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-moments-through-replica-overlap.md
+relation_list:
+- type: use
+  target_id: u333-o-proper-q-overlap-scale-root-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-moments-through-replica-overlap.md#5-what-the-actual-sq-envelope-supplies
+- type: use
+  target_id: u333-c-proper-q-second-root-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-moments-through-replica-overlap.md#5-what-the-actual-sq-envelope-supplies
+  note: QOM19 interpolates with the already paid 15/c second moment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

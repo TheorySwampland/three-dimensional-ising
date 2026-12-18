@@ -1,0 +1,26 @@
+id: base3-plane-memory-response-magnetic-memory
+kind: conclusion
+title: Finite magnetic strength through a growing heat-bath time
+claim: On A_c>0, fix finitely many smooth bulk sources strictly above the plane and retain the actual likelihood L_{N,t}=E[e^{t·U_N}|σ_P]/Z_N(t). For compact real K and every s_N=o(N), sup_{t∈K}||P_{s_N}L_{N,t}−L_{N,t}||₂→0. The same parameter-independent plane heat-bath kernel preserves the tilted plane laws asymptotically in TV, both chi-squared divergences and both relative entropies. For the actual plane marginal π and its unit-rate conditional heat-bath semigroup P_s, retain the complete magnetic likelihood L_(N,t)=E[e^(t·U_N)|σ_P]/Z_N(t) of a fixed finite smooth bulk-source vector above the plane. If s_Nρ_N^(1/5)→0, with ρ_N=sup_(r≥N)χ_∂(r)/r, then sup_(t∈K)||P_(s_N)L_(N,t)−L_(N,t)||_(L²(π))→0 on every fixed compact magnetic set K. The same parameter-independent kernel gives TV, both chi-squared and both relative-entropy errors tending to zero. This surface-dependent window is unconditional on A_c and distinct from the separate A_c>0 window s_N=o(N).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#finite-magnetic-strength-through-a-growing-heat-bath-time
+- research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#the-actual-plane-form
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-plane-memory-response-whole-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#finite-magnetic-strength-through-a-growing-heat-bath-time
+  note: 无条件窗口使用全 plane energy
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md#gaussian-trace-decoder
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#finite-magnetic-strength-through-a-growing-heat-bath-time
+  note: A_c>0 下使用 fixed finite trace likelihood decoder
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/nonlinear-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/plane-memory-response.md#finite-magnetic-strength-through-a-growing-heat-bath-time
+  note: 采用已构建 actual plane form 和 trace O(N^{-1}) form energy
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

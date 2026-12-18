@@ -1,0 +1,26 @@
+id: u338-entropy-paid-early-response
+kind: conclusion
+title: Actual prefix entropy pays for early outside response
+claim: For the original nonnegative source, let V=E X², F_*=sup_xE[σ_xX], n_eff=V/F_*², and s=sech²b for the original incident-coupling bound b. Let H_{K,m}=D(P_m‖Q_m) be the relative entropy of the actual upper and freshly K-deleted laws of the same complete adaptive prefix, including selected labels. Then E_ψ∑_{j<m}q_j≤8mF_*²(H_{K,m}+½log2)/s² (EP3). Original history/seed averaging gives the same bound with the actual averaged entropy, and the Gaussian estimate EP5 retains the minimum with the full response and 4m²/n_eff,N. Uniformly bounded entropy is an additional premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/entropy-paid-early-response-batch-20.md#0-result-and-its-unpaid-factor
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/entropy-paid-early-response-batch-20.md#4-a-fixed-deletion-entropy-bound-and-the-original-average
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-entropy-paid-early-response-batch-20.md
+relation_list:
+- type: use
+  target_id: u338-pinned-prefix-quadratic-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/entropy-paid-early-response-batch-20.md#1-the-two-prefix-laws-and-the-actual-response-telescope
+  note: EP8 explicitly adopts PB18–20’s actual conditional drift and telescope.
+- type: use
+  target_id: u338-spin-lifted-early-excursion-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/entropy-paid-early-response-batch-20.md#0-result-and-its-unpaid-factor
+  note: Uses the original source and actual outside experiment of PB18/SL19, keeping the lower and upper laws distinct.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

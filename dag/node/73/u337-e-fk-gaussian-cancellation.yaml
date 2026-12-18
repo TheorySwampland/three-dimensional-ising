@@ -1,0 +1,25 @@
+id: u337-e-fk-gaussian-cancellation
+kind: conclusion
+title: 真实完全图 FK 巨簇可被 Gaussian 亏损完全抵偿
+claim: 在 J_n=(1−n^(−α))/n、1/3<α<1/2 的完全图序列，普通 FK 标准源质量满足 E S4→3、Var S2→2，D_n=2E S4−3Var S2→0；选中簇半径趋于 χ3，均匀弦仍为 Gaussian，FK 端点趋 x²φ(x)dx。排除所有有限铁磁图通用的 D≥cE S4（c>0），不排除原三维几何专用估计。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md#4-a-precise-gaussian-regime-with-a-large-ordinary-fk-component
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/cluster-stein-review.md
+relation_list:
+- type: use
+  target_id: u337-e-mean-field-gaussian-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md#4-a-precise-gaussian-regime-with-a-large-ordinary-fk-component
+  note: 使用 C17 的分布与全矩控制。
+- type: use
+  target_id: u337-e-fk-zero-bias
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md#4-a-precise-gaussian-regime-with-a-large-ordinary-fk-component
+  note: 使用该稿的端点与 chord 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,31 @@
+id: base-sparse-current-connection
+kind: conclusion
+title: Current connection bound from sparse source-component thinning
+claim: 'Assume two-sided critical free correlation comparability to (1+|z|)^(−p), 1<p≤3/2. For four separated macroscopic sources and a ball separated from them, let T_n be the summed single-hole deficit over its even sublattice and L_n=n^(3−2p). Source-component thinning gives p_n≥csT_n−Cs²H_n; optimization yields p_n≥c(T_n/L_n)² for p<3/2 and p_n≥cT_n²/log(2+n) at p=3/2. Free-box exhaustion is taken at each fixed n. The controlled thinning also preserves macroscopic covariance capacity with positive probability: below p=3/2, density ε/n^(3−2p) retains mass and capacity of order n^p and can simultaneously keep the remaining source correlation at least half its original value. At p=3/2 the stated capacity scale retains a logarithmic loss. Conditional on a retained hole, thinning at ε/n^(3−2p) (or ε/log(2+n) at the endpoint) leaves every neighboring-site correlation to either remote source at least c_β n^(−p), with probability at least 1−C_βε. These ordinary correlations do not establish the distinct-FK-cluster bridge event.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#current-thinning-at-a-macroscopic-scale
+- research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#covariance-preservation-and-capacity
+- research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#correlation-beside-a-retained-hole
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#remaining-response-and-fk-event
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-boundary-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#current-thinning-at-a-macroscopic-scale
+  note: 采用精确删除和单/双占据界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-deletion-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#current-thinning-at-a-macroscopic-scale
+  note: 采用 local star 与 FK 比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/sparse-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#current-thinning-at-a-macroscopic-scale
+  note: 采用本稿稀疏有限差分界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

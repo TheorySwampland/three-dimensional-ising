@@ -1,0 +1,22 @@
+id: u335-go-vanishing-operator-modulus-obstruction
+kind: conclusion
+title: No graph-uniform vanishing source-operator modulus
+claim: For n independent unbiased spins with w_i=q_i=1, K_t=max_i(4ℓ_i−3ℓ_i²), ℓ_i=tanh²(tσ_i+√tZ_i), and lim_{n→∞}E K_t^p=(4/3)^p for every t,p>0. Any graph-independent moment bound must stay at least this large at each positive time. The obstruction persists for connected finite graphs allowing arbitrarily small positive couplings; it does not refute a finite universal bound or the original critical relative energy upper.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-source-operator-replication.md#5-independent-spins-disprove-every-vanishing-uniform-modulus
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-source-operator-replication.md
+  note: GO10–GO12 and connected-graph scope
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-source-operator-replication.md#5-independent-spins-disprove-every-vanishing-uniform-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-source-operator-replication.md#5-independent-spins-disprove-every-vanishing-uniform-modulus
+  note: Rules out a graph-uniform moment bound E K_t^p≤omega_p(t), valid on one positive-time interval over all the stated finite models, with omega_p(t)→0 as t↓0. GO11 forces omega_p(t)≥(4/3)^p for every t>0; finite universal bounds and the original critical relative-energy estimate remain undecided.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

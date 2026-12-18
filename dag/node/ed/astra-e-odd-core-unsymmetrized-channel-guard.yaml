@@ -1,0 +1,22 @@
+id: astra-e-odd-core-unsymmetrized-channel-guard
+kind: conclusion
+title: A single aligned channel does not satisfy the odd-core comparison
+claim: On a path with repeated marks (x,x,y,y), the fixed aligned xx|yy channel has no odd edges and θ_odd=0 while full-support meeting is tanh^(2L)K>0. Uniform allocation fibers attain the two-thirds three-channel ratio. Thus the stated comparison needs source averaging or the three original weighted channels; fiberwise sharpness is not asserted as sharpness over all positive-source models.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parity-core-source-comparison.md#4-exact-guards-and-what-is-sharp
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parity-core-source-comparison.md#5-verification-and-remaining-mathematical-obligation
+  note: Independent exact spin, parity-plus-optional-edge and full zero/positive-even/odd current reconstructions, with distinguishable-link fiber checks and repeated source labels.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parity-core-source-comparison.md#4-exact-guards-and-what-is-sharp
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parity-core-source-comparison.md#4-exact-guards-and-what-is-sharp
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

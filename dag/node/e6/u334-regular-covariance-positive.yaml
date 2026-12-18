@@ -1,0 +1,25 @@
+id: u334-regular-covariance-positive
+kind: conclusion
+title: Positive definiteness of the regular covariance
+claim: 'For every P in the variance-normalized field-limit class K, the regular covariance k_P(z)dz is a positive-definite tempered distribution: ∫conj(f(x))k_P(y−x)f(y)dxdy≥0 for every complex Schwartz f. In particular 0≤c_P||f||₂²≤S_{2,P}(conj(f),f) as quadratic forms. This is stronger than positivity of the measure k_P dz.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md#5-positivity-of-the-regular-covariance
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-contact-removal.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md#5-positivity-of-the-regular-covariance
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md#5-positivity-of-the-regular-covariance
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,65 @@
+id: base-contact-white-noise-doubling-equivalence
+kind: conclusion
+title: Contact exclusion, white-noise exclusion, and susceptibility growth
+claim: |-
+  Use the exact critical free state and the fixed nonnegative smooth normalization bump \(\psi\) of the normalization-flow note. Let
+
+  \[
+  X_a(f)=b(a)\sum_x\sigma_xf(ax),\qquad
+  \mathbb E X_a(\psi)^2=1,
+  \]
+
+  and let \(\mathcal K\) be the compact set of all subsequential field laws as \(a\downarrow0\). Define \(\mathsf W_\psi\) to be centered Gaussian white noise with covariance
+
+  \[
+  Q_{\mathsf W_\psi}(f,g)
+  =\frac{\int_{\mathbb R^3}f(x)g(x)\,dx}{\|\psi\|_2^2}.
+  \tag{1}
+  \]
+
+  For every \(\mu\in\mathcal K\), the arbitrary-tangent theorem gives its covariance measure in the form
+
+  \[
+  C_\mu=c_\mu\delta_0+C_{\mu,0}(x)\,dx,
+  \qquad c_\mu\geq0,
+  \tag{2}
+  \]
+
+  where \(C_{\mu,0}\geq0\) is locally integrable, continuous and radial away from zero, and bounded by \(A_\mu/|x|\) at infinity. The following statements are equivalent:
+
+  1. Every \(\mu\in\mathcal K\) has \(c_\mu=0\).
+  2. \(\mathsf W_\psi\notin\mathcal K\).
+  3. There are \(\varepsilon>0\) and \(N_0<\infty\) such that
+
+      \[
+      \chi_{2N}\geq(1+\varepsilon)\chi_N
+      \quad\text{for every integer }N\geq N_0.
+      \tag{3}
+      \]
+
+  Here \(\chi_N=\sum_{|x|_\infty\leq N}G(x)\). The same contact-free assertion applies to every susceptibility-normalized covariance tangent: the two normalizations differ, along further subsequences, by a convergent positive factor bounded away from zero and infinity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md#statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/normalization-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md#from-contact-to-pure-contact
+  note: 采用精确规范尺度流。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md#equivalence-with-susceptibility-growth
+  note: 采用紧性与规范比较。
+- type: use
+  target_id: base-radial-positive-mass
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md#equivalence-with-susceptibility-growth
+  note: 非零函数部分在离原点处严格正。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

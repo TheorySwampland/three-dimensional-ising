@@ -1,0 +1,56 @@
+id: base-full-source-occupation-moment
+kind: conclusion
+title: Odd moment and exponential bound for the source component
+claim: |-
+  For every odd positive integer \(n=2m+1\),
+
+  \[
+  \boxed{\quad
+  \mathbb E_{\mathbb Q}H_C(h)^n
+  \le\frac{(n!!)^2}{v}\,A_hB_h^m.
+  \quad}
+  \tag{4}
+  \]
+
+  For \(s\ge0\) with \(s^2B_h<1\), summing the odd powers gives
+
+  \[
+  \boxed{\quad
+  \mathbb E_{\mathbb Q}\sinh(sH_C(h))
+  \le\frac{A_h}{v}\,s(1-s^2B_h)^{-3/2}.
+  \quad}
+  \tag{6}
+  \]
+
+  Combining (4), (6), and (7) proves
+
+  \[
+  \boxed{
+  \begin{aligned}
+  \mathbb E_{\mathbb Q}H_C(h)^n
+  &\le(n!!)^2B_h^{n/2},\qquad n\text{ odd},\\
+  \mathbb E_{\mathbb Q}e^{sH_C(h)}
+  &\le1+2s\sqrt{B_h}(1-s^2B_h)^{-3/2},
+  \qquad 0\le s\sqrt{B_h}<1.
+  \end{aligned}
+  }
+  \tag{8}
+  \] These estimates use the complete component of a sourced-plus-sourceless current on a finite free zero-field ferromagnetic graph, with ordered endpoints sampled with probability w_xw_yG(x,y)/v for a nonzero nonnegative source and h≥0. They are uniform over that source class, not estimates for fixed endpoints or the four-source connection-conditioned law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#odd-moment-and-exponential-bound
+- research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#finite-source-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-overlap-positive-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#finite-source-law
+  note: 采用强制簇颜色的正源实验。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

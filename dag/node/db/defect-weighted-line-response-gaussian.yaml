@@ -1,0 +1,25 @@
+id: defect-weighted-line-response-gaussian
+kind: conclusion
+title: diffuse 行源的定量 Gaussian Laplace 与 likelihood 极限
+claim: R=||d||2、ε=||d||∞、a(d)=sup_i∑|dj|/(1+|i−j|)；在 4Ba(d)|λ|≤1/2 时 log MGF 与 λ²Var/2 的差≤C|λ|³ εR²。任意 varying signed 基线若 R 有界、ε→0、Var→v≥0，则全部复 Laplace/指数加权矩趋 N(0,v)。若新旧 profile 均允许，真实 ℓ² Gibbs density 有所有实幂，双向 Dα→αv/2。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md#quantitative-gaussian-expansion
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/weighted-line-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md#quantitative-gaussian-expansion
+  note: 继承 uniform signed 三阶 double-sum 机制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-response-continuity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md#quantitative-gaussian-expansion
+  note: 实际允许 infinite insertion 的 density 识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u3310-weyl-local-score
+kind: conclusion
+title: The finite Weyl score and its multiplicity obstruction
+claim: For a finite Ising law with finite couplings and fields, W_x=(1−μ(σˣ)/μ(σ))/2 satisfies ⟨W_xF⟩=⟨(F(σ)−F(σˣ))/2⟩ and implements the weighted number of distinct field locations exactly. It is the unique conditionally centered score with E[W_xσ_x|σ_{xᶜ}]=m_x. No source-independent normalized probability score counts arbitrary unreduced repetitions by the Euler rule. With the required fixed field moments, the overlapping-source collision budget is O(b_a²a⁻³); the raw compactly supported score variance in the nearest-neighbor model is of order a⁻³. The two-sided raw variance estimate is for each fixed β>0 and each nonzero real compact smooth weight ω; its constants may depend on β and ω.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/weyl-contact.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-weyl-contact.md
+relation_list:
+- type: refer
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/weyl-contact.md
+  note: §2指出所需固定矩可由单bump前提支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

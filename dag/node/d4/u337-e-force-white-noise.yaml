@@ -1,0 +1,22 @@
+id: u337-e-force-white-noise
+kind: conclusion
+title: 局域热浴力的全实网格白噪声极限
+claim: a^(3/2)Σ_x φ(ax)(σ_x−m_x) 沿所有实 a↓0 在强 S′ 中趋于强度 κ>0 的白噪声，所有 Schwartz 混合矩收敛；与符合 vanishing ℓ² 条件的慢自旋极限独立。这是力场的极限，不是原自旋场极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/effective-memory.md#theorem-em3-force-field
+source_label: EM3
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/effective-memory-review.md
+relation_list:
+- type: use
+  target_id: u337-e-diffuse-force-clt
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/effective-memory.md#theorem-em3-force-field
+  note: 由 EM2 的分散力中心极限定理和矩界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

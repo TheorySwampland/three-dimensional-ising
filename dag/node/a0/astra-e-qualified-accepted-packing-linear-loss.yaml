@@ -1,0 +1,30 @@
+id: astra-e-qualified-accepted-packing-linear-loss
+kind: conclusion
+title: Accepted packings have linear unnormalized loss
+claim: The independent fourth-clock comparison gives D_A≤D for every genuine induced remainder, hence L_k≤kδ and p_k≥max{0,1−binom(k,2)δ}, δ=D/(2V²). For p_k>0 every marginal of Π_k=ν_k/p_k is within TV≤1−p_k of q_H and E_Πkℓ_k≤kδ/p_k. Thus k_N²δ_N→0 yields high acceptance and vanishing loss. Independent equal-source spins make the constants asymptotically sharp. This law is acceptance weighted, not unweighted deletion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md#2-exchangeable-accepted-packings-of-every-order
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-clock-registry-scope-revised.md#3-repaired-current-deletion-consequences-with-the-two-laws-kept-distinct
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fourth-clock-registry-scope.md#1-frozen-versions-and-correction
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fourth-clock-registry-scope.md#5-fc7fc10-and-the-legacy-implication-boundaries
+  note: The independent review passes the revised FC1–FC10 memorandum after the explicit FC8 range correction 0<ε<1, and checks the identified legacy fourth-order steps and implication boundaries. It does not recertify every primary theorem, historical computation, general CJN7, sixth-sign theorem or critical-scale premise.
+relation_list:
+- type: use
+  target_id: astra-e-accepted-packing-exact-recurrence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md#2-exchangeable-accepted-packings-of-every-order
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ursell-monotonicity-domain-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md#2-exchangeable-accepted-packings-of-every-order
+- type: use
+  target_id: defect-signed-energy-product-ursell
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-clock-registry-scope-revised.md#3-repaired-current-deletion-consequences-with-the-two-laws-kept-distinct
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

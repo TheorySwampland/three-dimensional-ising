@@ -1,0 +1,22 @@
+id: u3310-distinct-component-ri-response-ceiling
+kind: conclusion
+title: Different-component restoration has only an O(u) trace-window budget
+claim: For every complete trace window Λ with finite size and connected exterior, let X_Λ be the original-covariance source mass between different retained components. Under the actual ordinary obstacle, E sup_Λ X_Λ(w)/V≤2f(u)(1−d_w), with the supremum inside expectation. The actual joint one-port-per-component restoration certificate satisfies 0≤c_S≤X_S, so the same bound holds after arbitrary measurable admissible window selection. At u=α/R it vanishes as O(R⁻¹). Same-component response remains outside this bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#5-every-complete-trace-window-with-connected-exterior
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#6-the-actual-distinct-component-joint-restoration-certificate
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch41-infinite-component-response-localization-review.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#6-the-actual-distinct-component-joint-restoration-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#6-the-actual-distinct-component-joint-restoration-certificate
+  note: Obtaining a positive macroscopic lower certificate solely from this distinct-component restoration mechanism under the actual ordinary complete-trace-window law, even with adaptive window selection.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

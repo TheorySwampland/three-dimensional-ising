@@ -1,0 +1,21 @@
+id: u333-c-completed-loss-natural-input-error
+kind: conclusion
+title: Natural-input error under the actual completed-loss clock
+claim: Apply the same actual answered decreases $d_j=1_{\{j<\nu_R\}}(L_j-L_{j+1})$, with $\sum_jd_j\le1_{\mathscr A_R}\xi_R$, to the original and simulated complete currents. Then $\widehat{\mathfrak L}_R-\mathfrak L_R=e_Q-e_P$, $|\widehat{\mathfrak L}_R-\mathfrak L_R|=e_Q+e_P$, and each error mass is at most $m_R=E_{p_R}(f_R\xi_R)$; if the already chosen cap has its stated pathwise bound, use the minimum with $\Lambda_R\epsilon_R$ (NWA9–12). For the actual pre-answer clock $a_j=\lambda_R^{-1}\sum_{i<j,\ i<T}w_R(z_i)$ and every fixed $0\le r<2$, $\int a_j^r\,d|\widehat{\mathfrak L}_R-\mathfrak L_R|\le(1+2/(2-r))2160^{r/2}m_R^{1-r/2}$ (NWA17). This uses the paid original late-clock tail and proper-Q root moment; it does not transfer a future P continuation to Q. Finite-measure variation has no probability-only factor one half, and r=2 is not included.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md#4-weighted-error-for-the-actual-pre-answer-gaussian-clock
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md#3-the-unchanged-actual-completed-measure
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-input-approximation-and-original-completed-loss.md
+relation_list:
+- type: use
+  target_id: u333-c-complete-current-natural-input-error
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md#3-the-unchanged-actual-completed-measure
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

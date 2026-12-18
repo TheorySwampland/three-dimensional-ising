@@ -1,0 +1,25 @@
+id: u333-bgr-small-fragment-coalescence-removal
+kind: conclusion
+title: All small-fragment pairs have a paid coalescence-removal cost
+claim: For integer $h\ge1$, let $K^{+h}=\{v:\operatorname{dist}_\infty(v,K)\le h\}$, $A^{+h}=\sum_{v\in K^{+h}}w_R(v)$ and $N_h=(2h+1)^3$. BGR17 gives $\|A^{+h}\|_4\le N_he^{3h^2/(4R^2)}C_8^{1/8}\lambda_R$. Let $\mathcal C_R=2V_R^{-1}E[jX\mathfrak M_K]$ and retain in $\mathcal C_R^{>h-1}$ only actually joined exterior pairs whose two complete component diameters both exceed $h-1$. For any bounded precolor $0\le j\le B$, BGR20 gives $0\le\mathcal C_R-\mathcal C_R^{>h-1}\le K_*BN_he^{3h^2/(4R^2)}\kappa_R$, where $\kappa_R=\lambda_R/\sqrt{V_R}$ and $K_*=2\sqrt2\,188^{1/4}C_8^{1/8}/p$. Every pair with at least one small fragment, including small-large pairs, is covered. This is internal to the coalescence score, not an upper bound for the whole $\mathcal J_R$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#5-growing-neighborhoods-and-small-exterior-fragments
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-review/complete-independent-review.md#1-disposition-exact-object-and-independence
+relation_list:
+- type: use
+  target_id: u333-bgr-gaussian-root-translation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#5-growing-neighborhoods-and-small-exterior-fragments
+  note: The neighborhood budget uses BGR15’s exact translated-source moment.
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#5-growing-neighborhoods-and-small-exterior-fragments
+  note: BGR20 retains the original fourth pool moment in BGR8.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

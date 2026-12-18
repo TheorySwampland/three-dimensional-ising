@@ -1,0 +1,21 @@
+id: u333-fa-cavity-dose-calibration
+kind: conclusion
+title: Cavity-calibrated covariance comparison for vacancy doses
+claim: For nonnegative summable coefficients c,d, define C_B(c,d) as the genuine free deleted-domain covariance with zero-extended deleted coefficients, and B_q(c,d)=Σ_{i∈P}q_iF_c(i)F_d(i). The ordered coupling and the one-site deletion bound give 0≤D_{ρα}(c,d)−A_α(c,d)≤α{ε_L+αn_Lq*}B_q(c,d), L≥1 (CA10). The comparison uses the exact constant ρ≥sech(6β_c); it refines the AV constant bracket without identifying the annealed and independent masks at finite scale. The original one-site partition ratio has a deterministic limit ρ∈[sech(6β_c),1], with the stated isolated-cavity bracket ρ_L↓ρ. The coupled masks satisfy B_ind(ρα)⊂B_ann(α)⊂B_ind(α), and the corresponding weighted mask discrepancy has the stated α{ε_L+αn_Lq*}Σ_iq_iℓ_i budget. CA10–CA15 give vanishing calibration error for the original SQ Gaussian envelope uniformly on every fixed bounded-dose interval; neither complete-mask TV closeness nor a critical decay rate is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md#4-a-deletion-lipschitz-bound-for-the-actual-covariance
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cavity-calibrated-independent-vacancies.md
+relation_list:
+- type: use
+  target_id: u333-fa-annealed-vacancy-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md#4-a-deletion-lipschitz-bound-for-the-actual-covariance
+  note: AV 真实 partition 重加权律和固定尺度可数 mask 定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

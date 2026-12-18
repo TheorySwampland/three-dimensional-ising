@@ -1,0 +1,17 @@
+id: defect-free-cylinder-spin-cutoff
+kind: conclusion
+title: A free cylinder has an area-scale spin cutoff and logarithmic square moments
+claim: For the homogeneous critical ferromagnet on W×Z with finite nonempty W⊂Z² and free lateral boundary, let m=|W|, L=⌈2K_IRm⌉, θ=K_IRm/L≤1/2 and g_W(n) be the maximum two-point function across longitudinal gap n. Then g_W(n)≤min{1,K_IR/n} for n≥1 and, for n≥L, g_W(n)≤(K_IR/L)θ^(⌊n/L⌋−1). Consequently ∑_(n≥1)n g_W(n)²≤K_IR²[H_(L−1)+28/9] and ∑_(n≥0)(n+1)g_W(n)²≤1+K_IR²[H_(L−1)+π²/6+28/9]. The constants are independent of shape, diameter and connectedness of W. This retains a prefactor and logarithmic moment budget beyond a bare exponential gap statement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/free-cylinder-spin-bound.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity-review.md
+  note: The independent full-file audit covers the free-cylinder separator, retained inverse-distance prefactor, weighted square sums, actual physical Perron normalization and scalar seam susceptibility.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

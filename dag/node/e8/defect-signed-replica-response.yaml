@@ -1,0 +1,17 @@
+id: defect-signed-replica-response
+kind: conclusion
+title: 有符号复制分配恒等式与归一化损失
+claim: 有限自由零场有符号 Ising 的 agreement-set 权重正好为 Z_(S,2κ)Z_(Sc,2κ)/Zκ²；条件域内耦合必须加倍，式(3)–(4)给精确协方差分解。取绝对值的这一论证仅得 Rκ^-2 乘完整正参考协方差/交叉乘积；不能抹去归一化损失或把相关随机域替换成独立传播子。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/signed-replica-response.md#exact-replica-identity
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fk-domination.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/signed-replica-response.md#exact-replica-identity
+  note: 式(5)采用各诱导有符号域的原始矩比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

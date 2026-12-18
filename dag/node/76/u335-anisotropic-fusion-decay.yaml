@@ -1,0 +1,25 @@
+id: u335-anisotropic-fusion-decay
+kind: conclusion
+title: 真实方向键差的融合点核衰减
+claim: 原临界自由态中 d_ij=B_i−B_j 满足 Cov(d_ij(x),d_kl(y))≲r⁻³ 与 Cov(d_ij(x),B_k(y))≲r^−5/2，并有固定阶格点差分版本。采用实际任意 signed ℓ² 源方差界，不需场 law 或纯幂上界；r⁻³ 不是三维绝对可和。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fusion-response.md#1-输入来源与独立重建
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-fusion-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fusion-response.md#1-输入来源与独立重建
+  note: 采用原稿 §1.1 的任意 signed 源方差 AV。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md#2-在临界自由态上直接构造-0le-tle-i
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fusion-response.md#1-输入来源与独立重建
+  note: 采用原生正转移。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

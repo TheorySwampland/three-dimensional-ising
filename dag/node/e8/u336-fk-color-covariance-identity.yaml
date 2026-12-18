@@ -1,0 +1,23 @@
+id: u336-fk-color-covariance-identity
+kind: conclusion
+title: 原 FK 边方差的加权 quotient 相关恒等式
+claim: 令 a_D=W_D²/C，c_DD′(Ω) 是实际反铁磁条件颜色相关，则 Varρ=−4EΩΣD<D′a_Da_D′c_DD′。只有原几何平均后的和有确定符号，单个记录可为正。有限图及实际临界固定非负可和源均成立，需保留源权重、基准边律与完整闭边核。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-quotient-color-law.md#5-a-signed-covariance-identity-for-the-common-edge-fluctuation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-quotient-color-review.md
+relation_list:
+- type: use
+  target_id: u336-fk-antiferromagnetic-color-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-quotient-color-law.md#5-a-signed-covariance-identity-for-the-common-edge-fluctuation
+- type: use
+  target_id: u336-hidden-mark-current-fk-output
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-quotient-color-law.md#5-a-signed-covariance-identity-for-the-common-edge-fluctuation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

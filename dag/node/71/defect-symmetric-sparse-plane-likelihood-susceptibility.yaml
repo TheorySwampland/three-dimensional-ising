@@ -1,0 +1,21 @@
+id: defect-symmetric-sparse-plane-likelihood-susceptibility
+kind: conclusion
+title: Actual fixed-strength susceptibility transport in both directions
+claim: For a fixed reflected critically dominated baseline and an admissible sparse alternative, define \(U_N^0\) and \(V_N^0\) in the baseline law from the finite source \(B_N\). Under the actual opposite plane law \(Q\), \(Q|U_N^0/V_N^0-1|^r\le C_r(1+B_2/D^2)^{1/2}N^{-1/2}[1+\log(2N)]^{3/2}\) for every fixed \(r\ge1\), hence convergence holds in every fixed \(L^r(Q)\). Exchanging the two fixed backgrounds gives the reverse statement. Amplitude differences need not shrink with \(N\); the geometric condition \(q>e^{4\beta}\) suffices through the second density moment. No conditional variance of an infinite homogeneous source is defined.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/symmetric-sparse-plane-likelihood.md#actual-fixed-strength-susceptibility-transport
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/symmetric-sparse-plane-renyi-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-higher-moment.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/symmetric-sparse-plane-likelihood.md#actual-fixed-strength-susceptibility-transport
+  note: 采用任意 reflected critically dominated 背景的 matching-law 高矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

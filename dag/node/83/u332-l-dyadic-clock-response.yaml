@@ -1,0 +1,28 @@
+id: u332-l-dyadic-clock-response
+kind: conclusion
+title: Dyadic-clock response bound from the full transform product
+claim: For any finite free zero-field ferromagnetic Ising graph and nonnegative source f, let Ξ_J(t)=∏_(k≥1)L_J(t/2^(k/2))/L_J(t); the product converges for every real t. Theorem 1 gives 0≤∂_(J_e)log L_J(t)≤(t²/2)∂_(J_e)V_J Ξ_J(t) and 0≤log Ξ_J(t)≤(2/3)B_J(t)≤K_Jt⁴/36 (DY3–4). The derivative at zero coupling is a right derivative. Arbitrary cycles, finite source support, repeated physical labels, zero coefficients and disconnected graphs are included. Evenness handles negative t, without a signed spatial-source theorem. For a complete deterministic hole the source retains the deleted-source square a_C and gives log(L_H/L_D)≤(t²/2)[a_C+exp(Kt⁴/36)(Δ_C−a_C)], with the stated fixed ℓ¹ free-state passage. The coefficient 1/36 is sharp for the dyadic error H_J in this form, not asserted optimal for the coupling derivative or full-hole inequality. This historical dyadic estimate itself does not remove the normalization factor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dyadic-clock-laplace-response-bound.md#1-finite-definitions-and-conclusion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dyadic-clock-laplace-response-bound.md#4-the-exact-positive-error-and-its-sharper-scalar-bounds
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dyadic-clock-laplace-response-bound.md#5-an-actual-full-hole-consequence-with-its-source-cost-retained
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dyadic-clock-laplace-response-bound.md#6-fixed-summable-source-infinite-passage
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-loss-relative-and-dyadic-full-source-laplace-comparisons.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dyadic-clock-laplace-response-bound.md#1-finite-definitions-and-conclusion
+  note: 采用 normalized clock 与 m=2 四阶亏损单调。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dyadic-clock-laplace-response-bound.md#1-finite-definitions-and-conclusion
+  note: 采用实正有限源 Lee–Yang 乘积。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

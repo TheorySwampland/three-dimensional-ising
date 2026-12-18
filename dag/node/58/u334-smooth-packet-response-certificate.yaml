@@ -1,0 +1,21 @@
+id: u334-smooth-packet-response-certificate
+kind: conclusion
+title: An actual-lattice response certificate for non-Gaussianity
+claim: For any real finite-support positive-half observable A_L and a fixed smooth packet, set R_L=|Cov(θA_L,P_L)|²/Cov(θA_L,A_L), with zero value at zero reflection norm. Then K_{4,L}(P_L)≥R_L−N_{W,L}(P_L). A strict response margin above C_ℓa_s²s⁴ along a selected field subsequence makes its limit non-Gaussian; limsup_L R_L above that bound yields at least one non-Gaussian tangent, and liminf yields every tangent. Neither strict condition is proved for the actual critical model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/smooth-packet.md#3-an-actual-lattice-non-gaussian-certificate-with-the-correct-quantifiers
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-smooth-packet.md
+relation_list:
+- type: assume
+  target_id: u334-gap-fixed-smooth-packet-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/smooth-packet.md#3-an-actual-lattice-non-gaussian-certificate-with-the-correct-quantifiers
+  note: 固定光滑包的实际混合响应严格超过其 Wick 参考；原稿未建立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

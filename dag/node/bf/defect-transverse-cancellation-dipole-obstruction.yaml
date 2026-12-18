@@ -1,0 +1,19 @@
+id: defect-transverse-cancellation-dipole-obstruction
+kind: conclusion
+title: 保留 dipole 符号的 signed 比较反例
+claim: 相同负半平面几何的自由 strip 在充分低温下，不存在与分离无关的有限 Cβ 把 signed 向量 covariance 控制于正 spin-dipole covariance；该例不专属完整三维 βc。自由两 slice cube 的正能量 dipole coefficient-one 比较对每个 β>0 都失败，包括允许临界范围；不排除更大系数或完整无限临界额外假设。 On the free cube {0,1}²×{0,1}, retain the actual negative-half-plane twist sign pattern at uniform β>0. With cyclic slice labels a,b,c,d, put F=bc+da in the signed model and D_E=bc−da in its all-positive reference. Both means vanish, yet 〈F(0)F(1)〉_η>〈D_E(0)D_E(1)〉_+ for every β>0, including arbitrarily weak critically dominated couplings. The strict difference has leading term 16β⁴, while both covariances have leading term 2β². This refutes the coefficient-one energy-dipole comparison on separated finite supports. It does not rule out a larger coefficient, refute the full infinite critical state, or remove the separate high-temperature qualification of the spin-endpoint dipole counterexample. For the finite-cube energy-dipole refinement only, the closing record reports an independent exact 256-configuration polynomial enumeration matching all four partition/numerator expressions, strict factorization and centered means. This review does not certify the separate spin-strip statement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/transverse-cancellation.md#a-concrete-failure-of-the-signed-dipole-bound
+- research/critical-3d-ising-conformal-limit-defect/msg/gradient-comparison-check.md
+- research/critical-3d-ising-conformal-limit-defect/msg/gradient-comparison-check.md#separated-energy-dipole-refinement
+topic_list:
+- defect
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/gradient-comparison-check.md#separated-energy-dipole-refinement
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/gradient-comparison-check.md#separated-energy-dipole-refinement
+  note: The coefficient-one comparison with the positive-reference energy dipole, distinct from the spin-endpoint dipole proposal.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

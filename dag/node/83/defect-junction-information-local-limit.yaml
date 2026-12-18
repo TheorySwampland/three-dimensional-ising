@@ -1,0 +1,29 @@
+id: defect-junction-information-local-limit
+kind: conclusion
+title: 实际junction搬移的midpoint局部CLT和区分率
+claim: sharp unit junction平移h行的完整likelihood为−2βc S_h，S_h是充分统计量；两向KL均2βc∑_{n≤h}m_n=2βcah+O(logh)。真实Hellinger midpoint上S_h有span2局部CLT，重叠质量=exact affinity A_h·2Bβ(h)/√(2πχmid h)(1+o(1))，Bβ按h奇偶为cothβ/cschβ；指数区分率−p(1/2)>0。A_h还可有O(logh)边界项，不断言pressure扣除后的常数prefactor。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-information-limit.md#exact-overlap-prefactor
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-information-limit-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-information-limit.md
+  note: 采用精确finite relocation density与profile。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-information-limit.md
+  note: midpoint Gaussian fluctuation的third-row控制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/strict-junction-contraction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-information-limit.md
+  note: strict midpoint pressure输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

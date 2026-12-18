@@ -1,0 +1,27 @@
+id: u333-fa-nonnegative-field-singleton-product
+kind: conclusion
+title: The centered singleton-product inequality in nonnegative fields
+claim: For every finite ferromagnetic graph with arbitrary finite fields h_x≥0, every vertex u and every finite list of port occurrences P, including the empty list, 0≤Cov_h(σ_u,∏_iσ_pi)≤Σ_i Cov_h(σ_u,σ_pi)⟨∏_{j≠i}σ_pj⟩_h (Theorem 2). Occurrences are counted separately before σ_x²=1 reduction. The upper bound is equality for one port and the two-port case is GHS. This settles the particular previously unresolved nonnegative-field spin inequality; it does not allow replacing connected-source weights by spin moments or applying the bound to antisymmetric signed fields.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md#1-statements-and-conventions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md#6-the-ghost-gives-arbitrary-nonnegative-fields-and-every-port-parity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md#7-critical-passage-and-the-remaining-finite-difference-question
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-exact-singleton-product-transport.md
+relation_list:
+- type: use
+  target_id: u333-fa-exact-singleton-spin-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md#1-statements-and-conventions
+  note: The ghost construction derives both port parities from exact spin transport.
+- type: close
+  target_id: u333-fi2-positive-field-singleton-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md#6-the-ghost-gives-arbitrary-nonnegative-fields-and-every-port-parity
+  note: The already extracted later Theorem2 states the same centered inequality for every finite occurrence list, including the historical three-port coefficient-one target. Its metadata explicitly identifies the previously unresolved nonnegative-field inequality as settled. This does not close general matching-reflection or quantitative/Ward targets, and the low-degree replica-cone obstruction remains valid.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: defect-adjacent-ribbon-mixed-response
+kind: conclusion
+title: Adjacent ribbon response with its missing-corner correction
+claim: For the fixed rational ribbon cell B and its N-by-M sheet, independent top-row and right-column flips produce the double-flipped sheet with one corner cell missing. With χ_{N,M} the cost of restoring that cell, Δ_NΔ_MF=χ_{N,M}−∫∫∂_s∂_tlog Z_{s,t}, |χ|≤2β_c|B|, and the overlap mask has uniformly bounded size I_B. Hence |Δ_NΔ_MF|≤2β_c|B|+4β_cI_B+8β_c²|B|²H_B²log(1+NM/(N+M+1)). After retaining the overlap contact in ξ_{N,M}, ξ_{N,M} has a qualitative corner limit as N,M→∞. No rate or convergence of the unbounded covariance integral follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-adjacent-response.md#geometry-and-statement
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-mixed-response.md#mixed-shape-derivative
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/ribbon-geometric-response-review.md
+relation_list:
+- type: use
+  target_id: defect-overlap-safe-flip-response
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-adjacent-response.md#corner-identity-and-limit
+  note: The exact physical mixed difference uses the overlap-safe response identity and the missing corner.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

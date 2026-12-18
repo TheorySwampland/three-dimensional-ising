@@ -1,0 +1,19 @@
+id: u332-e-positive-potential-markov-criterion
+kind: conclusion
+title: Positive initial potential makes finite resolvent complete monotonicity equivalent to an M-matrix condition
+claim: Let A be finite symmetric positive definite, G=A⁻¹, F(d)=uᵀ(A+diag d)⁻¹u, and Gu>0 coordinatewise. Nonnegative mixed second derivatives ∂i∂jF(t1) for every i≠j and finite t≥0 are equivalent to A having nonpositive off-diagonal entries and u≥0, and to joint complete monotonicity of F. Zero source coordinates are allowed. With h=Gu, H=diag h and F₀=uᵀh, the killed generator −H⁻¹AH, rates H⁻¹u and initial weights u_i h_i/F₀ give F(d)/F₀=E exp(−Σd_iL_i) for one complete occupation vector whose total mass is positive almost surely. An added constant c₀ gives exactly c₀/(c₀+F₀) zero-vector mass. For an actual finite site-noise linear residual with K=G_SS, c=Cov(σ_S,X)>0, the same criterion requires K⁻¹ to be M and K⁻¹c≥0; its zero atom is 1−cᵀK⁻¹c/Var X. This is a covariance/linear-residual criterion, not an identification with a nonlinear or deleted Ising residual.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-potential-resolvents-and-markov-boundary.md#1-the-finite-criterion-with-a-positive-initial-potential
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-potential-resolvents-and-markov-boundary.md#2-the-exact-killed-chain-representation-and-zero-atoms
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-potential-resolvents-and-markov-boundary.md#3-the-finite-site-schur-residual-and-effective-source-sign
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-positive-potential-resolvents-and-markov-boundary.md
+  note: Complete CMG1–CMG22 mathematical pass. The final binding appendix confirms the one required source-version wording correction is incorporated; no outstanding correction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

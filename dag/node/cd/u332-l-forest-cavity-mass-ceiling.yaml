@@ -1,0 +1,27 @@
+id: u332-l-forest-cavity-mass-ceiling
+kind: conclusion
+title: Exact cavity-mass ceiling for the component-forest certificate
+claim: Let A be the union of the finite cavities of the true complement of the hole S, B=S union A, and M the corresponding Gaussian source mass. At the critical Gaussian comparison source, 0≤F_R(x)≤L_R and C_R≥W_(2,R)L_R (FCM8). For every admissible forest and reduced transmission, 0≤Γ_F≤2L_R M_A, so 0≤Γ_S/C_R≤2M_A/W_(2,R) (FCM10–11). The touch term also gives 0≤J_S≤min{1,2M_B/W_(2,R)} (FCM12), uniformly in the fixed subcritical temperature while the normalization and potential remain critical. Since W_(2,R)≥e^(−3)R³, M_B=o(R³) implies J_S→0 and M_A=o(R³) implies Γ_S/C_R→0. These are deterministic conditional statements, not probability estimates for original currents. The corrected v2 geometric bound is J_S≤min{1,2|S|^(3/2)/W_{2,R}}, so |S|=o(R²) makes this certificate vanish. A connected complement can have zero forest certificate and positive true response; no upper bound on the full deletion loss follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-cavity-mass-ceiling.md#2-gaussian-potential-input-and-exact-cavity-mass-ceiling
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-cavity-mass-ceiling.md#3-an-elementary-cardinality-ceiling
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-cavity-mass-ceiling.md#4-zero-certificate-need-not-mean-zero-true-response
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-component-forest-cavity-mass-ceiling.md
+  note: Review covers FCM140 v2; the v1 coefficient 4 was corrected to 2 by the v2 filled-set argument.
+relation_list:
+- type: use
+  target_id: u332-l-component-forest-restoration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-cavity-mass-ceiling.md#2-gaussian-potential-input-and-exact-cavity-mass-ceiling
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-cavity-mass-ceiling.md#2-gaussian-potential-input-and-exact-cavity-mass-ceiling
+  note: 采用 BG2、4 原 critical Gaussian 势与 C_R≥W₂ L_R。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

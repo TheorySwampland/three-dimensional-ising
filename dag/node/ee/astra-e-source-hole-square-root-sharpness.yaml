@@ -1,0 +1,22 @@
+id: astra-e-source-hole-square-root-sharpness
+kind: conclusion
+title: A heavy independent source makes square-root destruction sharp
+claim: Take k³+1 independent spins, one coefficient k and all others one. Then δ=1/[k(k+1)], and deleting the heavy site gives variance loss ℓ=1/(k+1), remaining defect ratio 1/(k+1), and actual Q probability 1/(k+1)∼√δ. Thus an o(√δ) fixed-fraction-destruction bound cannot hold uniformly over all nonnegative sources, and ℓ→0 alone does not ensure relative persistence. This source is not a fixed smooth critical smear.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#sharpness-of-the-square-root-order
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#7-evidence-and-remaining-obligation
+  note: Independent high-temperature source-XOR moments through order eight are compared with unchanged untruncated current laws. Exact checks cover vertex/source/bond weakenings, positive magnetic order, one-step and sequential destruction, eighth balance and separate calibration families; the cube is used for spin/parity weakening only.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#sharpness-of-the-square-root-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md#sharpness-of-the-square-root-order
+  note: Replacing the unrestricted-source square-root destruction order by o(√δ), or deducing relative defect persistence from vanishing variance loss alone.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

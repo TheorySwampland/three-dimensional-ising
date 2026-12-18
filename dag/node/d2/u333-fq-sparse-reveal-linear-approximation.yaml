@@ -1,0 +1,18 @@
+id: u333-fq-sparse-reveal-linear-approximation
+kind: conclusion
+title: Explicit linear approximation to the true reveal posterior
+claim: For a finite zero-field ferromagnet, nonnegative U=Σw_xσ_x and independent reveal probabilities π_z, let M=E[U|B,σ_B], T=Σ_(z∈B)F_zσ_z, A=Σπ_zF_z² and D=Σ_(z≠v)π_zπ_vF_zF_vG(z,v). Then A²/(A+D)≤P=EM²≤A, E|M−T|²≤D and E|M−bT|²≤AD/(A+D), b=A/(A+D) (SL3–SL5). The complete maskwise linear predictor satisfies the same latter error bound. Zero A uses the zero convention. With κ_π=max_zΣ_(v≠z)π_vG(z,v), D≤κ_πA. Positivity of the source is material.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md#1-exact-finite-approximation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md#2-finite-experiment-and-exact-scores
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/late-sparse-observation-refresh.md#1-a-true-finite-posterior-can-be-close-to-a-revealed-spin-linear-statistic
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-plane-linear-observation.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

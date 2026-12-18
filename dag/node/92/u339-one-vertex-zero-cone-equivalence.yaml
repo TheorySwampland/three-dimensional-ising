@@ -1,0 +1,25 @@
+id: u339-one-vertex-zero-cone-equivalence
+kind: conclusion
+title: 定量首零锥的单顶点块等价与严格性边界
+claim: 有限连通铁磁块仅共顶点o，完整Q=Σemb Q_i-(m-1)e_oe_oᵀ。首零残差非根坐标等于对应有效块残差，根等于块残差和加非负相位项。因此全非负源定量锥成立等价于每个顶点块成立。新增叶的残差恒为零，故cube的逐坐标严格性不能随叶附着保留；共享边/面的拼接未覆盖。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/one-vertex-cone-preservation.md#4-reverse-implication-and-blockwise-equivalence
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/one-vertex-cone-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/one-vertex-cone-preservation.md#4-reverse-implication-and-blockwise-equivalence
+  note: 旧来源的任意单顶点定量锥闭包；本稿新增反向等价和严格性残差。
+- type: use
+  target_id: u339-uniform-cube-zero-cone
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/one-vertex-cone-preservation.md#4-reverse-implication-and-blockwise-equivalence
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

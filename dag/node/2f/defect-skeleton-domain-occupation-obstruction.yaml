@@ -1,0 +1,27 @@
+id: defect-skeleton-domain-occupation-obstruction
+kind: conclusion
+title: Skeleton occupation has no uniform induced-domain comparison
+claim: For induced cubic theta chains with fixed uniform β>0 and four unchanged source leaves, Q_G=Q_D=2t⁴ and the unnormalized root occupations equal 2t⁴p_θ(t⁸)^m in the full chain and 2t⁴p_○(t⁸)^m after deleting each third path. Here p_θ(x)=(2x²+7x⁴)/(1+3x²)²<p_○(x)=(2x²+x⁴)/(1+x²)², so the induced/full ratio diverges exponentially. The skeleton/filled occupation ratio is [(2+7x²)/(4(1+x)²)]^m→0. Thus neither arbitrary-domain comparison nor constant-factor replacement of filled occupation by skeleton occupation holds. The root never belongs to the terminal core, and the deletion is not an admissible neutral-branch record; core-conditioned and neutral-conditioned comparisons remain outside this counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/skeleton-occupation-domain-obstruction.md#source-law-and-exponential-ratio
+- research/critical-3d-ising-conformal-limit-defect/msg/skeleton-occupation-domain-obstruction.md#distinction-from-filled-occupation
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/conditional-neutral-branch-review.md#separate-occupation-obstruction-audit
+  note: Separate complete-file audit of all eleven equations, the induced cubic geometry, exponential domain ratio and filled/skeleton distinction; saved geometric clarifications were inspected.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/skeleton-occupation-domain-obstruction.md#source-law-and-exponential-ratio
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/skeleton-occupation-domain-obstruction.md#scope
+  note: A graph-uniform constant comparing deterministic-root unnormalized residue-skeleton occupation in every induced subgraph with that in its larger graph.
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/filled-root-neutral-branch.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/skeleton-occupation-domain-obstruction.md#distinction-from-filled-occupation
+  note: The established filled-root comparison concerns a different occupation observable.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-fa-finite-strength-bl-channel-energy
+kind: conclusion
+title: Complete BL target energies agree at every bounded strength
+claim: 'For the original full bulk Gaussian and rational-erasure records, a fixed finite profile vector with B₀=Σ_a‖φ_a‖∞² and every fixed M<∞ satisfy sup_(F∈BL₁)|P^E_(R,α)(F)−P^G_(R,α)(F)|≤CB₀α²√(1+log R)/R uniformly in 0<α≤M on a same-SQ scale tail (SA27). Energies are uncentered, with the common mean squared canceling. No Binder-vanishing hypothesis is needed: individual site precisions become small while the macroscopic operator norm may exceed one.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#5-complete-nonlinear-energy-comparison-at-all-bounded-strengths
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-strength-smooth-record-sufficiency.md
+relation_list:
+- type: use
+  target_id: u333-fi-lipschitz-channel-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md#5-complete-nonlinear-energy-comparison-at-all-bounded-strengths
+  note: The finite LG telescope requires π_i≤1/2, which holds uniformly for bounded α on the stated tail.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

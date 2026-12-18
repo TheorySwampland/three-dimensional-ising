@@ -1,0 +1,21 @@
+id: defect-stopping-core-cost
+kind: conclusion
+title: 停止记录删除损失的最优围隔成本
+claim: 有限正耦合≤βc 及实际临界固定记录，顶点删除 screen 系数一给删边损失 M_W(F)≤inf_D B_W(D)≤m*|W|；D 包含查询端点，内部付局域度，外部付边界 Green 乘积。远窗距离 L 时 quadratic covering content 给 O(|W| H_2,L/L²)。实际有限临界 Hamiltonian 记录展示此上证书比体积证书改进无界因子，但无典型性或平均尺度上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md#an-enclosing-separator
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/stopping-core-cost-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md#an-enclosing-separator
+  note: 两源 clearing 与 switching 给 vertex-deletion screen。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

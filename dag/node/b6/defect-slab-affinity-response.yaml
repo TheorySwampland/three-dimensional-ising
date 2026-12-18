@@ -1,0 +1,25 @@
+id: defect-slab-affinity-response
+kind: conclusion
+title: 任意允许幅度对的完整 slab 二次 affinity 界
+claim: 对实际软化有限段、全部物理 spins 的 |z|≤h slab，s,t∈[0,1]、0≤h<N，−log A(P_s,P_t)≤C(t−s)²[h+log(2N)]。有限宽统一版本还控制交换 exterior 方向的混合源 affinity；canonical 极限只转移该不等式。单位幅度给多项式重叠下界，不给无限整线正重叠或更强熵窗口。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/slab-affinity-response.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/slab-affinity-reference.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-slab-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-affinity-response.md#statement
+  note: 采用完整 slab 的 Fisher 界与允许路径定义。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-affinity-response.md#statement
+  note: 采用真实有限宽压力用于抵消中心线性项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

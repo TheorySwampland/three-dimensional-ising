@@ -1,0 +1,22 @@
+id: u337-wc-noisy-nonlinear-upper-bound
+kind: conclusion
+title: A restricted quadratic upper bound on noisy nonlinear excess
+claim: For finite K, g=E(XU) and C=EXXᵀ, the best linear observation energy t gᵀ(I+tC)⁻¹g is bounded above by E[E(U|Y)²]≤t||b(U)||². If U has nonnegative coefficients, b=g and the noisy nonlinear excess obeys 0≤F_U(t)≤t²gᵀC(I+tC)⁻¹g≤t²||C||op||g||². Under E_Δ in a fixed compact macroscopic plane window, F_Ua(t_a)≤C_fλ_a². This is not a uniform cubic expansion or a positive lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#7-exact-smooth-output-interface-and-what-a-lower-bound-means
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC37–WC38; nonnegative source and compact-window scope for the λ² corollary.
+relation_list:
+- type: use
+  target_id: u337-wc-full-observation-information-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#7-exact-smooth-output-interface-and-what-a-lower-bound-means
+  note: WC37–WC38 subtract the exact best linear predictor from WC3.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

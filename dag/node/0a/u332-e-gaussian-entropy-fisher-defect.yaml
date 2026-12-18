@@ -1,0 +1,21 @@
+id: u332-e-gaussian-entropy-fisher-defect
+kind: conclusion
+title: Entropy and Fisher information detect the fourth defect
+claim: For ε>0, let U_{N,ε}=Y_N+εG₀ have negative density score 𝕊_{N,ε}, Fisher information I_{N,ε} and relative entropy D_{N,ε} against the centered Gaussian of variance 1+ε². Then I_{N,ε}−(1+ε²)⁻¹≥B_N²/[6(1+ε²)⁵] and D_{N,ε}≥B_N²/[48(1+ε²)⁴]. These inequalities hold for the actual scalar law before any scaling limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md#3-entropy-and-fisher-information-detect-the-fourth-defect-quantitatively
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-law-flow-independent.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md#3-entropy-and-fisher-information-detect-the-fourth-defect-quantitatively
+  note: §2–3 使用同尺度scalar canonical cumulants与Hermite界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

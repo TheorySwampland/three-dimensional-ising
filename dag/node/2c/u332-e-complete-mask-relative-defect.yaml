@@ -1,0 +1,21 @@
+id: u332-e-complete-mask-relative-defect
+kind: conclusion
+title: Uniform leading variance and relative complete-mask gain
+claim: For every real N≥N₀ and 0<α≤α₀, |S_{N,α}/(6r_N^{−3}α^{−3})−1|≤C(α+N^{−1/2}) (CM25). Combining the signal bound gives |6r_N^{−3}α^{−3}𝔊_{N,α}/B_N²−1|≤C(α+N^{−1/4}log(2+N)) (CM26). This calibrates the same particular cubic predictor over the entire original linear baseline. At α_N=N^{−1/4}, the relative error is integrable against dN/N (CM27), with diverging observation count and vanishing individual coefficients.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-relative-calibration.md#5-uniform-leading-variance-and-relative-gain
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-mask-relative-calibration.md
+relation_list:
+- type: use
+  target_id: u332-e-complete-mask-cubic-gain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-relative-calibration.md#5-uniform-leading-variance-and-relative-gain
+  note: CM6/26 使用 CG 的相对四阶信号及好 mask 估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

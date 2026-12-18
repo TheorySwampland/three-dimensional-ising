@@ -1,0 +1,28 @@
+id: base-ginibre-square-obstruction
+kind: conclusion
+title: Nearest-neighbor square obstruction to the stronger comparison
+claim: |-
+  The stronger proposed comparison \(H_C(u,v)\le G^{\mathrm f}_{D,K}(u,v)\) fails on a finite nearest-neighbor graph. This calculation is a diagnostic at an illustrative temperature, not a counterexample to the fixed critical-model problem.
+
+  Take a four-cycle \(0,1,2,3,0\), embedded as a unit lattice square, with uniform coupling \(\beta=\log2\). Condition the plus cluster of vertex \(0\) to be exactly \(C=\{0,1\}\). Its internal edge is necessarily open. The deleted graph is the single edge \(D=\{2,3\}\), and both exterior overlap fields are \(h=\beta\).
+
+  At \(\beta=h=\log2\), use \(e^{2h}=4\), \(\cosh(2\beta)=17/8\), and \(\sinh(2\beta)=15/8\). This gives the exact strict comparison
+
+  \[
+  H_C(2,3)=\frac{240}{353}
+  >\frac35
+  =G^{\mathrm f}_{D,\beta}(2,3).
+  \tag{18}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md#nearest-neighbor-square-check
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md#critical-model-scope
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: base-moment-and-clustering-limit-obstruction
+kind: conclusion
+title: Moment convergence alone does not imply law convergence
+claim: |-
+  The problem explicitly requests both, which avoids a genuine logical pitfall. An elementary example shows why finite moments at all orders do not identify arbitrary laws. If \(Y=e^Z\), with \(Z\) standard normal, perturb its density by
+
+  \[
+   p_\varepsilon(y)=p_0(y)[1+\varepsilon\sin(2\pi\log y)],
+   \qquad |\varepsilon|\le1.
+  \]
+
+  For every integer \(n\ge0\),
+
+  \[
+   \int_0^\infty y^n p_0(y)\sin(2\pi\log y)\,dy
+   =\operatorname{Im}\exp\!\left(\frac{(n+2\pi i)^2}{2}\right)=0.
+  \]
+
+  These are distinct probability laws with identical moments. Independently multiplying by a fair sign gives distinct symmetric laws with identical moments. Multiplying each scalar by the constant function \(1\) gives random tempered distributions with identical moment hierarchies. Alternating two such laws gives convergence of every moment but no convergence in law. This is not an Ising counterexample: additional uniform Gaussian-type bounds can restore determinacy. A separate example is the zero-field one-dimensional Ising chain as β→∞: each finite-temperature process mixes and clusters, and all finite-dimensional moments converge, but the limiting equal mixture of all-plus and all-minus configurations has mean zero and correlation one and does not cluster. This changes dimension and temperature and only refutes the general inference that approximant clustering plus moment convergence guarantees limit clustering.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/formulation-audit.md#moment-convergence-is-not-law-convergence-by-itself
+- research/critical-3d-ising-conformal-limit/work/formulation-audit.md#clustering-is-not-closed-under-arbitrary-limits
+topic_list:
+- obstruction
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

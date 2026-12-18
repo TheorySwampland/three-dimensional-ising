@@ -1,0 +1,25 @@
+id: u337-vacuum-bad-ratio-amplification
+kind: conclusion
+title: Exact amplification of an unbounded vacuum-intersection ratio
+claim: Suppose A_k/r_k→∞ in either finite-simple-graph class of VMA. Taking m_k=⌈1/A_k⌉ identical parallel copies and merging direct terminal edges gives legitimate finite simple graphs with R_k→0 and intersection probability at least 1−e^(−1). A fixed interaction cap is retained after discarding finitely many terms. If A_k→0, the fully normalized intersection probability tends to 1−e^(−1), with the odd-block normalization costs retained. This is conditional on an initial unbounded-ratio sequence; none is produced here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-intersection-modulus-amplification.md#6-exact-amplification-of-any-unbounded-ratio-sequence
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-vacuum-intersection-modulus-amplification.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-intersection-modulus-amplification.md#3-exact-parallel-law-for-arbitrary-two-terminal-blocks
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-intersection-modulus-amplification.md#6-exact-amplification-of-any-unbounded-ratio-sequence
+  note: VMA12–14 保留全奇偶标签分母；§4 多项式合并保持真实 current law。
+- type: assume
+  target_id: u337-unbounded-vacuum-ratio-family-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-intersection-modulus-amplification.md#6-exact-amplification-of-any-unbounded-ratio-sequence
+  note: 放大结论以真实 A_k/r_k 无界族存在为条件；此存在性未建立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

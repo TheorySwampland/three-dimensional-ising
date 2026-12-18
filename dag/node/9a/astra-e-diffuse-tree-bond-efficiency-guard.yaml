@@ -1,0 +1,24 @@
+id: astra-e-diffuse-tree-bond-efficiency-guard
+kind: conclusion
+title: A diffuse tree source has vanishing all-bond efficiency
+claim: On the full binary tree of depth L, take every edge tangent t=9/10 and leaf weights (2t)^(−L), fixed when differentiating couplings. With all vertices observed and every original edge selected at a fixed amplitude, the unresummed and exact finite-response efficiencies tend to zero, while the overlap covariance norm diverges and liminf R_L>1/50. Thus nondegenerate source ratio alone does not force a uniform efficiency bound, even at fixed degree and coupling with diffuse sources. In the same tree family the original fourth deficit tends to 112437/148708>3/4 and the L² martingale limit is non-Gaussian. The separate bottom-edge profile has source/bubble ratio tending to 1561/1922. The obstruction does not cover every optimized edge choice or the critical cubic lattice.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/branching-source-response-guard.md#3-all-original-edges-small-efficiency-with-nondegenerate-ratio
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/branching-source-response-guard.md#1-exact-tree-and-source
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/branching-source-response-guard.md#4-a-localized-profile-with-an-exact-source-ratio-limit
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/branching-source-response-guard.md
+  note: Exact recursions and finite enumeration.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/branching-source-response-guard.md#3-all-original-edges-small-efficiency-with-nondegenerate-ratio
+  note: 固定幅度 exact finite-response efficiency 与原效率仅差有界因子，不能用该替换修复这里的全边效率障碍。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

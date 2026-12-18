@@ -1,0 +1,24 @@
+id: u333-o-loss-selected-gaussian-third-moment
+kind: conclusion
+title: Third-moment cost for loss-selected original Gaussian targets
+claim: For the full source $w_R(z)=e^{-|z|_2^2/(2R^2)}$ on the actual critical cubic lattice at each real $R\ge1$, the exact original pair marginal has the Gaussian tail in UG18, without an H or SQ hypothesis. For $0\le\nu\le\pi$ of mass $l$, UG21 gives $J_\pi\le CR^3$ and $J_\nu\le CR^3l[\log(e/l)]^{3/2}$, with zero at $l=0$. Target selection may depend arbitrarily on the full ordinary deletion record. UG22 gives the corresponding discounted KL bound $C_{\epsilon,J}M^{2/3}W_R^{2/3}R^3l_R^{1/3}\sqrt{\log(e/l_R)}$; its prefactor grows like $R^5$, so it is not scale-uniform.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/ambient-core-restoration-and-discounted-kl.md#6-original-full-gaussian-targets-including-the-loss-selected-tail
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-ambient-core-restoration-and-discounted-kl.md
+relation_list:
+- type: use
+  target_id: u333-o-unguarded-discounted-kl
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/ambient-core-restoration-and-discounted-kl.md#6-original-full-gaussian-targets-including-the-loss-selected-tail
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/ambient-core-restoration-and-discounted-kl.md#6-original-full-gaussian-targets-including-the-loss-selected-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/ambient-core-restoration-and-discounted-kl.md#6-original-full-gaussian-targets-including-the-loss-selected-tail
+  note: WS4–5 原 Gaussian 卷积边际输入；这里只登记该节采用处，不另立未经识别的上游。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,33 @@
+id: base-quantitative-coulomb-rigidity
+kind: conclusion
+title: Quantitative Coulomb rigidity at every fixed separated order
+claim: For every susceptibility-normalized Ising tangent, fixed λ>1, fixed even n and compact K_n of separated configurations, the distance from the Coulomb Wick hierarchy is at most C_(K_n,λ)[log(e/D_λ)]^(−γ), with universal γ>0 and D_λ=1−M(λ)/λ². The bound is zero when D_λ=0. The lattice formulation (26) is asymptotic; it supplies neither a separated non-Gaussian witness nor a finite-mesh error bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/quantitative-coulomb-rigidity.md#higher-order-and-lattice-consequence
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/quantitative-coulomb-rigidity.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/quantitative-coulomb-rigidity.md#higher-order-and-lattice-consequence
+  note: 采用协方差缺陷的正质量估计与库仑端点识别。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/quantitative-coulomb-rigidity.md#higher-order-and-lattice-consequence
+  note: 采用第四累积量无接触与最小配对界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/quantitative-higher-analyticity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/quantitative-coulomb-rigidity.md#higher-order-and-lattice-consequence
+  note: 采用与最小距离成比例的复解析邻域。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/quantitative-coulomb-rigidity.md#higher-order-and-lattice-consequence
+  note: 采用全阶 Ising Wick 缺陷界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

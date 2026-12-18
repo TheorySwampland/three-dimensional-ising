@@ -1,0 +1,26 @@
+id: u333-fq-sq-occupied-riesz
+kind: conclusion
+title: SQ 尺度原增广占用分量的低于 3/2 阶 Riesz 能量
+claim: 原 sourced-plus-vacuum 完整分量与占用度≥3子测度按 OE2 的 Gaussian/χ_N 归一，沿既有确定 SQ 尺度满足小距离对质量和正则化 Riesz 能量的统一期望界，任意 0<s<3/2。联合子列极限无原子，任意被正质量支撑的 Borel 集维数至少3/2；全分量总质量几乎处处正，branch 在每个预设开集仅证正概率有质量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md#4-discrete-regularization-and-subcritical-riesz-energies
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md#5-joint-limits-positivity-and-non-atomicity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-record-scale-occupied-energy.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md#2-the-existing-sq-sequence-supplies-a-32-inner-scale-comparison
+  note: 沿同一 SQ list 推出 χ_m/χ_N≤C((m+1)/(N+1))^(3/2)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md#1-fixed-sources-and-actual-law
+  note: 采用原法一/二次 visit、branch mass 与极限输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

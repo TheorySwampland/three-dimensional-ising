@@ -1,0 +1,22 @@
+id: base-coulomb-unbounded-point-candidate
+kind: conclusion
+title: Coherent-state obstruction to bounded point insertion
+claim: 'The massless Gaussian free field C(r)=(4πr)^(−1) satisfies the selected UV/IR bounds and retained positivity assumptions, but the bounded-point extension fails: normalized coherent states give ⟨E_ε,T_tE_ε⟩=√(2I_ε/e), with I_ε=log(1/ε)/(4πt)+O_t(1)→∞. This is the old readable reply’s candidate coherent-state computation. Its complete draft still awaits written review; the handoff alone does not certify the bounded-point counterexample.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit/handoff/coulomb-point-insertion.md#coherent-state-obstruction
+- research/critical-3d-ising-conformal-limit/handoff/README.md#thermal-bootstrap-audit
+topic_list:
+- obstruction
+verification:
+  status: no_check
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md
+  note: 正式有界点插入要求全局一维可和尾。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
+  note: 正式定理单独处理库仑分支。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

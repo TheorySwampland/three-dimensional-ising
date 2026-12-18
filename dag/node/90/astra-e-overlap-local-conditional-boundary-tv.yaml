@@ -1,0 +1,21 @@
+id: astra-e-overlap-local-conditional-boundary-tv
+kind: conclusion
+title: The local overlap kernel has an averaged boundary TV bound
+claim: For overlap e on U, let Γ_U(e) independently sample free doubled-K spin laws on its two induced color domains and set τ=eσ. For every finite W⊆U, E||L((σ,τ)_W|η_U)−Γ_U(η_U)|_W||TV≤min{1,2Σ_{x∈W}m_U,H^+(x)} under the actual overlap marginal. For w≥0 supported in U, W₁=Σw, the full-minus-restricted color source-square means have expectations between zero and W₁Σ_xw_xm_U,H^+(x). This is annealed control without rare-history denominators, not uniform conditioning or independent original replicas after conditioning.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-buffer-saturation.md#3-local-conditional-law-control-without-rare-history-denominators
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-buffer-saturation.md#7-checks-and-source-scope
+  note: Independent original-spin/Walsh and colored-FK constructions check local conditional pair kernels, original-temperature boundary magnetizations, weighted source errors and nonzero hidden-source remainders. Critical disintegration/saturation use the written boundary argument and cited ADS continuity, not finite simulation.
+relation_list:
+- type: use
+  target_id: astra-e-colored-fk-original-temperature-escape
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-buffer-saturation.md#3-local-conditional-law-control-without-rare-history-denominators
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

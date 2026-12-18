@@ -1,0 +1,17 @@
+id: astra-e-mixed-rooted-determinant-resolvent
+kind: conclusion
+title: The mixed-domain contact majorant retains its root resolvent
+claim: For independent vacuum currents on induced D and full H, use only their union edges inside D. Fix u∈D, h≥0, Z=Σ_xh_x1_x∈K_u, d_x=G_D(u,x), b_x=G_H(u,x), A=Σh_xd_xb_x and B=Σh_xh_yG_D(x,y)G_H(x,y). Set P=√W G_D√W,Q=√W G_H√W,a=√W d,b_*=√W b. For t²ρ(PQ)<1, F(t)=t aᵀ(I−t²QP)⁻¹b_* det(I−t²PQ)^(−1/2) gives E sinh(tZ)⪯F(t) and E[Zcosh(tZ)]⪯F′(t) coefficientwise. Zero weights need no inverses; outside-D excursions do not connect K_u.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#2-exact-rooted-gaussian-majorant
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-rooted-contact-resolvent.md#7-verification-boundary
+  note: Independent integer-spin and exact mixed-current parity/support oracles check sign moments, root mean, odd moments through seven, cubic and root-Schur bounds. A separate Wick-pairing oracle checks determinant-resolvent coefficients through degree five; the six-vertex violation is exact rational.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: u332-e-native-defect-growth-and-low-zero
+kind: conclusion
+title: Native path bounds give strict defect growth and a quantitative zero-escape ceiling
+claim: For every fixed nonzero nonnegative Schwartz source, the source-distance theorem yields δ_(f,N)≥c_fχ_N^(3/2)/[N³log(2+χ_N)] and δ_(f,N)≥c_fNq(3floor(ρN))/log(2+N). The retained strict axial growth gives Nδ_(f,N)→∞. Composing with the separately proved A₃(L)/L^(9/4)→∞ strengthens this to N^(3/4)log(2+N)δ_(f,N)→∞. For the standardized scalar source, p₁≥2δ/3 and its first imaginary zero obeys r₁=o(N^(3/8)√log(2+N)). These are all-real-scale bounds; the zero may still escape and the fourth defect may still vanish, so no persistent non-Gaussian anchor or low-root convergence follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md#5-unconditional-quantitative-consequences
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md#54-stronger-growth-from-the-third-radial-moment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-radial-moment-growth.md#consequence-for-the-native-path-collision-estimate
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-path-capacity.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-path-capacity-root.md
+  note: Both reviews include the strict weighted-moment composition and the stated Lee–Yang consequences.
+relation_list:
+- type: use
+  target_id: u332-e-schwartz-source-distance-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md#5-unconditional-quantitative-consequences
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-radial-moment-growth.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md#54-stronger-growth-from-the-third-radial-moment
+  note: The stronger exponent is explicitly conditional on this separately proved adopted radial-moment theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-e-massive-yukawa-finite-part
+kind: conclusion
+title: massive 径向曲率的可和误差与有限 counterterm 部分
+claim: Q_m=β_c(L+m²I) 的有限二阶导数先取体积极限、再 m↓0。G_m 的 Yukawa 误差 O(|z|^(−2)) 一致，曲率 w_m=α_m e^(−3m|z|)/|z|³+e_m，e_m→e0 于ℓ¹且|e_m|≤C|z|^(−4)。行和及 row counterterm 均为 a_βlog(1/m)+有限常数+o(1)，保持原固定有限 Ising 硬端点。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/massive-curvature.md#2-definitions-and-main-statements
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-massive-curvature.md
+relation_list:
+- type: use
+  target_id: u337-e-radial-second-curvature
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/massive-curvature.md#2-definitions-and-main-statements
+  note: 采用 RC1–17 的有限 derivative 定义与 arcsine kernel。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

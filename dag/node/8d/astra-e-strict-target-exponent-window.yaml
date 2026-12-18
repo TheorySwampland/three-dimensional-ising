@@ -1,0 +1,24 @@
+id: astra-e-strict-target-exponent-window
+kind: conclusion
+title: The non-Gaussian pure-power target requires 1/2<Δσ<3/4
+claim: The exact non-Gaussian pure-power target implies G(x)≍(1+|x|)^(−2Δσ). At Δσ=3/4 the conditional Gaussianity theorem contradicts its non-Gaussian marginal; Δσ>3/4 contradicts the inherited critical bubble divergence. Thus the necessary interval is 1/2<Δσ<3/4. This does not establish the exponent, a non-Gaussian limit, or the same restriction under merely logarithmic exponent assumptions with slowly varying factors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bubble-marginal-endpoint-gaussianity.md#8-consequence-for-the-fixed-target-and-its-exact-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md#arbitrary-scalar-normalizations
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-bubble-marginal-endpoint.md
+  - research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md#adopted-consequence
+  note: The bounded complete adoption audit covers the three pinned endpoint manuscripts and the repaired all-order input. Conditional endpoint envelope, arbitrary scalar normalization and covariance-convergence limitations are retained.
+relation_list:
+- type: use
+  target_id: astra-e-bubble-marginal-gaussianity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bubble-marginal-endpoint-gaussianity.md#8-consequence-for-the-fixed-target-and-its-exact-scope
+  note: 端点使用 Theorem2 Gaussian 化；非端点引用旧 exponent obstruction/bubble divergence。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

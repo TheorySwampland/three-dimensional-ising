@@ -1,0 +1,21 @@
+id: astra-e-native-gaussian-erasure-strength-comparison
+kind: conclusion
+title: Gaussian and erasure channels compare at their common nominal strength
+claim: For independent Gaussian observations Y_i=√s_iσ_i+Z_i, 0≤s_i≤1, their squared reliability q(s)=E tanh²(s+√sZ) satisfies s/(1+s)≤q(s)≤s. The actual explained variances obey 0≤I_U(E_s)−I_U(Gauss_s)≤Ξ_U(s)+Σ_is_i²F_i². Binary and erasure reliabilities also satisfy |I_U(B_q)−I_U(B_r)|≤Σ_i|q_i−r_i|F_i², with the analogous erasure bound. No Gaussian spin prior or coupling of posterior means is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md#4-gaussian-observations-at-the-same-nominal-strength
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md#verification
+  note: Exact finite Gibbs/output enumeration and direct Gram residuals check erasure, binary, symmetric-mixture and hybrid channels with nonlinear/signed targets and hidden vertices. Correlated-mask and four-body negative controls are included; Gaussian and critical-rate claims use the written argument.
+relation_list:
+- type: use
+  target_id: astra-e-native-symmetric-channel-quantitative-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md#4-gaussian-observations-at-the-same-nominal-strength
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

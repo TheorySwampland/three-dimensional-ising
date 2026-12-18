@@ -1,0 +1,23 @@
+id: u337-e-aperture-exact-response
+kind: conclusion
+title: 整块孔重采样等于真实上下 bulk 连通响应
+claim: 任意预先确定有限或无限孔A，钉住剩余平面后有唯一原态条件 Gibbs 核。上半有界cylinder U,V 的平均 connected 响应 C_A(U,V)=〈(I−Q_A)M_U,(I−Q_A)M_V〉；新增孔z的增量精确为 E[r_z(U)r_z(V)/v_z]，v_z≥sech²6β_c。孔集可随网格但非自旋自适应；无H2。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-response.md#定理-ar2孔响应就是整块重采样方差
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#1-对象量词与已审输入
+source_label: AR2
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-response.md
+relation_list:
+- type: use
+  target_id: u337-e-plane-conditional-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-response.md#定理-ar2孔响应就是整块重采样方差
+  note: 采用实际无限平面条件乘积并以 DSS 临界边界夹逼扩展。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

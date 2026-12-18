@@ -1,0 +1,22 @@
+id: astra-e-critical-global-loop-cost-obstruction
+kind: conclusion
+title: The global loop density cost grows exponentially on critical boxes
+claim: For a homogeneous N-cube with fixed K>0 and v=tanh(2K), the m_N=N⌊N/2⌋² edge-disjoint plaquettes give Ξ_N≥(1+v⁴)^m_N. At the finite positive critical coupling this makes the total bounded-density cost in the loop-gap comparison nonuniform in volume; reducing q does not remove Ξ from that method. This says nothing by itself about a critical source-information bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#5-explicit-obstruction-to-the-global-loop-cost-approach-on-critical-boxes
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#6-exact-checks-and-evidence
+  note: Separate spin-pair and even-edge-subset enumeration checks complete overlap/output densities and covariance/form inequalities on whole even/odd Walsh spaces. Fixtures include overlapping squares, trees, a cubic-cell marginal and zero couplings; the punctured-field guard uses the actual output law.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#5-explicit-obstruction-to-the-global-loop-cost-approach-on-critical-boxes
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/loop-corrected-binary-gap.md#5-explicit-obstruction-to-the-global-loop-cost-approach-on-critical-boxes
+  note: Using the total loop factor as a volume-uniform critical cubic comparison, including by merely reducing observation strength.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

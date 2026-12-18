@@ -1,0 +1,25 @@
+id: u3310-triple-separated-critical-response-budget
+kind: conclusion
+title: Only three pairwise-separated marks are needed in the remaining budget
+claim: For the original full Gaussian, ordinary RI level α/R and v_R=V_R/‖w_R‖₂², choose M_R=⌊min(R^{1/4},v_R^{1/6})⌋→∞. Removing source contributions with any of |x−v_j|₁, |y−v_j|₁ or |x−y|₁ at most M_R changes the normalized actual successive-graph pair budget by at most ε_R=7500αR⁻¹ᐟ⁴/γ+27/(c_-√v_R)→0. The retained response obeys c_-t_R≤d_R≤c_+t_R+c_+ε_R. The distances diverge but are not a fixed macroscopic fraction of R.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-neighbor-pair-response-budget.md#82-three-pairwise-separated-marks-carry-the-equivalent-remaining-question
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch45-critical-neighbor-pair-response-budget-review.md
+relation_list:
+- type: use
+  target_id: u3310-single-deletion-neighbor-pair-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-neighbor-pair-response-budget.md#82-three-pairwise-separated-marks-carry-the-equivalent-remaining-question
+  note: CP44 retains the same full budget and CP15 comparison constants.
+- type: refer
+  target_id: u3310-neighbor-pair-nonconnection-formula
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-neighbor-pair-response-budget.md#82-three-pairwise-separated-marks-carry-the-equivalent-remaining-question
+  note: Finite summands retain the masked two-channel current interpretation; no global infinite-current law is assumed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

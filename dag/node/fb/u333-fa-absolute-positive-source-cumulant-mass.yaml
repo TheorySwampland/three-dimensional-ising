@@ -1,0 +1,26 @@
+id: u333-fa-absolute-positive-source-cumulant-mass
+kind: conclusion
+title: Absolute common-source cumulant mass is controlled by the fourth defect
+claim: For a bounded positive linear source Y=Σ_xa_xσ_x in a finite zero-field ferromagnet, v=EY² and d=−κ₄(Y), every fixed m≥2 has Σ_(x₁,…,x_(2m))∏_ja_(x_j)|κ_(2m)(x₁,…,x_(2m))|≤t_mv^(m−2)d (FO20). Coincident labels and cumulant signs are retained. Free-volume passage and positive coefficient truncation extend it to the original full Gaussian source. On the same SQ, A_m(x₁,…,x_(2m−1))=Σ_(x₀)w_(x₀)|κ_(2m)(x₀,x₁,…,x_(2m−1))| additionally obeys Σ_(x₁,…,x_(2m−1))∏_jw_(x_j)A_m²≤C_mWλ^(2m)δ_R^(1/(m+1)) (FO22). Constants depend on the fixed degree.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#5-absolute-common-source-cumulant-mass-at-all-orders
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#3-a-replacement-for-the-disjoint-matching-square-shortcut
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md
+relation_list:
+- type: use
+  target_id: u333-fa-fractional-no-common-edge-matching
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#5-absolute-common-source-cumulant-mass-at-all-orders
+  note: FO10–FO15 supply the finite-order spatial integrability used in FO22.
+- type: use
+  target_id: u334-lee-yang-fourth-gaussian-repair
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#5-absolute-common-source-cumulant-mass-at-all-orders
+  note: The repaired positive-source scalar moment deficit FO19 is the input, not the withdrawn actual-spectator mixed bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: base-riesz-collision-control
+kind: conclusion
+title: 完整 Riesz 协方差控制全部矩碰撞
+claim: 若原 Ising 场子序列依分布收敛且整个协方差（含对角）为 A|x−y|^{-p}，0<p<3，则每阶偶矩为正绝对连续测度，由对应 Wick 配对密度支配、局部 L^q 对 1≤q<3/p 成立；紧集碰撞管质量≤Cδ^{3−p}。前极限仅给先网格后 δ 的二重极限，不给移动 δ=a 的速率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/correlation-measure.md#statement
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/correlation-measure.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md#moment-convergence-and-determinacy
+  evidence_location: research/critical-3d-ising-conformal-limit/work/correlation-measure.md#statement
+  note: 依分布收敛给同序列混合矩收敛。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

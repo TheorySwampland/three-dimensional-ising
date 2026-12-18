@@ -1,0 +1,22 @@
+id: u337-wc-walsh-reference-chi-square
+kind: conclusion
+title: The independent-input reference has an exact raw-moment expansion
+claim: In the ancillary binary representation, D_q=Σ_{S⊆K}E_μq X_S Π_{i∈S}ε_iα_i and χ²(P_K,t^q||Q_K,t)=Σ_{∅≠S⊆K}(E_μqX_S)²v(t)^|S|, where v(t)=E tanh²(√tR₁) and v(t)/t→1 as t↓0. At zero source only even subsets remain, and every subset has distinct sites. The coefficients are raw original moments, not connected cumulants; the identity does not decompose the full nonlinear plane projection.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#8-exact-ancillary-quotient-a-random-reliability-binary-experiment
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC44–WC45; finite K.
+relation_list:
+- type: use
+  target_id: u337-wc-ancillary-binary-quotient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#8-exact-ancillary-quotient-a-random-reliability-binary-experiment
+  note: WC44 uses the exact reference and Walsh orthogonality of its fair signs.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

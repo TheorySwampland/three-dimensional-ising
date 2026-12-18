@@ -1,0 +1,29 @@
+id: u333-c-proper-q-general-envelope-moment
+kind: conclusion
+title: Root moments under a weaker fixed covariance envelope
+claim: For fixed $3/2<\gamma<3$ and finite $A_0>0$, let $\mathcal H_{A_0,\gamma}$ be the original-scale family with $G(d)\le A_0\lambda_RR^{-3}(R/(1+|d|_\infty))^\gamma$ for $|d|_\infty\le R$ and $G(d)\le A_0\lambda_RR^{-3}$ otherwise. For every fixed odd $n\ge3$, its original proper-Q normalized root masses satisfy $E[Z_a^2 1_{Z_a>L}]+E[Z_w^2 1_{Z_w>L}]\le C_{A_0,\gamma,n}L^{-\alpha_n}$, where $\alpha_n=(n-2)(3-\gamma)/[(2\gamma-3)(n-1)/2+3-\gamma]$ (CET5). Thus every fixed $1\le p<2\gamma/(2\gamma-3)$ has a uniform $Z_w^p$ moment on the same family (CET6). There is no endpoint assertion or lower divergence claim. The original SUI family $E_\eta$, $0<\eta<1$, verifies the envelope $\gamma=3-\eta$ at each of its selected scales, so the two inputs use the same family without an independent intersection. At $\gamma=3/2$, the CMT conclusion for all fixed orders is retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#1-original-law-general-envelope-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#5-the-same-original-sui-scale-set-carries-both-moment-inputs
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-cycle-moments-and-completed-clock-transfer.md
+relation_list:
+- type: use
+  target_id: u333-c-proper-q-all-fixed-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#3-odd-separated-observers-and-even-cycles
+  note: 推广 CMT 分离偶 cycle 方法到更弱近点包络。
+- type: use
+  target_id: u333-c-proper-q-second-root-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#2-close-pairs-and-the-truncated-bubble-at-this-envelope
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-cycle-moments-and-completed-clock-transfer.md#5-the-same-original-sui-scale-set-carries-both-moment-inputs
+  note: SUI 原 E_eta 与 covariance 包络，保持同一族。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

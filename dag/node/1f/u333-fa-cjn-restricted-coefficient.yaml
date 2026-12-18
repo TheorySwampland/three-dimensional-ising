@@ -1,0 +1,18 @@
+id: u333-fa-cjn-restricted-coefficient
+kind: conclusion
+title: Exact restricted-coefficient counterexample to Proposition 2(43)
+claim: For A={0,1,2,3}, u=0, v=4, take the seven unit-current edges a=01,b=02,c=43,d=05,e=54,f=06,g=64 and a distinguished edge 04 of current zero. Impose different-colour restrictions {d,a} and {f,b}. The unique legal partition is p=1, E₁={a,b,c}, E₂=∅, E₃={d,e,f,g}, of weight +1. Thus R=1 and (−1)^{k−1}R=−1 (CA7), under all written hypotheses of the fixed version’s Proposition 2(43). The graph is simple. The failure concerns the restricted induction assertion, not a counterexample to the final monotonicity theorem. The corresponding unrestricted coefficient is −2 and has the correct sign. The audit identifies a smoothing step that creates a restricted distinguished uv edge excluded by the attempted induction hypothesis, and records a separate local repair of the asymmetric branches in (89)–(90). The finding concerns the retrieved arXiv v2 proof; the published proof was not obtained or claimed byte-identical, and the counterexample does not refute unrestricted Proposition 2(42), Proposition 1 or Theorem 1.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-full-proof-audit.md#4-exact-counterexample-to-proposition-243
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md#1-exact-finding-and-its-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md#3-a-simple-finite-graph-and-an-allowed-current
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cjn-full-proof-audit.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

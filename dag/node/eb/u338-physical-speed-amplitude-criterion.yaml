@@ -1,0 +1,25 @@
+id: u338-physical-speed-amplitude-criterion
+kind: conclusion
+title: Exact amplitude criterion from the centered scale-speed primitive
+claim: For any proposed real κ, put B_κ(T) = ∫_(log 2)^T [s(t)−(3−κ)]dt. For the actual Gaussian-source normalizer A, A(L)/L^κ has a finite positive limit if and only if B_κ(T) has a finite limit. This characterizes amplitude convergence without proving either side, and it does not separately assume convergence of k. It selects neither κ nor the amplitude; the whole field and fixed compact reference require additional convergence arguments. If the residual covariance of (Y,Z) given a fixed record is [[a,b],[b,d]], then the zero-source profiled speed is j_U=s−d−b²/(1−a), and 0≤s−j_U≤d/(1−a) (PR41b–c). Summable grid residuals therefore preserve the full amplitude-primitive criterion. The same formula applies to finite random-query records with residual O(n_*(R)/N); a geometric schedule with summable errors yields the finite-query equivalence PR41h. The amplitude regression term is retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#7-the-exact-remaining-amplitude-primitive
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#71-the-same-primitive-in-the-actual-retained-experiment
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-physical-response-batch-08.md
+relation_list:
+- type: use
+  target_id: u338-profiled-scale-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#7-the-exact-remaining-amplitude-primitive
+  note: PR39 从 PR13 的精确积分关系推出。
+- type: refer
+  target_id: u338-centered-amplitude-primitive-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-response-batch-08.md#7-the-exact-remaining-amplitude-primitive
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u333-fi-finite-signed-observation-counterexample
+kind: conclusion
+title: Zero-field signed orthogonality does not control the finite observation integral
+claim: For the five-spin ferromagnetic model with weight $\exp\{J(s^++s^-)(b_1+b_2+b_3)\}$ and $\tanh J=1/2$, the residual $R=s^+-(25/78)(b_1+b_2+b_3)$ has $E[Rb_j]=0$ for all three boundary spins but $E|E[R\mid B]|^2=3/247>0$. Its planted response is $(1323/61009)s^2+O(s^3)$ as $s\downarrow0$. Thus a finite multiplier of the squared zero-field signed responses cannot bound the random-field response in general finite ferromagnetic models. These graphs do not refute an estimate using the full critical lattice geometry.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#8-zero-field-signed-orthogonality-does-not-control-this-integral
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-gaussian-observation.md
+relation_list:
+- type: use
+  target_id: u333-fi-signed-response-integral
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#8-zero-field-signed-orthogonality-does-not-control-this-integral
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/boundary-regression-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#8-zero-field-signed-orthogonality-does-not-control-this-integral
+  note: 旧有限 cell 的精确 regression identity；新增观察时间计算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

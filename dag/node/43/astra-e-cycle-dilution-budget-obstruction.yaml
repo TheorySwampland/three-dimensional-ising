@@ -1,0 +1,22 @@
+id: astra-e-cycle-dilution-budget-obstruction
+kind: conclusion
+title: Cycle dilution defeats a sum-of-local-loop budget
+claim: For m disjoint copies of one fixed source-bearing cycle with positive loop product r, δ_total=δ_cycle/m while each local loop product r stays fixed and their sum is mr. This explicitly refutes the proposed extension Σ_local cycles r_C≤δ_total² to arbitrary graphs. The single-cycle theorem controls the loop winding around the complete source geometry; it does not control all microscopic plaquettes in a source-scale box.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-cover-common-source.md#7-legitimate-extension-and-a-cycle-accumulation-guard
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-cover-common-source.md#8-research-position-and-evidence-boundary
+  note: Finite spin/current/transfer checks include zero couplings, repeated marks, unequal couplings, hidden zero weights, winding sectors, and source-free attachments.
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-interacting-cycle-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-cover-common-source.md#7-legitimate-extension-and-a-cycle-accumulation-guard
+  note: Rules out iterating the single-cycle winding argument using the proposed Σ_local r_C≤δ_total² budget; no general interacting-cycle comparison is established.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

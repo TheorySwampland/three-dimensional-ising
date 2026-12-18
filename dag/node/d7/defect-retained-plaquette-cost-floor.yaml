@@ -1,0 +1,50 @@
+id: defect-retained-plaquette-cost-floor
+kind: conclusion
+title: Retained plaquette cost floor
+claim: |-
+  In a finite free cubic subgraph, give every present edge coupling \(\beta>0\). If distinct edges \(e=xy\) and \(f=uv\) belong to one present elementary plaquette, then
+  \[
+  \boxed{G_G(e)-G_{G\setminus f}(e)\ge\beta^3e^{-40\beta}.}
+  \tag{1}
+  \]
+
+  For any deletion set \(F\) with \(e\notin F\), \(f\in F\), GKS gives \(G_{G\setminus F}(e)\le G_{G\setminus f}(e)\). Therefore (1) still lower-bounds the loss caused by \(F\). Restoring all other deleted edges first ensures that the two unit-edge couplings remain \(\beta\) in the comparison. No monotonicity of energy covariance is assumed.
+
+  For a finite response window \(W\) and finite deletion set \(F\), let
+  \[
+  \mathcal B_W^\square(F)
+  =\{e\in W\setminus F:\text{ some elementary plaquette contains }e
+  \text{ and an edge of }F\},
+  \quad B_W^\square(F)=|\mathcal B_W^\square(F)|.
+  \]
+  Each retained edge is counted only once, and its queried witness edge may lie outside \(W\). Fixed-record critical free exhaustion and the local deletion tilt pass (1) to the prescribed state. With
+  \[
+  t_c=\tanh\beta_c,\qquad a_c=\frac{t_c}{1-t_c^2},\qquad
+  c_\square=2a_c\beta_c^3e^{-40\beta_c}>0,
+  \]
+  one obtains
+  \[
+  \boxed{
+  \mathcal M_W^{\mathrm{ret}}(F)
+  =2a_c\sum_{e\in W\setminus F}[G_c(e)-G_{c,F}(e)]
+  \ge c_\square B_W^\square(F).
+  }
+  \tag{2}
+  \]
+  Here \(G_{c,F}\) is the critical covariance after deleting \(F\).
+
+  Apply (2) to the almost surely finite complete charge-stopping record under the original four-profile critical law \(\zeta_0\). Queried zero residues count as deleted edges, and the inequality holds for every query order. The [refunded observer](queried-edge-cost-refund.md#retained-edge-observer) satisfies \(\mathfrak R_W(F)\ge\mathcal M_W^{\mathrm{ret}}(F)\), so
+
+  The result identifies a local cost that remains after the exact queried-edge refund. It does not identify the plaquette boundary with the query count: its definition vanishes if every response edge is queried. No source-scale bound for its mean, upper bound for the retained loss or \(\sqrt{\tau_R}\mathbb E|F\cap W_R|\), or asymptotic obstruction to the full refunded certificate is claimed. The source profiles, normalization, thermal window, and staircase remain fixed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/retained-plaquette-cost-floor.md#plaquette-comparison
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/retained-plaquette-cost-floor-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

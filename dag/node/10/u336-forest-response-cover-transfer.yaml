@@ -1,0 +1,29 @@
+id: u336-forest-response-cover-transfer
+kind: conclusion
+title: Conditional transfer from a physical forest response cover
+claim: For a finite free zero-field pair ferromagnet H and the same nonzero nonnegative source on the same vertices, let each comparison forest T_j have no larger couplings than H. If p_H(i)≤Σ_jη_jp_{T_j}(i) on I with η_j≥0 and B=Σ_jη_j, then O_H(I)≤2B²δ_H. A positive finite measure of forests is also allowed. A linear response cover of total mass S gives O_H(I)≤2S⁴δ_H. The original C_H remains the normalizer. A uniformly bounded cover mass would pay fixed logistic strength and a constant-order signal; this theorem does not construct a critical-lattice cover.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-forest-cover-transfer.md#2-quadratic-response-cover-theorem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-forest-cover-review.md
+relation_list:
+- type: use
+  target_id: u336-forest-linear-source-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-forest-cover-transfer.md
+  note: FC4 采用完整有限森林的原始能量预算。
+- type: use
+  target_id: u336-positive-linear-diagonal-duality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-forest-cover-transfer.md
+  note: FC3 采用 VO 对原图障碍最优量的识别。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-forest-cover-transfer.md#1-original-graph-source-and-adopted-inputs
+  note: FC5 采用 B12 clock 来源审计的有限规范化四阶单调性；只比较未规范化 K。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

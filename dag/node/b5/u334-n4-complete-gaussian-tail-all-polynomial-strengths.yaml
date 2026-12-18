@@ -1,0 +1,26 @@
+id: u334-n4-complete-gaussian-tail-all-polynomial-strengths
+kind: conclusion
+title: Every positive polynomial strength exponent pays the complete Gaussian numerator tail
+claim: On the same original SB/SQ radii, full Gaussian source and matched precision s_x=α_Rw_x/λ_R, take any fixed ε>0 and α_R=R^(−ε). The complete countable Gaussian likelihood residual obeys [∫|h_R−H₃h_R|²/ℓ_Rdγ]/(α_R³V_R)≤C_εR^(−ε). Choose fixed η so C_SQη²/(1−2η)²≤ε; the auxiliary normalized strength is η and its polynomially growing likelihood cost is retained. Free boxes, full source and countable observations are completed at each fixed R before the SQ limit, without requiring white noise in ℓ². This pays the whole numerator tail, not the cubic layer itself. Only when combining the separately supplied erasure transfer is ε restricted to 0<ε<1.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-complete-posterior-tail.md#pt6-原临界模型同一-sq-序列与多项式强度
+source_label: PT6
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-posterior-cubic-reduction.md
+  note: Recorded complete PASS binds PT v2 at SHA-256 897338f6180e05566198d0f8c1f1d87aef77983eaea5ba6f89c43b0af699addc. Its v2 change is attribution only; the same review's PC correction is separate.
+relation_list:
+- type: use
+  target_id: u334-n4-finite-weighted-hermite-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-complete-posterior-tail.md#pt6-原临界模型同一-sq-序列与多项式强度
+- type: refer
+  target_id: u334-n3-complete-posterior-polynomial-strength
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-complete-posterior-tail.md#pt8-与三次层和完整-erasure-能量的确切接口
+  note: The earlier extracted PC result also pays its separately derived cubic layer and erasure benchmark; PT alone has the wider ε>0 Gaussian-tail domain.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

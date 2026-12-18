@@ -1,0 +1,25 @@
+id: u333-o-capped-terminal-variance
+kind: conclusion
+title: The original completed measure pays ordinary terminal variance with a Lambda-delta bound
+claim: CD12 gives $\int(\ell_\tau+t^2q_\tau)\,d\mathfrak F_g\le\min\{m_g,\Lambda\delta\}$ for the later ordinary terminal loss, and the same inequality with the restricted mass after any further full-record $[0,1]$ restriction. Since $J_g$ is measurable through $T$, CD14 gives $cE_Q[(J_g/R_T)\ell_T]=E_P[J_g\ell_T]=\int\ell_T\,d\mathfrak F_g\le\min\{m_g,\Lambda\delta\}$. This identity evaluates the density and score on the common $T$-record; the bound for $\ell_\tau$ is the P-based CD12. No initial $L^p$ assumption is needed for CD9–14. An arbitrary future full-record [0,1] restriction retains the P-based terminal bound with its own mass, but the proper-Q identity may not be used if the resulting density is not measurable at T; this is the explicit v2 correction boundary.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md#3-whole-completion-variance-capture-and-the-exact-proper-q-weight
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md
+  note: 'CD-v2 scope: arbitrary full-record restrictions inherit the P-based bound; the proper-Q identity requires a completed density measurable at the common T-observation.'
+relation_list:
+- type: use
+  target_id: u333-o-completed-mismatch-density-cap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md#3-whole-completion-variance-capture-and-the-exact-proper-q-weight
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md#1-original-laws-completion-and-the-paid-terminal-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md#3-whole-completion-variance-capture-and-the-exact-proper-q-weight
+  note: 采用 SP18/OC4 原P普通终端损失与 active-capture 预算，不能改成 deleted-graph 源归一。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

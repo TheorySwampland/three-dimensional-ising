@@ -1,0 +1,25 @@
+id: u339-explicit-pair-mass-obstruction
+kind: conclusion
+title: Explicit small-mass pair obstruction with a strict spectral margin
+claim: Take m three-vertex stars with leaf-edge coupling arctanh(1/2), join their centers by a chain of coupling 1/(16m²), and put w_i=1, leaf rates 1/4 and center rates 1/(4m²). Then q_iF_i≤1 and ‖√QG√Q‖≤17/30. The pair C_m=D_m of all centers has positive original current and Gram weight and q(C_m)=1/(4m)→0, yet 𝔃_{C_m,C_m}(t)≥exp[−(3/8+t/2)/m]z(t)^m→∞ for every fixed t>0. This is an explicit connected realization of the pair obstruction, while the original Gram average remains bounded by 1 on this tree family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/actual-pair-mass-obstruction-v3.md#5-a-completely-explicit-connected-sequence
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/actual-pair-mass-obstruction-review.md
+relation_list:
+- type: use
+  target_id: u339-actual-pair-density-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/actual-pair-mass-obstruction-v3.md#5-a-completely-explicit-connected-sequence
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-truncation-kernel-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/actual-pair-mass-obstruction-v3.md#5-a-completely-explicit-connected-sequence
+  note: 原稿v3明确归属KH星因子及弱连接族机制；此处仅保留新显式参数实现。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

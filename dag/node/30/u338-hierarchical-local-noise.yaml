@@ -1,0 +1,27 @@
+id: u338-hierarchical-local-noise
+kind: conclusion
+title: Local Gaussian noise for the full nested predictor hierarchy
+claim: For a divisibility chain 1 = r₀ | ⋯ | r_J = s, the conditional increment kernels K_i^(s) are positive semidefinite, entrywise nonnegative and supported within one r_{i+1}-cell; their sum is the actual conditional covariance Q_s. For a fixed finite family of real Schwartz probes and 2 ≤ s ≤ floor L, local-noise replacement of the entire predictor hierarchy has error C||D³F||∞ q^(3/2)(s/L)^(3/2)+C||D²F||∞ q(s/L)², q = χ_s/χ_floor L. Constants do not grow with J. The replacement works for s(L) = o(L) without q → 0. With one fixed terminal grid, forgetting intermediate levels adds the corresponding K kernels and λ intensities exactly (HL23). Thus the retained colored and white Gaussian laws equal those constructed on the shortened chain. The spatially averaged annealed λ_i equals m_{r_{i+1}}−m_{r_i}, and the increments sum to m_s (HL24). This does not compare different terminal grids or replace random intensities by their means. The local-noise hierarchy comparison extends to weighted H^{−h} distribution functionals for h>5/2 with the same level-independent error. This stricter threshold comes from spatial whitening; the colored version only needs h>3/2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchical-local-noise-batch-03.md#1-result-and-the-distinction-between-two-scales
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchical-local-noise-batch-03.md#6-coarsening-consistency-and-the-exact-annealed-mass-account
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchical-local-noise-batch-03.md#5-smooth-sources-distributions-and-physical-scale-paths
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-hierarchical-local-noise-batch-03.md
+relation_list:
+- type: use
+  target_id: u338-hierarchy-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchical-local-noise-batch-03.md#4-why-the-hierarchy-gaussianization-also-has-no-level-count
+  note: 采用无层数因子的整条层级 Gaussian 化。
+- type: use
+  target_id: u338-cell-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchical-local-noise-batch-03.md#2-locality-association-and-the-conditional-kernel-identity
+  note: 采用有限胞条件结构与协方差界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

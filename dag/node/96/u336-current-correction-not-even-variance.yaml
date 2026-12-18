@@ -1,0 +1,21 @@
+id: u336-current-correction-not-even-variance
+kind: conclusion
+title: The current augmentation correction does not control even variance
+claim: On a free homogeneous path with L edges and unit endpoint weights, t=tanh J, T=t^L, p=(1+t²)/2 and v=t²/p give δ=(1+3T)/(2(1+T)), A−δ=L(1−t²)T²/[2(1+T)²], and Var(m)=(v^L−T²)/(1+T)². Thus Var(m)/(A−δ)=2(p^(−L)−1)/[L(1−t²)]→∞ at every fixed 0<t<1. No finite universal constant controls Var(m) by A−δ on this class. This does not refute a bound by δ or A and makes no full critical cubic claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md#result-and-precise-boundary
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-cluster-comparison-review.md
+relation_list:
+- type: use
+  target_id: u336-current-color-overlap-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md#result-and-precise-boundary
+  note: 一般对象区分及原分配函数关系；路径原量逐项计算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

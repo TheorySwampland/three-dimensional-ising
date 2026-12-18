@@ -1,0 +1,22 @@
+id: u337-m-local-odd-channel
+kind: conclusion
+title: The unconditional original-model local odd channel
+claim: In the original unit-nearest-neighbor, zero-field critical free Ising state on ℤ³, for every fixed finite-support real odd observable F there is a finite deterministic coefficient α_F, linear in F, such that for every two fixed local odd observables F,H, μ(F τ_yH)/G(y)→α_Fα_H uniformly as |y|→∞. Also α_(σ_x)=1 for every fixed x. The theorem uses the critical d=3 current mixing and IIC results of Panis with the original current representation; it assumes neither H2 nor a Gaussian branch.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#1-object-assumptions-and-conclusions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#4-one-endpoint-two-endpoints-and-the-coefficient-alpha_f
+topic_list:
+- local-projection
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-local-odd-spin-channel.md
+relation_list:
+- type: use
+  target_location: https://arxiv.org/pdf/2406.15243v2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md#2-the-current-input-and-its-exact-locality
+  note: Panis Theorem 2.5 的局部/远区 current mixing 与 Theorem 3.1 critical IIC；未把它解释为条件 annulus mixing。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

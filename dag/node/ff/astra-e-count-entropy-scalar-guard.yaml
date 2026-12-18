@@ -1,0 +1,23 @@
+id: astra-e-count-entropy-scalar-guard
+kind: conclusion
+title: The listed scalar estimates do not imply count clearing
+claim: An abstract finite count-law example has the reference plane lower tail, bounded bulk first and second moments, a positive mass quantile, no zero-contact mass, and zero translated L² differences, yet E_μe^(−T_RX)→θ>0 and H_count=(1/3)log(1/δ_R)+O(1). Thus these scalar estimates alone imply neither the sublogarithmic entropy rate nor clearing. The construction is not an Ising realization. A separate genuine finite path has support entropy growing with its length while count entropy is identically zero, distinguishing the two information hypotheses.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#4-the-currently-cited-moment-and-continuity-estimates-do-not-suffice
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#3-a-strict-separation-and-a-useful-actual-singleton-lower-bound
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-contact-count-entropy-reduction.md
+  note: C1–C16.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#4-the-currently-cited-moment-and-continuity-estimates-do-not-suffice
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#4-the-currently-cited-moment-and-continuity-estimates-do-not-suffice
+  note: Rules out deducing the required sublogarithmic count-entropy rate or clearing horizon from only the listed scalar tail, first/second-moment, mass-quantile, and translated-L² estimates. The counterexample is an abstract count law, not an Ising realization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

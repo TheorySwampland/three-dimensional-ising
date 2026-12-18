@@ -1,0 +1,21 @@
+id: astra-e-fixed-pair-two-leg-capacity
+kind: conclusion
+title: Two distinct covariance legs give a fixed-label capacity certificate
+claim: For the same fixed cd augmented law, put u_x=G(c,x), v_x=G(x,d) and Φ_cd(T)=sup_{h≥0,supp h⊆T}(Σh_xu_xv_x)²/(Σh_xh_yG(x,y)u_xv_y), with zero numerator contributing zero. Then D₄(a,b,c,d)≥G(a,b)E_{Q^ab}Φ_cd(S)/2. Both orientations and covariance diagonals are retained; the query is the fixed cd law, not the mixture from δ_c+δ_d.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#7-verification-boundary
+  note: Independent exact spin/current calculations check fixed endpoint channels, repeated labels, zero couplings, conditional avoidance, two oriented visits and capacity trials; rational spectral-floor tests cover parameter arithmetic, not the infinite spectral input.
+relation_list:
+- type: use
+  target_id: astra-e-fixed-pair-native-augmented-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

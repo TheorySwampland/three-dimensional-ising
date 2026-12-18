@@ -1,0 +1,21 @@
+id: u337-folded-fk-finite-reconstruction
+kind: conclusion
+title: Finite FK clusters reconstruct the original folded state
+claim: For almost every actual D, both active sector graphs have equal canonical free and wired FK laws, and every open component is finite almost surely. Conditional on D, independently sample the two actual sector FK laws, assign independent fair signs to their complete components, and reconstruct sigma=Psi(q,r). This yields exactly the original physical law. The site-induced graphs themselves may have infinite components, and no uniform growing-root cluster tail is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md#5-a-finite-fk-cluster-version-of-the-same-conditional-kernels
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-folded-sector-completion.md
+relation_list:
+- type: use
+  target_id: u337-agreement-sector-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md#5-a-finite-fk-cluster-version-of-the-same-conditional-kernels
+  note: 两 sector Gibbs 唯一性和零 plus 磁化后，原稿支付 finite ES、无限边 passage 及完整簇着色。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

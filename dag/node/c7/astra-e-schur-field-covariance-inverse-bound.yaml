@@ -1,0 +1,17 @@
+id: astra-e-schur-field-covariance-inverse-bound
+kind: conclusion
+title: Nonnegative fields add a definite finite marginal inverse-covariance penalty
+claim: Using the cited DSS Hessian/ghost input, for any finite observed I containing a nonnegative field support, C_I(g)^(−1)⪰G_I^(−1)+diag(sinh²g), hence C_I(g)⪯[G_I^(−1)+diag(sinh²g)]^(−1). The intermediate rank-one residual −∂_(g_b)C−[2m_b/(1−m_b²)]c_bc_bᵀ is positive semidefinite. These are finite marginal inverses and allow signed quadratic probes; no infinite inverse or identification with a Gaussian law is made.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#2-a-finite-field-inverse-covariance-comparison
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/schur-pinning-capacity.md#6-verification-and-route-decision
+  note: Source reports exact finite-spin probabilities, rational inverses/Schur pivots, hidden vertices, positive reference fields, pin/deletion guards, packing and star calibration. Actual all-scale lattice response uses its stated MMS/sliding/divergence inputs; no new independent review.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u333-fa-hard-plane-finite-vector-gaussian-shape
+kind: conclusion
+title: Actual hard-plane conditional vectors have Gaussian shape on a supplied collapse branch
+claim: In the original critical free state, fix finitely many real compact smooth profiles strictly inside the upper half-space and normalize Z_R^a=V_R^(-1/2)Σ_xf_a(x/R)σ_x by the original full Gaussian-source variance. On a supplied same-SQ branch with δ_R→0 and a further covariance-convergent sublist, write Σ_R=E Z_RZ_R^T→Σ and A_R=E Z_R(θZ_R)^T→A. For the actual complete-plane conditional law η_R=Law(Z_R|σ_P), m_R=E(Z_R|σ_P), E W₂²(η_R,N(m_R,Σ−A))→0; m_R⇒N(0,A) with all fixed moments and Cov(Z_R|σ_P)→Σ−A in every finite L^r (GR23–24). The deterministic prelimit Σ_R−A_R may replace its limit. This constructs neither the collapse branch nor a boundary trace or rate for microscopic sites.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-plane-conditional-gaussian-rigidity.md#6-same-source-ising-input-and-actual-hard-plane-application
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-hard-plane-conditional-gaussian-rigidity.md
+  note: Complete independent GR1–GR26 review under the fixed-vector and supplied same-SQ collapse hypotheses. The exact probability rigidity is credited to Zheng–Zhou; historical primary-access disclosures are not treated as an unresolved mathematical prerequisite.
+relation_list:
+- type: use
+  target_id: u333-fa-random-conditional-gaussian-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-plane-conditional-gaussian-rigidity.md#6-same-source-ising-input-and-actual-hard-plane-application
+- type: use
+  target_id: u333-fa-absolute-positive-source-cumulant-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-plane-conditional-gaussian-rigidity.md#6-same-source-ising-input-and-actual-hard-plane-application
+  note: GR20 uses FO20 with one original positive Gaussian envelope for all signed fixed profiles.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-plane-conditional-gaussian-rigidity.md#6-same-source-ising-input-and-actual-hard-plane-application
+  note: PD10 supplies the actual full-plane conditional product law, not a swapped plane marginal.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

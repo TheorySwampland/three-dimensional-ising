@@ -1,0 +1,23 @@
+id: u338-tetrahedral-sixth-curvature
+kind: conclusion
+title: Signed sixth Hessian at the tetrahedral source
+claim: For four exchangeable, spin-flip-symmetric spins with 0 ≤ g ≤ 1 and g² ≤ q ≤ 3g², set H = Σ_i σ_i and let Z be a signed direction supported on those four sites. The exact identity (14) yields κ₆(Z,Z,H,H,H,H) ≥ 16 E Z². Equality holds for four independent spins. The theorem applies to the tetrahedral marginal in the prescribed critical state. The background has unit coefficients; a nonconstant background, an exterior direction, or a sum of tetrahedral sources is not covered. Under the exchangeable quartet assumptions, B₄=−κ₄(H_h)/Var(H_h)² and B₆=κ₆(H_h)/Var(H_h)³ have zero gradient at h=1 and Hessians killing the radial direction. Exact formulas (21–22), requiring 0≤g≤1 and q≥g², make both Hessians positive semidefinite, strictly positive transversely when g<1. Thus equal coefficients are strict local minima on the fixed-sum coefficient slice; no physical-scale monotonicity follows. For the exchangeable quartet and any signed summable Z with EZH=0, κ₆(Z,Z,H⁴)=24Cov(Z²,Q)+96(1+9g)Dbar+16(1+9g)∑s_i² (27), equivalently 64Cov(Z²,1_{H=0})+48(1+18g)Dbar+8(1+18g)∑s_i² (29). Here Dbar is the mean of the six fourth PSD forms. The identity does not require Z exchangeability or quartet support.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-hessian-batch-02.md#3-signed-sixth-hessian-at-the-tetrahedral-source
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-hessian-batch-02.md#4-local-variance-normalized-curvature
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-hessian-batch-02.md#5-exact-exterior-identity-and-the-remaining-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-source-hessian-batch-02.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/uniqueness-mechanism.md#2-the-established-matrix-input
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-hessian-batch-02.md#5-exact-exterior-identity-and-the-remaining-estimate
+  note: 外部方向恒等式采用四阶 PSD 输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

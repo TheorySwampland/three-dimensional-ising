@@ -1,0 +1,27 @@
+id: u332-l-gaussian-field-removal-gain
+kind: conclusion
+title: A strict Gaussian field-removal gain in the original model
+claim: At the original β_c, keep the full Gaussian w_R, critical variance C_R, and distinct responses Lcal_R(u)=M_R(u/√C_R)/(u√C_R) and E_R(u)=W_Rm(u/√C_R)/(u√C_R). There is c*>0 such that, for every fixed u≥2, M≥1 and all sufficiently large real R, E_R(u)≤M implies 0<Lcal_R(u)≤E_R(u)−c*/(uM)⁴ (GFR3). With ε(u)=c*/(32u⁴), the still-unproved all-real estimate E_R(u)≤1+ε(u) would imply δ_R≥3ε(u)/[u²(1−ε(u))]>0 (GFR4–6). The scale threshold is deterministic; no such homogeneous-response upper bound is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-field-removal.md#1-result-and-original-law-definitions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-field-removal.md#5-paying-the-spatial-subtraction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-field-removal.md#6-lee--yang-response-conversion-and-the-relaxed-margin
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-field-removal.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/variance-density-envelope.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-field-removal.md#1-result-and-original-law-definitions
+  note: 采用其保留/修正的原模型全比例 exponent-two susceptibility 输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-field-removal.md#1-result-and-original-law-definitions
+  note: 仅结论转换采用 LC7 原源 finite Jensen 响应下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

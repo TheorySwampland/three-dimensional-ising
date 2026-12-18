@@ -1,0 +1,21 @@
+id: defect-local-vacuum-entropy
+kind: conclusion
+title: 局域正冷却的 3/2 次真空归一化费用
+claim: homogeneous critical free state、有限支撑非负 tangent cooling f 下，原文式 (2) 的 centered vacuum cost B(f) 满足 0≤B(f)≤CΣ_ef_e^{3/2}，无需小幅度且常数与几何无关。物理键相关减量有式 (3) maximal-function 平方根界与式 (7) 局域势界。仅有限正扰动，不构造无限 vacuum-flow law 或 source retained-loss 上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/local-vacuum-entropy.md#critical-local-scalar
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/local-vacuum-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-screen.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/local-vacuum-entropy.md#critical-local-scalar
+  note: 使用局域 cube 的 nonlinear prediction screen。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

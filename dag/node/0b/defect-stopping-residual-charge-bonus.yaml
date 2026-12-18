@@ -1,0 +1,29 @@
+id: defect-stopping-residual-charge-bonus
+kind: conclusion
+title: 带非零 clock 荷完整割的正响应及原 endpoint 底线
+claim: 有限自由正图、feasible clock 荷 q，完整割 B=∂U 的净荷 Q_U≠0 时，δ_q(H;B)≥h(Q_U)sech⁴(∑_B J_e)，无需连通 U。原四平滑源不变的临界 source-excluding collar 中，多个不交完整割给 δ_R(0)≥cR exp(−CR²)。只给很小的真实 endpoint 底线，不把 mean-value 强响应搬到零点。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/stopping-residual-charge-bonus.md#charged-cut
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/stopping-residual-charge-bonus-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-query-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-residual-charge-bonus.md#charged-cut
+  note: 采用带荷 character 与非负单边响应定义。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-residual-charge-bonus.md#charged-cut
+  note: 四态 Ginibre 正系数。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-residual-charge-bonus.md#charged-cut
+  note: 原热 collar 几何保持不变。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

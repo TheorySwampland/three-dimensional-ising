@@ -1,0 +1,29 @@
+id: u333-fa-characteristic-ward
+kind: conclusion
+title: Characteristic Ward trace and the retained contact order
+claim: In the actual critical three-dimensional Ising state, suppose X_a(g)=d_aΣ_xg(ax)σ_x, d_a>0, converges along a given sequence in strong S′ to U. Formula (12) gives lim_a E[W_{A_a(v)}e^{iX_a(g)}]=iE[U(T_vg)e^{iU(g)}], identifying a characteristic-functional derivative without asserting it is zero. Formula (14) gives E[Z_a,i(f)e^{iX_a(g)}]/(2a^{5/2})→−iE[U(∂_i(fg))e^{iU(g)}]. Also (Z_a,X_a) converges jointly in strong (S′)^4 to (Z,U), with positive-variance vector white noise Z independent of U, and all fixed mixed Schwartz moments converge. Leading independence does not remove the a^{5/2} contact order. The existing automatic moment result supplies d_a=O(a²) and all required moments; the finite characteristic-score error is O(a). Equations (19)–(20) also retain the combined commutator trace for the reversed Lie bracket. A declared Δ specifies only the test representation here; it neither selects a physical conformal weight nor forces any response to vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/characteristic-ward-tangents.md#3-the-limiting-characteristic-ward-trace-and-the-contact-order
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-characteristic-ward-tangents.md
+relation_list:
+- type: use
+  target_id: u333-fa-automatic-tangent-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/characteristic-ward-tangents.md#3-the-limiting-characteristic-ward-trace-and-the-contact-order
+  note: 自动规范和所有固定 Schwartz 矩。
+- type: use
+  target_id: u333-fa-boolean-ward-algebra
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/characteristic-ward-tangents.md#3-the-limiting-characteristic-ward-trace-and-the-contact-order
+  note: 精确指数半差分及 Boolean/伴随交换子。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vector-contact-white-noise.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/characteristic-ward-tangents.md#3-the-limiting-characteristic-ward-trace-and-the-contact-order
+  note: 已有接触白噪声联合强分布及独立性条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

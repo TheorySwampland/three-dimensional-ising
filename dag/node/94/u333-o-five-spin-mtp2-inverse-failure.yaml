@@ -1,0 +1,22 @@
+id: u333-o-five-spin-mtp2-inverse-failure
+kind: conclusion
+title: A positive spin-flip MTP2 law can have a positive precision entry at five spins
+claim: For $J>0$, define the genuine five-coordinate law $p_J(x,y,z)\propto\exp\{J[(x+y)S+P+xT]\}$, where $S=z_1+z_2+z_3$, $P=\sum_{i<j}z_iz_j$ and $T=z_1z_2z_3$. It is strictly positive, spin-flip invariant and MTP2, but FM6–10 give $s_{XY}=t_4(t_3-3t_1)\|T-P_ZT\|_2^2/16<0$, hence $(C^{-1})_{XY}>0$. Together with the credited at-most-four theorem this is a sharp dimension boundary for that general binary class. The Hamiltonian includes a four-body term; no pairwise Ising or critical-cubic counterexample is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/five-spin-mtp2-and-ising-boundary.md#2-a-strictly-positive-five-coordinate-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/five-spin-mtp2-and-ising-boundary.md#3-exact-negative-partial-covariance
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-five-spin-mtp2-and-ising-boundary.md
+relation_list:
+- type: rule_out
+  target_id: u333-o-critical-inverse-m-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/five-spin-mtp2-and-ising-boundary.md#7-consequence-for-the-live-research-route
+  note: Only the route using positivity, spin-flip symmetry and MTP2 alone is excluded; no failure of the actual critical Ising inverse-M property is asserted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

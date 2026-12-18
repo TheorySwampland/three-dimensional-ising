@@ -1,0 +1,24 @@
+id: u333-c-finite-source-fixed-displacement-meeting
+kind: conclusion
+title: A fixed-displacement conditional meeting transfer
+claim: For every fixed $0\le M<\infty$ and integer $0\le D<\infty$, $\liminf_{R\to\infty}\inf_{|a|_\infty\le MR,\,|x|_\infty\le D}\mathcal A_R(C_1\cap C_2\ne\varnothing\mid a,c=a+x)\ge1/4$ (MI6). Only the first physical roots are fixed; far marks retain their actual conditional priors and the pairs remain conditionally independent. The bounded-displacement sector has source mass at most $C(D+1)^3/R^3$, so this does not pay a positive unconditioned amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md#3-a-valid-fixed-displacement-conditional-transfer
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-source-meeting-and-iic-window-boundaries.md
+relation_list:
+- type: use
+  target_id: u333-c-iic-infinite-intersection-positive
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md#3-a-valid-fixed-displacement-conditional-transfer
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md#3-a-valid-fixed-displacement-conditional-transfer
+  note: 固定内部窗口后才通过远源和原 Gaussian 宽度极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u338-balanced-cavity-mean-obstruction
+kind: conclusion
+title: Balanced cavity means do not imply quadratic response
+claim: Attach the specified square at one vertex of the remaining cubic lattice, keep every retained coupling at β_c and use w_N=e^{−|x|²/N²}. In the missing-edge model, F_-(u;N)/F_-(v;N)→t while the complete restoration response D_N/[F_-(u;N)F_-(v;N)]→0 (CM3). The two correlation-subtracted linear residuals are also positive and comparable, but D_N/(R_uR_v)→0 (CM5). The genuine separated-cluster product is only Θ(F_N), where F_N→∞ (CM14–17). Balanced separate means therefore cannot replace a correctly sampled joint cavity product without an additional joint hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-mean-obstruction-batch-16.md#1-construction-and-exact-assertion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-mean-obstruction-batch-16.md#4-the-genuine-separated-cluster-product-is-only-linear
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-cavity-mean-obstruction-batch-16.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-mean-obstruction-batch-16.md#5-source-and-observer-boundaries
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-mean-obstruction-batch-16.md#1-construction-and-exact-assertion
+  note: Repairing a quadratic edge-response bound using comparable missing-edge endpoint means, or their elementary correlation-subtracted linear residuals, in place of the actual joint two-cluster product.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u3310-variance-gated-history-mass-certificate
+kind: conclusion
+title: The variance gate preserves the original two-sample mass certificates
+claim: For c_ℓ=t^(ℓ+1)/(1+t), retain MH's actual two conditional FK laws and restrict its J_(a,ℓ) and T_(a,ℓ,s) sums to j≤τ_B. Then 0≤J−J^(B)≤c_ℓ⁻¹V_a r(B) and 0≤T−T^(B)≤(c_ℓs²)⁻¹r(B). Any positive limiting margin of either original certificate survives at a fixed B with any smaller positive margin. Also liminf R_a/V_a>0 iff some fixed B has liminf R_a^(B)/V_a>0, and the Binder lower bound retains the gated certificate. No positive margin or finite prefix-count cutoff is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#6-preserved-positive-mass-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#7-scope-and-next-estimate
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch16-prefix-budget-review.md
+relation_list:
+- type: use
+  target_id: u3310-bounded-variance-prefix-gate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#6-preserved-positive-mass-certificate
+- type: use
+  target_id: u3310-outside-prefix-two-sample-mass-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/prefix-budget-response.md#6-preserved-positive-mass-certificate
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

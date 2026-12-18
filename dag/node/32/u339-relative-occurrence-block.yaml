@@ -1,0 +1,26 @@
+id: u339-relative-occurrence-block
+kind: conclusion
+title: Relative occurrence block from a two-source contact bound
+claim: For the original full Gaussian source and unchanged actual Palm contact q_N(u), the candidate strengthening gives q_N(u)≥c₁e^{−U²/2}u²/V_N for N≥1 and 0<u≤U, with explicit c₁>0 in CRS1. Combined with the marked whole-record and center tail, the radius R̃=2+2√log(1+6·16²e^{U²}N⁶/(αc₁δ)), α=1−3e^{−4}, satisfies Q̂(H_con,𝓡≤NR̃)≥(1−δ)q_N(u), uniformly on that interval. The radius is N·O(√log N); physical paths and component diameter remain uncontrolled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/ctr-relative-block-strengthening.md#1-stronger-bound-and-resulting-relative-block
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/ctr-relative-block-scout.md#1-statement-and-precise-scope
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/response-relative-review.md
+relation_list:
+- type: use
+  target_id: u339-gaussian-response-center
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/ctr-relative-block-strengthening.md#1-stronger-bound-and-resulting-relative-block
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/ctr-relative-block-scout.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/ctr-relative-block-strengthening.md#1-stronger-bound-and-resulting-relative-block
+  note: 采用CRB5的全记录相对尾界及已付有限微观接触。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

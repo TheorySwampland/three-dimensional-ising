@@ -1,0 +1,21 @@
+id: astra-e-dominated-thermal-score-budget
+kind: conclusion
+title: A positive source envelope controls signed energy scores and their variance
+claim: If0≤w≤cv, then0≤Q_e(w)≤c²Q_e(v). For signed energy weights E_b=Σ_eb_e(B_e−G_e), every C² scalar φ obeys |E[E_bφ(M_w)]|≤(c²/2)||φ″||∞Σ_e|b_e|Q_e(v) (8–9). For selected bonds of maximum degree Δ_* and endpoint set D, Var E_b≤2||b||∞²Δ_*²Σ_(i,j∈D)G_ij²≤2||b||∞²Δ_*²|D|·||(G_ij²)_D|| (10–11). The scalar magnetization source stays nonnegative despite signed energy weights; these are finite ordinary covariance bounds, not Loewner domination or a vector martingale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/thermal-curvature-kernel.md#3-dominated-positive-tests-and-energy-scores
+topic_list:
+- thermal
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/thermal-curvature-kernel.md
+relation_list:
+- type: use
+  target_id: astra-e-positive-thermal-curvature-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/thermal-curvature-kernel.md#3-dominated-positive-tests-and-energy-scores
+  note: Combines the exact scalar curvature budget with source-contracted GKS; the energy-variance bound separately uses ordinary fourth-Ursell sign.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-e-radial-second-curvature
+kind: conclusion
+title: The nonlocal second curvature of radial covariance
+claim: For finite Q=D−J>0 and the twice differentiable local quadratic path RC2, C′(0)=0 if and only if τ′_x(0)=G(x,x)⁻¹ for every x. Under this choice, C″(0)=G[M−diag η]G and P″(0)=diag η−M, η_x=τ″_x(0). For x≠y, M_xy=2B(ρ_xy)/√(g_xg_y), B(r)=arcsin(r)/√(1−r²)−r. The off-diagonal precision curvature is strictly negative within each connected component and is unchanged by all second local jets η.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-curvature.md#2-finite-paths-and-the-complete-curvature-formula
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-curvature-review.md
+relation_list:
+- type: use
+  target_id: u337-e-covariance-stationary-pinning
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-curvature.md#2-finite-paths-and-the-complete-curvature-formula
+  note: 延续 PT 的驻定一阶切向并计算下一导数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

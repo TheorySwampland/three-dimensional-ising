@@ -1,0 +1,25 @@
+id: u333-fq-sq-native-mass-capacity
+kind: conclusion
+title: Same-SQ native mass and actual covariance capacity
+claim: In the specified critical free Ising state on ℤ³, use the original Gaussian ordered marks, one sourced current and an independent vacuum; let S⊂T⊂C be the marked odd, single-current positive and augmented positive components. Put a_R=λ/R^(3/2) and D_R=1+log_+(R/a_R²). On the same retained SQ list, fixed c,p>0 and finite L≥4 give Q_R{T⊂B_LR, |S|≥cR³/(λD_R), Cap_R^F(S)≥cR⁶/(λ⁴D_R³)}≥p (SMC4). Capacity optimizes nonnegative coefficients in the actual covariance (SMC2); its threshold c/(a_R⁴D_R³) may vanish. This is neither an all-scale theorem nor a selector preserving an arbitrary separate Gaussianizing sequence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md#1-laws-scale-and-theorem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-same-sq-native-mass-and-capacity.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md#2-exact-adopted-inputs-and-what-is-new-here
+  note: ND有限conditional-decoration输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md#2-exact-adopted-inputs-and-what-is-new-here
+  note: 不改变SQ list。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

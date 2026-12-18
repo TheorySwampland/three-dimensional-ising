@@ -1,0 +1,21 @@
+id: u338-single-edge-deleted-correlation-response
+kind: conclusion
+title: A single edge has an actual deleted-correlation response factor
+claim: For one nonloop deleted edge e={u,v}, let H=E∖e, g=G_H(u,v), F_e be the actual clipping loss and L_e=F_e+R_e the full loss. Then R_e≥gF_e and R_e≥gL_e/(1+g) (PM20). The coefficient is the actual deleted-graph correlation, with no prescribed retained path or uniform lower bound substituted. It may vanish for a bridge; both losses vanish for a loop. This is not a multi-edge uniform R_K≥cL_K comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md#3-full-response-certificate-and-the-single-edge-comparison
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md
+relation_list:
+- type: use
+  target_id: u338-parity-cluster-matching-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md#3-full-response-certificate-and-the-single-edge-comparison
+  note: PM20 uses the two-odd-cluster specialization PM14 and exact one-edge identities PM19.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-inhomogeneous-row-white-noise
+kind: conclusion
+title: White-noise classification for deterministic inhomogeneous signed rows
+claim: For arbitrary deterministic signed critically dominated coupling arrays κ^(N), let C_N be the covariance of the transverse row energies, ρ_N=N^{-1}∑_i(∑_jC_N(i,j))δ_{i/N}, and Z_N=N^{-1/2}∑_i(E_i−μ_NE_i)δ_{i/N}. Every vague limit of ρ_N is a(x)dx with c/2≤a≤A almost everywhere. The field laws are tight in the stated Hermite H_{−3}, and along each such subsequence Z_N converges to Gaussian white noise of intensity a(x)dx, in H_{−3} and strong S′(R), with all mixed moments and locally uniform joint complex Laplace transforms. Full field-law convergence holds exactly when ρ_N converges vaguely. The intensity is deterministic; no realization of every admissible a or bulk-spin Gaussianity is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/inhomogeneous-row-limit.md#distribution-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/inhomogeneous-row-limit-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/inhomogeneous-row-limit.md#convention-and-input
+  note: The source explicitly adopts the signed diffuse-score and concentration theorem, plus row covariance/coercivity bounds.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

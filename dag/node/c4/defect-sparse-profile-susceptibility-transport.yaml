@@ -1,0 +1,25 @@
+id: defect-sparse-profile-susceptibility-transport
+kind: conclusion
+title: 固定强度稀疏 profile 的 susceptibility transport
+claim: 同 actual two plane laws 下，q_0<∞ 已使各自 baseline 定义的 U_N/V_N 在另一 law 中依概率→1。polynomial heights s>r+1 使对应 r阶 absolute moment→0；单个 subexponential exp(log²j) profile 支持所有固定 Lr。near-linear j(1+logj)^γ、γ>1/2 只给等价与依概率，不提升熵或无界矩。允许无限 unit flips，未覆盖 homogeneous mask。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/polynomial-sparse-plane-transport.md#actual-fixed-strength-susceptibility-transport
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/polynomial-sparse-plane-transport-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-higher-moment.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/polynomial-sparse-plane-transport.md#actual-fixed-strength-susceptibility-transport
+  note: 使用 reflected background 一致的 matching-law moment estimate。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/polynomial-sparse-plane-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/polynomial-sparse-plane-transport.md#actual-fixed-strength-susceptibility-transport
+  note: 使用本稿两向 actual event modulus，保持各自定义的 susceptibility。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

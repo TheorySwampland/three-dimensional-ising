@@ -1,0 +1,44 @@
+id: base-iic-support-mass-transport
+kind: conclusion
+title: Support-preserving reroot identity and mass transport
+claim: |-
+  Equations (1)–(2) imply the identity of restricted support laws
+
+  \[
+  \boxed{
+  \mathbb E_{\mu_{u,u}}[1_{\{e\in W\}}f(W)]
+  =\mathbb E_{\mu_{w,w}}[1_{\{e\in W\}}f(W)].}
+  \tag{3}
+  \]
+
+  Let \(F(W,u,v)\ge0\) be measurable and covariant under simultaneous lattice translations. Under \(\mu_{0,0}\), connection to the root is membership in \(C\). Translation covariance of the root-indexed IIC laws and (4), followed by Tonelli, give
+
+  \[
+  \boxed{
+  \mathbb E_{\mu_{0,0}}\sum_{v\in C}F(W,0,v)
+  =\mathbb E_{\mu_{0,0}}\sum_{v\in C}F(W,v,0).}
+  \tag{5}
+  \]
+
+  Thus the embedded rooted support component obeys mass transport. The proof does not assert reroot invariance of the two colored integer currents: the Palm moves change their counts. Keeping only the support in (3) is essential.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#support-preserving-reroot-identity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#verification
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/original-iic-mass.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#support-preserving-reroot-identity
+  note: 采用一 current 全可测 Palm 恒等式两次。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#support-preserving-reroot-identity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#support-preserving-reroot-identity
+  note: 本稿保留双侧两点幂律 (H) 与原 IIC 构造范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

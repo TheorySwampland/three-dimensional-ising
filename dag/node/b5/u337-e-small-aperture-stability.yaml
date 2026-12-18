@@ -1,0 +1,34 @@
+id: u337-e-small-aperture-stability
+kind: conclusion
+title: 任意形状小孔与对数块的非线性记忆
+claim: H2 下 k点孔的预测损失≤C k²a^(2Δ)，故 k=o(a^(−Δ)) 的一次擦除保持原非线性余量。互不相交孔块各≤k_a、每块速率一真实条件重采样时，t_a exp(12β_c k_a)a^γ→0 即保持全部 R_Δ(f)>0，γ=min(2Δ−1,2−2Δ)。不需LS误差率，但不证明增长块下 N_a 自身Dirichlet能量趋0。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-response.md#定理-ar6孔势与任意形状的小孔稳定性
+source_label: AR6
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-response.md
+relation_list:
+- type: use
+  target_id: u337-e-aperture-exact-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-response.md#定理-ar6孔势与任意形状的小孔稳定性
+  note: 使用投影损失与真实孔口磁化势。
+- type: use
+  target_id: u337-e-plane-average-influence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-response.md#定理-ar6孔势与任意形状的小孔稳定性
+  note: 对数块采用 SI 平均影响增益。
+- type: use
+  target_id: u337-e-nonlinear-plane-slow-mode
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-response.md#定理-ar6孔势与任意形状的小孔稳定性
+  note: 使用原正余量与 L² decoder 近似。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-response.md#定理-ar6孔势与任意形状的小孔稳定性
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

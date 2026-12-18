@@ -1,0 +1,65 @@
+id: base2-native-attenuation-tv
+kind: conclusion
+title: Exact finite continuity
+claim: |-
+  Let \(H\) be a finite free zero-field Ising ferromagnet, with finite couplings \(K_e\ge0\). Fix nonzero nonnegative source weights \(w\), and put
+  \[
+  M_w=\sum_xw_x\sigma_x,
+  \qquad V=\langle M_w^2\rangle_H.
+  \]
+  Under \(Q\), choose ordered marks with probability \(w_aw_bG_H(a,b)/V\), then sample the parity graph of the current with sources \(a\triangle b\). Its complete native record is
+  \[
+  r=(a,b,S,\xi),
+  \]
+  where \(S\) is the entire vertex set of the marked occupied parity component and \(\xi\) its occupied edge set. Repeated marks remain marked. The record does **not** retain the even current counts, the exterior parity graph, or an independent sourceless companion.
+
+  Choose a deterministic edge set \(F\). For \(e\in F\), attenuate \(t_e=\tanh K_e\) to \(t'_e=s_et_e\), with \(0<s_e\le1\), and keep the other parameters unchanged. Edges with \(t_e=0\) can be omitted. Write \(Q'\) for the native law with these perturbed couplings and the same source weights, \(V'\) for its own source variance, and
+  \[
+  R=V'/V,\qquad
+  W(r)=\prod_{e\in\xi\cap F}s_e,
+  \qquad
+  J_U=Z_U^{\rm ev}(t')/Z_U^{\rm ev}(t).
+  \tag{1}
+  \]
+  Here \(Z_U^{\rm ev}\) is the even-parity partition on the induced graph \(H[U]\), and \(J_H\) uses the full vertex set.
+
+  \[
+  \boxed{\quad
+  \frac{dQ'}{dQ}(r)
+  =\frac{W(r)J_{H\setminus S}}{J_H R},
+  \qquad
+  R=\frac{E_Q[WJ_{H\setminus S}]}{J_H}.
+  \quad}
+  \tag{2}
+  \]
+  All crossing parity edges are absent in the record, so their weight is one; they do not create a missing factor in \(W\). The source normalizer \(R\) is essential in the first formula.
+
+  \[
+  \boxed{\quad
+  \max\left\{1-\frac{V'}V,\ \|Q'-Q\|_{\rm TV}\right\}
+  \le E_Q(1-W)
+  \le\sum_{e\in F}(1-s_e)Q(e\in\xi).
+  \quad}
+  \tag{4}
+  \]
+  This controls a full component distribution, not only a thermal derivative. The same proof applies to any fixed nonnegative ordered endpoint coefficients, replacing \(w_aw_b\) in both laws and using the corresponding two-point normalizer. In particular it applies to the original cross-source law with coefficients \(w_a^-w_b^+\), without a factor two or a change of source weights.
+
+  At each fixed source scale and finite deterministic attenuated edge set, with every attenuation factor s_e>0, free-box exhaustion passes the complete-native-record comparison to the actual perturbed and unperturbed infinite free states. The record excludes even current counts, the exterior parity graph, and an independent sourceless companion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#exact-finite-continuity
+- research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#compact-perturbation-in-the-actual-free-state
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md#marked-component-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#exact-finite-continuity
+  note: 采用完整奇分量因子分解和真空域比较；保留实际源方差归一化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,66 @@
+id: base2-gaussian-corrector-derivative
+kind: conclusion
+title: Actual Gaussian derivative
+claim: |-
+  Now use precisely the original critical state and
+  \[
+  w_N(u)=e^{-|u|^2/(2N^2)},\quad
+  f_N=w_N/\sqrt{\mathbb E M_{w_N}^2},\quad
+  \tau=\log N,\quad
+  a_N(u)=|u|^2/N^2-\tfrac12\partial_\tau\log\mathbb E M_{w_N}^2.
+  \tag{17}
+  \]
+  Primes below mean \(\partial_\tau\). The inherited exact score identities are
+  \[
+  f_N'=a_Nf_N,\quad X_N'=Y_{a_N},\quad
+  \mathbb E_{\nu_N}a_N=0,\quad
+  \nu_N'=\nu_N b_N,\quad b_N=a_N+K_Na_N.
+  \tag{18}
+  \]
+
+  Substitution of (19) and the normal equation yields the exact identity
+  \[
+  \boxed{
+  \mathcal T_N'
+  =\langle K_Na_N-a_N,\rho_N^2\rangle_{\nu_N}
+  +2\mathbb E[X_NX_N'Z_N^2]
+  -2\mathcal T_N\langle K_Na_N,\rho_N\rangle_{\nu_N},
+  \quad Z_N=Y_{\rho_N}.
+  }
+  \tag{21}
+  \]
+  Using reversibility and \(\langle K_Na_N,\rho_N\rangle_{\nu_N}=\mathbb E[X_N'Z_N]\), this is equivalently
+  \[
+  \boxed{
+  \begin{aligned}
+  \mathcal T_N'
+  ={}&-\frac1{2N^2}\mathbb E_{\pi_N}\!
+  \left[(|U|^2-|V|^2)(\rho_N(U)^2-\rho_N(V)^2)\right]\\
+  &+2\mathbb E\!\left[X_N'Z_N(X_NZ_N-\mathcal T_N)\right].
+  \end{aligned}}
+  \tag{22}
+  \]
+  The first term is a reversible cross-Dirichlet form, not a square. The second retains the polarized squared-field response. Neither has a justified sign or an integrable bound here. Differentiating the positive identity (15) reproduces (21); it supplies no additional dissipative term. Gaussian spatial integration by parts would also differentiate the spatially varying corrector, for which no heat-transport equation or coercive spatial estimate has been proved.
+
+  For the original variance-normalized Gaussian source, the variational corrector is locally smooth at every fixed positive width. The derivative identities retain both signed terms and provide no cross-scale integrability or Cauchy estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md#actual-gaussian-derivative
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector-review.md
+relation_list:
+- type: use
+  target_id: base2-endpoint-schur
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md#actual-gaussian-derivative
+  note: 采用变分标量与其唯一 minimizer
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-resolvent-interface.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md#actual-gaussian-derivative
+  note: 采用原宽度得分与极化 kernel 导数
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

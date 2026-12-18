@@ -1,0 +1,58 @@
+id: defect-folded-gap-field-order-obstruction
+kind: conclusion
+title: Obstruction to signed-field ordering of the product gap
+claim: |
+  Let \(h^+\) be the positive bulk rung field and \(h^\Sigma\le h^+\) the signed field from a planar patch. The exactly normalized allocation laws satisfy \(\nu_{h^\Sigma}\preceq\nu_{h^+}\). Therefore
+
+  \[
+   S_{fg}^\Sigma\le S_{fg}^+,\qquad T_{fg}^\Sigma\ge T_{fg}^+.
+   \tag{15}
+  \]
+
+  The two factors move in opposite directions. For \(F_{fg}=E(S_fS_g\mid A)\), \(G_{uv}=E(D_uD_v\mid A)\), exact differentiation gives
+
+  \[
+   \partial_{h_z}\delta(f,g;u,v)
+   =-2\kappa_{\nu_h}(F_{fg},G_{uv},\mathbf1_{z\in A}).
+   \tag{16}
+  \]
+
+  Association does not sign this third cumulant. The following exact finite examples also rule out either universal direction for the individual deficit or the total gap.
+
+  Let \(H\) be the path \(0-1-2-3\), with \(J=h=\operatorname{arctanh}(1/5)\), \(h_i=\epsilon_i h\), \(I_i=\mathbf1_{i\in A}\). Every induced subgraph is a forest, so
+
+  \[
+   \nu_\epsilon(I)\propto
+   c^{\#\{i:I_i=I_{i+1}\}}r^{\sum_i\epsilon_iI_i},\qquad
+   c=\frac{13}{12},\quad r=\frac32,\quad p=\tanh(2J)=\frac5{13}.
+   \tag{17}
+  \]
+
+  Since \(FG=0\), the normalized mixed deficit is
+
+  \[
+   \delta_\epsilon=-\operatorname{Cov}(s_0s_2,d_1d_3)
+   =p^4\nu_\epsilon(I_0=I_1=I_2=1)
+         \nu_\epsilon(I_1=I_2=I_3=0).
+   \tag{18}
+  \]
+
+  The sixteen weights give
+
+  | Rung sign | Exact \(\delta_\epsilon\) | Direction from bulk |
+  | --- | --- | --- |
+  | \(++++\) | \(843696/2407766761\) | Bulk value |
+  | \(-+++\) | \(1764/7382089\) | Strictly smaller |
+  | \(+++-\) | \(3844/7382089\) | Strictly larger |
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/folded-bulk-fourpoint.md#signed-field-comparison
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/folded-bulk-fourpoint.md#review-and-scope
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: base3-deletion-weighted-response-surface
+kind: conclusion
+title: Vanishing classical trace at the actual free boundary
+claim: The actual critical free half-space has χ_∂(N)=o(N), equivalently vanishing boundary-field variance at normalization N^(−3/2). The boundary interpolation satisfies V_N′(t)≥c_LV_N(t)²−E_N(t) and yields VarᶠH_N≤C_L/[1+log(1/η_N)] for sufficiently small η_N=√D_N+N^(−1), where D_N is the actual full-plane fourth deficit. No power-law decay rate or choice of the Coulomb-amplitude branch is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md#boundary-variance-inequality
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md#the-trace-input-and-its-auxiliary-version
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md#boundary-variance-inequality
+  note: 正振幅分支的实际经典平面 Gaussianity
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md#boundary-variance-inequality
+  note: 采用重复标签的第四阶 ordered Wick 比较
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-matching-sixth-ursell-and-initial-fourth-budget.md#2-the-inherited-replica-sign-mechanism-with-the-required-charges
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md#boundary-variance-inequality
+  note: 仅采用 U6 非负符号
+- type: use
+  target_id: base3-native-momentum-response-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md#boundary-variance-inequality
+  note: 零振幅分支用原 Coulomb dichotomy
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u336-coexistence-source-information
+kind: conclusion
+title: Shared predictor under coexistence
+claim: Assume δ<1, put μ_∩=fgμ/(1−δ) and L=−log(1−δ), and use the shared-history product predictor (19). The nonconstant terminal product fg cancels the coexistence density, giving L=D(μ_∩‖Q)+E_∩ Σ_t[−log z_t]≥4E_∩ Σ_t α_t^Aα_t^B. Both coexistence self-bias budgets satisfy J_A^co,J_B^co≤log(231/4)+4L. These bounds do not lower-bound the same-query product.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#shared-predictor-under-coexistence
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-bridge-review.md
+relation_list:
+- type: use
+  target_id: u336-hidden-mark-source-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#shared-predictor-under-coexistence
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#source-ledger
+  note: 采用共享历史乘积预测器；本实验没有初始已揭示标记密度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

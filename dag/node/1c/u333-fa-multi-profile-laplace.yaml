@@ -1,0 +1,21 @@
+id: u333-fa-multi-profile-laplace
+kind: conclusion
+title: The actual joint Laplace transform for finitely many profiles
+claim: Fix finitely many deterministic nonnegative arrays f_j,R, uniformly bounded by L_j, and set m_j,R(C)=Σ_iq_if_j,R(i)1_{i∈C} for the same actual component C. On the specified Binder-vanishing SQ branch, FP29 approximates E_QR exp(−Σ_jz_jm_j,R) uniformly on each compact K₀⊂[0,∞)^k by ⟨v,(I+K^{1/2}D_R(z)K^{1/2})⁻¹v⟩/V, with error at most ζ_R(M₀)→0. It does not assume the finite-R resolvent is a multivariate Laplace transform or that ray mixtures share a common independent exponential variable. No final vector law is asserted without a limit of the moving resolvents. The actual occupation vectors are tight under these hypotheses; this does not assert a unique final vector limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-output-and-occupation-resolvents.md#7-finitely-many-profiles-and-the-actual-joint-transform
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-profile-output-and-occupation-resolvents.md
+relation_list:
+- type: use
+  target_id: u333-fa-bounded-profile-resolvent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-output-and-occupation-resolvents.md#7-finitely-many-profiles-and-the-actual-joint-transform
+  note: 把同一组件的有限线性组合写为单个确定有界 D_R(z)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

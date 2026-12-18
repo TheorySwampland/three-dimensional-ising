@@ -1,0 +1,21 @@
+id: astra-e-gaussian-overlap-readout-admissibility
+kind: conclusion
+title: A pairwise precision condition preserves the fourth-defect upper bound
+claim: For Y=Lρ+Z with independent Gaussian Z of positive covariance Σ, let Q=LᵀΣ⁻¹L and β_ij=atanh(tanh²K_ij), zero at absent edges. On every finite free zero-field ferromagnetic graph, Q_ij≤β_ij for all distinct sites implies 2(I_o−I_e)≤−κ₄(M). Signed, correlated and redundant readouts are allowed. No graph-size or strength factor occurs, and no nonnegative lower bound on I_o−I_e is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#3-a-volume-independent-class-of-admissible-gaussian-readouts
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#8-verification
+  note: Independent original two-replica and induced same-color Ising tables check posterior lattice/covariance signs, singular precision ranks, cubic edge/nonedge slack saturation, the sharp four-site readout and both plaquette counterexamples. The finite-noise violation uses a rigorous Gaussian tail and rational exponential bound.
+relation_list:
+- type: use
+  target_id: astra-e-overlap-observation-information-balance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#3-a-volume-independent-class-of-admissible-gaussian-readouts
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

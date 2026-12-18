@@ -1,0 +1,36 @@
+id: base2-annealed-fourth-contraction
+kind: conclusion
+title: Exact annealed exchange
+claim: |-
+  **Theorem 1.** Let \(w,h\ge0\), with \(V_w(A)>0\). Then
+
+  \[
+   \boxed{
+   E_{Q_{w,A}}D_h(A\setminus K)
+   =\frac{2}{V_w(A)W_A}
+       \sum_{\varnothing\ne S\subseteq A}
+         B_{4,h}(S)V_w(A\setminus S)W_{A\setminus S}
+   \le D_h(A).}
+   \tag{7}
+  \]
+
+  The observing source \(h\) can have arbitrary support relative to \(w\).
+
+  The contraction also holds coefficientwise for four separately chosen nonnegative observing sources. For a single observing source h with D_h(A)>0, the normalized exchange identity (10) holds; at zero defect the unnormalized identity (7) has both sides zero. This is an annealed statement for the actual source-current deletion, not deterministic-domain fourth-cumulant monotonicity or domination of arbitrary signed contractions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md#exact-annealed-exchange
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md#exact-annealed-exchange
+  note: 采用式 (6) 的四点 switching 约定及重复标记
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

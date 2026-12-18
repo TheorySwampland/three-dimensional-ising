@@ -1,0 +1,23 @@
+id: astra-e-unit-trace-deletion-response
+kind: conclusion
+title: A unit-trace response operator and its spectral constraints
+claim: On I={x:w_x>0}, define D_xx=√(w_x/F_x), μ_x=w_xF_x/V, ψ_x=√μ_x, A_w=DL_wD, and B_w=DGD. Then 0⪯A_w⪯B_w⪯I, (A_w)xx=μ_x, Tr A_w=1, and ⟨ψ,A_wψ⟩=δ. Moreover δ²≤Tr A_w²≤δ and δ≤||A_w||op≤√δ. Every positive-rank r projection P gives δ≥[Tr(PA_w)]²/r. The mean actual deletion score of a deterministic source partition increases under refinement, equals δ for one cell and 1 for individual source vertices, and therefore lies between δ and 1. Fixed finite-rank capture vanishes with δ; positive macroscopic capture and trace-norm compactness are not established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-deletion-response-operator.md#3-a-unit-trace-response-operator-and-its-spectral-constraints
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-deletion-response-operator.md#2-every-rooted-source-response-is-controlled-without-a-rare-label-denominator
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-deletion-response-operator.md#4-a-bounded-partition-of-source-score-with-monotone-refinement
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-annealed-deletion-response.md
+relation_list:
+- type: use
+  target_id: astra-e-annealed-deletion-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-deletion-response-operator.md#3-a-unit-trace-response-operator-and-its-spectral-constraints
+  note: 使用 L_w 的 PSD、精确对角及第四亏损收缩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

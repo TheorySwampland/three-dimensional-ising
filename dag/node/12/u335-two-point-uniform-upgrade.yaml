@@ -1,0 +1,21 @@
+id: u335-two-point-uniform-upgrade
+kind: conclusion
+title: 分离涂抹二点极限的局部一致升级
+claim: 对固定临界自由态，令 X_a(f)=ca^(3−α/2)Σ_zσ_zf(az)，c>0、0<α<3。若一个固定非负正盒探针 ρ 的方差对全部充分小 a 一致有界，则 c²a^(−α)G(z) 的多线性插值在离原点紧集上一致有界、等度 Lipschitz。若全部分离紧支实测试的二点极限又为单位 Riesz 核，则插值离原点局部一致收敛，并有 lim_{R→∞}sup_{|z|∞≥R}|c²|z|₂^αG(z)−1|=0。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/two-point-upgrade.md#1-结论与所用输入
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-two-point-upgrade.md
+relation_list:
+- type: use
+  target_id: u335-power-tightness-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/two-point-upgrade.md#1-结论与所用输入
+  note: 采用正探针方差/二点上界接口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u332-l-squared-port-cost-joint-response
+kind: conclusion
+title: A squared-correlation port cost bounds the joint restoration denominator
+claim: For actual cut edges p_i a_i of a finite hole S, transmissions 0≤q_i≤tanh J_i, and the MP common numerator N₂(q;f), form zero-index-diagonal A_ij=√(q_iq_j)G_S(p_i,p_j), B_ij=√(q_iq_j)G_D(a_i,a_j). Put P_*=||A||op||B||op, H_*=||A||F||B||F and E_∂=(||A||F²+||B||F²)/2, so P_*≤H_*≤E_∂. The non-PSD trace estimate 0≤Tr((AB)^k)≤H_*P_*^(k−1) permits legal cut reduction by (1+2E_∂)^(-1/2), yielding c_∂=e^(−1/2)N₂/(1+2E_∂)≤d_H,S(f) and Δ≥T+c_∂ (PH11). The stronger two-norm version has denominator 1+H_*+P_*. Repeated endpoints, empty/zero ports and full nonnegative sources remain. These pass at fixed subcritical β, finite hole and ℓ¹ source; no port-count factor or matrix PSD is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md#1-finite-ports-and-the-retained-common-denominator
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md#2-a-hilbert--schmidt-bound-without-positive-semidefiniteness
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md#3-fixed-finite-holes-and-the-entire-summable-source
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-port-hilbert-schmidt-loop-cost-and-original-row.md
+relation_list:
+- type: use
+  target_id: u332-l-multiport-alternating-loop-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md#2-a-hilbert--schmidt-bound-without-positive-semidefiniteness
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

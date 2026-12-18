@@ -1,0 +1,25 @@
+id: u3310-common-smooth-source-frequency-space
+kind: conclusion
+title: A common small source space approximates the complete smooth SCT response
+claim: For a common compact smooth source/kernel family with every fixed source seminorm bounded and stress amplitude A_R, the existing raw OS bounds give a source-independent finite OS space of dimension O(a^−η) for every η>0. With K=ceil(a^−(η/6)) and s>3+3/η, the complete physical response error is ≤C_s w_RR^(1/2)A_R a^(η(s−3)/6−1/2). A deterministic diagonal schedule also gives dimension a^−o(1) and error Cw_RR^(1/2)A_Ra^(1/4). Here w_R=1 under sampled M0, or R^−2Δ under the additional pointwise-power input. Original source cutoffs and cap OS spaces are retained; this is not a rank bound on the entire physical Gram.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#1-exact-objects-and-the-two-inherited-analytic-inputs
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#2-a-common-source-independent-space-for-smooth-kernels
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch16-source-frequency-review.md
+relation_list:
+- type: use
+  target_id: u3310-physical-sct-source-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#1-exact-objects-and-the-two-inherited-analytic-inputs
+- type: use
+  target_id: u3310-annulus-source-propagator-gain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#1-exact-objects-and-the-two-inherited-analytic-inputs
+  note: The optional w_R=R^−2Δ uses AN11 with its separate pointwise-power premise.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u337-pf-bounded-cost-cubic-reconstruction-gap
+kind: question
+title: Bounded-cost reconstruction from the specified separated cubic observations
+claim: Construct deterministic coefficients t_a on the actual separated three-pin family with uniformly bounded L²(ν_a) norm, 〈t_a,A_aZ_a〉=0 and ||A_a*t_a−N_a||₂≤ε_a, with limsup ε_a<√R_Δ(f). The coefficients use the original eight-mode weights and are chosen without seeing sampled spins. PF35 makes this sufficient for a positive AF16 floor, but the reconstruction and decoder control remain unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#7-what-has-and-has-not-been-transferred
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: u337-pf-separated-reconstruction-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+  note: PF34–PF35 are the expressly unpaid original-model reconstruction mechanism.
+- type: refer
+  target_id: u337-af-separated-three-pin-floor-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+  note: The reconstruction would pay AF16 in the specified geometry.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-fi-complete-linear-riesz
+kind: conclusion
+title: The complete microscopic linear plane predictor has the Riesz regression limit
+claim: For the homogeneous critical free zero-field Ising state, assume the global two-point bound (P) and locally uniform Riesz asymptotics (R) in LP1 on one prescribed mesh sequence, with $p\in(1,2)$. For a fixed real smooth bulk source supported a positive distance from the plane, $\lim_{a\downarrow0}\lim_{N\to\infty}Q_{a,N}=\mathcal Q_f$, and the error against each fixed smooth plane test has the LP6 Riesz norm limit. A countable family of real compactly supported smooth plane tests, fixed independently of $a,N$, approximates the complete microscopic linear predictor in the order $N\to\infty$, $a\downarrow0$, $J\to\infty$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md#1-model-additional-premises-and-precise-conclusions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-plane-projection.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md#source-record-and-read-scope
+  note: 采用连续 Riesz 谱律与既有 regression 亏损；新增有限外盒最优预测通行。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

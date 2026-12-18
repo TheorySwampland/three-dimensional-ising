@@ -1,0 +1,55 @@
+id: base-fk-intersection-transfer-obstruction
+kind: conclusion
+title: Exact transfer obstruction
+claim: |-
+  Consider the path graph with vertices \(v_0,\ldots,v_{L+2}\). Use source pairs \(S_1=\{v_0,v_1\}\) and \(S_2=\{v_{L+1},v_{L+2}\}\). There are \(L\) corridor edges between the two source edges. Let
+  \[
+  p_L=\mathbb P^{S_1,S_2}
+  [v_0\leftrightarrow v_{L+2}\text{ in }n_1+n_2],\qquad t=\tanh\beta.
+  \]
+
+  The source edges themselves are forced open in the corresponding current. Hence
+  \[
+  p_L=t^{2L}.
+  \tag{3}
+  \]
+  As an independent algebraic check, the path Ising correlations give \(G(v_i,v_j)=t^{|i-j|}\), \(S_4(v_0,v_1,v_{L+1},v_{L+2})=t^2\), and \(U_4=-2t^{2L+2}\). Dividing by \(2G(v_0,v_1)G(v_{L+1},v_{L+2})\) again yields (3).
+
+  Now sample independently \(\eta_1\sim\phi(\cdot\mid v_0\leftrightarrow v_1)\) and \(\eta_2\sim\phi(\cdot\mid v_{L+1}\leftrightarrow v_{L+2})\), as in (1). Free FK on a tree has independent open edges of parameter \(t\). Conditioning forces the respective source edge, leaving the corridor edges independent. Let \(X\) be the number of consecutive corridor edges reached by the first FK source cluster from the left, capped at \(L\), and define \(Y\) from the right for the second cluster. Then \(X,Y\) are independent and
+  \[
+  \mathbb P(X\ge k)=\mathbb P(Y\ge k)=t^k,\qquad 0\le k\le L.
+  \]
+  The FK source clusters intersect precisely when \(X+Y\ge L\). Therefore
+  \[
+  \begin{aligned}
+  P_L^{\mathrm{FK}}
+  &=\sum_{k=0}^{L-1}(1-t)t^k t^{L-k}+t^L\\
+  &=[1+L(1-t)]t^L,
+  \end{aligned}
+  \qquad
+  \frac{p_L}{P_L^{\mathrm{FK}}}
+  =\frac{t^L}{1+L(1-t)}\longrightarrow0.
+  \tag{4}
+  \]
+  This rules out a graph-independent positive-factor lower transfer from ordinary conditioned FK source-cluster intersection to the sourced-current connection probability.
+
+  There is an even stronger conditional version. Condition both FK graphs to be the entire open path. Their source clusters then intersect with probability one. In the inverse coupling, each corridor edge is retained independently with parameter \(r\) in each current, so
+  \[
+  \mathbb P[v_0\leftrightarrow v_{L+2}\text{ in }n_1+n_2
+  \mid\eta_1=\eta_2=\text{full path}]
+  =[1-(1-r)^2]^L\longrightarrow0.
+  \tag{5}
+  \]
+  Both counterexamples hold at any fixed finite \(\beta>0\), including the number \(\beta_c(\mathbb Z^3)\). The path embeds as a subgraph of \(\mathbb Z^3\), but it is not the full nearest-neighbor critical lattice. Equations (4)-(5) disprove the proposed comparison from coupling information alone; they do not disprove a lower bound using additional three-dimensional critical geometry.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#exact-transfer-obstruction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

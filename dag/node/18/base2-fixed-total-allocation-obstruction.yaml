@@ -1,0 +1,51 @@
+id: base2-fixed-total-allocation-obstruction
+kind: conclusion
+title: A fixed-total obstruction
+claim: |-
+  Take a tree with backbone \(x_0,\ldots,x_L\), and attach two distinct leaves \(a,b\) to \(x_0\) and two distinct leaves \(c,d\) to \(x_L\). Fix the total current \(m=n_1+n_2+n_3+n_4\) to have multiplicity two on each backbone edge and multiplicity one on the four leaf edges. Distinguish the two links of each doubled edge. Then
+
+  \[
+  \partial m=\{a,b,c,d\}.
+  \tag{4}
+  \]
+
+  \[
+  \begin{array}{c|cc}
+  \text{Channel}&\#E_A&\#E_N\\ \hline
+  ab\mid cd&(L+1)2^L&2^L\\
+  ac\mid bd&2^L&2^L\\
+  ad\mid bc&2^L&2^L
+  \end{array}
+  \tag{6}
+  \]
+
+  In particular,
+
+  \[
+  \boxed{\frac{\sum_{\text{three channels}}\#E_A}
+  {\sum_{\text{three channels}}\#E_N}=\frac{L+3}{3}.}
+  \tag{7}
+  \]
+
+  The events concern full supports, and (5) explicitly allows native connection through alternating source-free components of colors 1 and 3. Replacing that native event by direct intersection of the individual colored source components would be a different, smaller denominator.
+
+  A hanging cycle can be attached without changing the displayed fixed-total ratio. With the four-leaf source multiset fixed but all total currents summed, the refined ratio is 1+L(1−t²)/3. Thus a valid global comparison needs compensation across source multisets or total boundaries; these calculations do not contradict the fully source-averaged forest theorem or settle an arbitrary-graph fully averaged comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/four-current-switch.md#a-fixed-total-obstruction
+- research/critical-3d-ising-conformal-limit-2/msg/four-current-switch-review.md#boundary-sector-refinement
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/four-current-switch-review.md
+  note: 审阅者参与先前障碍搜索，原稿明确不称盲独立发现。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/four-current-switch.md#a-fixed-total-obstruction
+  note: 审阅补充采用精确树 connector 公式作边界扇区计算
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

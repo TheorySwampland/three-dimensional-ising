@@ -1,0 +1,30 @@
+id: base-conditional-critical-defect-rate
+kind: conclusion
+title: Conditional critical-defect rate and endpoint bound
+claim: Under the critical upper bound (H), the source gives an averaged near-critical defect lower bound without the path comparison (P). Under the additional unproved bound sup_(0≤s≤t_N)u_N(s)≤Au_N(0), it obtains u_N(0)≥c_A N^(−2a_p)(log N)^(−2/ν) for 1≤p<3/2, with a_p=(3−2p)(5−p)/(5−2p), and u_N(0)≥c_A(log N)^(−3)(log log N)^(−3) at p=3/2. Faster critical decay forces unbounded amplification somewhere along the weakened path. Under the same extra path comparison (P), t_N A_p(N)√u_N(0)→0 makes the FK coloring coupling distance vanish for each fixed finite signed test family dominated by the nonnegative envelope, transferring its laws and all moments. This window conclusion retains the endpoint √log N factor and does not establish (P).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/thermal-stability.md#defect-rate-and-the-endpoint
+- research/critical-3d-ising-conformal-limit/work/thermal-stability.md#local-thermal-path
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/thermal-stability.md#limitation-and-review
+relation_list:
+- type: use
+  target_id: base-thermal-path-defect
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#defect-rate-and-the-endpoint
+  note: 采用本稿局域路径积分与塌缩。
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#defect-rate-and-the-endpoint
+  note: 采用 FK 方差差耦合以转移律。
+- type: assume
+  target_id: base-thermal-path-defect
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#defect-rate-and-the-endpoint
+  note: 临界幂上界(H)及原稿未证明的路径比较(P)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

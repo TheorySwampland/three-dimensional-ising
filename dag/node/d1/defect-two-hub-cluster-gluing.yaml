@@ -1,0 +1,22 @@
+id: defect-two-hub-cluster-gluing
+kind: conclusion
+title: 双 hub current 簇粘合及显式交叠误差
+claim: 有限零场正图中双源簇 source-restriction ratio≤1，但两个互不交簇的真空配分粘合 ratio≥1；故 p P_ind(S∩T=∅)≤H≤p，差≤∑_x K_ab(z,x)K_cd(w,x)。原六分配汇总保留显式 intersection error 与负 D 项，不推出无误差 cancellation；原临界有限窗口 source-path 误差预算不比旧阶更优，极限用 limsup 而非假定非局域事件收敛。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md#disjoint-gluing
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/two-hub-gluing-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/two-hub-cluster-gluing.md#intersection-bound
+  note: 式(16)明确代入两 hub switching 的精确响应恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

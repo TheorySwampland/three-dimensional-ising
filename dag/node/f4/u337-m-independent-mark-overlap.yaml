@@ -1,0 +1,32 @@
+id: u337-m-independent-mark-overlap
+kind: conclusion
+title: 独立 q/t 源簇的重叠与真实双源律的 TV 分离
+claim: H2 与 E_Delta、1/2<Delta<3/4、固定非负紧支上半源下，独立抽取两个单源完整簇的 L_a=a^−3Σnu_q nu_t 有统一正一阶矩、统一二阶矩界，因此源部分重叠概率≥delta_ov>0。真实同一几何的同时平方源律以 Z=E Q²R² 归一化，源部分恒不交，故与独立单源乘积律 TV≥delta_ov。真实边缘含额外条件源权，不能将差距解释为相对真实边缘的依赖系数或互信息。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md#5-independent-marked-components-exact-moments-and-uniform-overlap
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md#6-the-actual-simultaneous-squared-source-law-and-its-tv-separation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-marked-independent-overlap.md
+relation_list:
+- type: use
+  target_id: u337-m-folded-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md#5-independent-marked-components-exact-moments-and-uniform-overlap
+- type: use
+  target_id: u337-m-agreement-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md#5-independent-marked-components-exact-moments-and-uniform-overlap
+- type: use
+  target_id: u337-m-actual-double-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md#6-the-actual-simultaneous-squared-source-law-and-its-tv-separation
+  note: TV 对比使用其真实源部分恒不交及真实 normalization。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md#4-the-explicitly-conditional-scale-family
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

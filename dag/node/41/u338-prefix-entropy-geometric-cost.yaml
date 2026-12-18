@@ -1,0 +1,28 @@
+id: u338-prefix-entropy-geometric-cost
+kind: conclusion
+title: Three actual geometric costs for prefix entropy
+claim: For the same upper versus freshly deleted FK prefix laws, H_{K,m}≤(log2)E_φN_{K,m}, where N counts actual queried open edges whose original FK cluster contains an open nonloop K-edge (PG7). Also H_{K,m}≤(log2)min{m,E_φr_K}, where r_K is the actual outside connection rank of K’s endpoints (PG15–17). With incident bound b, s=sech²b, and T_K(z)=∑_{uv∈K}J_uv[G(z,u)+G(z,v)], H_{K,m}≤s^{−1}E_{μ⊗U}∑_{z∈T_m}min{4,T_K(z)²} (PG32). Bounded stops, fixed-K critical passage and original history averaging retain their actual costs; none is declared small.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#3-entropy-paid-by-actual-fk-contacts
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#4-a-partition-identity-that-cancels-isolated-k-interactions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#6-a-mixed-pin-spatial-cost-under-the-same-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#7-original-critical-passage-and-the-payable-interface
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-prefix-entropy-geometry-batch-22.md
+relation_list:
+- type: use
+  target_id: u338-entropy-paid-early-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#1-keep-the-two-laws-and-the-actual-prefix
+  note: PG3 retains EP’s exact prefix laws and entropy chain rule.
+- type: use
+  target_id: u338-spin-lifted-early-excursion-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#6-a-mixed-pin-spatial-cost-under-the-same-experiment
+  note: PG30 explicitly adopts the mixed-pin covariance comparison and its actual transcript realization from SL19.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

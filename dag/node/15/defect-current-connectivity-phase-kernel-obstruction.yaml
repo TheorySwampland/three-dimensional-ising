@@ -1,0 +1,17 @@
+id: defect-current-connectivity-phase-kernel-obstruction
+kind: conclusion
+title: Actual current connectivity destroys the balancedness phase kernel
+claim: On a six-edge cubic rectangle with four corner sources, equal edge magnitude J>0 and one negative edge sign, condition on the first augmented graph being the full rectangle and the second being empty. The unconditioned affine-parity phase average is zero, but after requiring actual current-union connectivity of the four terminals it equals (2r−3r²+r⁴)/(2r+r²−r⁴)>0, r=tanh(J/2). This positive-probability conditioning also occurs inside a complete cubic free box, including at J=β_c. It disproves replacing the connected-current conditional phase kernel by a balancedness indicator. It does not refute the globally averaged normalized phase bound, which the later clock theorem proves.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/current-phase-conditioning.md#exact-uniform-coupling-obstruction
+topic_list:
+- defect
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/current-phase-conditioning.md#exact-uniform-coupling-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/current-phase-conditioning.md#exact-uniform-coupling-obstruction
+  note: Substituting actual current-support connectivity into the augmented-event proof while retaining its uniform affine-parity/balancedness conditional kernel.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,35 @@
+id: base-nonsummable-tail-coulomb-orbit
+kind: conclusion
+title: A nonsummable tail supplies a Coulomb limit along further dilations
+claim: |-
+  The mass representation gives an intrinsic version of one obstruction in (37). For any \(\mu\in\mathcal K\), put \(h(R)=M_\mu(R)/R^2\). It is positive and nonincreasing. Moreover,
+
+  \[
+  \int_1^\infty h(R)\,\frac{dR}{R}<\infty
+  \quad\Longleftrightarrow\quad
+  \int_1^\infty C_{\mu,0}(r)\,dr<\infty.
+  \tag{38}
+  \]
+
+  Every limit of these dilated laws has saturated covariance and hence is \(\mathsf G\). Compactness proves convergence of the whole chosen dilation sequence, with every moment. Thus a nonsummable tail yields a Coulomb Gaussian tangent in the large-scale orbit closure, even when the starting mass measure has no atom at zero. This does not make its point-insertion operator bounded, nor does it show that the original undilated field was Gaussian.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#a-nonsummable-tail-supplies-a-coulomb-limit-along-further-dilations
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#remaining-normalization-problem-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#a-nonsummable-tail-supplies-a-coulomb-limit-along-further-dilations
+  note: 正质量表示使 M(R)/R² 单调。
+- type: use
+  target_id: base-gaussian-endpoint-saturation
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#a-nonsummable-tail-supplies-a-coulomb-limit-along-further-dilations
+  note: 采用连续端点饱和的唯一场识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

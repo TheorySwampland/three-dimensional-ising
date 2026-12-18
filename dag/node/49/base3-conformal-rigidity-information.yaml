@@ -1,0 +1,22 @@
+id: base3-conformal-rigidity-information
+kind: conclusion
+title: Angular Fisher-information criterion
+claim: For Z_{a,L}=X_{a,L}+εξ_L and posterior mean m_{a,L}, the angular score is s_{a,L}(z)=ε^(−2)z·B_L(m_{a,L}(z)−z/(1+ε²)); let I_{a,L}=E s_{a,L}(Z_{a,L})². Under the limiting and full-law similarity hypotheses, sup_L limsup_{a→0} I_{a,L}<∞ for some fixed ε>0 implies conformal invariance. Dilation ergodicity and association are not required. Adding the fixed conformally matched Gaussian field preserves conformal invariance in both directions. At every fixed cutoff I_{a,L}→I_L; I_L is nondecreasing and either vanishes for every L in the conformal case or tends to infinity otherwise, without an ergodicity assumption. Under the separately stated Ising mixing hypotheses, the ordered limit lim_{L→∞}lim_{a→0} of the original-record rotation-average affinity is respectively 1 or 0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/conformal-rigidity.md#one-angular-fisher-information-criterion
+- research/critical-3d-ising-conformal-limit-3/work/conformal-rigidity.md#native-finite-record-affinity
+topic_list:
+- conformal
+relation_list:
+- type: use
+  target_id: base3-conformal-rigidity-component
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/conformal-rigidity.md#one-angular-fisher-information-criterion
+  note: 由移动 pole 的固定 overlap 与小角度 affinity 界得到刚性。
+- type: use
+  target_id: base3-spherical-ward-compactification
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/conformal-rigidity.md#one-angular-fisher-information-criterion
+  note: 采用原场的球面律与矩极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

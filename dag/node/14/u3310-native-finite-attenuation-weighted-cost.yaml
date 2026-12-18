@@ -1,0 +1,24 @@
+id: u3310-native-finite-attenuation-weighted-cost
+kind: conclusion
+title: Finite local attenuation has a weighted native-record cost
+claim: For a fixed finite set of attenuated tangent couplings t′_e=s_et_e, 0<s_e≤1, keep the same nonnegative source and put g_x=(1/2)Σ_(e∋x)(1−s_e). The genuine perturbed native odd-record law and variance satisfy max{1−V′/V,TV(Q′_w,Q_w)}≤min{1,√[(2δ−δ²)gᵀHg]}. The credited exact record density is combined with NSR2. At criticality the infinite version first fixes source and finite perturbation, then exhausts free volumes. It does not control all even current counts or an FK law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md#32-finite-local-attenuation-as-an-application
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch20-native-spatial-review.md
+relation_list:
+- type: use
+  target_id: u3310-native-source-potential-cancellation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md#32-finite-local-attenuation-as-an-application
+- type: use
+  target_id: base2-native-attenuation-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md#32-finite-local-attenuation-as-an-application
+  note: NSR18 uses NT1–4's original-record density and TV/variance comparison with the same positive source.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

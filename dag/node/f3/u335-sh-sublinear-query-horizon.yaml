@@ -1,0 +1,22 @@
+id: u335-sh-sublinear-query-horizon
+kind: conclusion
+title: A linear SQ query scale for extinction-weighted records
+claim: For the original P22/P23 nominal-query law on the retained SQ radii, E𝒳₁,R^(≤n)/V_R≤C[((n+1)/R)^(3/2)+((n+1)/R)³], 1≤n≤R. Every deterministic n_R=o(R) therefore has vanishing early extinction without δ_R→0. On a same-SQ vanishing-defect branch, the loss-weighted query index has a fixed linear lower quantile and its late response tends to two; no unweighted query-count lower bound is obtained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-sq-horizon.md#2-the-strengthened-same-sq-horizon
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-18.md#7-证明来源与实际计算
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-source-extinction-sq-horizon.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md#3-sq-上的局部两点包络及-riesz-能量
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-sq-horizon.md#1-the-original-law-and-the-two-inputs
+  note: 采用 RC 原同 SQ 的局部 covariance envelope；只用 RC8 输入，不复用容量结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

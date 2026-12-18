@@ -1,0 +1,57 @@
+id: base2-plane-marked-clearing-contraction
+kind: conclusion
+title: Uniform mark-strength certificate
+claim: |-
+  For every \(\lambda\ge0\), mark each vertex of \(\Pi_R\) independently with probability
+
+  \[
+  p_R(\lambda)=1-\exp(-\lambda a_R).
+  \tag{8}
+  \]
+
+  Sample an independent pair of original sourceless currents and delete all their components touching at least one mark. In the actual infinite state the deleted union is almost surely finite for each fixed \(R\); the ordered exhaustion justification follows below. Let \(D_R(\lambda)\) denote the remaining induced graph. Formula (3) becomes the exact Laplace transform
+
+  \[
+  \boxed{
+  \frac{\mathbb E G_{D_R(\lambda)}(x,y)}{G(x-y)}
+  =E^{xy,0}e^{-\lambda a_R M_R}.
+  }
+  \tag{9}
+  \]
+
+  Consequently, with the same \(b,c_*\) for every \(\lambda\), every selected \(R\), and every allowed endpoint pair,
+
+  \[
+  \boxed{
+  c_*(1-e^{-b\lambda})
+  \le 1-\frac{\mathbb E G_{D_R(\lambda)}(x,y)}{G(x-y)}
+  \le \min\{1,C\lambda\}.
+  }
+  \tag{10}
+  \]
+
+  for arbitrary deterministic nonnegative arrays on the opposite blocks. Every fixed \(\lambda>0\) therefore removes a fixed positive fraction of their cross covariance. The certificate is uniform over all strengths. It does not assert that the remaining covariance tends to zero as \(\lambda\to\infty\).
+
+  The selected-scale result also applies after the stated positive block/smooth source contraction, giving positive loss relative to the original source variance. Its expected mark budget is O_λ(R³/χ_R). It does not assert an all-radius theorem, complete large-strength clearing or a spin-predictor lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#uniform-mark-strength-certificate
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#cumulative-component-query-and-bulk-source
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md
+relation_list:
+- type: use
+  target_id: base-current-clearing-gram
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#finite-clearing-identity
+  note: 采用 (15b)、(15c) 的 exact clearing / rank-one identities。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#actual-critical-contact-input
+  note: 采用 SQ9–SQ19 的选定尺度接触分位数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: u338-rank-with-vanishing-repair-response
+kind: conclusion
+title: Large exact rank and high strict-positivity probability can coexist with vanishing response
+claim: In the actual full cubic finite-K experiment, delete every edge incident to U_R=[−R,R]³, retaining all vertices. Then b(K_R)=6(2R+1)² and every global repair cost and the true outside response are at most T_R(w)², where T_R=∑_{x∉U_R}w_x (TC2–7). For an everywhere-positive summable w, exact rank diverges and positive cost has probability tending to one, while the cost tends uniformly to zero (TC11). With original w_N and deterministic least R_N≥N satisfying T_R(w_N)≤N⁻¹, both cost and R_{K_N}≤N⁻², whereas L_{K_N}→1 (TC13–14). These are deterministic deletions, not a typical-original-history claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#10-large-rank-and-strict-positivity-coexist-with-vanishing-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#8-exact-deletion-geometry-for-the-amplitude-calibration
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#9-the-same-tail-bound-for-the-true-outside-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#11-the-original-gaussian-source-with-deterministic-deleted-sets
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-fresh-parity-rank-and-tail-calibration-batch-47.md
+relation_list:
+- type: rule_out
+  target_id: u338-geometric-repair-positive-average-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#13-remaining-mathematical-target
+  note: A uniform macroscopic repair or response lower bound from large unweighted interface/rank or strict-positivity probability alone; TC11–14 retain the actual finite-K laws while the amplitude vanishes.
+- type: use
+  target_id: u338-fresh-parity-rank-lower-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#10-large-rank-and-strict-positivity-coexist-with-vanishing-cost
+  note: TC11 applies the exact FI13/FI15 finite-K rank and parity bounds.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

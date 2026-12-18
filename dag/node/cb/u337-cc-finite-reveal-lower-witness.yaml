@@ -1,0 +1,26 @@
+id: u337-cc-finite-reveal-lower-witness
+kind: conclusion
+title: A nonnegative finite-reveal lower witness
+claim: For the finite physical disagreement-set law, revealing membership in a fixed order gives the exact covariance sum Σ_k E[p_k(1−p_k)δa_kδb_k], with both increments nonnegative. In the original infinite state, any finite ordered list and any finite nonnegative combination W of even plane monomials satisfy B_W=−Cov_π(v_UV,W)≥2Σ_{k≤m}E[p_k(1−p_k)δa_kδb_k]≥0. Supports may grow with mesh after each fixed-mesh volume limit; no infinite-exhaustion equality is claimed here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#6-a-positive-finite-reveal-lower-bound
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-cumulant.md
+  note: Corrected author v2, CC20–CC24; finite lists only.
+relation_list:
+- type: use
+  target_id: u337-cc-domain-partition-fkg
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#6-a-positive-finite-reveal-lower-bound
+  note: CC21 uses the preserved lattice condition under finite membership histories.
+- type: use
+  target_id: u337-cc-annealed-plane-response-sign
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#6-a-positive-finite-reveal-lower-bound
+  note: The original-state normalization uses CC14.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

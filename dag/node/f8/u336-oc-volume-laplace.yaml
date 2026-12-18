@@ -1,0 +1,22 @@
+id: u336-oc-volume-laplace
+kind: conclusion
+title: A direct volume Laplace bound
+claim: At fixed subcritical β, let L_χ(t)=E_β^χ exp(−t|C|). The susceptibility-summed source comparison gives L′_χ(t)+2χL_χ(t)≤χL₀₀(t)≤χe^(−t), hence e^(−χt)≤L_χ(t)≤[χe^(−t)+(χ−1)e^(−2χt)]/(2χ−1)≤(1+e^(−2χt))/2 (OC20). For large χ and fixed tχ, this upper relaxation retains a positive constant; it does not produce a small IW21 probability.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-current-occupancy.md#4-a-direct-volume-laplace-consequence-of-the-same-comparison
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch21-review-current-occupancy.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-oc-actual-occupancy-quantile
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-current-occupancy.md
+  note: §4 使用同一原混合与 E|C|=χ 使微分合法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

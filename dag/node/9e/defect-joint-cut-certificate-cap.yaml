@@ -1,0 +1,21 @@
+id: defect-joint-cut-certificate-cap
+kind: conclusion
+title: Normalizer cap for joint-cut lower certificates
+claim: For the original M≍R complete disjoint collar cuts, every nonempty batch A has minimum-degree lower certificate 𝔍_A≤2ϰ_c ρ_R^|A|, where ρ_R=2e^(−γR²) and γ>0. The all-cut batch has value at most Ce^(−cR³). For any nonnegative batch weights without edge overcount, 0≤∑A λ_A𝔍_A≤2ϰ_c Mρ_R≤CR e^(−γR²), including the optimum over all batches and weights. This caps the numerical value of the specified valid lower certificates, not the actual endpoint response. Exact vacuum ratios and positive batching do not upgrade these primitives to a polynomial certificate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/cut-prefix-obstruction.md#normalizer-loss-in-the-original-collar
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cut-prefix-obstruction-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-residual-charge-bonus.md#charged-cut
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cut-prefix-obstruction.md
+  note: 采用非负 unnormalized covariance Taylor 系数与原 collar。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

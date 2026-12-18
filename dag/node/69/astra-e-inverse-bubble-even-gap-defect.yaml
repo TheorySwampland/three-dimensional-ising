@@ -1,0 +1,25 @@
+id: astra-e-inverse-bubble-even-gap-defect
+kind: conclusion
+title: A complete even gap above one on an inverse-bubble window forces defect
+claim: For matched Ising replicas with nonnegative source, let r=A/(BV²). If the complete Gaussian-output even gap is at least γ>1 on [α/B,τ/B], then D₄/V²≥2αr/(1+α)−4(α/τ)^γ. When r≥c>0, a fixed sufficiently small positive α makes this uniformly positive. The hypothesis concerns the actual growing-dimensional output distribution, not a fixed probe or all deterministic input tilts.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-spectral-gap-criterion.md#2-a-source-specific-non-gaussianity-criterion
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-spectral-gap-criterion.md#5-verification-and-scope
+  note: Finite filtering/gradient identities, source-posterior parity, odd linear projection, and constants/window algebra in (10)–(16); no large critical spectral gap is computed.
+relation_list:
+- type: use
+  target_id: astra-e-gaussian-even-gap-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-spectral-gap-criterion.md#2-a-source-specific-non-gaussianity-criterion
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-channel-curvature-criterion.md#31-the-finite-fourth-defect-mechanism
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-spectral-gap-criterion.md#2-a-source-specific-non-gaussianity-criterion
+  note: The source explicitly adopts the coordinate-channel defect inequality and whole-output odd linear projection.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

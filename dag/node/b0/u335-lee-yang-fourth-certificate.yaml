@@ -1,0 +1,21 @@
+id: u335-lee-yang-fourth-certificate
+kind: conclusion
+title: 实际 Ising 极限的 Lee–Yang 四阶证书
+claim: 沿已有实际 Ising 场 law 极限，对固定非负 Schwartz 探针，偶生成函数有规范分解 M_f(z)=exp(γ_fz²)∏ⱼ(1+z²/ρⱼ,f²)，γ_f≥0、Σⱼρⱼ,f⁻²<∞。令 V=EΦ(f)²、D=3V²−EΦ(f)⁴，则 D=12Σⱼρⱼ⁻⁴，故 D=0 当且仅当 Φ(f) 是中心 Gaussian（包括零变量）。若 D>0，则 (12/D)^(1/4)≤ρ₁≤√(6V/D)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md#2-因子分解四阶缺陷与零点
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-lee-yang-certificate.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-neighbor-moment.md#1-来源及核查结论
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md#2-因子分解四阶缺陷与零点
+  note: 正探针指数界与全矩传递。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

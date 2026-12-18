@@ -1,0 +1,26 @@
+id: defect-parity-thermal-information-transfer
+kind: conclusion
+title: vacuum 完整 parity 的有限扰动信息和单核重建
+claim: 四 independent actual cubic ferromagnetic copies、有限 admissible d 且 source support 耦合有正下界时，完整 parity 的两向 entropy loss 是式 (15) 各 endpoint law 下 transported conditional variance 的积分。remainder moment 与 spatial determinant bound 给式 (16) 的定量界；固定 baseline conditional K_0 可重建 whole four-copy law。O(R³) edges 上 ||d||∞≤εR⁻²、ε够小时，两向 information gaps O(ε²/R)，TV O(ε/√R)。这是 vacuum discrete parity，不是 source law 或 continuum parity white noise。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-thermal-information-transfer.md#exact-entropy-gap
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-parity-intake-and-ordinary-site-gap.md#3-what-the-thermalparity-response-actually-proves
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-thermal-information-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-thermal-information-transfer.md#exact-entropy-gap
+  note: 使用 exact local-score identity 和 higher-replica remainder moment。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-thermal-information-transfer.md#exact-entropy-gap
+  note: 使用 labelled-endpoint determinant density bound。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

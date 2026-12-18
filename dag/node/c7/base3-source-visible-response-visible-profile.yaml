@@ -1,0 +1,18 @@
+id: base3-source-visible-response-visible-profile
+kind: conclusion
+title: Visible cooling and the residual fourth response
+claim: On the variance-one compensated path with Z=X_N+εG and v=1+ε², the actual projected thermal score satisfies θ′²E b_t(Z)²≥(1−D_t/2)²/(2v²−D_t). Along a Gaussianizing branch its length through fixed T is at least T/(√2v)−C_{ε,T}D_{N,0}. The net noisy Fisher information satisfies I_ε(t)≥(D_t′)²/J_t, where J_t is the exact variance of Z⁴ after regression on constants and Z². Since J_t≤105v⁴, its length from s to t is at least |D_t−D_s|/(√105v²). On the variance-one compensated path and a branch D_(N,0)→0, fix ε>0, v=1+ε², y=z/√v and b_u(z)=E_u[E_B−E_uE_B|X_N+εG=z]. Uniformly for 0≤s≤t≤T and |z|≤R₀, ∫_s^tθ′(u)b_u(z)du=(t−s)H₂(y)/(2v)+(D_t−D_s)H₄(y)/(24v²)−C_ε(z)∫_s^tD_u du+O_(ε,R₀,T)(D_(N,0)^(3/2)), where C_ε=ε²H₄(y)/(6v³)+ε²(ε²+2)H₂(y)/(4v³). In particular its leading term is (t−s)(z²−v)/(2v²). The result is time-integrated and compact-output uniform; it does not assert instantaneous L² disappearance of the residual score.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#visible-cooling-and-the-residual-fourth-response
+- research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#integrated-native-thermal-profile
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: base3-source-visible-response-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#visible-cooling-and-the-residual-fourth-response
+  note: profile 用 compact C² Hermite calibration，不微分时间余项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

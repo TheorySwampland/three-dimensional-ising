@@ -1,0 +1,22 @@
+id: u338-joint-pressure-self-averaging-obstruction
+kind: conclusion
+title: The full joint pressure constraint fixes neither covariance fluctuations nor their sign
+claim: Exact Gaussian examples satisfy the λ=0 joint exponential constraint and variance/symmetry identities while Q remains random. Taking D equally 1/4 or 3/4 and P=√D Z gives a standard-Gaussian completed field, Var Q=1/16 and Cov(P²,Q)=−1/16 (CQ29). Adaptive Gaussian disclosure of W only when |Z|<c gives the same exact residual structure but Cov(P²,Q)>0 (CQ30–31). Thus those constraints alone imply neither deterministic covariance, non-Gaussianity from random covariance, nor a fixed mixed-covariance sign. They are Gaussian diagnostic laws, not Ising counterexamples.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#7-why-these-joint-bounds-do-not-give-self-averaging-or-a-covariance-sign
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-conditional-covariance-batch-03.md
+  note: Complete nonauthor review of these deductions; the reviewer authored the antecedent pressure bound and does not count this as an independent review of that own input.
+relation_list:
+- type: rule_out
+  target_id: u338-cell-predictor-covariance-flow-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#7-why-these-joint-bounds-do-not-give-self-averaging-or-a-covariance-sign
+  note: Inferring self-averaging, non-Gaussianity, or a definite mixed covariance sign from only Gaussian residuals, variance/symmetry and the exact joint exponential inequality.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

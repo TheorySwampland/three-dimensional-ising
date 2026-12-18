@@ -1,0 +1,22 @@
+id: u338-grid-normalizer-coboundary
+kind: conclusion
+title: The grid normalizer changes physical drift by an exact vanishing coboundary
+claim: The predictor reference obeys Γ′_Lr²=Γ_L²(1−d_Lr), 0≤d_Lr≤Ce_Lr. When Ce≤1/2 its log-normalizer correction is O(e), and an exact nested hierarchy has total absolute log correction bounded by the terminal O(e) budget (8.3–8.5). For any r(L) with e→0, log(Γ′_bL/Γ′_L)−log(Γ_bL/Γ_L)=u_bL−u_L, u_L→0 (9.3). Thus Γ_L/L^κ→γ∈(0,∞) iff Γ′_L/L^κ→γ, with the same amplitude; variance-normalized field and fixed-moment limits also transfer (8.6,9.5). No pure-power limit is established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#9-the-correction-to-physical-scale-drift-is-an-exact-coboundary
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#8-covariance-and-reference-amplitude
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-amplitude-mechanism.md
+relation_list:
+- type: use
+  target_id: u338-grid-field-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#8-covariance-and-reference-amplitude
+  note: Uses the actual residual covariance and field/moment estimates before adjusting the predictor’s reference normalization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

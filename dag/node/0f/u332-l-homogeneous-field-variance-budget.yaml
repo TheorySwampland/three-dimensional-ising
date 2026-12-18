@@ -1,0 +1,21 @@
+id: u332-l-homogeneous-field-variance-budget
+kind: conclusion
+title: A necessary homogeneous-field variance budget for the original Gaussian source
+claim: In the original critical free nearest-neighbor state μ₀ and its actual homogeneous positive-field state μ_h, retain the full w_R, W_R=Σw_R, S_R=Σw_R², C_R=E_(μ₀)X_R², m(h)=E_(μ_h)σ₀, V_R(h)=Var_(μ_h)X_R and Vbar_R(h)=h⁻¹∫₀^hV_R(s)ds. For every fixed real R≥1 and h>0, m(h)≥(√C_R/W_R)tanh(hW_R√C_R/S_R), and C_R−W_R²m(h)²≤V_R(h)≤Vbar_R(h)≤min{C_R,S_Rm(h)/h} (HVB3). Also V_R(ah)≤S_Rm(h)/(ah) for 0<a≤1 (HVB4). The field is homogeneous, not the localized tilt by X_R. The thermodynamic passage fixes R,h first and does not interchange a critical derivative with a volume limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/homogeneous-field-variance-budget.md#1-result-in-the-prescribed-physical-law
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-homogeneous-field-variance-budget.md
+relation_list:
+- type: refer
+  target_id: u332-l-radial-field-shift-sandwich
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/homogeneous-field-variance-budget.md#5-relation-to-the-actual-frontier-and-the-missing-spatial-input
+  note: The radial magnetization sandwich supplies no covariance comparison by differentiation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

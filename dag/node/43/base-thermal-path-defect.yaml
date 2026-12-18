@@ -1,0 +1,35 @@
+id: base-thermal-path-defect
+kind: conclusion
+title: Integrated defect bound along a local thermal path
+claim: Assume G_c(x)≤C(1+|x|)^(−p), 1≤p≤3/2. Hold the critical normalization of M_N fixed while reducing by s the couplings inside a buffered cube. Then 0≤−v_N′(s)≤CA_p(N)√u_N(s) and 1−v_N(t)≤CA_p(N)∫₀^t√u_N(s)ds, where A_p=N^(3−p) below p=3/2 and A_(3/2)=N^(3/2)√log N. Replacing path defects by the critical defect requires the additional, unproved comparison (P). The explicit local weakening scale in (19), and the logarithmically corrected endpoint scale (24), make the critical-normalized variance tend to zero. Consequently the path average satisfies t_N^(−1)∫₀^(t_N)√u_N(s)ds≥c/[t_NA_p(N)] without the additional comparison (P). These are actual locally weakened states with critical couplings outside the buffer.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/thermal-stability.md#local-thermal-path
+- research/critical-3d-ising-conformal-limit/work/thermal-stability.md#a-thermal-scale-at-which-the-variance-collapses
+- research/critical-3d-ising-conformal-limit/work/thermal-stability.md#defect-rate-and-the-endpoint
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/thermal-stability.md#limitation-and-review
+relation_list:
+- type: use
+  target_id: base-adaptive-thermal-stability
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#local-thermal-path
+  note: 采用本稿自适应瞬时响应界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#local-thermal-path
+  note: 采用近临界易感性、sharp length 与端点边界估计。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#local-thermal-path
+  note: 采用无条件 p=1 near-critical extension。
+- type: assume
+  target_id: base-adaptive-thermal-stability
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md#local-thermal-path
+  note: 临界上界(H)，其中 p>1 为额外前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u336-fk-conditional-kernel
+kind: conclusion
+title: The actual critical conditional FK kernel
+claim: In the prescribed homogeneous nearest-neighbor critical free state on Z³, for μ_c-almost every full allocation q, Law_{B_c}(Ω|q)=φ^q=φ^{q,+}⊗φ^{q,−}, where φ^q is the free FK limit at 2β_c on the agreement graph. All other edges are deterministically closed. The source stays fixed during outer-volume limits. This is an almost-sure identification under the specified actual law and makes no uniqueness claim for an arbitrary prescribed infinite allocation domain.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md#4-the-actual-critical-conditional-fk-kernel
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md#7-identifying-the-actual-critical-conditional-fk-kernel
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-fourth-geometry-review.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-edge-response-review.md
+relation_list:
+- type: use
+  target_id: u336-current-fk-critical-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md#4-the-actual-critical-conditional-fk-kernel
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#finite-free-boundary-coupling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md#4-the-actual-critical-conditional-fk-kernel
+  note: 明确采用 query-bridge 式 (36) 前的有限边界不一致耦合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u334-full-gaussian-linear-heat
+kind: conclusion
+title: The linear heat estimate for the original full Gaussian source
+claim: Only the observation heat test is localized. Both occurrences of the magnetic source in η_N(x,y)=Cov(M_N²,σ_xσ_y)/(F_N(x)F_N(y)) are the full Gaussian. The heat density satisfies 0≤h_N,χ(t)≤C_χt⁻³ᐟ²δ_N and h_N,χ(t)=b_N,χ(t)−F_N,χ(t)/2. With constants independent of real N≥1 and 0<t≤1, δ_N≥c_χt³ᐟ²[μ_N,χ−C_χt−F_N,χ(t)/2]_+. This retains the original source weighting and replaces the earlier squared bracket by a first power.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md#5-the-linear-heat-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-linear-heat.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-clock-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md#5-the-linear-heat-estimate
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md#5-the-linear-heat-estimate
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: assume
+  target_id: gaussian-fixed-time-positive-heat-bracket
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md#5-the-linear-heat-estimate
+  note: 原完整 Gaussian 源的固定热时间正 gap；尚未证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,75 @@
+id: base2-native-decoration-gluing
+kind: conclusion
+title: Exact conditional bridge law
+claim: |-
+  Use the original experiment from [native-pairing.md](native-pairing.md): draw independent ordered pairs with law `w_a w_b G(a,b)/V`, then independent currents with those sources. Let `eta_1,eta_2` be their odd edge sets, `C_1,C_2` their individually marked odd components, and
+
+  \[
+  t=\tanh\beta,\qquad q=t^2,\qquad
+  \delta=P(a\leftrightarrow c\text{ in }\operatorname{supp}(n_1+n_2)),
+  \qquad \theta=P(C_1\cap C_2\ne\varnothing).
+  \tag{1}
+  \]
+
+  Consequently there is the exact joint representation
+
+  \[
+  \boxed{\operatorname{supp}(n_1+n_2)=\eta_1\cup\eta_2\cup\omega_q,}
+  \tag{2}
+  \]
+
+  where `omega_q` is independent Bernoulli bond percolation, independent of the entire sourced parity experiment. Its values on edges already occupied by the parities are irrelevant. This is a derivation from the current weights, not an independent-percolation approximation to the odd graphs.
+
+  Equation (2) is first a finite-volume statement. The finite-source free-current limits used in [native-pairing.md](native-pairing.md#passage-to-actual-infinite-currents) preserve this joint law on every finite edge set. Thus the same construction is valid for the actual infinite-volume critical experiment. The inherited no-escape argument and current identity identify its connection probability with the specified critical fourth defect.
+
+  After exposing the parities, choose a finite measurable family of paths `P_j` joining `C_1` to `C_2`. Write
+
+  \[
+  F_j=E(P_j)\setminus(\eta_1\cup\eta_2),\qquad m_j=|F_j|.
+  \]
+
+  Require the sets `F_j` to be pairwise disjoint; the paths may share edges already occupied by the parities. Opening every edge of any one `F_j` gives physical meeting. The corresponding events are independent conditional on the parities. Hence
+
+  \[
+  \delta\ge
+  E\left[1-\prod_j(1-q^{m_j})\right],
+  \qquad
+  \boxed{\theta\ge\frac23
+  E\left[1-\prod_j(1-q^{m_j})\right].}
+  \tag{3}
+  \]
+
+  The second inequality uses the proved source-averaged pairing theorem, with its original endpoint weights. A zero-length or fully parity-occupied path has `m_j=0` and contributes one. An empty path family contributes zero.
+
+  In particular, if `D=dist(C_1,C_2)` is lattice graph distance, choose a shortest path, for which `m_1<=D`. This yields
+
+  \[
+  \boxed{\theta\ge\frac23E[q^D]
+  \ge\frac23q^r P(D\le r).}
+  \tag{4}
+  \]
+
+  Equation (4) gives a useful fixed-distance gluing estimate, but its constant decays exponentially in a growing gluing radius. More generally, a sufficient native geometric estimate is that some such family satisfies
+
+  \[
+  P\left(\sum_jq^{m_j}\ge c_0\right)\ge p_0>0
+  \tag{5}
+  \]
+
+  uniformly in the source scale. Then `theta >= (2/3)p_0(1-exp(-c_0))`. No estimate of the form (5) is proved here. Unlike a count of coarse crossings, (5) retains the number of missing edges along each proposed connector; unmarked odd components can supply already occupied portions of those connectors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-crossing.md#exact-conditional-bridge-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-crossing-review.md
+relation_list:
+- type: use
+  target_id: base2-native-pairing
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-crossing.md#exact-conditional-bridge-law
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

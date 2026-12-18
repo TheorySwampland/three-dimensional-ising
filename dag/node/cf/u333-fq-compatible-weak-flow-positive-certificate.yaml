@@ -1,0 +1,24 @@
+id: u333-fq-compatible-weak-flow-positive-certificate
+kind: conclusion
+title: Compatible weak-flow deficits have a finite positive certificate
+claim: For the three-port case P=(b,c,d), roots u=y,w=x, and a finite integer multigraph W satisfying ∂E(W)={y}△{b}△{c}△{d}, the weak-flow deficit is Δ_W=2(A_W−C_W)=[∏_e t_e]𝒫_W=[∏_e J_e]ℱ_W≥0 (TC27). TC16 supplies a nonnegative finite counting certificate for every compatible graph. The compatibility restriction is essential; a standalone incompatible flow expression can be negative. The normalized original connection implication remains only p_yb|cd≥C_xy²p_xb|cd, without a new spatial rate or positive lower bound for its actual critical event mass.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-current-transport-and-universal-corners.md#8-a-finite-nonnegative-certificate-for-the-weak-flow-deficit
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-three-current-transport-and-universal-corners.md
+relation_list:
+- type: use
+  target_id: u333-fq-three-current-transport-numerator
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-current-transport-and-universal-corners.md#8-a-finite-nonnegative-certificate-for-the-weak-flow-deficit
+- type: close
+  target_id: u334-n3-gap-general-connected-coset-sign
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-current-transport-and-universal-corners.md#8-a-finite-nonnegative-certificate-for-the-weak-flow-deficit
+  note: TC25–TC27 prove 2(A_W−C_W)≥0 for every finite labelled weak multigraph with ∂E(W)=y△b△c△d, retaining repeated physical occurrences, x=y, loops and parallel edges. Section9 explicitly closes the all-graph parity-corner question beyond the peer six-vertex screen. The normalized G_xy² loss remains.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

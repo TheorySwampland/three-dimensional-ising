@@ -1,0 +1,33 @@
+id: u333-fa-appell-layer-budget
+kind: conclusion
+title: Complete highest-coefficient Schur upper bound
+claim: For a full-support sign law with spectral gap g, let E_d=V_d⊖V_{d−1}, q_S=(I−P_{V_{d−1}})σ_S and Q_db=Σ_{|S|=d}b_Sq_S. Its Gram matrix is the complete highest-degree Schur complement S_d. AP11 gives bᵀS_db≤‖p_b‖²_ν≤d!g⁻d‖b‖²₂. For actual bounded-degree pair Ising graphs, including observed marginals and arbitrary original spin pins, AP12 gives c^dI≼S_d≼d!g⁻dI, c=2^{−(D+1)}exp(−2DJ_*). This is a coefficient-Gram upper bound, not a lower bound for a heat-bath Dirichlet form on the whole raw flag. The square-free Appell representatives satisfy the exact half-difference recursion in AP6. In the actual retained class and its permitted pins, AP15 gives a_d≤min{n,d·d!/(cg)^d}, and AP18 bounds the mixed block by a_(r+1)+a_r+1. These factorial budgets have a convergent reciprocal series and do not yield a raw-degree Jackson tail or CP17; the Appell representatives are not the orthogonal raw layers.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/appell-schur-layer-budget.md#3-complete-highest-coefficient-schur-upper-bound
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-appell-schur-layer-budget.md
+relation_list:
+- type: use
+  target_id: u333-fa-all-degree-schur
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/appell-schur-layer-budget.md#3-complete-highest-coefficient-schur-upper-bound
+  note: DS 给 c^d 最高系数 Schur 下界，含原 pins 和观测边际。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/appell-schur-layer-budget.md#3-complete-highest-coefficient-schur-upper-bound
+  note: CR5–8 的 q<1 任意允许 pins influence/gap。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-coordinate-raising-certificate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/appell-schur-layer-budget.md#3-complete-highest-coefficient-schur-upper-bound
+  note: RA5 的实际 drop 子空间。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/appell-schur-layer-budget.md#3-complete-highest-coefficient-schur-upper-bound
+  note: RY 的 mixed-block 和倒数级数准则，明确未被阶乘界满足。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u339-two-port-seed-vertex-bound
+kind: conclusion
+title: 有限两端口种子的顶点数界
+claim: 任意有限simple两端口铁磁网络、M个内部点，M≥1且q>0时α/q≤(√M+√(M+4))/2；q=0或M=0时α=0。原双current命中与GKS给α≤min{1,Mq²/(1-q²)²}。采用独立TPA组合定理后，有界种子大小的任意规定串并联及单点无源装饰保持该常数；不是一般图分类。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound.md#1-result-and-exact-scope
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound-review.md
+relation_list:
+- type: use
+  target_id: u339-series-parallel-closed-port-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound.md#1-result-and-exact-scope
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

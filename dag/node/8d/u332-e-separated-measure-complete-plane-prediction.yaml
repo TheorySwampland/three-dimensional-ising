@@ -1,0 +1,22 @@
+id: u332-e-separated-measure-complete-plane-prediction
+kind: conclusion
+title: Complete microscopic plane prediction converges for separated signed measures
+claim: Along any actual NKO kernel subsequence within the prescribed SQ list, set α_R=R³/λ_R and A_R(μ_R)=√α_RΣ_uμ_R({u/R})σ_u. If deterministic signed μ_R have uniformly bounded total variation, common compact support a positive distance inside one half-space, and weak limit μ, then ||Π_PA_R(μ_R)||₂²→J_κ(μ), the squared norm of the representer of L_μ in the actual plane covariance Hilbert space. It satisfies 0≤J_κ(μ)≤∬κ(x−θy)μ(dx)μ(dy). Finite prediction Gram matrices converge. Point masses are included even when ordinary target variances diverge; separated two-sided measures are folded by x₁↦|x₁|. Approaching-plane sources, uncontrolled tails or total variation, and random coefficients are outside scope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/separated-source-plane-prediction.md#1-exact-lattice-and-continuum-quantities
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-separated-source-plane-prediction.md
+  note: Complete HPS1–HPS29 nonauthor PASS and final binding; the smooth-source HPC input and authors’ signed-measure extension are explicitly credited.
+relation_list:
+- type: use
+  target_id: u332-e-hard-plane-schwartz-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/separated-source-plane-prediction.md#4-continuum-plane-functionals-and-the-fixed-smooth-source-input
+  note: HPS15 explicitly uses the proved fixed smooth-source HPC limit before the separated-measure mollification.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

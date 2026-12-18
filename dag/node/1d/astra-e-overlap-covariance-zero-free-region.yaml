@@ -1,0 +1,21 @@
+id: astra-e-overlap-covariance-zero-free-region
+kind: conclusion
+title: The same covariance quadratic form gives a complex zero-free region
+claim: With T(z)=|z|ᵀC|z|, the finite overlap partition satisfies |Z_X(z)−1|≤(1−T(z))^(−1/2)−1 for T(z)<1, and Z_X(z)≠0 whenever T(z)<3/4. This is only a sufficient region; poles of the Gaussian determinant are not zeros or poles of the finite Ising partition.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-determinant-stability.md#5-zero-free-complex-fields
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-determinant-stability.md#7-checks-and-evidence-limits
+  note: Exact finite overlap tables, repeated-label Wick moments, rational Gaussian block inverses, Schur and determinant bounds, including positive and mixed-sign fields; the all-size domain is the written theorem.
+relation_list:
+- type: use
+  target_id: astra-e-overlap-gaussian-determinant-majorant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-determinant-stability.md#5-zero-free-complex-fields
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

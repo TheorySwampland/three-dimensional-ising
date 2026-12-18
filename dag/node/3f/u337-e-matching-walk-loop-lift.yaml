@@ -1,0 +1,21 @@
+id: u337-e-matching-walk-loop-lift
+kind: conclusion
+title: 稠密 covariance matching 的最近邻 walk 与 loop 精确 lift
+claim: 每条 copy 边按 covariance Neumann 权解析为最近邻 walk，并加入 WC30 的独立 rooted oriented loop Poisson 集合，得到原边上的精确径向 current WC31，顶点为 rising 单点偶矩。固定 S 周围 lift 与原 folded counts 的 TV≤C|S|/t；不能删除 loops 或把 rising 矩混为 falling 容量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md#8-an-exact-nearest-neighbor-walk-and-loop-lift
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-matching-currents.md
+relation_list:
+- type: use
+  target_id: u337-e-folded-copy-current
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md#8-an-exact-nearest-neighbor-walk-and-loop-lift
+  note: 比较对象为原 folded law，lift 加入 Gaussian determinant。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

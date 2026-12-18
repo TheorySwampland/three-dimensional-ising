@@ -1,0 +1,18 @@
+id: astra-e-accepted-packing-exact-recurrence
+kind: conclusion
+title: Accepted source packings have exact exchangeable weights and recurrences
+claim: For finite free zero-field Ising with original w≥0,V,D and actual remainder source laws q_A, weight each deletion step by V_A/V. The resulting submeasure ν_k on disjoint nonempty S₁,…,S_k has ν_k=∏_jk_w(S_j)Z_(A_k)²/(V^kZ_H²), hence exact exchangeability. With p_k=ν_k(1), ℓ_k=1−V_Ak/V and L_k=∫ℓ_kdν_k, p_(k+1)=p_k−L_k and L_(k+1)=∫[(1−ℓ_k)ℓ_k+D_Ak/(2V²)]dν_k. These exact identities do not need D_A≤D; extinct continuations have zero weight.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md#2-exchangeable-accepted-packings-of-every-order
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sequential-source-packing.md#2-sequential-deletion-becomes-an-exchangeable-subprobability
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/many-source-deletions.md#7-verification-and-remaining-obligation
+  note: Exact spin moments and untruncated parity-class current sums check connected-source weights, accepted-history exchangeability, mass/loss recurrences, marginal TV and squared-variance identities. Independent-site calculations check the stated coefficients; these finite checks do not certify CJN monotonicity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

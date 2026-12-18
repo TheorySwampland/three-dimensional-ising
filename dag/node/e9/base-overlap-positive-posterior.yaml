@@ -1,0 +1,60 @@
+id: base-overlap-positive-posterior
+kind: conclusion
+title: Positive current law with prescribed colors
+claim: |-
+  Work first in a finite free graph \(G=(V,E)\), with nonnegative finite couplings \(K_e\), no magnetic field, and independent spin replicas \(\sigma,\sigma'\). Write \(G(x,y)=\mathbb E[\sigma_x\sigma_y]\) and \(\rho_x=\sigma_x\sigma'_x\). For a current \(n\in\mathbb N^E\), set
+
+  \[
+  w_K(n)=\prod_{e\in E}\frac{K_e^{n_e}}{n_e!},\qquad
+  \partial n=\{x:\textstyle\sum_{e\ni x}n_e\text{ is odd}\},
+  \qquad k(n)=\#\{\text{components of the support of }n\}.
+  \tag{1}
+  \]
+
+  Isolated vertices count as components. Let \(\mathbb P^{A,B}\) denote two independent \(K\)-currents with the indicated source sets, using symmetric difference for repeated labels.
+
+  The total \(n=n_1+n_2\) of two sourceless currents has law
+
+  \[
+  \mathbb P_0(n)\ \propto\
+  \mathbf1_{\{\partial n=\varnothing\}}w_{2K}(n)2^{k(n)}.
+  \tag{2}
+  \]
+
+  Give every component of (2) an independent fair sign and assign that sign to all its vertices. The resulting color field has exactly the law of \(\rho\). One direct proof expands the doubled interaction conditional on \(\rho\): it is \(2K_{xy}\sigma_x\sigma_y\) on a same-color edge and zero on an opposite-color edge. Summing \(\sigma\) forces an even current, and its support must stay inside color classes. Summing compatible colors supplies \(2^{k(n)}\).
+
+  For a deterministic pin set \(S\) and pattern \(\eta\in\{-1,1\}^S\), let \(k_S(n)\) count the components meeting \(S\), and let \(\mathcal C_S(n,\eta)\) mean that every component has a constant pin sign on its intersection with \(S\). Conditional on \(n\), the exact pin likelihood is
+
+  \[
+  \ell_{n,S}(\eta)
+  =2^{-k_S(n)}\mathbf1_{\mathcal C_S(n,\eta)}.
+  \tag{3}
+  \]
+
+  Thus the posterior current law is
+
+  \[
+  \boxed{\quad
+  \mathbb P_0(n\mid\rho_S=\eta)
+  \ \propto\
+  \mathbf1_{\{\partial n=\varnothing\}}
+  w_{2K}(n)2^{k(n)-k_S(n)}
+  \mathbf1_{\mathcal C_S(n,\eta)}.
+  \quad}
+  \tag{4}
+  \]
+
+  All weights are nonnegative. The formula includes mixed signs without identifying them with a ferromagnetic pair-spin model having the same unpinned correlations. The compatibility indicator and the factor depending on the number of hit components both change the geometry. Mark a sourced-plus-sourceless component after sampling endpoints with weights w_xw_yG(x,y)/V_M. Force that component’s color to + or − to obtain pin laws q_S^±. The exact positive identities are E[A f(ρ)]=(V_M/2)Q⁺(f) and E[B f(ρ)]=(V_M/2)Q⁻(f), giving E[A|ρ_S=η]=(V_M/2)q_S⁺(η)/p_S(η) and the analogous minus formula for B. This is the source-color experiment, not an unchanged pair-spin posterior.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#positive-current-law-with-prescribed-colors
+- research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#the-two-source-experiments
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

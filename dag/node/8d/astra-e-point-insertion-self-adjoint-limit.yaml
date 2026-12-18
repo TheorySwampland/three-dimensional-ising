@@ -1,0 +1,21 @@
+id: astra-e-point-insertion-self-adjoint-limit
+kind: conclusion
+title: Canonical point insertions have self-adjoint closures and strong-resolvent limits
+claim: Let L₀ be a stationary spin-flip symmetric regular moment functional with polynomial reflection positivity, continuous compact-test forms, nonnegative locally integrable moment densities bounded by Wick pairings, and separated continuous representatives. Its radial nonincreasing covariance C₀ obeys A₀=∫₀¹r²C₀(r)dr<∞ and C₀(r)≤A∞/r for r≥1. The mollified T_t,ε and point operator T_t have unique self-adjoint closures A_t,ε and A_t. As ε↓0, A_t,ε→A_t in strong resolvent sense, and exp(isA_t,ε)→exp(isA_t) strongly, uniformly on compact real s intervals. When the time contraction is available, exp(−sH₀)A_t exp(−sH₀)P=A_(t+2s)P for P in the stated polynomial domain. No bounded complex operator continuation or equality of maximal unbounded domains is inferred.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md#5-unique-self-adjoint-closure-and-convergence
+topic_list:
+- field
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md#9-checks-and-limits-of-verification
+  note: Exact rational hafnians and row recursions, endpoint-decorated chains, two finite one-mode coherent constructions and the Fock upper-bound mechanism are checked. Floating coherent truncations are separately labeled diagnostics; functional-analytic conclusions rest on the written proof.
+relation_list:
+- type: use
+  target_id: astra-e-canonical-point-insertion-domain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md#5-unique-self-adjoint-closure-and-convergence
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

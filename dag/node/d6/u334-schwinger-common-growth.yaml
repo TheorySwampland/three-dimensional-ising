@@ -1,0 +1,24 @@
+id: u334-schwinger-common-growth
+kind: conclusion
+title: 共同 Schwartz 半范数与 Schwinger 线性阶增长
+claim: 对 moment-transfer 覆盖的零场铁磁自旋场，假设已有实 S′(R^d) 分布极限 Φ。则存在对全部实 Schwartz 函数及全部阶数共同有效的 p_M、A、B，使 E exp(tΦ(f))≤exp(A²t²p_M(f)²/2)，E|∏Φ(f_j)|≤B^n√(n!)∏p_M(f_j)。完整测试函数满足 |S_n(F)|≤D^n√(n!)|F|_{sn}^{(dn)}，其中 s、D 与 n 无关，包含所引 OS linear-growth 的正则性部分；生成泛函在每个有限维复切片上 entire。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md#6-完整测试函数的线性阶半范数与-os-增长
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-neighbor-moment.md#4-完整测试函数与来源的-hilbert-计算
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-regularity-transfer.md
+  - research/critical-3d-ising-conformal-limit-2/msg/regularity-transfer-adoption-review.md#complete-test-function
+  note: Checks the full-variable Schwartz seminorm bound for arbitrary complete tests, with D^n sqrt(n!) growth and the stated OS E0-prime convention. The result concerns already obtained field-law limits.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md#6-完整测试函数的线性阶半范数与-os-增长
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

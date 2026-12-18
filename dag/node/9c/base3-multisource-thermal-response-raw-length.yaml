@@ -1,0 +1,21 @@
+id: base3-multisource-thermal-response-raw-length
+kind: conclusion
+title: Raw noisy Fisher lower bound for two lobes
+claim: For the fixed smooth source consisting of two distant reflected lobes under actual native compensation, observe both lobes with fixed Gaussian noise ε>0. At every sufficiently large real N, either D_{N,0}>d_* or ∫₀¹√I_vec,ε(t)dt≥1/[8√3(1+2ε²)]. The second alternative holds whenever D_{N,0}≤d_*. Source, record, cooling region, time and noise are fixed independently of N; the lower bound detects covariance change.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/multisource-thermal-response.md#raw-noisy-fisher-lower-bound
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#actual-normalization
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/multisource-thermal-response.md#actual-path-and-probe
+  note: 原真实 compensation。
+- type: use
+  target_id: base3-compensated-endpoint-polynomial
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/multisource-thermal-response.md#actual-path-and-probe
+  note: 原 polynomial deficit transfer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

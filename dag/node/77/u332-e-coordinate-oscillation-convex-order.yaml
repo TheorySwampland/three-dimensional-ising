@@ -1,0 +1,18 @@
+id: u332-e-coordinate-oscillation-convex-order
+kind: conclusion
+title: Coordinate oscillations convexly dominate every odd spin function
+claim: In a finite zero-field ferromagnetic Ising model, let a_i be the half coordinate oscillations of a real spin function F and H_F=Σ_i a_iσ_i. If F is odd, EΦ(F)≤EΦ(H_F) for every finite convex Φ, hence E|F|^(2m)≤(2m−1)!!(Var H_F)^m and Ee^(sF)≤exp(s²Var H_F/2). For arbitrary centered F, the replica comparison gives Ee^[s(F−EF)]≤(Ee^(sH_F))²≤exp(s²Var H_F). F need not be monotone, and no absolute Walsh-coefficient sum is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md#1-finite-volume-theorem
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lipschitz-moments-source-audit.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lipschitz-moments-full-sequence.md
+  note: The recorded audit covers the final odd convex-order theorem, exact pairing constants, the centered replica extension, and the incorporated finite-chain update clarification.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

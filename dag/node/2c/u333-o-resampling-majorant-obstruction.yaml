@@ -1,0 +1,22 @@
+id: u333-o-resampling-majorant-obstruction
+kind: conclusion
+title: The existing source-sum and counting majorants cannot jointly certify resampling convergence
+claim: 'The Q false-negative mass satisfies $T_R(n)\le M_R/(n+1)$, $M_R=W_R^4/(c_RV_R^2)$. In the actual full-Gaussian model L12–13 give $M_RZ_R\ge cR^6/\lambda_R^3\ge c''>0$. Therefore no integer n_R makes both displayed majorants $n_RZ_R$ and $M_R/(n_R+1)$ vanish. This excludes that estimate combination only: it does not lower-bound the actual errors, the sharper $B_R^{coin}$, or the best common-kernel simulation error.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/likelihood-resampling-and-unpaid-small-probability-tail.md#4-exact-missing-tail-and-the-estimates-which-fail-to-pay-it
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-likelihood-resampling-and-unpaid-small-probability-tail.md
+  note: Complete review of the exact interpolation and unresolved quantitative boundary; no vanishing-error theorem is certified.
+relation_list:
+- type: rule_out
+  target_id: u333-o-small-conditional-source-tail-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/likelihood-resampling-and-unpaid-small-probability-tail.md#4-exact-missing-tail-and-the-estimates-which-fail-to-pay-it
+  note: Only the attempted two-sided convergence certificate from the two coarse majorants n_R Z_R and M_R/(n_R+1) is excluded; the actual input tail and sharper coin moment remain open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: astra-e-full-mask-residual-tail-interface
+kind: conclusion
+title: The complete raw-degree tail retains the full-mask residual response
+claim: For the original Gaussian-profile independent Bernoulli mask, the complete posterior tail is the nonnegative sum of actual raw-layer gains. With R_k=E_B[1_good Σ_{S⊆B,|S|=k}|E[(X−P_<k,B X)σ_S]|²], the adopted DS/FB bounds give Tail_d≤Cα³ε_NV_X+Σ_{k>d}c^(−k)R_k, charging bad masks once. The exact forced-tuple identity keeps the complete forced mask in both the residual and the good event. Fixed-scale finiteness does not supply a degree tail uniform in N.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/d8e193-all-degree-schur-intake-and-budget.md#3-an-exact-full-mask-tail-interface-with-no-hidden-mask-substitution
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-all-degree-schur-intake-and-budget.md#10-final-scope-decision
+  note: AB1–AB11 at frozen author SHA256 969f7d01b954d8e4c289685b22693e3d74cdc155963d7156a6cfc6cd670ca5fb; full-mask interface and finite dimer calibration. This matches the current source bytes.
+relation_list:
+- type: use
+  target_id: u333-fa-all-degree-schur
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/d8e193-all-degree-schur-intake-and-budget.md#3-an-exact-full-mask-tail-interface-with-no-hidden-mask-substitution
+  note: AB5 applies the adopted all-degree highest-layer coercivity to each complete residual layer.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/d8e193-all-degree-schur-intake-and-budget.md#3-an-exact-full-mask-tail-interface-with-no-hidden-mask-substitution
+  note: AB5 uses the FB12 exceptional-mask budget once for the entire tail.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: base-selected-coulomb-thermal-window
+kind: conclusion
+title: 选定 Coulomb 分支的扩大局部热稳定窗口
+claim: 二次增长选择序列的方差一非负体探针四阶亏损 u_N→0，固定宏观盒内减弱耦合：局部方差正损失 ε 要求 t_Nχ_N≥B^{-1}(√log(2/u_N)−L_ε)；在 c√log(2/u_N)/χ_N 的明确增长窗口内亏损与方差损失均趋零。固定 T/χ_N 的任意盒内减弱保留全部 Gaussian 场及混合矩。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#quantitative-local-thermal-stability
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#review
+relation_list:
+- type: use
+  target_id: base-adaptive-thermal-stability
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#quantitative-local-thermal-stability
+  note: 采用自适应稀释响应界。
+- type: use
+  target_id: base-current-holder-defect-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#quantitative-local-thermal-stability
+  note: 采用优化 current Hölder 比较。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#selected-scale-hypothesis
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-thermal-constraint.md#selected-scale-hypothesis
+  note: 特定二次增长选择序列的协方差平方包络。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

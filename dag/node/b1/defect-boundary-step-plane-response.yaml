@@ -1,0 +1,21 @@
+id: defect-boundary-step-plane-response
+kind: conclusion
+title: Integrated plane susceptibility of the folded twist
+claim: In the actual critical folded model, define 𝒳_r(u)=∑y,z∈ℤ Covνu(α_{r,y,0},α_{0,1,z}) for r≥0. Every covariance is nonnegative, and ∫₀¹𝒳_r(u)du≤g_r/β≤K_IR/[β(2r+1)], with β=βc and g_r=G_c(2r+1,0,0). This bounds the response at a specified distance from the branch plane after summing the entire transverse and longitudinal plane of probe positions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md#integrated-plane-susceptibility
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md
+  note: 采用该稿折叠半空间和 allocation FKG。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md
+  note: 采用 canonical signed state 的局部收敛。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: astra-l-gram-deletion-triangular-integral
+kind: conclusion
+title: A triangular-time bound for the actual Gram deletion cost
+claim: In the finite free zero-field model with q_iF_i≤w_i, retain the original full-root Gram law Π₀, both complete sourced-plus-vacuum components C,D and their common actual output. Put A_t[F]=E_Π₀E_Pt[R_C²R_D²F], L=A_t[1], M_r=A_t[(q(C)+q(D))ʳ] and D=A_t[||Δ_C||²_HS+||Δ_D||²_HS], with ρ≤1 the active covariance norm. GDB16 gives ∫₀ᵀ(T−t)D(t)dt ≤ L(T)−1+10ρ∫₀ᵀ(L(t)−1)dt+∫₀ᵀ[1+10ρ(T−t)]M₁(t)dt+½∫₀ᵀ(T−t)M₂(t)dt. No terminal score is an extra input. This controls PTF5’s nonnegative moving covariance cost, not a prescribed-time bound or PTF10’s inverse-Gram signed tensor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-gram-deletion-hessian-from-likelihood-moments.md#4-eliminate-the-terminal-score-using-the-original-likelihood-balance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-gram-deletion-hessian-from-likelihood-moments.md#1-exact-original-finite-objects
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p73-actual-gram-deletion-hessian-from-likelihood-moments.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-time-deletion-fee-attempt.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-gram-deletion-hessian-from-likelihood-moments.md#1-exact-original-finite-objects
+  note: GDB7 retains exactly PTF5’s original root/pair/output cost and normalization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

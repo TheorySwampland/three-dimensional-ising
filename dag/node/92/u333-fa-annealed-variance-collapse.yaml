@@ -1,0 +1,25 @@
+id: u333-fa-annealed-variance-collapse
+kind: conclusion
+title: Exact annealed variance identity and fourth-deficit bound
+claim: For a nonnegative source f, V_B(f) is the free deleted-domain variance and D_B(f) its fourth deficit. Under AV9 (0≤r_i=αq_i≤1 at every deletable site), the actual annealed mask law satisfies D_ann(f)=E_Π̂D_B(f)−3 Var_Π̂(V_B(f)) (AV14), and 0≤3 Var_Π̂(V_B(f))≤D_∅(f) (AV15). For a zero source all terms vanish. The variance here is under the annealed mask Π̂, not the original independent mask Π. On the original SQ Gaussian-source normalization this yields Var_Π̂(V_B/V_R)≤2δ_R/3, uniformly on fixed bounded-dose intervals; the reflected cross-covariance also has the stated O(δ_R) fluctuation bound. AV22–AV23 show equivalence of the independent and annealed screen’s scale-first large-dose zero-tail conditions, while neither condition is proved. Vanishing fluctuation is not vanishing mean.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-vacancy-comparison-and-variance-collapse.md#3-the-fourth-clock-input-and-the-exact-variance-identity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-annealed-vacancy-comparison-and-variance-collapse.md
+relation_list:
+- type: use
+  target_id: u333-fa-annealed-vacancy-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-vacancy-comparison-and-variance-collapse.md#3-the-fourth-clock-input-and-the-exact-variance-identity
+  note: 精确双自旋铁磁表示及条件删域 law。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-vacancy-comparison-and-variance-collapse.md#3-the-fourth-clock-input-and-the-exact-variance-identity
+  note: 明确采用 defect unit 的 CLK16 第四 Ursell 耦合单调（来源审查包 §说明）；不使用一般高阶单调。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

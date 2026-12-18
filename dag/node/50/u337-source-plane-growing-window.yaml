@@ -1,0 +1,33 @@
+id: u337-source-plane-growing-window
+kind: conclusion
+title: A growing physical window reconstructs the source plane law
+claim: Under H2 with 1/2<Delta<1 and a fixed nonzero nonnegative smooth compact upper source w_(a,x)=c a^(3-Delta)f(ax), choose r>(1-Delta)/(2Delta-1), R_a=a^-r and A_a={i in P:|ai|<=R_a}. With gamma=2Delta-2+r(4Delta-2)>0, the complement cost is O(a^gamma). The likelihood residual has squared L^2 norm at most C a^gamma log(e/a), and its fixed finite Lp norms and the source-plane total-variation reconstruction error are at most C a^(gamma/2)sqrt(log(e/a)). These are all-real-mesh bounds, without recovery from a fixed macroscopic radius.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#93-a-polynomially-growing-physical-window-reconstructs-the-full-source-plane-law
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-sparse-source-likelihood.md
+relation_list:
+- type: use
+  target_id: u337-source-plane-complement-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#93-a-polynomially-growing-physical-window-reconstructs-the-full-source-plane-law
+  note: §8 将整记录剪裁界用于可数补集，§9.3 用平面尾求和。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#93-a-polynomially-growing-physical-window-reconstructs-the-full-source-plane-law
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#9-h2-consequences-sparse-records-and-a-growing-reconstruction-window
+  note: SSL46 明确采用 BS7–8/16：H2 支付全方向点态包络。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-source-likelihood.md#9-h2-consequences-sparse-records-and-a-growing-reconstruction-window
+  note: SSL46 明确采用 WC23–26：全 Schwartz 附着卷积上界，随后§9.3求补集尾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u333-fq-quadratic-annular-comparison
+kind: conclusion
+title: A quadratic annular comparison for moving one current source
+claim: For the critical three-dimensional infinite-volume free currents, fix x,x′∈Λ_n, p∉Λ_N, m≥2dn, M≥2m and N≥2dM, and choose L separated regular dyadic radii as in (2). Then ‖μ_xp|𝓔_N−μ_x′p|𝓔_N‖TV≤C[|x−x′|/m+1/L+ρ_M(N)/g_*(M)], uniformly over p∉Λ_N. The observed exterior includes edges crossing the boundary. Moreover, ρ_M(N)≤π_FK(M,N)/g_*(M), and ρ_M(N)→0 for each fixed M.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md#1-statement-and-notation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-port-annealed-annular-response.md#7-the-retained-exterior-tail-and-why-the-hardy-lower-bound-does-not-close-it
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-annular-source-comparison.md
+relation_list:
+- type: use
+  target_location: https://arxiv.org/html/2406.15243v1#S5
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md#1-statement-and-notation
+  note: 原稿采用 Panis 正则尺度。
+- type: use
+  target_location: https://arxiv.org/html/1912.07973v4
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md#1-statement-and-notation
+  note: 采用 ADC 附录 component-record 与双源连接输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

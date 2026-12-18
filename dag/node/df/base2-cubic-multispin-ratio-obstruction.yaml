@@ -1,0 +1,21 @@
+id: base2-cubic-multispin-ratio-obstruction
+kind: conclusion
+title: A homogeneous cubic subgraph defeats the minimum pair-ratio bound
+claim: Take three length-four paths from o=(0,0,0) to x=(2,0,0) through rows y=1, y=−1 and z=1, and let B contain the three final vertices before x. At any homogeneous K>0, set t=tanh K, a=t³,b=t, α=a(1−b²)/(1−a²b²), β=b(1−a²)/(1−a²b²), r=β/α>1, g=tanh(3atanh(ab)) and φ(s)=(g+s)/(1+gs). Every pair ratio G(x,b)/G(o,b) equals φ(r), while 〈σ_xσ_B〉/〈σ_oσ_B〉=φ((3r+r³)/(1+3r²))<φ(r). Hence the proposed lower bound by the minimum pair ratio fails, including at K=β_c. The graph is a proper homogeneous cubic subgraph; this does not refute a fresh full-ball growth estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#tenth-research-batch
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#tenth-research-batch
+  note: The paragraph explicitly says the calculation was independently checked by a route reviewer and the coordinator.
+relation_list:
+- type: refer
+  target_id: base2-exposed-boundary-parity-total-law
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#tenth-research-batch
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

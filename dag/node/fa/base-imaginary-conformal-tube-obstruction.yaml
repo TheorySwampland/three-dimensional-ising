@@ -1,0 +1,22 @@
+id: base-imaginary-conformal-tube-obstruction
+kind: conclusion
+title: Imaginary special-conformal flow leaves every strict ordered round tube
+claim: An individual positive-time point stays in the positive round tube under imaginary special conformal flow, but any pair of distinct positive-time points reaches a parameter where its difference belongs to no strict ordered round tube for any real time axis. Equations (23)–(27) give the explicit parameter and negative complex bilinear square. This obstructs transporting the ordered cluster vectors globally along that flow; it is not a counterexample to conformal covariance and does not rule out a larger analytic continuation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#conformal-flow-limitation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#review
+  note: The conformal-flow limitation (23)–(27) received complete written reviews covering the individual-point margin, universal pair parameter, negative bilinear square and obstruction for every real time normal.
+relation_list:
+- type: rule_out
+  target_id: base-gap-signed-special-conformal-response
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#conformal-flow-limitation
+  note: Rules out global transport of the existing ordered cluster vectors along imaginary special conformal flow as the direct extension of rotational induction; it does not rule out larger continuation or other conformal arguments.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

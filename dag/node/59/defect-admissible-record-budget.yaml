@@ -1,0 +1,26 @@
+id: defect-admissible-record-budget
+kind: conclusion
+title: Actual critical-scale bound for complete successful records
+claim: |-
+  At β=βc, suppose all four source supports lie in a region of diameter at most C₀R in the maximum norm and the first pair is separated by at least ρR in the ℓ¹ metric, with ρ>0 fixed. In every sufficiently large free box, max_h PΛ(Txy=h | Axy) ≤ CR²e^(−ρkβcR), HΛ(Txy | Axy) ≥ ρkβcR−2log R−C, P¹²,⁺(𝒦) ≤ CNR²e^(−ρkβcR), and |DΛ(𝒦)| ≤ CNR⁴e^(−ρkβcR), where N is the weighted record budget or its seed average. The first two bounds fix the first source pair and policy parameters; the last two retain the four-profile weighting. In particular N_R=e^o(R) implies a vanishing selected signed contribution.
+
+  For the actual deficit, |D_Λ(𝒦)|/δ_Λ≤C N R⁶e^(−ρk_(β_c)R); a randomized policy uses its averaged budget. Thus subexponential weighted record families capture a vanishing fraction of the actual positive deficit, even if that complete deficit itself tends to zero. This necessary enumeration budget does not prevent implicit summation of exponentially many histories or bound common-normalizer ensembles.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/admissible-transcript-budget.md#actual-critical-scale-bound
+- research/critical-3d-ising-conformal-limit-defect/work/admissible-transcript-budget.md#fraction-of-the-actual-deficit
+- research/critical-3d-ising-conformal-limit-defect/work/admissible-transcript-budget.md#conditional-law-and-scope
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/admissible-transcript-mass-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-localization.md#statement
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/admissible-transcript-budget.md
+  note: 实际亏损占比使用源星下界；式 (18) 保留并消去两个原配对归一化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

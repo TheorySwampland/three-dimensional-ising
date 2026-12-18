@@ -1,0 +1,26 @@
+id: u332-e-fixed-odd-strong-field-own-normalization
+kind: conclusion
+title: Fixed local odd residuals vanish in strong S′ and preserve their own normalized family
+claim: For a fixed real local odd F in the original critical state, the residual b_NΣ_x[τ_xF−L(F)σ_x]f(x/N) vanishes for every Schwartz f in every finite Lp and all fixed mixed moments, and the residual random distribution converges to zero in strong S′ along all real N. If L(F)≠0, the positive normalizer from F’s own reference-probe variance equals b_N/|L(F)|(1+o(1)); its normalized fields have the same asymptotic family as sgn(L(F))X_N. If L(F)=0, only disappearance at the spin normalization is asserted. Local support stays fixed, and neither a unique spin limit nor a pure-power amplitude follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#strong-distribution-convergence-and-normalization-independence
+topic_list:
+- local-projection
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-odd-field-projection.md
+  - research/critical-3d-ising-conformal-limit-2/msg/local-odd-field-adoption-review.md#residual-field
+  note: The review explicitly checks the strong-dual and own-variance extension in §10, in addition to the full-scale finite-Lp conclusion. The adoption credits the older plain-unit core projection and explicitly checks the peer strong-S-prime/own-normalization extension; it is not merged with all-local even-observable projection.
+relation_list:
+- type: use
+  target_id: base-local-odd-correlation-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#10-every-fixed-local-odd-field-has-the-same-normalized-scaling-family
+- type: refer
+  target_id: base-local-odd-bulk-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#strong-distribution-convergence-and-normalization-independence
+  note: The existing record gives fixed-test Lp and subsequential joint transfer; this records the strong-distribution and own-normalizer extension.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

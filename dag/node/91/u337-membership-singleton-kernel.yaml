@@ -1,0 +1,25 @@
+id: u337-membership-singleton-kernel
+kind: conclusion
+title: The all-exterior singleton membership formula
+claim: The singleton insertion probability is p_x(eta)=A_q(eta)/[A_q(eta)+A_t(eta)], where A_q and A_t are the canonical free cavity expectations of the cosh of the appropriate doubled neighbor field. Agreement insertion next to the plane retains its plane neighbor; disagreement insertion has none. For every exterior, epsilon_beta<=p_x<=1-epsilon_beta with epsilon_beta=sech^2(6beta)/2, and p_x is increasing in exterior membership. This is the existing DR finite-energy constant with an explicit exterior kernel.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#5-the-singleton-formula-order-and-the-old-finite-energy-constant
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-specification.md
+relation_list:
+- type: use
+  target_id: u337-physical-membership-specification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#5-the-singleton-formula-order-and-the-old-finite-energy-constant
+  note: 单点化实际有限插入公式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#21-physical-finite-energy-makes-every-reveal-nondegenerate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#5-the-singleton-formula-order-and-the-old-finite-energy-constant
+  note: DS18 明确沿用 DR13–14 的 finite-energy 常数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

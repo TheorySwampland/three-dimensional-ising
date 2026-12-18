@@ -1,0 +1,25 @@
+id: u3310-one-positive-probe-gaussian-field
+kind: conclusion
+title: One positive probe characterizes same-mesh Gaussian field approximation
+claim: Under M0 on the original mesh set, vanishing fourth deficit d_a of one fixed everywhere-positive Schwartz probe is equivalent to same-mesh Wick approximation of all fixed real Schwartz mixed moments, locally uniform entire finite-source generating-function approximation with all fixed derivatives, and bounded-Lipschitz convergence to Gaussian comparison laws with the original covariance in the fixed space E=H_{3,s+1}*, s>3. No covariance limit is assumed. Every existing non-Gaussian limiting field then has strictly positive fourth deficit on every such probe; no probe-uniform lower bound is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md#6-equivalent-criteria-and-the-exact-non-gaussian-converse
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion-review.md
+relation_list:
+- type: use
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md#1-original-state-meshes-and-the-one-probe-deficit
+  note: LY3 explicitly uses the already proved M9/M15/M16 moment and source bounds.
+- type: use
+  target_location: https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md#2-classical-scalar-input-with-the-infinite-state-passage
+  note: The scalar Lee–Yang product and Gaussian classification are explicitly attributed to Newman N75, Theorem 1 and Proposition 2.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

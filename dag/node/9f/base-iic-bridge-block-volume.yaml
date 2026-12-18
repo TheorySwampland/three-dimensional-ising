@@ -1,0 +1,30 @@
+id: base-iic-bridge-block-volume
+kind: conclusion
+title: 两端桥块的精确体积偏置恒等式
+claim: (H) 与两端情形下，分离桥组成双向无限链，去桥块有限。若邻根避让为 θ>0、b=6sinh(2β_c)θ，桥端加权律 ν 满足 Eν|S|=2/b，而原根律 Eμ|S|=(b/2)Eν|S|²。有限端加权一阶矩不提供原根一阶矩。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#exact-block-volume-identity
+- research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#separating-bridge-structure
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#verification
+relation_list:
+- type: use
+  target_id: base-iic-support-mass-transport
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#exact-block-volume-identity
+  note: 采用支持质量传输。
+- type: use
+  target_id: base-iic-end-dichotomy
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#exact-block-volume-identity
+  note: 采用两端替代与有限编辑尾事件。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#exact-block-volume-identity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#exact-block-volume-identity
+  note: 双侧幂律 (H) 与两端替代。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,18 @@
+id: u335-r-actual-density-hermite-residual
+kind: conclusion
+title: The residual numerator has a convergent Hermite expansion with the actual density retained
+claim: For the finite original Gaussian observation Y_T=√Ts+G, put b_T=(I+TA)⁻¹E[Xs], Z_T=X−Tb_T·s, d_T=E exp(√Ty·s−TQ/2), and r_T=n_T−√T(b_T·y)d_T. Then N_X(T)=∫φr_T²/d_T. In L²(φ), r_T=Σ_(odd k≥3)T^(k/2)S_k(Z_T):H_k/k!, where S_k is the original raw-moment Stein defect; Parseval gives ΣT^k||S_k||²/k!. S₃ is κ₄, but k≥5 coefficients are not single higher cumulants. The series is in Hermite degree at fixed T, not a time-Taylor series. Under adaptation Z_T remains in [(1−T)w,w] for 0≤T≤1; the exact algebra holds at every finite T≥0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary.md#2-exact-actual-density-numerator
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/hermite-residual-vacuum-boundary.md#4-the-exact-residual-coefficients
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-hermite-residual-vacuum-boundary.md
+  note: The complete HV review passes the finite L² expansion and density denominator, with no full-observation or infinite-volume extension.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

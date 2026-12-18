@@ -1,0 +1,21 @@
+id: u337-e-critical-tilt-floor
+kind: conclusion
+title: 临界二次倾斜制造至少12/25的四阶亏损
+claim: 非恒定非负 Ising 源在原律方差一规范下作 dP_s∝exp(sX²/2)dP0。若0<D0≤4/3，LYS3 给 D_s≥D0/[1−s(1−r0)(1−3r0/2)]²，r0=√(D0/3)，0≤s≤1；D0≥4/3 则全 s 保持≥4/3。故 D1≥12/25；s<1 时另有 D_s≤D0/(1−s)² 与远离 crossover 的渐近等式。锐性限实际 Lee–Yang 概率类，不声称有限 Ising 图锐；这是改变后的 law。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lee-yang-spectrum.md#1-result-and-its-direction
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-lee-yang-spectrum.md
+relation_list:
+- type: use
+  target_id: u337-e-critical-tilt
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lee-yang-spectrum.md#1-result-and-its-direction
+  note: 采用原 canonical-product / quadratic tilt 界作为比较输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: astra-l-rare-tail-marked-finite-budget
+kind: conclusion
+title: Common overshoot is exponentially paid and the rare overshoot is finite
+claim: TP17 pays the common-answer overshoot by Ω_A,c(K)≤2Γ(A)e^(−K). The path-uniform guarded ceiling B_xy=1/[ρG₀(x,y)²] gives Ω_A,r(K)≤∫_A[log(B_xy/Λ)]₊dΓ. Consequently TP27 bounds T_A(K) by Γ(A)(1+logΛ), that marked integral and 2Γ(A)e^(−K). At each real fixed Gaussian width, ∫logB dΓ≤c log(1/ρ)+4log(1/t)W_R³M₁,R/V²<∞. No terminal-detour moment or IP-H premise is needed for finiteness. This resolves the earlier overshoot-integrability issue without proving a sublogarithmic scale rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-rare-answer-tail-information.md#4-the-common-answer-terminal-overshoot-is-actually-paid
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-rare-answer-tail-information.md#6-roots-reverse-gks-bound-and-the-finite-marked-overshoot-budget
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p32-guarded-information.md
+  note: 'P32 TP v2: common-answer payment, marked rare-answer envelope and fixed-scale finiteness.'
+relation_list:
+- type: use
+  target_id: astra-l-rare-tail-tangent-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-rare-answer-tail-information.md#4-the-common-answer-terminal-overshoot-is-actually-paid
+- type: use
+  target_id: astra-l-guarded-marked-likelihood-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-rare-answer-tail-information.md#6-roots-reverse-gks-bound-and-the-finite-marked-overshoot-budget
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

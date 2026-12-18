@@ -1,0 +1,33 @@
+id: u336-current-fk-critical-completion
+kind: conclusion
+title: Critical current tail transfer at fixed source scale
+claim: For a fixed finite vertex set T, (F18) bounds the probability that a component of the original critical sourced-plus-vacuum support from T leaves B_L by √(3−2δ_c) B_c(E_{T,L})^(1/2). The same right side bounds the finite-box limsup and tends to zero as L→∞. Every component of the original critical support is therefore finite almost surely. The source w is fixed in the outer-box limit; no uniform tail decay rate for a growing source scale is obtained. The complete components needed by each fixed finite root set and the original marks converge in total variation on the countable record space, including both integer-current records on their internal edges (F19). Coloring the actual infinite critical components then gives Law(q)=m mu and Law(q|S=±)=f mu,g mu (F20).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#7-a-source-uniform-tail-transfer-at-fixed-source-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#8-complete-current-component-total-variation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#9-actual-infinite-component-coloring-and-fk-output
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md
+relation_list:
+- type: use
+  target_id: u336-hidden-mark-current-fk-output
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#7-a-source-uniform-tail-transfer-at-fixed-source-scale
+- type: use
+  target_id: u336-fk-forced-source-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#7-a-source-uniform-tail-transfer-at-fixed-source-scale
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#5-the-frozen-critical-fk-input
+  note: 采用实际 colored-FK 非渗流与固定根完整记录收敛。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#11-scope-and-remaining-obstruction
+  note: 原文明确 FE/ID 有更广既有定性结论；这里是独立重构，非采用 FE 证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

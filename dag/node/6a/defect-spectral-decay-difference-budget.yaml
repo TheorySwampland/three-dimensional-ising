@@ -1,0 +1,22 @@
+id: defect-spectral-decay-difference-budget
+kind: conclusion
+title: A reciprocal covariance bound controls endpoint mass, differences and line averages
+claim: Suppose C_F(n)=∫_[0,1]λⁿdρ_F(λ)≤K_F/n for n≥1. Then ρ_F([1−ε,1])≤8K_Fε for 0<ε≤1/2, and the E=−log λ pushforward satisfies ν_F([0,ε])≤2eK_Fε for 0<ε≤1. For every integer k≥1 and n≥2, 0≤(−1)^kΔ^kC_F(n)≤3K_F(2k)^k n^(−k−1). A stationary line average obeys Var(F̄_N)≤[C_F(0)+2K_F(1+log N)]/N. The source applies these bounds to fixed local probes with the actual positive longitudinal spectral representation. They assert cumulative mass, not a bounded spectral density, gap, nonzero endpoint mass or summable susceptibility.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/spectral-rate-check.md#spectral-endpoint
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/spectral-rate-check.md#independent-check
+  note: A targeted independent written-note review covers both spectral endpoint constants, the finite-difference bound and the line-average variance bound.
+relation_list:
+- type: use
+  target_id: defect-signed-local-probe-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/spectral-rate-check.md#local-observable
+  note: The application to actual fixed local probes uses the explicit Walsh covariance bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

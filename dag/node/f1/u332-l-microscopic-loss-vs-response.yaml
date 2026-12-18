@@ -1,0 +1,21 @@
+id: u332-l-microscopic-loss-vs-response
+kind: conclusion
+title: The true microscopic inverse cost can be much smaller
+claim: Define F₀(R,s)=Σ_x w_R(x)G_(β_R(s))(0,x)≥1. For every sampled complete component C containing 0, Δ_(β,C)(w_R)≥2F₀(R,s)−1≥F₀(R,s) (MO21). For a fixed finite endpoint set A, ν(1_{y∈A}r^(−1/2))≤[√C_R/(λ_R√(2F₀−1))]Σ_(y∈A)G_β(0,y) (MO22). Since F₀(R,s)→∞, this is smaller than the response-integral scale √C_R/λ_R by a factor tending to zero; it does not assert that MO22 tends to zero. On the genuine microscopic component C={0}, the all-amplitude Gaussian lower ratio can lose an unbounded factor (MO24).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md#6-the-true-microscopic-inverse-cost-can-be-much-smaller
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-actual-localized-response-microscopic-obstruction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md#6-the-true-microscopic-inverse-cost-can-be-much-smaller
+  note: 采用 EFNR22 的完整有序对损失恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: u336-bounded-cycle-rank-mass
+kind: conclusion
+title: Bounded block cycle rank limits free covariance and native mass
+claim: For a nearest-neighbor free zero-field graph in Z^d with 0≤J_e≤J_* and cycle rank at most k in every block of every finite subgraph, G_T(x,y)≤exp(−c_k d_T(x,y)). Every real source has variance at most S_d(c_k)Σf²≤L(d,J_*)(k+1)^dΣf² (KR3–5). Countable graphs use the specified canonical free state. The class allows arbitrarily many blocks and cycles in total. For actual ordinary critical disagreement domains in Z³, (k_R+1)³/Λ_R→0, or expected cubic rank cost o(Λ_R), forces vanishing retained Gaussian fraction; a nonnegative retained-variance family with a fixed positive fraction must pay EΣ_h a_h(K_h+1)³≥cΛ_R/L_β (KR25–27).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-cycle-rank/bounded-block-cycle-rank-native-mass.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch32-cycle-rank/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-cycle-rank/bounded-block-cycle-rank-native-mass.md
+  note: KR18 使用 GS 实际条件 native 扇区与全 native 方差 C_R/2。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-susceptibility-amplitude.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-cycle-rank/bounded-block-cycle-rank-native-mass.md
+  note: §4 采用 SL5 的临界 susceptibility 发散以得到固定 rank 的消失。
+- type: refer
+  target_id: u336-cactus-mass-ceiling
+  note: cactus 是 k=1 特例，保留其更精确旧常数；KR 扩展到受控重叠环。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

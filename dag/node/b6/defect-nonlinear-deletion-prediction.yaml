@@ -1,0 +1,27 @@
+id: defect-nonlinear-deletion-prediction
+kind: conclusion
+title: Nonlinear deletion bound
+claim: |-
+  In a finite zero-field Ising graph G with finite nonnegative couplings, fix B⊂V(G) and x,y∉B. Define m_x^B=E_G[σ_x|σ_B] and P_B^G(x,y)=Cov_G(m_x^B,m_y^B). Then 0≤G_G(x,y)−G_{G∖B}(x,y)≤P_B^G(x,y)≤G_G(x,y). This is entrywise and does not assert that the deletion-difference matrix is positive semidefinite. Separately, the covariance kernel of the conditional expectation satisfies 0≼P_B^G≼G_G.
+
+  For every ordering B={b₁,…,b_n}, P_B^G(x,y)≤Σ_jG_(G∖B_<j)(x,b_j)G_(G∖B_<j)(y,b_j). If K is the Gram matrix of every odd boundary monomial and v_x(I)=〈σ_xσ_I〉, then P_B^G(x,y)=v_xᵀK^(−1)v_y. At fixed finite B, (1)–(4) pass to the prescribed critical free state; no uniform inverse bound for growing B is assumed. The resulting optimized prediction separator cost bounds the baseline vacuum deletion mean and enters the fixed-R,W,τ original stopping-entropy lower certificate (8).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-deletion.md#nonlinear-deletion-bound
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-deletion.md#sequential-boundary-revelation
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-deletion.md#exact-finite-moment-formula
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-deletion.md#improved-critical-stopping-cost
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/boundary-prediction-deletion-review.md
+relation_list:
+- type: use
+  target_id: defect-charge-stopping-core
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-deletion.md
+  note: 临界费用使用原 charge-stopping 记录。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

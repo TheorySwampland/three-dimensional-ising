@@ -1,0 +1,23 @@
+id: u3310-star-thermal-deletion-comparability
+kind: conclusion
+title: 原临界星热导数与单点删点响应有严格双边常数
+claim: 在有限零场铁磁底图 K 上加入新点 v 及至多六条相同耦合 s 的星边，固定非负源 z 且 z_v=0，记 δ(s)=⟨U_z²⟩_(H_s)−⟨U_z²⟩_K。取 t=tanhβ_c，q_j(t)=[(1+t)^j+(1−t)^j]/2，则 L_βδ(β_c)≤δ′(β_c)≤U_βδ(β_c)，L_β=2(1−t²)^5/(tq₆q₄)>0，U_β=4(1−t²)/t。固定一颗星的有限多项式及 ℓ¹ 源极限把结论传到原格点任意诱导域；这里是局部星参数导数，不是无限整体温度导数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp1-有限星耦合的精确代数
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp5-原临界处的统一双边常数
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp6-无限图是有限局部扰动不能偷换-bulk-导数
+source_label: TP1
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch46-star-thermal-ri-positive-budget-review.md
+relation_list:
+- type: use
+  target_id: u3310-even-product-pair-covariance-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp2-偶星协方差的有限证明与次数控制
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

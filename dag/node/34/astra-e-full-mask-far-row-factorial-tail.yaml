@@ -1,0 +1,21 @@
+id: astra-e-full-mask-far-row-factorial-tail
+kind: conclusion
+title: Every far observation row has a strength-uniform quadratic tail
+claim: For the prescribed critical free law, w_x=exp(−|x|²/(2N²)), W_N=Σw_x, λ_N=Σw_xG(x), and independent mask π_x=(αw_x/λ_N)/(1+αw_x/λ_N). Retain W_N≤CN³, λ_N≥cN^(4/3), G*w≤λ_N, G(x)≤K/(1+||x||∞) and off-diagonal G≤1−η. Take L=⌈N^(1/12)⌉, h=η/4 and 0<α≤α₀≤η/[16(exp(1)−1)]. For Z_z=Σ_{||x−z||∞>L}ξ_xG(z−x), P(Z_z>h|ξ_z=1)=P(Z_z>h)≤C(αL)²exp(−cL), uniformly in roots and finite observation restrictions on one common sufficiently large real-N tail. There is no lower restriction on α.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md#2-the-original-gaussian-bulk-mask
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-full-mask-far-row-factorial-budget.md
+  note: Independent non-author review passes FB1–FB14 on the matching frozen manuscript, with the original mask, hypotheses and ordered limits. It does not approve removal of the separate good-mask α²N/λ term or a complete nonlinear-posterior bound.
+relation_list:
+- type: use
+  target_id: astra-e-bernoulli-factorial-tail-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md#2-the-original-gaussian-bulk-mask
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

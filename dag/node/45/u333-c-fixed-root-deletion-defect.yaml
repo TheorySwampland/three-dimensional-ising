@@ -1,0 +1,25 @@
+id: u333-c-fixed-root-deletion-defect
+kind: conclusion
+title: The original Gaussian defect controls rooted block deletion loss
+claim: For a model constant $D<\infty$, $E_{\mathbb P_R}[(V_B-G_{C^c}(b_R,b_R))/V_B]\le D\delta_R$ (RBC14). This is an estimate in the fixed-root block-endpoint single-current law. The defect on the right remains that of the original full Gaussian source; no new block defect or conditional variance normalization is inserted. Combining with containment gives a common event of probability at least $\max\{0,1-A/c-D\delta_R/\varepsilon\}$. On a specified deficit-collapse family, choosing $\varepsilon=\sqrt{\delta_R}$ gives a joint positive-probability event, but does not pay the actual exterior-FK attachment exponential in RBC17.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-root-block-current-confinement-and-response.md#4-the-original-gaussian-defect-controls-the-rooted-block-deletion-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-root-block-current-confinement-and-response.md#5-a-common-positive-probability-event-and-its-limit-order
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-root-block-current-confinement-and-response.md#6-the-exterior-attachment-remains-a-separate-requirement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-root-block-current-confinement-and-response.md
+relation_list:
+- type: use
+  target_id: u333-c-actual-current-deletion-square
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-root-block-current-confinement-and-response.md#4-the-original-gaussian-defect-controls-the-rooted-block-deletion-loss
+- type: use
+  target_id: u333-c-fixed-root-current-containment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-root-block-current-confinement-and-response.md#5-a-common-positive-probability-event-and-its-limit-order
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

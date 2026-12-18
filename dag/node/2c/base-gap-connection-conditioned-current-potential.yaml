@@ -1,0 +1,17 @@
+id: base-gap-connection-conditioned-current-potential
+kind: question
+title: A connection-conditioned exponential budget for the explored current component
+claim: Control E_{Q_K^E} exp(2V_K(C;q)) at the macroscopic thermal scales of interest, with the actual four-source connection-conditioned root-component law retained. Here V_K(C;q)=Σ_{e={a,b}}q_e min{G_K(a,b),Σ_{u∈C}G_K(a,u)G_K(b,u)}. An unconditioned occupation bound does not pay this expectation. A smaller exploration would instead need its residual source partitions controlled, or additional cancellation specific to the connection event.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-exploration-likelihood.md#remaining-estimate-and-review
+topic_list:
+- current
+relation_list:
+- type: refer
+  target_id: base-root-defect-score-potential
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-exploration-likelihood.md#remaining-estimate-and-review
+  note: The final section identifies the unpaid conditional exponential moment behind the component-potential comparison.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

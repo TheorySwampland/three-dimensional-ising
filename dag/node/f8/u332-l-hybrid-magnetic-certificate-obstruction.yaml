@@ -1,0 +1,21 @@
+id: u332-l-hybrid-magnetic-certificate-obstruction
+kind: conclusion
+title: The explicit hybrid relaxation has an optimization obstruction
+claim: At δ=δ_R∈(0,1/4], the actual test amplitude u=δ⁻¹ᐟ² and fixed s, the explicit five-fee relaxation B_(n,m)(u) in GT23 satisfies B_(n,m)(δ⁻¹ᐟ²)≥c_s(K/λ)¹ᐟ⁵≥c′_sR¹ᐟ⁵ for every legal integer 1≤n≤m (GT28). The bound already holds after allowing positive real n. If its head fee is capped by D, or the entire expression is minimized with D, a fixed positive floor min{c′_sR¹ᐟ⁵,1/(s+4/3)} remains. This excludes optimizing just n,m after replacing the actual head by An²/λ, the restricted weighted inverse by the whole EG budget, and the cardinality factor by its displayed upper bound. It is not a lower bound on the actual remainder or response and does not exclude retaining smaller actual quantities or stronger geometry.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md#7-the-explicit-hybrid-relaxation-has-an-optimization-obstruction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-component-small-loss-and-finite-amplitude-hybrid.md
+relation_list:
+- type: rule_out
+  target_id: u332-l-gap-hybrid-actual-tail-costs
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md#7-the-explicit-hybrid-relaxation-has-an-optimization-obstruction
+  note: Rules out only optimizing n,m in the five displayed elementary fees after the actual head/restricted inverse/cardinality terms have been relaxed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u337-physical-rung-signed-interface
+kind: conclusion
+title: The signed average in the original q-source law
+claim: For the original whole-plane conditional variance v_w and nonnegative plane source square T_ℓ², B_(T_ℓ²)=2z_w E_(π_w)[d_(T_ℓ²)−c_(T_ℓ²)]. The normalized comparison is B_(T_ℓ²)/(2z_wz_ℓ)≥max{0,E_(π_w)[𝒫_C^del(ℓ)−𝒰_C(ℓ)]/z_ℓ}. The factor 2 and both source normalizers remain unchanged. The maximum with zero uses the averaged CC sign only after the full expectation. Taking the positive part inside the expectation, dropping negative clusters, or replacing the complete π_w by a geometric conditional prior is not justified; no pointwise d_C≥c_C is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/finite-rung-compensation.md#8-the-signed-average-in-the-original-q-source-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-finite-rung-compensation.md
+relation_list:
+- type: use
+  target_id: u337-finite-rung-full-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/finite-rung-compensation.md#8-the-signed-average-in-the-original-q-source-law
+  note: FRC32 用全补偿上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/finite-rung-compensation.md#8-the-signed-average-in-the-original-q-source-law
+  note: FCS4/17、15–16、20–22 给完整分量先验、实际孔洞加反射边外部律及有符号响应。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/finite-rung-compensation.md#8-the-signed-average-in-the-original-q-source-law
+  note: §7 逐项复现并采用 GR42 几何删除证书，保留全部标签。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

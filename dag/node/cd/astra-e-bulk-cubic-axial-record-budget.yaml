@@ -1,0 +1,34 @@
+id: astra-e-bulk-cubic-axial-record-budget
+kind: conclusion
+title: The complete bulk cubic budget on axial regular scales
+claim: For the original critical Gaussian-weighted independent bulk mask, take the axial scale set satisfying H_m/H_N≤C_H√(m/N), H_n=Σ_{k≤n}(k+2)G(ke₁). For the Gaussian target or any fixed nonzero nonnegative compact smooth f, the complete cubic gain obeys 0≤Δ^f_{N,α}/(α³V_{f,N})≤C_f(δ_{f,N}^{2/3}+N^(−1)) for all sufficiently large N in this set and every 0<α≤α₀. This scale set is not identified with or intersected with the different susceptibility-record set.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md#1-original-objects-and-the-new-scale-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-bulk-cubic-budget-on-plane-records.md
+  note: BR1–BR19; complete cubic projection, original mask, and selected scales.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md#1-original-objects-and-the-new-scale-statement
+  note: BR18 使用原 FB bad-mask 概率与独立完整回归。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md#1-original-objects-and-the-new-scale-statement
+  note: 继承目标转换/全强度 bookkeeping，并在新 envelope 重算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md#9-exact-adopted-scope-and-source-identities
+  note: 仅 RC endpoint scale condition，不采用 plane optimizer。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md#9-exact-adopted-scope-and-source-identities
+  note: 仅 PL 的 H_n≥c√n。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

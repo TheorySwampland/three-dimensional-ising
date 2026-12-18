@@ -1,0 +1,33 @@
+id: u333-fi-log-growing-source-iic
+kind: conclusion
+title: A current IIC limit with a logarithmically growing number of remote sources
+claim: In the critical free nearest-neighbor Ising state on $\mathbb Z^3$, for fixed $0<\delta<1/108$, $n\le N^\delta$, $u\in\Lambda_n$ and any finite odd set $P\subset\Lambda_N^c$ of size $k$, the TV distance between the complete local integer-current law of $\mu_{\{u\}\cup P}$ and $\mu_{u\infty}$ is at most $\min\{1,C_\delta[\sqrt{k/\log N}+k^2N^{-c_\delta}]\}$. Constants and the threshold are independent of the source count. The same bound holds with any pair law $\mu_{\{u,p_0\}}$, $p_0\in P$. Thus $k_N=o(\log N)$ suffices for uniform convergence, without restrictions on port-port distance, far diameter or directions; no infinite-source current is postulated.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-source-cardinality.md#1-statement-and-precise-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-logarithmic-source-cardinality.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-source-cardinality.md#2-inputs-with-constants-independent-of-the-source-count
+  note: growing-root pair exterior modulus 与共同 mixture。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-odd-annular-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-source-cardinality.md#2-inputs-with-constants-independent-of-the-source-count
+  note: 既有 relative multiplicity 费用。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-concurrent-odd-source-deficit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-source-cardinality.md#2-inputs-with-constants-independent-of-the-source-count
+  note: 该 review 自身给出的源数明确方差 refinement。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/logarithmic-source-cardinality.md#2-inputs-with-constants-independent-of-the-source-count
+  note: regular annuli 和 pair-IIC rate。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

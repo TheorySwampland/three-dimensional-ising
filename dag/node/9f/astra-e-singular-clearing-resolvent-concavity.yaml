@@ -1,0 +1,17 @@
+id: astra-e-singular-clearing-resolvent-concavity
+kind: conclusion
+title: The finite covariance resolvent has an exact concave remainder without inverse covariance
+claim: For arbitrary PSD C,E, nonnegative diagonal A, real w and s≥0, define R_s(C)=C−sCA^(1/2)(I+sA^(1/2)CA^(1/2))^(−1)A^(1/2)C, q_s=wᵀR_sw and h_s=(I+sAC)^(−1)w. Then q_s(E)−q_s(C)−h_s(C)ᵀ(E−C)h_s(C)=−s||(I+sA^(1/2)EA^(1/2))^(−1/2)A^(1/2)(E−C)h_s(C)||², and ∂_sq_s(C)=−h_sᵀCAC h_s. Singular matrices and indefinite E−C are allowed; no deletion Loewner order is needed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/vacuum-clearing-resolvent.md#3-exact-concave-resolvent-identity
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-vacuum-clearing-resolvent.md
+  note: Independent review passes VR1–19 for the exact current record/filtration, singular resolvent, predictable signed coefficient, nonnegative envelope and posterior scope. Current author SHA0840b77eb7ae316ed9f4a6c63f34000d725df047adafdd79a66016501e28871b matches; peer §9 reading is targeted, not full peer certification.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

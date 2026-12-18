@@ -1,0 +1,22 @@
+id: astra-e-marginal-bubble-logarithm-obstruction
+kind: conclusion
+title: The strict bubble threshold cannot be dropped for general covariance kernels
+claim: The positive-definite Gaussian covariance G_*(z)=(1+|z|²)^(−3/4) on Z³ has χ_N≍N^(3/2), m_N≍1, B_N≍log N, and for the same fixed plateau r_N≍1/log N. Thus replacing a>3/2 by a=3/2 in this broader covariance argument is false. The kernel is not asserted to be an Ising two-point function, so this does not settle the critical Ising endpoint.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md#5-why-the-strict-threshold-is-real-for-this-argument
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md#verification
+  note: Source reports exact finite displacement/normalization, Rayleigh/row and selector checks on rational kernels and a separately enumerated Ising fixture. Actual critical susceptibilities and the strict growth hypothesis are not numerically certified; no independent review is claimed.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md#5-why-the-strict-threshold-is-real-for-this-argument
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md#5-why-the-strict-threshold-is-real-for-this-argument
+  note: Excludes dropping the strict inner exponent in the stated general-covariance bubble/source argument; no Ising endpoint theorem is refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

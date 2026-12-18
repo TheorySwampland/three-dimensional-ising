@@ -1,0 +1,29 @@
+id: u337-physical-membership-specification
+kind: conclusion
+title: 实际 disagreement 律的全外部正规化 specification
+claim: DS5–16、28：每个确定隐藏域有 Borel canonical free sign 核；对有限 membership 块 B，用两个 cavity 的原始有限 sign 插入和构造 Γ_B，保留正分母。在每个外部配置上 proper/consistent、非空且 Γ_B(A|η)≥2^{-|B|}e^{-24β_c|B|}；并经双重极限识别为实际原 membership 律 ρ 的 DLR specification。异常隐藏域可不唯一，不另选 membership prior。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#3-a-correctly-normalized-finite-block-insertion
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-specification.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#4-properness-and-consistency-on-all-exterior-configurations
+  note: CC 有限物理 partition identity 与域相关单调性。
+- type: use
+  target_id: u337-disagreement-shell-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#7-identification-of-the-actual-membership-dlr-law
+  note: DS4、27 采用有限和无限 q 平均壳界以识别实际 DLR 法。
+- type: use
+  target_id: u337-agreement-sector-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#7-identification-of-the-actual-membership-dlr-law
+  note: DS4、27 采用 t 平均壳界；不需要 FSC 的 FK 重建作为此处前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

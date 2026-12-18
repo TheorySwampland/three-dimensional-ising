@@ -1,0 +1,25 @@
+id: u333-fa-gaussian-logarithmic-defect-comparison
+kind: conclusion
+title: The original Gaussian deficit has a uniform logarithmic-scale comparison
+claim: In the prescribed critical free state at every real N≥1, f_N=w_N/√V_N, X_N=M_(f_N), B_N=−κ₄(X_N) and H_N(z)=z²/2−log Eexp(zX_N). The actual lattice dissipation obeys 0≤N²Diss(|z|f_N)≤C|z|⁴B_N and 0≤λ_N≤C, giving |∂_(log N)H_N(z)|≤C|z|⁴B_N (A3–A4). The real Lee–Yang comparison gives B_Nz⁴/[24(1+z²√(B_N/12))]≤H_N(z)≤B_Nz⁴/24. Consequently |∂log B_N/∂log N|≤C and |∂log H_N(z)/∂log N|≤C(1+z²), so their ratios between M≥N are bounded by (M/N) to the corresponding positive and negative powers (A5–A7a). This controls local logarithmic-scale variation, not a remote signed primitive or positive Binder limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-source-logarithmic-comparison.md#3-lattice-dissipation-and-logarithmic-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-source-logarithmic-comparison.md#33-uc11-uses-every-signed-test-without-a-centering-hypothesis
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-source-logarithmic-comparison.md
+relation_list:
+- type: use
+  target_id: u333-fa-positive-quartic-source-convolution
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-source-logarithmic-comparison.md#32-the-common-envelope-keeps-the-original-b_nv_n-12
+- type: use
+  target_id: u332-e-gaussian-lattice-binder-relative-balance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-source-logarithmic-comparison.md#2-what-the-exact-original-source-balance-proves
+  note: A1 is the imported exact RD32–RD34 balance with its Binder-relative lattice error.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

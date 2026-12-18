@@ -1,0 +1,22 @@
+id: base-radial-positive-mass
+kind: conclusion
+title: Positive mass representation
+claim: For the radial covariance decomposition C=cδ₀+C₀dx described in the source, there is a positive measure ν on [0,∞), with ∫(1+m²)^(−1)dν(m)<∞, such that F(k)=∫(|k|²+m²)^(−1)dν(m) for k≠0 and C₀(x)=(2π²/|x|)∫e^(−m|x|)dν(m). The latter holds pointwise off zero and as the full locally integrable covariance distribution. An atom at m=0 is allowed. The representation makes rC₀(r) completely monotone and allows a separate covariance contact term cδ₀, as well as a zero-mass spectral atom.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#positive-mass-representation
+- research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#identification-of-the-whole-covariance
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#limitation-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md#positive-mass-representation
+  note: 采用任意切线径向性与 Stieltjes 纤维表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: astra-e-fixed-dilation-boundary-ratio-obstruction
+kind: conclusion
+title: Full-sequence boundary-ratio smallness fails at every fixed dilation
+claim: 'In the actual critical free state, let 0≤w_N,x≤A be supported on Λ_N with Σw_N,x≥κN³, and normalize the original-temperature plus-boundary source mean by its infinite-free variance: b_N,L=⟨M_N⟩^+_{Λ_LN}/√v_N. For fixed 0<a<3/2 and integer L≥2, limsup_N b_N,L²≥κ(1−2^(−a))/[27A 2^a(16(L+1))^(3−a)]>0. Thus full-sequence b_N,L→0 is impossible at bounded dilation. No liminf bound, failure of colored capture, or positive defect is asserted.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-dilation-boundary-obstruction.md#1-the-precise-native-statement
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-dilation-boundary-obstruction.md#6-evidence-scope-and-dependencies
+  note: Finite separated-domain products, nested plus boundaries, source-variance bounds, integer/floor constants, and selector algebra. The critical limsup is the stated analytic consequence of named inputs, not a sampled critical sequence.
+relation_list:
+- type: rule_out
+  target_id: astra-gap-boundary-window-boundedness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-dilation-boundary-obstruction.md#5-what-is-corrected-and-what-is-not
+  note: Rules out proving the ordered boundary approximation target through full-sequence b_N,L→0 at a single fixed finite L. The ordered L→∞ after limsup_N target remains open.
+- type: refer
+  target_id: astra-e-boundary-normalized-colored-capture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-dilation-boundary-obstruction.md#5-what-is-corrected-and-what-is-not
+  note: The sufficient capture implication remains valid; small b is not claimed necessary for actual colored capture.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

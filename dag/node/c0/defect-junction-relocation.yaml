@@ -1,0 +1,78 @@
+id: defect-junction-relocation
+kind: conclusion
+title: Canonical bridge limit
+claim: |-
+  Put \(\beta=\beta_c\), \(K=K_{\rm IR}\ge1\). Let two transverse coupling fields \(\kappa_0,\kappa_1\) on \(\mathbb Z^2\) satisfy \(|\kappa_i(e)|\le\beta\) and agree outside a finite edge set \(E_*\). Vertical couplings are positive and equal to \(\beta\). Write
+
+  \[
+  V=\sum_{e\in E_*}[\kappa_1(e)-\kappa_0(e)]\sigma_e,
+  \qquad
+  b=\sum_{e\in E_*}|\kappa_1(e)-\kappa_0(e)|.
+  \tag{1}
+  \]
+
+  The midpoint junction has field \(\kappa_0\) at \(z<0\), \((\kappa_0+\kappa_1)/2\) at \(z=0\), and \(\kappa_1\) at \(z>0\). The sharp junction has \(\kappa_0\) at \(z\le0\) and \(\kappa_1\) at \(z\ge1\). Both are actual critically dominated Ising fields, so [signed uniqueness](thermodynamic-limit.md) gives canonical states \(\mu_{\rm mid}\), \(\mu_{\rm sh}\). Let \(\nu\) be the midpoint state's row-zero marginal.
+
+  For a finite observed physical set \(A\), assume its radius-\(r\) neighborhood and every adjacent edge are retained in \(W\times\mathbb Z\). The [local-agreement coupling and entropy bound](cylinder-observation-transfer.md#finite-energy-converts-transport-to-entropy) give, for either junction,
+
+  \[
+  \operatorname{TV}(\mu_{j,W}|_A,\mu_j|_A)
+  \le |A|m_c(r),
+  \qquad
+  J(\mu_{j,W}|_A,\mu_j|_A)
+  \le24\beta|A|m_c(r),
+  \quad j\in\{{\rm mid},{\rm sh}\},
+  \tag{5}
+  \]
+
+  where \(J\) is the sum of the two directed relative entropies and
+  \(m_c(r)=\langle\sigma_0\rangle^+_{B_r(0),\beta_c}\downarrow0\), using lattice \(\ell^1\) balls. Consequently
+
+  \[
+  \lim_{W\nearrow\mathbb Z^2}
+  \frac{\langle\psi_0,F\psi_1\rangle}{a_{\psi,W}}
+  =\nu(F)
+  \tag{6}
+  \]
+
+  for every bounded local row observable. The normalized sharp insertions (3)–(4) converge to \(\mu_{\rm sh}(F)\). Growing observations are also allowed when \(|A_W|m_c(r_W)\to0\). There is no reciprocal-affinity error: these normalized expressions have already been identified as physical Gibbs expectations.
+
+  \[
+  \boxed{\quad
+  p_W=\log\frac{\nu_W(e^{V/2})}{\nu_W(e^{-V/2})},
+  \qquad
+  \frac{a_{\chi,W}}{a_{\psi,W}}
+  =\sqrt{\nu_W(e^{V/2})\nu_W(e^{-V/2})}.
+  \quad}
+  \tag{7}
+  \]
+
+  Both have canonical limits \(p,c\), obtained by replacing \(\nu_W\) with \(\nu\). They obey \(|p|\le b\) and
+  \(1\le c\le\cosh(b/2)/\cosh(p/2)\).
+
+  First take the transverse limit at fixed \(N\), then divide by \(N\) and take \(N\to\infty\). This proves \(p=\lim N^{-1}\log H_N\). Neither overlap separately needs to have a nonzero limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-relocation.md#canonical-bridge-limit
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-relocation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-relocation.md#canonical-bridge-limit
+  note: 使用 signed uniqueness 识别实际 canonical states。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/cylinder-observation-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-relocation.md#canonical-bridge-limit
+  note: 使用局域一致耦合与熵界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-relocation.md#canonical-bridge-limit
+  note: 使用周期 packet 的有限长压力误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

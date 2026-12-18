@@ -1,0 +1,33 @@
+id: u333-fa-analytic-four-ratio
+kind: conclusion
+title: 非白噪声极限中的同子列解析比值
+claim: 设 (AS9) 已经沿指定实格距子序列成立，并且 P≠W。定理 4.1 给 W_P>0，θ̄_{a_j}→θ_P=s_{4,P}/W_P 在每个分离紧集的上确界差趋零；θ_P∈C^ω(O)，1/3≤θ_P≤1，并保持全部欧氏变换和点标签置换。若同序列已有 (WG2) 的弱星极限 Θ，则 Θ=θ_P 几乎处处，没有额外点态子列。结合 P6 与修复后的 Lee–Yang 判据，P Gaussian 当且仅当 θ_P≡1（P≠W）；未证明实际出现任何 θ_P<1。 非白噪声筛选紧子类 K_ε 非空时，AS27 给每个 K⊂⊂O 的统一正分母 d_{K,ε}>0，实际筛选尺度上充分小的格距也有 d_{K,ε}/2 下界；已知实际共同正则尺度满足该筛选。AS9 固定同一个实际块方差规范场 law 子序列，不为不同几何、矩阶或测试重新抽取。白噪声退化分支仅保留 AS32 的加权几乎处处识别，不能除以零极限分母。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md#4-非白噪声极限中的同子列解析比值
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-analytic-four-point-shape.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md#4-非白噪声极限中的同子列解析比值
+  note: P1 实际块方差场紧性和混合矩。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md#4-非白噪声极限中的同子列解析比值
+  note: P3 正则二点核零/处处正二择一。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md#4-非白噪声极限中的同子列解析比值
+  note: P4 实际 tangent 连续欧氏不变性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/analytic-four-point-shape.md#4-非白噪声极限中的同子列解析比值
+  note: §3 将 P5 离对角核一致收敛适配到块方差规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

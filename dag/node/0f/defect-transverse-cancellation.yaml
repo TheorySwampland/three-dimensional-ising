@@ -1,0 +1,26 @@
+id: defect-transverse-cancellation
+kind: conclusion
+title: Negative transverse reflection form in the actual critical twist
+claim: In the actual infinite critical twist, let L be the left bond energy of the frustrated plaquette and a=μ_η(L)>0. The centered spin-even half-space observable f=L−a satisfies μ_η(fΘ_xf)=−a²<0 under the gauge-compensated reflection across x=1/2. Thus transverse reflection positivity fails even for centered spin-even observables; changing the overall compensating gauge sign does not repair it. The other transverse coordinate reflection has the same negative form.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/transverse-cancellation.md#a-negative-transverse-reflection-form
+- research/critical-3d-ising-conformal-limit-defect/msg/transverse-rp-check.md
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-energy-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/transverse-cancellation.md#a-negative-transverse-reflection-form
+  note: 采用精确 plaquette contact 均值与 P4=0。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-shift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/transverse-cancellation.md#a-negative-transverse-reflection-form
+  note: 采用 q 的严格局域界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/transverse-cancellation.md#a-negative-transverse-reflection-form
+  note: 实际向量与 compensated square symmetry。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

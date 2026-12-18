@@ -1,0 +1,25 @@
+id: u335-large-block-conditional-gaussian
+kind: conclusion
+title: 单个大块的真实条件 Gaussian 创新
+claim: 实际块创新 I_R 满足 ||E[exp(itI_R/R^(3/2))|𝒪_R]−exp(−τ∞t²/2)||₁→0。因二阶矩也趋于 τ∞，I_R/R^(3/2)⇒N(0,τ∞) 且平方 UI；沿任何外部可测 Y_R⇒Y 的子列，(Y_R,I_R/R^(3/2))⇒(Y,W)，W 与 Y 独立。这些结论原样传到原中心键块和的真实创新；这里只自动得到平方 UI。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md#7-单个大块的真实条件-gaussian-创新
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-spectral-coercivity-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md#6-零谱质量就是边界预测的密度
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md#7-单个大块的真实条件-gaussian-创新
+  note: 使用已识别的块创新二阶密度。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#3-任意有限局部-score-家族的静态分拆
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md#7-单个大块的真实条件-gaussian-创新
+  note: 固定局部得分的条件 Stein/Gram 逼近。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

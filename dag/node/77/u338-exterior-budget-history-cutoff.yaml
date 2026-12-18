@@ -1,0 +1,22 @@
+id: u338-exterior-budget-history-cutoff
+kind: conclusion
+title: An unnormalized history cutoff handles infinite root budgets
+claim: For U(h)=∑_{u∈A_h}F_u/√V and finite Λ, keep H_Λ={U≤Λ} unnormalized and let z_Λ=Eν[1_HΛ∑F_u]/√V≤Λ. The truncated root law gives p_Λ (zero convention when its normalizer vanishes), and B_χ/V≤min{Ψ(r),z_ΛΦ(p_Λ)+ν(U>Λ)} (RE25–26), including infinite total root weight. Original Gaussian response on such selectors vanishes if r_N→0, or if U_N is uniformly tight and p_Λ,N→0 for every fixed Λ (RE28). A positive B_χ/V≥δ with ν(U>Λ)≤δ/2 requires p_Λ≥δ²/(12Λ²) and r≥δ²/3 (RE29). Those physical-scale tightness/positive-witness premises are not supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md#7-empty-or-infinite-weights-and-an-unnormalized-history-cutoff
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md#8-all-real-gaussian-consequences-and-the-unpaid-amplitude
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-rooted-fk-exponential-and-exterior-response-budget-batch-49.md
+relation_list:
+- type: use
+  target_id: u338-exterior-response-rooted-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md#7-empty-or-infinite-weights-and-an-unnormalized-history-cutoff
+  note: Uses the two exact budgets on the finite unnormalized history restriction and the cap B_h≤V on its complement.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,42 @@
+id: base2-single-field-triangle
+kind: conclusion
+title: The geometric three-point bound for a single signed field
+claim: |-
+  For an arbitrary zero-field pair ferromagnet, a signed external field supported at **one vertex** obeys the desired geometric three-point bound, even when the interaction graph has loops:
+
+  \[
+  \boxed{
+  |\kappa_{h\delta_v}(\sigma_x,\sigma_i,\sigma_j)|
+  \le2|\tanh h|\sqrt{G(x,i)G(x,j)G(i,j)}.}
+  \tag{1}
+  \]
+
+  Consequently, for the unchanged linear source \(U=\sum_x b_x\sigma_x\), with \(F_i=\sum_x|b_x|G(x,i)\),
+
+  \[
+  \boxed{
+  |\kappa_{h\delta_v}(U,\sigma_i,\sigma_j)|^2
+  \le4\tanh^2h\,F_iF_jG(i,j).}
+  \tag{2}
+  \]
+
+  For a true Gaussian observation of just that vertex, of precision \(s\), the expectation of the right side is at most \(4sF_iF_jG(i,j)\). This is a connected bound for the actual Bayesian channel in that single-observation experiment, not a numerical diagnostic or a tree-only statement.
+
+  It does not establish the corresponding bound for the complete plane record. The proof uses exact zero-field parity identities that fail once the other site fields are present. No iteration preserving the bound has been obtained. In particular, the fixed-physical-radius cavity martingale and the separate random-boundary spatial regularity remain uncontrolled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-connected-response.md#finding
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/posterior-connected-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/matched-reference.md#fourth-and-sixth-degree-on-a-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/posterior-connected-response.md#the-geometric-bound
+  note: 采用零场四点 current minimum-pair 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: defect-source-query-spatial-spread
+kind: conclusion
+title: 原源查询 bias 在次平方根幂尺度的空间扩散
+claim: 同一确定性逐球完整揭示合法策略、四个原独立标记与第一 pair 源律不变时，Π_R∝α_t² 的查询半径满足式(4)统一下界；每固定 0<a<1/2 有 liminf Π_R(rad>R^a)≥κ_c(1−2a)>0。关键 posterior cap 在暴露完整球后为 Cr²/R；不适用任意交织策略，也不给 R 尺度正比例或 partner-response 下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/source-query-spatial-spread.md#spatial-estimate
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/source-query-spatial-spread-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-query-spatial-spread.md#spatial-estimate
+  note: 使用原平方 bias 信息预算及合法查询有限能量。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-query-spatial-spread.md#spatial-estimate
+  note: 保证整球策略最终停止。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

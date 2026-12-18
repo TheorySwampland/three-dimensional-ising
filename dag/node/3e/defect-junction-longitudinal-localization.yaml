@@ -1,0 +1,25 @@
+id: defect-junction-longitudinal-localization
+kind: conclusion
+title: 实际 junction 的深度一致纵向尾与紧协方差差
+claim: 对临界 unit junction 的正响应 R_r，式 (3)–(5) 给出整个横向平面纵向尾的深度一致模数 Λ_N→0。条件于锚点 X_1=±1 的协方差差在两层平面之间为 Hilbert–Schmidt 算子，范数 ≤4√(g_rg_q)/tanhβ，且式 (18)–(20) 定量控制截断；不推出正性、迹类或单独无限自旋和的存在。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-longitudinal-localization.md#uniform-longitudinal-plane-tail
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-longitudinal-localization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-plane-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-longitudinal-localization.md#uniform-longitudinal-plane-tail
+  note: 使用已建立的平面质量、横向尾和条件 allocation 顺序。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-longitudinal-localization.md#uniform-longitudinal-plane-tail
+  note: 使用允许任意 probe pairs 的 signed product comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

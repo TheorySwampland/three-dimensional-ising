@@ -1,0 +1,25 @@
+id: u338-truncated-interface-prefix-entropy
+kind: conclusion
+title: The maximal allowed prefix entropy is a truncated interface mean
+claim: One deterministic history-preplanned fair observer, independent of N and horizon m, satisfies c₋Eν_N min{m,b(K_h)}≤Hbar_{N,m}^{interface}≤sup_O Hbar_{N,m}^O≤c₊Eν_N min{m,b(K_h)} (IE4,31). The upper bound covers every common predictable observer and does not require fairness. For any family of finite-history priors, a rule-uniform o(m) entropy bound is equivalent to uniform tightness of interface sizes. The original growing Gaussian family fails that uniform tightness by NG, while its fixed-N interface tail sum remains unidentified.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-completed-entropy-batch-30.md#53-prefix-entropy-is-governed-by-a-truncated-interface-mean
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-interface-completed-entropy-batch-30.md
+relation_list:
+- type: use
+  target_id: u338-deleted-interface-completed-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-completed-entropy-batch-30.md#53-prefix-entropy-is-governed-by-a-truncated-interface-mean
+  note: IE31 uses the matching finite-K interface bounds.
+- type: use
+  target_id: u338-native-gaussian-linear-prefix-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-completed-entropy-batch-30.md#53-prefix-entropy-is-governed-by-a-truncated-interface-mean
+  note: The source explicitly uses NG to identify failure of rule-uniform sublinear entropy for the original growing Gaussian family.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

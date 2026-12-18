@@ -1,0 +1,26 @@
+id: u333-fa-same-scale-gaussian-erasure-hard-tail
+kind: conclusion
+title: 原完整 Gaussian 与 rational erasure 的尺度先行大强度尾相等
+claim: 对 s_i=αq_i，CS11 给 Δ_E(2α;F)≤Δ_G(α;F)≤Δ_E(να;F)，左侧要求 αq_*≤1/2，右侧对全部 α≥0 成立。若 q_R,*→0 且 sup_R Var(F_R)<∞，则 lim_{M→∞}limsup_R sup_{α≥M}Δ_G=lim_{M→∞}limsup_R sup_{α≥M}Δ_E（CS13）。该比较按固定 R 的自由外盒、原完整源、共同 pins 与可数完整记录 passage 后用于原临界 SQ strip/profile 校准，允许目标在观察域外，不要求 Binder collapse。它只证明两家尾相等，没有证明共同值为零。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md#4-原-rational-family-与-r-first-高强度尾相等
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md#5-原-critical-free-state完整-countable-records-与-strip
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-energy-channel-sandwich.md
+relation_list:
+- type: use
+  target_id: u333-fa-finite-energy-channel-sandwich
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md#4-原-rational-family-与-r-first-高强度尾相等
+  note: The original rational strengths and monotonicity give the ordered tail comparison.
+- type: refer
+  target_id: u333-fa-scale-first-hard-record-recovery-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md#4-原-rational-family-与-r-first-高强度尾相等
+  note: Equality of the two tails does not pay their common zero value.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

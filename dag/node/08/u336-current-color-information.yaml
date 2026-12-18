@@ -1,0 +1,24 @@
+id: u336-current-color-information
+kind: conclusion
+title: Information in the unforced current coloring
+claim: The common even density m=E[(X²+Y²)/(2C)|q] satisfies Var_μ m≤1−δ and D(mμ‖μ)≤log(2−δ)≤log 2. For every integer k≥1, E m^k≤k!, and E exp(λm)≤(1−λ)⁻¹ for 0≤λ<1. These bounds concern the observed coloring after marks and current edges are hidden; they do not bound information in the full marked current record or a distant connection certificate. The marked-component sign has posterior r=d/m, and D(f mu||mu)=D(m mu||mu)+I(S;q), with I(S;q)<=log2 (CC17–18). The original deficit is E_mu[m²r²]−Var_mu(m), while sign information is weighted by m mu. The color-symmetric entropy decomposition and this deficit identity also hold for the actual critical color output at fixed source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md#information-in-the-unforced-current-coloring
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md#marked-component-sign-inference
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-color-source-review.md
+relation_list:
+- type: use
+  target_id: u336-current-color-source
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md#information-in-the-unforced-current-coloring
+- type: use
+  target_id: u336-hidden-mark-source-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md#information-in-the-unforced-current-coloring
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u3310-upward-resolvent-field-stability
+kind: conclusion
+title: An original-correlation resolvent controls the whole field under sparse upward bonds
+claim: Let Γ be the original correlation matrix on upward-edge endpoints and A the nonnegative increment matrix. Under spr(ΓA)<1 and the original-mesh bump premise, W₂(H*)≤√(2D_−)M q_aW(ρ_H)+√Q_a(ρ_H,ρ_H). If this budget tends to zero, fixed moments and distribution-valued limits transfer. The row-sum sufficient version is q_a²[D_−+D_+/(1−λ_a)]→0; no uniform gap below one is required when this weighted dose vanishes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response.md
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-downward-defect-field-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response.md
+  note: SU22–25用DS正源权FK染色及固定H*耦合。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response.md#1-original-model-and-two-distinct-hypotheses
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response.md
+  note: 原网格bump及spr(ΓA)<1为分开的前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

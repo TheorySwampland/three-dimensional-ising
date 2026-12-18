@@ -1,0 +1,22 @@
+id: u338-finite-cactus-prefix-entropy-obstruction
+kind: conclusion
+title: A finite original-history obstruction to sublinear prefix entropy
+claim: Replace each edge of a full binary tree of depth n by a four-cycle, use the fixed coupling tanh J=√(√2−1), and put the source on its leaves. For the actual ordered parity-history prior, retaining zero queries, the specified legal outside observer satisfies Hbar_m≥κm(2n−m+1)/[2(n+2)] for 1≤m≤n and Hbar_m≥κm/2 when n≥2m, with fixed κ>0 (PG25–26). This excludes a uniform o(m) entropy estimate from bounded degree, finite coupling and the original prior formula alone. The cactus and leaf source are not the critical cubic Gaussian model, and entropy is not proved necessary for a linear response bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#53-the-two-exact-prefix-laws-and-their-entropy
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#51-one-fixed-coupling-and-an-exactly-normalized-leaf-prior
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-prefix-entropy-geometry-batch-22.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#0-result-and-exact-remaining-question
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-entropy-geometry-batch-22.md#53-the-two-exact-prefix-laws-and-their-entropy
+  note: Inferring a rule-uniform sublinear prefix-entropy bound solely from the general finite graph, fixed coupling and original source/history hypotheses.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

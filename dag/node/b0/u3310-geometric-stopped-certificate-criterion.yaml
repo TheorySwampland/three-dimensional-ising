@@ -1,0 +1,26 @@
+id: u3310-geometric-stopped-certificate-criterion
+kind: conclusion
+title: A positive geometric-grid certificate would pay all real scales
+claim: Fix α>0, λ>1, ε>0 and r_n=r₀λ^n. Choose finite N_n with E_(N_n)(w_(r_n))/V_(r_n)≤min{1/r_n,ε/[576(log2)U]}; at RI level α/(λr_n), let q_n^cert be any finite first-crossing cylinder certificate. If q_n^cert≥q_*>0 eventually, then liminf_(real R→∞)E d_R/V_R≥εq_*/(36Uλ⁶). Moreover one explicit event of probability at least q_n^cert−exp[−ε/(288Uh_(r_n))]−1152(log2)Uλ⁶p_(α/r_n)/ε gives d_R/V_R≥ε/[144(log2)Uλ⁶] simultaneously for R∈[r_n,λr_n]. The condition is sufficient at the weaker grid intensity, not a same-intensity equivalence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s5-one-measurable-event-controls-a-whole-scale-interval
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s6-a-precise-sufficient-grid-certificate-theorem
+source_label: S5
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch48-stopped-bfs-geometric-transfer-review.md
+  note: All S0–S7 of the exact 131-LF frozen main; the positive certificate hypothesis remains unproved.
+relation_list:
+- type: use
+  target_id: u3310-finite-first-crossing-ri-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s6-a-precise-sufficient-grid-certificate-theorem
+- type: use
+  target_id: u3310-gaussian-ri-scale-interval-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s6-a-precise-sufficient-grid-certificate-theorem
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

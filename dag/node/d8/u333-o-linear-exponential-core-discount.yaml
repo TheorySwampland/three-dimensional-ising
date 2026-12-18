@@ -1,0 +1,24 @@
+id: u333-o-linear-exponential-core-discount
+kind: conclusion
+title: The retained exponential core discount needs only linear growth in its inverse parameter
+claim: For each fixed $\epsilon>0$, DG19 gives $e^{-\epsilon C_k}\mathcal D_k\le2b_t[|x-y|_1+2a_\epsilon]|q_k-p_k|$, where $a_\epsilon=\sup_{n\ge0}(n+1)e^{-\epsilon\kappa_*n}\le1+(e\epsilon\kappa_*)^{-1}$. Substitution into the actual ordinary-loss and certified-reference accounts gives the corresponding target costs $J_\pi\le2a_\epsilon+CR$ and $J_\nu\le l[2a_\epsilon+CR\sqrt{\log(e/l)}]$. The additional-discount constant has at most linear rather than cubic growth in $\epsilon^{-1}$ at fixed J. This does not allow $\epsilon=0$ with a bounded constant or remove the remaining core penalty.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-finite-deletion-and-core-kl.md#5-full-gaussian-scale-and-the-exact-improvement
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-finite-deletion-and-core-kl.md
+relation_list:
+- type: use
+  target_id: u333-o-linear-finite-deletion-distance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-finite-deletion-and-core-kl.md#5-full-gaussian-scale-and-the-exact-improvement
+- type: refer
+  target_id: u333-o-cubic-detour-core-discount
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-finite-deletion-and-core-kl.md#5-full-gaussian-scale-and-the-exact-improvement
+  note: DG19 explicitly refines UG’s retained exponential-discount account; the earlier result and its own scope are preserved.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

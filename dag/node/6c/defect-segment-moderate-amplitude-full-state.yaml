@@ -1,0 +1,77 @@
+id: defect-segment-moderate-amplitude-full-state
+kind: conclusion
+title: Nontrivial full-state response to a weak segment source
+claim: |-
+  \[
+  \kappa=\pi^2/3-1,\qquad
+  m=2N+1,\qquad
+  b_E=8K_{\rm IR}\sqrt\kappa,\qquad
+  L_N=2\beta b_E\sqrt m,
+  \tag{1}
+  \]
+
+  \[
+  B_N=2\beta\sum_{k=-N}^N
+  [\alpha_{q_k}-\mu_0(\alpha_{q_k})],
+  \qquad
+  \frac{d\mu_{\theta,N}}{d\mu_0}
+  =\frac{e^{\theta B_N}}{M_N(\theta)}.
+  \tag{2}
+  \]
+
+  The weak source has a nontrivial effect when the entire Gibbs configuration is observed. This follows from the already sourced associated-sequence central limit theorem in [line-average-limit.md](line-average-limit.md), applied now to the centered energy row
+
+  \[
+  a_k=\alpha_{q_k}-\mu_0(\alpha_{q_k}),\qquad
+  \chi_A=\sum_{n\in\mathbb Z}\operatorname{Cov}(a_0,a_n).
+  \]
+
+  This row is bounded, stationary, and associated. Its covariance sum is finite by the endpoint energy bound, and is strictly positive: the finite-energy property gives \(\operatorname{Var}(a_0)>0\), while all its covariances are nonnegative. Thus
+
+  \[
+  \frac{B_N}{L_N}\ \xrightarrow{\rm law}
+  Z\sim\mathcal N(0,\sigma_A^2),
+  \qquad
+  \sigma_A^2=\frac{\chi_A}{b_E^2}>0.
+  \tag{32}
+  \]
+
+  \[
+  \boxed{\quad
+  \operatorname{TV}(\mu_{t/L_N,N},\mu_0)
+  \longrightarrow
+  \frac12\mathbb E\left|e^{tZ-t^2\sigma_A^2/2}-1\right|
+  =2\Phi\!\left(\frac{|t|\sigma_A}{2}\right)-1,
+  \quad}
+  \tag{33}
+  \]
+
+  where \(\Phi\) is the standard normal distribution function. The limit is strictly positive for every \(t\ne0\). Similarly, the exact affinity identity gives
+
+  \[
+  \boxed{\quad
+  \mathcal A(\mu_{t/L_N,N},\mu_0)
+  =\frac{M_N(t/(2L_N))}{\sqrt{M_N(t/L_N)}}
+  \longrightarrow e^{-t^2\sigma_A^2/8}.
+  \quad}
+  \tag{34}
+  \]
+
+  Equations (33)–(34) concern observation of the entire physical Gibbs configuration, while (9)–(10) concern its complete \(z=0\) plane. They identify a source with a nontrivial global response whose midpoint plane becomes asymptotically unable to detect it. The central limit theorem is used only for this corollary; the quantitative decoupling result is independent of it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md#full-state-response
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/segment-moderate-amplitude-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md#full-state-response
+  note: 采用已有 associated-sequence CLT，并以行列式矩界作均匀可积转移。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

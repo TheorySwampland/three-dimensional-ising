@@ -1,0 +1,26 @@
+id: defect-positive-cooling-information
+kind: conclusion
+title: Nonlinear information bound for positive cooling
+claim: |-
+  For κ_e⁰=βc and κ_e¹=βc−r_e with 0≤r_e≤βc and finitely supported r, the physical spin laws obey J(μ_c,μ_{βc−r})≤min{𝒬(r),C∑e r_e³ᐟ²}, uniformly in support, diameter and amplitudes in the stated interval. Both individual relative entropies have the same nonlinear bound and the quadratic bound 𝒬(r)/2. Their affinity is at least exp[−¼C∑e r_e³ᐟ²], and total variation is at most ½√(C∑e r_e³ᐟ²).
+
+  If Σ_er_e^(3/2)<∞, the canonical full-lattice law with all decreases from β_c present is mutually absolutely continuous with μ_c and obeys the same nonlinear information bounds. For a box or fixed macroscopic collar of diameter R and volume O(R³), J≤C min{s²R⁴,s^(3/2)R³}. The nonlinear theorem concerns decreases from the homogeneous critical ferromagnet; it is not asserted for arbitrary signed baselines or as a bound depending only on the difference of two inhomogeneous decreases.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md#nonlinear-bound-from-the-critical-ferromagnet
+- research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md#infinite-positive-decrease
+- research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md#window-scaling-and-scope
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/bulk-coupling-information-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/local-vacuum-entropy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md
+  note: 采用实际局部 thermal maximal 相关模量与强 ℓ^{3/2} 最大不等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u3310-finite-first-crossing-ri-certificate
+kind: conclusion
+title: First-crossing cylinders give finite certificates without dropping alternating terms
+claim: For the stopped original RI BFS, a pre-query first-crossing history has disjoint occupied/vacant sets A,B and exact probability ρ(A,B)=Σ_(T⊂A)(−1)^|T|exp[−u cap_g(B∪T)]. Distinct first-crossing histories are disjoint even though the final included answer is not fixed. Their finite sum equals the hit probability; any selected subfamily or compatible pruned decision tree gives a nonnegative lower certificate. Individual alternating summands cannot be discarded. Every hit needs at least ceil(ε/(Uh_R)) nonseed queries, so a uniformly bounded-query family cannot hit at large R.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s3-exact-finite-stopped-certificates-and-pruning
+source_label: S3
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch48-stopped-bfs-geometric-transfer-review.md
+  note: All S0–S7 of the exact 131-LF frozen main; the positive certificate hypothesis remains unproved.
+relation_list:
+- type: use
+  target_id: u3310-stopped-ri-frontier-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stopped-bfs-geometric-transfer-candidate-frozen.md#s3-exact-finite-stopped-certificates-and-pruning
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

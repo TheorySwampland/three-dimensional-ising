@@ -1,0 +1,27 @@
+id: astra-l-plane-leaf-flux-source-cost
+kind: conclusion
+title: A paid original leaf log-likelihood cost
+claim: For the original unnormalized plane numerator, PLF14 sums the local log-likelihood ratio over retained components and permitted occupied-leaf incidences with the actual exterior ratio. PLF15 gives 0≤F_N≤∫E_Ndν_N≤κ_βm_N≤κ_β for every finite N without an integer-current cap. Along the stipulated collapse branch and N_R≍R⁴, F_N_R/log(1/δ_R)→0 at fixed L. This pays this local cost only, not the count or within-bin KL. PLF11–20 also give the exact neighboring-count bulk/plane birth–death flux, retaining the exterior partition ratio and ordered plane-source mark correction. The elementary mark contribution has the stated bound m_Nlog(2r+2); no conditional geometric birth/death ratio, leaf-move gap or full fine-count KL is paid.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-flux-and-bounded-source-cost.md#5-a-paid-original-local-log-likelihood-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-flux-and-bounded-source-cost.md#4-dense-and-spatial-gates-an-exact-incidence-sum
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-flux-and-bounded-source-cost.md#6-what-remains-after-true-count-averaging
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p70-original-plane-leaf-flux-and-bounded-source-cost.md
+relation_list:
+- type: use
+  target_id: astra-l-plane-entropy-polynomial-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-flux-and-bounded-source-cost.md#5-a-paid-original-local-log-likelihood-cost
+  note: PLF1 采用 PS 原 numerator、spatial gate、完整 q 和 bins；PLF16 采用 PS 的 N_R。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-spin-potentials-on-the-actual-current-support.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-flux-and-bounded-source-cost.md#5-a-paid-original-local-log-likelihood-cost
+  note: PLF2 明确采用 SV6/LM 完整 component atom 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: defect-vector-noncontact-response
+kind: conclusion
+title: contact 减除后的实际向量谱子序列核
+claim: 原固定向量的 a^-2 rescaled 正纵向能量谱在每 mesh 序列有共同子序列，核 k_a→k 于 C∞loc(0,∞)，k 为非负完全单调 Laplace 核且≤A/r²；精确 Q_a(f) 对全部 Schwartz 同时趋∫k(r)||f(·+r)−f||²dr。分离两源 baseline Hessian 趋核 pairing，保留分离纵向反射正性；允许零核。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md#spectral-compactness
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md#spectral-compactness
+  note: 原正纵向谱。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md#spectral-compactness
+  note: 实际 inverse-square covariance。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md#spectral-compactness
+  note: 精确二次 contact identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

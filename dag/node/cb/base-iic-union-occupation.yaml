@@ -1,0 +1,51 @@
+id: base-iic-union-occupation
+kind: conclusion
+title: Union occupation lower bound
+claim: |-
+  Set
+
+  \[
+  \gamma(z)=\mu(0\leftrightarrow z\text{ in }W),
+  \qquad
+  \mu_{\rm aug}=P^{0\infty}\otimes P^{\emptyset}.
+  \]
+
+  The augmented occupation identity, with its separate localization justified under (H), is \(\mu_{\rm aug}(0\leftrightarrow z)=G(z)\); see the [original-IIC mass note](original-iic-mass.md). We prove
+
+  \[
+  \boxed{\gamma(z)\ge G(z).}
+  \tag{1}
+  \]
+
+  This proves (1) without passing a global connection event through local weak convergence. The same component factorization, exploring the union of components meeting a finite set \(A\), proves
+
+  \[
+  \mu(C\cap A\ne\emptyset)
+  \ge\mu_{\rm aug}(C_0\cap A\ne\emptyset).
+  \tag{3}
+  \]
+
+  This is a hitting-probability comparison. Full stochastic domination of root-cluster laws is not claimed.
+
+  Consequently \(\mathbb E|C\cap\Lambda_R|\ge cR^{3-p}\). For two independent copies \(C,C'\) of this entire union component,
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#union-occupation-lower-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#verification
+relation_list:
+- type: use
+  target_id: base-iic-end-dichotomy
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#union-occupation-lower-bound
+  note: 非根未连通分支有限用于逐有限分支求和。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/original-iic-mass.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#union-occupation-lower-bound
+  note: 采用增广占据恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

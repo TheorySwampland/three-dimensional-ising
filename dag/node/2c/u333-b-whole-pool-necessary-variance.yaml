@@ -1,0 +1,20 @@
+id: u333-b-whole-pool-necessary-variance
+kind: conclusion
+title: A positive normalized whole-pool coefficient requires a variance floor
+claim: For fixed $B>0$, WPV28 gives $\upsilon_R+\delta_R\ge p_{\rm D}^4|\mathcal J_R|^4/(96B^4C_4^4)$. On a family with the same original model and fixed $B$, if $\delta_R\to0$, $\liminf m_R\ge m_0>0$ and $\liminf\mathcal J_R/m_R\ge j_0>0$, then $\liminf\upsilon_R\ge p_{\rm D}^4m_0^4j_0^4/(96B^4C_4^4)>0$. This is not an unconditional variance floor. For varying costs and $m_R>0$, WPV30 retains $|\mathcal J_R|/m_R\le(B_RL_{E,R}/m_R)[\sqrt{h(s_R)}+2\sqrt{h(t_R)}]$. If $B=0$ or $m=0$, all unnormalized responses vanish and no normalized conditional expectation is formed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#8-fixed-mass-variable-costs-and-the-necessary-variance-floor
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whole-pool-response-and-colored-fk-variance.md#1-完整结论与独立身份
+relation_list:
+- type: use
+  target_id: u333-b-whole-pool-variance-log-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#8-fixed-mass-variable-costs-and-the-necessary-variance-floor
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

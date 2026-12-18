@@ -1,0 +1,21 @@
+id: u3310-history-microscopic-bridge-floor
+kind: conclusion
+title: Isolated FK bridges give only a microscopic certificate
+claim: The actual finite-energy event that one NN edge is open and its ten other incident edges are closed gives F_K≥2t(1−p)¹⁰Σ_{uv∈K}w_uw_v, hence the same history-averaged lower bound for Λ. But the sum over every lattice edge is at most 3Σ_xw_x²≤24b_a²a⁻³W(f²). At the target power this particular certificate vanishes as a^{3−2Δ}; it is not an upper bound on the actual variance loss.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md#6-a-paid-microscopic-bridge-certificate-and-its-exact-limitation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss-review.md
+relation_list:
+- type: rule_out
+  target_id: u3310-history-collective-source-loss-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md#6-a-paid-microscopic-bridge-certificate-and-its-exact-limitation
+  note: Obtaining a positive physical variance-loss margin merely by accumulating isolated two-vertex finite-energy bridges or query counts.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: u339-thermal-magnetic-upper-transfer
+kind: conclusion
+title: 实际亚临界磁上幅度的热转移
+claim: 原齐次模型ε=β_c-β、η=6εM_β(h)/h<1时，M_c/M_β与P_c/P_β均在[1,(1-η)^(-1)]，压力差≤3εM_β²/(1-η)。用χ_βh代替真实非线性磁化永远不能验证分母，因为6εχ_β≥1。定性边界包络U(h)给εU(h)/h→0时两比趋1，ε≤Kh_N还使原亚临界质量Nm_exp→0；未给共同响应上幅度。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md#1-result-and-contribution
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input-review.md
+relation_list:
+- type: use
+  target_id: u339-thermal-mass-critical-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md#1-result-and-contribution
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_id: u339-mesoscopic-magnetic-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md#1-result-and-contribution
+  note: 原稿明确采用的前项或来源。
+- type: refer
+  target_id: u339-subcritical-positive-field-upper-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md#1-result-and-contribution
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

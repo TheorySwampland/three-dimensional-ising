@@ -1,0 +1,21 @@
+id: u333-fi-odd-dlr-contact
+kind: conclusion
+title: A local DLR constraint on the response functional retains a nonzero contact term
+claim: 'The six-neighbor conditional mean has the exact odd Walsh expansion $m_0=a_1E_1+a_3E_3+a_5E_5$ in (38), with $a_1,a_5>0>a_3$. For $r_0=\sigma_0-m_0$, DLR gives $\ell(r_0)=0$ and the local constraint (39). Equivalently $\mathcal N_0=(1-6a_1)\sigma_0-a_3E_3-a_5E_5$ has $\ell(\mathcal N_0)=0$, without a rate valid after derivative scaling. The contact residual is not identically zero: $E[\sigma_0r_0]=E[1-m_0^2]\ge\operatorname{sech}^2(6\beta_c)>0$; an overlapping spin insertion cannot be multiplied into the conditional identity after dropping this contact term.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#9-a-local-dlr-constraint-on-the-response-functional
+topic_list:
+- ward
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-odd-cluster-source-channel.md
+  note: 检查范围为 §9 的局部 DLR 应用。
+relation_list:
+- type: use
+  target_id: u333-fi-odd-remote-functional
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#9-a-local-dlr-constraint-on-the-response-functional
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

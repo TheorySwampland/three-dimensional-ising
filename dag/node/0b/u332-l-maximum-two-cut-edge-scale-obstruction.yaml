@@ -1,0 +1,29 @@
+id: u332-l-maximum-two-cut-edge-scale-obstruction
+kind: conclusion
+title: A maximum of two-cut-edge scores has an unavoidable square-root scale cost
+claim: At the original β_R(s), let F_x=Σ_zw_R(z)G_β(x,z), C=C_R, λ=C/W, D_χ=χ/λ and ν=D_χQ. For a finite complete root component S and true induced hole D, maximize B_pa,qb=θ Cov_D(X_D²,σ_aσ_b)/(1+θG_D(a,b)) over actual cut-edge pairs with distinct exterior a,b, where θ=tanh²β G_S(p,q). Let b_S be this maximum (zero if empty), T_S the ordered touch, and B=ν√[C/(T_S+b_S)]. Then 0≤b_S≤2F_0² and E_QT_S≤2F_0², so B≥D_χ√C/(2F_0) (ORX4–ORX7). With λ≤LR², F_0≤2^(3/2)ρλ, ρ=V_β(w)/C and D_χ≥1/s, B≥D_χ√R/[√(32Le^(3/2))ρ]≥√R/[s√(32Le^(3/2))] on every admissible fixed-s real-scale tail (ORX9). This obstructs only the specified certificate expression; it gives no lower bound on the true inverse row J. ORX does not adopt the still-forming OR comparison as a premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md#1-original-parameters-and-the-exact-expression-being-tested
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md#3-every-single-two-port-contribution-has-the-same-absolute-ceiling
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md#4-the-source-touch-under-the-original-endpoint-probability
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md#5-the-resulting-lower-bound-on-the-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md#7-all-real-scale-consequence-and-the-necessary-size-of-a-replacement
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-maximum-two-cut-edge-certificate-scale-obstruction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md#8-source-roles-exact-scope-and-the-remaining-route
+  note: Uses the retained GT all-real source bounds and original β_R normalization.
+- type: rule_out
+  target_id: u332-l-gap-logarithmic-magnetic-upper-row
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md#7-all-real-scale-consequence-and-the-necessary-size-of-a-replacement
+  note: A uniformly bounded certificate cannot be obtained merely by maximizing arbitrarily many two-edge scores.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

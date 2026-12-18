@@ -1,0 +1,25 @@
+id: u336-tree-seven-thirds-failure
+kind: conclusion
+title: Exact finite failure of the proposed 7/3 source bound
+claim: For the binary-tree special case b=2 and t=3/5 (J=log 2), the depth-six rational values satisfy 3V₆−K₆=473794856449160295915577417762816/34726991488323271274566650390625>0. Since Var(f)≤(7/3)δ is equivalent to 3V≤K, this disproves that bound, the comparison Var(m)≤(2/3)δ, and the proposed universal bound of the mean conditional plus-color fourth deficit by the original fourth deficit K. For the same fixed b=2,t=3/5 family as depth tends to infinity, delta_h→0 and Var(f_h)/delta_h→108509/26973. This is a necessary lower value for a universal comparison constant, not a proof that every finite constant fails.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md#5-an-exact-finite-failure-of-the-proposed-73-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md#6-fixed-parameter-depth-asymptotic
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-even-mode-review.md
+relation_list:
+- type: use
+  target_id: u336-tree-source-moment-recursion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md#5-an-exact-finite-failure-of-the-proposed-73-bound
+- type: refer
+  target_id: u336-chain-even-mode-calibration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md#results-and-scope
+  note: 对照链的必要下界，不是树递推前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

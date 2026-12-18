@@ -1,0 +1,21 @@
+id: u337-e-fk-zero-bias
+kind: conclusion
+title: FK cluster chord 与 heat-bath chord 的端点差别
+claim: 有限零场铁磁图上，非负方差一源的普通 FK 簇以平方源质量选簇并均匀插值整簇符号，得到同一标量零偏律；FK 与 heat-bath 端点律通常不同，其二阶矩差为 (2/3)(E S4−B)≥0。仅是二阶矩比较，不是随机序。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md#3-the-two-endpoint-laws-and-their-variance-gap
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/cluster-stein-review.md
+relation_list:
+- type: use
+  target_id: u337-e-positive-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md#3-the-two-endpoint-laws-and-their-variance-gap
+  note: 采用 S19–22 的 heat-bath 端点二阶矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

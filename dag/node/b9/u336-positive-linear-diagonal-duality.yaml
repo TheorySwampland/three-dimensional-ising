@@ -1,0 +1,30 @@
+id: u336-positive-linear-diagonal-duality
+kind: conclusion
+title: 非负线性观察、对角设计与障碍最优化相同
+claim: 有限逐项非负 SPD 矩阵 c 和 s≥0 时，VO2 给 sup_{D_ucD_u≤I}Σu_i²s_i²=max_{a≥0,aᵀca≤1}(aᵀs)²=min_{z≥s}zᵀc⁻¹z，均取到，VO4 给对齐最优强度。应用于原有限及固定窗临界可和源后，最优固定弱 logistic 信号在4/81与1/9倍该值间；森林与全格点无迹预算结果按原范围组合。额外迹预算不随此转换自动保持。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md#1-matrix-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-linear-development-note.md#a-second-result-developed-during-the-lf-review
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-positive-linear-optimization-review.md
+relation_list:
+- type: use
+  target_id: u336-directional-allocation-laplace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md
+  note: VO11–12 用 DL/LD 系数和尾积分机制连接 logistic 信号。
+- type: use
+  target_id: u336-forest-linear-source-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md
+  note: VO13 的森林推论使用 LF2 的正 charge 和2δ预算。
+- type: use
+  target_id: u336-global-diagonal-observation-optimum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md
+  note: VO14 使用 GO5，仅无额外迹预算结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

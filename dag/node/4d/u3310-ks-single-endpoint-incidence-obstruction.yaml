@@ -1,0 +1,22 @@
+id: u3310-ks-single-endpoint-incidence-obstruction
+kind: conclusion
+title: A single chosen terminal endpoint fails on an induced star
+claim: On the induced three-leaf star, with U=σ_a+σ_b and frontier edge ov, D_ov=0 but 2Q_θ−E_src=4t³(1−t²)>0. Choosing only the leaf endpoint for each undirected outside edge would require 1≤κt, false at small κ. This refutes that arbitrary-graph endpoint convention, not the quoted torus theorem; the symmetric outside feedback remains distinct.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fk-source-mass-response.md#4-independently-computed-induced-star-diagnostic-and-the-endpoint-convention
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch50-fk-source-mass-response-review.md
+  note: The finite diagnostic is covered; no established arbitrary-graph KS inequality is certified.
+relation_list:
+- type: rule_out
+  target_id: u3310-finite-weighted-ks-extension-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fk-source-mass-response.md#4-independently-computed-induced-star-diagnostic-and-the-endpoint-convention
+  note: Extending the proposed KS inequality using one arbitrarily chosen terminal endpoint per undirected edge instead of the full directed-incidence convention.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

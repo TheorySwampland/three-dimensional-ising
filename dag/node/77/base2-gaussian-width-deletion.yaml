@@ -1,0 +1,89 @@
+id: base2-gaussian-width-deletion
+kind: conclusion
+title: Gaussian-width deletion stability
+claim: |-
+  In a finite critical free outer box \(H\subset\mathbb Z^3\), retain the original nearest-neighbor couplings. For every induced \(A\subseteq H\), let
+  \[
+   w_M(x)=e^{-|x|^2/(2M^2)},\qquad
+   V_A(M)=E_A\left(\sum_{x\in A}w_M(x)\sigma_x\right)^2.
+   \tag{1}
+  \]
+  Extend the covariance of \(A\) by zero whenever an endpoint is outside \(A\). Empty domains have \(V_\varnothing(M)=0\).
+
+  Fix \(N>0\). Starting from \(A_0=H\), at step \(j\) draw one ordered pair with probability
+  \[
+   \frac{w_N(u)w_N(v)G_{A_j}(u,v)}{V_{A_j}(N)},
+  \]
+  draw the corresponding pair-sourced current and one independent vacuum current in \(A_j\), and remove the complete positive-support component of the marked first endpoint. Repeated endpoints retain their mark. This is precisely \(Q_{w_N,A_j}\), with its actual surviving normalizer. At extinction the process is absorbing. No acceptance weighting is inserted.
+
+  Write
+  \[
+   \delta_{N,H}
+   =\frac{3V_H(N)^2-E_H M_{w_N}^4}{2V_H(N)^2},\qquad
+   \ell_j=1-\frac{V_{A_j}(N)}{V_H(N)}.
+   \tag{2}
+  \]
+
+  Fix
+  \[
+   0<a\le1\le b<\infty,\qquad
+   0<\alpha<b^{-2},\qquad r\in\mathbb N_0,\qquad
+   I=[\log a,\log b].
+   \tag{4}
+  \]
+  For each realized history define the smooth variance ratios
+  \[
+   v_j(t)=\frac{V_{A_j}(Ne^t)}{V_H(Ne^t)},\qquad
+   \|F\|_{C^r(I)}
+   =\max_{0\le k\le r}\sup_{t\in I}|\partial_t^kF(t)|.
+   \tag{5}
+  \]
+  When \(I\) is a singleton, the norm records the displayed derivatives at that point. Set
+  \[
+   \mathcal G=\left\{\inf_{0\le j\le m,\ t\in I}v_j(t)\ge\tfrac12\right\}.
+   \tag{6}
+  \]
+
+  Let \(H\uparrow\mathbb Z^3\) through the prescribed critical free boxes, with \(N,m,a,b,\alpha,r\) fixed first. Write \(\delta_N\) for the original infinite-state Gaussian defect and \(B_N=\min\{1,2m\delta_N\}\). There are constants depending only on \(a,b,\alpha,r\), independent of \(N,m\), such that
+  \[
+   \boxed{\ \limsup_{H\uparrow\mathbb Z^3}
+   E\max_{j\le m}\|v_j-1\|_{C^r(I)}
+   \le C_{a,b,\alpha,r}B_N^\alpha.\ }
+   \tag{7}
+  \]
+  Also,
+  \[
+   \boxed{\ \limsup_{H\uparrow\mathbb Z^3}P(\mathcal G^c)
+   \le \min\{1,C_{a,b,\alpha,0}B_N^\alpha\},\ }
+   \tag{8}
+  \]
+  and
+  \[
+   \boxed{\ \limsup_{H\uparrow\mathbb Z^3}
+   E\!\left[
+   \mathbf1_{\mathcal G}\max_{j\le m}
+   \left(\|\log v_j\|_{C^r(I)}
+         +\|v_j^{-1/2}-1\|_{C^r(I)}\right)\right]
+   \le C_{a,b,\alpha,r}B_N^\alpha.\ }
+   \tag{9}
+  \]
+  The expression inside (9) is defined only on \(\mathcal G\), and extended by zero on its complement. No logarithm or inverse is assigned at extinction.
+
+  Thus, after the fixed-\(N,m\) volume passage, any \(m_N\delta_N\to0\) makes the entire history's variance ratios converge to one in every fixed \(C^r\) mean over the window. On an event with probability tending to one, the same assertion holds for the logarithmic ratios and the ratios of the actual inverse-standard-deviation normalizers. Constants may depend on the fixed window and derivative order. Neither a growing window nor a growing derivative order is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/gaussian-width-deletion-stability.md#actual-experiment-and-conclusion
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/gaussian-width-deletion-stability-review.md
+relation_list:
+- type: use
+  target_id: base2-annealed-deletion-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/gaussian-width-deletion-stability.md#actual-experiment-and-conclusion
+  note: 仅采用实际历史方差损失预算，不要求别的宽度亏损小
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

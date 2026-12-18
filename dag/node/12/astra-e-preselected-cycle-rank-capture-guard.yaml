@@ -1,0 +1,25 @@
+id: astra-e-preselected-cycle-rank-capture-guard
+kind: conclusion
+title: Low cycle rank obstructs independently preselected variance capture
+claim: For a nearest-neighbor query graph chosen before the replicas and bond uniforms, with queried couplings bounded by K_*, the colored captured mass satisfies EQ_F≤C_d(p_*)Σ_xw_x²(1+2r_x), p_*=1−e^(−4K_*). Here r_x is the deterministic component cycle-space rank. For the original critical smooth source, expected source-weighted rank o(χ_N) forces the captured fraction to zero; independently preselected forests are included. Selection after observing spins or bonds is outside the theorem. For a preselected forest, v_F≤E Q_F at the original couplings, but its captured variance fraction tends to zero for the stated diffuse critical sources. The finite-square example excludes a general FKG lattice condition for the annealed uncolored union law; it does not disprove positive association for every pair of increasing events or cover an adaptively selected open spanning forest.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-budget-variance-capture.md#2-finite-capture-upper-bound-with-a-linear-cycle-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-budget-variance-capture.md#3-a-valid-forest-comparison-and-why-it-is-not-enough
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-budget-variance-capture.md#4-consequences-for-the-specified-critical-three-dimensional-lattice
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-budget-variance-capture.md#5-three-distinctions-and-an-exact-obstruction-to-a-tempting-proof
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-budget-variance-capture.md
+  note: Finite colored/Bernoulli checks and the finite capture argument.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-budget-variance-capture.md#2-finite-capture-upper-bound-with-a-linear-cycle-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-budget-variance-capture.md#2-finite-capture-upper-bound-with-a-linear-cycle-budget
+  note: Rules out a positive critical captured-variance fraction from independently preselected query networks with expected source-weighted cycle rank o(χ_N), including forests. Selection using the realized spins or bonds is excluded from the theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

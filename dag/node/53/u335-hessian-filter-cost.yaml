@@ -1,0 +1,16 @@
+id: u335-hessian-filter-cost
+kind: conclusion
+title: 有限滤波消除 Hessian 与保留源的不相容
+claim: 有限正向/切向矩阵滤波 H 若在所有充分小非零 p 上消去 on-shell Hessian 极化 d(p)，则 H(1,0)P=0，不能同时满足恒等零频传递 H(1,0)=P。若有限滤波 H_N 保持 H_N(1,0)=P 并在 p_N=(c/N,0) 将该极化压缩至固定 ε<1，则其一阶系数矩 M₁(H_N)≥c_(ε,c)N。因此有界系数质量且支撑 o(N) 的这类滤波不能兼得两项要求。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md#3-有限滤波消除-hessian-与保留源的不相容
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-tensor-spectral-response.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

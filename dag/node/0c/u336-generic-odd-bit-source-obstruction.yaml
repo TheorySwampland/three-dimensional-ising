@@ -1,0 +1,21 @@
+id: u336-generic-odd-bit-source-obstruction
+kind: conclusion
+title: A finite-path obstruction to the generic odd-bit covariance claim
+claim: For the free path with uniform source and fixed t=tanh J, the exact run representation gives √N d_N converging to a centered Gaussian of variance (1+4t+5t²)/(1−t²), and (E|d_N|)²/δ_N→(2/π)(1+4t+5t²)/(1+4t+t²). At t=9/10 this limit is 1730/(541π)>1, so every sufficiently long finite path violates (E|d|)²≤δ. The odd increasing bit sign(d_N) then has positive conditional source covariance. The smooth variant is logistic in the nonlinear predictor d_N, rather than the fixed weak linear statistic. The stronger proposed inequality E(d²/m)<=delta also fails in these physical examples (LC21–22). In contrast, the original weak aligned linear logistic channel satisfies limsup_N b_(1/3,N)²/delta_N<=4/27 (LC23–25); the nonlinear-predictor counterexample cannot be substituted for that specified channel.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-logistic-source-covariance.md#4-a-stronger-generic-covariance-claim-is-false-in-the-actual-model
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch10-logistic-source-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/physical-even-mode-calibration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-logistic-source-covariance.md
+  note: LC13–20 采用原链条件 run 源及亏损渐近。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

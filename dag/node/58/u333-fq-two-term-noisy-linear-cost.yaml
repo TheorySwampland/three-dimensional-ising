@@ -1,0 +1,16 @@
+id: u333-fq-two-term-noisy-linear-cost
+kind: conclusion
+title: Two fixed noisy-plane tests approximate the full linear predictor at fifth order
+claim: In H=L²(ρdz), let C be the Riesz covariance operator, v the bulk-plane covariance density and Z_α(g)=τ(ρg)+α^−1/2W(g). The complete linear predictor is ℓ_α=Z_α(α(I+αC)^−1v). With fixed compact smooth h₀=v and h₁=Cv as H-elements, the two-test predictor ℓ̃_α=αZ_α(h₀)−α²Z_α(h₁) has exact error E|ℓ_α−ℓ̃_α|²=α⁵⟨C²v,(I+αC)^−1C²v⟩≤α⁵‖C²v‖² (WN11), for every α>0. The tests are fixed independently of strength and mesh; this is an exact linear cost, not a complete posterior approximation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md#3-a-two-term-linear-predictor-with-an-exact-fifth-order-cost
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weak-noise-cubic-certificate.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

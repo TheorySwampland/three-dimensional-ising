@@ -1,0 +1,26 @@
+id: u333-fi3-traceless-small-coefficient-interface
+kind: conclusion
+title: 无迹方向键误差的小系数消失门槛
+claim: 若实际余项已由精确恒等式写为 ε_N Q(h(·/N))，其中 Q 是原临界态的对称无迹方向键场、h 为固定光滑轮廓，则普通方差≤Cε_N²N³；源及全部键端点与反射面保持固定正物理间距时，平方反射范数≤Cε_N²N（A5）。故与普通 L² 有界插入配对可用 ε_N=o(N^(−3/2))，与反射商中范数有界 packet 配对可用 ε_N=o(N^(−1/2))。中点 C_c² 源保持后一门槛；共同锚点向前源的已知 O(N²) 界只给 ε_N=o(N^(−1))。这些结论保留确定性原源，不扩展到有源或随机删除域的概率协方差。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md#61-可以直接复用的精确定量接口
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md
+  note: 开头记录主研究会话另行独立复算 §6 的三个源约定及系数门槛；不扩大先前 peer 主稿的审查范围。
+relation_list:
+- type: use
+  target_id: base2-anisotropic-contact-gradient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md#61-可以直接复用的精确定量接口
+  note: A5 explicitly applies the symmetric/midpoint versus outgoing source bounds with their original support conventions.
+- type: use
+  target_id: base2-anisotropic-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md#61-可以直接复用的精确定量接口
+  note: The ordinary covariance bound supplies the ε_N²N³ estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: astra-e-native-fusion-partition-interface
+kind: conclusion
+title: A collision interface retaining the ambient partition ratios
+claim: For the original finite common-source full-component experiment, grouping overlapping connected activities by U=S∪T gives V²A_w=W(H)^(−1)Σ_UW(H∖U)Λ_U(H), with the ambient partition ratios retained in Λ_U. The assertion A_w≤2δ_w is exactly the weighted-sum inequality Σ_UW(H∖U)[Λ_U(H)−2B₄(U)]≤0. The termwise bound Λ_U(H)≤2B₄(U) is a sufficient condition refuted by the later retained-cover-fusion obstruction; the exact weighted-sum interface and compensation across unions remain valid.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md#2-exact-grouping-by-the-union-with-partition-ratios-retained
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-cover-fusion-obstruction.md#1-the-retained-local-quantity-and-the-global-target
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md
+  note: Exact current/spin implementations.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md#2-exact-grouping-by-the-union-with-partition-ratios-retained
+  note: 沿用原 full-component law 与 B2 factorization。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-fusion-obstruction.md#2-exact-grouping-by-the-union-with-partition-ratios-retained
+  note: 采用正 quartic B4 活动与 finite switching。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

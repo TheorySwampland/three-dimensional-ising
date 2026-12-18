@@ -1,0 +1,25 @@
+id: base-two-power-mirror-rigidity
+kind: conclusion
+title: Two-power finite-mirror rigidity
+claim: Let C be a real positive-definite tempered covariance represented by a locally integrable function with |C(x)|≤A(|x|^(α−3)+|x|^(β−3)), 1<α≤β<3. Assume signed-permutation invariance and reflection positivity for every coordinate and diagonal mirror. Then C is rotationally invariant, and its entire spectral measure has a radial density F, analytic off zero, with 0≤F(k)≤C_(α,β)A(|k|^(−α)+|k|^(−β)); F>0 off zero if C≠0. Neither homogeneity nor a scaling limit is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/two-power-mirror.md#theorem
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/two-power-mirror.md#application-and-review
+relation_list:
+- type: use
+  target_id: base-mirror-spectral-regularity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/two-power-mirror.md#theorem
+  note: 扩展其谱密度构造。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/mirror-radiality.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/two-power-mirror.md#theorem
+  note: 扩展其联合 log strip 与 Laurent 消去。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u335-slp-initial-gram-stopped-likelihood
+kind: conclusion
+title: A stopped original-output likelihood with an initial Gram budget
+claim: Draw U=(k,C,D) from the unchanged Π₀ before the original observation, let K=R_C²R_D², J_t=∫₀ᵗ(||d_C||²+||d_D||²)du and σ_b=inf{J≥b(U)}. For every finite t, E_actual[K_(t∧σ_b)|U]≤e^(3b(U)). PT pays trace budgets b=b₀+(ητ_C^(1/3)+ζτ_D^(1/3))/3 at cost25e^(3b₀)B_r(η)B_s(ζ), and the mixed square-root mass/trace budgets in SLP12 on their explicit parameter domain. Stopping is pair dependent and creates no common stopped density or component-mean-square representation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-stopped-likelihood-budget.md#5-explicit-pt-payments-for-the-stopped-original-path-statistic
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-stopped-likelihood-budget.md#4-standard-stopping-estimate-for-a-finite-initial-budget
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-stopped-likelihood-budget.md
+relation_list:
+- type: use
+  target_id: u335-pt-trace-stretched-exponential
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-stopped-likelihood-budget.md#5-explicit-pt-payments-for-the-stopped-original-path-statistic
+  note: SLP11 adopts PT25 on separately admissible trace radii.
+- type: use
+  target_id: u335-pt-joint-mass-trace-exponential
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-stopped-likelihood-budget.md#5-explicit-pt-payments-for-the-stopped-original-path-statistic
+  note: SLP12 substitutes the original PT27 parameters; all coefficients are nonnegative.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: defect-colored-induced-path-sector
+kind: conclusion
+title: Exponential bound for all induced-path cluster shapes
+claim: |-
+  At uniform cubic coupling β>0, set w_β=tanh β sech⁸β and λ_β=√21 w_β. If the entire cluster vertex set S induces a path of n edges and its whole edge boundary is present, P_G(C_x⁺=S)≤½sech¹²β w_βⁿ. Summing every induced-path set containing a fixed root and having at least L edges gives F_β(L)≤C_*(L+1)λ_*ᴸ, where λ_β≤λ_*=√21·4096/19683<1. This includes arbitrary stretch and backward steps, but requires the whole cluster set to induce a path.
+
+  In the original four-profile critical normalization, with support-union diameter≤C₀R and first-pair separation≥ρR, the complete induced-path class satisfies limsup_ΛP_Λ^(12,+)(P)≤CR³λ_*^(ρR), limsup_Λ|D_Λ(P)|≤CR⁵λ_*^(ρR), and limsup_Λ|D_Λ(P)|/δ_Λ≤CR⁷λ_*^(ρR), where λ_*<1. Free-box exhaustion is taken at fixed R before R grows. The class consists of full plus-cluster vertex sets whose ambient induced graph is a path, not arbitrary clusters containing paths or all trees.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md#all-induced-paths
+- research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md#actual-critical-scale-and-limit
+- research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md#scope
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-domain-control-review.md
+relation_list:
+- type: use
+  target_id: defect-colored-cluster-domain
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md
+  note: 路径总和保留 boundary normalizer penalty。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-localization.md#statement
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md
+  note: 相对实际亏损比例采用 source-star 正下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

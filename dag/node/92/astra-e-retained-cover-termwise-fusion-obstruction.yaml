@@ -1,0 +1,22 @@
+id: astra-e-retained-cover-termwise-fusion-obstruction
+kind: conclusion
+title: The retained-environment termwise cover-fusion candidate is false
+claim: For the three-vertex path with tanh K=1/2 on both edges and unit source only at its center, the original full integer-current retained cover activity has Λ_H(H)=49/144>2B4,w(H)=32/144. The true ambient ratio 9/16 is retained in every contributing cover. Thus the proposed termwise Λ_U(H)≤2B4,w(U) fails even on a forest; this does not refute the global A_w≤2δ_w inequality.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-cover-fusion-obstruction.md#3-failure-with-the-actual-ambient-ratio
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-retained-cover-fusion-obstruction.md#6-final-scope
+  note: Accepted separate analytical review covers RC1–RC15, all union contributions and continuity consequences. Current author SHA256 exactly matches the review binding; author/reviewer exchanged calculations, so this is not blind refereeing. No new numerical checker.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-cover-fusion-obstruction.md#1-the-retained-local-quantity-and-the-global-target
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-cover-fusion-obstruction.md#1-the-retained-local-quantity-and-the-global-target
+  note: Excludes only the retained-ratio termwise candidate Λ_U(H)≤2B4,w(U); the weighted-sum identity and global A_w≤2δ_w target survive.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

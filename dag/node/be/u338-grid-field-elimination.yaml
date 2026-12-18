@@ -1,0 +1,35 @@
+id: u338-grid-field-elimination
+kind: conclusion
+title: Uniform conditional subgaussian estimate for the grid residual
+claim: In the prescribed infinite critical free state, let w be a real absolutely summable coefficient family and R_r(w) the residual after conditioning on the spacing-r coordinate grid. Almost surely E[exp(t R_r(w)) | F_r] ≤ exp(t² A_r(w)/2) for every real t, uniformly over every revealed grid configuration. The deterministic quadratic majorant satisfies A_r(w) ≤ χ_r ||w||₂². The conditional mean is zero, the conditional variance is at most A_r(w), and each finite conditional pth absolute moment is at most c_p A_r(w)^(p/2). With the actual smooth-reference standard deviation Γ_L and e_Lr=χ_r/χ_floor L, the original-state grid residual has ||E_Lr(f)||_p≤C√e_Lr p_s(f) for every signed Schwartz probe and all real scales (4.6). In the weighted norm ||T||=||(1+|u|²)⁻²T||_{H^(−s)}, s>3/2, E||E_Lr||²≤Ce_Lr, giving the same subsequential strong-S′ field laws when e→0 (5.3). Every fixed mixed-moment error is O(e_Lr), not O(√e_Lr) (6.2). The proved power range is r≤L^(2/3−δ); r≤C₀L^(2/3) gives vanishing error without a rate. For 1=r₀|r₁|…|r_J on the same original probability space, the increments I_j=P_r(j−1)M−P_rj M are orthogonal and ∑||I_j||₂²=||M−P_rJ M||₂²≤A_rJ (7.4). Each coarse increment has a conditional subgaussian bound (7.5). The whole weighted field hierarchy satisfies E max_j||X_L−P_rjX_L||²≤10E||X_L−P_rJX_L||²≤Ce_L,rJ (7.6), independent of J. This composes in record spacing at fixed physical scale and does not compare M_L with M_bL. Whenever the grid residual budget e_{L,r(L)} tends to zero, Γ_L/L^κ→γ∈(0,∞) if and only if the predictor reference Γ′_L/L^κ→γ, with the same exponent and amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#3-a-uniform-conditional-subgaussian-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#5-the-whole-discarded-field-is-small-in-a-concrete-hilbert-norm
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#4-the-native-bound-for-every-real-observation-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#6-every-fixed-mixed-moment-has-the-squared-error-rate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#7-exact-nested-composition-without-a-loss-per-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#9-the-correction-to-physical-scale-drift-is-an-exact-coboundary
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#8-covariance-and-reference-amplitude
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-amplitude-mechanism.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#1-source-and-scope
+  note: 采用原态磁化率下界、固定尺度比较和光滑参考方差比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#1-source-and-scope
+  note: 端点 r≤C L^{2/3} 的无速率消去采用严格增长。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md#1-source-and-scope
+  note: 采用有号测试的固定阶配对及包络矩界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

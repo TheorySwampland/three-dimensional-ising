@@ -1,0 +1,24 @@
+id: u336-nb-boundary-square-sharpness
+kind: conclusion
+title: The squared boundary-amplitude cost is sharp in the finite comparison class
+claim: Take two disjoint length-k chains with fixed β>0 and unit source weight only at their roots. Removing the far endpoints and compressing their free-sign boundary gives ΔC_D=B_D²/2 and, for every fixed h>0, (Mhat_D(h)−M_S(h))/B_D²→(1/2)tanh(h)sech²(h)>0 (NB33). Thus the general finite native-comparison class cannot replace B_D² by o(B_D²) using only boundary amplitude. This is not the prescribed full Gaussian source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-native-nonlinear-response.md#9-an-exact-calibration-of-the-squared-boundary-cost
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch19-review-native-response.md
+relation_list:
+- type: refer
+  target_id: u336-nb-native-boundary-budget
+  note: 校准NB1边界平方费的阶数，不是原critical field的渐近反例。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-native-nonlinear-response.md#9-an-exact-calibration-of-the-squared-boundary-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-native-nonlinear-response.md#9-an-exact-calibration-of-the-squared-boundary-cost
+  note: Replacing the general finite native-comparison boundary cost B_D² by o(B_D²) using only boundary amplitude.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

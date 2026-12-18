@@ -1,0 +1,51 @@
+id: base2-actual-observation-current
+kind: conclusion
+title: Exact observation identity
+claim: |-
+  Let \(H\) be a finite free zero-field Ising ferromagnet, with normalized spin partition function \(Z_H(h)\). For a nonzero nonnegative source \(w\), write
+  \[
+  U=\sum_xw_x\sigma_x,\qquad V=E_HU^2>0.
+  \]
+  Let \(Q_w\) choose ordered source marks with weights \(w_xw_yG_H(x,y)/V\), and then choose their component \(C\) in an \(xy\)-sourced current plus an independent sourceless current. Repeated source marks retain their labelled vertex. This is the augmented component, not the native odd component.
+
+  Observe the complete diagonal channel on a finite set \(I\):
+  \[
+  Y_i=\sqrt{s_i}\sigma_i+Z_i,\qquad s_i\ge0,
+  \qquad P=\mathcal L(Y),
+  \tag{1}
+  \]
+  with independent standard Gaussian noise. For each deterministic \(C\), let \(P_C\) be the corresponding output of the genuine free Ising model on \(H\setminus C\), with signal zero on deleted observed coordinates and fresh standard noise on every coordinate. Set
+  \[
+  S_C=\sum_{i\in I\cap C}s_i,
+  \qquad r_C(h)=\frac{Z_{H\setminus C}(h)}{Z_H(h)},
+  \qquad h_i=\sqrt{s_i}Y_i.
+  \]
+  All fields are restricted to the surviving graph without adding boundary fields. Against the standard Gaussian noise law, the actual and deleted output densities are
+
+  \[
+  \boxed{
+  \frac{E_P\operatorname{Var}(U\mid Y)}{V}
+  =E_{Q_w}\left[e^{-S_C}
+     \bigl(1+\chi^2(P_C\Vert P)\bigr)\right].}
+  \tag{3}
+  \]
+  All terms are nonnegative. The denominator inside the chi-square divergence is the actual output law. Replacing it by a Gaussian or dropping its correction is not a finite-volume equality.
+
+  For two nonnegative sources \(w,v\) with \(V_{wv}=E[U_wU_v]>0\), use ordered endpoint weights \(w_xv_yG_H(x,y)/V_{wv}\). The identical calculation gives (3) with the posterior cross covariance and \(V_{wv}\). No polarization of an inequality is needed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#exact-observation-identity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/current-observation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#signed-field-component-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#exact-observation-identity
+  note: 采用带原分母的 signed-field 分量恒等式
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

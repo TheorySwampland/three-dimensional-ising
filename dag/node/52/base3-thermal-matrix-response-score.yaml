@@ -1,0 +1,17 @@
+id: base3-thermal-matrix-response-score
+kind: conclusion
+title: Finite-cylinder thermal score bridge
+claim: For the actual Ising transfer matrix on a fixed square transverse torus of area A=L² and β>0, let r be its leading odd eigenvalue ratio and normalize the actual Doob-chain eigenfunction by E_πf²=1. Then (r′)²≤A p_L″J_L, where J_L=E_ρ[f(s)²f(t)²]−r²E_πf⁴≤(1−r²)E_πf⁴. Equivalently, for τ_L=r+r^{-1}−2, (τ_L′)²≤A p_L″(1−r²)³r^{-4}E_πf⁴. The actual transition-score normalization, transverse area, and odd-eigenfunction cost are retained. The estimate does not justify differentiating a transverse exhaustion limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#odd-eigenfunction-innovation
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-thermal-matrix-response-parity
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#odd-eigenfunction-innovation
+  note: For the leading odd branch of the connected square transverse torus, the positive Walsh construction proves simplicity and analyticity for every β>0, supplying the branch used by the stated score bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

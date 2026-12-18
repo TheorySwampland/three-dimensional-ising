@@ -1,0 +1,26 @@
+id: astra-l-matched-source-hellinger-kl-payment
+kind: conclusion
+title: Matched sources convert the Hellinger budget to a restricted first-colour KL payment
+claim: If both Bernoulli likelihood ratios are ≤B, HG15 gives D_Ber(q||p)≤(4+logB)h². In the actual NS law, equality of the two source boundaries in the query component, or of their projections on a genuine one-vertex side containing both targets, identifies both local kernels and source ratios. Retaining L₂,k≤M and actual alternate-path length ≤D therefore gives C_match(M,D)≤2√M[4+log(1+t^(−(D+1)))]ℓ. The original initial-sector restriction is unnormalized. For M_R=δ^(−a), D_R=ceil(δ^(−b)), a/2+b<1, the payment is O(δ^(1−a/2−b)); in particular a=1,b=1/4 gives O(δ^(1/4)). Unmatched sources and larger likelihood/detour tails remain outside this bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md#4-an-elementary-kl-to-hellinger-comparison-with-an-explicit-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md#5-payment-of-matched-source-first-colour-queries
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md#6-growing-cutoffs-and-the-remaining-first-colour-obligation
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p28-query-information-payments.md
+  note: P28 HG15–26, including projected-source HG20a and explicit cutoff dependence.
+relation_list:
+- type: use
+  target_id: astra-l-second-colour-hellinger-chain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md#5-payment-of-matched-source-first-colour-queries
+- type: use
+  target_id: astra-l-actual-detour-information-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md#4-an-elementary-kl-to-hellinger-comparison-with-an-explicit-cost
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

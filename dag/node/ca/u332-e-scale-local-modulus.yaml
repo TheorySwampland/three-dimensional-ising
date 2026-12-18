@@ -1,0 +1,25 @@
+id: u332-e-scale-local-modulus
+kind: conclusion
+title: 真实 Gaussian 规范的局部对数尺度模与有界原函数
+claim: 保持原 Gaussian 方差规范，所有固定 Schwartz 场测试的真实尺度导数有统一 L² 界，因此 bounded Lipschitz cylinder 的期望有局部对数尺度模。参考 Gaussian MGF 的真实 pair-Palm 有符号流给任意长窗积分绝对值≤1/2；有界原函数或局部模不等于远尾 Cauchy，完整场及固定纯幂振幅仍需额外条件。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deterministic-scale-interface.md#2-what-this-proves-for-the-unmixed-field-law
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-deterministic-scale-interface.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deterministic-scale-interface.md#2-what-this-proves-for-the-unmixed-field-law
+  note: DI7 使用 scale-germ 的 Schwartz/Gaussian envelope。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pair-palm-signed-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deterministic-scale-interface.md#2-what-this-proves-for-the-unmixed-field-law
+  note: DI16–18 采用真实 pair-Palm MGF 流。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

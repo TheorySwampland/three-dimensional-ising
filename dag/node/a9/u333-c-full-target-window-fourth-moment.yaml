@@ -1,0 +1,17 @@
+id: u333-c-full-target-window-fourth-moment
+kind: conclusion
+title: Fourth-moment control of the full-target predictor difference
+claim: At every actual real $R\ge1$, keep the original full Gaussian source X, variance V and observation calibration, and a deterministic finite window I. Let $\mathcal L^{\rm full}_{t,I}$ and $\mathcal L^{\rm in}_{t,I}$ be the optimal linear predictors of X and its I-supported part from the same physical outputs. Put $c_\beta=\tfrac12\operatorname{sech}^2(6\beta_c)$, $r_I=E(X-X_I)^2/V$, $H_I=\max_i\sum_{j\in I}G_{ij}$, $\Theta_I=\max\{1,H_I/c_\beta\}$ and $\eta_I=16\Theta_I\log(e\Theta_I)r_I^2$. Without a Binder-defect premise, $\sup_{t<\infty}E|\mathcal L^{\rm full}-\mathcal L^{\rm in}|^4/V^2\le\eta_I$ (FWQ6). Their centered-square difference has normalized L2 cost at most $32\ell_*\sqrt{\eta_I}+2\eta_I$ (FWQ7). The all-strength supremum is of deterministic expectations; no sign assumption on regression coefficients is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-target-linear-square-in-logarithmic-windows.md#1-one-original-experiment-and-the-precise-upgrade
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spatial-budget-for-full-target-predictor.md#1-original-experiment-and-spatial-budget
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-target-linear-square-in-logarithmic-windows.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

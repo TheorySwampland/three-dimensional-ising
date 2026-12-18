@@ -1,0 +1,22 @@
+id: u332-e-parallel-plane-occupation-anticoncentration
+kind: conclusion
+title: Parallel-plane occupation has a positive random-layer average and vanishing dense zero atoms
+claim: Under the same auxiliary Q_w, the parallel-plane masses M_r admit a jointly measurable L²-continuous version. For ρ_α=(1/W₁)∫e^(−r²/2)(1−e^(−αM_r))dr, the retained constants D₀≥0,D₁>0 satisfy E(1−ρ_α)^N≤(D₀+D₁/α)/N for every positive integer N, and P(ρ_α≤c)≤8(D₀+D₁/α)c for 0<c≤1/2. Thus ρ_α>0 almost surely simultaneously for all α>0. Along nested finite sets of parallel levels whose union is dense, the joint zero probabilities decrease to zero, although each finite-family zero probability is strictly positive. L² continuity is not pathwise continuity, and no original Binder floor is inferred.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multi-plane-bulk-path-occupation.md#2-precise-joint-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multi-plane-bulk-path-occupation.md#6-parallel-levels-common-measurability-and-dense-recovery
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-multi-plane-bulk-path-occupation.md
+  note: The recorded review covers common measurability, dense recovery and the all-integer random-plane estimator; the original-model boundary remains explicit.
+relation_list:
+- type: use
+  target_id: u332-e-common-bulk-multiplane-occupation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multi-plane-bulk-path-occupation.md#7-an-explicit-random-plane-estimator-proves-the-all-n-bound
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

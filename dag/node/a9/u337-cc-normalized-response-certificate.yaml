@@ -1,0 +1,22 @@
+id: u337-cc-normalized-response-certificate
+kind: conclusion
+title: A normalized plane response certifies conditional fluctuations
+claim: For any nonconstant square-integrable plane observable W, Var_π(v_UV)≥Cov_π(v_UV,W)²/Var_πW. For a nonnegative plane-pair polynomial with coefficients α, the denominator may be bounded by D(α)=Σ α_ijα_kl(G_ikG_jl+G_ilG_jk), giving Var_π(v_UV)≥(Σ_eα_eB_e)²/D(α) when D(α)>0. Under H2+G, PK33 forces B_Wa/√Var(W_a)→0 even for growing finite supports. A positive normalized response floor would exclude G under H2; none is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#7-a-normalized-original-model-target-for-conditional-fluctuations
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-cumulant.md
+  note: Corrected author v2, CC25 and CC27–CC32; the denominator bound supplies no positive numerator.
+relation_list:
+- type: use
+  target_id: u337-pk-conditional-cumulant-concentration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#7-a-normalized-original-model-target-for-conditional-fluctuations
+  note: CC31–CC32 explicitly adopt PK33 in the H2+G branch.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

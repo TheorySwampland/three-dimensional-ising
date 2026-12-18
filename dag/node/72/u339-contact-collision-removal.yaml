@@ -1,0 +1,25 @@
+id: u339-contact-collision-removal
+kind: conclusion
+title: All-count collision removal for actual contact records
+claim: For the original complete Gaussian source, λ_N=V_N/W_{2,N} and the actual all-distinct contact subevent satisfy 0≤q_N(u)−q_N^dis(u)≤(1−e^{−u²/(2λ_N)})q_N(u)+u²e^{u²/2}/(2W_{2,N}). At every fixed U, this difference tends to zero uniformly on 0<u≤U, and its integral against du/u is at most U²/(4λ_N)+(e^{U²/2}−1)/(2W_{2,N})→0. A relative conclusion additionally needs q_N(u_N)W_{2,N}/u_N²→∞; no positive amplitude is established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/repeated-source-contact-ceiling.md#6-an-actual-all-distinct-contact-reduction
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/repeated-source-contact-review.md
+relation_list:
+- type: use
+  target_id: u339-four-distinct-contact-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/repeated-source-contact-ceiling.md#6-an-actual-all-distinct-contact-reduction
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_id: u339-gaussian-response-center
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/repeated-source-contact-ceiling.md#6-an-actual-all-distinct-contact-reduction
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

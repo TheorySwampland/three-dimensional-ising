@@ -1,0 +1,25 @@
+id: u332-l-forest-original-row-ceiling
+kind: conclusion
+title: Original-Q moment continuation after the forest mass ceiling
+claim: Keep Q=χ(β)^(−1)Σ_y g_β(y)P_β^(empty,0△y), with no Gaussian endpoint weight, and the complete positive-count root component S. The adopted two-visit bound gives E_Q|S|²≤2χ². Conditional on FCM14 v2, its certificate J_S=(T_S+Γ_S)/C_R satisfies E_QJ_S≤min{1,2·2^(3/4)χ^(3/2)/W_(2,R)} and Q(J_S≥t)≤min{1,2χ²(2/(tW_(2,R)))^(4/3)}, t>0. Unnormalized ν bounds retain the factor D_χ=χ/λ. The condition χ(β_R)=o(R²) is sufficient for E_QJ_S→0; no claim is made that it holds at fixed positive s. These are upper bounds on the forest certificate, never on the full true deletion response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-original-current-moment-ceiling.md
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-component-forest-cavity-mass-ceiling.md
+  note: Companion review conditional on the separately checked FCM14 v2; distinct from the main-manuscript review.
+relation_list:
+- type: use
+  target_id: u332-l-forest-cavity-mass-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-original-current-moment-ceiling.md
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-original-current-moment-ceiling.md
+  note: 采用 PH19 真实原律两次访问界；二阶矩本身已有 OC 更强版本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

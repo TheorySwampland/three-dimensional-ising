@@ -1,0 +1,23 @@
+id: u3310-mixed-history-query-dose-criterion
+kind: conclusion
+title: Moving pair-history dose controls mixed fourth cumulants
+claim: Under original sampled M0 and q_a→0, the actual loss for each history obeys 0≤C_(a,kl)−C_(a,kl)^K≤min{C_(a,kl),2β_cM²W_kW_l q_a²N_H}. If q_a²N_H→0 in probability under each relevant proper source-pair law, the mixed fourth cumulant tends to zero, including signed tests by envelopes; no whole-field Gaussian claim follows. Conversely, for one nonnegative g, an unnormalized deficit δ_a(g)≥δ₀>0 forces ν_a{N_H>[δ₀/(12C₀K_g)]q_a⁻²}≥δ₀/(6C₀²), with C₀=M W(g)² and K_g=2β_cM²W(g)². No mean history length or separately assumed variance lower bound is needed for this unnormalized statement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#6-what-a-small-actual-exploration-budget-would-force
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md
+relation_list:
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#6-what-a-small-actual-exploration-budget-would-force
+- type: use
+  target_id: u3310-mixed-source-deficit-deletion-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#6-what-a-small-actual-exploration-budget-would-force
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: base2-critical-pinned-precision-sign-obstruction
+kind: conclusion
+title: A positive off-diagonal precision occurs after actual critical signed pins
+claim: Isolate a lattice square 0,1,2,3 by pinning its sixteen exterior nearest neighbors so their sums induce fields (2J,0,−2J,0), J=β_c>0. This event has positive probability. With B₁=σ₁,B₃=σ₃, the opposite conditional means are η+b(B₁+B₃)+γB₁B₃ and −η+b(B₁+B₃)−γB₁B₃, where γ=[tanh(4J)−2tanh(2J)]/4<0. Spin-flip/exchange symmetry makes R=B₁B₃−E B₁B₃ orthogonal to 1,B₁,B₃; the linear-regression residual covariance is −γ²Var R<0. Its positive-definite Schur covariance therefore has positive off-diagonal precision, yielding (C^(−1))_(02)>0. Pins lie outside the plane, so no plane-only erasure counterexample is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#thirty-second-research-batch
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#thirty-second-research-batch
+  note: The text explicitly records two independent readers checking the pin realization and regression calculation, and reiterates this check at the batch end.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

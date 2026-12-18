@@ -1,0 +1,22 @@
+id: u332-e-dlr-first-contact-insertion
+kind: conclusion
+title: A first-order contact insertion below white-noise independence
+claim: For J_N(f)=W_N(f)/(κε_N), fixed real Schwartz probes g₁,…,g_r and h∈C_b²(ℝ^r), E[J_N(f)h(X_N)]=∑_j(∫fg_j)E[∂_jh(X_N)]+O(N^{−1}‖∇h‖∞+b_N‖∇²h‖∞) ((22)). For nonzero f, Var J_N(f)∼s_D∫f²/(κ²ε_N²)→∞ ((25)). This is a weak insertion identity; it does not identify J_N with the spin field or a bounded-variance representative of its limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md#6-the-contact-response-persists-one-order-below-independence
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dlr-score-stein-and-sources.md#9-the-weaker-order-contact-insertion-also-checks-out
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dlr-score-white-noise.md
+relation_list:
+- type: use
+  target_id: u332-e-dlr-white-noise-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md#6-the-contact-response-persists-one-order-below-independence
+  note: 同一 DLR 得分与自旋规范；contact 为 theorem 后的单独弱插入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: astra-e-augmented-capacity-bubble-restatement
+kind: conclusion
+title: The deterministic-set capacity interface retains the same bubble denominator
+claim: Under the critical source and positive-core observer assumptions AS5, every nonempty deterministic finite S⊂D_N has Q_N(K′∩S≠∅)≥c_D(χ_N/N³)|S|²/[Σ_{z,u∈S}G(z,u)] (AS12). For the independent first component, EΣ_{z,u∈K∩D_N}G(z,u)≤C_Dχ_NB_cDN (AS13). Combining the known local-mass event with this energy bound reproduces AS7 up to constants; expressing it as capacity does not remove the bubble denominator. The fixed-bridge padding factor p_β^ℓ, p_β=tanh²β, does not authorize adaptive bridge selection after observing both full supports at the same cost. No adaptive bridge theorem or native-current conversion is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#4-capacity-restatement-and-the-short-bridge-boundary
+topic_list:
+- current
+verification:
+  status: no_check
+relation_list:
+- type: use
+  target_id: astra-e-growing-source-augmented-overlap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#4-capacity-restatement-and-the-short-bridge-boundary
+  note: AS12 uses the same AS5 source comparison and AS13 reproduces the AS7 interface rather than improving its denominator.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#4-capacity-restatement-and-the-short-bridge-boundary
+  note: The paragraph following AS13 explicitly uses the known single-component local-mass Paley–Zygmund estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

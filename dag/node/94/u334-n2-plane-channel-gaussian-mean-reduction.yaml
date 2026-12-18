@@ -1,0 +1,20 @@
+id: u334-n2-plane-channel-gaussian-mean-reduction
+kind: conclusion
+title: Every genuine plane-only channel reduces to observing the actual mean
+claim: Under the same CGF branch and sublist, every well-defined plane-only Markov observation Y_R, with arbitrary scale-dependent strength, coarsening, adaptive plane signals or independent extra randomness, satisfies sup_Y E W_2²(Law(F_R|Y_R),Law(M_R|Y_R)*γ_S)→0. The exact mean/covariance/cross-covariance identities CGF24 and uniform trace-covariance error CGF25 retain the actual conditional mean. Prediction loss decomposes as E tr C_R+E‖M_R−E(M_R|Y_R)‖². Thus the conditional shape error is uniformly paid through these channels while observability of M_R remains a distinct obligation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-half-space-field-gaussian-shape-batch17.md#6-uniform-reduction-through-every-genuine-plane-only-observation
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-conditional-half-space-field-gaussian-shape-batch17.md
+relation_list:
+- type: use
+  target_id: u334-n2-half-space-conditional-gaussian-shape
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-half-space-field-gaussian-shape-batch17.md#6-uniform-reduction-through-every-genuine-plane-only-observation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

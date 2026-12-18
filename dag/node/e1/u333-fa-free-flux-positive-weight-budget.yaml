@@ -1,0 +1,23 @@
+id: u333-fa-free-flux-positive-weight-budget
+kind: conclusion
+title: A positive flux weight must retain its initial profile and motion
+claim: For T_β=C_βA and fixed w>0, Λ_β(w)=max_a(T_βw)(a)/w(a) gives φ_β(a)≤[t_β/t_(β₀)]w(a)‖φ_(β₀)‖_(∞,w)exp∫Λ_s(w)ds (11), and inf_(w>0)Λ_β(w)=ρ(T_β) on a connected nontrivial domain (12). A differentiable moving weight instead requires the extra term −∂_βlog w_β in the Dini bound (13). For β₀∈[β_c/2,β_c) and w=φ_(β₀) in a cube, s₀=R/L(β₀)≥1 forces ∫_(β₀)^(β_c)Λ_s(w)ds≥cs₀−log(CRs₀) (15). This diagnoses that certificate, not a lower bound on the actual derivative or every scale choice.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/free-boundary-flux-differential-operator.md#31-a-fixed-weight
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/free-boundary-flux-differential-operator.md#32-a-weight-depending-on-the-parameter
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/free-boundary-flux-differential-operator.md#33-keeping-an-interior-roots-small-initial-value
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-free-boundary-flux-differential-operator.md
+  note: Complete root check of finite matrix, evolution, weight and Perron statements (1)–(23), with pre-derivation cut-profile and entrywise-remainder contributions disclosed.
+relation_list:
+- type: use
+  target_id: u333-fa-free-flux-exact-matrix-evolution
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/free-boundary-flux-differential-operator.md#31-a-fixed-weight
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

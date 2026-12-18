@@ -1,0 +1,21 @@
+id: u337-cc-normalized-response-floor-gap
+kind: question
+title: A correctly scaled nonnegative combination of response gaps
+claim: A related sufficient target is a correctly scaled lower bound for a nonnegative combination of B_e=κ_μ(U_a,θV_a,σ_e−,σ_e+)−κ_μ(U_a,V_a,σ_e−,σ_e+)≥0, normalized by the actual plane-observable variance. Positivity, long-path finite energy, or a nonconstant finite-volume conditional variance does not establish this macroscopic floor. The direct response target is sufficient and is not stated to be equivalent to the finite-reveal target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#10-remaining-original-model-question
+topic_list:
+- response
+relation_list:
+- type: refer
+  target_id: u337-cc-normalized-response-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#10-remaining-original-model-question
+  note: The normalized witness inequality identifies the sufficient scale.
+- type: refer
+  target_id: u337-cc-normalized-reveal-floor-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-014.md#单边扰动与有限揭示下界
+  note: The report explicitly preserves only a one-way sufficient relation between these targets.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

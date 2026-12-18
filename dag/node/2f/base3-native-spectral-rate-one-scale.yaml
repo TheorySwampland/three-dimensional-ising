@@ -1,0 +1,22 @@
+id: base3-native-spectral-rate-one-scale
+kind: conclusion
+title: An explicit thermal rate at one source scale
+claim: Assume A_c>0 and fix the nonzero nonnegative smooth compact source defining δ_N. For real M≥N≥N₀, δ_M≤C_f(M/N)²δ_N. This permits quadratic growth and is not monotonicity of the normalized deficit. With ε=β_c−β and r=ε^{−1/2}, it implies εχ_β≥c_fδ_r^{−1/3} and m_β²/ε≤C_fδ_r^{1/3}. Assume A_c>0 and retain the fixed source's normalized deficit δ_N. Put d(r)=sup_(s≥r)√δ_s and ω(r)=min{d(r),δ_r^(1/3)}, with the supremum over real scales. For ε=β_c−β and r=ε^(−1/2), εχ_β≥c_f/ω(r), m_β²/ε≤C_fω(r), π_β([cε,∞])≤C_(f,c)ω(r), and P(√ε |(X_β)_j|≤R)≤C_f(1+R)√ω(r). Every fixed positive moment length and fixed susceptibility quantile is at least c ε^(−1/2)ω(r)^(−1/2). The one-scale specializations use δ_r^(1/3), δ_r^(1/6) and δ_r^(−1/6), respectively; no monotonicity or power rate for δ is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#result
+- research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#whole-spectral-weight-and-spatial-length
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#source-comparison-by-translation
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#result
+  note: 原正源 Minkowski 比较与 source-scale 亏损比较。
+- type: use
+  target_id: base3-native-spectral-response
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#result
+  note: 谱与端点机制继承原 nearcritical 轴表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u333-c-gaussian-mixed-iic-local-meeting
+kind: conclusion
+title: 原 Gaussian 根混合 IIC 在固定倍尺度盒内相交
+claim: 对原 $\pi_R^{\otimes2}$ 四 marks 及两个独立 pair-plus-vacuum IIC，存在固定模型常数 $M_0,R_0,c_0$，使盒 $\Lambda_{MR}$ 内两条路径见证的相交概率平均至少 $c_0\vartheta_R$，$\vartheta_R=\lambda_R^2/(R^3b_R)$，对全实 $R\ge R_0,M\ge M_0$ 有效。LM11 另给原根平均 one-hit 返回误差 $C\lambda_RR^{-3}(M^{-1}+e^{-cM^2})$；未证明 $\vartheta_R$ 正下界或 MI 截断尾一致消失。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-mixed-local-iic-meeting.md#5-an-internal-meeting-witness-and-its-second-moment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-mixed-local-iic-meeting.md#4-paying-the-root-mixed-one-hit-return-at-the-original-scale
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-mixed-local-iic-meeting.md
+relation_list:
+- type: use
+  target_id: u333-c-iic-one-point-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-mixed-local-iic-meeting.md#4-paying-the-root-mixed-one-hit-return-at-the-original-scale
+- type: use
+  target_id: u333-c-iic-two-hit-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-mixed-local-iic-meeting.md#5-an-internal-meeting-witness-and-its-second-moment
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

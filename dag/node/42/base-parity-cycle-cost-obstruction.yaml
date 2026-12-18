@@ -1,0 +1,25 @@
+id: base-parity-cycle-cost-obstruction
+kind: conclusion
+title: parity 与支持熵费用仍使现有证书平凡
+claim: 实际立方图源加权 parity 律的局部双方块纤维给曲率下界 cN³λ²；total parity 与并支持的相对熵亦至少为 cΣ(K−L)²。在原稿现有方差塌缩计划下，费用超过连接稀有度预算，所有相应 Hölder 证书只返回 pL≤1；相同信息的分步组合不改善。结论不传给更粗的支持或单一连接事件似然。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#an-intrinsic-cycle-cost-with-arbitrary-sources
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#an-intrinsic-cycle-cost-with-arbitrary-sources
+  note: 采用已认证方差塌缩尺度。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#an-intrinsic-cycle-cost-with-arbitrary-sources
+  note: 采用同一源质量信息下的组合比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

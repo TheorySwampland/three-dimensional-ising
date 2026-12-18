@@ -1,0 +1,23 @@
+id: defect-weighted-dilution-rounding
+kind: conclusion
+title: Weighted four-leg dilution admits a stronger endpoint term and deterministic rounding
+claim: On a finite free zero-field ferromagnetic graph, keep disjoint nonnegative source weights and 𝔇=−κ(M₁,M₂,M₃,M₄). Then the original four-leg dilution inequality allows an individual weakening amplitude 0≤a_e≤K_e and independent selection probability 0≤p_e≤1 on each window edge. Its leading term uses r₁₂,e=max{F₁(u)F₂(u),F₁(v)F₂(v)} in 2∑p_ea_e r₁₂,e Cov(M₃M₄,E_e); the unchanged ordered off-diagonal propagator error receives factors 2p_ep_fa_ea_f. At common p and a_e=K_e, A_ℰ≤A_ℰ^max≤2A_ℰ and 𝔇≥2pA_ℰ^max−2p²B_ℰ. With amplitudes fixed, the certificate is multi-affine in the p_e and can be rounded to a deterministic edge subset without decreasing its value. No efficient optimizer, new critical scaling order or positive optimized continuum value follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/collective-route-audit.md#dilution-refinement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-dilution-local-budget.md#2-independent-nonuniform-dilution
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/collective-route-audit.md#review
+  note: Independent draft checks cover the weighted dilution constants, mixed exchange/accepted-law normalization and total variation, arbitrary marking and selected-scale endpoint scope.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/collective-route-audit.md#dilution-refinement
+  note: The original LPS pointwise inputs, source conventions and ordered propagator remainder kernels are explicitly retained.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

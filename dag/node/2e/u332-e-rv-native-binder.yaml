@@ -1,0 +1,26 @@
+id: u332-e-rv-native-binder
+kind: conclusion
+title: Gaussian regular variation gives a native-path Binder lower bound
+claim: In the prescribed critical free nearest-neighbor state on the complete lattice, assume $V_{\lambda N}/V_N\to\lambda^{3+\alpha}$ for every fixed $\lambda>0$, with $3/2\le\alpha<2$. For the original variance-normalized Gaussian source, GP1 gives $B_N\ge c\mathcal H_N/N^2=cN^{1-p}L(N)$ at every sufficiently large real $N$, where $p=3-\alpha$ and $L(N)=\mathcal H_N/N^\alpha$ is slowly varying. No prior two-sided pointwise power envelope or fixed amplitude is required. The lower bound still tends to zero in the stated exponent range and supplies no positive limiting Binder anchor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-rv-native-path-lower-bound.md#gaussian-regular-variation-and-the-native-path-binder-lower-bound
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-square-convolution-native-path.md
+  note: The recorded review covers complete GP1–GP19 under Gaussian regular variation and 3/2≤α<2.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-rv-native-path-lower-bound.md#1-actual-source-and-the-two-retained-inputs
+  note: GP5 explicitly adopts the same-source all-real-scale bound (4.7), with the original V_N and B_N/2.
+- type: use
+  target_id: u332-e-gaussian-rv-radius-restriction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-rv-native-path-lower-bound.md#1-actual-source-and-the-two-retained-inputs
+  note: GP4 explicitly uses the GM43–GM44 radial gamma/mass conclusion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

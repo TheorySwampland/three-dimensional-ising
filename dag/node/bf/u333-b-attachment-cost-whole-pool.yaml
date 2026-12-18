@@ -1,0 +1,31 @@
+id: u333-b-attachment-cost-whole-pool
+kind: conclusion
+title: Two whole-pool budgets for the actual finite-cap attachment cost
+claim: Use the actual ICT/AD2/AGO finite-cap density $j_F$ and its true cost $\kappa_f=E_PY_f<\infty$. For $\eta_c=(9-3\sqrt5)/2<\eta<3/2$, $(3-\eta)/\eta<\ell<3/(3-\eta)$, $2\ell/(\ell-1)<r<p_*(\eta)$ and $p=((\ell-1)/(2\ell)-1/r)^{-1}$, ACW21 gives $|\mathcal J_R(j_F)|\le\Gamma_p\mathcal K_{\eta,r}(C_{\eta,\ell}^{\xi})^{1/(2\ell)}\sqrt{\kappa_f(R)}\Psi_p(s_R)$ for every real $R\in E_\eta$. This has no explicit cap factor, but the density remains the admitted finite-cap density and its cost may depend on that cap. For any fixed $0<\eta<3/2$, $2<r<p_*(\eta)$ and $p_2=2r/(r-2)$, ACW22 instead gives $|\mathcal J_R(j_F)|\le\Gamma_{p_2}\mathcal K_{\eta,r}\sqrt{\Lambda_R\kappa_f(R)}\Psi_{p_2}(s_R)$. No infinite-cap process is constructed. For that actual finite-cost attachment density, ACW27 also retains the same legal unit-noise pool identity $\int US_1S_2\,d\mathfrak F_R=\alpha_R\mathcal J_R$ at each fixed source, even when the density is unbounded. The bound remains a coefficient bound, not an upper bound on optimal nonlinear prediction energy.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#4-the-actual-attachment-density-two-different-cost-versions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#3-paying-the-pool-norm-on-the-original-record-family
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#6-physical-meaning-limits-and-unfilled-obligations
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-lq-selection-and-whole-pool-prediction.md#6-the-actual-attachment-density-and-the-paid-original-record-families
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-attachment-cost-and-whole-pool-variance.md#1-verdict-and-exact-scope
+relation_list:
+- type: use
+  target_id: u333-b-lq-whole-pool-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#4-the-actual-attachment-density-two-different-cost-versions
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-two-source-gaussian-root-moments.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#3-paying-the-pool-norm-on-the-original-record-family
+  note: OPRM 原 P 根矩与同记录族经真正未选择 padding 转为池矩。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/initial-crossed-pair-tails-and-attachment-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md#4-the-actual-attachment-density-two-different-cost-versions
+  note: ICT23–27 的实际分配费用，保留全部有限 cap/真实未来合同。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u334-n5-marked-sign-mmse-defect-certificate
+kind: conclusion
+title: Small marked-sign MMSE gives an original fourth-defect certificate
+claim: For the actual finite allocation observation q_K, with fair hidden sign S, ν_K=m_Kμ_K and r_K=E(S|q_K), set ρ_K=Eν(1−r_K²). The author-only supplement obtains 1−δ≤J_λ(ρ_K), J_λ(r)=r[log(1/r)−2log(1−λ)]/λ. Any actual estimator using only q_K and independent randomization with MSE≤r≤1 gives δ≥[1−inf_(1/2≤λ<1)J_λ(r)]_+. A decoder error ε≤1/2 permits r=4ε(1−ε); in particular ε≤1/24 gives δ≥1−(23/96)log(1296/23)>0. For a deterministic linear overlap statistic its actual moments give ρ≤1−Θ, yielding the weaker sufficient threshold Θ≥5/6. The matrix retains the complete source-induced even response. No scale-uniform recovery input is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/marked-sign-mmse-batch20.md#1-direct-posterior-variance-bound
+topic_list:
+- prediction
+verification:
+  status: no_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/marked-sign-mmse-batch20.md
+  note: The supplement explicitly requires nonauthor review. LO’s later reviewer authored MS, and therefore its adoption of these formulas is not independent review of MS.
+relation_list:
+- type: use
+  target_id: u334-n5-marked-sign-decoding-defect-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/marked-sign-mmse-batch20.md#1-direct-posterior-variance-bound
+  note: MS applies the MR exponential mixture budget directly to posterior variance, with improved error constants.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

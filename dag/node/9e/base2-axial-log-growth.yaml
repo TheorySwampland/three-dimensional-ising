@@ -1,0 +1,60 @@
+id: base2-axial-log-growth
+kind: conclusion
+title: Axial logarithmic growth
+claim: |-
+  Write
+
+  \[
+  G(x)=\langle\sigma_0\sigma_x\rangle_{\beta_c}^{\mathrm f},
+  \qquad q(n)=G(ne_1),
+  \qquad \chi_N=\sum_{|x|_\infty\le N}G(x).
+  \]
+
+  Then, along all positive integers tending to infinity,
+
+  \[
+  \boxed{\frac{N^2q(N)}{\log N}\longrightarrow\infty.}
+  \tag{1}
+  \]
+
+  Consequently,
+
+  \[
+  \boxed{
+  \frac{|x|_\infty^2G(x)}{\log|x|_\infty}\longrightarrow\infty
+  \quad\text{uniformly as }|x|_\infty\to\infty,
+  \qquad
+  \frac{\chi_{2N}-\chi_N}{N\log N}\longrightarrow\infty.
+  }
+  \tag{2}
+  \]
+
+  For the actual axial transfer measure defined below, with cumulative mass \(M(s)=\mu([0,s])\), there is also the threshold consequence
+
+  \[
+  \boxed{\frac{M(s)\log(1/s)}{s^2}\longrightarrow\infty
+  \quad(s\downarrow0).}
+  \tag{3}
+  \]
+
+  Equation (1) strengthens \(N^2q(N)\to\infty\) from the inherited [annular growth refinement](../../critical-3d-ising-conformal-limit/work/annular-growth-refinement.md). Equation (3) improves the lower spectral envelope in [the axial spectral route](scale-conformal.md). Neither assertion gives regular variation or a limiting amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md#statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-review.md
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/annular-growth-refinement.md
+  note: 加强既有无对数严格增长
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md#statement
+  note: 采用真实轴向正转移谱
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

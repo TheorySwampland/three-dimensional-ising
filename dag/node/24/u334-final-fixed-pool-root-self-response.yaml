@@ -1,0 +1,25 @@
+id: u334-final-fixed-pool-root-self-response
+kind: conclusion
+title: 固定选择质量给出同一原池门内的衰减根自响应下界
+claim: 保持原临界自由 NN Z³ 模型、全 Gaussian w_R(z)=exp(−|z|²/(2R²))、π_R(a,b)=w_R(a)w_R(b)G(a,b)/V_R 及 P_R=π_R(a,b)π_R(x,y)P^(a△b,∅)。令 λ_B,R=Σ_z w_R(z)G(0,z)、V_R=Σ_uv w_R(u)w_R(v)G(u,v)，E 为实际 ordinary pool，K 为完整 raw 根。j_R 仅取 BCR3 的 j^χ、j^min 及已允许的 H_par restrictions；在所用同一尺度族上固定0<m₀≤B，0≤j_R≤B 且 E_Pj_R≥m₀。对原物理核 N，定义 J_R^L=E_P[j_R1_{W_E≤Lλ_B,R}E_N(M_w¹M_w²M_E¹M_E²)/(λ_B,R V_R W_E)]。存在固定 C₀，取 L₀=max{1,√(8B/(p_D²m₀))}、p_D=tanh²β_c，则每个满足前提的实 R≥1 有 J_R^L₀≥p_D²m₀exp(−3C₀²/2)/(2λ_B,R V_R)≥c_QSR R⁻⁹>0（QSR1、17、20）。使用的是 a∈E∩K，不需 E⊂K；没有除掉选择质量。只知逐尺度正质量或增长 B 时不宣称常数统一。不构造新的正质量族，不推广至任意 attachment 密度，也不推出宏观正响应、门内响应占总响应的固定比例、Binder floor 或正 Gaussian 观察信号。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p83/153503a03c2256becb10b82c45aefc1529719384-QSR-main-comparison.md.txt#1-所得下界和前提
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p83/153503a03c2256becb10b82c45aefc1529719384-QSR-main-comparison.md.txt#2-原法与已有合同
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p83/153503a03c2256becb10b82c45aefc1529719384-QSR-main-comparison.md.txt#7-适用族限序和不能推出的结果
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p83/0f9ebda480aa3676247599bc2e7dc0c6fab62d38-QSR-review-comparison.md.txt#1-结论与独立性
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p83/b6202f39b00d8d4c3a7ba96eb01d7c8d884a6111-QSR-acceptance.md.txt#2-接收的精确证明范围
+  note: 完整非作者审查覆盖同一冻结 QSR1–20、原法、指定 selector 与固定质量条件；实际作者接收保留该范围，零项必改。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/qsr/sources/BCR-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p83/153503a03c2256becb10b82c45aefc1529719384-QSR-main-comparison.md.txt#2-原法与已有合同
+  note: QSR5–6 明确采用 BCR9、13、18、§6 的同 gate genuine padding/self term，以及 BCR16、§9 的原 pool 二阶矩和 Gaussian 比较；没有独立重读其祖先。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

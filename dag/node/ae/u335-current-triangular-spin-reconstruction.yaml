@@ -1,0 +1,26 @@
+id: u335-current-triangular-spin-reconstruction
+kind: conclusion
+title: An explicit triangular reconstruction of the complete original current component law
+claim: For a finite simple zero-field ferromagnetic graph with finite couplings J, full nonnegative source w, and unnormalized spin sums Z_U, set F_k=(G_V(J)w)_k and b_k(C)=F_kQ_k(C)Z_V(J,0)²/Z_(V\C)(J,0)². For every T containing k, R3 gives 2Z_T(2J,0)(G_T(2J)w)_k=Σ_(k∈C⊆T)b_k(C)Z_(T\C)(2J,0). This is a triangular recursion recovering the complete original vertex-component law when F_k>0, without truncating integer-current multiplicities. It does not identify individual edge currents; F_k=0 retains raw zero coefficients.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#1-an-explicit-triangular-reconstruction
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#hand-verification-of-the-factors
+  note: Author hand verification of the Laurent coefficients and the one-site/one-edge normalization factors.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#1-an-explicit-triangular-reconstruction
+  note: R1 is explicitly adopted as the accepted BSR/FC polarized covariance identity.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/current-reconstruction-and-probe.md#1-an-explicit-triangular-reconstruction
+  note: R1 is explicitly adopted as the accepted BSR/FC polarized covariance identity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

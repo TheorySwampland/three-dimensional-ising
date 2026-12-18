@@ -1,0 +1,56 @@
+id: base2-shrinking-block-energy
+kind: conclusion
+title: Exact block interpolation
+claim: |-
+  Fix \(b\), and write \(F_b(B_Q)=F(B_Q,b)\). Run the conditional Brownian experiment
+
+  \[
+  R(t)=tS_Q^{1/2}B_Q+W(t),\qquad 0\le t\le1.
+  \]
+
+  Its terminal sufficient statistic is equivalent to the original channels on \(Q\). Let
+
+  \[
+  r_b(t)=\mathbb E\!\left[
+   \operatorname{Var}(F_b(B_Q)\mid R(t),B_{Q^c}=b)
+   \,\middle|\, B_{Q^c}=b\right].
+  \tag{4}
+  \]
+
+  The finite Bayesian martingale identity gives
+
+  \[
+  -r_b'(t)=
+  \mathbb E\!\left[c_t^{\mathsf T}S_Qc_t\mid B_{Q^c}=b\right],
+  \qquad
+  c_t=\operatorname{Cov}(B_Q,F_b\mid R(t),b).
+  \tag{5}
+  \]
+
+  It does not assert the generally unsupported Loewner inequality \(C_t\preceq G^Q\). Equations (5)–(8) imply \(-\kappa_Q r_b(t)\le r_b'(t)\le0\), hence
+
+  \[
+  e^{-\kappa_Q}r_b(0)\le r_b(1)\le r_b(0).
+  \tag{9}
+  \]
+
+  All constants are independent of the fixed complement \(b\).
+
+  Averaging over the actual complement yields e^(−κ_Q)D_Q^(π₀)(F)≤E_YD_Q^(π_Y)(F)≤D_Q^(π₀)(F). Arbitrary deterministic nonnegative overlapping block weights obey the corresponding sum bound with κ_*=max_(λ_Q>0)κ_Q. Under G(x)≤C(1+|x|)^(−2Δ), 1/2<Δ<1, and fixed natural strength, κ_Q≤Cα[a(1+L_Q)]^(2−2Δ). Thus every shrinking-physical-diameter block scheme retains its prior annealed energy ratio and cannot rescue the stated worst-output Poincaré mechanism. Fixed macroscopic blocks and the correlated averaged gap–energy product remain outside this obstruction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/collective-boundary-response.md#exact-block-interpolation
+- research/critical-3d-ising-conformal-limit-2/msg/collective-boundary-response.md#physical-block-scale
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/collective-boundary-review.md
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/averaged-boundary-response.md
+  note: 扩展单点局域能量障碍
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

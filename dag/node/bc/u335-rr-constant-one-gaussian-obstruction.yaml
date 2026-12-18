@@ -1,0 +1,22 @@
+id: u335-rr-constant-one-gaussian-obstruction
+kind: conclusion
+title: 有限四环否定常数一 signed Gaussian 支配
+claim: 同耦合自由四环的 Q=(σ_a−σ_d)(σ_b−σ_c)，令 c_β=cosh(4β)。原 Ising 方差为 16/(c_β+3)，同协方差 Gaussian 参照方差为 64/(c_β+3)²，两者差为 16(c_β−1)/(c_β+3)²>0。该有限铁磁例排除普遍常数一比较，未排除非最优常数或原三维临界模型的特殊指数界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md#6-同耦合自由四边形有符号-gaussian-支配连二阶也失败
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md#8-复核有限校准与失败记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md
+relation_list:
+- type: rule_out
+  target_id: u335-rr-tilted-variance-excess-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md#6-同耦合自由四边形有符号-gaussian-支配连二阶也失败
+  note: 排除同源同两点矩阵的普遍常数一 Gaussian 压强支配；不排除非最优常数或特殊三维估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

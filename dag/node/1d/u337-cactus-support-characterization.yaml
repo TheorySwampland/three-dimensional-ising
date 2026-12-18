@@ -1,0 +1,25 @@
+id: u337-cactus-support-characterization
+kind: conclusion
+title: Cactus graphs characterize universal same-coupling support domination
+claim: Every finite simple cactus, including disconnected graphs and isolated vertices, admits an explicit inclusion coupling of the double-vacuum-current support into the FK support at arbitrary finite nonnegative, nonuniform couplings. Conversely, each noncactus graph has a finite strictly positive coupling assignment for which support domination fails. The necessity is an existence-of-an-assignment statement; it does not assert failure at every assignment or at homogeneous positive coupling on an arbitrary full noncactus graph. This support obstruction does not settle general connectivity-partition domination.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/double-current-fk-partition-small-classes.md#6-independent-block-assembly-on-a-cactus
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-double-current-fk-partition-small-classes.md
+relation_list:
+- type: use
+  target_id: u337-theta-support-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/double-current-fk-partition-small-classes.md#6-independent-block-assembly-on-a-cactus
+  note: §6 扩展 theta 计算到允许长度一的路径，再作正耦合扰动证明必要性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/double-current-fk-partition-small-classes.md#5-an-explicit-support-coupling-on-one-cycle
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/double-current-fk-partition-small-classes.md#6-independent-block-assembly-on-a-cactus
+  note: 单环显式支撑耦合经独立块组装。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

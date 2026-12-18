@@ -1,0 +1,21 @@
+id: u335-source-reprojection-noise
+kind: conclusion
+title: 非零连续形状的迹误差与再投影代价
+claim: 取任意固定非零实 q∈C_c^∞(R³)，按 SC14 定义 h_N、g_N 及 ρ_N=∑ᵢg_(N,i)，则 ρ_N(x)=−(2N)⁻¹(𝔙q)(x/N)+O_q(N⁻²)，∑_x|ρ_N(x)|²=(N/4)∫|𝔙q|²+O_q(1)，其中积分严格为正。再作共同锚点无迹投影的精确差 R_N=(1/3)∑_xρ_N(x)𝔅(x) 满足 Var(R_N)≥c_qN 及固定小 t 上 |E exp(itR_N)|≤exp(−c_qt²N)；任意确定性中心化后没有紧的标量子列。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-compatibility.md#4-非零连续形状的迹误差具有准确的一阶主项
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-source-compatibility.md
+relation_list:
+- type: use
+  target_id: u335-finite-range-pair-noise
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-compatibility.md#5-再作共同锚点无迹投影的真实概率代价
+  note: 使用真实 finite-energy 特征函数界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

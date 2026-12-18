@@ -1,0 +1,25 @@
+id: u3310-local-score-spectral-invariance
+kind: conclusion
+title: 局部 heat-bath contact 保持谱尾条件
+claim: 对保持指定反射字符的q−Hψ，固定局域热浴score只改有限距离普通协方差；安全尾起点变化使σ′_p=λ^(N′−4)σ_p，故逆三次矩和四次尾判据不变。范围L_R=o(R)的增长局部score也保持λ≥1−R⁻¹尾质量阶数（C22–23），不提供新OS范数下降。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-contact-spectrum.md#6-局部-heat-bath-contact-不能改变这些尾条件
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shear-contact-spectrum.md
+relation_list:
+- type: use
+  target_id: u3310-third-normal-spectral-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-contact-spectrum.md
+  note: 采用同一规范尾谱。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-contact-spectrum.md
+  note: §6明确采用SS47–49局部score接触与分离响应恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

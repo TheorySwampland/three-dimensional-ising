@@ -1,0 +1,24 @@
+id: u333-fq-original-current-two-way-output-entropy
+kind: conclusion
+title: Original-current averaged output entropy vanishes uniformly in small strength
+claim: Keep the original ordered Gaussian source-pair-plus-vacuum complete record Q_R, independent of the observation spin sample, and let C be its full positive component. The actual covariance-loss square average γ_R=E_QΣ_ijq_iq_j(G−G_(Z³∖C))_ij² is the fixed-R limit of the finite-box averages and obeys γ_R≤Cmin{√δ_R,(R²/λ_R)δ_R^(2/3)} (DO25). Combining this inherited NW bound with the new domain-uniform density estimate and two-output entropy comparison yields lim_(R→∞)sup_(0<α≤α₀)α^−2E_Q_R SKL(p_R,p_R,C⁰)=0 on every declared same-SQ δ_R→0 branch (DO27). The corresponding outer-box limsup and full joint record/output laws satisfy the stated bound. This controls both actual entropy directions, not the deletion likelihood second moment or a native record coupled to the same observation spins.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-genuine-deletion-output-relative-entropy.md#8-averaging-under-the-same-original-law
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-genuine-deletion-output-relative-entropy.md
+relation_list:
+- type: use
+  target_id: u333-fq-two-actual-output-entropy-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-genuine-deletion-output-relative-entropy.md#8-averaging-under-the-same-original-law
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-genuine-deletion-output-relative-entropy.md#8-averaging-under-the-same-original-law
+  note: DO25 combines the credited NW28 outer bound with ID’s actual record passage.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

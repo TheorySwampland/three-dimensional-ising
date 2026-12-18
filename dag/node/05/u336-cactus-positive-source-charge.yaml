@@ -1,0 +1,25 @@
+id: u336-cactus-positive-source-charge
+kind: conclusion
+title: 有限 cactus 的 overlap 精度符号与正源 charge
+claim: 有限自由零场铁磁 cactus、任意非负完整源，CQ3 给 Q=(G∘G)⁻¹ 非对角非正；CQ4 给 Qp≥0 的响应差平方恒等式。任意观察窗保留全源后 c_I⁻¹s_I≥0，障碍、非负线性、对角设计及有符号线性四最优值皆为 s_Iᵀc_I⁻¹s_I。原始能量有显式正差项；32δ只继承至至多单环类，多环统一亏损预算未证。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-cycle-positive-charge.md#1-original-model-and-theorem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-cycle-positive-charge-review.md
+relation_list:
+- type: use
+  target_id: u336-positive-linear-diagonal-duality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-cycle-positive-charge.md
+  note: CQ21–23 使用 VO 最优值识别与 logistic 尾界。
+- type: use
+  target_id: u336-unicyclic-source-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-cycle-positive-charge.md
+  note: CQ24 的常数32仅采用 UC 原限定图类。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

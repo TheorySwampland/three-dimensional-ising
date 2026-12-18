@@ -1,0 +1,18 @@
+id: base3-axial-response-budget
+kind: conclusion
+title: Axial response budget
+claim: 'For q_n=〈σ₀σ_{ne₁}〉, set h_n=n(1−q_{n+1}/q_n), K_n=n²Δ²q_n/q_n, b_n=q_n(1+h_n), and r_n=K_n/(1+h_n). Native constants give 0≤Σ_{n=N}^M r_n/n−log(b_{N−1}/b_M)≤C(1+log N)²/N. The set {n: K_n≥p(p+1)} has upper logarithmic density at most min(1,2/p) and lower logarithmic density at most min(1,3/(2p)). The complementary endpoint restrictions are liminf K_n≤15/4 and limsup K_n≥2. They constrain opposite limiting envelopes; they do not assert convergence or a pointwise interval for K_n.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/axial-response.md#result
+- research/critical-3d-ising-conformal-limit-3/work/axial-response.md#additional-endpoint-constraint
+topic_list:
+- moment
+relation_list:
+- type: use
+  target_id: base3-scaling-route-curvature
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/axial-response.md#result
+  note: Additional endpoint constraint 采用前稿 Wronskian；其余预算使用同一 scoped transfer 输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

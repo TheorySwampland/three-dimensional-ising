@@ -1,0 +1,31 @@
+id: u332-l-coulomb-deletion-certificate-obstruction
+kind: conclusion
+title: 正 Coulomb 分支上的二次删点证书发散
+claim: 仅在 A_c>0 且 |x|G_c(x)→A_c 的正 classical 分支，采用 unit-3 齐次冷却窗口得 (β_c−β)χ_β→∞。在原 Gaussian λ_R=C_R/W_R 与 β_R=β_c−s/(6λ_R) 下，D_R=χ(β_R)/λ_R→∞；EFNR 指定线性证书及保留 exact square 的二次证书均≥(1−e^{-1})²D_R，甚至对有界正 s 与可变 u≥2。下界的是上证书，不是磁化响应；A_c 的正性未建立。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md#2-the-susceptibility-amplitude-and-the-magnetic-normalization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md#3-the-linear-deletion-certificates-diverge
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md#4-retaining-the-exact-square-does-not-remove-this-obstruction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-coulomb-thermal-window-and-deletion-certificate-limit.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md#2-the-susceptibility-amplitude-and-the-magnetic-normalization
+  note: 采用正 Coulomb 分支的真正齐次温度窗口；仅局域 cooling 不够。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md#2-the-susceptibility-amplitude-and-the-magnetic-normalization
+  note: 采用 EFNR25–27 的真实磁化上证书与 full/exterior loss 范围。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md#1-the-published-theorem-really-concerns-homogeneous-cooling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md#2-the-susceptibility-amplitude-and-the-magnetic-normalization
+  note: EFNT1 的正 Coulomb 振幅 A_c>0 是未判定的分支假设。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

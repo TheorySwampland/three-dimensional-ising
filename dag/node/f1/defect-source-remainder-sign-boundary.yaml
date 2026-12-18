@@ -1,0 +1,23 @@
+id: defect-source-remainder-sign-boundary
+kind: conclusion
+title: source remainder 的非 cubic 负例和四-cycle 正校准
+claim: fused calibration source 的 remainder 是 off-diagonal parity-conditional covariance 的倍数（S14）；strongly coupled K4 有负例，经 pendant reduction 可保留四个 distinct marks 与 source-free probe。另一方面 homogeneous four-cycle 每个有限正 coupling 的 remainder、lifted energy shift 和 mean kernel response 都严格正，但 strong coupling 下 actual source kernel 有负 Walsh coefficient。不同作用域均不判断原 critically dominated cubic source 的符号。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-source-remainder-sign.md#tree-sign-and-conditional-covariance-obstruction
+- research/critical-3d-ising-conformal-limit-defect/msg/parity-cycle-remainder-sign.md
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-source-remainder-sign-review.md
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-cycle-remainder-sign-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-remainder-sign.md#tree-sign-and-conditional-covariance-obstruction
+  note: 使用 precise higher-replica remainder 及条件 score 定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

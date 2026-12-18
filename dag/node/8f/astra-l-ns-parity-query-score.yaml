@@ -1,0 +1,24 @@
+id: astra-l-ns-parity-query-score
+kind: conclusion
+title: 原始 query score 的精确核算
+claim: 在有限图固定参数 t 上，D_a=Σ_ea_et_e∂_te。AT20 给 E_Qt[N_a|E_*]=D_a log(C_12C_34)+2E_Qt[Σ_ea_e(π_t^G(e)−π_t^Hα(e))|E_*]，source coefficients 保持不变，两项均非负。无条件版本为 E_QtN_a=2D_a log V_t+2E_QtΣ_ea_e(π_t^G−π_t^Hα)。该恒等式保留局部 vacuum-parity depletion，不用总体 variance-loss 预算代替。 AT26–27 对实验前确定窗口的边使用 N_U≤6|A_α∩U|，给原 exposed odd-union 顶点数低尾。该点数不被识别为容量、协方差保留或正响应。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#7-可局部核验的-query-score-恒等式
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#原始-ns-parity-活动的局部降耦合恒等式与低活动尾界
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#83-完整-gaussian-和原始端点事件
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#6-完整-padding-record-的额外-likelihood-不能丢掉
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-parity-activity-tilt.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-parity-activity-tilt
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-parity-activity-tilt.md#7-可局部核验的-query-score-恒等式
+  note: AT20 对 AT13 有限图右导数；AT27 用同一低活动尾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,59 @@
+id: base-vector-weakening-entropy
+kind: conclusion
+title: Finite vector estimate
+claim: |-
+  Let \(H=(V,E)\) be a finite graph with zero field and free boundary conditions. Take finite nonnegative edge couplings \(J^-\le J^+\), and write
+
+  \[
+  d_e=J_e^+-J_e^-\ge0,
+  \qquad G_\pm(x,y)=\mathbb E_\pm\sigma_x\sigma_y.
+  \tag{1}
+  \]
+
+  For arbitrary coefficient vectors \(b_x\in\mathbb R^m\) and a positive-definite noise covariance \(\Sigma\), define
+
+  \[
+  X=\sum_x b_x\sigma_x,
+  \qquad P_\pm=\operatorname{Law}_\pm(X+\xi),
+  \quad \xi\sim N(0,\Sigma),
+  \tag{2}
+  \]
+
+  with independent noise. Set
+
+  \[
+  W_x=\|\Sigma^{-1/2}b_x\|_2,
+  \quad M_W=\sum_xW_x\sigma_x,
+  \quad F_{W,+}(u)=\sum_xW_xG_+(x,u).
+  \tag{3}
+  \]
+
+  Then
+
+  \[
+  \boxed{
+  D(P_+\Vert P_-),\quad D(P_-\Vert P_+)
+  \le\frac12\left[\operatorname{Var}_+(M_W)-\operatorname{Var}_-(M_W)\right]
+  \le\sum_{e=\{u,v\}}d_eF_{W,+}(u)F_{W,+}(v).
+  }
+  \tag{4}
+  \]
+
+  There is no restriction on the total weakening, observation dimension, or signs of the coefficient vectors. The noise enters through \(W\); for \(\Sigma=\sigma^2I\), it supplies the factor \(\sigma^{-2}\) on the last bound. Finite couplings may be weakened all the way to zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#finite-vector-estimate
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#review
+relation_list:
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#vector-refinement-of-the-fk-coupling
+  note: 推广原标量 FK 方差损失耦合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

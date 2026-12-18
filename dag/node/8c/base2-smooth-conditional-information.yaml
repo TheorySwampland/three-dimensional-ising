@@ -1,0 +1,41 @@
+id: base2-smooth-conditional-information
+kind: conclusion
+title: Conditional information of smooth sources
+claim: |-
+  A separate general inequality translates a nonzero averaged posterior covariance into a quantitative lower bound on conditional mutual information. Let \(U,V\) have finite fourth moments, let \(Y\) be any record, and put
+
+  \[
+  r=\mathbb E\operatorname{Cov}(U,V\mid Y).
+  \]
+
+  Then
+
+  \[
+  \boxed{
+  I(U;V\mid Y)
+  \ge\frac{r^2}{4\sqrt{\mathbb E U^4\,\mathbb E V^4}}.
+  }
+  \tag{19}
+  \]
+
+  For nonnegative linear spin sources in the spin-flip symmetric zero-field ferromagnetic law, Lebowitz's inequality gives \(\mathbb E U^4\le3(\operatorname{Var}U)^2\), and similarly for \(V\). Hence
+
+  \[
+  I(U;V\mid Y)
+  \ge\frac{r^2}{12\operatorname{Var}U\operatorname{Var}V}.
+  \tag{21}
+  \]
+
+  Thus an established positive Gaussian-branch posterior covariance residual also yields a positive coarse conditional-information residual, with no separate entropy-convergence argument. A native upper bound forcing that coarse information to vanish would still be needed for a contradiction. The microscopic area bound (13) cannot provide such an upper bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/entropy-interface-bound.md#conditional-information-of-smooth-sources
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/entropy-interface-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

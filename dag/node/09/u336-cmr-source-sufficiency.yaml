@@ -1,0 +1,28 @@
+id: u336-cmr-source-sufficiency
+kind: conclusion
+title: CMR 红边细化保留蓝图源充分性
+claim: 在同一原 sourced-plus-vacuum 实验的蓝 FK 输出上追加标准归一化红边核后，完整 q,Ω,R 源/基准密度仍为 ρ(Ω)。蓝图已是无强制源比较的充分观察，各投影熵相等且≤log(2−δ)；原有序标记后验为 wi wj 1{i↔j in Ω}/ΣW_D²。有限 CMR 计数属于已信用经典构造；实际临界和固定可和源延拓无需 grey 分量有限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/cmr-source-sufficiency.md#3-the-unforced-source-has-a-sufficient-blue-observation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/cmr-source-sufficiency.md#5-actual-critical-state-and-fixed-summable-sources
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/cmr-source-sufficiency-review.md
+relation_list:
+- type: use
+  target_id: u336-hidden-mark-current-fk-output
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/cmr-source-sufficiency.md#1-fixed-source-and-retained-experiment
+- type: use
+  target_id: u336-fk-two-square-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/cmr-source-sufficiency.md#3-the-unforced-source-has-a-sufficient-blue-observation
+- type: use
+  target_location: https://arxiv.org/pdf/cond-mat/9806312v1
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/cmr-source-sufficiency.md#2-classical-redblue-augmentation-with-its-actual-normalization
+  note: 原稿明确采用经典 CMR 零场式 (5)–(11)，有限计数不另主张首创。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

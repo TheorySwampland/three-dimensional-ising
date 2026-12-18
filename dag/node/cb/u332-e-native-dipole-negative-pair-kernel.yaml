@@ -1,0 +1,19 @@
+id: u332-e-native-dipole-negative-pair-kernel
+kind: conclusion
+title: The actual translated-dipole contact kernel has a negative Gaussian-weighted direction
+claim: In the prescribed critical state, let h=Le₁, c_L=2G(h)² and K_L(z)=−κ₄(σ₀,σ_h,σ_z,σ_(z+h)). Then K_L(0)=K_L(h)=c_L and d_L=K_L(2h)≤2G(2h)²<c_L. Its three-translation matrix has determinant −c_L(c_L−d_L)² and quadratic value 2(d_L−c_L)<0 on (1,−2,1). The original Gaussian pair-weighted contact operator P on L²(π_N) likewise has the exactly centered finite-support witness ψ(X_i)=v_i/π_N(X_i), with ⟨ψ,Pψ⟩=2(d_L/c_L−1)<0, and this embeds in the order-two native spectator sector with the original normalizers. The witness norm may grow, so no uniform negative eigenvalue or radial-score contribution is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-dipole-translation.md#1-the-proposed-mechanism-and-the-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-dipole-translation.md#the-original-gaussian-pair-weights-retain-a-negative-operator-direction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-dipole-translation.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-frontier-review.md#endpoint-compression
+  note: The review covers the exact-model kernel certificate and Gaussian pair-operator embedding, with the resolved-dipole/macroscopic integration limitation. The review explicitly checks the centered additive compression, endpoint resolvent/forcing and signed radial equation, and keeps the full-pair negative direction outside the protected additive subspace.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

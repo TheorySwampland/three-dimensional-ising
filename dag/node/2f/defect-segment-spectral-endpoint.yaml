@@ -1,0 +1,25 @@
+id: defect-segment-spectral-endpoint
+kind: conclusion
+title: 实际段平移谱的多项式端点质量
+claim: 实际无限宽段平移概率谱 ν 的端质量 ν([1−ε,1])≥c_b ε^b，其中 b=8βc²K_IR²；所有 α≥b 的逆 gap 和逆能量矩发散。该谱是未中心化段平移谱，不是向量或中心化能量谱；不证明端点原子或精确临界指数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/segment-spectral-endpoint.md#polynomial-endpoint-mass
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/segment-spectral-endpoint-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-shift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/segment-spectral-endpoint.md#polynomial-endpoint-mass
+  note: 实际 canonical 段谱定义。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/segment-spectral-endpoint.md#polynomial-endpoint-mass
+  note: 采用 H_N≥e^-2b N^-b 与相邻矩比界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

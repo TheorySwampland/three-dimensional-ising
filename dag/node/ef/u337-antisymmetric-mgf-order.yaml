@@ -1,0 +1,25 @@
+id: u337-antisymmetric-mgf-order
+kind: conclusion
+title: 真实反对称源全部实 MGF 随平面强化下降
+claim: PO-B：固定有限实上源向量 U、D=U−θU，非负平面 pair 有限强化路径在物理铁磁区间内，使每个实 ξ 的 E e^{ξ·D} 单调下降。原无限态及 ℓ¹ 源逐次极限适用；任意磁场的 DSS covariance 比较与反射加全局翻转保证 plane 单点均值为零。未给非零宏观响应。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-response-order.md#7-full-antisymmetric-moment-generating-functions
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-plane-response-order.md
+relation_list:
+- type: use
+  target_id: u337-signed-plane-source-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-response-order.md#7-full-antisymmetric-moment-generating-functions
+  note: 同一 DSS 任意实磁场比较；此处保留完整反对称源而非仅二阶曲率。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-response-order.md#7-full-antisymmetric-moment-generating-functions
+  note: 实际平面 tilt 不改变条件半空间核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

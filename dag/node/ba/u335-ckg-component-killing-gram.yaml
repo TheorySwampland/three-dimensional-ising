@@ -1,0 +1,21 @@
+id: u335-ckg-component-killing-gram
+kind: conclusion
+title: Component first returns preserve the original pathwise Gram square
+claim: For the original finite adapted experiment and one fixed p>1, stop each supported component C at the first positive return of ∫₀ᵗ||d_C(O_u)||²du−M_Ct/(4p−1) to zero. Each return is almost surely finite and strictly positive. Killing component factors separately gives G_t=4T₀⁻¹Σ_kf_k²||E_Qk[R_C(O_t)²B_C1_{t<σ_C}]||²_HS. The process is nonnegative and has nonpositive jumps; no supermartingale or endpoint-only representation of G itself is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-component-killing-martingale-envelope.md#4-restored-original-gram-square
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-component-killing-martingale-envelope.md
+relation_list:
+- type: use
+  target_id: u335-mcs-zero-budget-positive-return
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-component-killing-martingale-envelope.md#2-component-first-positive-returns
+  note: CK6明确复用MCS20–21有限信号识别论证；新点是按组件停止并恢复Gram因子化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

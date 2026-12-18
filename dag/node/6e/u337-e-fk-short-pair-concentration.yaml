@@ -1,0 +1,21 @@
+id: u337-e-fk-short-pair-concentration
+kind: conclusion
+title: Short-pair concentration in the original FK geometry
+claim: For the variance-normalized Gaussian source at every real N ≥ 1 in the specified critical free state, let U_N,r = Σ_|x−y|∞≤r a_N(x)a_N(y)1_{x↔y}, including ordered and repeated marks. Then Var U_N,r ≤ C(r/N)³ for N,r ≥ 1. With L_N,r = S₂−U_N,r, |Var S₂−Var L_N,r| ≤ C[(r/N)^(3/2)+(r/N)³]. Thus pairs farther apart than any r_N = o(N) carry the fluctuating part; the short-pair mean is not asserted to vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-flow.md#1-result-and-role-in-the-original-problem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/cluster-flow-review.md
+relation_list:
+- type: use
+  target_id: u337-e-fk-zero-bias
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-flow.md#1-result-and-role-in-the-original-problem
+  note: 使用普通 FK 条件符号的 S2、S4 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

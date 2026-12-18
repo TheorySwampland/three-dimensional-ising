@@ -1,0 +1,25 @@
+id: astra-l-plane-core-information-reduction
+kind: conclusion
+title: The exact count-bin remainder after the leaf payment
+claim: With the same original measures, full reference counts and bins, PLCE21 gives R(μ_N)+H_N=C_N+T_N, while 0≤T_N≤L_N. Hence C_N−H_N≤R(μ_N)≤C_N−H_N+m_Nlog(C_β/m_N). At the original polynomial cutoff on the selected J_R=log(1/δ_R)→∞ branch, R(μ_N_R)=o(J_R) is equivalent to C_N_R−H_N_R=o(J_R). The signed cancellation is retained; neither remaining estimate is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-core-conditional-entropy.md#9-the-exact-original-countbin-remainder-after-the-payment
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p71-original-plane-leaf-core-conditional-entropy.md
+relation_list:
+- type: use
+  target_id: astra-l-plane-leaf-core-conditional-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-core-conditional-entropy.md#9-the-exact-original-countbin-remainder-after-the-payment
+  note: PLCE23 代入已支付 leaf 条件熵。
+- type: use
+  target_id: astra-l-plane-entropy-polynomial-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-core-conditional-entropy.md#9-the-exact-original-countbin-remainder-after-the-payment
+  note: PLCE24 采用 PS17 连接原未截断 dense 目标。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

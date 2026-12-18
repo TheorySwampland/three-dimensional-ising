@@ -1,0 +1,21 @@
+id: astra-e-two-port-decorated-chain-counterexample-criterion
+kind: conclusion
+title: A high-contact block would yield a genuine small-defect factor-two counterexample
+claim: For a fixed block with signature (t,h), replace each edge of an n-vertex path by that block and use unit source on retained vertices only. Then δ_n=[(1+4t+t²)/(1−t²)]/n+O_t(n^(−2)) and A_n/δ_n→1+2[t²+h(1−t²)]/(1+4t+t²). Thus h>(1+4t−t²)/[2(1−t²)] would give actual common-source A_n>2δ_n for large n. No such block is constructed; h≤1 requires t<√5−2, and h≤t rules out this criterion for edge-built series-parallel blocks. It is an auxiliary graph-uniform diagnostic, not a critical-lattice counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#5-a-concrete-diagnostic-for-the-unresolved-factor-two-comparison
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#6-evidence-and-limits
+  note: Source reports induced-spin/current recurrence and independent five-state checks of looped constituent composition, full source-bearing substitutions, projected laws, collision products, the theta half-cap guard and exact finite-chain formulas. No count truncation; asymptotics are written, not fitted.
+relation_list:
+- type: use
+  target_id: astra-e-two-port-full-boolean-contact-closure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#5-a-concrete-diagnostic-for-the-unresolved-factor-two-comparison
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

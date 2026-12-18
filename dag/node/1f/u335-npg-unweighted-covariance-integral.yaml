@@ -1,0 +1,22 @@
+id: u335-npg-unweighted-covariance-integral
+kind: conclusion
+title: 原 posterior covariance 差的无权全时间积分
+claim: 在同一原 native/Gaussian 实验和正包络目标类，∫₀∞E∑_iq_i(a_i^F−c_i^F)²dt≤(3+4K₀)L_F²(√θ_R+d_R^(1/3))→0，其中 a_i^F、c_i^F 是两个实际 posterior 的目标—自旋 covariance。该结论是同 SQ 的 δ_R→0 假设分支的必要条件，不含指数时间权，也不提供正 native 下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md#全半轴无权-covariance-差积分
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-17.md#2-主稿与复核
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-process-globalization.md
+relation_list:
+- type: use
+  target_id: u335-fnc-covariance-discrepancy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md#全半轴无权-covariance-差积分
+  note: 前段采用 FNC20，后段采用分别 filtration 的 MMSE/Itô 尾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

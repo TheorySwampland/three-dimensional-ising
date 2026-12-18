@@ -1,0 +1,23 @@
+id: u337-af-three-pin-amplitude-equivalence
+kind: conclusion
+title: 正三 pin 平均与有号分离四源幅度等价
+claim: 在原二点包络下，固定非零非负离面 f 与三个非零非负、支撑两两分离的平面测试 h_r。令 K_a=−κ(U_a,T_a1,T_a2,T_a3)≥0，E_a=a^(6−6Δ)ΣΠ_rh_r(az_r)||N_{z1,z2,z3}[U_a]||²，W_a=a⁶ΣΠ_rh_r(az_r)。则 K_a²/(c⁶W_a)−Ca^(2Δ)≤E_a≤(B/c³)K_a+Ca^(2Δ)，W_a→Π_r∫h_r>0。因此正 liminf 等价，趋零也等价；没有假定不同三 pin 预测正交。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#定理-af4正三-pin-平均与有号分离四源幅度等价
+source_label: AF4
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md
+  note: AF v2，AF15–AF19；固定非零分离正探针。
+relation_list:
+- type: use
+  target_id: u337-af-separated-pin-energy-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#4-三块分离平面探针一个等价的原模型幅度证书
+  note: AF17 采用 AF14 的统一平方近似及原四源固定符号。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u337-m-polynomial-boundary-buffer
+kind: conclusion
+title: Complete growing-source cost and an explicit polynomial buffer
+claim: Under the narrow-window conditional wired-boundary hypothesis, let F_a be real bounded local physical observables with full flip-amplitude sum A_a and support radius K_a. For integer r(a)≥2 and R(a)≥K_a+r(a), the supremum over every complete exterior membership input of |Γ_{H_R}T(F_a)−μ(F_a)| is at most A_aM(r(a))≤CA_a(logr(a)/r(a))^{κ_Δ}. If A_a≤C_Aa^−q and r(a)=⌈a^−p⌉, pκ_Δ>q suffices for convergence to zero. For the normalized compact linear source q=Δ. The sufficient physical buffer diverges; no fixed macroscopic or source-scale buffer conclusion is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-wired-boundary-rate.md#8-the-complete-growing-source-cost-and-an-explicit-polynomial-buffer
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-wired-boundary-rate.md
+relation_list:
+- type: use
+  target_id: u337-m-conditional-wired-rate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-wired-boundary-rate.md#8-the-complete-growing-source-cost-and-an-explicit-polynomial-buffer
+- type: use
+  target_id: u337-m-boundary-mixing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-wired-boundary-rate.md#8-the-complete-growing-source-cost-and-an-explicit-polynomial-buffer
+  note: 明确采用 DBM25，并保留全部振幅。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

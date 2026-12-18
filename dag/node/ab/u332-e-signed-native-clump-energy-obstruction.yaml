@@ -1,0 +1,22 @@
+id: u332-e-signed-native-clump-energy-obstruction
+kind: conclusion
+title: Native clumps with many odd branches can have vanishing full signed energy
+claim: Assume additionally G(x) is comparable to (1+|x|∞)^(−p), 1<p≤3/2. There are admissible native odd-component sets S_N with |S_N| comparable to N^p, endpoint separation comparable to N and at least cN^p actual odd degree-four vertices, yet L_N(S_N)/V_N is comparable to N^(1−p)→0. The upper bound also covers every deterministic/random subset and every multiscale linear combination using only these sites. The old nonnegative-capacity clump construction is credited; this result controls the entire signed inverse-Gram energy. Each finite containing graph gives positive record weight, with no growing-record lower probability or actual-law energy-quantile counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md#7-conditional-power-envelope-evaluation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-signed-native-energy-geometric-obstruction.md
+  note: SE review separately checks the additional envelope, degree-four parity construction, matching path lower bound and absence of a growing-record probability claim.
+relation_list:
+- type: use
+  target_id: u332-e-clustered-set-signed-prediction-upper
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md#7-conditional-power-envelope-evaluation
+  note: SE19–21 apply the power-free clump bound after imposing the additional two-sided power envelope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

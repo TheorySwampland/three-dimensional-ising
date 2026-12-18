@@ -1,0 +1,20 @@
+id: u336-regular-tree-uniform-depth
+kind: conclusion
+title: A regular-tree ratio bound uniform in depth
+claim: Fix b≥2 and bt>1 in the regular-tree leaf-source family. Equation (T36) gives V_h≤(N_V/N̲_K)K_h and Var(f_h)/δ_h≤1+4N_V/N̲_K for every depth h, where N̲_K=8b(b−1)t²+2b(b−1)(b²+b−3)t⁴>0. This coefficient is continuous on 1/b<t<1. Hence the ratio cannot diverge along h→∞ and t_h→b^(−3/4), without an order-of-limits assumption. The estimate is coarse and does not claim a sharp constant for all depths.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md#a-bound-uniform-in-depth-near-the-moment-threshold
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-even-mode-review.md
+relation_list:
+- type: use
+  target_id: u336-tree-source-moment-recursion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md#a-bound-uniform-in-depth-near-the-moment-threshold
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

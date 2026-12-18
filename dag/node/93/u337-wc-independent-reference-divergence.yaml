@@ -1,0 +1,22 @@
+id: u337-wc-independent-reference-divergence
+kind: conclusion
+title: Nearest-neighbor pairs can make the independent-input reference cost diverge
+claim: At zero source, χ²(P_K,t^0||Q_K,t)≥v(t)²Σ_{i<j}G(z_i,z_j)². If a plane window contains at least ηk nearest-neighbor edges, the bound diverges when k v(t)²→∞. Only in the weak regime t↓0 may this be replaced by kt²→∞. This is L² divergence against the specified independent-input reference; no TV conclusion relative to that reference or nonlinear-source lower bound follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#9-ultraviolet-normalization-versus-source-information
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC49 and its corrected quantifier; the prior unconditional kt² claim was repaired after review.
+relation_list:
+- type: use
+  target_id: u337-wc-walsh-reference-chi-square
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#9-ultraviolet-normalization-versus-source-information
+  note: WC49 retains the two-site terms of WC44.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

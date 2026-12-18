@@ -1,0 +1,28 @@
+id: u338-complete-isolated-leaf-source-collapse
+kind: conclusion
+title: The complete isolated-leaf source contribution has vanishing history mass
+claim: Retain the entire w_a-bearing term in the actual leaf conditional covariance, including its joint mass/parity expectation, actual closure probability and block normalizer (LM10–11). Sum all nonempty parity terms and maximize over every ordered block partition to obtain Ufrak_K. Then 0≤Lfrak_K≤Ufrak_K≤R_K and E_νUfrak_{K_h}≤min{V,24tF_*²} (LM1,20–25). For the original variance-one Gaussian at every real N≥4, the mean and fixed-threshold probability are O(N^{−1}) (LM26). The remaining exterior covariance without w_a and the full response are not bounded above by this result.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md#5-the-original-probability-all-real-gaussian-bound-and-limits
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md#2-the-entire-source-contribution-under-an-actual-leaf-event
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md#4-all-block-choices-and-comparison-with-the-product-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md#6-remaining-contribution-and-exact-scope
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-source-insertion-leaf-contribution-batch-31.md
+relation_list:
+- type: use
+  target_id: u338-finite-shift-history-mass-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md#5-the-original-probability-all-real-gaussian-bound-and-limits
+  note: LM25 explicitly uses BH’s exact hit and shifted-source consequences.
+- type: rule_out
+  target_id: u338-original-history-positive-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md#6-remaining-contribution-and-exact-scope
+  note: Macroscopic lower mass from the specified isolated-leaf source contribution, even before FKG factorization and with every parity term, actual normalizer and block/order choice retained.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

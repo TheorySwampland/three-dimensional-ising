@@ -1,0 +1,21 @@
+id: base3-native-loop-capacity-anchor
+kind: conclusion
+title: Absolute-anchor obstruction to the attachment route
+claim: On the positive-amplitude branch, a nonempty plaquette family fixed in absolute lattice coordinates has valid-fibre probability Q_{w_N}(A)≤Q_{w_N}(u_N∈S)≤F_N(u_N)²/V_N≤C_f/N. Thus one deterministic family’s valid event cannot have positive limiting probability, regardless of its size. Mark-prescribed families avoid this anchor estimate, but o(N/log N) prescribed exterior vertices still cannot supply macroscopic exterior capacity with positive limiting probability. Adaptive roots selected after observing the record lie outside the query bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md#consequence-for-the-attachment-route
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-spreading-response.md#an-exact-bernoulli-attachment-fibre
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md#consequence-for-the-attachment-route
+  note: 采用该 validity event 的 anchor 条件
+- type: use
+  target_id: base3-native-momentum-response-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md#consequence-for-the-attachment-route
+  note: 采用正振幅分支的实际 Coulomb potential 与 variance 尺度（本稿式1、14）。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

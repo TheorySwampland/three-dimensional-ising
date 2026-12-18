@@ -1,0 +1,23 @@
+id: astra-e-boundary-screening-balance
+kind: conclusion
+title: Deletion loss equals prediction minus boundary suppression
+claim: For a finite free zero-field ferromagnet and nonzero nonnegative source, delete a deterministic S and retain the original source and couplings on its complement. With L(S)=V−V^S, P(S)=Var E[M|σ_S], and T(S)=V^S−E Var(M|σ_S), L=P−T and 0≤T≤P≤V. If Q(S)=F_SᵀG_SS^(−1)F_S and N=P−Q≥0, then L=Q+N−T. All boundary averages use a fresh configuration from the original law. For the actual source-current component the source-averaged linear prediction obeys E Q(C∩D)/V≥R_*/2, hence E T/V≥R_*/2−δ. Thus large prediction or capacity alone does not lower-bound free deletion loss; the required compensating screening is not excluded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md#1-deletion-conditioning-and-three-different-variances
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md#2-a-source-cluster-carries-order-one-linear-information-at-the-sourcebubble-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md#3-a-quantitative-screening-requirement-on-a-small-defect-branch
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md#1-deletion-conditioning-and-three-different-variances
+  note: §2 采用原源电流 one-/two-visit 输入与其扣除范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

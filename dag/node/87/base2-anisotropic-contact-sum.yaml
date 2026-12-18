@@ -1,0 +1,45 @@
+id: base2-anisotropic-contact-sum
+kind: conclusion
+title: Anisotropic contact-response sum
+claim: |-
+  At a reflection gap proportional to \(R\), (4) and the existing Dirichlet estimate give
+  \[
+   \|Q(h)\|_\theta^2
+   \le C\min\{\mathcal D(Ph),R^{-5}\|Ph\|_1^2\}.
+   \tag{7}
+  \]
+  For a fixed smooth volume profile on scale \(N\), both terms have order \(N\). Thus the pointwise transfer does not itself improve the compact-source bound.
+
+  There is a nonzero ordinary contact-response sum, with explicit scope. By (5) it is absolutely convergent, and
+  \[
+   \sum_x\operatorname{Cov}(Q_i(x),B_j(0))=\kappa P_{ij}.
+   \tag{8}
+  \]
+  To verify this, symmetrizing the second bond leaves the sum unchanged. Cubic covariance makes the resulting matrix commute with all coordinate permutations, while its first component sum is zero. It therefore has the form \(\alpha P\). Projecting the second component gives the absolutely summed \(Q\)-\(Q\) covariance, equal to \(\mathsf F(0)=\kappa P\) by (4) and our contact limit, so \(\alpha=\kappa\). The tail outside radius \(R\) in (8) is \(O(R^{-1/2})\). This is a limit of finite-support actual coupling derivatives; it does not assume differentiability of a uniformly anisotropic infinite-volume critical state. Its nonzero contribution is concentrated near the microscopic observing bond and gives no separated macroscopic lower bound.
+
+  For an actual normalized smooth pair packet with uniformly bounded reflected norm in the required common-cut geometries, including the prescribed inward translates, the same one-sided proof gives a response to one \(Q\) anchor of order \(N^{-5/2}\), and an extra \(N^{-m}\) for each fixed source-center difference. This can be applied to the smeared packet itself and requires no point-field approximation. Summing the original \(O(N^3)\) bounded volume coefficients gives only an \(O(N^{1/2})\) response upper bound. Physical source derivatives multiply back the corresponding powers of \(N\), so they do not add a gain at that normalization.
+
+  Spatial-axis exchange removes the even scalar channel but does not furnish a response sign. For an odd candidate \(D\) and a packet \(P_1-\rho P_1\), invariance gives \((D,P_1-\rho P_1)_\theta=2(D,P_1)_\theta\). The surviving term is not controlled from below by (4) or (5).
+
+  The thermal trace proof and review also pass at their stated scale. Their finite-matrix bounds use convolution powers one and two, both below the dimension three threshold, so the actual infrared endpoint is admissible. The uniform signed exponential neighborhood, the \(N^{-1/2}\) trace-free error, and the exact summable-interaction Gibbs density give full-law comparison of same-trace perturbations at coupling scale \(N^{-2}\), together with the stated fixed-order responses for uniformly \(L^4\)-bounded observables. These bounds do not extend that parameter window to the unnormalized stress insertion or produce a nonzero response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-fusion-adoption-review.md#response-scope
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-fusion-adoption-review.md
+relation_list:
+- type: use
+  target_id: base2-anisotropic-contact-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-fusion-adoption-review.md#response-scope
+  note: 采用普通接触极限
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-fusion-adoption-review.md#response-scope
+  note: 采用已匹配 HQ 的 Q-Q 与 Q-单键衰减，保证绝对可和
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

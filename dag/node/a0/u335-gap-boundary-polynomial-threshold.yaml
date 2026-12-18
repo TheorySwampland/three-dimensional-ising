@@ -1,0 +1,18 @@
+id: u335-gap-boundary-polynomial-threshold
+kind: question
+title: 固定边界多项式的实际预测误差 BP
+claim: 设实际体场沿 a_j↓0 收敛，已有单位 Riesz 二点协方差并满足 (P)。待证输入 (BP) 是：为某个 (1.1) 的包找到一组固定边界测试函数和一个固定多项式，使 limsup_{j→∞}lim_{N→∞}E|M_a_j,N−P_a_j,N|²<d_Δ,r,g。测试与多项式不依赖网格或外盒；先取外盒极限。只需越过严格 Gaussian 阈值，不必证明更强的全误差趋零 (BA)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-prediction.md#5-一个固定多项式即足够的非高斯证书
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/open-estimates.md#43-新的定量边界预测目标
+topic_list:
+- boundary
+relation_list:
+- type: refer
+  target_id: u335-gaussian-plane-residual
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-prediction.md#5-一个固定多项式即足够的非高斯证书
+  note: §5 以 §4 的严格 Gaussian 残差作为 BP 阈值；BP 不是 §4 结论的前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

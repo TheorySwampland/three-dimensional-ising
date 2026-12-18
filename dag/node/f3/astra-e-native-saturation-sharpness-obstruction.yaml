@@ -1,0 +1,23 @@
+id: astra-e-native-saturation-sharpness-obstruction
+kind: conclusion
+title: Fully source-averaged sharpness and failure of inverse-defect amplification
+claim: 'On the unit-source path with t_m=1−m^(−3), the full native same-source average satisfies θ_m/δ_m→2/3, proving sharpness of the marked-odd-component constant. Add m³ independent unit-source spins: then δ_m∼m^(−2), but b_{ceil(s/δ_m),m}→0 for every fixed s>0, indeed m b→1+s. Every graph has finite couplings; this disconnected varying-coupling family is not a critical cubic-lattice example. For every prescribed α>0, adjusting the number of independent dust spins yields a graph family with b_{ceil(δ^(−α))}→0. The graph family is allowed to depend on α; the source does not assert failure for every α in its single n_m=m³ family.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md#3-a-native-path-computation-and-fully-source-averaged-sharpness
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md#4-uniform-source-ising-counterexample-to-inverse-defect-amplification
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md
+  note: Written quantifier/limit arguments and finite exact checks.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md#3-a-native-path-computation-and-fully-source-averaged-sharpness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-saturation-heterogeneity.md#3-a-native-path-computation-and-fully-source-averaged-sharpness
+  note: Rules out a universal nonzero saturation loss from k=ceil(s/δ) original native seeds based on the mean hit probability alone. The obstruction is a disconnected finite-Ising family with varying couplings, not the critical cubic model.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

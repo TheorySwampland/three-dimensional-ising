@@ -1,0 +1,23 @@
+id: u337-af-posterior-positive-integral
+kind: conclusion
+title: 同一原 posterior 中的非线性预测正积分
+claim: 对有限原 pin 的 Brownian 观测 Y_s^B=sX+B_s、F_s=σ(Y_r^B:r≤s)，有 ES_t(U)²=∫₀ᵗE|Cov(U,X|F_s)+s gᵀCov(X,X|F_s)−gᵀ|²ds，且 ||N_K||²=∫₀^∞E|Cov(R_K,X|F_s)|²ds。积分可由其他观测强度承载，不能用全程正能量推出零强度四阶张量系数的下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#定理-af7同一原-posterior-中的正积分
+source_label: AF7
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md
+  note: AF v2，AF39–AF40；原 posterior 的实际分母与权重。
+relation_list:
+- type: use
+  target_id: u337-af-noisy-posterior-strong-endpoint
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#8-弱观测系数与正积分明确-pin-数依赖
+  note: AF40 使用 AF26/AF29 的真实强观测端点。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

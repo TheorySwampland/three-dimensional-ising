@@ -1,0 +1,79 @@
+id: base2-boundary-saturation-criterion
+kind: conclusion
+title: Posterior association bound
+claim: |-
+  The following statement applies to any deterministic \(m\) satisfying (5), with the same \(\ell_i\ge0\). Let
+
+  \[
+  L(B)=\sum_{i\in P_\Lambda}\ell_iB_i.
+  \tag{8}
+  \]
+
+  \[
+  \boxed{\quad
+  \mathbb E\operatorname{Var}(M\mid Y)
+  \le\mathbb E\operatorname{Var}(L\mid Y).
+  \quad}
+  \tag{10}
+  \]
+
+  This uses a scalar variance comparison for a particular monotone envelope. It does not assert a pointwise Loewner comparison between posterior and zero-field spin covariance matrices.
+
+  There is a useful legitimate matrix bound after averaging over the output. Let \(A:\mathbb R^{P_\Lambda}\to\mathbb R^I\) be \((Ab)_i=\sqrt{s_i}b_i\). For every vector \(v\), the conditional mean of \(v^{\mathsf T}B\) minimizes squared error over all predictors of \(Y\), including linear predictors. The normal equations therefore imply
+
+  \[
+  \mathbb E\operatorname{Cov}(B\mid Y)
+  \preceq Q_A:=G-GA^{\mathsf T}(I+AGA^{\mathsf T})^{-1}AG.
+  \tag{11}
+  \]
+
+  No posterior matrix-order hypothesis is needed for (11). Combining it with (10),
+
+  \[
+  \boxed{\quad
+  \mathbb E\operatorname{Var}(M\mid Y)\le\ell^{\mathsf T}Q_A\ell.
+  \quad}
+  \tag{12}
+  \]
+
+  If the whole finite plane is observed at a common precision \(s\), then \(Q_A=G(I+sG)^{-1}\preceq s^{-1}I\), and
+
+  \[
+  \mathbb E\operatorname{Var}(M\mid Y)\le s^{-1}\sum_{i\in P_\Lambda}\ell_i^2.
+  \tag{13}
+  \]
+
+  \[
+  \boxed{\quad
+  \mathbb E\operatorname{Var}(M\mid Y)
+  \le\sum_{i\in I}\frac{\ell_i^2}{s_i}
+    +\sum_{i,j\in P_\Lambda\setminus I}\ell_iG_{ij}\ell_j.
+  \quad}
+  \tag{14}
+  \]
+
+  There is no cross term or factor (2) in (14). Correlation between the observed and unobserved spins does not change this calculation, because the observed spin contribution has been canceled exactly in \(L-\widehat L\).
+
+  At natural surface precision s_a=αc²a^(2−2Δ), the explicit sufficient condition (20a) is sup_(a,Λ)a^(2Δ−2)Σ_iℓ_(a,i)²<∞ together with lim_(R→∞)sup_(a,Λ)Σ_(|ai|,|aj|>R)ℓ_(a,i)G_ijℓ_(a,j)=0. It gives C_f/α+t_f(R), t_f(R)→0, uniformly in the stated symmetric free boxes. A uniform actual free-half-space exponent-two covariance envelope is a stronger sufficient condition; then the finite-patch error is at most C_f/α+C_f R^(−2Δ). Neither that envelope nor (20a) is established by the full-space exponent 2Δ<2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/boundary-saturation.md#posterior-association-bound
+- research/critical-3d-ising-conformal-limit-2/msg/boundary-saturation.md#natural-surface-scale
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/boundary-saturation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#an-explicit-closed-boundary-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/boundary-saturation.md#posterior-association-bound
+  note: 沿用坐标敏感度公式及单调包络
+- type: assume
+  target_id: base2-gap-native-half-space-saturation-coefficients
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/boundary-saturation.md#natural-surface-scale
+  note: 应用饱和需式 (20a)；仅全空间指数 2Δ<2 不足。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

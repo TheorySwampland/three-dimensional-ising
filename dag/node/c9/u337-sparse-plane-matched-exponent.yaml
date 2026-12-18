@@ -1,0 +1,37 @@
+id: u337-sparse-plane-matched-exponent
+kind: conclusion
+title: H2 下非零平面预测的匹配观测指数
+claim: SPI22–38：固定 c>0、1/2<Δ<1 的全实网格协方差前提 H2 下，任意实 Schwartz 源的确定观测预算≤C_f a^{2Δ}Σ_{i∈A}(1+|ai|)^{-4Δ}。o(a^{-2Δ}) 个地点预测能量趋零；对非负非零紧支上半空间源，每个 K>0 存在至多⌈K a^{-2Δ}⌉点的确定设计使预测能量有正下极限。只是非消失预测，不是完整平面重建。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#8-matching-the-observation-exponent-under-h2
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-sparse-plane-information.md
+relation_list:
+- type: use
+  target_id: u337-sparse-plane-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#8-matching-the-observation-exponent-under-h2
+  note: SPI22–23 使用原确定观测预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#8-matching-the-observation-exponent-under-h2
+  note: §5、§8 明确采用 BS7–8/16 点态包络及 BS3/17–22 平面混合协方差。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#8-matching-the-observation-exponent-under-h2
+  note: §5 采用 WC23–26 Schwartz 卷积估计。
+- type: use
+  target_id: u337-e-plane-conditional-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#8-matching-the-observation-exponent-under-h2
+  note: §6 采用 IF1–3 完整平面条件乘积，辨别完整预测与稀疏预测。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md#8-matching-the-observation-exponent-under-h2
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

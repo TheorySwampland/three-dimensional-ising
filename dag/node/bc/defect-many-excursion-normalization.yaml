@@ -1,0 +1,29 @@
+id: defect-many-excursion-normalization
+kind: conclusion
+title: Many-excursion normalization by the actual self-costs
+claim: |-
+  For a closed binary period of nonempty shifted intervals \(I_i\) and nonempty unchanged gaps, put \(C_{\mathcal W}=Mp-P_{\mathcal W}\) and \(S_{\mathcal W}=\sum_i c_{n_i}^{(0)}\). The periodized inverse-square interaction budget \(\mathcal B_{\mathcal W}\) excludes exactly the identical-packet self-term and gives \(|C_{\mathcal W}-S_{\mathcal W}|\le\mathcal B_{\mathcal W}\). The actual ratio over \(N\) periods satisfies \(|\log Z_{N,\mathcal W}^{\mathrm{ren}}|\le N\mathcal B_{\mathcal W}\) and has per-period logarithmic limit \(S_{\mathcal W}-C_{\mathcal W}\). With maximum run \(n_*\) and minimum gap \(g_*\), \(\mathcal B_{\mathcal W}\le2\zeta(2)b^2K^2r(n_*/g_*)^2\).
+
+  For r=R excursions with R≤n_i≤2R and R²≤m_i≤2R², B_(W_R)≤8ζ(2)b²K²/R. The per-period excess cost differs from the sum of its R actual isolated self-costs by O(R^(−1)); N_R=floor√R gives a renormalized finite ratio tending to one with logarithmic error O(R^(−1/2)). The complete sign field closes after every excursion, and general backgrounds retain their separate plateau pressures. These limits do not presume a finite individual-corner counterterm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md#many-excursion-normalization
+- research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md#growing-canonical-geometry
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/dilute-kink-normalization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md
+  note: 连续加入disjoint packets的mixed比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dilute-kink-normalization.md
+  note: 使用原packet pressure极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

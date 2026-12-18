@@ -1,0 +1,22 @@
+id: astra-e-overlap-determinant-field-scale-gap
+kind: conclusion
+title: The determinant field cube is too small for the stated channel criterion
+claim: Writing S=1ᵀC1, the proved cube ||h||∞≤1/(2√S) has covariance supremum ≤4B. Under the stated Coulomb-scale assumptions n≈N³, B≈N and S≈N⁴, its radius is order N^−2, whereas the prior sufficient cube has radius order (log N)N^−1/2, larger by N^(3/2)log N. At the proved radius R_N²B_N is order N^−3, so substitution does not meet the required diverging tail budget. This excludes that substitution, not the small-field theorem or a non-Gaussian tangent.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-determinant-stability.md#6-exact-scale-comparison-with-the-non-gaussianity-criterion
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-determinant-stability.md#7-checks-and-evidence-limits
+  note: Exact finite overlap tables, repeated-label Wick moments, rational Gaussian block inverses, Schur and determinant bounds, including positive and mixed-sign fields; the all-size domain is the written theorem.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-determinant-stability.md#6-exact-scale-comparison-with-the-non-gaussianity-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-determinant-stability.md#6-exact-scale-comparison-with-the-non-gaussianity-criterion
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

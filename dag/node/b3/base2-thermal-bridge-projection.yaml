@@ -1,0 +1,41 @@
+id: base2-thermal-bridge-projection
+kind: conclusion
+title: Positive current projection of thermal response
+claim: |-
+  A finite-current argument controls the full thermal response more strongly than analyticity and monotonicity alone. Work first in a finite free graph \(H\) containing the thermal block and fixed source vertices \(a,x\), with \(G_{H,\theta}(a,x)>0\). Use the actual additive couplings \(K_e(\theta)=\beta_c+\theta b_e/\chi_R\). Independently draw \(n_1\) with source set \(a\triangle x\) and \(n_2\) with empty source set, both at these couplings. Put \(m=n_1+n_2\), \(c_e(\theta)=b_e/(\chi_RK_e(\theta))\), and
+  \[
+   D_\theta=\sum_ec_e(\theta)(n_{1,e}-n_{2,e}),\qquad
+   V_\theta(m)=\mathbf E_\theta[D_\theta\mid m]
+   =\sum_ec_e(\theta)\mathbf1_{B_e(m)}\ge0,
+   \tag{20}
+  \]
+  where \(B_e(m)\) means that \(m_e=1\) and \(e\) is a bridge in the support of \(m\) separating \(a,x\).
+
+  To prove the conditional identity, distinguish the \(m_e\) copies of each edge and color a copy red or blue according to its current. Conditional on \(m\), all colorings with the prescribed color-source parities have equal probability, independently of the coupling values. A copy in a cycle has mean red-minus-blue color zero, by flipping that cycle. Parallel copies form a two-edge cycle. Every remaining bridge copy separates the two total sources by cut parity and is forced red. This proves (20), including repeated source labels; when \(a=x\), no such bridge can occur.
+
+  The pair-law score and its exact derivative are
+  \[
+  \begin{split}
+   S_\theta&=\sum_ec_e(\theta)m_e
+   -\mathbf E_\theta\sum_ec_e(\theta)m_e,\\
+   y_{H,\theta}&=\partial_\theta\log G_{H,\theta}(a,x)
+   =\mathbf E_\theta D_\theta=\mathbf E_\theta V_\theta,\\
+   y_{H,\theta}'&=\mathbf E_\theta[V_\theta S_\theta]
+   -\mathbf E_\theta\sum_e
+   \frac{b_e^2}{\chi_R^2K_e(\theta)^2}\mathbf1_{B_e(m)}.
+  \end{split}
+  \tag{21}
+  \]
+  The score uses total counts and is centered under the perturbed pair law. The explicit final term is nonnegative and at most \(C_By_{H,\theta}/\chi_R\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#positive-current-projection
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response-review.md#positive-projection-and-response-continuation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

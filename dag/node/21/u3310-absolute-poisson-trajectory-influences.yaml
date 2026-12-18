@@ -1,0 +1,23 @@
+id: u3310-absolute-poisson-trajectory-influences
+kind: conclusion
+title: Whole-trajectory derivatives are absolutely integrable at every order
+claim: For the actual ordinary interlacement cloud and F∞=1_{0 in no infinite vacant component}, fix 0<b₀<b from the uniform small-level finite-cluster tail and weaken its exponent to 0<η<1. There are C₀,K independent of m≥1 and u≤b₀ such that E_u∫|Δ_(v₁)…Δ_(v_m)F∞|dν_g^m≤C₀K^m(m!)^(1/η), and the same full signed integral equals q^(m)(u). The integrals are absolutely convergent in P_u⊗ν_g^m, including the right endpoint u=0. Finite-window kernels converge in this L¹ space for every integer cutoff, with fixed-order stretched-exponential error. Atoms are entire trajectories with all returns.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/poisson-absolute-influences.md#1-result-and-its-precise-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/poisson-absolute-influences.md#5-full-measure-absolute-convergence-and-every-integer-cutoff
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/poisson-absolute-influences.md#6-keeping-the-combinatorial-terms-gives-gevrey-order-1eta
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch42-poisson-absolute-influences-review.md
+relation_list:
+- type: use
+  target_id: u3310-ordinary-vacant-probability-smoothness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/poisson-absolute-influences.md#5-full-measure-absolute-convergence-and-every-integer-cutoff
+  note: PWS supplies the actual compatible derivatives; PAI first proves full-measure absolute convergence before identifying their integrals.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

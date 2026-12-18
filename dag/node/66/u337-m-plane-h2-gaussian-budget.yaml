@@ -1,0 +1,29 @@
+id: u337-m-plane-h2-gaussian-budget
+kind: conclusion
+title: H2 的平面预算与 Gaussian 分支的全观察消失
+claim: 固定正紧支上半源的 H2 给 2z_a→A*>0、kappa_a→kappa*<∞，而 ell_a 为 a^(3−2Delta) 量级，因而完整平面 likelihood 统一有界；未需 G。另加 G，采用旧 PK33/CC31 完整平面 conditional-variance concentration 得 R_a→1 在所有固定有限 Lp、TV/chi²/forward KL→0，对全部 mesh-dependent 有界平面观察一致。无 L∞ 收敛、网格速率或 reverse KL 收敛。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#7-h2-alone-gives-a-uniform-upper-budget-on-the-actual-plane
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#8-the-old-gaussian-branch-input-and-its-exact-consequence
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-plane-source-bayes-score.md
+relation_list:
+- type: use
+  target_id: u337-m-plane-bayes-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#8-the-old-gaussian-branch-input-and-its-exact-consequence
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#8-the-old-gaussian-branch-input-and-its-exact-consequence
+  note: 精确采用 PK33/CC31 的完整平面方差 concentration，不降为固定 smooth observer。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-source-bayes-score.md#7-h2-alone-gives-a-uniform-upper-budget-on-the-actual-plane
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u338-query-dilation-score
+kind: conclusion
+title: Corrected physical score of the original query-count law
+claim: For the actual independent position draws, hold the integer N fixed when differentiating the count probabilities p_{t,N}. With β_t = ∂_t log B_t, define H_{t,N} = ∂_t log p_{t,N}(K)+β_t v⁻¹E[X_t(Z−X_t)|Z] and A_{t,N}(Z) = v⁻¹E[V_t(Z−X_t)|Z]. Uniformly for v = B_t²/N in a fixed positive compact interval, ||H_{t,N}−A_{t,N}(Z)||₂ ≤ C B_t⁻². The correction removes the changing output scale B_t. For the own-variance normalized Gaussian source, the weighted root-velocity budget Q_t=Σ_jλ_j|λdot_j|≤Cd_t log(D/d_t) controls the physical derivative of the complete generating function. Uniformly for v=B²/N in a fixed positive interval, the corrected physical count score approximates the actual fixed-noise Gaussian-mixture physical score with L² error CB^{−η}; the Fisher speeds have the same error. This error is integrable in logarithmic physical scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/dilation-information-batch-11.md#4-the-exact-physical-score-of-the-original-count-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/dilation-information-batch-11.md#2-a-signed-root-budget-controls-the-whole-transform
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/dilation-information-batch-11.md#theorem-di-d-actual-record-convergence-with-an-integrable-rate
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-dilation-information-batch-11.md
+relation_list:
+- type: use
+  target_id: u338-root-mass-velocity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/dilation-information-batch-11.md#1-original-source-and-inherited-input
+  note: 采用 SV10 根质量/速度预算。
+- type: use
+  target_id: u338-strong-query-contact-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/dilation-information-batch-11.md#5-quantitative-native-to-gaussian-comparison
+  note: 采用既有二项内核与端点控制方法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

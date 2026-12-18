@@ -1,0 +1,23 @@
+id: u334-admin-erasure-bulk-law-diagnostic
+kind: conclusion
+title: 同一 SQ 极限体场的 Gaussian 性由完整 erasure 增益诊断
+claim: 在已选定的同 SQ bulk-law 序列 Φ_Rj⇒Φ 上，保持完整 Gaussian 源、固定全矩收敛及 EΦ(w)²=1，w(x)=exp(−|x|²/2)。δ_Rj→δ(Φ)=−κ₄(Φ(w))/2，已有正光滑探针检测及 Lee–Yang 修复给 Φ Gaussian 当且仅当 δ(Φ)=0。令 A_E=(P_E−Q₁,E)/(α³V_R)，其中 P_E 是原完整 rational erasure 后验能量，Q₁,E 保留全 mask 自适应线性基准。对一个共同固定区间 0<α≤α₁，Φ Gaussian ⇔sup_α A_E(R_j,α)→0⇔A_E(R_j,α_j)→0；每条预定正日程分别成立，可任意快衰减或振荡。若 Φ 非 Gaussian，各这些日程的增益下极限均正，但增益极限没有被证明。无需最初整条序列的规范比收敛；不从平面单独 Gaussian 反推体场 Gaussian，也不建立额外正 erasure 增益。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-14.md#6-新组合与原始非高斯目标的确切连接
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-14.md#2-保持同一实际实验
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-14-integration.md
+  note: 独立集成审查明确 PASS 于 §6/I14.13–14 的新组合，继承 QT、EL 与检测输入的原范围。
+relation_list:
+- type: use
+  target_id: u334-b-erasure-binder-characterization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-batch-14.md#6-新组合与原始非高斯目标的确切连接
+  note: I14.14 combines the same-SQ complete-erasure characterization with the fixed limiting-law detector; it supplies no independent positive-amplitude premise.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

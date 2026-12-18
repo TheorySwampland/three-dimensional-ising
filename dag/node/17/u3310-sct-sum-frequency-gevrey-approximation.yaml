@@ -1,0 +1,22 @@
+id: u3310-sct-sum-frequency-gevrey-approximation
+kind: conclusion
+title: A Gevrey shell gives a source-specific polylogarithmic SCT approximation
+claim: The complete recentered SCT kernel factors as f(y)g(z)[F_R^ε(t)−F_R^ε(t−s)]/2, s=y+z−2c. Expanding this single three-dimensional source sum gives exact physical modes A_a(fq_n,gq_n). If the chosen shell cutoff and auxiliary plateau are Gevrey class two, the tail is ≤C_fg w_R|p|a^−1/2R^1/2e^(−c√K). Taking K=C_τlog²(2/a) gives dimension O(log⁶(2/a)) and error Cw_R|p|R^1/2a^τ. External f,g need only be smooth. The span depends on the source pair; every fixed center term and full fixed-order remainder retain their extra radius powers, with no growing-order claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#3-the-actual-sct-kernel-depends-on-one-source-sum
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#4-gevrey-cutoffs-and-a-mesh-uniform-exponential-fourier-tail
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#5-fixed-center-terms-the-full-remainder-and-both-first-pieces
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch16-source-frequency-review.md
+relation_list:
+- type: use
+  target_id: u3310-physical-sct-source-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-frequency-response.md#3-the-actual-sct-kernel-depends-on-one-source-sum
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

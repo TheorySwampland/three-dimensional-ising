@@ -1,0 +1,24 @@
+id: astra-e-high-branch-count-entropy-reduction
+kind: conclusion
+title: Only the dense-branch remainder contributes to the count-entropy target
+claim: For the same unchanged reference count law q_k=Q_p(M=k), split the bulk positive-contact subdensity as l_count=l_low+l_rest using B(C)≤ε_*(|C|−1). Then H_low,count→0 and H_rest,count≤H_count≤H_rest,count+H_low,count+log2. On δ_R→0 the sublogarithmic total count-entropy premise is therefore equivalent to its dense-branch remainder version. This reduction supplies no bound on that remainder.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#4-one-fixed-positive-density-threshold-and-count-entropy
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-low-branching-support-budget.md
+  note: 'Independent review passes the matching LB1–LB27 manuscript including LB21a: fixed positive branch-density threshold, all-space cyclic supports, unchanged-reference entropy removal and typical high-branch-density mass. It does not bound the remaining entropy or prove positive fourth defect.'
+relation_list:
+- type: use
+  target_id: astra-e-low-branch-likelihood-entropy-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#4-one-fixed-positive-density-threshold-and-count-entropy
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md#6-remove-the-entire-induced-path-family-from-the-open-estimate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#4-one-fixed-positive-density-threshold-and-count-entropy
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

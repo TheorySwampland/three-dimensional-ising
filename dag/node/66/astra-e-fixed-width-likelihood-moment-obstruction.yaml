@@ -1,0 +1,25 @@
+id: astra-e-fixed-width-likelihood-moment-obstruction
+kind: conclusion
+title: A homogeneous width-three strip has vanishing contact and divergent likelihood moments
+claim: Let H_m be the full induced graph {1,…,m}×{0,1,2}×{0}, all edge couplings K=log7 and all source weights one. Put t=24/25, p=t², a=2p³, b=a/7^(1/5), ε=7^(−6), c₀=ε²/(1296p²). Then 3m≤V_m≤36ε^(−1)m, δ_m≤40824ε^(−3)/m and Θ_m≤6912ε^(−4)/m, while H₂≥c₀a^m and H_(39/20)≥c₀b^m with a>3/2,b>1. Thus normalized switched-pair TV vanishes while both moments diverge exponentially. This finite fixed-coupling strip is not the critical infinite cubic state.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/likelihood-strip-obstruction.md#4-a-fixed-width-homogeneous-induced-strip
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/likelihood-strip-obstruction.md#6-executed-evidence-and-maintenance-boundary
+  note: Exact complete-component recurrences are inherited unchanged and checked against an independent raw-current oracle on smaller fixtures. Separate column-moment recursion, actual transition minorization, TV/truncation identities and rational fractional-moment comparisons are recorded; no independent-agent review.
+relation_list:
+- type: use
+  target_id: astra-e-switched-pair-exact-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/likelihood-strip-obstruction.md#5-what-this-resolves-and-what-it-does-not
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-ratio-second-moment.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/likelihood-strip-obstruction.md#5-what-this-resolves-and-what-it-does-not
+  note: Repairing uniform untruncated likelihood-moment control merely by imposing bounded degree, fixed treewidth or homogeneous local geometry.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

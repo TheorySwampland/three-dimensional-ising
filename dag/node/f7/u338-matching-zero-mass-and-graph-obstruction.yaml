@@ -1,0 +1,21 @@
+id: u338-matching-zero-mass-and-graph-obstruction
+kind: conclusion
+title: Zero-mass odd clusters and the same graph are indispensable
+claim: On two disjoint edges with marks at all four endpoints and positive source weight at one endpoint of each edge, S_w^H is constant and its parity covariance is zero; the matching cost is also zero only when the zero-mass odd clusters are retained. Dropping them gives a false positive cost. Separately, if H is empty on two unit-weight vertices but J contains their edge, S_w^H is constant under φ_J while J-connectivity is positive; substituting H-matching cost into that J-covariance would give a false lower bound. These exact small-graph checks constrain the certificate, not the critical model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md#4-two-exact-small-graph-checks-of-indispensable-restrictions
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md#2-conditional-domination-and-the-cost-of-parity-repair
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md#4-two-exact-small-graph-checks-of-indispensable-restrictions
+  note: Dropping zero-source-mass odd clusters or applying the same-H matching inequality to a larger current graph J while retaining the smaller H target.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

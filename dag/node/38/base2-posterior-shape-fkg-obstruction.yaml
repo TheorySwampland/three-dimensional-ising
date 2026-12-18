@@ -1,0 +1,35 @@
+id: base2-posterior-shape-fkg-obstruction
+kind: conclusion
+title: Failure of the shape lattice condition
+claim: |-
+  The joint-spin failure in (9) does not itself imply failure of FKG for the shape marginal. That separate question also has a negative answer, including in the native critical cubic state after conditioning finitely many shape coordinates.
+
+  Write \(S=D^c\) for the agreement set and let \(\rho_0(S)\) be its law under two independent original replicas. For the two pins \(A=\{i,j\}\), define \(c_S\) below when \(A\subset S\), and set it to zero otherwise. Then
+
+  \[
+  c_S=G^f_{S,2J}(i,j),\qquad
+  \overline\rho_A(S)
+  =\frac{4}{1-g^2}\,\rho_0(S)
+  \mathbf 1_{\{A\subset S\}}(1-gc_S).
+  \tag{15}
+  \]
+
+  In the original critical cubic state, a finite-coordinate shell event isolates two unfixed agreement indicators whose conditional odds ratio is 1−g tanh⁴(2β_c)<1 and whose covariance is strictly negative. The shell event has positive probability, so this refutes shape log-supermodularity and positive correlation after coordinate conditioning. It leaves unconditional association of the complete shape law and macroscopic screening undecided.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-obstruction.md#failure-of-the-shape-lattice-condition
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-review.md
+  note: Shape extension review covers (15)–(23).
+relation_list:
+- type: use
+  target_id: base2-posterior-disagreement-law
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-obstruction.md#failure-of-the-shape-lattice-condition
+  note: 式 (15) 从实际 Bayesian 分母导出。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

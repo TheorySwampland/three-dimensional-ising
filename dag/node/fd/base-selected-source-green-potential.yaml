@@ -1,0 +1,76 @@
+id: base-selected-source-green-potential
+kind: conclusion
+title: Selected-scale Green potential
+claim: |-
+  Now use the prescribed critical nearest-neighbor correlation \(G(z)\) on \(\mathbb Z^3\), and retain the actual hypothetical quadratic selector from the Euclidean tangent theorem. Fix \(a\in(3/2,2)\). The selected bounds, restated in the replica product note, are
+
+  \[
+  \begin{gathered}
+  \chi_N=\sum_{|z|_\infty\le N}G(z),\qquad
+  \chi_r\le C_a\chi_N(r/N)^a\quad(1\le r\le N),\\
+  \chi_N\ge c_aN^a,\qquad
+  \chi_{RN}\le C_R\chi_N\quad\text{for every fixed }R.
+  \end{gathered}
+  \tag{11}
+  \]
+
+  Integer rounding only changes constants. These bounds hold at all sufficiently large selected scales, and are not imposed on every Coulomb-convergent sequence.
+
+  Fix a bounded Borel observation set \(D\subset\mathbb R^3\). Let \(H\) be any finite free subgraph of the critical nearest-neighbor lattice, and let \(w\ge0\) be any nonzero weights on its vertex set. Both \(H\) and \(w\) may vary with \(N\). Sample the full component \(C\) by (2), and define
+
+  \[
+  \begin{gathered}
+  D_N=\{z\in\mathbb Z^3:z/N\in D\},\qquad
+  \mu_{H,N}=\frac1{\chi_N}\sum_{z\in C\cap D_N}\delta_{z/N},
+  \qquad M_{H,N}=\mu_{H,N}(D),\\
+  \mathcal C_N(x/N,z/N)=\frac{N^3}{\chi_N}G(x-z),\qquad
+  R_{H,N}=\sup_{x\in D_N}\frac{N^3}{\chi_N^2}
+  \sum_{z\in C\cap D_N}G(x-z).
+  \end{gathered}
+  \tag{12}
+  \]
+
+  Set \(R_{H,N}=0\) if \(D_N\) is empty. The kernel is the normalized infinite-volume critical covariance, regardless of the finite graph used to sample \(C\).
+
+  \[
+  \boxed{\quad
+  \sup_{H,w}\|M_{H,N}+R_{H,N}\|_{L^p(\mathbb Q)}
+  \le C(p+1),\qquad p\ge1,
+  \quad}
+  \tag{18}
+  \]
+
+  uniformly over sufficiently large selected \(N\). The constants depend on \(a,D\) and the retained selector bounds, but not on the finite free subgraph or its nonnegative source weights. In particular, for some \(\lambda>0\),
+
+  \[
+  \boxed{\quad
+  \sup_{N,H,w}\mathbb E_{\mathbb Q}
+  \exp\bigl(\lambda(M_{H,N}+R_{H,N})\bigr)<\infty.
+  \quad}
+  \tag{19}
+  \] For the specified broad source, and only in sufficiently large free outer boxes at each selected scale so that its variance has a fixed positive lower bound, the normalized occupation measure of a cube satisfies E μ(B(y,r))^n≤C^n(n!!)^2 r^(an+3−a)≤C₁^n n! r^(an+3−a) for odd n and 1/N≤r≤1. This sharper volume factor has a narrower source/graph scope than the source-uniform exponential bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#selected-scale-green-potential
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-full-source-occupation-moment
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#selected-scale-green-potential
+  note: 应用统一占用矩。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#ultraviolet-estimate
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#selected-scale-green-potential
+  note: 使用选择尺度平方核包络。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#the-quadratic-upper-growth-branch
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#selected-scale-green-potential
+  note: 保留特定二次增长选择序列。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

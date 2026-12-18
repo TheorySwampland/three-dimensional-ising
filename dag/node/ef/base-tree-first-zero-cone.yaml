@@ -1,0 +1,33 @@
+id: base-tree-first-zero-cone
+kind: conclusion
+title: Quantitative first-zero covariance cone on a tree
+claim: |-
+  If the graph is a tree, then
+
+  \[
+  \boxed{(Qb)_x\geq b_x\sin^2\theta_x\geq0\qquad(x\in\mathcal V).}
+  \tag{4}
+  \]
+
+  The proof includes zero source weights directly. Put \(t_{xy}=\tanh J_{xy}\in(0,1)\). For each edge, define the continuous unwrapped argument Whenever the first-zero covariance cone holds on a fixed finite graph, a=b/(wᵀb), η=G^{-1}a and ν_x=(Gw)_xη_x define a probability mixture a_y=Σ_xν_xG_yx/(Gw)_x; the first-zero source velocity is the corresponding covariance-profile average. The theorem supplies the cone on trees, not general graphs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md#tree-theorem
+- research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md#zero-velocity
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md#first-zero-restriction
+relation_list:
+- type: use
+  target_id: base-local-lee-yang-simple-zero
+  evidence_location: research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md#finite-graph-question
+  note: 使用零点简单性和共同导数符号。
+- type: refer
+  target_id: base-cactus-first-zero-cone
+  note: 后稿明确扩展到任意仙人掌图；本条保留原树结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

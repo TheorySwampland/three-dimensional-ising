@@ -1,0 +1,27 @@
+id: astra-e-all-tangent-euclidean-symmetry
+kind: conclusion
+title: Every variance-normalized Ising field tangent is Euclidean invariant
+claim: The coordinate-cone argument establishes Euclidean symmetry for every field-law tangent, including arbitrary meshes and fixed-smear variance normalization. For fixed Schwartz tests, the smeared rotation defect tends to zero uniformly over SO(3) along the full lattice sequence, and the tested infinitesimal rotation identity tends to zero. This does not prove a pure-power normalization, tangent uniqueness, or special conformal covariance. Every such tangent is polynomially reflection positive across every affine plane. The coordinate-cone argument does not assume Coulomb-tangent exclusion or covariance uniqueness.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md#6-exact-lattice-consequence-and-what-remains-open
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md#coordinate-cones-suffice-a-direct-symmetry-route-for-every-ising-tangent
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md#5-cutoff-rotations-with-a-nonradial-envelope-and-the-coordinate-cone
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md#1-结论与读取边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md#9-对本单元归一化与缺陷的适配
+  - research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md#adopted-statement
+  note: The added audit covers the three frozen 3697dfc axial manuscripts, including all-tangent Euclidean symmetry and fixed-test rotation defects, with the stated Gamma_L normalization transfer. It excludes the bypassed old round-cone chain and does not establish uniqueness, a pure-power amplitude, or special conformal covariance. The source explicitly adopts the nonradial actual normalized-tangent theorem, separated analyticity, affine-plane polynomial positivity and full-family fixed-test rotation defects. It does not construct the fixed-power full limit.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md#6-exact-lattice-consequence-and-what-remains-open
+  note: §5 明确复用 cutoff proof 的 bounded products/analytic vector construction，并作 coordinate cone 与非径向 envelope 替换；不采用旧 radial 前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

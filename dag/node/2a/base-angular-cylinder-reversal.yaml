@@ -1,0 +1,77 @@
+id: base-angular-cylinder-reversal
+kind: conclusion
+title: Cylinder reversal exchanges translation and special-conformal operators
+claim: |-
+  For nonzero insertion points, write \(x_i=e^{t_i}\omega_i\), with \(\omega_i\in S^2\), and define
+
+  \[
+  \mathcal C_n(t,\omega)
+  =e^{\Delta\sum_i t_i}
+  S_n(e^{t_1}\omega_1,\ldots,e^{t_n}\omega_n).
+  \tag{4}
+  \]
+
+  The domain retains the restriction that the insertion points are distinct. Formula (4) concerns correlation functions; it does not assume pointwise random field values. The sphere-trace construction and its relation to the complete punctured field are established separately in the radial reversal note.
+
+  Conjugating this identity by the factor in (4) gives the cylinder translation operator
+
+  \[
+  \mathcal P_\mu
+  =\sum_i e^{-t_i}
+  \left[\omega_{i\mu}(\partial_{t_i}-\Delta)
+  +(\nabla_{S^2,i})_\mu\right],
+  \qquad
+  \boxed{\mathcal P_\mu\mathcal C_n=0.}
+  \tag{6}
+  \]
+
+  Exact scaling also gives common radial-time stationarity,
+
+  \[
+  \mathcal C_n(t_1+s,\ldots,t_n+s;\omega)
+  =\mathcal C_n(t;\omega),
+  \qquad
+  \sum_i\partial_{t_i}\mathcal C_n=0.
+  \tag{7}
+  \]
+
+  Since \(x_i\cdot\nabla_i=\partial_{t_i}\), its conjugate is
+
+  \[
+  \mathcal K_\mu
+  =\sum_i e^{t_i}
+  \left[\omega_{i\mu}(\partial_{t_i}+\Delta)
+  -(\nabla_{S^2,i})_\mu\right],
+  \qquad
+  \mathcal K_\mu\mathcal C_n
+  =e^{\Delta\sum_i t_i}(K_\mu S_n)(x).
+  \tag{9}
+  \]
+
+  Let \((\mathscr R F)(t,\omega)=F(-t,\omega)\). Directly from (6) and (9),
+
+  \[
+  \boxed{\mathscr R\mathcal P_\mu\mathscr R
+  =-\mathcal K_\mu.}
+  \tag{10}
+  \]
+
+  The Kelvin-transformed moment has cylinder function \(\mathscr R\mathcal C_n\): inversion sends \(e^t\omega\) to \(e^{-t}\omega\), and its primary weight is \(e^{-2\Delta t}\). Thus (10) is the full angular version of the reversal criterion. Translation invariance of \(\mathcal C_n\) supplies special-conformal invariance of its reversed hierarchy; it does not identify that hierarchy with the original one. Equation (7) concerns common time shifts and does not supply reversal. The Ward defect is translation invariant, transforms as a vector under orthogonal maps, and is homogeneous of degree 1−nΔ.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#cylinder-operator
+- research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#defect-algebra
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#review
+relation_list:
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#setting
+  evidence_location: research/critical-3d-ising-conformal-limit/work/angular-conformal-ward.md#setting
+  note: 完整欧氏/尺度协变与 Riesz 协方差条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

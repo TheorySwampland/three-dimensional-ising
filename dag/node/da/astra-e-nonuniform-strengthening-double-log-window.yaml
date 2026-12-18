@@ -1,0 +1,21 @@
+id: astra-e-nonuniform-strengthening-double-log-window
+kind: conclusion
+title: Uniform original budgets give a growing local strengthening window
+claim: On an arbitrary finite free pair ferromagnet, choose b_e≥0 on existing edges, endpoint set D of size n, degree budget d=max_iΣ_jb_ij, K_e≥ab_e and χ>0. Normalize the fixed nonnegative source once by E₀M²=1 and require ω=min_{i∈D}√(nχ)w_i>0. For K(t)=K+tb/χ, use v=E_tM², D₄(t)=3v²−E_tM⁴, r=||Γ_t||/χ, q=max_i(n/χ²)Σ_jΓ_ij², u=max_i√(n/χ)E_tMσ_i and m=χ²/n. For n_N→∞, uniform a≥a_*>0,ω≥ω_*>0,d≤d_*,q(0)≤Q_*,u(0)≤U_* and D₀,N→0, set κ_*=d_*(1+√Q_*), T_N=(γ/κ_*)log log(1/D₀,N), 0<γ<1. The stated upper-model conclusion is D₄(t)≤CηD₀^(1−η), v(t)−1≤CηD₀^(1/4−η), ||(Γ_t−Γ₀)/χ_N||op≤CηD₀^(1/8−η) and q(t)≤Q_*[log(1/D₀)]^(2γ), uniformly t≤T_N and fixed 0<η<1/8. No optimality or phase-transition radius is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/nonuniform-thermal-bootstrap.md#5-a-growing-double-logarithmic-two-sided-window
+topic_list:
+- thermal
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/nonuniform-thermal-bootstrap.md#7-evidence-and-missing-input
+  note: Finite nontransitive and punctured examples check row smoothing, source/Schur bounds, sixth-cumulant contractions, first-crossing and signed endpoint arithmetic using exact rationals or rigorous intervals. The opening distinguishes the controlled strengthening model from qualified signed conclusions; finite tests do not certify CJN.
+relation_list:
+- type: use
+  target_id: astra-e-nonuniform-thermal-first-crossing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/nonuniform-thermal-bootstrap.md#5-a-growing-double-logarithmic-two-sided-window
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-fq-finite-wick-fourth-action-residual
+kind: conclusion
+title: Complete Wick and fourth actions approach their finite lattice means
+claim: Assume the actual planar bound(P),1<p<3/2, fixed α>0 and the original mask π_a,z=1−exp(−αc²a^(2−p)ρ(az)). For fixed smooth finite-rank cubic trial t_a,S=b_a³h(aS), b_a=a^(p/2)/c, retain every overlap of unordered output/input triples. For h=f^⊗3, the original finite Wick matrix W and covariance-times-fourth matrix D have deterministic lattice-kernel means w_a,N,f=s_a,N,f^⊗3 and d_a,N,f=(α²/2)Σ_i s_a,N,f(x_i)m_a,N,f(x_j,x_k). Their squared annealed Euclidean residuals are bounded respectively by C[a^p+a^((2−p)/2)] and C[a^p+a^((2−p)/2)+a^(η₄/2)] for any fixed0<η₄<2−4p/3 (WQ44). Constants are uniform in containing free boxes. These mean-action estimates require neither a Riesz limit nor a selected field law and retain the same mask in all factors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/wick-fourth-action.md#7-tensor-identities-and-the-finite-lattice-mean-residuals
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-wick-fourth-action.md
+relation_list:
+- type: use
+  target_id: u333-fq-sparse-covariance-row-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/wick-fourth-action.md#10-fixed-sources-reading-scope-and-remaining-work
+  note: SR’s all-moment row input is adopted; WQ keeps common-mask errors rather than replacing them by independent factors.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

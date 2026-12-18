@@ -1,0 +1,41 @@
+id: base-domain-deficit-prediction-obstruction
+kind: conclusion
+title: The domain covariance deficit does not bound exterior prediction
+claim: |-
+  There are two different quantities. Adding the exterior may join previously distinct interior FK clusters, increasing the variance of an interior spin sum. Observing the exterior can also reveal the sign of a cluster that merely attaches to the boundary. The latter need not produce any merger of interior clusters.
+
+  A one-edge Ising system makes this distinction exact. Let the graph have vertices \(u,v\), one coupling \(\beta>0\), \(D=\{u\}\), \(B=\{v\}\), and \(t=\tanh\beta\). Then
+
+  \[
+  \operatorname{Var}_{\{u,v\}}(\sigma_u)
+  -\operatorname{Var}^{\rm free}_{\{u\}}(\sigma_u)=0,
+  \qquad
+  \mathbb E[\sigma_u\mid\sigma_v]=t\sigma_v,
+  \qquad
+  \operatorname{Var}(\mathbb E[\sigma_u\mid\sigma_v])=t^2>0.
+  \tag{8}
+  \]
+
+  The FK edge is open with probability \(t\), so the upper bound (1) equals \(t\). Thus neither equality of the full and free interior covariance nor equality of their marginal laws forces small exterior prediction. This is a finite nearest-neighbor Ising check of that inference, not a counterexample to the critical \(\mathbb Z^3\) target.
+
+  Therefore
+
+  \[
+  \operatorname{Var}(\mathbb E[M\mid\sigma_B])
+  \geq\operatorname{Var}(M)-\operatorname{Var}^{\rm free}_{D}(M),
+  \tag{9}
+  \]
+
+  which is a lower bound on the predictor variance. The established vanishing of the right-hand side along a white sequence gives no upper bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-boundary-prediction.md#why-the-domain-covariance-deficit-is-insufficient
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-boundary-prediction.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

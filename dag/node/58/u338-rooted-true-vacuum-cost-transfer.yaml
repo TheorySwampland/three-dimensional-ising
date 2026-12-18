@@ -1,0 +1,26 @@
+id: u338-rooted-true-vacuum-cost-transfer
+kind: conclusion
+title: Rooted exponential control transfers to the actual vacuum repair experiment
+claim: For Q_K=q_K⊗φ_H and true global cost G, actual ordered parity couplings give E_Q[M_H(u)f(G/V)]≤φ_E[M_E(u)f(S_E/V)] for nonnegative increasing f (VC5). In particular E_Q[M_H(u)(e^(sG/V)−1)]≤F_E(u)[(1−2s)^(−3/2)−1] and E_Q[M_H(u)e^(sG/V)]≤F_H(u)+F_E(u)[(1−2s)^(−3/2)−1] (VC6–7). For any real-label/lower-geometry selector χ and p=E_Q[M_H(u)χ]/F_E(u), E_Q[M_H(u)(G/V)χ]/F_E(u)≤4p log(2√2/p) (VC9). The submass uses F_E; normalizing by F_H retains a possibly large F_E/F_H factor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#2-rooted-transfer-before-any-root-normalization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#3-a-rare-event-bound-for-the-real-label-and-lower-geometry
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+relation_list:
+- type: use
+  target_id: u338-rooted-fk-exponential-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#2-rooted-transfer-before-any-root-normalization
+  note: VC6 adopts RE9 after the actual q-weighted ordered coupling transfer.
+- type: use
+  target_id: u338-geometric-parity-repair-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md#2-rooted-transfer-before-any-root-normalization
+  note: VC4–5 adopt GR13–17’s actual parity-conditioned upper coupling and pointwise global-cost bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

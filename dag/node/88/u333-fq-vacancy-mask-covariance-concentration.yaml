@@ -1,0 +1,21 @@
+id: u333-fq-vacancy-mask-covariance-concentration
+kind: conclusion
+title: Both complete vacancy masks concentrate their covariance without Binder collapse
+claim: For summable plane rates q and real summable sources c,d, let K_q=sup_iΣ_jq_jG(i,j)², ℓ_i=F_|c|(i)F_|d|(i), and C_B(c,d) the actual zero-extended free deleted-domain covariance. The finite annealed heat-bath column contraction gives gap≥1−C_βαK_q when positive. After fixed-scale full-mask passage, Var_Πhatα C_B≤αΣ_iq_iℓ_i²/(1−C_βαK_q), while Var_Πα C_B≤αΣ_iq_iℓ_i² at every finite dose (DV15). With original SQ q_R=w_R/λ_R^(pl,G) and |c_R|≤C_cw_R/√V_R,|d_R|≤C_dw_R/√V_R, both variances are uniformly≤C_(A,c,d)λ_R/R³≤C/R for 0≤α≤A (DV25). No δ_R→0 premise is needed. These are individual dose-specific variances around actual means, not a pathwise supremum or mean-screen decay.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacancy-influence-and-covariance-concentration.md#3-finite-mask-gap-and-covariance-variance
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-vacancy-influence-and-covariance-concentration.md
+  note: The full-mask and SQ rate statements are covered by the independent DV review; the rate uses the original SQ and does not extend its normalization bounds to all real scales.
+relation_list:
+- type: use
+  target_id: u333-fq-squared-correlation-vacancy-influence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacancy-influence-and-covariance-concentration.md#3-finite-mask-gap-and-covariance-variance
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

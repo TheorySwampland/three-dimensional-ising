@@ -1,0 +1,26 @@
+id: u333-c-proper-q-query-variance-budget
+kind: conclusion
+title: The ordinary query-variance budget in the actual infinite Q law
+claim: For every fixed nonzero $w\ge0$ in $\ell^1$ on the actual infinite graph, $E_{Q_w}\sum_{k<T}[V_w(H_k)-V_w(H_{k+1})]/V_w\le\mathcal B(\delta_w)$ (QVL19). The nonnegative sum defines final loss even without almost-sure termination; for finite terminal $T$ it is exactly $1-V_w(H_T)/V_w$. All earlier stops and nonnegative masks are dominated. For the full Gaussian the fixed-source, finite-horizon, outer-box, source-cutoff and increasing-horizon limits precede any scale limit. Here predictable multiplicative masks take values in $[0,1]$, and $\mathcal B(\delta)=\min\{1,3(2\delta-\delta^2)/(3-2\delta)\}$. The nominal common stop excludes the target-separating answer, and every queried origin before that stop lies in $K_a\cup K_b\subset K_*$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md#5-actual-infinite-q-law-and-the-complete-summable-source
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md#4-returning-to-the-original-nominal-q-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/qvl-adoption-contract-batch37.md#3-what-the-variance-theorem-actually-pays
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md
+relation_list:
+- type: use
+  target_id: u333-c-proper-q-finite-variance-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md#4-returning-to-the-original-nominal-q-experiment
+- type: use
+  target_id: u333-o-proper-q-rooted-query-containment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md#4-returning-to-the-original-nominal-q-experiment
+  note: The formal note explicitly names the two-color/many-source/double-zero rooted-origin induction, OQ4.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

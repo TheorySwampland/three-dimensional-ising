@@ -1,0 +1,19 @@
+id: u338-fixed-mark-pairing-shortcut-obstruction
+kind: conclusion
+title: A fixed pairing of marks need not bound odd-cluster matching
+claim: On the four-vertex path a–c–d–b with strictly positive finite couplings, source weights w_a=w_b=1 and w_c=w_d=0, take A={a,b,c,d}. The positive-probability configuration with only c–d open has two odd clusters of mass one and true minimum matching cost two. The predetermined mark pairs (a,c),(b,d) have product cost zero. Thus pairing deterministic marks before examining their clusters cannot replace matching the odd clusters. This is a pointwise shortcut obstruction, not a natural-history averaged counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/exploration-low-parity-cost-after-batch-36.md#3-a-failed-shortcut-and-the-remaining-question
+topic_list:
+- obstruction
+verification:
+  status: no_check
+relation_list:
+- type: rule_out
+  target_id: u338-parity-matching-positive-average-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/exploration-low-parity-cost-after-batch-36.md#3-a-failed-shortcut-and-the-remaining-question
+  note: Replacing the actual matching of odd clusters by a predetermined pairing of their marked vertices in an upper-cost argument.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

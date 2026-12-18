@@ -1,0 +1,22 @@
+id: u335-zt-single-spin-zero-taylor-radius
+kind: conclusion
+title: A fixed one-spin energy has zero Taylor radius
+claim: For one unbiased spin with X=S, q=1 and its actual complete Gaussian observation, E(t)=E[κ₄(S,S,S,S|O[0,t])²]=∫e^{−t(1+ξ²)/2}ν(dξ), where ν(dξ)=(1/40)(1+ξ²)(ξ⁴−6ξ²+25)sech(πξ/2)dξ has mass 4. All right derivatives exist, but (|E^(n)(0)|/n!)^(1/n)→∞, so the zero-time Taylor radius is zero in this fixed finite model. Nevertheless 0<E(t)≤4e^{−t/2} and finite-order signed remainder bounds hold.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-spin-energy-zero-radius.md#1-exact-model-and-result
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-zero-field-eighth-and-zero-radius.md
+  note: ZT S1–S20; one shared complete EH/ZT review
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-spin-energy-zero-radius.md#1-exact-model-and-result
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-spin-energy-zero-radius.md#1-exact-model-and-result
+  note: Rules out a convergent ordinary zero-time Taylor-series route for actual fourth energy, already on one fixed unbiased spin; positive-time bounds remain possible.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

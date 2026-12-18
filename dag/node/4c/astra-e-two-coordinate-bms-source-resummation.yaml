@@ -1,0 +1,17 @@
+id: astra-e-two-coordinate-bms-source-resummation
+kind: conclusion
+title: Two observed coordinates have a convergent likelihood-statistic resummation
+claim: For two distinct observed sites of any finite matched Ising model and nonnegative source M, let c=G(u,v)²<1 and d=Cov(M²,X_uX_v). Under independent BMS channels with fair-reference statistics δ_i, q_i=Eδ_i² and a_i,m=Eδ_i^(2m), I_e=d²Σ_(k≥0)c^(2k)a_1,k+1 a_2,k+1. The tail after K is ≤d²q₁q₂c^(2K+2)/(1−c²). In particular d²q₁q₂≤I_e≤d²q₁q₂/(1−c²); for BSC it equals d²q₁q₂/(1−c²q₁q₂). The original output reweighting is retained and no all-coordinate extension is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#4-a-convergent-resummation-for-two-observed-coordinates
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#5-dependency-audit-and-checks
+  note: Exact full polynomial Gram matrices, mixed-cumulant source identities and simultaneous regressions, independent Gaussian-Hermite leading residuals, repeated-index tanh coefficients, and direct BMS resummation/tail checks; no all-order convergence is inferred.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

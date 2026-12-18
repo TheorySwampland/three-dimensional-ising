@@ -1,0 +1,25 @@
+id: astra-e-factorial-complete-cubic-upper-budget
+kind: conclusion
+title: The improved bad-mask budget leaves the separate repeated-index cubic term
+claim: For any deterministic positive summable source X, complete raw degree≤3 gain over all mask-linear predictors obeys E[1_badΔ_B(X)]≤Cα³ε_NV_X. With the cited good-mask Schur/response bound FC15 and spectral inputs FC18, 0≤Q_≤3−Q_≤1≤CV_X[α³(1+ε_N)+α²N/λ_N], for every 0<α≤α₀ on the same large-real-N tail. This gives Cα³V_X only when α≥N/λ_N. No complete nonlinear-posterior bound or positive fourth amplitude follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md#4-consequence-and-the-remaining-cubic-obstruction
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-full-mask-far-row-factorial-budget.md
+  note: Independent non-author review passes FB1–FB14 on the matching frozen manuscript, with the original mask, hypotheses and ordered limits. It does not approve removal of the separate good-mask α²N/λ term or a complete nonlinear-posterior bound.
+relation_list:
+- type: use
+  target_id: astra-e-full-mask-cubic-bad-event-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md#4-consequence-and-the-remaining-cubic-obstruction
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md#4-consequence-and-the-remaining-cubic-obstruction
+  note: FB14 explicitly imports FC15 and FC18; the factorial lemma proves neither the Schur coercivity nor the response contraction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

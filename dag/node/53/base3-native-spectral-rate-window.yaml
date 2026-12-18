@@ -1,0 +1,21 @@
+id: base3-native-spectral-rate-window
+kind: conclusion
+title: Defect-controlled homogeneous thermal window
+claim: Assume A_c>0 and fix a nonzero nonnegative smooth compact source. Write δ_N=(3V_N²−E_cM_N⁴)/(2V_N²), ε=β_c−β, λ=εN² and η_{N,β}=min{1,√λ,(λ√δ_N)^{1/3}}. For β_c/2≤β≤β_c, both the source variance loss and the TV distance between complete original marked odd-component laws are at most C_fη_{N,β}. Consequently homogeneous cooling is invisible whenever ε_NN²√δ_N→0, with each native law retaining its own source-variance normalizer.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#result
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-homogeneous-thermal-window
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#homogeneous-attenuation-and-radius-optimization
+  note: 在既有正分支均匀冷却窗口上优化实际盒半径。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#defect-rate-for-the-homogeneous-thermal-window
+  note: 原稿采用任意 observer 的 NB2 square-root mass 不等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

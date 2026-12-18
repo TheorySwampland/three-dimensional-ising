@@ -1,0 +1,74 @@
+id: base2-native-fourth-root-window
+kind: conclusion
+title: Defect estimate for the compact mass
+claim: |-
+  Use now the nearest-neighbor critical Ising model on \(\mathbb Z^3\). Assume
+  \[
+  G_c(x)\le C(1+|x|)^{-p},
+  \qquad 1<p\le\frac32.
+  \tag{6}
+  \]
+  Fix nonzero nonnegative \(f\in C_c^\infty(\mathbb R^3)\), let \(w_{N,x}=f(x/N)\), and suppose
+  \[
+  V_N(f)=\left\langle M_{w_N}^2\right\rangle_c
+  \ge c_fN^{6-p}.
+  \tag{7}
+  \]
+  The two-sided critical power law implies (6)–(7). Define the original physical defect and the reference scale by
+  \[
+  \delta_N(f)=
+  \frac{3V_N(f)^2-\langle M_{w_N}^4\rangle_c}{2V_N(f)^2},
+  \qquad
+  \chi_N=N^{3-p},
+  \qquad
+  d_N(f)=
+  \begin{cases}
+  \delta_N(f)^{1/4},&p<3/2,\\
+  [\delta_N(f)\log(2+N)]^{1/4},&p=3/2.
+  \end{cases}
+  \tag{8}
+  \]
+  Let \(D_N\subseteq\Lambda_{LN}\), with one fixed \(L<\infty\), and require \(F_N\subseteq E(D_N)\). All constants below may depend on \(f,L,p\) and the stated power constants, but not on \(N\) or the attenuation profile.
+
+  Set \(\varepsilon_N=\max_{e\in F_N}(1-s_e)\), with value zero for an empty set. Since the cubic degree is six, \(|\xi\cap F_N|\le3|S\cap D_N|\). Equations (4) and (10) prove the central estimate
+  \[
+  \boxed{\quad
+  \max\left\{
+  1-\frac{V'_N(f)}{V_N(f)},\
+  \|Q'_N-Q_N\|_{\rm TV}
+  \right\}
+  \le C_{f,L}\varepsilon_N\chi_N d_N(f).
+  \quad}
+  \tag{11}
+  \]
+  Both quantities on the left are at most one, so the bound can always be capped at one. It is uniform over all deterministic spatial profiles in the fixed macroscopic box.
+
+  More generally, every subsequent continuity conclusion uses only a deterministic bound \(E_{Q_N}|S\cap D_N|\le C\chi_N\widetilde d_N(f)\). Any independently justified such \(\widetilde d_N\) may replace \(d_N\) in (11)–(14) and in their thermal-window condition. Formula (8) supplies the explicit reviewed defect bound used here; the attenuation argument does not require that particular fourth-root exponent.
+
+  For original cross-source coefficients \(a_xb_y\), assume \(a\le A w_N\), \(b\le B w_N\), and \(V_N^{ab}\ge\kappa V_N(f)>0\). The original complete-record law then has density at most \(AB/\kappa\) relative to \(Q_N\). Applying (4) to that cross-source law and using (10) proves (11) with its own normalizer and native records, multiplied by this fixed domination constant.
+
+  The inherited FK source-envelope coupling, applied to the actual ordered inhomogeneous couplings, transfers the same budget to fixed compact test vectors and local distribution laws; the common power-envelope bound then controls full Schwartz tails and mixed moments. For 1<p<3/2 on a Gaussian moment branch, a single slowly diverging A_N=ε_Nχ_N may be chosen for a countable determining family of compact envelopes while A_Nδ_N(f)^(1/4)→0. At p=3/2 the condition is A_N[δ_N(f)log(2+N)]^(1/4)→0, which Gaussian fourth-moment convergence alone does not provide.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#defect-estimate-for-the-compact-mass
+- research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#full-field-law-through-the-inherited-coupling
+- research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#enlarged-gaussian-branch-window
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability-review.md
+relation_list:
+- type: use
+  target_id: base2-native-attenuation-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#defect-estimate-for-the-compact-mass
+- type: use
+  target_id: base2-native-capacity-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#defect-estimate-for-the-compact-mass
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#full-field-law-through-the-inherited-coupling
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

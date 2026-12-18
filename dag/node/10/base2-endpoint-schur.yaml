@@ -1,0 +1,79 @@
+id: base2-endpoint-schur
+kind: conclusion
+title: Positive block
+claim: |-
+  In \(\operatorname{span}\{1\}\oplus L_0^2(\nu)\), (3)–(4) give
+  \[
+  W-\Pi=
+  \begin{pmatrix}
+  2(1-\delta)&-2h^*\\
+  -2h&W_0
+  \end{pmatrix}\ge0,
+  \qquad
+  K+2\Pi-W=
+  \begin{pmatrix}
+  2\delta&2h^*\\
+  2h&K_0-W_0
+  \end{pmatrix}\ge0.
+  \tag{6}
+  \]
+  For \(0<\delta<1\), their restrictions to \(\operatorname{span}\{1,r\}\), with centered \(r\), imply
+  \[
+  2|\langle h,r\rangle_\nu|^2
+  \le(1-\delta)\langle r,Wr\rangle_\nu,
+  \qquad
+  2|\langle h,r\rangle_\nu|^2
+  \le\delta\langle r,(K-W)r\rangle_\nu.
+  \tag{7}
+  \]
+  Adding after division by \(1-\delta\) and \(\delta\) proves the stronger covariance-metric estimate
+  \[
+  \boxed{
+  |\langle h,r\rangle_\nu|^2
+  \le\frac{\delta(1-\delta)}2\langle r,Kr\rangle_\nu.
+  }
+  \qquad
+  \boxed{\|h\|_\nu^2\le\frac{\delta(1-\delta)}2.}
+  \tag{8}
+  \]
+  At \(\delta=0\) or \(1\), the zero scalar diagonal in one of (6) forces \(h=0\), so (8) remains valid.
+
+  Write
+  \[
+  \mathcal E=\langle h,v\rangle_\nu
+  =\|v\|_\nu^2+\langle v,Wv\rangle_\nu.
+  \tag{9}
+  \]
+  Set \(n=\|v\|_\nu^2\), \(w=\langle v,Wv\rangle_\nu\), and \(k=\langle v,Kv\rangle_\nu\le n\). Equations (7) and (9) give
+
+  \[
+  \boxed{
+  \mathcal E\le
+  \frac{\delta(1-\delta)}{2(1+\delta)}.
+  }
+  \tag{11}
+  \]
+  This improves the inherited bound \(\mathcal E\le\delta(1-\delta)\); no optimality among actual Ising models is asserted.
+
+  If all source pairs have \(G_{uv}>0\), then
+  \[
+  \|r\|_\nu^2-\langle r,Kr\rangle_\nu
+  =\frac12\sum_{u,v}\pi(u,v)(r(u)-r(v))^2>0
+  \tag{12}
+  \]
+  for every nonzero centered \(r\). Thus the norm bound in (8) and the energy bound (11) are strict whenever \(h\ne0\); if \(h=0\), their left sides vanish. This applies to a connected finite positive-coupling model on its source support and to every fixed native critical Gaussian width. It gives no uniform improvement of the constants as the width grows.
+
+  The separately defined constrained variational scalar Tcal satisfies 4/(1+δ)≤Tcal≤4−2δ and the exact variance-sum representation (15). These are static improvements; they supply neither a scale-Cauchy estimate, a pure-power normalization nor a positive limiting fourth defect.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md#positive-block
+- research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md#variational-scalar
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

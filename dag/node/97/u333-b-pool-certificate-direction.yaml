@@ -1,0 +1,24 @@
+id: u333-b-pool-certificate-direction
+kind: conclusion
+title: A vanishing pool-product certificate does not bound optimal prediction
+claim: Append the exact original independent Gaussian noises and pool channels, retaining the actual record as side information. For their normalized aggregates, WPV32 states $\int U\widetilde S_1\widetilde S_2\,d\mathfrak F=\alpha\mathcal J_R$. With $m>0$, the Rayleigh lower certificate is $(\alpha\mathcal J_R)^2/D_R$, where $D_R=\int(\widetilde S_1\widetilde S_2)^2d\mathfrak F\ge m$, so this certificate is at most $\alpha^2\mathcal J_R^2/m$. At fixed positive mass and bounded intensity it can vanish. The lower-bound direction supplies no upper bound on the optimal original pool energy, and neither this coefficient nor a collapsing certificate bounds $\int U^2d\mathfrak F$. Increasing intensity retains the factor $\alpha_R$. In particular, at fixed positive mass and bounded intensity, collapse of the full-field variance and Binder deficit forces this specific Rayleigh certificate to vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#9-the-original-gaussian-observer-and-what-this-upper-bound-does-not-control
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whole-pool-response-and-colored-fk-variance.md#1-完整结论与独立身份
+relation_list:
+- type: use
+  target_id: u333-b-whole-pool-variance-log-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#9-the-original-gaussian-observer-and-what-this-upper-bound-does-not-control
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#9-the-original-gaussian-observer-and-what-this-upper-bound-does-not-control
+  note: 采用原观测的有限测度 Rayleigh 下界，方向不反转。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

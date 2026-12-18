@@ -1,0 +1,21 @@
+id: base3-free-interior-response-thin
+kind: conclusion
+title: A uniformly thin geometric change
+claim: Let H_a={x:x_1≥a}. A zero-field coupling field J equals β_c inside H_{1+k}, lies between 0 and β_c in H_{1−k}, and vanishes outside H_{1−k}. For fixed f_i∈C_c^∞({x_1>0}), U_{N,i}=N^{−5/2}∑f_i(x/N)σ_x and k=o(N), the source normalizers satisfy sup_J sup_{z∈K}|Z_{J,N}(z)−Z_{H,N}(z)|≤C_K k/N. The same order holds for each fixed mixed moment and cumulant, and for real magnetic free energies and their fixed derivatives on compact parameter sets. The fixed zero-source coupling also gives parameter-independent reconstruction of the two complete magnetic experiments with TV error at most C_K√(k/N).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/free-interior-response.md#a-uniformly-thin-geometric-change
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-interior-response.md#a-uniformly-thin-geometric-change
+  note: 采用 ordered Wick 增量
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-interior-response.md#complete-magnetic-experiment
+  note: 完整实验采用 ordered FK envelope coupling
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

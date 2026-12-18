@@ -1,0 +1,21 @@
+id: u3310-annulus-positive-tail-mesh-obstruction
+kind: conclusion
+title: A positive normal gap does not improve the cubic-tail mesh power
+claim: The positive kernel C(z)=1_{z₁=z₂=0}(|z₃|+1)⁻³ has a bounded nonnegative Fourier multiplier, zero transverse multiplier error, positive Hankel kernel and cubic tail mass. For smooth sources at normal distance L its reflected quadratic form is ≍L. With L=R/a, the OS norm is ≍a⁻¹ᐟ²R¹ᐟ² despite the macroscopic positive gap. This is an interface example, not an Ising countermodel.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#7-why-the-new-radius-decay-does-not-secretly-pay-the-mesh-gap
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response-review.md
+relation_list:
+- type: rule_out
+  target_id: u3310-annulus-projected-stress-bound-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#7-why-the-new-radius-decay-does-not-secretly-pay-the-mesh-gap
+  note: The missing mesh bound cannot be obtained solely from positive separation and the already used cubic-tail/Dirichlet interface; projection contraction alone reproduces the old bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

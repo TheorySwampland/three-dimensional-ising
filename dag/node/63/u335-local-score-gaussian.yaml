@@ -1,0 +1,25 @@
+id: u335-local-score-gaussian
+kind: conclusion
+title: 任意有限局部 score 家族的静态分拆
+claim: 任意有限组偶局部势 ψ_i 以局部 Gram 矩阵 G、交叉向量 v 和 c=G†v 定义 D_N^loc=∑ᵢcᵢS_N^(ψ_i)、R_N^loc=F_N^q−D_N^loc，τ_loc=vᵀG†v∈[0,κ]。score 家族整体趋于 G 白噪声，并沿任意残余 law 子列独立于残余场；(R_N^loc,D_N^loc)⇒(Y,W_(τ_loc))，D_N^loc 有全部固定 Schwartz 混合矩。原场与残余的平方 UI 等价；不同构造的 τ_loc 不得相加。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#3-任意有限局部-score-家族的静态分拆
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-slow-spectrum-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#5-一个实际慢谱测度
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#3-任意有限局部-score-家族的静态分拆
+  note: 采用同一实际 H 与谱测度接口。
+- type: use
+  target_id: u335-fixed-even-local-mixing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#3-任意有限局部-score-家族的静态分拆
+  note: 只对固定偶局部接触使用 r⁻² 自平均。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

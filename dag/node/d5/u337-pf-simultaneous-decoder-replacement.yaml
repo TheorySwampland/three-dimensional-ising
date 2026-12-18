@@ -1,0 +1,27 @@
+id: u337-pf-simultaneous-decoder-replacement
+kind: conclusion
+title: The full-plane decoder can be replaced across all three-pin channels
+claim: Under full H2, keep the nonzero positive compact upper source and three separated positive probe blocks fixed. Let N_a=M_a−L_a, Z_a the explicit LS trace decoder, n_a=A_aN_a, z_a=A_aZ_a, and η_a=√B_h||L_a−Z_a||₂→0. Then ||A_aU_a−n_a−z_a||≤η_a and |√E_a−||n_a+z_a|||≤η_a. In particular E_a=||n_a+z_a||²+o(1). A local residual is orthogonal only to its own three pins; its full-plane linear contribution cannot be deleted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#theorem-pf2-simultaneous-replacement-by-the-explicit-trace-decoder
+source_label: PF2
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-pin-frame.md
+  note: Author v2, PF21–PF25; fixed geometry and full H2, with no decoder rate.
+relation_list:
+- type: use
+  target_id: u337-pf-three-pin-bessel-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#3-a-quantitative-original-model-decomposition-with-the-linear-contribution-retained
+  note: PF24 uses PF12 to transfer the decoder error over the growing family.
+- type: use
+  target_id: u337-e-optimal-microscopic-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#1-original-objects-weights-and-imported-statements
+  note: PF7 explicitly imports LS36 complete-plane decoder approximation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

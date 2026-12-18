@@ -1,0 +1,28 @@
+id: astra-e-collective-loop-augmentation-guard
+kind: conclusion
+title: Collective augmentation compensation survives vanishing bonds
+claim: On the complete graph with K_n=1/n, zero field, free boundary, and unit source weights, the original common-source full-component experiment has liminf_n(A_n−δ_n)≥c>0 although tanh(1/n)→0. Therefore no ε(t)→0 can give A≤(1+ε(t_max))δ for every finite pair ferromagnet and positive source. This does not assert divergence of A_n/δ_n or settle a fixed-factor reverse inequality. The same source-average experiment has the exact disjoint-component partition-ratio correction A−δ. The ten-vertex complete graph at t=1/10 already violates the forest coefficient 1+t. These examples do not exclude coefficient 2 or constitute a critical cubic-lattice counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md#3-a-family-in-which-small-bonds-do-not-make-the-compensation-small
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md#1-exact-finite-quantities-and-the-unchanged-source-average
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md#2-an-exact-finite-counterexample-to-the-forest-coefficient
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md
+  note: Exact spin/current recursions and the stated asymptotics.
+relation_list:
+- type: use
+  target_id: astra-e-source-component-recurrence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md#3-a-family-in-which-small-bonds-do-not-make-the-compensation-small
+  note: 原 induced-partition correction identity 是证明入口。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md#3-a-family-in-which-small-bonds-do-not-make-the-compensation-small
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md#3-a-family-in-which-small-bonds-do-not-make-the-compensation-small
+  note: Rules out a graph-uniform comparison A≤(1+ε(t_max))δ with ε(t)→0 based only on small individual bonds. A fixed-factor reverse inequality remains undecided.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

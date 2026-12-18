@@ -1,0 +1,23 @@
+id: astra-l-connected-core-transfer-obstruction
+kind: conclusion
+title: A connected observed core still does not give a size-uniform deletion transfer
+claim: On u,a₁,…,a_m,v at fixed coupling, observe the connected core A={a₁,…,a_m}, take S={a₁,a_m}, M₀=σ_u+σ_v and delete only the two exterior leaf edges. With r_m=t^(m−1), DG9 gives P_K=0, V_H−V_K=2t²r_m, P_H=2t²(1+r_m), and Cov_H(M₀²,σ_S)=2t²(1−r_m²). The two comparison ratios diverge. Taking every core coefficient ε_m=t^(2m)/m preserves strictly positive finite sources, vanishing right-hand quantities and a positive obstruction. This rules out constants depending only on coupling and deletion count; it does not realize an NS sampled core or its weighted law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#3-requiring-a-connected-observed-core-does-not-give-a-size-uniform-general-transfer
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#4-exact-scope-and-stopping-decision
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p42-terminal-square-response-and-transfer.md
+  note: 'P42 DG9–10: connected-core family and explicit strictly-positive coefficients.'
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#1-the-two-precise-tests-and-the-prior-screening-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md#3-requiring-a-connected-observed-core-does-not-give-a-size-uniform-general-transfer
+  note: Even connected A and exactly two deletions do not rescue the stated size-uniform general transfers; no original-law NS estimate is refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: base3-compensated-endpoint-polynomial
+kind: conclusion
+title: Polynomial transfer from a quadratic-flow invariant
+claim: Freeze the cooled base at a compensated time t, with variance b, raw deficit r_b, and d_b=r_b/b². The pure quadratic-flow invariant gives D_t√(3−D_t)≤r_b b^(−4)√(3−d_b), and hence D_t≤√3(1+t)⁴D₀. Thus (1+t_N)⁴D_{N,0}→0 at admissible times implies a standard Gaussian limit with all fixed moments for the actual compensated variables. No vanishing original deficit is presumed. The sharper exact inequality is D₀≥b_t⁴D_t√((3−D_t)/3)≥(1+t)^(−4)D_t√((3−D_t)/3), with b_t the variance after the endpoint cooling alone. The weaker displayed polynomial transfer follows from this invariant.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#an-invariant-of-the-pure-quadratic-flow
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-local-magnetic-response-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#an-invariant-of-the-pure-quadratic-flow
+  note: 采用已建立的 fourth-only 比较和准确 reciprocal variance 恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lee-yang-spectrum.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#an-invariant-of-the-pure-quadratic-flow
+  note: 使用标量 V_s、d_s 热流界构造不变量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

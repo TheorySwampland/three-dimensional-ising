@@ -1,0 +1,23 @@
+id: u333-fa-translation-quotient-product-obstruction
+kind: conclusion
+title: Translation differences are not an ideal of local products
+claim: Put E_i=σ₀σ_ei and b_i(0)=E_i−τ_−ei E_i. Although b_i is a translation difference, E_i b_i(0)=1−σ_eiσ_−ei has nonzero coefficients in distinct translation-orbit classes and is not a translation difference. Its mean is 1−G(2e_i)>0 in any finite-temperature translation-invariant nearest-neighbor Gibbs state. Thus the quotient used to classify integrated vectors cannot be treated as an algebra of arbitrary co-located products.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-product-check.md#3-what-the-check-does-and-does-not-establish
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-contact-product.md
+  - research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md#contact-and-original-problem
+  note: Explicitly checks the derivative contact and failure of translation differences to form a product ideal.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-product-check.md#3-what-the-check-does-and-does-not-establish
+  note: The translation-orbit quotient criterion distinguishes the empty and two-site classes.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

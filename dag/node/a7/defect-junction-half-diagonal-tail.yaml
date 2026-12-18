@@ -1,0 +1,21 @@
+id: defect-junction-half-diagonal-tail
+kind: conclusion
+title: The fixed-lag half-diagonal tail and native bridge error
+claim: For integers \(L\ge2\), \(k\ge0\), \(\sum_{r=L}^\infty|\Delta(r,r+k)|\le(4/v_0)S_{L+k-1}\), hence the truncation is \(O((L+k)^{-1})\) and the full half-diagonal is \(O(k^{-1})\). The retained finite junction covariance obeys \(|C_X(k)-C_J(L-1,L-1+k)|\le(4b/v_0)S_{L+k-1}=2[a-m_{L+k-1}]\), with the explicit inverse-linear bound of equation (15). No monotonicity of \(K_j\) or positive junction spectral measure is used; sign cancellations remain inside the finite covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-longitudinal-localization.md#fixed-lag-half-diagonal-and-native-bridge
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-longitudinal-localization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-longitudinal-localization.md#fixed-lag-half-diagonal-and-native-bridge
+  note: 使用有限 connected relocation identity 与原生 bridge。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

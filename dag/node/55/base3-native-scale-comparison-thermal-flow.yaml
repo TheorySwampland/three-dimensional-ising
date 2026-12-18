@@ -1,0 +1,17 @@
+id: base3-native-scale-comparison-thermal-flow
+kind: conclusion
+title: Translation-invariant inverse flow
+claim: For homogeneous β<β_c, define T_β(x)=−∑_{u∼v}κ₄,β(σ₀,σ_x,σ_u,σ_v). Its Fourier transform satisfies 0≤T̂_β(k)≤T̂_β(0), and ∂_βĜ_β(k)=Â(k)Ĝ_β(k)²−T̂_β(k). The corrected inverse covariance Σ_β(k)=Ĝ_β(k)^{−1}+βÂ(k) therefore satisfies ∂_βΣ_β(k)=T̂_β(k)/Ĝ_β(k)²≥0. This is monotonicity in inverse temperature at each fixed momentum; it does not by itself order distinct momenta. At zero momentum, −∂_βχ_β^(−1)=6[1−R_β(e₁)], where R_β(x)=−Σ_{a,b}κ₄,β(σ_a,σ_b,σ₀,σ_x)/(2χ_β²) is the actual nonnegative current-joining Gram kernel, R_β(0)=1 and 0≤R_β≤1. Its positivity supplies no annular nonjoining rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md#translation-invariant-inverse-flow
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-native-scale-comparison-resolvent
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md#translation-invariant-inverse-flow
+  note: 有限图准确第四矩阵响应与原亚临界可和极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

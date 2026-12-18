@@ -1,0 +1,30 @@
+id: u333-fa-conditional-full-mask-tail
+kind: conclusion
+title: A conditional full-mask Dirichlet tail bound
+claim: 'Assume extra hypothesis H (DI10): on every actual observed marginal with original covariance row at most q₀, and after every further pin pattern within it, E_ν(f)≥Σ_iΛ_i‖P_if‖²_ν for a common positive nondecreasing Λ_i→∞, independent of the observed set and outer box. Then the positive spin-linear target on the unchanged original full mask satisfies Tail_d≤V_X[Cα³ε_N+α/Λ_{d+1}] on the all-real scale tail for 0<α≤α₀ (DI12). H is not established. A result only for the q≤1/2 retained class cannot be inserted at q₀>1/2, and DI12 is not a uniform fixed-degree O(α³) tail as α↓0. The original full bulk rational-mask good-row threshold satisfies q₀<1; the original bad-mask variance charge is paid once in this bound.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-mask-degree-response-intake.md#6-conditional-compatibility-with-dury-on-the-unchanged-full-mask
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/raw-degree-operator-intake-publication.md#4-conditional-consequence-in-our-complete-original-bulk-mask
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-mask-degree-response-intake.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/down-up-flag-reduction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-mask-degree-response-intake.md#6-conditional-compatibility-with-dury-on-the-unchanged-full-mask
+  note: DU 的 pin-uniform frame 为额外 H 的一个充分输入；此处只条件应用。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-mask-degree-response-intake.md#6-conditional-compatibility-with-dury-on-the-unchanged-full-mask
+  note: RY 的 mixed-block 倒数级数发散亦为条件足够输入。
+- type: assume
+  target_id: u333-gap-full-mask-dirichlet-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-mask-degree-response-intake.md#6-conditional-compatibility-with-dury-on-the-unchanged-full-mask
+  note: DI10 全pins、全层 Λ_i→∞ 的形式下界仍未建立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,66 @@
+id: base2-plane-budget-source-independence
+kind: conclusion
+title: Gaussian plane consequence
+claim: |-
+  Assume the actual critical free-state covariance upper bound
+
+  \[
+  G(x,y)\le C_0(1+|x-y|)^{-2\Delta},
+  \qquad \frac12<\Delta<1.
+  \tag{25}
+  \]
+
+  Fix finitely many compactly supported bulk test functions \(f_j\), all supported a positive distance from the plane, and the corresponding sources
+
+  \[
+  U_{j,a}=c\,a^{3-\Delta}\sum_x f_j(ax)\sigma_x.
+  \]
+
+  Choose a nonnegative compactly supported envelope \(h\ge\sum_j|f_j|\), with its support still separated from the plane, and put \(M_a=c\,a^{3-\Delta}\sum_xh(ax)\sigma_x\), taking the field normalization \(c>0\). The usual cell-sum bound from (25) gives \(\sup_a\mathbb E M_a^2<\infty\).
+
+  Observe any finite subset \(I_a\) of the lattice plane through the actual independent Gaussian records \(Y_i=\sqrt{s_i}\sigma_i+Z_i\), with arbitrary \(s_i\ge0\), and define
+
+  \[
+  B_a=\sum_{i,j\in I_a}s_i s_j G(i,j)^2.
+  \]
+
+  Consequently
+
+  \[
+  B_a=o(a^{2-4\Delta})
+  \quad\Longrightarrow\quad
+  \mathbb E W_r\!\left(
+  \mathcal L((U_{j,a})_{j=1}^k\mid Y_a),
+  \mathcal L((U_{j,a})_{j=1}^k)
+  \right)^r\longrightarrow0
+  \tag{27}
+  \]
+
+  for every finite \(r\ge1\). The higher-polynomial conclusion and the uniform bounded-source-tilt output bound (24) hold as well. In particular every bounded Hilbert–Schmidt budget has these consequences. The result allows changing patch size and arbitrary nonuniform precisions, and requires neither positive limiting source variance nor convergence of the source marginal law. More explicitly, with \(q_a=a^{2\Delta-1}\sqrt{B_a}\to0\), a fixed degree-\(d\ge1\) polynomial has prediction variance at most \(C_P\omega_d(q_a)\), with the zero convention in (13), and the bounded-source-tilt chi-squared divergence is \(O_{T,\zeta}(q_a^{1-\zeta})\).
+
+  The fixed-budget argument also extends to the stated countable records by finite-record exhaustion with a common finite budget. There is no Gaussian field-limit premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#gaussian-plane-consequence
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence-review.md
+relation_list:
+- type: use
+  target_id: base2-product-source-law-independence
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#gaussian-plane-consequence
+  note: 将 q_a=a^{2Δ−1}√B_a 的 envelope 预测界提升到源法律。
+- type: use
+  target_id: base2-product-source-tilt-output
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#gaussian-plane-consequence
+  note: 同一预测预算控制有界源倾斜。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#gaussian-plane-consequence
+  note: 采用原稿 (6)、(8)–(10) 的有限预测和平面求和。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

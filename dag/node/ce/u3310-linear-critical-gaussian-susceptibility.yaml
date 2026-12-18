@@ -1,0 +1,23 @@
+id: u3310-linear-critical-gaussian-susceptibility
+kind: conclusion
+title: Critical Gaussian susceptibility has an all-real linear lower bound
+claim: For the original critical NN Ising correlation, t=tanhβ_c and the complete Gaussian w_R, every real R≥2 satisfies χ_R=Σ_xw_R(x)G(0,x)≥e^{−3/2}R/(12t). Together with V_R≤C_wR³χ_R this gives R²χ_R²≥[e^{−3/2}/(12tC_w)]V_R. This is a lower bound and scale conversion, not a critical power law or amplitude asymptotic.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-linear-susceptibility-leading-event.md#a4-all-real-gaussian-lower-bound
+source_label: A4
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/linear-critical-susceptibility-fresh-ri-review-addendum.md
+  note: A1–A8 of the exact 118-line addendum; the same reviewer also reviewed P1–P13, so the two tickets count as one independent person.
+relation_list:
+- type: use
+  target_location: https://arxiv.org/abs/1502.03050
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-linear-susceptibility-leading-event.md#a2-bounded-primary-interface-actually-received
+  note: The source explicitly adopts the modified Simon inequality and the critical finite-box φ≥1 interface.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

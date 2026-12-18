@@ -1,0 +1,24 @@
+id: u333-fa-erasure-gaussian-energy
+kind: conclusion
+title: Complete erasure and matched-Gaussian posterior energy comparison
+claim: For a finite zero-field pair-ferromagnetic Ising law, nonnegative linear spin target X, independent erasure probabilities 0≤π_i≤1/2 and matched Gaussian precisions s_i=π_i/(1−π_i), EG10a gives −2π_*S_F≤P_E−P_G≤2β₂S_F, where S_F=Σ_iπ_iF_i², β₂=max_iΣ_{j≠i}π_jG_ij² and F_i=E[Xσ_i]. With κ=‖Π^{1/2}G_IΠ^{1/2}‖ and S_F>0, EG11a gives |P_E−P_G|/min{P_E,P_G}≤2(1+κ)max{β₂,π_*}. If S_F=0 both energies are zero. Both complete experiments use the same spin prior and share the covariance-matched linear benchmark. Sections 8–9 give the explicit original bulk error |P_E−P_G|≤Cα²VR/λ_R and the compact-plane error |P_E−P_G|≤C_ρα²Vlog(2+R)/λ_R, with their stated calibration and ordered limits. The finite theorem needs no small κ or predictor-degree truncation, while retaining π_i≤1/2. These posterior-energy comparisons do not identify posterior laws in TV or prove finite-smooth-record sufficiency.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md#6-the-complete-experiment-and-its-common-linear-benchmark
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-posterior-energy-comparison.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md
+  note: 'EG1–10 有非作者审查；EG10a 另在 review-gaussian-likelihood-moment-budget 中由未参与者完整核对。 Scoped review (research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md): New complete independent review of EG1–EG16 and GLM1–GLM12 at the stated published versions. Frozen archive-to-publication transformations are explicitly only navigation/status changes. Upstream SQ/SB/GHSC/AL and DSS retain the stated bounded read depths; PT’s new OU tail is separate.'
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md#6-the-complete-experiment-and-its-common-linear-benchmark
+  note: CR/DSS 任意背景signed pin归一化半跳及真实rank-one协方差预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

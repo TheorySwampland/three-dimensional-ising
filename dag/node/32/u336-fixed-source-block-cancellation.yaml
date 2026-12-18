@@ -1,0 +1,21 @@
+id: u336-fixed-source-block-cancellation
+kind: conclusion
+title: 固定源的噪声输出分母精确抵消
+claim: n 条独立自由铁磁边、原源仅在首条边、完整二元观察时，M 范数、A 和 δ 不随 n 变，而相对均匀输出的 E Z_n^−1 与未加权偶分子平方指数增长。实际后验方差等于 (rℓ)²/(1−z²)，与 n 无关。LB9–11 排除拆分两因子的统一估计；不是正确后验预算的反例，源适配方案可略去零响应边。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-linked-blocks.md#3-separate-factors-grow-the-actual-variance-does-not
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/weak-observation-linked-blocks-review.md
+relation_list:
+- type: use
+  target_id: u336-binary-allocation-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-linked-blocks.md
+  note: 使用既定二元信道和实际输出测度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

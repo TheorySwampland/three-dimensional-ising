@@ -1,0 +1,35 @@
+id: base-necessary-exponent-range
+kind: conclusion
+title: Bubble obstruction above three quarters
+claim: |-
+  If \(\Delta>3/4\), the upper bound (1) gives
+
+  \[
+  \sum_xG(x)^2
+  \leq C^2\sum_x(1+|x|_\infty)^{-4\Delta}<\infty,
+  \]
+
+  because a three-dimensional shell of radius \(n\) contains \(O(n^2)\) sites and \(4\Delta>3\). This contradicts critical bubble divergence. At \(\Delta=3/4\), the comparison series is harmonic and no contradiction follows.
+
+  Equivalently, for every candidate \(\Delta>3/4\) and the fixed test \(f\) above, the proposed variances cannot stay bounded as \(a\downarrow0\). This rules out that subrange of candidates, not the existential proposition with its remaining range. For the prescribed full pure-power family, bounded variance of one positive compact bump gives G(x)≤C(1+|x|)^(−2Δ); Ising tightness supplies that variance bound. With the target’s separated Riesz covariance normalization, separated positive smearing also yields the matching lower power and c²n^(2Δ)G(ne₁)→1. The necessary target interval is therefore 1/2<Δ≤3/4; this neither constructs an exponent nor a limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/exponent-obstruction.md#bubble-obstruction
+- research/critical-3d-ising-conformal-limit/work/exponent-obstruction.md#upper-bound-from-one-smeared-variance
+- research/critical-3d-ising-conformal-limit/work/exponent-obstruction.md#lower-bound-from-separated-smearing
+- research/critical-3d-ising-conformal-limit/work/exponent-obstruction.md#exact-axial-amplitude
+- research/critical-3d-ising-conformal-limit/work/compactness-route.md#one-test-compactness-criterion
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/research-ledger.md#review-record
+relation_list:
+- type: use
+  target_id: base-one-test-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit/work/exponent-obstruction.md#upper-bound-from-one-smeared-variance
+  note: 单测试紧性支付有界二阶矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

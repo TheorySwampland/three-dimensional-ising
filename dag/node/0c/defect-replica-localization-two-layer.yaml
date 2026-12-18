@@ -1,0 +1,44 @@
+id: defect-replica-localization-two-layer
+kind: conclusion
+title: Two-layer product-propagator theorem
+claim: |-
+  Let \(H=(W,E_H)\) be a finite graph. Put a spin \(\sigma_a\) and a spin \(\tau_a\) at each \(a\in W\), with joint probability proportional to
+
+  \[
+  \exp\left[
+  \sum_{ab\in E_H}J_{ab}(\sigma_a\sigma_b+\tau_a\tau_b)
+  +\sum_{a\in W}h_a\sigma_a\tau_a
+  \right],
+  \qquad J_{ab}\ge0,\quad h_a\in\mathbb R.
+  \tag{2}
+  \]
+
+  There is no external field linear in either spin. The two layers need not be independent: \(h_a\) is an arbitrary signed on-site interlayer coupling. Define
+
+  \[
+  B_{ab}=\frac{\sigma_a\sigma_b-\tau_a\tau_b}{2},
+  \qquad L(a,b)=\mathbb E(\sigma_a\sigma_b).
+  \tag{3}
+  \]
+
+  For four distinct sites \(a,b,c,d\),
+
+  \[
+  \boxed{\quad
+  \mathbb E B_{ab}=0,\qquad L(a,b)\ge0,
+  \qquad
+  0\le\mathbb E(B_{ab}B_{cd})
+  \le L(a,c)L(b,d)+L(a,d)L(b,c).
+  \quad}
+  \tag{4}
+  \]
+
+  The factors \(L\) are normalized correlations in the original two-layer law (2), at the original intralayer couplings \(J\). There is no partition-ratio prefactor. In particular (4) is not a comparison to an unrestricted ferromagnet at \(2J\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md#two-layer-theorem
+topic_list:
+- defect
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

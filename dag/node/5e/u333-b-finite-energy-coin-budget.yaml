@@ -1,0 +1,25 @@
+id: u333-b-finite-energy-coin-budget
+kind: conclusion
+title: Finite-energy coercivity pays the actual nearest-neighbor coin-noise budget
+claim: On a finite free subgraph of $\mathbb Z^3$ with homogeneous coupling $\beta>0$, let $c_e$ be arbitrary deterministic finitely supported real coefficients. For $E_c=\sum_ec_e\sigma_u\sigma_v$, FEP9 gives $\tau_c=\operatorname{Var}_\mu E_c\ge\kappa_\beta\sum_ec_e^2$, $\kappa_\beta=e^{-22\beta}/81>0$. The explicit constant is not claimed optimal. For fixed finite $c$, the bound passes through the prescribed free-box limit to the original critical state. There $Q_c=q_*\sum_ec_e^2\le C_*\tau_c$, with $C_*=q_*/\kappa_{\beta_c}<\infty$ (FEP10), for every deterministic finite $c_R$ at every real $R$. This is not $Q_c/\tau_c\to0$ or an estimate under arbitrary selected spin laws.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#2-a-uniform-nearest-neighbor-energy-variance-bound
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-energy-coercivity-and-original-physical-source-projection.md#1-what-is-established-and-the-scope-of-this-vote
+relation_list:
+- type: use
+  target_id: u333-b-colored-local-thermal-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#2-a-uniform-nearest-neighbor-energy-variance-bound
+  note: Q_c 采用 LTS25 的实际齐次硬币噪声。
+- type: refer
+  target_id: bond-ultraviolet-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#2-a-uniform-nearest-neighbor-energy-variance-bound
+  note: 另一来源有更强的无限态键方差界；本稿未声称采用该证明，故只作范围对照。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-colored-cluster-nonpercolation
+kind: conclusion
+title: 原两 replica FK 两色均无临界无限簇
+claim: 原 joint-color 模型的 plus-bond marginal 在每个有限正立方耦合有显式双向 finite energy；临界 stationary law 经 Burton–Keane 至多一无限簇及 G_c→0 得 plus、minus 均无无限簇。任意有限 typed roots 的完整 cluster 联合律 TV 收敛，含原四标记源条件律及 signed deficit measure；固定源先穷尽，无 growing R 一致速率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md#no-infinite-critical-color-cluster
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  note: 采用原 cluster law 与固定域的局部完整 cluster 事件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

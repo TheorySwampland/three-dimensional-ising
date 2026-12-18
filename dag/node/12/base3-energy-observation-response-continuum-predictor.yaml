@@ -1,0 +1,21 @@
+id: base3-energy-observation-response-continuum-predictor
+kind: conclusion
+title: Actual prediction at infinite continuum precision
+claim: For t_N→∞ and t_N=o(d_N^{−2/15}), jointly with any fixed finite set of original classical field probes, (U_N,E[U_N|Y_{N,t_N}],U_N−E[U_N|Y_{N,t_N}]) converges to (𝒢(f),M_D(f),𝒢(f)−M_D(f)). All fixed mixed moments converge as well. The last Gaussian residual is independent of ℱ_D^𝒢; for a finite source family, the limiting averaged posterior covariance is the Gaussian conditional covariance. This does not give convergence of the full random posterior law, random conditional variance, or residual independence from arbitrary changing microscopic-record statistics.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-prediction-at-infinite-continuum-precision
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_id: base3-energy-observation-response-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-prediction-at-infinite-continuum-precision
+  note: 采用非线性均值误差
+- type: use
+  target_id: base3-energy-observation-response-linear-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/energy-observation-response.md#actual-prediction-at-infinite-continuum-precision
+  note: 采用原微观全线性 benchmark 变分极限
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

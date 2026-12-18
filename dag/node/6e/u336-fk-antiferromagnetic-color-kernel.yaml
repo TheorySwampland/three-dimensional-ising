@@ -1,0 +1,25 @@
+id: u336-fk-antiferromagnetic-color-kernel
+kind: conclusion
+title: 给定完整 FK 几何的反铁磁颜色核
+claim: 原两副本 colored-FK 有限图上，给定 Ω 后分量颜色律正比 exp(−ΣD<D′ K_DD′ q_D q_D′)，K 是所有原跨分量 J 的和，闭 agreement 边因子不可漏。原无强制源 ρ 仅依赖几何，故不改变这个条件核。实际临界律只证明包含外部闭边相互作用的有限块 DLR 规范，不断言无限 quotient 唯一或另选自由状态。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-quotient-color-law.md#2-contraction-gives-the-antiferromagnetic-kernel
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-quotient-color-law.md#3-the-original-source-changes-the-edge-law-not-this-color-kernel
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-quotient-color-law.md#6-the-actual-critical-conditional-kernel
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-quotient-color-review.md
+relation_list:
+- type: use
+  target_id: u336-hidden-mark-current-fk-output
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-quotient-color-law.md#3-the-original-source-changes-the-edge-law-not-this-color-kernel
+- type: use
+  target_id: u336-current-fk-critical-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-quotient-color-law.md#6-the-actual-critical-conditional-kernel
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

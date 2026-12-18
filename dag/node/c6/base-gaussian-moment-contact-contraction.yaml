@@ -1,0 +1,29 @@
+id: base-gaussian-moment-contact-contraction
+kind: conclusion
+title: 所有高阶碰撞项均为 Gaussian 接触配对
+claim: 任意原模型方差或易感性规范场切线、协方差 cδ₀+C₀dx，其每阶矩恰为部分匹配 Σ_πc^{|π|}δ_π s_{Rπ}，s 是分离解析密度且由 C₀ 的 Wick 配对支配。三阶以上累积量绝对连续（奇阶为零），故任一非 Gaussian 切线都有四个分离非负探针见证；正则层级与原层级的 OS 空间有接触正规序酉等同。此稿本身不建立独立白噪声分解。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md#setting-and-statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md#setting-and-statement
+  note: 采用协方差接触分解。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md#setting-and-statement
+  note: 采用分离解析密度。
+- type: use
+  target_id: base-current-nongaussian-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md#connected-cumulant-and-a-separated-witness
+  note: 采用四阶亏损识别 Gaussian 的全阶准则。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

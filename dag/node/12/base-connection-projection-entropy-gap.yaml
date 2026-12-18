@@ -1,0 +1,45 @@
+id: base-connection-projection-entropy-gap
+kind: conclusion
+title: Connection-event projection can remove the entropy cost
+claim: |-
+  No lower entropy bound in (14) or (20) automatically survives projection onto union support alone. That projection is not analyzed by these lower bounds. In particular, data processing gives an upper bound on the coarser relative entropy, not a lower bound.
+
+  Projection onto the single labeled connection event is even more explicit. For \(0<p_K<1\), the conditional likelihood has just two values:
+
+  \[
+  \mathbb E_K\!\left[\frac{dP_L}{dP_K}
+  \middle|\mathbf1_{\mathcal E}\right]
+  =
+  \begin{cases}
+  p_L/p_K,&\mathcal E,\\
+  (1-p_L)/(1-p_K),&\mathcal E^c.
+  \end{cases}
+  \tag{22}
+  \]
+
+  Its relative entropy is \(\operatorname{kl}(p_L\Vert p_K)\). Controlling the first value is precisely a comparison of the current connection probabilities, or equivalently the self-normalized fourth defects. The microscopic parity entropy does not estimate it.
+
+  A connected finite-graph check shows why no general volume lower bound passes to this event projection. Take a two-site Ising core with coupling \(k>0\), observable \(M=\sigma_u+\sigma_v\), and attach an arbitrarily large zero-field spectator graph through one articulation vertex of the core. Summing the spectator spins gives the same factor for either sign of that articulation spin. Hence changing only spectator couplings leaves every core spin moment unchanged. With \(t=\tanh k\),
+
+  \[
+  \chi=2(1+t),\qquad
+  U=4(1+t)(1+3t),\qquad
+  p=\frac{1+3t}{2(1+t)}\in(1/2,1).
+  \tag{23}
+  \]
+
+  Thus the connection-event projection has zero relative entropy. The spectator can be a cubic-lattice subgraph containing a positive density of dominoes, so its parity and parity-support entropies can simultaneously have an extensive lower bound. This is a check within connected finite nearest-neighbor graphs, not a counterexample for the full critical lattice or its macroscopic source profile.
+
+  Conditioning the likelihood on the event can therefore remove the cycle cost in principle. Turning that observation into a useful comparison requires an independent estimate for the conditional likelihood in (22). Neither the parity calculation nor optimal projection itself supplies such an estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#further-projection-onto-the-connection-event
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#scope-and-review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

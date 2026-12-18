@@ -1,0 +1,23 @@
+id: u334-n3-rank-three-source-harnack
+kind: conclusion
+title: Cycle rank at most three gives all-coupling source Harnack
+claim: For every finite zero-field ferromagnetic pair-Ising graph with arbitrary finite J_e≥0 and total cycle rank at most three, Q(y,b,c,d)≥G_xyQ(x,b,c,d), including all five-label coincidences, arbitrary subdivisions, loops and parallel-edge conventions. The complete five-vertex base contains 52 marked partitions times 64 compatible graphs=3,328 exact cases, checked by flow convolution and complementary-coset enumeration, with 1,554 positives and 1,774 zeros. The reduction certifies every interpolation corner, and the inherited one-vertex joining theorem extends the physical inequality to finite joins of these valid blocks. This is a reviewed computer-assisted finite theorem, not a general critical-lattice or cross-scale transport bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-low-rank-reduction-batch17.md#7-the-resulting-all-coupling-source-harnack-theorem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-source-low-rank-reduction-batch17.md
+relation_list:
+- type: use
+  target_id: u334-n3-source-flow-small-core-reduction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-low-rank-reduction-batch17.md#7-the-resulting-all-coupling-source-harnack-theorem
+- type: use
+  target_id: u334-n3-corner-flow-connected-coset-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-low-rank-reduction-batch17.md#7-the-resulting-all-coupling-source-harnack-theorem
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

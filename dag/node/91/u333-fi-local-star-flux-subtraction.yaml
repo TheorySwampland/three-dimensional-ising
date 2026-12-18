@@ -1,0 +1,26 @@
+id: u333-fi-local-star-flux-subtraction
+kind: conclusion
+title: The exact derivative and the nonnegative local star remainder
+claim: Retaining all marked occurrences gives $C'=CAC-\mathcal R$ and the entrywise inequality $\mathcal R\ge CD_sC$, where $s_v=\sum_{z\sim_Sv}C_{vz}$. Hence $\mathcal R^{\mathrm{rem}}=\mathcal R-CD_sC\ge0$. For the flux $\varphi=tCd$, the exact identities are $C'=\widetilde TC-\mathcal R^{\mathrm{rem}}$ and $\varphi'=(t'/t)\varphi+\widetilde T\varphi-t\mathcal R^{\mathrm{rem}}d$. The final subtracted vector is entrywise nonnegative and has not been discarded. Here $\widetilde T=C(A-D_s)$; its columns are sums of covariances under the different single-site plus-conditioned laws, and its diagonal is zero. This is an entrywise statement for the free nearest-neighbor cube and uses neither PSD nor M-matrix ordering.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#1-the-exact-derivative-and-the-local-star-contribution
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#2-the-corrected-operator-consists-of-conditional-covariances
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-pin-flux-remainder.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#1-the-exact-derivative-and-the-local-star-contribution
+  note: 重复 occurrence 与 root-port 情形。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/free-boundary-flux-differential-operator.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#7-inputs-and-review-provenance
+  note: 原 finite derivative 与 flux 单位。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

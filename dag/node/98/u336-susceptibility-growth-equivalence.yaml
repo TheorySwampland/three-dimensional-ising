@@ -1,0 +1,21 @@
+id: u336-susceptibility-growth-equivalence
+kind: conclusion
+title: Critical susceptibility growth and spatial nonconcentration are equivalent
+claim: 'For the prescribed critical cubic two-point function, the following are equivalent: a uniformly positive optimized diagonal information coefficient; B(R)≤Kχ(R)²/R³; χ(R)/χ(r)≥c_g(R/r)^(3/2+ε) for every 1≤r≤R; and χ(LR)≥(1+η)L^(3/2)χ(R) for one fixed dyadic L. The deterministic comparison is B(2^n) comparable to Σ_{j=0}^nχ(2^j)²/2^(3j). The two-scale quantifier is essential; an absolute lower bound or merely an exponent greater than 3/2 is not substituted.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md#1-the-exact-equivalence
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-spatial-growth-review.md
+relation_list:
+- type: use
+  target_id: u336-global-diagonal-observation-optimum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-growth-criterion.md
+  note: HG 条件1通过 GO 的最优观察量级识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

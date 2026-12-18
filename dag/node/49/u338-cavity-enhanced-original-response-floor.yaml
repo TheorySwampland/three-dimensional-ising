@@ -1,0 +1,26 @@
+id: u338-cavity-enhanced-original-response-floor
+kind: conclusion
+title: A local cavity field improves the genuine response floor
+claim: For the unchanged Gaussian source and original source/history prior, Rcal_N≥c₁N³Γ_N/A_N⁴≥c₂/A_N²≥c₅N^{−5}>0 for every real N≥4, Γ_N=∑_xe^{−|x|²/N²}G_c(x) (CF33). The fixed local leaf event is paid inside the covariance calculation and is not added to the source history. The complete Gaussian comparison A_N²≍N³Γ_N is retained. Consequently the first relative cutoff vanishes at R=C log N for C>20; CF36–39 give the same marked-law relative retention with an explicit 40log N threshold. This improves a finite-scale floor, not the positive macroscopic liminf.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-one-query-response-floor-batch-23.md#7-sum-the-actual-original-history-atoms
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-one-query-response-floor-batch-23.md#8-consequence-for-the-same-marked-response-laws
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-cavity-one-query-response-floor-batch-23.md
+relation_list:
+- type: use
+  target_id: u338-one-query-original-response-floor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-one-query-response-floor-batch-23.md#1-exact-original-objects-and-the-single-query-input
+  note: CF4–5 explicitly adopt OF’s actual one-query atom and one-edge outside density.
+- type: use
+  target_id: u338-logarithmic-relative-response-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-one-query-response-floor-batch-23.md#8-consequence-for-the-same-marked-response-laws
+  note: CF35–39 use OF’s same marked response experiment with the stronger paid floor; the older OF20 floor remains available.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

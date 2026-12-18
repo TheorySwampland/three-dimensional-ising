@@ -1,0 +1,59 @@
+id: base2-anisotropic-fiber-moment
+kind: conclusion
+title: Tangential difference and weighted fiber sum
+claim: |-
+  In this subsection \(n\ge2\), and constants may depend on the fixed order but not on \(n,p\). Summing (74) over the two-dimensional plane gives
+  \[
+   \begin{aligned}
+   \sum_{z\in H_j}\|\mathsf C(ne_j+z)\|&\le Cn^{-3},\\
+   \sum_{z\in H_j}|z|^2\|\mathsf C(ne_j+z)\|&\le Cn^{-1},\\
+   \sum_{z\in H_j}\|\nabla_v^m\mathsf C(ne_j+z)\|
+   &\le C_m n^{-3-m}
+   \quad(v\hbox{ a tangential coordinate direction}).
+   \end{aligned}
+   \tag{76}
+  \]
+
+  \[
+   \begin{aligned}
+   \|\mathsf K_n^{(j)}(p)-\mathsf K_n^{(j)}(0)\|
+   &\le Cq^2 n^{-1},\\
+   \|\mathsf K_n^{(j)}(p)\|
+   &\le C_m n^{-3}(1+nq)^{-m}.
+   \end{aligned}
+   \tag{77}
+  \]
+  The second line at \(q=0\) is just the zero-order estimate. At \(q>0\), summation by parts first gives \(C_mq^{-m}n^{-3-m}\); taking the smaller of this and \(Cn^{-3}\) gives the displayed form. Absolute convergence in (76) justifies the summation by parts. Only \(m=2\) will be needed for the weighted tail.
+
+  The resulting full-fiber improvement of (51) is
+  \[
+   \boxed{
+   \sup_{j=0,1,2}\ \sup_{p\in[-\pi,\pi]^2}
+   \sum_{n\ge2}n^2\|\mathsf K_n^{(j)}(p)\|<\infty.
+   }
+   \tag{78}
+  \]
+
+  The positive-matrix transfer representation makes (78) equivalent to a uniform inverse-third moment of the fiber measures and gives a uniform bound on each fiber’s second normal derivative. This is boundedness, not uniform integrability near λ=1 or joint continuity of second derivatives as tangential momentum tends to zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#tangential-difference-and-weighted-sum
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#positive-matrix-measure-and-normal-derivative
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md#dated-supplement-uniform-fiber-moment-and-finite-window
+relation_list:
+- type: use
+  target_id: base2-anisotropic-axial-jet
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#tangential-difference-and-weighted-sum
+  note: 式 (51) 的零切向动量加权尾控制低 n 部分。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-fusion-adoption-review.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#additional-covariance-input
+  note: 采用 review 式 (4)，由 peer Dirichlet transfer DF4 和早期式 (42) 的 HQ 得到；不把晚 supplement 倒用为 HQ。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

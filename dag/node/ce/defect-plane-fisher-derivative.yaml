@@ -1,0 +1,25 @@
+id: defect-plane-fisher-derivative
+kind: conclusion
+title: 有限 strip 平面 Fisher 的幅度导数
+claim: 实际长 N segment、任意 admissible amplitude、所有 free transverse width，完整 physical-plane Fisher 的幅度导数为 O(√N(1+logN))，同样估计适用于 canonical covariance certificate。后者与 canonical complete-plane Fisher 的相等未假定；匹配幅度的 sensitivity 不给跨观察 law 的 susceptibility transport 或扩大熵窗口。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md#plane-fisher-derivative
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/analytic-row-derivative-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-plane-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md#plane-fisher-derivative
+  note: 使用 finite-strip Fisher identity。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md#plane-fisher-derivative
+  note: 使用本稿从 complex covariance 得到的三阶绝对尾。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

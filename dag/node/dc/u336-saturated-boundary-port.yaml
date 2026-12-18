@@ -1,0 +1,21 @@
+id: u336-saturated-boundary-port
+kind: conclusion
+title: 原 root 的全部边界 coin 饱和与 same-color contact
+claim: PB2–6：固定完整原root记录与actual exterior graph/colors，外部component C的n_C条真实cut边联合成功率h_C=1−(1−η)^n_C；两不同component同附root概率=(1/2)1_same-color h_C h_C′。积分全部pair得原coalescence C与same-color接触score S满足η²S≤C≤S，指定RPF选择的J≥p²η²S。PB11对真实不同Gibbs连通块有独立下界；随机augmented component不能当作独立Gibbs块。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch38-saturated-ports/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-original-exterior-coalescence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md
+  note: PB1–5保留OSF实际complete-root条件vacuum exterior、distinct-fragment定义及标量归一化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

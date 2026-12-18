@@ -1,0 +1,41 @@
+id: base2-annealed-monotonicity-star-obstruction
+kind: conclusion
+title: Failure of unrestricted averaged covariance monotonicity
+claim: |-
+  For the actual coordinate Gaussian filtration, the exact identity is
+
+  \[
+  \frac{\partial}{\partial s_j}\mathbb E C_{Ui}^2
+  =\mathbb E T_{Uij}^2-2\mathbb E[C_{Ui}C_{Uj}C_{ij}].
+  \tag{7}
+  \]
+
+  A blanket nonpositive sign on the left is false even for a zero-field ferromagnet and true Gaussian observations. Consider a star centered at \(j\), with leaves \(x,i,k\), and edge correlations \(a,b,\rho\), respectively. Take \(U=\sigma_x\). After observing \(k\) perfectly, the hub has \(m=\rho\sigma_k\), \(v=1-\rho^2\), and conditional branch independence gives
+
+  Consequently, at zero added precision at \(j\),
+
+  \[
+  \frac{\partial}{\partial s_j}\mathbb E C_{Ui}^2
+  =2a^2b^2(1-\rho^2)^2(3\rho^2-1)>0
+  \quad\hbox{if }\rho^2>1/3.
+  \tag{8}
+  \]
+
+  Bounded convergence preserves strict positivity when the perfect observation of \(k\) is replaced by a sufficiently large finite Gaussian precision. Thus Bayesian averaging alone cannot supply the proposed sign. This counterexample does not settle a specialization to the small-operator, weak-plane experiment. Its role is only to prevent an unjustified unrestricted Nishimori monotonicity input in that specialization.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-connected-response.md#check-of-the-averaged-monotonicity-shortcut
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/posterior-connected-review.md
+relation_list:
+- type: use
+  target_id: base2-posterior-offsite-response
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/posterior-connected-response.md#check-of-the-averaged-monotonicity-shortcut
+  note: 式 (7) 的真实过滤平方协方差导数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

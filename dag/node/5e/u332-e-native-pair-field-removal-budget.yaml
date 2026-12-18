@@ -1,0 +1,26 @@
+id: u332-e-native-pair-field-removal-budget
+kind: conclusion
+title: The native Gaussian field-removal cost uses ordinary regular annuli
+claim: For the original variance-normalized full Gaussian source at real width N, let ρ_N=χ_N/N³ and S=x+Λ_n. For 0≤z≤Z, FR32 bounds the complete local pair-current count TV after removing the field by C_Z[ρ_N/G(x,v)+n²ρ_N+n³/N³], also for two colors with a common ordinary vacuum. If |v−x|∞≤M, this is at most C_Z[((1+M)²+n²)ρ_N+n³/N³] (FR33). At an ordinary regular radius R≤N with v−x∈Ann(R,2R), FR35 improves the first term to R/N. The center is arbitrary; no macroscopic-center premise or regularity for a ghost graph is used. Fixed-width outer-volume and source-cutoff passages precede these estimates.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-ghost-field-removal.md#8-native-growing-cube-consequences
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-ghost-field-removal-independent.md
+  note: The recorded FR review includes native FR32–FR38 and distinguishes pair and odd-ghost normalizers.
+relation_list:
+- type: use
+  target_id: u332-e-finite-local-pair-field-removal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-ghost-field-removal.md#8-native-growing-cube-consequences
+  note: FR32 explicitly applies the finite FR4 estimate to the original normalized Gaussian source.
+- type: use
+  target_id: u332-e-critical-annular-denominator
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-ghost-field-removal.md#8-native-growing-cube-consequences
+  note: FR34–FR35 explicitly use the ordinary regular-annulus denominator cancellation ρ_N/g_R≤CR/N.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

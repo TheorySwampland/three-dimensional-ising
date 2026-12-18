@@ -1,0 +1,22 @@
+id: u337-cc-plane-bond-tilt-response
+kind: conclusion
+title: Finite physical plane-bond tilts preserve the conditional kernel
+claim: For W=Σ_eα_eσ_iσ_j with α_e≥0 on finitely many actual plane edges, dμ_s∝e^(sW)dμ leaves v_UV(τ) unchanged. While all changed bonds stay ferromagnetic, K_UV(s)=E_πs v_UV=E_μs(UV−UθV) has K′_UV(s)≤0. For a single plane pair, g_e=Eσ_iσ_j and B_e=−Cov(v_UV,σ_iσ_j), the exact change is −tanh(s)B_e/[1+g_e tanh(s)] and derivative −B_e/(cosh s+g_e sinh s)².
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#5-pass-to-the-specified-infinite-free-state-and-identify-the-response
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-cumulant.md
+  note: Corrected author v2, CC17–CC19; finite tilt and physical ferromagnetic interval.
+relation_list:
+- type: use
+  target_id: u337-cc-annealed-plane-response-sign
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#5-pass-to-the-specified-infinite-free-state-and-identify-the-response
+  note: CC18 applies the same sign after each finite plane tilt.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

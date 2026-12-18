@@ -1,0 +1,21 @@
+id: astra-l-cube-turn-unchanged-marginal
+kind: conclusion
+title: A cube quarter-turn with unchanged marginals
+claim: Turn the cube C_R by (x_1,x_2,x_3)↦(−x_2,x_1,x_3) and fix its exterior. Exactly M_πR=6(2R+1)²−2 edges are lost; the full-law entropies have area order and TV tends to one. Nevertheless both complete interior and exterior marginals are unchanged. Thus every finite collection of lattice probes supported inside C_R has exactly the same joint law under the two states; this is not equality of conditional interior laws.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/permutation-rewiring-cost.md#4-exact-area-example-with-unchanged-interior-and-exterior-marginals
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p84-permutation-rewiring-cost.md
+relation_list:
+- type: use
+  target_id: astra-l-finite-permutation-full-law-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/permutation-rewiring-cost.md#4-exact-area-example-with-unchanged-interior-and-exterior-marginals
+  note: PRC15 代入 PRC11–12 得面积阶完整律分离。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

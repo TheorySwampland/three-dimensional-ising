@@ -1,0 +1,25 @@
+id: base-contact-compatible-rotation
+kind: conclusion
+title: 可积非接触尾部推出含接触切线的全部旋转
+claim: 任意原模型切线 cδ₀+C₀dx，只要 ∫₁∞C₀(r)dr<∞，其全矩及场分布欧氏不变，并对每个仿射平面反射正；不需紫外幂律或预先排除接触项。因而排除 Coulomb Gaussian 切线（等价最终严格上倍增）已足以使所有切线欧氏不变，未证明该排除。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md#statement
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md#regular-hierarchy-and-reflection-positivity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md#remove-contacts-on-the-os-space
+  note: 使用接触正规序 OS 酉识别。
+- type: use
+  target_id: base-coulomb-growth-exclusion
+  evidence_location: research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md#only-the-coulomb-endpoint-is-needed-for-the-all-tangent-conclusion
+  note: 采用 Coulomb 排除与相对上增长等价。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

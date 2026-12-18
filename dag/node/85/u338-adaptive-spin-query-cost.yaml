@@ -1,0 +1,22 @@
+id: u338-adaptive-spin-query-cost
+kind: conclusion
+title: Critical cost of an adaptive spin-query record
+claim: With native query scale N_L = L³/χ_floor L, any allowed adaptive transcript for a fixed Schwartz source satisfies a relative-entropy bound C(θ−η)² E_θτ/N_L and a Fisher bound C E_θτ/N_L on each bounded parameter set. For the unit-variance reference field, the best nonlinear mean-square prediction error is at least [1−C_ψ E₀τ/N_L]_+. Thus E₀τ = o(N_L) forces the optimum error to one and the conditional predictor to zero in L². This does not classify records with cost comparable to N_L. For actual real summable source laws and a parameter-independent adaptive transcript, D(ν_h||ν_k)≤C_HE_h∑_{fresh queries}b_{h−k}(Y_j)², with b_v=G*|v| (CR10). Fisher information equals the sum of actual pinned one-spin covariance squares divided by their conditional variances, and is bounded by C_HE_h∑b_v(Y_j)² (CR15). The transcript includes seed and stopping; repeated sites cost zero. Actual mixed-sign pins retain 0≤Cov≤G. For the unit-variance positive reference source, the genuine ±θ magnetic laws and their scalar source laws have TV distance ≥e^{−A²/2}|θ|/√3 for |θ|≤A (CR30). Any one unknown-sign recovery kernel from a transcript with maximal expected query count N_L has error at least |θ|[c_A−√(2C_AN_L/n_*(L))]_+/2 (CR33). Thus o(n_*) queries give a positive recovery error at fixed nonzero θ, beyond same-sample prediction obstruction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/capacity-record-batch-08.md#5-the-critical-observation-cost-and-optimal-nonlinear-prediction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/capacity-record-batch-08.md#3-adaptive-records-random-stopping-and-exact-information-identities
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/capacity-record-batch-08.md#6-the-actual-magnetic-mode-remains-distinguishable
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-capacity-record-batch-08.md
+relation_list:
+- type: refer
+  target_id: u338-retained-magnetic-experiment
+  note: 同一真实磁实验及 pinning 条件，查询量额外受限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

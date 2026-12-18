@@ -1,0 +1,21 @@
+id: base3-free-interior-response-seam
+kind: conclusion
+title: A paid positive response on the boundary seam
+claim: For a finite matching subset M of the tangential reflection seam, vary its actual coupling through 0≤q≤Q_*=β_c+J_* and retain β_c elsewhere. For the reflected smooth bulk source A_N=U_N−U_N∘ϑ, the full nonnegative response integral in (27) is at most C_Tt²/N. In particular, ∑_{e=bϑb∈M}m_{q,tA_N}(b)²≤C_Tt²/(qN), and at q=β_c this is an estimate in the original free law with its own normalized magnetic tilt, uniform in M. At zero magnetic strength the full nonnegative seam response obeys ∫₀^{Q_*}[Σ_e F_{q,N}(b)²+(1/2)Σ_e d_q(A_N,A_N,b,ϑb)]dq≤C/N. The same bound survives exhaustion of the whole tangential seam with the prescribed finite normalized-integral order.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/free-interior-response.md#a-paid-positive-response-on-the-boundary-seam
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-free-interior-response-enhancement
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-interior-response.md#a-paid-positive-response-on-the-boundary-seam
+  note: 采用原接缝完整区间的薄层 graph 实现
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/boundary-bulk-response.md#actual-reflected-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-interior-response.md#a-paid-positive-response-on-the-boundary-seam
+  note: 采用 DSS marked-pair 正性与反射 identity
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

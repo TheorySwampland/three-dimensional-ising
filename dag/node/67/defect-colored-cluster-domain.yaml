@@ -1,0 +1,20 @@
+id: defect-colored-cluster-domain
+kind: conclusion
+title: Exact finite colored-cluster identity
+claim: |-
+  Let G be a finite free zero-field ferromagnetic Ising graph with 0<J_e<∞, and use two independent replicas with their original plus and minus FK colors at conditional coupling 2J. For a connected set S containing x, let C_x⁺ be the entire plus FK cluster, D=V∖S, B_v=∑u∈S,uv∈E J_uv, and ψ_G(S) the probability that the isolated graph G[S] forms one plus cluster. Then P_G(C_x⁺=S)=ψ_G(S)(Z_S Z_D/Z_G)² Ξ_D(B), where Ξ_D(B)=EμD⊗μD exp[−2∑v∈D B_vη_v] lies in (0,1]. This sums all internal FK configurations and all compatible histories.
+
+  After flipping the second replica, the fixed complete-cluster exterior is a free ferromagnet on two copies of D with the original within-layer couplings and nonnegative rungs B_v. The exact partner minus-connection probability is one half the sum of its same-layer and cross-layer propagators, with deleted endpoints zero. Thus G_G(z,w)/2−E(A_zw^-|C_x^+=S)=[Δ_S(z,w)−R_S(z,w)]/2 with Δ_S,R_S≥0. The positive boundary-rung compensation cannot be discarded in a deficit lower bound; individual cluster-conditioned deficit scores may have either sign.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md#finite-cluster-identity
+- research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-domain-control.md#exact-exterior-law
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-domain-control-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

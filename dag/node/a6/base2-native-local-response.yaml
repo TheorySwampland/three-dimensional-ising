@@ -1,0 +1,73 @@
+id: base2-native-local-response
+kind: conclusion
+title: Local response lower bound
+claim: |-
+  Fix an edge `e={u,v}` with positive coupling K and let `H\e` delete only this edge, retaining all vertices and source weights. Set
+
+  \[
+  t=\tanh K,\quad g_0=G_{H\setminus e}(u,v),\quad
+  V_0=V_{H\setminus e}(w),\quad
+  A_0=\mathbb E_{H\setminus e}[M_w^2\sigma_u\sigma_v].
+  \]
+
+  Consequently the exact bond-deletion response is
+
+  \[
+  \boxed{
+  V_H-V_{H\setminus e}
+   =\frac{t(1+tg_0)}{1-t^2}
+     \operatorname{Cov}_H(M_w^2,\sigma_u\sigma_v)
+   =\frac{t}{1-tG_H(u,v)}
+     \operatorname{Cov}_H(M_w^2,\sigma_u\sigma_v).
+  }
+  \tag{5}
+  \]
+
+  \[
+  \boxed{
+  q_u,q_v\ge
+  \frac{t}{(1-t^2)V_H}
+   \operatorname{Cov}_H(M_w^2,\sigma_u\sigma_v).
+  }
+  \tag{6}
+  \]
+
+  For a cubic-lattice vertex region D in a finite outer graph with uniform coupling beta, put
+
+  \[
+  L_D=\mathbb E_{Q_w^{\mathrm{odd}}}|C\cap D|,
+  \qquad
+  \mathcal T_D=\frac1{V_H}
+   \sum_{e=\{u,v\}\subset D}
+   \operatorname{Cov}_H(M_w^2,\sigma_u\sigma_v).
+  \]
+
+  \[
+  \boxed{
+  L_D\ge c_\beta\mathcal T_D,
+  \qquad c_\beta=\frac{\tanh\beta}{3(1-\tanh^2\beta)}.
+  }
+  \tag{7}
+  \]
+
+  The exact factor `1+t g_0` can be retained edge by edge for an improvement. In particular, each `q_u` dominates the maximum over its incident edges of the exact response (5), divided by `V_H`. More generally one may assign nonnegative edge weights whose incident sum at each vertex is at most one; summing the two endpoint bounds with those weights avoids replacing every degree by six.
+
+  The observable `mathcal T_D` has an exact meaning: increase all internal couplings in D by the same infinitesimal amount, keep the source and every other coupling fixed, and differentiate `log V_H(w)`. Equation (7) is a response identity and counting estimate at the original coupling; it does not change the temperature in the actual source experiment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#local-response-lower-bound
+- research/critical-3d-ising-conformal-limit-2/msg/native-component-laplace.md#infinitesimal-response
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-capacity-review.md
+relation_list:
+- type: use
+  target_id: base2-native-vacancy
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#local-response-lower-bound
+  note: 原稿式 (4) 与精确键重加权 (5)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

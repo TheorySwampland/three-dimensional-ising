@@ -1,0 +1,25 @@
+id: defect-source-cluster-exploration-drift-information-sector
+kind: conclusion
+title: The query information budget and high-defect certificate
+claim: For the original legal source exploration, \(\mathcal I=\mathbb E^A\log(1/a_0)\), \(\mathcal J=\mathbb E^A\sum_{t<T}\alpha_t^2\), and \(\mathbb E^A\sum_{t<T}\mathrm{kl}(p_t^A\Vert p_t)=\mathcal I\), with \(\varkappa_\beta\mathcal I\le\mathcal J\le\mathcal I/2\). In the separated critical source geometry \(\mathcal J\asymp\log R\). Restricting the bounded positive certificate to induced branch-plus-cycle density greater than \(1/4096\) retains at least \(\tfrac12(1-CR^6\theta^{\rho R})\delta\). The needed partner-response lower bound remains unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md#query-information-budget
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/source-cluster-exploration-drift-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-defect-cluster-sum.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md#query-information-budget
+  note: 高复杂簇限制采用 sparse-defect 扇区指数尾。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md#query-information-budget
+  note: 升级到实际完整源簇。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

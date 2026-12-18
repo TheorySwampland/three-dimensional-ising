@@ -1,0 +1,25 @@
+id: u332-e-complete-source-center
+kind: conclusion
+title: The complete-source center identity
+claim: For the actual nonnegative internal-radius observable 𝔧_N(z), the surplus radius satisfies 𝔮_N(z)=3𝔞_N(z)+𝔧_N(z)+ε_N^cen(z), where |ε_N^cen(z)|≤C_Ze^(−cN). Consequently 𝔮_N(z)≥3h(z)−C_Ze^(−cN)≥3/(4+z²)−C_Ze^(−cN) for 0<z≤Z. The signed radial equation retains the full relative source geometry through 𝔧_N(z) and the explicit common-center remainder.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-source-gaussian-center.md#6-the-complete-source-center-identity-and-radial-lower-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-full-source-gaussian-center.md
+relation_list:
+- type: use
+  target_id: u332-e-surplus-order-poisson
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-source-gaussian-center.md#6-the-complete-source-center-identity-and-radial-lower-bound
+  note: SW22使用Binder无损阶数尾控制discrete Gaussian误差。
+- type: use
+  target_id: u332-e-even-taylor-surplus-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/full-source-gaussian-center.md#6-the-complete-source-center-identity-and-radial-lower-bound
+  note: SW26代入原surplus径向identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

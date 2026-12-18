@@ -1,0 +1,22 @@
+id: u334-hessian-orthogonal-source
+kind: conclusion
+title: Hessian-orthogonal sources and the remaining Dirichlet cost
+claim: 'For q∈C_c^∞({x₀>c>0}), define h_N by H21. The exact finite identities Σ_i h_N,i=0 and Σ_i L_i h_N,i=0 kill the scalar Hessian comparison exactly. The Dirichlet budget still has order N: N⁻¹D(h_N)→∫|∇Hq|². The actual theorem gives Var Q(h_N)∼κN³∫|Hq|² and 0≤‖Q(h_N)‖_θ²≤C_qN. The continuum diagonal tensor is trace-free and has zero double divergence, but generally nonzero divergence. A compactly supported purely diagonal genuinely transverse source must be zero; the nonzero H21 source is only double-divergence free, not a transverse-traceless tensor.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hq-audit.md#8-hessian-orthogonal-sources-and-the-remaining-dirichlet-cost
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-hq-audit.md
+  note: 复核范围仅 H21–H26。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-reflection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hq-audit.md#8-hessian-orthogonal-sources-and-the-remaining-dirichlet-cost
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

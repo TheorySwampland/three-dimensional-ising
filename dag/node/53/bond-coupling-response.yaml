@@ -1,0 +1,23 @@
+id: bond-coupling-response
+kind: conclusion
+title: 原键耦合的一二阶响应
+claim: 在有限自由图上，沿光滑键耦合族 $J$ 固定 $b$ 使 $B(J)>0$；对不依赖 $J$ 的自旋观测量 $F$，采用 $\bar F(\phi)=\mathbb E[F\mid\phi]$。在求导时固定 $\phi$，辅助表示的一二阶耦合响应与原自旋响应一致；二阶必须保留式 (9) 的接触项，即使 $J$ 是仿射路径也通常非零。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#finite-graph-and-convention
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#first-derivative
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#second-derivative-and-its-contact-term
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-auxiliary-response.md#审阅结论
+relation_list:
+- type: use
+  target_id: exact-auxiliary-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#finite-graph-and-convention
+  note: 有限图的精确联合律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

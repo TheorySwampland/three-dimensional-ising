@@ -1,0 +1,25 @@
+id: u333-c-raw-quotient-source-separation
+kind: conclusion
+title: Raw and complete-quotient source information separate on weak random planes
+claim: On the same existing SQ, use the same original spin replicas, random height list, copied Gaussian noises and binary source hypotheses $h_\pm=(X\pm X')^2/(2V)$. For any finite integer $M_R\to\infty$ and sufficiently small fixed $\gamma>0$, take per-plane natural strength $\alpha_R=\gamma/\sqrt{M_R}$. The complete magnitude-retaining quotient has TV at most $C\gamma/R\to0$ and source-mixture posterior-label energy at most $C(\gamma^2/R^2+\gamma^4/R)\to0$ (RQS21–22). The raw record’s TV approaches the full input value $\ell_R^2=(E|X|/\sqrt V)^2\ge1/3$, with error at most $4\sqrt{\eta_R}$ where $\eta_R\le D_*(M_R^{-1}+\gamma^{-1}M_R^{-1/2})$ is the actual RLS reconstruction risk (RQS17–18); its label energy has liminf at least 1/9. No vanishing-deficit premise is used. The two experiments share the exact source hypotheses and original location distribution.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-quotient-source-information-separation.md#4-raw-information-approaches-the-full-input-information
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-quotient-source-information-separation.md#5-the-complete-physical-quotient-loses-this-same-source-label
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-quotient-source-information-separation.md#2-the-two-actual-source-hypotheses
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-raw-quotient-source-information-separation.md
+relation_list:
+- type: use
+  target_id: u333-c-random-natural-plane-recovery
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-quotient-source-information-separation.md#4-raw-information-approaches-the-full-input-information
+- type: use
+  target_id: u333-c-natural-plane-small-squared-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-quotient-source-information-separation.md#5-the-complete-physical-quotient-loses-this-same-source-label
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

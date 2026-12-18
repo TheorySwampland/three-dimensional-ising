@@ -1,0 +1,21 @@
+id: u335-eb-fixed-ball-coverage-obstruction
+kind: conclusion
+title: A fixed field ball loses the original positive-time weighted observation mass
+claim: At active dimension N and fixed t>0, P(|O_t|≤R)≤[eR²/(Nt)]^{N/2}. For 0<t<1/(4ρ), each normalized original pair endpoint law and their original weighted mixture have ball mass at most [e(t⁻¹+3ρ)R²/N]^{N/2}. Hence fixed t<1/4 and fixed R cover vanishing mass as N grows, even in connected adapted positive-source models. This limits ball coverage and gives no lower bound on the HS integrand or H_d/Ubar.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/endpoint-bochner-local-taylor-payment-boundaries.md#7-a-fixed-ball-does-not-cover-positive-time-observation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-endpoint-bochner-local-taylor-payment-boundaries.md
+relation_list:
+- type: rule_out
+  target_id: u335-bsr-diagonal-hs-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/endpoint-bochner-local-taylor-payment-boundaries.md#7-a-fixed-ball-does-not-cover-positive-time-observation
+  note: 排除只以固定Euclidean球覆盖原正时间加权观测的闭合路线；没有HS integrand下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

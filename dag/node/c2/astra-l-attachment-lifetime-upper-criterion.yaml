@@ -1,0 +1,30 @@
+id: astra-l-attachment-lifetime-upper-criterion
+kind: conclusion
+title: A full attachment-fee upper criterion
+claim: Put A_R=Λλ_R min{1,c_Lq_*(R)}. APT18 gives M_H≤A_Rs+B_p(R)C_τ^r_ps^(−r_p/2) for every s>0 and M_H≤3. If B_p(R)≤B_p and A_R≤1, APT19 gives M_H≤min{3,(1+B_pC_τ^r_p)A_R^(r_p/(2+r_p))}. Thus A_R→0 would pay the whole bounded attachment fee on the same family; that additional balance is not established. For the original cap and target-radius choice, the remaining sufficient balance is λ_Rδ_R^(1−θ)log²(1/δ_R)→0 on that same family. This is not established by the lifetime estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-prefix-tails-r1-scope.md#5-a-full-fee-upper-criterion-and-the-susceptibility-factor-still-unpaid
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-prefix-tails-r1-scope.md#4-the-exact-p6028-remainder-is-reduced-to-a-middle-window
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p73-actual-attachment-prefix-tails-r1-scope.md
+relation_list:
+- type: use
+  target_id: astra-l-attachment-prefix-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-prefix-tails-r1-scope.md#5-a-full-fee-upper-criterion-and-the-susceptibility-factor-still-unpaid
+  note: APT18 使用同稿时间尾。
+- type: use
+  target_id: astra-l-query-origin-attachment-spread
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-prefix-tails-r1-scope.md#5-a-full-fee-upper-criterion-and-the-susceptibility-factor-still-unpaid
+  note: APT18 使用 QOL 每次 query 边界命中上界。
+- type: assume
+  target_id: astra-gap-attachment-fee-balance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-prefix-tails-r1-scope.md#5-a-full-fee-upper-criterion-and-the-susceptibility-factor-still-unpaid
+  note: 全费用趋零需额外 A_R→0，稿中未支付。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

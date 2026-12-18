@@ -1,0 +1,28 @@
+id: u3310-plane-pair-effective-complexity
+kind: conclusion
+title: Positive plane response requires enough effective pairs
+claim: Under original sampled M0 and separated smooth bulk sources, any finite signed pair probe satisfies normalized response ≤CM²q_a²√N_eff, N_eff=‖α‖₁²/‖α‖₂². On a fixed physical plane patch this is ≤CM²(q_a²/a)min(r_a,a⁻¹), or ≤CM²(q_a²/a)√D_a for maximum pair degree D_a. At the target power it vanishes for r_a=o(a^(−(2Δ−1))) or D_a=o(a^(−(4Δ−2))). A response ≥ε requires N_eff≥cε²M⁻⁴q_a⁻⁴. These are necessary complexity conditions, not sufficient positive witnesses.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-pair-coercivity.md#4-exact-cylinder-response-and-the-unchanged-attachment-inequality
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-pair-coercivity.md#5-original-m0-variable-range-and-a-necessary-effective-pair-count
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-pair-coercivity.md#6-interpretation-remaining-limits-and-source-record
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch17-plane-pair-review.md
+relation_list:
+- type: use
+  target_id: u3310-range-free-plane-pair-coercivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-pair-coercivity.md#4-exact-cylinder-response-and-the-unchanged-attachment-inequality
+- type: use
+  target_id: u3310-plane-pair-signed-attachment-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-pair-coercivity.md#4-exact-cylinder-response-and-the-unchanged-attachment-inequality
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-pair-coercivity.md#5-original-m0-variable-range-and-a-necessary-effective-pair-count
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

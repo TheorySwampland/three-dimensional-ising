@@ -1,0 +1,33 @@
+id: u333-o-all-strength-centered-hessian
+kind: conclusion
+title: 完整 bulk 中心化原源 Hessian 的全强度条件性消失
+claim: 原临界自由态、完整 Gaussian 源和 $q_x=w_x/\lambda$，AH15 给中心化 source-tilt Hessian 的归一方差 $\Phi_R(t)\le\tfrac32L_R(e^{2t}-1)^2\mathcal Q_{4,R}^{all}(t)$；真实完整 bulk 线性估计另给 $\Phi_R(t)\le L_R/t$，$L_R=\lambda W/V$ 全实 R 一致有界。由 PAT 的紧强度张量界，沿其同一 SQ 且 $\delta_R\to0$ 分支得全部有限 t 上误差 supremum 趋零；这是确定 L2 误差的 supremum，不是路径 supremum。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#3-original-critical-bulk-source-and-complete-record-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#4-a-full-bulk-large-strength-tail
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md#1-original-experiment-paid-inputs-and-precise-claim
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/innovation-flow-poincare-and-centered-source-variance.md#1-exact-experiment-and-conclusions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-strength-even-continuation/ah/review/review-all-strength-raw-hessian-via-innovations.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-innovation-flow-poincare-and-centered-source-variance.md
+  note: The added IFP review covers IFP6 on the same stipulated SQ Binder-zero branch and complete-bulk strength supremum.
+relation_list:
+- type: use
+  target_id: u333-o-innovation-endpoint-poincare
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#2-twice-applying-the-actual-output-inequality-to-the-hessian
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-fourth-tensor-and-small-strength-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#3-original-critical-bulk-source-and-complete-record-bound
+  note: PFT3–4 的强 L2 完整张量通行。
+- type: use
+  target_id: u333-o-compact-strength-fourth-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-raw-hessian-via-innovations.md#4-a-full-bulk-large-strength-tail
+  note: The existing note explicitly adopts PAT5’s fixed compact-strength tensor budget.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

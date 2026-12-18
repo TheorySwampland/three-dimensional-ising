@@ -1,0 +1,25 @@
+id: astra-l-guarded-fixed-scale-history-integrability
+kind: conclusion
+title: The whole guarded history cost is finite at each real scale
+claim: For the actual first-color conditional-history cost C_A^σ, GI7–12 give C_A^σ=∫_A D(K̂₁^(u,σ)||K^(u,σ))dΓ≤∫_Alog(B_xy/ξ)dΓ<∞ at every fixed real Gaussian scale, with Γ=ξP_U and fixed-mark density Z_σ/ξ. Full Gaussian summation pays the marked logarithm without H or a mean lifetime. The old normal-completion submeasure refines this to C_A^σ≤∫_Alog B_xy dΓ_E+Γ(A)/e−∫_Alog ξ dΓ, where Γ_E is the original successful mark mass. These are finite identities; no difference of infinite endpoint entropies or new noncrossing density domination is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#3-whole-history-entropy-is-finite-at-every-fixed-real-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#4-normal-completion-domination-improves-the-leading-coefficient
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p32-guarded-information.md
+relation_list:
+- type: use
+  target_id: astra-l-guarded-marked-likelihood-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#3-whole-history-entropy-is-finite-at-every-fixed-real-scale
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md#4-normal-completion-domination-improves-the-leading-coefficient
+  note: GI13 adopts only the old full-T normal-completion dominated submeasure.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

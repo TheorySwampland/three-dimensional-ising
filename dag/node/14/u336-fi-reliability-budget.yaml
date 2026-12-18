@@ -1,0 +1,26 @@
+id: u336-fi-reliability-budget
+kind: conclusion
+title: 完整奇后验的任意强度可靠度预算
+claim: FI20–24：上述原实验有 J_d≤min{1,3s_*(B²+B)}，B 为全部同点合并通道可靠度之和，s_*=sup E(Xσ_x)²/EX²。原全 Gaussian 临界源 s_*=O(R⁻¹)，故 B_R=o(√R) 使完整奇信息消失；硬 pins 的线性 B 项可省。该充分条件不声称阈值。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-posterior-fk-incidence.md#5-source-occupation-arbitrary-strength-and-the-critical-source
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-posterior-fk-incidence-review.md
+  note: 完整非参与者复核覆盖最终 amended FI0–31，包含 FI31 后 SOA 编号和统一 norm 余量段落修订。
+relation_list:
+- type: use
+  target_id: u336-fi-two-fk-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-posterior-fk-incidence.md
+  note: FI21 把双标记连接由各标记簇碰 pin 的必要事件上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-local-record-ceiling.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-posterior-fk-incidence.md
+  note: FI23 采用 B14 LR24 的原 Gaussian 源包络 s_*=O(R⁻¹)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

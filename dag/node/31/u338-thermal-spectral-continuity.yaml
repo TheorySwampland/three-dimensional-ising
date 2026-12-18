@@ -1,0 +1,30 @@
+id: u338-thermal-spectral-continuity
+kind: conclusion
+title: Thermal spectral continuity at the classical scale
+claim: For the canonical thermal Fourier densities of the homogeneous zero-field nearest-neighbor model, D(β₁,β₂) = ||g_{β₂}−g_{β₁}||₁ ≤ C sqrt(β₂−β₁) uniformly near criticality, and D(β_c−t,β_c) = o(sqrt t). Uniformly over 0 ≤ u ≤ s ≤ t, D(β_c−s,β_c−u) ≤ min(Csqrt(s−u),ε(t)(sqrt s+sqrt u)), ε(t) → 0. If L_c = 0, the square-root coefficient vanishes uniformly over all ordered intervals in the critical tail. The endpoint claim retains the explicit inherited classical-covariance and positive-residue thermal-window scope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-spectral-continuity-batch-12.md#statement
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-thermal-spectral-continuity-batch-12.md
+  note: The explicitly inherited theorem chain and scope, including the classical covariance, Euclidean tangent and canonical axis inputs.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-spectral-continuity-batch-12.md
+  note: 采用 (20)–(26) 原态逆响应。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-spectral-continuity-batch-12.md
+  note: 采用规范热密度、axis 测度及经典协方差量词。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-spectral-continuity-batch-12.md
+  note: 仅正残量分支采用明示均匀热窗口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

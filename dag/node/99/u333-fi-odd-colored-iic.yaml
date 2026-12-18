@@ -1,0 +1,25 @@
+id: u333-fi-odd-colored-iic
+kind: conclusion
+title: A fixed odd remote source set has the local pair-current IIC limit
+claim: For every fixed local window $n$, odd $k$ and $0<\kappa<1/3$, uniformly over $x\in\Lambda_n$ and $k$-port sets outside $\Lambda_m$, equation (28) bounds the local TV distance of $\mu_{\{x\}\cup P}$ from $\mu_{x\infty}$. Taking $R=\lfloor m^{\kappa/4}\rfloor$ gives the bound $C_{\kappa,k,n}m^{-\kappa/2}+k\mathfrak c_n(\lfloor m^{\kappa/4}\rfloor)+\eta_n(m)\to0$. This is convergence of the actual single source-color law on complete local integer counts; no mixing assertion for the remote even-source spectator is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#theorem-3-a-fixed-odd-remote-source-set-has-the-local-pair-current-iic-limit
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-odd-cluster-source-channel.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#10-scope-provenance-and-verification
+  note: 采用 exact mixture、common inverse multiplicity tilt；额外 restricted colored switch 保留两局部颜色。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/multiple-remote-source-records.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#10-scope-provenance-and-verification
+  note: remote even-source 自身 hit rejection 预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

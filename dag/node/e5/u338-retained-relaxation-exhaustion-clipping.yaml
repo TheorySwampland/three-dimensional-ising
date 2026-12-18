@@ -1,0 +1,27 @@
+id: u338-retained-relaxation-exhaustion-clipping
+kind: conclusion
+title: Retained-edge exhaustion recovers the full response with uniform clipping
+claim: For a canonical free FK law on a countable locally finite graph and finite J_n↑H, E[a|outside J_n]→φ_Ha in L² for every a∈L² (HB18). Thus at fixed K,w, R_K=sup_{finite J,T}B_{K,J,T}=lim_n B_{K,J_n,n} (HB19). Clipping S_H to min(S_H,rV) loses at most V min{1,4√2e^(−r/4)}, uniformly in finite K,J,T,w (HB21). Both exhaustion and clipping pass to the original history average and to preselected dominated sources, without |K_h| moments (HB24–25). Auxiliary exhaustion has no proved rate identifying n with a physical source scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#6-exhausting-retained-edges-recovers-the-entire-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#7-uniform-full-source-clipping-inside-the-positive-kernel
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#9-original-histories-all-real-source-scales-and-the-unpaid-step
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-fk-relaxation-response-batch-46.md
+relation_list:
+- type: use
+  target_id: u338-retained-fk-positive-relaxation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#6-exhausting-retained-edges-recovers-the-entire-response
+  note: HB19 uses the fixed-block limit and censoring monotonicity.
+- type: use
+  target_id: u338-original-fk-square-exponential-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-fk-relaxation-response-batch-46.md#7-uniform-full-source-clipping-inside-the-positive-kernel
+  note: HB20 expressly adopts VB11’s original full-state FK exponential moment. PT6 has the same bound, including its explicitly stated critical summable-source scope in PT §7; this is not the repair-cost bound VB12.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

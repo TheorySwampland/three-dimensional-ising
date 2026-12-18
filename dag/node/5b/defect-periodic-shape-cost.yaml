@@ -1,0 +1,25 @@
+id: defect-periodic-shape-cost
+kind: conclusion
+title: 周期 finite packet 的压力与 O(logN) 端点误差
+claim: 任意非零 lattice translation v、v-periodic canonical |κ|≤β_c 背景和 disjoint translates 的 finite edge packet，admissible increments 的 log insertion Φ_N 有 pressure p，|Φ_N−Np|≤Q_N=Σ_rmin(N,r)A(r)≤B log(N+1)。kernel A 保留实际 positive critical propagators；共同缩放 t 时误差为 t²Q_N。适用于 full sign flips 和 generic rational directions，常数保留固定 packet 几何。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#pressure-and-its-finite-size-error
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#pressure-and-its-finite-size-error
+  note: 使用实际 signed normalized energy comparison 控制 finite changes 间相互作用。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#pressure-and-its-finite-size-error
+  note: 使用 periodic canonical state 唯一性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

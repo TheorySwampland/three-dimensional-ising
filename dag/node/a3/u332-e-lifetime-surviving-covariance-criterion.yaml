@@ -1,0 +1,23 @@
+id: u332-e-lifetime-surviving-covariance-criterion
+kind: conclusion
+title: Lifetime surviving-pair covariance events characterize scalar Gaussianity
+claim: In the actual finite sourced-plus-vacuum deletion chain, normalize every step by the original variance V₀ and let Y_j be the pure covariance loss among surviving pairs divided by V₀. If P_C(ε)=P(max_jY_j≥ε), then P_C(ε)≤min{1,√(200/27)√δ/ε²} and δ≥(27/200)ε⁴P_C(ε)². For the original Gaussian source, the outer-box and source-cutoff limsups define p_N^C(ε) without asserting an infinite-lifetime law, and δ_N≤η_N+ε+(1−ε)p_N^C(ε), where η_N≤Cχ_N/N³≤C/N. Thus δ_N→0, p_N^C(ε)→0 for each fixed ε, and scalar Gaussian convergence are equivalent along all real N. Positive liminf event probability would give a positive liminf defect; no such probability is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lifetime-surviving-covariance.md#3-a-pure-covariance-event-is-a-certificate-for-the-original-defect
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lifetime-surviving-covariance.md#4-the-original-gaussian-source-and-the-order-of-limits
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lifetime-surviving-covariance.md
+  note: The recorded pass covers LC1–LC15, including the original V₀, pure surviving-pair response, both fixed-scale limsups and the vanishing direct-endpoint error.
+relation_list:
+- type: refer
+  target_id: astra-e-deletion-lifetime-jump-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lifetime-surviving-covariance.md#3-a-pure-covariance-event-is-a-certificate-for-the-original-defect
+  note: The earlier result observes total variance jumps; this result isolates surviving-pair covariance and uses the Gaussian endpoint error for its converse.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

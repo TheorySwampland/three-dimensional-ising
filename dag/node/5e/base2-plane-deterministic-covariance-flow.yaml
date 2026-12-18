@@ -1,0 +1,71 @@
+id: base2-plane-deterministic-covariance-flow
+kind: conclusion
+title: Stabilization of the covariance flow
+claim: |-
+  Write
+  \[
+  \overline K_t=K_0(I+tK_0)^{-1}.
+  \]
+  For a deterministic vector sequence \(h=h_R\) with \(\|h\|_\infty\le B/R\), define
+
+  \[
+  \boxed{
+  E\sup_{t\le T}\|(K_t-\overline K_t)h_R\|_2^2\longrightarrow0
+  \quad\text{if }\delta_R\longrightarrow0,\quad
+  \sup_R R\|h_R\|_\infty<\infty.
+  }
+  \tag{19}
+  \]
+  All limits here and below have the ordered finite-box meaning stated below. The proof gives, for each polynomial degree, a bound by a constant times \(\delta^{1/51}\) plus its uniform squared approximation error. It does not assert operator-norm convergence of \(K_t\).
+
+  Consequently
+  \[
+  \boxed{
+  E\sup_{t\le T}\|f_t-\overline f_t\|_2^2\longrightarrow0,
+  \qquad
+  \overline f_t=(I+tK_0)^{-1}f_0.
+  }
+  \tag{21}
+  \]
+
+  Both profiles have uniformly bounded Euclidean norm. Hence (21) controls the compensator in mean square, uniformly through \(T\):
+  \[
+  \boxed{
+  E\sup_{t\le T}|\Lambda_t-q_R(t)|^2\longrightarrow0,\qquad
+  q_R(t)=t f_0^{\mathsf T}(I+tK_0)^{-1}f_0.
+  }
+  \tag{22}
+  \]
+
+  Therefore the same conclusion holds for the actual loss:
+  \[
+  \boxed{E\sup_{t\le T}|\ell_t-q_R(t)|^2\longrightarrow0.}
+  \tag{23}
+  \]
+
+  Each q_R(t) is deterministic for its original radius; no convergence of these benchmarks across radii is asserted. The result tests prescribed deterministic vectors and is not covariance-operator-norm concentration.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#stabilization-of-the-covariance-flow
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md
+relation_list:
+- type: use
+  target_id: base2-plane-full-profile-bracket
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#stabilization-of-the-covariance-flow
+  note: 采用 profile/matrix jump control (10),(16)。
+- type: use
+  target_id: base2-plane-trace-defect-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#stabilization-of-the-covariance-flow
+  note: 原 (12) 的较弱指数已足够供 (16) 使用；后续加强保留。
+- type: use
+  target_id: base2-plane-clearing-rooted-variation
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#stabilization-of-the-covariance-flow
+  note: 标量 loss−compensator 由 scalar variation 控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

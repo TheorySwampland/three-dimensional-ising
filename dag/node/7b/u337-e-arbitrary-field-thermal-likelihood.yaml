@@ -1,0 +1,21 @@
+id: u337-e-arbitrary-field-thermal-likelihood
+kind: conclusion
+title: 任意 signed 场下正耦合插入的似然预算
+claim: 有限铁磁模型 μ_s∝exp[σᵀ(J+sR)σ/2+(h+su)·σ]，R逐项非负，ℓ_x=ΣR_xy+|u_x|。TL10 条件4δb<1下，任意h一致有 log(1+χ²)≤A_δδ²ℓᵀGℓ，双向熵≤其一半；G为同内部耦合零场 covariance，A_δ 由已付自由温度预算给出。TL6 的坐标振幅/FKG 方差界是其中有限机制。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-localization.md#3-有限图上统一于外场的正耦合插入
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-localization.md
+relation_list:
+- type: use
+  target_id: u337-e-thermal-configuration-distance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-localization.md#3-有限图上统一于外场的正耦合插入
+  note: 采用 TG 在零场族0至2δ的正源方差控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

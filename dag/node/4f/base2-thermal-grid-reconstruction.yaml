@@ -1,0 +1,75 @@
+id: base2-thermal-grid-reconstruction
+kind: conclusion
+title: Thermal reconstruction in total variation
+claim: |-
+  For a finite observed set \(T\), let
+  \[
+   K_T(\tau,d\sigma)=P_c(d\sigma\mid\sigma_T=\tau).
+  \]
+  This is a fixed critical reconstruction kernel, independent of \(b_N\) and \(\lambda\). Finite energy gives positive probability to every assignment on \(T\); conditional probabilities are consequently well-defined without a choice on null assignments. Observing \(\sigma_T\) under \(P_{N,b,\lambda}\) and then applying \(K_T\) gives the law
+  \[
+   d\widehat P_{N,b,\lambda,T}
+   =\frac{E_c[e^{\lambda E_N}\mid\sigma_T]}
+          {\mathcal Z_N(\lambda)}\,dP_c.
+   \tag{11}
+  \]
+  It retains the actual perturbed grid marginal exactly. Its conditional law of the remaining spins, given the grid, is the original critical conditional law. In particular, the likelihood is the conditional expectation of the full exponential, not the exponential of the conditional mean energy.
+
+  Apply (12) with \(P=P_c\), \(E=E_N\), and the finite grid sigma-field. Equations (4) and (10) give the main theorem:
+  \[
+   \boxed{\quad
+   \|P_{N,b,\lambda}
+         -\widehat P_{N,b,\lambda,T_{N,\ell}}\|_{\rm TV}
+   \le C_{L,B}|\lambda|
+            \left(\frac{\ell}{N}\right)^{(3-2p)/2},
+   \qquad |\lambda|\le\lambda_* .
+   \quad}
+   \tag{13}
+  \]
+  The estimate is uniform over every allowed signed profile array. For nonnegative profiles it also holds uniformly on \(\lambda=-t\), \(0\le t\le T\), with \(C_{L,B,T}\), for each fixed \(T\).
+
+  This total variation has the exact conditional interpretation
+  \[
+   \boxed{\quad
+   \|P_{N,b,\lambda}-\widehat P_{N,b,\lambda,T}\|_{\rm TV}
+   =
+   E_{P_{N,b,\lambda}^{\,T}}
+   \left[
+    \|P_{N,b,\lambda}(\,\cdot\mid\sigma_T)
+         -P_c(\,\cdot\mid\sigma_T)\|_{\rm TV}
+   \right].
+   \quad}
+   \tag{14}
+  \]
+  It follows by disintegration over the common grid marginal. The averaging measure is the actual perturbed grid marginal. Thus the entire conditional bulk law, not merely a fixed smear, returns to its critical reference on average after the grid is retained.
+
+  Observing the grid is an exact deterministic operation on a full sample. Conversely, the same kernel \(K_T\) reconstructs a full sample within (13), uniformly over the thermal parameters. This gives asymptotic sufficiency of the grid for this family of actual thermal experiments. It is an existence statement for a reconstruction kernel, not a claim of an efficient sampling algorithm.
+
+  With spacing ℓ_N=⌊N/L_N⌋ for L_N→∞ and L_N=o(N), the retained grid uses O(N²L_N) spins and the error vanishes. The m>3 decaying-profile extension uses a finite truncated grid and the actual stochastic energy-tail error. The construction keeps the microscopic grid and does not replace it by continuum traces.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization.md#reconstruction-in-total-variation
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization.md#observation-count
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization.md#decaying-profile-with-finite-observation
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#energy-exponential-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization.md#actual-state-and-experiment
+  note: 只采用 upper-envelope 的能量指数矩与实际 Gibbs tilt；不采用 Gaussian 独立性分支。
+- type: use
+  target_id: base2-bare-energy-integrability
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization.md#decaying-profile-with-finite-observation
+  note: 衰减 profile 采用已证随机尾估计。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization.md#actual-state-and-experiment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-grid-localization.md#finite-grid-and-conditional-residual
+  note: 严格 p<3/2 的上包络是前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

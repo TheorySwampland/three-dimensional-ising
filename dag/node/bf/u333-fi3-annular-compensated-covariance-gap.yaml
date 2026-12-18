@@ -1,0 +1,21 @@
+id: u333-fi3-annular-compensated-covariance-gap
+kind: question
+title: 原外部端口与环带占据的补偿协方差小性
+claim: OD11 指定的 C_(W,P)=limsup_(Γ↑Z³)(2/L²)Σ_(j<L)(L−j)[Cov_Q_A^Γ(K̂_W,U_j^Γ)−ᾱ_j^Γ]_+ 的小性仍未证明。需要在同一原奇源法则、可容许增长窗和完整环带族上控制这一量，才能由 OD12 支付 D_P。所有 U_j 虽用同一近根，尚不是独立或正交的条件期望增量；端口统计的有限值域只给有界性。既有反向鞅的已分解层与有限源密度配对均值抵消、响应留在末层，不能直接给 OD11 平方函数增益。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+topic_list:
+- current
+relation_list:
+- type: refer
+  target_id: u333-fi3-annular-exterior-covariance-reduction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+  note: 保留 OD11 的补偿项及有限图 limsup，原文明确标为尚未控制的量。
+- type: refer
+  target_id: u333-fi-odd-annular-deficit-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md#定向接口核查亏损与有限取值端口统计的协方差
+  note: 这是为支付既有 D_P 所提出的具体协方差路线，不等同于已知零阶源比值连续性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

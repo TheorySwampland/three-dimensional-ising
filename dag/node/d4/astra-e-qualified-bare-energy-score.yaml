@@ -1,0 +1,23 @@
+id: astra-e-qualified-bare-energy-score
+kind: conclusion
+title: The qualified sparse-bond input bounds every smooth positive-source energy score
+claim: For actual finite free nearest-neighbor graphs, use M_N=(N³χ_N)^(−1/2)Σf(i/N)σ_i with fixed positive plateau f on the observation buffer, original V_N bounded above/below and D₄,N=3V_N²−EM_N⁴. On the selected actual bonds assume degree≤Δ_*, K_e≥a₀>0, |D_N|≤C_DN³, u_i=χ_N^(−1)Σ_jG_ijf(j/N)∈[u_−,u_+], and ||(G_ij²)_D_N||≤C_Bχ_N²/N³ with that norm→∞. Conditional on the stated sparse-bond/CJN input, χ_N^(−1)Σ_eCov(M_N²,σ_iσ_j)≤C₀√D₄,N, C₀=4Δ_*u_+²√(C_BC_D)/u_−². For centered bare energy E_N(b)=χ_N^(−1)Σ_eb_e(σ_iσ_j−G_ij), |E[E_N(b)φ(M_h)]|≤(C₀/2)c²||b||∞||φ″||∞√D₄,N for nonnegative h≤cw_N and real/complex C² φ. Bounded signed b are allowed; exploding derivative norms or arbitrary microscopic sigma-fields are not controlled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#1-scales-and-an-audited-finite-input
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#2-a-full-scalar-score-bound-and-local-energy-tightness
+topic_list:
+- thermal
+verification:
+  status: open_issue
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#1-scales-and-an-audited-finite-input
+  note: The author explicitly derives the response bound from sparse-bond inequality (4) with its CJN Ursell-monotonicity input. That input retains the previously recorded unresolved qualification; finite replay of the archived checker is not a repair. Independent variance and Wick-construction statements are recorded separately.
+relation_list:
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-bond-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#1-scales-and-an-audited-finite-input
+  note: The author explicitly adopts the finite dilution inequality with its identified CJN input; no later repaired derivation is substituted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

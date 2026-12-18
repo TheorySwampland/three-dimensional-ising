@@ -1,0 +1,25 @@
+id: u333-fq-translation-score-vector-white-noise
+kind: conclusion
+title: The actual translation scores converge to nondegenerate vector white noise
+claim: In the actual critical cubic free state define J_i(x)=[(σ_x−m_x)/(1−m_x²)](σ_(x+e_i)−σ_(x−e_i)), m_x=tanh(β_cΣ_(y∼x)σ_y). The full real-mesh fields Z_a,i(f)=a^(3/2)Σ_xf(ax)J_i(x) converge in strong(S′)³ to vector white noise with covariance γδ_ij∫fh, γ>0, and all fixed joint Schwartz moments (Theorem1). Covariances vanish beyond distance 1, and the protected degree-six coefficient gives γ≥e^(−72β_c)sinh⁸(2β_c)/(4·7³). If X_a(g)=d_aΣg(ax)σ_x has ε_a=d_aa^−3/2→0 and converges in strong S′ along a subsequence to U, the joint limit is(Z,U) with independence, without spin-moment assumptions. Mixed moments additionally require corresponding uniform higher spin-smear moments. Ergodic pair self-averaging has no claimed rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vector-contact-white-noise.md#1-statement-and-exact-local-inputs
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-vector-contact-white-noise.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vector-contact-white-noise.md#4-labeled-components-give-gaussian-moments-and-independence
+  note: The source explicitly extends the scalar conditional-centering and labelled-component method.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/contact-ward-stress-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vector-contact-white-noise.md#2-finite-covariance-range-and-strictly-positive-vector-covariance
+  note: The local DLR identity and protected coefficient are adopted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

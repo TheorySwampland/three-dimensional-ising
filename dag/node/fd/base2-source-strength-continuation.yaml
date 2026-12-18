@@ -1,0 +1,84 @@
+id: base2-source-strength-continuation
+kind: conclusion
+title: Continuation of source prediction error to every fixed finite strength
+claim: |-
+  For each \(N\), let \(X_N\in\mathbb R^{n_N}\) be centered and let \(U_N\) be the unchanged centered source, with \(\sup_N\mathbb E U_N^4<\infty\). Write
+
+  \[
+  C_N=\operatorname{Cov}(X_N),\qquad
+  Y_{N,\alpha}=\sqrt\alpha X_N+Z,
+  \qquad R_{N,\alpha}=I+\alpha C_N,
+  \]
+  \[
+  z_{N,\alpha}=R_{N,\alpha}^{-1/2}Y_{N,\alpha},
+  \qquad c_N=\mathbb E[U_NX_N],\qquad
+  d_{N,\alpha}=\sqrt\alpha R_{N,\alpha}^{-1/2}c_N.
+  \tag{1}
+  \]
+
+  Relative to standard Gaussian measure \(\gamma_{n_N}\), let \(h_{N,\alpha}\) be the whitened output density and let
+
+  \[
+  g_{N,\alpha}(z)=h_{N,\alpha}(z)\mathbb E[U_N\mid z_{N,\alpha}=z],
+  \qquad \ell_{N,\alpha}(z)=d_{N,\alpha}\cdot z.
+  \]
+
+  The latter is the exact optimal linear predictor. Define the numerator residual and true prediction error by
+
+  \[
+  b_{N,\alpha}=g_{N,\alpha}-\ell_{N,\alpha}h_{N,\alpha},
+  \qquad
+  e_{N,\alpha}=\mathbb E[U_N\mid Y_{N,\alpha}]-\ell_{N,\alpha}(z_{N,\alpha}).
+  \tag{2}
+  \]
+
+  Assume \(\sup_N\|C_N\|<\infty\). For each fixed finite \(\alpha>0\), assume some \(p_\alpha>1\) gives
+
+  \[
+  \sup_N\bigl(\|h_{N,\alpha}\|_{W^{1,p_\alpha}(\gamma)}+
+  \|g_{N,\alpha}\|_{W^{1,p_\alpha}(\gamma)}\bigr)<\infty.
+  \tag{3}
+  \]
+
+  Also assume the exact linear predictors have uniformly bounded fourth moments under the true output at each fixed strength. In the Ising application this follows from the output log-Sobolev bound and \(|d_{N,\alpha}|^2\le\mathbb E U_N^2\); alternatively, its fourth moment follows from the positive-envelope Wick bound for the corresponding linear spin functional and the Gaussian noise. These are existing inputs, not a new assumption on the source target.
+
+  Suppose a nonempty open interval \(J\subset(0,\infty)\) satisfies
+
+  \[
+  \mathbb E e_{N,\alpha}^2\longrightarrow0
+  \quad\hbox{for every fixed }\alpha\in J.
+  \tag{4}
+  \]
+
+  Then
+
+  \[
+  \boxed{\mathbb E e_{N,\alpha}^2\longrightarrow0
+  \quad\hbox{for every fixed }\alpha\in(0,\infty).}
+  \tag{5}
+  \]
+
+  The exponent and constants in (3) may depend on the chosen finite strength. The proof does not need a common exponent for unbounded strengths. In the Ising application, (3) follows from bounded operator and Schatten-three covariance budgets by [the matched-Sobolev audit](matched-sobolev-audit.md).
+
+  An anchor set with an accumulation point strictly inside the positive-strength axis also suffices for the analytic continuation argument. The exact degradation residual retains its score correction and needs no complete-likelihood anchor. The natural-plane application uses the cubic Sobolev budget 1/2<Δ<2/3; no unbounded-strength uniformity or microscopic saturation is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/source-strength-continuation.md#finite-setup-and-assumption
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/source-strength-review.md#verdict
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/source-strength-continuation.md#finite-setup-and-assumption
+  note: 自然 Ising 应用的 matched 标记 W¹,p 输入。
+- type: use
+  target_id: astra-e-ou-backward-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/source-strength-continuation.md#remove-smoothing-and-return-to-the-true-source
+  note: 既有 backward OU 稳定引理。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

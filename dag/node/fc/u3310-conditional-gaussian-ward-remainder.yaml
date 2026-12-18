@@ -1,0 +1,25 @@
+id: u3310-conditional-gaussian-ward-remainder
+kind: conclusion
+title: The complete conditional Gaussian Ward remainder
+claim: Conditional on all original spins, J=J₀+ℓ_Jᵀξ+R_{≥2}. For fixed λ>6β_c, uniformly bounded deterministic real Z and any bounded original-spin record H, the deconvolved characteristic pairing of all degree-at-least-two Gaussian chaoses is at most Cb_a²a⁻⁴. The remaining expression is μ[H{J₀+ib_aJ₁(f)}e^{iΦ_a(f)}]; the zero and first chaos responses are not proved small, and no (M) is required for this comparison. For normal products of degree zero or one the degree-at-least-two chaos pairing is exactly zero. For every fixed degree n≥2, the bound Cb_a²a⁻⁴ also holds under (M), with the same surviving low-chaos expression retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-gaussian-ward.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-conditional-gaussian-ward.md
+relation_list:
+- type: use
+  target_id: u3310-full-strain-conformal-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-gaussian-ward.md
+  note: CG3–4采用完全同一CW对象与源权。
+- type: refer
+  target_id: u3310-geometric-score-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-gaussian-ward.md
+  note: 完整条件分解与GS单一投影不同，仅比较范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

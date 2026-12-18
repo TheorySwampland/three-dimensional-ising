@@ -1,0 +1,24 @@
+id: u332-e-degree-three-strict-local-amputation
+kind: conclusion
+title: 度三顶点的邻居三源截肢分量有严格局部正下界
+claim: 有限零场铁磁图中，x 恰有三个正耦合邻居 a,b,c。令 P=σ_aσ_bσ_c，𝓡 为 P 减去对全图单自旋线性回归后的残差方差，d<0 为 x 的 DLR 条件均值的三次 Walsh 系数，则 Γ_x^(abc)=(−d)𝓡/τ_x>0。若 S_A 为触及 A={a,b,c} 的耦合和，则 𝓡≥e^(−2S_A)，故 Γ_x≥(−d)e^(−2S_A)。该界在 S_A 一致有界时对其余体积一致；它不适用于度六的无限晶格 bulk 顶点。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-dlr-four-point-amputation.md#定理-31
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-dlr-four-point-amputation.md#局部耦合正下界
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-amputation-and-degree-four.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-amputation-root.md
+  note: 既有检查覆盖全图线性投影、严格残差正性和局部有限能量下界。
+relation_list:
+- type: refer
+  target_id: base-degree-three-inverse-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-dlr-four-point-amputation.md#41-度三的非邻居分量精确变成逆协方差符号问题
+  note: 已有记录是非邻居逆协方差符号诊断；此处新增邻居三源在 x 处的严格正分量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

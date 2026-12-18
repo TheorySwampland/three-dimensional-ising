@@ -1,0 +1,26 @@
+id: base2-reflected-axis-scalar-cancellation
+kind: conclusion
+title: Exact scalar cancellation in a symmetric reflection geometry
+claim: |-
+  One exact tensor cancellation is available. Let \(\rho\) exchange the two spatial axes, choose a positive-half source profile invariant under \(\rho\), and let its directional bond sums satisfy \(\rho S_1=S_2\). For \(D=S_1-S_2\), reflection commutes with \(\rho\), so \(D\) is orthogonal in the reflection form to every \(\rho\)-even physical observable. If \(K_{ij}=(\widetilde S_i,\widetilde S_j)_\theta\), then
+  \[
+   K_{11}=K_{22},\quad K_{12}=K_{21},\qquad
+   \|D\|_\theta^2=2(K_{11}-K_{12})\ge0.
+   \tag{9}
+  \]
+  This eliminates the even scalar channel exactly for this symmetric geometry. It does not estimate the remaining difference. The next substantive target is an upper bound on this actual signed susceptibility, paired with its response to the odd two-direction smooth packet. Equivalently, one can target the normalization-invariant ratio \(|(D,\widetilde P)_\theta|^2/\|D\|_\theta^2\), with the zero-norm case treated separately.
+
+  No uniform physical tensor norm bound or nonzero limiting response follows from the presently audited inputs. The unsigned Lebowitz estimate remains only \(Ca^{2p-6}\) for bounded bond coefficients and \(G(z)\le C(1+|z|)^{-p}\). Neither (9)'s symmetry nor the exponentially small auxiliary correction upgrades that estimate. The adopted result is a strictly simpler conditional non-Gaussian certificate with exact physical quantities still to control.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-os-adoption-review.md#reconciliation-and-next-estimate
+topic_list:
+- ward
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lattice-os-certificate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-os-adoption-review.md#reconciliation-and-next-estimate
+  note: 采用实际 site-plane positive form。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

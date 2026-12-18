@@ -1,0 +1,26 @@
+id: astra-frontier-original-full-cut-nonintegrability
+kind: conclusion
+title: Infinite cut moments for the original critical complete root
+claim: In the actual infinite free critical nearest-neighbour Ising model on Z³, the full sourced-plus-vacuum positive root K has infinite mean volume for every fixed generating pair, including repeated marks. For its full lattice edge boundary N(K), actual free-hole cut variance Q_K=⟨T_K²⟩_H and physical cavity partition ratio Z_K(t)=⟨exp(tβ_cT_K)⟩_H, E N(K)^q=E Q_K^q=∞ for q≥3/2, and E Z_K(t)^p=∞ for every t,p>0. At every fixed real Gaussian scale, these divergences survive every finite-valued nonnegative initial-four-mark weight with finite positive mean. No assertion is made for an actual current-dependent selector, completed attachment density or their products with external source/allocation factors. The right-hand side of ICQ13, the coarse full-cut majorant for B41’s physical-cavity nonlinear mean error, has infinite original unselected expectation even after any finite positive scale normalization. This says nothing about divergence of the actual error, a clipped majorant or a selected attachment quantity, and does not refute B41’s pointwise or normalized inequalities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-root-cut-variance-and-cavity-normalizer.md#3-the-actual-full-cut-variance-cannot-have-a-finite-three-halves-moment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-root-cut-variance-and-cavity-normalizer.md#4-every-positive-moment-of-the-physical-cavity-partition-ratio-diverges
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-root-cut-variance-and-cavity-normalizer.md#5-initial-source-windows-cannot-remove-this-particular-divergence
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-root-cut-variance-and-cavity-normalizer.md#6-exact-consequence-for-the-mixed-field-route-and-its-remaining-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-root-cut-variance-and-cavity-normalizer.md#2-existing-bubble-input-gives-infinite-original-root-volume
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p90-relative-collision-and-physical-cut-2026-10-13.json
+  note: ICQ1–13, with the separately preserved bibliography erratum closed. The divergence claim covers fixed generating pairs and initial-mark-only weights; current-dependent selectors and actual nonlinear-error divergence are outside its scope. ICQ1–12 are independent of B41.
+relation_list:
+- type: rule_out
+  target_location: https://github.com/ACACIA0047/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-root-cut-variance-and-cavity-normalizer.md#6-exact-consequence-for-the-mixed-field-route-and-its-remaining-scope
+  note: Rules out averaging the displayed coarse full-cut Q_K^(3/2) majorant as an unweighted proof step, including positive integrable initial-mark restrictions, and an unweighted positive Z_K(t) moment budget for change of measure at physical field strength. It does not rule out localized/current-dependent weighting or B41’s pointwise and t≈Q_K^(−1/2) normalized statements.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

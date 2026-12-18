@@ -1,0 +1,22 @@
+id: u332-l-monotone-full-loss-magnetic-envelope
+kind: conclusion
+title: A monotone full-loss envelope for every finite magnetic amplitude
+claim: Keep the full Gaussian w_R, critical variance C_R, λ_R=C_R/Σw_R and β_R(s)=β_c−s/(6λ_R)∈(0,β_c). The original finite measure is ν=λ_R⁻¹Σ_yG_β(0,y)P_β^(∅,0△y), with complete positive-count root component, mass D=χ_β/λ_R, full loss r=Δ_β,C(w_R)/C_R∈[C_R⁻¹,1], and ε=K_β(w_R)/(2C_R²). Set a=min{v,√(3r/ε)} and H_ε(v,r)=exp(−ra²+εa⁴/6), with H_0=e^(−rv²). For every fixed admissible R,s and finite u>0, the actual homogeneous response q_R=m_β(u/√C_R)/[(u/√C_R)λ_R] obeys q_R≤ν[u⁻¹∫₀ᵘH_ε(v,r)dv]≤B_R^log(s,u)≤D (M8). The kernel is nonincreasing in v and equals exp(−3r²/(2ε)) after v=√(3r/ε). Only the comparison amplitude is optimized; the physical field and original endpoint law remain unchanged. No εu⁴ restriction is imposed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#2-unchanged-original-law-and-normalization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#3-freeze-the-comparison-amplitude-when-its-bound-stops-improving
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-monotone-magnetic-loss-envelope.md
+relation_list:
+- type: use
+  target_id: u332-l-original-logarithmic-magnetic-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#3-freeze-the-comparison-amplitude-when-its-bound-stops-improving
+  note: Uses the same LNR3 pointwise full-ratio inequality and the same original current row.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,18 @@
+id: u332-e-gradient-cumulant-uniform-factorial-bound
+kind: conclusion
+title: Two gradient slots have a uniform factorial cumulant bound
+claim: For γ_m,N=Σ_(i=1)^3κ_(2m)(Z_i,N,Z_i,N,Y_N,...,Y_N), m≥2, the same original Gaussian family admits one constant A, independent of m and N, with |γ_m,N|≤(2m)! A^(2m)B_N^(m/2). Positive-envelope polarization gives a magnitude bound, not an alternating signed-slot sign. The scalar MGF is zero-free for |z|<(12/B_N)^(1/4), and δ_N(z)=−Σ_(m≥2)γ_m,N z^(2m−2)/(2m−2)! converges and equals the actual analytic response when A²|z|²√B_N<1. The source/volume passage precedes the translation-invariant relative envelope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-real-tilt-cumulant-control.md#4-uniform-higher-cumulant-bounds-by-positive-polarization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-real-tilt-cumulant-control.md#5-analytic-radius-and-the-uniform-real-remainder
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-uniform-real-tilt-control.md
+  note: Recorded PASS covers UC1–UC35, UD1–UD7 and UW1–UW3. The translation-invariant relative envelope is applied after the fixed-scale infinite-state passage; no Binder floor or centered primitive is included.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

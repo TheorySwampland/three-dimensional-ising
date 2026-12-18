@@ -1,0 +1,21 @@
+id: u337-e-source-time-truncation
+kind: conclusion
+title: 亚易感率时间只捕获趋零响应质量
+claim: 同一正源律满足 Q_f(T>t)=〈Y,P_tY〉、Q_f(T≤t)≤tΣa_i²。原临界态方差归一化 Gaussian 源在全部实尺度 N≥1 上 Σa_N²≤C/χ_floor(N)，故 t_N=o(χ_floor(N)) 时截断响应质量趋零；这不是动态指数结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md#6-the-exact-time-budget-at-critical-scales
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/semigroup-stein-review.md
+relation_list:
+- type: use
+  target_id: u337-e-positive-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md#6-the-exact-time-budget-at-critical-scales
+  note: 由 S13 的时间边缘与原态构造。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

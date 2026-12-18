@@ -1,0 +1,22 @@
+id: defect-cubic-energy-odds-domination-obstruction
+kind: conclusion
+title: Positive-reference energy odds do not dominate signed cavity odds
+claim: For the hidden-star/chord family, the cavity energy odds are R_x=e^(4K_E)=1+4xt²/(1+t²)². Taking x=−q and z=4qt²/(1+t²)²∈(0,1), the signed absolute odds equal 1/(1−z)>1+z, the positive-reference odds. A nearest-neighbor cubic realization uses effective t=q=ρ² with 0<ρ≤tanh β_c and one negative chord-path bond; all original couplings are critically dominated and the failure persists at arbitrarily weak coupling. Both probe couplings may vary without changing these odds. This refutes inherited cavity-odds domination by the absolute reference, not the signed energy product theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#failure-of-inherited-odds-domination
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface-review.md
+  note: Independent algebra review covers the cavity and trace statements and obstructions. The symmetric-family review checked formulas, sign coverage, implementation and retained exact output, without independently regenerating coefficient lists.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#failure-of-inherited-odds-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#failure-of-inherited-odds-domination
+  note: Proving the general cavity bound by pointwise domination |K_E(κ)|≤K_E(|κ|).
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

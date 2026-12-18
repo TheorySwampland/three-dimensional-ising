@@ -1,0 +1,22 @@
+id: astra-e-all-tree-slot-majorant-obstruction
+kind: conclusion
+title: The unrestricted slot-tree majorant exactly cancels the collar gain
+claim: For the relaxed coordinate-slot tree upper majorant, z=t²(1−t²)^4 and T=z(1+T)^5 have the smallest solution T=t²/(1−t²) at the actual t=tanh β_c<13/50. After summing every side branch, the marked-backbone factor is μ_q=5zt^(−q)(1+T)^4=5t^(2−q). The critical lower bound t≥1/5 gives μ₁≥1 and μ_q>1 for q>1, so this unrestricted positive majorant diverges. Injectivity, induced chords, endpoint location and plane-contact constraints were relaxed; no actual induced-tree moment or entropy divergence is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#6-why-the-same-proof-does-not-sum-all-induced-trees
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-low-branching-support-budget.md
+  note: 'Independent review passes the matching LB1–LB27 manuscript including LB21a: fixed positive branch-density threshold, all-space cyclic supports, unchanged-reference entropy removal and typical high-branch-density mass. It does not bound the remaining entropy or prove positive fourth defect.'
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#6-why-the-same-proof-does-not-sum-all-induced-trees
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md#6-why-the-same-proof-does-not-sum-all-induced-trees
+  note: Extending this same collar/counting upper-majorant proof to every induced tree merely by summing arbitrary side branches.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

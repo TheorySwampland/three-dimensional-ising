@@ -1,0 +1,25 @@
+id: u334-n8-source-normalizer-scalar-exit-obstruction
+kind: conclusion
+title: The corrected NC scalar cutoff cannot yield a positive compensator exit bound
+claim: The credited positive-source seed δ_R≥1/C_R implies δ_RC_R²e^(2H_R)≥C_R≥δ_R^(−1) for H_R≥0 at every real scale, so NC23's illustrative compatibility rate is impossible. On a fixed H-envelope collapse branch, for fixed a,b>0, inf_(0<κ≤1){aI_R(κe^H_R)+bδ_R/κ²}→a uniformly over H_R≥0. With a=3M>α_H, the valid NC23 bracket [α_H−9Mδ_R−3MI_R(κe^H_R)−√(2/η)δ_R/κ²]_+ is eventually zero for every cutoff. NC1–22/24–25 and the scalar inequality remain valid. Negative thresholds exit immediately from L₀=0; no conclusion about the true exit probability or impossibility of a source-history-dependent method follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-scope-supplement-batch27.md#4-the-scalar-nc23-optimization-cannot-be-positive
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-compensation-batch27.md#5-a-conditional-scalar-exit-obligation-from-ra-and-sfn
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-source-normalizer-compensation-batch27.md
+  note: The recorded NC review jointly adopts the unchanged main and frozen scope supplement; NC23 is a valid inequality but its same-H scalar optimization gives only zero.
+relation_list:
+- type: use
+  target_id: u334-source-star-seed
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-scope-supplement-batch27.md#2-the-existing-positive-source-seed
+- type: use
+  target_id: u334-n8-original-pair-prior-weak-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-scope-supplement-batch27.md#4-the-scalar-nc23-optimization-cannot-be-positive
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

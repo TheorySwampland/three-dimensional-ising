@@ -1,0 +1,25 @@
+id: u336-mc-log-density-radius
+kind: conclusion
+title: Fixed physical response radii on a positive logarithmic-density set
+claim: For every γ∈(0,1) and 0<ζ<2/3, there are a fixed λ>0 and a measurable real-scale set E of lower logarithmic density at least ζ such that L_R(γ)≥floor(λR) for all sufficiently large R∈E (MC30). This prescribed-gain conclusion gives no bounded-gap or eventual all-real-scale lower bound proportional to R; the boundary factor at the fixed physical fraction remains unpaid.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md#6-fixed-physical-fractions-on-many-real-scales
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch16-review-magnetic-crossover.md
+relation_list:
+- type: use
+  target_id: u336-mc-crossover-radius
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md
+  note: MC30 将 susceptibility gain 代入已有covariance radius。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md
+  note: MC28 明确采用原 all-scale4/3 susceptibility theorem。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

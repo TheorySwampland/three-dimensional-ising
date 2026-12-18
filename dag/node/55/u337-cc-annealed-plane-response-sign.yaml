@@ -1,0 +1,26 @@
+id: u337-cc-annealed-plane-response-sign
+kind: conclusion
+title: The original annealed conditional-covariance response has a sign
+claim: In the prescribed infinite critical free state, let U,V be finite nonnegative upper-half spin sources and v_UV=Cov(U,V|B). For every finite even plane set A, Cov_π(v_UV,σ_A)≤0; for odd A it is zero. For two plane vertices, including repetitions, this covariance equals κ(U,V,σ_i,σ_j)−κ(U,θV,σ_i,σ_j). The assertion is entrywise for nonnegative coefficients, with no Loewner claim for arbitrary signed sources and no H2 or Gaussian assumption.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#1-the-result-and-its-exact-scope
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-cumulant.md
+  note: Corrected author v2, Theorem CC-A and CC14–CC16; weak sign only.
+relation_list:
+- type: use
+  target_id: u337-cc-domain-partition-fkg
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#4-opposite-domain-monotonicities-prove-the-sign
+  note: CC12 uses the actual set law FKG and opposite domain monotonicities.
+- type: use
+  target_id: u337-e-plane-conditional-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#5-pass-to-the-specified-infinite-free-state-and-identify-the-response
+  note: CC14 explicitly uses the original infinite-state reflection-conditionally-iid halves.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u332-l-fixed-order-contact-average
+kind: conclusion
+title: Exact uniform seed-order averaging on the fixed original graph
+claim: Let Π be uniform over all seed permutations and A_H(U,S)=E_ΠΣ_(a∈U)B_H(a,W_Π(a),S minus W_Π(a)). The finite CBP bound gives P_H^00(U connected to B)≤A_H(U,S) (FSA10). For a fixed full-H backbone pair rooted at a, k=|P∩U|, the exact coefficient is Φbar_U(η,ζ)=∫₀¹t^(k−1)E_(W_t)Φ_(η,ζ)(W_t)dt, where W_t is a Bernoulli(1−t) subset of U minus P, and A_H=Σ_(a,η,ζ)w_H(η,ζ)Φbar_U (FSA11). Every family and weight uses the same fixed H and orders; 0≤Φbar_U≤1/|P∩U| (FSA12). This permutation average cannot improve the infimum over admissible seed orders and separate S_i. The sharper contact bound is Φbar_U≤K_U(P)≤min{1/|P∩U|,2/[tanh²β_c·|P^+∩U|]}. The comparison passes at fixed window through the outer limit. A four-vertex tree shows the permutation average can be strictly worse than the optimized order; its original FK root-mass macroscopic average remains unpaid.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-order-seed-average.md#3-exact-uniform-seed-order-averaging
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-order-seed-average.md#4-all-contact-product-integral
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-order-seed-average.md#5-a-finite-cancellation-and-its-limitation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-order-seed-average.md#6-fixed-window-infinite-passage
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fixed-order-seed-average.md
+relation_list:
+- type: use
+  target_id: u332-l-cavity-double-backbone
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-order-seed-average.md#3-exact-uniform-seed-order-averaging
+- type: use
+  target_id: u332-l-fixed-path-backbone-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-order-seed-average.md#3-exact-uniform-seed-order-averaging
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

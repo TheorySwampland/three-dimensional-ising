@@ -1,0 +1,25 @@
+id: u3310-loop-full-potential-response
+kind: conclusion
+title: The complete auxiliary potential represents the actual RN remainder
+claim: The untruncated potential response V_a(h)=Σ_x(M_aφ)_x tanh φ_x satisfies e^{q_a(f,f)/2}E[V_a(h)e^{iY_a(f)}]=E[(S_a(h)+iΦ_a(M_af))e^{iΦ_a(f)}]. Its polynomial counterpart is (G26), with no omitted Gaussian Hessians; the original explicit RN remainder is N_a=A_a+S_a. Converting the complete potential identity to the actual RN remainder costs Cb_a²a⁻³ for characteristic sources without (M), and the same order for each fixed normal product under (M). The full log-cosh potential is retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md#5-the-complete-auxiliary-potential-represents-the-actual-rn-remainder
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-gaussian-loop-bridge.md
+relation_list:
+- type: use
+  target_id: u3310-loop-gaussian-contact-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md
+  note: 采用§§1–3同一联合表示和去卷积约定。
+- type: use
+  target_id: u3310-plaquette-advection-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md
+  note: G28采用真实有限循环的源变化恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

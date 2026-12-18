@@ -1,0 +1,29 @@
+id: defect-periodic-kink-force
+kind: conclusion
+title: Periodic finite-difference kink response
+claim: |-
+  Fix a closed period-T word from a finite palette of critically dominated transverse fields agreeing outside E_*, with common positive vertical coupling βc and minimum cyclic kink gap d≥2. Let F_i be the actual pressure increment for moving kink i one row, b_i the total absolute coupling change, and 𝒦_ij=2K²b_i b_j∑r∈ℤ|z_j−z_i+rT|⁻². Then |P(S)−∑i∈S F_i|≤∑i<j∈S 𝒦_ij≤2ζ(2)K²b_max²|S|/d². Moving all kinks translates the whole field, yielding |∑iF_i|≤2ζ(2)K²b_max²k/d². This controls the absolute value of a signed sum, not ∑i|F_i|, and remains true after the actual plateau terms are subtracted.
+
+  For the actual straight unit-shift pair with balanced period 2d, d≥2, the field-exchange symmetry gives |F₁|=|F₂|≤π²β²K²/d². Thus the pressure change from (d,d) to (d+1,d−1), with the same total period, is inverse-square and absolutely summable over these balanced backgrounds; there is no bulk correction because the compatible plateau pressures agree. This improvement does not extend to every periodic word or compare different balanced periods.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md#periodic-finite-difference-response
+- research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md#balanced-duty-cycle
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/periodic-kink-ward-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md
+  note: finite two-source comparison 使用 signed 两 propagator 乘积。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md
+  note: 周期压力由 packet limit 定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u337-explicit-plane-decoder-risk
+kind: conclusion
+title: The explicit plane decoder risk and its one-sided bound
+claim: In the original critical free state, E[F theta F]-L(F)=||E(F|sigma_P)-P_linear F||_2^2>=0. Assuming the required plane, mixed and reflected covariance limits with tail control, the explicit fractional-Poisson decoder Z_a satisfies E|M_a-Z_a|^2->d_Delta(R). For the optimal microscopic linear-prediction energy L_a this trial gives only liminf L_a>=L_Delta(R), and hence limsup(E[U_a theta U_a]-L_a)<=d_Delta(R). A positive nonlinear-residual witness needs an additional upper bound on L_a.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md#8-actual-ising-interface-and-remaining-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+  note: 独立解析检查覆盖投影常数、秩界、Gaussian 实现及 decoder 界方向；范围不包括原 Ising 无限体积边界充分性。
+relation_list:
+- type: use
+  target_id: u337-riesz-plane-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md#8-actual-ising-interface-and-remaining-estimate
+  note: 使用具体正 decoder 及已算范数。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-plane-hilbert-reconstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md#8-actual-ising-interface-and-remaining-estimate
+  note: P22 采用 IHR22–23a 的真实完整临界平面条件乘积。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

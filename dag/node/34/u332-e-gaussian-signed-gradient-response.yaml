@@ -1,0 +1,31 @@
+id: u332-e-gaussian-signed-gradient-response
+kind: conclusion
+title: Strict Gaussian gradient-energy correlation at every real scale
+claim: For the actual Gaussian source, −Cov(K_N,Y_N²)≥2∑i,a f_N(a)(Gf_N)_a Cov₀(Z_{i,N},σ_a)²≥0. In fact Cov(K_N,Y_N²)<0 for every real N>0. The first identity uses the vanishing mixed second moments at the native center. At every sufficiently large real N, −Cov(K_N,Y_N²)≥cχ_N/N³. Under the actual positive Gaussian magnetic tilt, Q_N(z)=E_zK_N is even and nonincreasing for z≥0, and Cov(K_N,e^{zY_N})<0 for every real z≠0. This does not assign the same sign to pointwise conditional energy or a complex tilt.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-signed-energy.md#3-strict-four-point-sign-at-every-real-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-signed-energy.md#4-an-all-large-scale-quantitative-energy-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-signed-energy.md#5-sign-and-monotonicity-of-the-full-real-tilt-energy-transform
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-signed-energy.md#8-remaining-obstruction
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-signed-energy-root.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-signed-energy.md#3-strict-four-point-sign-at-every-real-scale
+  note: §1采用DSS导出的四阶矩阵/两pin定量正性与Loewner顺序。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-signed-energy.md#3-strict-four-point-sign-at-every-real-scale
+  note: §4采用真实梯度variance下界及固定比例variance界。
+- type: refer
+  target_id: u332-e-gradient-cumulative-response
+  note: 本稿明确取代先前热流稿的点态符号未决状态，原累计恒等式仍有效。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

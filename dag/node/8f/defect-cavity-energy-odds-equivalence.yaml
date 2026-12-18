@@ -1,0 +1,23 @@
+id: defect-cavity-energy-odds-equivalence
+kind: conclusion
+title: Cavity energy odds and covariance are equivalent up to a local constant
+claim: For two probe edges with four distinct endpoints in a finite zero-field signed graph, let w_ab be their energy-pair probabilities after removing both probe couplings, K_E=(1/4)log(w_++w_--/(w_+-w_-+)) and τ_E=tanh|K_E|. K_E is invariant under changing either probe coupling. With S_e the smaller absolute incident-coupling sum at an endpoint of e, and similarly S_f, τ_E/cosh²(S_e+S_f−2|K_E|)≤|Cov_κ(E_e,E_f)|≤τ_E. The same local statement passes to an infinite canonical signed state by the finite-tilt identity. In the critically dominated cubic class, the later coefficient-one clock product theorem consequently gives τ_E≤cosh²(12β_c)[G_c(x,u)G_c(y,v)+G_c(x,v)G_c(y,u)]. This reduction retains the full cavity odds, including cancellation between pair and quartic trace terms.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#exact-cavity-interface
+- research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#remaining-cubic-estimate
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface-review.md
+  note: Independent algebra review covers the cavity and trace statements and obstructions. The symmetric-family review checked formulas, sign coverage, implementation and retained exact output, without independently regenerating coefficient lists.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#remaining-cubic-estimate
+  note: The explicit final cubic contraction bound applies the later full-reference covariance product theorem through the local reverse inequality.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

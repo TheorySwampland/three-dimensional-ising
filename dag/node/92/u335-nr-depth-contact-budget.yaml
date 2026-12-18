@@ -1,0 +1,30 @@
+id: u335-nr-depth-contact-budget
+kind: conclusion
+title: 原连接概率支付有限深度直接接触
+claim: 将最终目标分量内全部奇边并集分量收缩，以双偶占据边数定义 d_L。目标侧深度≤D 的直接接触成本 T_D 满足 ∫T_Ddμ≤c_Dr，其中 c₀=1/2，c_D=(D+1)^(D+1)/(2D^D)≤e(D+1)/2。深度权重 1/[(d+1)(d+2)] 下的全部接触也有 r/2 预算。结合 AC 坏历史及 AD 原局部消息，得到 NR23；剩余深层接触和全部偶消息尚未支付。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md#5-按未强制边距离支付接触线性代价
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md#8-复核有限校准与失败记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-review.md
+relation_list:
+- type: use
+  target_id: u335-nr-reserve-exponential-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md#5-按未强制边距离支付接触线性代价
+  note: NR18 使用原 reserve 捕获核。
+- type: use
+  target_id: u335-accepted-variable-cost-truncation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md#6-与-ac-好历史及-ad-成本相接
+  note: NR21–23 保留 AC19 原接受混合坏历史预算。
+- type: use
+  target_id: u335-accepted-vertex-domain-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md#6-与-ac-好历史及-ad-成本相接
+  note: NR20 使用 AD19 的原部分域局部消息。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

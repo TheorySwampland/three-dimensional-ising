@@ -1,0 +1,26 @@
+id: u335-ne-late-entropy-source-separation
+kind: conclusion
+title: Late microscopic native information with vanishing source response
+claim: In the actual critical model on the existing SQ, let A_R=S∩B_(b₀R) under the original native law. At time λ_R, the remaining microscopic trace equals 2H(σ_(A_R)|𝒢_(λ_R),U)≥cR, while the source covariance-difference integral after λ_R is ≤4K₀/λ_R and the expected squared late posterior supremum is ≤36K₀/λ_R. No vanishing-defect assumption is needed. The finite hard restriction also inherits whole-axis source collapse on the stipulated same-SQ δ_R→0 branch.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-late-entropy-source-separation.md#1-original-law-and-the-quantitative-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-19.md#5-只读核对分工与提交边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-late-entropy-source-separation.md
+relation_list:
+- type: use
+  target_id: u335-ti-native-trajectory-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-late-entropy-source-separation.md#1-original-law-and-the-quantitative-statement
+  note: NE4 采用同一实际 trace/entropy identity。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md#6-大时间尾把增长窗口升级到整个半轴
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-late-entropy-source-separation.md#5-restricting-the-hard-record-on-a-hypothetical-small-defect-branch
+  note: NE19 复用原两过滤过程和后段尾机制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

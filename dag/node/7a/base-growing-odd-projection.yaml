@@ -1,0 +1,29 @@
+id: base-growing-odd-projection
+kind: conclusion
+title: Growing odd-observable projection bound
+claim: Under the two-sided power hypothesis (H), let O=Σ_(A odd)c_Aσ_A and K_O=Σ_A|c_A|t^(−|F_A|), t=tanh β_c. Its residual D=O−λ_Oσ₀ satisfies |E[D₀D_x]|≤CK_O²G(x)[log(|x|/n)]^(−1/2) at the stated separated scales. For plane or bulk families, the smeared residual tends to zero in L² if K_a=o((log a^(−1))^(1/4)) and n_a^A_p≤a^(−ζ)/2 for some fixed 0<ζ<1.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/quantitative-current-mixing.md#growing-odd-observable-consequence
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/quantitative-current-mixing.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/quantitative-current-mixing.md#growing-odd-observable-consequence
+  note: 采用精确 parity 插入恒等式。
+- type: use
+  target_id: base-quantitative-current-mixing
+  evidence_location: research/critical-3d-ising-conformal-limit/work/quantitative-current-mixing.md#growing-odd-observable-consequence
+  note: 采用本稿事件一致对数混合。
+- type: assume
+  target_id: base-quantitative-current-mixing
+  evidence_location: research/critical-3d-ising-conformal-limit/work/quantitative-current-mixing.md#growing-odd-observable-consequence
+  note: 双侧幂律 (H)、支持尺度与 Ka 的增长条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

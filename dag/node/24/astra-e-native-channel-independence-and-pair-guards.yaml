@@ -1,0 +1,22 @@
+id: astra-e-native-channel-independence-and-pair-guards
+kind: conclusion
+title: Correlated masks and non-pair interactions invalidate the quantitative channel budget
+claim: For independent fair spins and target σ₀σ₁, a mask revealing both sites together with probability q gives information q rather than q² while the diagonal-free Ξ is zero. A positive spin-flip four-body law proportional to 1+(1/2)σ₀σ₁σ₂σ₃ likewise has a positive erasure–binary gap with vanishing off-diagonal pair covariance. Thus coordinate independence and pair ferromagnetism are essential. Replacing single spins by replica overlaps or using spin/current-selected masks is outside the theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md#7-calibration-and-research-boundary
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md#verification
+  note: Exact finite Gibbs/output enumeration and direct Gram residuals check erasure, binary, symmetric-mixture and hybrid channels with nonlinear/signed targets and hidden vertices. Correlated-mask and four-body negative controls are included; Gaussian and critical-rate claims use the written argument.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md#7-calibration-and-research-boundary
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md#7-calibration-and-research-boundary
+  note: Extending the quantitative Ξ budget to correlated masks, non-pairwise priors or the replica-overlap inverse-bubble experiment merely from zero-field pair covariances.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

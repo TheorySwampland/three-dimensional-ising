@@ -1,0 +1,22 @@
+id: base3-crossover-negative-response-overlap
+kind: conclusion
+title: Positive full-spin overlap with native energy
+claim: Under the actual cooling law through θ_N*, the all-boundary heat-bath identity gives J=E_B−H_{B,θ}=K_θE/2 and D_θ(E_B)≤CN³. The local insertion satisfies Cov_θ(T_θ,E_B)≥c Var_θ(E_B)−CN³ and Var_θ(E_B)≤C[Var_θ(T_θ)+N³]. Whenever Var_θ(E_B)≥MN³ for a sufficiently large fixed M, Cov_θ(T_θ,E_B)²/Var_θ(T_θ)≥c Var_θ(E_B). For the actual cooled law and centered original E=E_B−E_θE_B and T=T_θ−E_θT_θ, let A=P_s^θ1_[0,λ)(K_θ), s≥0, λ>0, and h=1+s+λ^(−1). Then ⟨AT,AE⟩≥c||AE||₂²−CN³h, while ||AT||₂²≤C(||AE||₂²+N³h) and ||AE||₂²≤C(||AT||₂²+N³h). A sufficiently large filtered variance relative to N³h therefore has a positive captured fraction. After multiplying by θ_N*, the error is (θ_N*)²N³h; at s_N=N^(1/12), λ_N=2(log N)N^(−1/12), it has order (θ_N*)²N^(37/12), which is not controlled. No spectral gap or automatic noisy-posterior lower bound is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md#positive-full-spin-overlap
+- research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md#overlap-in-the-actual-slow-sector
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-crossover-negative-response-even-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md#positive-full-spin-overlap
+  note: 两区域局部偶 covariance 转移。
+- type: use
+  target_id: base3-collective-composite-response-even-insertion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md#positive-full-spin-overlap
+  note: 指定插入的严格局部系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,75 @@
+id: base2-cavity-own-channel-removal
+kind: conclusion
+title: Exact removal of the own-channel factor
+claim: |-
+  Set the quantity on the left side of (4), without the absolute value, equal to \(A_i(Y_{-i})\). Conditional on \(\sigma_i\), the likelihood of \(Y_i\) is independent of every remaining variable. Hence the two conditional source means in its definition are unchanged if \(Y_i\) is also supplied.
+
+  This proves (1) exactly and, by (4), gives
+
+  \[
+  |\operatorname{Cov}(U,\sigma_i\mid Y)-A_i(Y_{-i})|
+  \le F_i\,m_i(Y)^2.
+  \tag{5}
+  \]
+
+  Together with (5), this yields the finite native estimate
+
+  \[
+  \boxed{
+  \mathbb E\left|\operatorname{Cov}(U,\sigma_i\mid Y)-A_i(Y_{-i})\right|^2
+  \le16e^{2\kappa}F_i^2B_i^2.}
+  \tag{7}
+  \]
+
+  No small-operator-norm condition is needed for this step. The constant is finite at every fixed \(\kappa\).
+
+  Let \(p=2\Delta\in(1,2)\), use the natural precision
+
+  \[
+  s_a=\alpha c^2a^{2-p},
+  \qquad
+  U_a=c a^{3-\Delta}\sum_x f(ax)\sigma_x,
+  \]
+
+  and assume the covariance power envelope already available under the hypothetical pure-power branch. The source is compactly supported at positive distance from the observed plane patch \(D\). Then, uniformly over plane endpoints,
+
+  On the plane cell containing endpoint \(i\), define
+
+  \[
+  V_a(z,Y)=\sqrt\alpha c a^{-\Delta}
+  \operatorname{Cov}(U_a,\sigma_i\mid Y),
+  \qquad
+  \widetilde V_a(z,Y)=\sqrt\alpha c a^{-\Delta}A_i(Y_{-i}).
+  \]
+
+  Sum (7) with the cell area \(a^2\), retaining every observed cell. Equations (8) give
+
+  \[
+  \boxed{
+  \mathbb E\|V_a-\widetilde V_a\|_{L^2(D)}^2
+  \le C_{f,D,\alpha}s_a^2
+  \longrightarrow0.}
+  \tag{9}
+  \]
+
+  This is a comparison of two profiles on the same original output realization. Each coordinate of \(\widetilde V_a\) uses its own cavity; it is not a posterior obtained by deleting every observation from one common experiment. The estimate therefore does not erase the dependence on other microscopic outputs.
+
+  The exact factor removed above is Cov(U,σ_i|Y)=(1−m_i(Y)²)A_i(Y_(−i)). Removing each coordinate’s own channel on the same realization does not establish compactness of a common posterior covariance profile.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-spatial-response.md#exact-removal-of-the-own-channel-factor
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-spatial-response.md#plane-normalization
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/posterior-spatial-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/posterior-spatial-response.md#exact-removal-of-the-own-channel-factor
+  note: 采用实际输出的 log-Sobolev 常数 e^κ。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

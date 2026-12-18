@@ -1,0 +1,30 @@
+id: u337-pf-trace-bulk-four-source-difference
+kind: conclusion
+title: The nonlinear channel is a difference of two original four-source densities
+claim: Under the same H2 setup, define k_a^bulk(K)=−a^(−3Δ)κ(U_a,τ_z1,τ_z2,τ_z3) and k_a^trace(K)=−a^(−3Δ)κ(Z_a,τ_z1,τ_z2,τ_z3). Both are nonnegative and uniformly bounded. With n_a=A_aN_a and η_a as in PF24, ||n_a−(k_a^trace−k_a^bulk)||_L²(ν_a)≤η_a+C_fa^(2Δ)→0. The decoder’s summable tail and contacts with retained pins are included; the difference has no asserted sign.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#31-the-decoder-contribution-is-an-original-trace-four-source-density
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-pin-frame.md
+  note: Author v2, PF26–PF31; actual trace source, including contacts and tails.
+relation_list:
+- type: use
+  target_id: u337-pf-simultaneous-decoder-replacement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#31-the-decoder-contribution-is-an-original-trace-four-source-density
+  note: PF30 combines PF24 with the two raw-density approximations.
+- type: use
+  target_id: u337-af-four-source-current-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#31-the-decoder-contribution-is-an-original-trace-four-source-density
+  note: PF28 explicitly applies AF20 to nonnegative decoder truncations and then the fixed-mesh ℓ¹ limit.
+- type: use
+  target_id: u337-af-three-pin-four-source-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#31-the-decoder-contribution-is-an-original-trace-four-source-density
+  note: PF29 applies the same exact AF7 screening algebra to U_a and Z_a.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

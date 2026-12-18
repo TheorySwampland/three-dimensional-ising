@@ -1,0 +1,31 @@
+id: base3-native-energy-spectrum-variance-heat
+kind: conclusion
+title: Homogeneous energy control with the original critical deficit
+claim: Fix 0<β₀<β_c and E_N=∑_{e∈F_N}σ_e, where F_N contains every native edge meeting Λ_N. For a fixed nonnegative smooth compact envelope g with the stated plateau, let d_N=−κ₄,c(M_N)/N^{10}→0. Then sup_{β₀≤β≤β_c}Var_β(E_N)/N⁴≤C_{g,β₀}[N^{−1}+d_N^{1/7}]→0. This is a homogeneous-temperature statement using raw deficits, without choosing the sign of A_c or ordering energy covariances in temperature. For the actual homogeneous free model, let p(β) be the pressure, m_β the axial spin mass, and d_N=−κ₄,c(Σ_xg(x/N)σ_x)/N¹⁰ for the fixed nonnegative smooth plateau envelope. Then m_βp″(β)≤C_g d_(m_β^−1)^(1/7)[1+log(1/d_(m_β^−1))]^(9/7)→0 as β↑β_c. The source explicitly pays larger cutoffs by d_M≤C_g(M/N)²d_N and retains d_N≥c_gN^(−7). The rate uses the original critical observable at the actual spin-length scale; it assigns no critical exponent and does not assume energy-covariance monotonicity in temperature.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#homogeneous-energy-control-with-the-original-critical-deficit
+- research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#uniform-pointwise-decay-and-the-specific-heat
+- research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#a-rate-at-one-critical-source-scale
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#homogeneous-energy-control-with-the-original-critical-deficit
+  note: 保留实际温度 variance、bubble、NB2 与 marked-edge 分散。
+- type: use
+  target_id: base3-native-critical-rate-energy-decay
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#uniform-pointwise-decay-and-the-specific-heat
+  note: 均匀化 pointwise energy argument。
+- type: use
+  target_id: base3-classical-field-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#homogeneous-energy-control-with-the-original-critical-deficit
+  note: U1 原 classical raw d_N→0 分别保留两个 Ac 分支。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md#source-comparison-by-translation
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md#a-rate-at-one-critical-source-scale
+  note: U19–U22 的单尺度比热速率采用原正 source cover，保留 raw deficit 规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

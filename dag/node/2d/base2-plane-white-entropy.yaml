@@ -1,0 +1,48 @@
+id: base2-plane-white-entropy
+kind: conclusion
+title: Natural surface strength necessarily has divergent entropy
+claim: |-
+  On a fixed plane square \(D\) of positive area, the trace normalization is
+
+  \[
+  T_a(h)=c\,a^{2-\Delta}\sum_{i\in\{x_1=0\}}\sigma_i h(ai).
+  \tag{12}
+  \]
+
+  Its natural coordinatewise Gaussian precision is
+
+  \[
+  s_a=\alpha c^2a^{2-2\Delta},\qquad \alpha>0.
+  \tag{13}
+  \]
+
+  Combining (14)–(16) at fixed \(\alpha>0\),
+
+  \[
+  H(\nu_{a,\alpha}\mid\gamma_a)
+  \ge c_{D,\alpha}a^{2-4\Delta},\qquad
+  \mathbb E_{\gamma_a}f_{a,\alpha}^p
+  \ge \exp\{c_{D,\alpha,p}a^{2-4\Delta}\}\longrightarrow\infty.
+  \tag{17}
+  \]
+
+  Adding unused independent reference coordinates to compare grids does not alter these quantities. Thus no fixed positive Rényi exponent, and hence no inherited uniform \(W^{1,p}\) bound for the complete likelihood, is possible at natural plane strength. This is a lower-bound obstruction for the true Ising likelihood, not just failure to prove an upper bound. It does not rule out a source-specific ratio or posterior limit in another topology.
+
+  There is also a conclusion for arbitrary precision profiles without a bounded-operator assumption: \(\kappa\le\sqrt B\), so (15) implies \(H(\nu\mid\gamma)\ge B/[4(1+\sqrt B)]\to\infty\) whenever \(B\to\infty\). Combining this with (11), every profile that explains a nonvanishing variance of the fixed source has divergent white-noise-reference entropy and divergent fixed-\(p>1\) likelihood moments. This statement concerns prediction of a linear source. It does not assert independence of the whole bulk field from records with vanishing explained variance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md#natural-surface-strength-necessarily-has-divergent-entropy
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/boundary-information-review.md
+relation_list:
+- type: use
+  target_id: base2-plane-budget-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md#natural-surface-strength-necessarily-has-divergent-entropy
+  note: 任意精度有用预测所需预算下界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

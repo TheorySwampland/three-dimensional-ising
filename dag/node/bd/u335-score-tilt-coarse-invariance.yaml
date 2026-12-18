@@ -1,0 +1,21 @@
+id: u335-score-tilt-coarse-invariance
+kind: conclusion
+title: 固定局部 score 实倾斜的宏观不变与配置差异
+claim: 实际 Gram 最优局部 heat-bath score 的固定实 tilt，对固定残余/磁化粗测试有定量 Laplace 比较；原题纯幂规范 C² 误差 O(N⁻¹)、BL 误差 O(N⁻³/⁴)。完整配置的双向熵却趋 t²v/2，TV 趋 2Φ_std(|t|√v/2)−1；完整原子场编码配置，不能升级为其 TV 消失。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md#4-实倾斜粗观测消失完整配置仍可区分
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md#3-任意有限局部-score-家族的静态分拆
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md#4-实倾斜粗观测消失完整配置仍可区分
+  note: 采用固定局部 score 的 Gram 构造、全实指数矩与接触界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-c-tip-long-source-information-localization
+kind: conclusion
+title: Long nominal sources or large coefficients retain the TIP logarithmic cost
+claim: On the same H family and the same TIP nu, assume delta_R→0 and initial events with retained separation fraction eta_A≥eta_0>0. Fix theta,rho∈(0,1), take Lambda=delta^(-theta), K=delta^(-(1−theta)), L=floor(a log(1/delta)) with 0<a<theta/(2log(1/t)), and epsilon=theta−2a log(1/t)>0. TSD22 gives I_good≤delta^epsilon/c→0 and I_long+I_tail≥(2theta eta_A/3)log(1/delta)−O(1). On the whole query component as the core, TSD23 additionally pays the long-source canonical cost by Kt^(-2)l/c, so the same lower bound holds for long-source true core plus the entire coefficient tail. Tail queries satisfy both ell>K/(2log(1/t)) and min(p,1−p)<exp(−K/2). No probability lower bound, new scale intersection, or small upper cost is obtained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/tip-crossing-long-source-information-localization.md#4-the-necessary-information-remains-on-the-complementary-queries
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/tip-crossing-long-source-information-localization.md#5-growing-cutoffs-and-the-remaining-true-core
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-tip-crossing-long-source-information-localization.md
+relation_list:
+- type: use
+  target_id: u333-c-tip-short-source-kl-payment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/tip-crossing-long-source-information-localization.md#4-the-necessary-information-remains-on-the-complementary-queries
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

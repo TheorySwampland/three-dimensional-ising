@@ -1,0 +1,18 @@
+id: astra-l-query-root-no-hit-loss-split
+kind: conclusion
+title: Ordinary loss pays only the no-source-hit part of the original query-root cost
+claim: For the old logarithmic target balls, QP keeps J₀=E_PΣh_k1_Far r₀,k, where r₀ is the true exterior no-through probability under the auxiliary (S△X,∅) pair on H. In the post-query graph D=H−e, let U be the complete component of u in a genuine (∂e△X,∅) pair and H_D,S=1_(u↮v)1_(|S∩U|≥2)g_(D\U)(S\U)². QP12 gives J₀≤ℓ_R+X_hit, where X_hit retains this source-hit score and the full original coefficient, including G₀Lr₀/s′ and s₂. J₀ is finite; the positive majorant X_hit may be infinite. No positive lower comparison for J₀ or cancellation of the exterior source square is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md#1-the-original-completed-subcost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md#2-keep-the-original-prefix-coefficient-and-pay-only-the-no-source-hit-term
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p47-capped-localization-and-source-hit.md
+  note: 'P47 QP: original no-through subcost and its ordinary-loss/source-hit split.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

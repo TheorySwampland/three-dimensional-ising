@@ -1,0 +1,21 @@
+id: u332-e-volume-normalized-dlr-sign
+kind: conclusion
+title: Strict volume-normalized variance growth and negative DLR contact
+claim: For $\mathcal A_N=\sum_xw_N(x)^2$, $j_N=\tfrac12\partial_{\log N}\log\mathcal A_N$, and every real $N>0$, $\partial_{\log N}\log(V_N/\mathcal A_N)>0$. With the original local DLR score $D_x$, contact constant $\kappa>0$, and $T_N=(\sum_xw_N(x)D_x)/(\kappa b_G(N)\mathcal A_N)$, the exact identities are $E[T_NY_N]=1$ and $E[T_N\dot Y_N]=j_N-k_N=-\tfrac12\partial_{\log N}\log(V_N/\mathcal A_N)<0$ (6.5). This fixes the sign at volume normalization, not at the unknown anomalous normalization.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md#6-an-exact-sign-for-the-volume-normalized-variance-and-dlr-contact
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-variance-coercivity-full-sequence.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md#6-an-exact-sign-for-the-volume-normalized-variance-and-dlr-contact
+  note: The section explicitly uses the local score and its exact contact identity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

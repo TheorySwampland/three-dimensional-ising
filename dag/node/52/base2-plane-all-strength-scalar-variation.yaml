@@ -1,0 +1,37 @@
+id: base2-plane-all-strength-scalar-variation
+kind: conclusion
+title: All-strength scalar compensated loss
+claim: |-
+  A separate finite-graph estimate controls the scalar martingale at all strengths without spatial assumptions. Retain the original \(V>0\), set \(d_t=D_w(A_t)/(2V^2)\), and write \(Q_\infty^\ell=\sum_{t>0}(\Delta\ell_t)^2\). The mixed annealed contraction makes \(d_t\) a nonnegative supermartingale starting at \(\delta\). The fixed-pair positive form gives
+
+  \[
+  \boxed{
+  E Q_\infty^\ell\le\min\left\{1,\frac83\sqrt\delta\right\},\qquad
+  E\sup_{t\ge0}|\ell_t-\Lambda_t|^2\le4E Q_\infty^\ell.
+  }
+  \tag{36}
+  \]
+  As for the profile martingale, the pathwise bound \(Q_\infty^\ell\le1\) supplies global \(L^2\) control and justifies Doob. This estimate uses no spatial or selected-scale hypothesis.
+
+  Equations (32)--(36) supersede the preceding fixed-horizon restriction only for the stated unweighted profiles, brackets, and martingales. They do not control the integral of the profile error over an unbounded interval. In particular, (36) keeps the actual loss close to its own random compensator; it does not identify that compensator with \(q_R\) at all strengths. Deterministic loss and posterior approximation, plane recovery, and the positive-contact lower tail remain outside this supplement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#scalar-compensated-loss
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#supplement-review-2026-10-07
+relation_list:
+- type: use
+  target_id: base2-plane-clearing-rooted-variation
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#scalar-compensated-loss
+  note: 使用 rooted squared jump bound 与 mixed defect supermartingale。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#1-four-linear-holder-inequality-from-a-fixed-pair-hessian
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#scalar-compensated-loss
+  note: 采用 fixed-pair positive form 得 U³²≤2DF²。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

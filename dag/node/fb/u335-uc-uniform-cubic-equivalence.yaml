@@ -1,0 +1,21 @@
+id: u335-uc-uniform-cubic-equivalence
+kind: conclusion
+title: Uniform cubic response and a covariance-normal-ordered predictor
+claim: For source-adapted finite experiments with ρ≤1 and q_iF_i≤w_i, and for the original complete Gaussian experiment at every real R≥1, |(P_G−P_lin)/(t³V_R)−J₃(R)|≤11t for 0<t≤1. The actual covariance-normal-ordered cubic predictor defined in UC12 has normalized squared posterior error at most 13t. Any prescribed t_R↓0 is allowed; no fixed-strength relative upper bound or positive lower J₃ is established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-cubic-posterior.md#5-reverse-energy-comparison-and-actual-estimator-error
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-uniform-cubic-posterior.md
+relation_list:
+- type: use
+  target_id: finite-strength-prediction-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-cubic-posterior.md#5-reverse-energy-comparison-and-actual-estimator-error
+  note: UC将反向比较与已付FD上界组合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

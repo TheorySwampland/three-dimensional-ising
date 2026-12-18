@@ -1,0 +1,25 @@
+id: u333-fa-complete-cubic-coefficient
+kind: conclusion
+title: Exact complete cubic gain and its small-intensity coefficient
+claim: Under SC1–SC4 and the selected actual body/plane law, put e_α=d_f−αU*_{1,3}B_α⁻¹v_f and Ŝ_α=6S_α/α³≽I. SC36 gives Q^{(3)}_α−Q^{(1)}_α=(α³/6)⟨e_α,Ŝ_α⁻¹e_α⟩, positive exactly when e_α≠0. As α↓0, Ŝ_α→I and e_α→d_f; therefore the full cubic gain divided by α³ tends to ‖d_f‖²_H₃/6, with original limits N→∞, then a↓0, then α↓0 (SC39). There is no joint schedule α=α(a). The coefficient is identified without supplying an actual strict amplitude. The vector d_f is the L² kernel of the same selected law’s body/three-plane fourth cumulant, with the original plane-mask experiment retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md#7-exact-cubic-improvement-and-its-small-intensity-coefficient
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-sparse-cubic-projection.md
+relation_list:
+- type: use
+  target_id: u333-fa-complete-sparse-cubic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md#7-exact-cubic-improvement-and-its-small-intensity-coefficient
+  note: SC8/20完整最优投影和确切目标source vector。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md#7-exact-cubic-improvement-and-its-small-intensity-coefficient
+  note: WN同law解析非Gaussian criterion仅用于解释d_f非零条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

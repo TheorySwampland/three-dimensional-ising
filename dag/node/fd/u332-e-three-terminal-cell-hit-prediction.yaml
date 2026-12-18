@@ -1,0 +1,22 @@
+id: u332-e-three-terminal-cell-hit-prediction
+kind: conclusion
+title: Three-terminal cell forests have a sharp reverse hit-prediction bound
+claim: For a finite incidence forest of arbitrary finite ferromagnetic cells, each with at most three designated junctions and disjoint private interiors, and root x and observed set B consisting of junctions, the original double-vacuum hit and linear prediction satisfy q_H(x,B)≤p_H(x,B)≤2q_H(x,B). Original cell restrictions are independent vacuums; soft-cell and credited junction recursions preserve the factor without depth/degree accumulation. The factor two is sharp by the inherited tree family. Actual edge/vertex deletions preserve the architecture with the original designated cells, and failed complete-component first-hit exploration gives h_H/2≤EΣ_reached q_i≤h_H. Arbitrary interiors are allowed; arbitrary interior marks or cells with three exit ports are not.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/soft-two-port-prediction-cell-trees.md#5-trees-of-cells-with-at-most-three-junctions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-soft-two-port-prediction-cell-trees.md
+  note: ST review keeps the marked-junction and at-most-two-exit qualification, actual surviving-cell correlations and credited RT sharpness/FH upper moments.
+relation_list:
+- type: use
+  target_id: u332-e-two-soft-port-hit-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/soft-two-port-prediction-cell-trees.md#5-trees-of-cells-with-at-most-three-junctions
+  note: The at-most-two-exit cell step uses ST7; the junction step remains the credited RT recursion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

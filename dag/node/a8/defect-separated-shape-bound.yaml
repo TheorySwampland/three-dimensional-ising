@@ -1,0 +1,21 @@
+id: defect-separated-shape-bound
+kind: conclusion
+title: Separated shape response bound
+claim: For two disjoint finite flip sets D₁,D₂ with endpoint sets separated by R≥1, put 𝒦_i=∑e∈D_i K_e with K_e≤βc. In finite free volumes and the canonical infinite signed state, the connected logarithmic ratio satisfies |ℳ_η(D₁,D₂)|≤16K_IR𝒦₁𝒦₂/R. The signed energy product theorem improves this on the same admissible interpolation to |ℳ_η(D₁,D₂)|≤8K_IR²𝒦₁𝒦₂/R². The bound controls literal full-strength changes and fractional changes whose whole two-parameter path stays within |κ_e|≤βc.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md#separated-shape-response
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/lattice-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md
+  note: 使用精确双参数 covariance 积分公式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-modulus.md
+  note: 改善式 (8a) 明确采用全 signed energy product 定理。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

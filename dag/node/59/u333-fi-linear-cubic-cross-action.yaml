@@ -1,0 +1,25 @@
+id: u333-fi-linear-cubic-cross-action
+kind: conclusion
+title: Complete linear–cubic cross action on fixed natural-scale trials
+claim: Combining the disjoint and overlapping portions gives the complete finite comparison $E_B\|\mathsf K_{N,B}t_{a,B}-q_{1,a,N}|_B\|_2^2\le Ca^p$ and $E_B\|\mathsf K_{N,B}^T\ell_{a,B}-q_{3,a,N}|_{\binom B3}\|_2^2\le C(a^p+a^{4-2p})$. The complete matrix is retained on each left side. Its full Hilbert–Schmidt norm need not be bounded; only its action on the stated natural-scale fixed trials is used. The adjoint overlap exponent $4-2p$ is kept separately and is not stated as an $O(a^p)$ bound throughout the range. The setting is the original finite free-box law under the planar bound $1<p<3/2$, with original independent mask probabilities $\pi_i\le C a^{2-p}$. The bounded deterministic trial arrays are fixed at the stated natural scale before sampling the mask; mask-adaptive optimizing coefficients are not covered, and labelled repetitions remain allowed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-cubic-cross-quadrature.md#3-source-overlaps-separate-small-action-bounds
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-cubic-cross-quadrature.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-cubic-cross-quadrature.md#6-volume-order-sources-and-scope
+  note: NK 同律四点循环 envelope 及 normal-order 识别。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/disjoint-triple-fluctuation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-cubic-cross-quadrature.md#6-volume-order-sources-and-scope
+  note: BF 有限 Bernoulli 交集计数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

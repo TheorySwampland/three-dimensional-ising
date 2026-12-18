@@ -1,0 +1,21 @@
+id: u335-nested-boundary-gain
+kind: conclusion
+title: 嵌套网格条件方差的严格恢复增益
+claim: 实际大块 incident-edge 能量按细块+隔层精确分解，逐边界全方差加法式给嵌套创新增益；隔层合法完整 star 的局部 score 正交下界对混号外边界一致。原稿 BR1 严格改进每个固定 SB 零谱上界，三层隔网给面积级增益；未证明累计填满慢谱预算。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md#2-嵌套网格的精确方差恒等式
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md#4-一个真实有限参数的零谱上界
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md#2-嵌套网格的精确方差恒等式
+  note: 采用固定块创新/零谱证书。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

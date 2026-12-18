@@ -1,0 +1,28 @@
+id: astra-e-cubic-posterior-fkg-rank-obstruction
+kind: conclusion
+title: Cubic posterior FKG has exact admissibility and sharp factor-four rank cost
+claim: For a finite induced cubic subgraph with finite nearest-neighbor ferromagnetic couplings and free boundary, the Gaussian-readout posterior overlap law is FKG if and only if Q_uv≤atanh(tanh²K_uv) for all u≠v, independently of output. Thus nonadjacent entries must be nonpositive and N_act≤4rank Q≤4dim Y. One signed scalar readout on a plaquette attains factor four. Fixed-rank dense sampling of a growing cubic box is therefore excluded within this posterior-FKG method, not for weaker covariance-sign arguments, nonlinear observations or controlled-error alternatives.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#5-exact-admissibility-and-a-sharp-rank-obstruction-on-cubic-graphs
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#8-verification
+  note: Independent original two-replica and induced same-color Ising tables check posterior lattice/covariance signs, singular precision ranks, cubic edge/nonedge slack saturation, the sharp four-site readout and both plaquette counterexamples. The finite-noise violation uses a rigorous Gaussian tail and rational exponential bound.
+relation_list:
+- type: use
+  target_id: astra-e-nonpositive-precision-rank-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#5-exact-admissibility-and-a-sharp-rank-obstruction-on-cubic-graphs
+- type: use
+  target_id: astra-e-gaussian-overlap-readout-admissibility
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#5-exact-admissibility-and-a-sharp-rank-obstruction-on-cubic-graphs
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#7-what-this-changes-in-the-research-route
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#5-exact-admissibility-and-a-sharp-rank-obstruction-on-cubic-graphs
+  note: A fixed number of dense Gaussian linear outputs covering a growing cubic box while retaining the exact posterior-FKG proof of the fourth-defect upper bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

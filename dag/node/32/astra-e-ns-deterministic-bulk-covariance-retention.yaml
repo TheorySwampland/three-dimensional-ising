@@ -1,0 +1,22 @@
+id: astra-e-ns-deterministic-bulk-covariance-retention
+kind: conclusion
+title: 确定 bulk probes 的 covariance 在实际 NS 残图中保留
+claim: 若确定 probes 满足 |f|≤c_fw、|g|≤c_gw，则 E_NS|C_G(f,g)−C_H(f,g)|≤c_fc_gV(2δ−s₂)。若 f,g≥0 且 C_G(f,g)≥c_*V、V_G(f)≤C_fV、V_G(g)≤C_gV，则除去概率至多 2c_fc_g(2δ−s₂)/c_* 的事件，残图 Corr_H(M_f,M_g)²≥c_*²/(4C_fC_g)。不声称 G_G−G_H 逐记录 PSD。GP regular dyadic scales 上的固定 compact blocks 与完整 Gaussian V 有 RC15b 的同一 normalizer 比较；不得默认该 regular 集合与任意 collapse subsequence 相交。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#4-宏观确定-block-covariance-的实际残图保留
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#41-gp-的确定-critical-blocks-与原始-gaussian-normalizer
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-residual-covariance-budget.md
+  note: 独立非作者复核绑定当前 396 行 RC1–RC22（含 RC15a/b、RC20a），通过有限模型与明确继承的 fixed-source localization 范围。精确有限诊断分别重放原始 ordered-source/full-support 与 NS parity/padding，未用 occupation 截断。
+relation_list:
+- type: use
+  target_id: astra-e-ns-actual-residual-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md#4-宏观确定-block-covariance-的实际残图保留
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

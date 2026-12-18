@@ -1,0 +1,21 @@
+id: base3-native-current-geometry-escape
+kind: conclusion
+title: Source-averaged exclusion of prescribed tubes
+claim: For each ordered source pair, prescribe at most M≥1 coordinate-monotone paths before sampling the sourced current. If E_r is the event that the original native component lies in the radius-r tube of one of those paths, then Q_w(E_r)≤min{1,C||w||₂²(r+1)⁴[1+log M]²/V_w}. Repeated source marks are included; no endpoint-separation event is assumed or conditioned upon. For the stated diffuse source family, ||w_N||₂²/V_N≤C_f/χ_N gives the explicit specialization C_f(r+1)⁴[1+log M]²/χ_N. The paths must be prescribed from the marks before the component is observed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#source-averaged-exclusion-of-prescribed-tubes
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: base3-native-current-geometry-tube-correlation
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#source-averaged-exclusion-of-prescribed-tubes
+  note: 采用新 tube correlation contraction
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md#1-finite-experiment-retain-the-entire-marked-component
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#source-averaged-exclusion-of-prescribed-tubes
+  note: 采用 complete native confinement 比 G_D/G_H
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

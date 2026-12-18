@@ -1,0 +1,25 @@
+id: defect-parity-mean-kernel-compensation
+kind: conclusion
+title: 原 source mean-kernel 的 pair covariance 抵消
+claim: 原 source mean conditional-kernel derivative k_e 可写负 pair-covariance 项加 remainder；compensated field k+B/(mD_R) 有全空间 ℓ² norm≤m_-⁻³C(η_R+2)²，亦控制 k_+。critical thermal window 上 kernel term 加回正 pair 项后的误差 O(R^{3/2}log²R)，小于旧 allowance；未证明 mean-kernel 符号或领先两项比较，cooled 时保留 η_R(u)=η_R(0)+actual loss。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md#global-square-summable-cancellation
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-kernel-cancellation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md#global-square-summable-cancellation
+  note: 使用 exact thermal energy interface。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md#global-square-summable-cancellation
+  note: 使用 quartic identity 的 pair-covariance term。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

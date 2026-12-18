@@ -1,0 +1,22 @@
+id: u333-b-colored-local-thermal-score
+kind: conclusion
+title: The exact local thermal score of the complete colored-FK field
+claim: For deterministic real coefficients $c_e$ on a finite set of original edges, put $E_c=\sum_ec_e\sigma_u\sigma_v$, $L_c=E_c(\sigma^1)+E_c(\sigma^2)$ and $T_c=\sum_ec_e(4\omega_e/p_e-2\mathbf1_{\{q_u=q_v\}})$, with $p_e=1-e^{-4J_e}$. Then $E_B[T_c\mid\mathscr S]=L_c$ and $E_BT_c=2E_\mu E_c$ (LTS8). Under the bounded local perturbation $J_e+tc_e>0$, the exact likelihood LTS10 has full-joint and full-colored-field score $T_c-2E_\mu E_c$ at $t=0$. Its physical-spin score is $L_c-2E_\mu E_c$, and the conditional law of $\Omega$ given all $q$ has score $T_c-u_c$, where $u_c=E[T_c\mid Q]$. No whole-lattice temperature shift is made. The complete score variance is $\operatorname{Var}T_c=2\tau_c+4Q_c$, with $Q_c=\sum_ec_e^2(1-p_e)(1+g_e)^2/p_e$. The critical application does not require a new thermal identification on a random $q$-domain.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#2-an-exact-local-score-and-its-thermal-meaning
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#3-exact-local-coin-noise-and-the-complete-variance-witness
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-thermal-scores-and-the-original-colored-variance-gap.md
+relation_list:
+- type: use
+  target_id: u333-b-full-colored-field-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#1-the-same-base-output-density-and-three-fields
+  note: 采用相同完整 base 字段及非嵌套字段的密度合同。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

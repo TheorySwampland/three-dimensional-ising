@@ -1,0 +1,26 @@
+id: u338-arbitrary-block-packing-collapse
+kind: conclusion
+title: Arbitrary two-endpoint block packings have vanishing original-history mass
+claim: For a nonempty block B⊂K, let C_K(B)=c₀(1+t)^{−|B|}∑_{C⊂B,|∂C|=2}t^{|C|}m_K(∂C), with m_K the true all-K-deleted endpoint/retained-leaf maximum (AP5–6). Let Cfrak_K maximize the sum over all edge-disjoint block packings, allowing arbitrary shapes and sizes. Then 0≤Cfrak_K≤R_K and E_νCfrak_{K_h}≤min{V,12c₀λF_*²}, λ=t/(1+t) (AP1). Its original Gaussian average and fixed-threshold probability are O(N^{−1}) for all real N≥4 (AP24). The exact current normalizer and ≥4-odd-vertex terms remain outside this certificate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/arbitrary-block-packing-obstruction-batch-28.md#5-infinite-passage-gaussian-consequence-and-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/arbitrary-block-packing-obstruction-batch-28.md#1-exact-objects-and-certificate-family
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-arbitrary-block-packing-batch-28.md
+relation_list:
+- type: use
+  target_id: u338-finite-shift-history-mass-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/arbitrary-block-packing-obstruction-batch-28.md#4-the-unchanged-history-law-pays-the-edge-sum
+  note: AP19–22 explicitly use the original hit/shift budget retained in BH.
+- type: rule_out
+  target_id: u338-original-history-positive-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/arbitrary-block-packing-obstruction-batch-28.md#5-infinite-passage-gaussian-consequence-and-scope
+  note: Seeking positive macroscopic lower mass by optimizing the specified coarse-normalizer two-endpoint certificate over arbitrary block shapes, lengths, packings or orders.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

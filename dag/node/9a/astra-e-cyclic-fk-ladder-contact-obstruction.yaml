@@ -1,0 +1,22 @@
+id: astra-e-cyclic-fk-ladder-contact-obstruction
+kind: conclusion
+title: Cycles do not give support-uniform fixed-endpoint parity contact
+claim: On the complete two-rail ladder with columns 0,…,4N, condition both FK supports to be the ladder and fix the paired lower-rail marks at 0,N and 3N,4N. Then odd meeting has probability (3/4)^(2N), and adjacency of distinct marked components has probability (2N/4)(3/4)^(2N−1). Every pair of marks is at least N apart and each support has cycles. This is fixed-endpoint parity contact, not a complete source average or full physical support-meeting formula.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#5-a-fixed-endpoint-ladder-check
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#6-route-decision-sources-and-verification-boundary
+  note: Exact affine-space, erasure/rank and complete source-weighted FK enumerations verify conditional cut certificates and direct-spin comparisons, including repeated marks, unequal/disconnected supports, comb source averages and ladder plaquette pairs; no growing critical typicality is tested.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#4-a-valid-conditional-connection-minorant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-parity-cut-transfer.md#5-a-fixed-endpoint-ladder-check
+  note: Obtaining support-uniform fixed-endpoint parity contact merely by requiring cycles in each conditioned FK support.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

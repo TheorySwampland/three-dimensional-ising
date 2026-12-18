@@ -1,0 +1,75 @@
+id: base2-relative-deletion-stability
+kind: conclusion
+title: Relative history theorem
+claim: |-
+  Define the original-model quantities
+  \[
+  b_m=\frac{3mT}{10DV},\qquad
+  \varepsilon_m=1-g(b_m).
+  \tag{9}
+  \]
+  In particular \(\varepsilon_0=0\), and
+  \[
+  0\le\varepsilon_m\le\min\{1,2\sqrt{b_m}\},\qquad
+  2m\delta\le b_m\le m\sqrt{6\delta}.
+  \tag{10}
+  \]
+  The two comparisons for \(b_m\) are exactly (6).
+
+  **Theorem.** For every stopping time \(\tau\le m\),
+  \[
+  \boxed{E|R_\tau-1|\le2\varepsilon_m.}
+  \tag{11}
+  \]
+  For every \(\eta>0\),
+  \[
+  \boxed{
+  P\!\left(\max_{0\le j\le m}|R_j-1|\ge\eta\right)
+  \le\min\left\{1,\frac{2\varepsilon_m}{\eta}\right\}.
+  }
+  \tag{12}
+  \]
+  There is also the sharper one-sided threshold bound, for \(0\le q<1\),
+  \[
+  \boxed{
+  P\!\left(\min_{0\le j\le m}D_j\le q^2D\right)
+  \le\min\left\{1,\frac{b_m}{(1-q)^2}\right\}.
+  }
+  \tag{13}
+  \]
+
+  Thus, along any family of actual models and deterministic horizons for which
+  \[
+  \frac{mT}{DV}\longrightarrow0,
+  \tag{15}
+  \]
+  the entire process \(D_j/D\), \(j\le m\), tends uniformly to one in probability. Every bounded stopping time has relative \(L^1\) error tending to zero, uniformly over the choice of stopping time. These statements do not assert convergence in \(L^1\) of the maximum over the history.
+
+  The same horizon mT/(DV)→0 also controls the entire changing-normalization ratio [D_j/(2V_j²)]/δ uniformly in probability; m√δ→0 is sufficient. All original finite-source quantities are fixed before critical free exhaustion, with extinction set to zero. This does not assert L¹ convergence of the history maximum or a positive limiting defect.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#relative-history-theorem
+- research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#remaining-variance-denominator
+- research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#critical-passage-and-microscopic-hole
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#magnetic-lower-comparison
+  note: 原稿式 (5) 的确定性磁响应下比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#finite-model-and-inherited-input
+  note: 原 D_j 超鞅及线性方差损失预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/relative-deletion-defect.md#finite-model-and-inherited-input
+  note: 式 (4)、(16)–(17) 的原方差预算及剩余规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

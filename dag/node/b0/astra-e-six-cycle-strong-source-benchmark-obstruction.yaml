@@ -1,0 +1,28 @@
+id: astra-e-six-cycle-strong-source-benchmark-obstruction
+kind: conclusion
+title: A physical six-cycle disproves the stronger integrated source benchmark
+claim: On a uniform six-cycle with tanh K=24/25 and unit source at opposite vertices 0,3, the actual h−g/(1+g)>1/120, hence F−Σ_iw_i(Gw)_i³<0. The cycle is a nearest-neighbor cubic-lattice subgraph with the central rectangle edge omitted, not the critical infinite-state marginal. Every even 2m-cycle with m≥3 violates the benchmark at sufficiently low temperature. The ordinary factor-two margin F≥0 remains positive; neither edge monotonicity nor an isolated homogeneous-cube version is refuted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mincut-contact-and-source-benchmark.md#4-an-exact-six-vertex-physical-counterexample
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mincut-contact-and-source-benchmark.md#5-checks-reassessment-and-publication-boundaries
+  note: Independent weighted-cut enumeration, exact five-state leading-current expansion and full finite-temperature spin/current oracles check combinatorics and constants. The exploratory floating derivative search is not a theorem input; no independent-agent review is claimed.
+relation_list:
+- type: use
+  target_id: astra-e-two-site-strong-source-threshold
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mincut-contact-and-source-benchmark.md#4-an-exact-six-vertex-physical-counterexample
+- type: use
+  target_id: astra-e-minimum-cut-contact-inclusion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mincut-contact-and-source-benchmark.md#4-an-exact-six-vertex-physical-counterexample
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mincut-contact-and-source-benchmark.md#3-what-the-stronger-source-benchmark-actually-requires-on-two-sites
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mincut-contact-and-source-benchmark.md#4-an-exact-six-vertex-physical-counterexample
+  note: Using F(w)≥Σ_iw_i(Gw)_i³ as an unconditional invariant on arbitrary looped ferromagnetic blocks or general parallel compositions.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

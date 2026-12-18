@@ -1,0 +1,17 @@
+id: u334-n9-microscopic-gaussian-cubic-score
+kind: conclusion
+title: The full microscopic Gaussian linear baseline has an exact finite cubic score
+claim: For a finite zero-field ferromagnet and diagonal Gaussian observation with rates r_i=b²N²rho_i, use H inner product N^(-2)sum rho_i g_i h_i, T(g)=b sum rho_i g_i sigma_i, covariance operator C and covariance vector v. WT5 gives the full linear predictor ell=Z_alpha(alpha(I+alpha C)^(-1)v) and Q=alpha<v,(I+alpha C)^(-1)v>. The two-term approximation has exact loss epsilon²=alpha^5<C²v,(I+alpha C)^(-1)C²v>. For Y=T(h), n=||h||²>0, the actual-variance Wick cubic has variance S_alpha=6(n/alpha)^3+18nu(n/alpha)²+9(m4−nu²)n/alpha+m6−6nu m4+9nu³ and residual correlation b_alpha=−A+alpha A0−alpha²A1. WT10 gives exact score gain b_alpha²/S_alpha−epsilon² and hence a complete-posterior lower bound. The cubic need not be orthogonal to the actual linear record; no posterior convergence or Gaussian prior is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md#3-exact-finite-cubic-gain-and-original-posterior-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weak-noise-transfer.md#2-a-finite-experiment-with-its-complete-linear-space
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-weak-noise-transfer.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

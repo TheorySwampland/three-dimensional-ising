@@ -1,0 +1,28 @@
+id: u338-history-surface-buffer-transfer
+kind: conclusion
+title: A surface-cost buffer removes only a small part of the full loss and response
+claim: For the original history source w, define D_{h,r}=V_h+B_r and θ_r=min{1,[|B_{r−1}|a_*+|S_r|F_*²]/V}, a_*=sup_xw_xF(x), |S_r|=4r²+2 for integer r≥1 (MB5–8). For the actual full-loss and outside-response kernels T∈{ℓ,ρ}, the history-averaged near part is at most min{1,2θ_r}G entrywise; hence |Tbar(u,v)−Tbar_r^far(u,v)|≤min{1,2θ_r}G(|u|,|v|) for fixed signed summable probes (MB12–14). In the original normalized Gaussian family, θ_{r,N}≤|B_{r−1}|/(c_GN³)+(4r²+2)/(c_eff N); any r_N=o(√N) gives vanishing error in the complete loss and response (MB20). The history law is unchanged.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md#3-full-physical-loss-and-outside-response-kernels
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md#2-a-surface-estimate-for-a-growing-buffer
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md#4-all-fixed-probes-including-signed-probes
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md#6-original-gaussian-scale-limits-and-remaining-mass
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-mesoscopic-history-buffer-batch-32.md
+relation_list:
+- type: use
+  target_id: u338-finite-shift-history-mass-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md#1-original-law-root-marginal-and-connected-visited-set
+  note: Uses BH/SP/HS’s original visited-point bound with the original root marginal; no query-count moment is introduced.
+- type: use
+  target_id: u338-pinned-prefix-quadratic-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md#6-original-gaussian-scale-limits-and-remaining-mass
+  note: MB18–19 explicitly adopt PB25–31’s Gaussian field maximum and effective-scale bounds.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

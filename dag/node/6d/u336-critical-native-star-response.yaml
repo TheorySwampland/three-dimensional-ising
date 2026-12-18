@@ -1,0 +1,25 @@
+id: u336-critical-native-star-response
+kind: conclusion
+title: 实际临界固定 old row 的有限星增强
+claim: CN23–27：对两个固定有限合法 perturbation，只在同一根有限入射边增强原强度时，每个 bounded Borel、反转不变且 pinned allocation 上递增的固定 old observable 期望不减；尤其适用于旧 countable native row 的递增测试。导数为两倍与当前 kernel 的 covariance，单边增量保留两个原 normalizer；不允许无限增强序列或无界总 tilt。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-critical-native/critical-native-covariance-and-star-response.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch32-review-critical-native.md
+relation_list:
+- type: use
+  target_id: u336-critical-native-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-critical-native/critical-native-covariance-and-star-response.md
+  note: CN §8 使用实际有限 tilt 下已识别的自由条件态。
+- type: use
+  target_id: u336-native-star-strengthening
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-critical-native/critical-native-covariance-and-star-response.md
+  note: CN §8 扩展 NQ 固定 old observable 星比较并保留其源归属。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

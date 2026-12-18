@@ -1,0 +1,70 @@
+id: base2-plane-mixed-source-contact-tail
+kind: conclusion
+title: Mixed bulk-plane source contact lower tail
+claim: |-
+  First keep the finite graph and clock of (66). Let \(u,g\ge0\) be deterministic nonzero sources, with \(g\) supported on the finite queried set \(\Pi\), and suppose \(C_{ug}:=C_H(u,g)>0\). Write \(V_u=C_H(u,u)\), \(V_g=C_H(g,g)\), and
+  \[
+  Q_{u,g}=\sum_{x,y}\frac{u_xg_yG_H(x,y)}{C_{ug}}P_H^{xy,0},
+  \qquad
+  A_{ug}=\frac{\sqrt{V_uV_g}}{C_{ug}}\ge1,
+  \qquad c_g=\frac{\sum_yg_y^2}{aV_g}.
+  \]
+  Only pairs of positive weight are included. Diagonal pairs retain the sourceless marked-root convention from (69). Let \(X=a|C_x\cap\Pi|\). Since the second marked endpoint belongs to \(\Pi\), \(X\ge a>0\), including for diagonal pairs.
+
+  \[
+  \boxed{
+  \begin{aligned}
+  E_{Q_{u,g}}e^{-tX}
+  &\le\min\!\left\{1,A_{ug}\sqrt{\frac{c_g}{c_g+t}}\right\},\\
+  Q_{u,g}(X\le\varepsilon)
+  &\le\min\!\left\{1,e A_{ug}\sqrt{\frac{c_g\varepsilon}{1+c_g\varepsilon}}\right\},\\
+  E_{Q_{u,g}}X^{-r}
+  &\le A_{ug}c_g^r\frac{\Gamma(1/2-r)}{\sqrt\pi},
+  \qquad 0<r<\tfrac12.
+  \end{aligned}}
+  \tag{74}
+  \]
+  The second line takes \(t=\varepsilon^{-1}\). For the third, integrate the first bound without its minimum against \(t^{r-1}/\Gamma(r)\); after \(t=c_gs\), the integral is the beta integral \(B(r,1/2-r)\). Neither the endpoint \(r=1/2\) nor any reciprocal moment of a bulk-bulk component is asserted.
+
+  For a uniform actual-critical example, use the selected radii, \(h=h_R\), \(a=a_R=(R+1)/\chi_R\), the plane \(\Pi_R\), and the positive block \(A_R^+\) in [plane clearing, (5)--(7)](plane-vacuum-clearing.md#actual-critical-contact-input). Take \(g=\mathbf1_{\Pi_R}\), and either \(u=\mathbf1_{A_R^+}\), or \(u_x=f(x/R)\) for one fixed nonzero nonnegative smooth function compactly supported in the interior of \(3e_1+[-1,1]^3\). Then
+  \[
+  \boxed{
+  V_u\asymp R^6h,\qquad V_g\asymp R^4h,
+  \qquad C_{ug}\asymp R^5h,
+  \qquad A_{ug}\le C_f,\qquad c_g\asymp1.
+  }
+  \tag{75}
+  \]
+
+  At each fixed \(R\), all source sums are finite. Their free-box covariances converge to the quantities in (75), so the comparisons hold uniformly on a sufficiently late tail of containing free boxes. The arbitrary-endpoint screen and complete-record passage proved after (73) apply to these mixed endpoint pairs as well. They pass (74), with the original infinite-state value \(a_R\) kept fixed. In particular, under the original infinite-volume mixed law,
+  \[
+  \boxed{
+  Q_{u,g}(a_RM_{\Pi_R}\le\varepsilon)\le C_f\sqrt\varepsilon,
+  \qquad
+  \sup_R E_{Q_{u,g}}(a_RM_{\Pi_R})^{-r}\le C_{f,r}
+  \quad(0<r<\tfrac12).
+  }
+  \tag{76}
+  \]
+  The supremum is over the sufficiently large selected radii. This excludes a zero atom in any weak limit of these mixed contact laws. It does not give a uniform estimate for a prescribed individual bulk endpoint: replacing \(u\) by a point source can make \(A_{ug}\) diverge.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#mixed-bulk-plane-source-contact-2026-10-08
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#mixed-source-contact-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-source-contact-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#mixed-bulk-plane-source-contact-2026-10-08
+  note: 采用 (69) 的 plane variance bound 与 covariance Cauchy–Schwarz。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#mixed-bulk-plane-source-contact-2026-10-08
+  note: SQ selected envelope 支付 A_ug 与 c_g 的 uniform comparisons。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

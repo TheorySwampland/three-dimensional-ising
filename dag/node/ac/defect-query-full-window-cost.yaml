@@ -1,0 +1,26 @@
+id: defect-query-full-window-cost
+kind: conclusion
+title: 原窗口保留损失占实际熵项的正比例
+claim: 在原四平滑源、归一化、完整自适应查询规则及热窗口不变时，F10–F11a 给出平均保留损失不小于实际熵项 S=(L+KL)/τ 的固定正比例；原阶梯上查询退款余项为两种保留均值的 o(1) 相对误差。补偿括号的符号及有用的上比例仍未建立。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md#fraction-of-the-actual-entropy-term
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-parity-intake-and-ordinary-site-gap.md#5-the-full-window-retained-loss-is-a-real-positive-fraction-in-its-own-law
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/full-window-retained-cost-independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md#fraction-of-the-actual-entropy-term
+  note: F9 明确采用完整记录熵恒等式与齐次退款比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/retained-plaquette-cost-floor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md#fraction-of-the-actual-entropy-term
+  note: F10 采用每条保留 plaquette 边的正成本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

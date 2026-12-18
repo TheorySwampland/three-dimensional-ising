@@ -1,0 +1,25 @@
+id: u336-hs-fixed-scalar-valley
+kind: conclusion
+title: 固定 scalar hierarchy 同时有大峰和零谷
+claim: HS1–18：构造单一规范化正完全单调序列，满足列明 IR、sliding/doubling、scalar denominator inequality、严格4/3增长与 bubble divergence，但 F_N/N³ᐟ² 的limsup∞、liminf0，且 NH_N/F_N 沿谷发散。只限列明 scalar 输入系统，未构造空间 covariance、Ising 或完整反射几何模型。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-fixed-hierarchy.md#5-peaks-valleys-and-failure-of-hardy-absorption
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch23-review-fixed-hierarchy.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-fixed-hierarchy.md
+  note: §1 明确将既有 two-mass family 机制拼接为单一 profile，解决固定 profile 的量词。
+- type: refer
+  target_id: u336-sl-susceptibility-amplitude
+  note: 本例不满足有限 limsup 前提，与 SL6 不冲突。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

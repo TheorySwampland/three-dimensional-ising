@@ -1,0 +1,23 @@
+id: astra-e-frozen-parity-curvature-thermal-guards
+kind: conclusion
+title: Frozen-parity response is neither thermal differentiation nor universally curved
+claim: For a single edge with tanh K=1/2 and unit source, Θ′(1)=1/18 while ∂_Kδ=1/3. Complete nonnegative-source mixtures give Θ″(1)=4/289>0 on the stated two-edge path and −11/18225<0 on the stated triangle. Thus neither convexity nor concavity is universal, and the endpoint derivative cannot be integrated using either presumed curvature sign.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#31-this-is-not-thermal-differentiation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#32-monotonicity-does-not-supply-universal-curvature
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#evidence
+  note: Independent spin/subset-convolution, parity/Bernoulli and total-2K-current constructions verify the response polynomial, pivotal counts, integral and finite guards exactly; all multiplicities are summed by parity classes, without cutoffs.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#2-the-positive-connection-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/frozen-parity-connection-flow.md#32-monotonicity-does-not-supply-universal-curvature
+  note: Replacing the frozen-base derivative by thermal differentiation or integrating its endpoint value using a universal convexity/concavity sign.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

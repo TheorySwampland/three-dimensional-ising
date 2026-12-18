@@ -1,0 +1,21 @@
+id: u334-finite-grid-rotation
+kind: conclusion
+title: 原始点核的全序列旋转接口
+claim: 额外使用每个 P∈K 的连续旋转不变性。对每个 K⊂⊂Conf_n，sup_{X∈K∩(aZ³)^n} sup_{R∈SO(3)}|u_{n,L}([RX]_a)−u_{n,L}(X)|→0，其中 [·]_a 为最近网格舍入。结论沿全 L→∞ 成立，不要求不同场子列的核相同，也不给关于 L 的收敛速率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lattice-continuity.md#7-原始点核的全序列旋转接口
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-lattice-continuity.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lattice-continuity.md#7-原始点核的全序列旋转接口
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

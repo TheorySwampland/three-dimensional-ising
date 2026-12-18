@@ -1,0 +1,77 @@
+id: base2-rooted-thermal-growth
+kind: conclusion
+title: Growth of the rooted thermal response
+claim: |-
+  Work in the actual infinite-volume free critical nearest-neighbor Ising state on \(\mathbb Z^3\). Assume explicitly
+  \[
+   c(1+|x|)^{-p}\le G(x)\le C(1+|x|)^{-p},
+   \qquad 1<p\le\frac32,\qquad \chi_R=R^{3-p}.
+   \tag{1}
+  \]
+  Write \(\Lambda_R=[-R,R]^3\cap\mathbb Z^3\), and count each unordered edge once. The inherited [fixed local-odd theorem](../../critical-3d-ising-conformal-limit/work/local-odd-projection.md) gives the direction-independent limits
+  \[
+   a_e=\lim_{|x|\to\infty}
+   \frac{\operatorname{Cov}_c(\sigma_0\sigma_x,\sigma_u\sigma_v)}{G(x)}
+   =\frac1{\beta_c}\mathbf E_c^{0\infty}n_e-G(u-v),
+   \qquad e=\{u,v\}.
+   \tag{2}
+  \]
+  Here \(\mathbf P_c^{0\infty}\) is the original single-current IIC with full integer counts. It is not a parity law or a current with an independent sourceless augmentation. Every limit defining (2) is taken with the edge fixed.
+
+  Set
+  \[
+   A(R)=\sum_{e\subset\Lambda_R}a_e,\qquad
+   \lambda_R=\frac{A(R)}{\chi_R},\qquad
+   Z_R=\frac1{\chi_R}\sum_{e\subset\Lambda_R}
+   [\sigma_u\sigma_v-G(u-v)].
+   \tag{3}
+  \]
+  The coefficient \(\lambda_R\) is exactly the fixed-observable spin-projection coefficient of \(\sigma_0Z_R\). For \(1<p<3/2\), there are constants \(c,C>0\) such that, for all sufficiently large \(R\),
+  \[
+   \boxed{
+   c\max\{R^{2-p},R^{3p-3}\}\le A(R)\le CR^{3-p},
+   \qquad
+   cR^{-\kappa_p}\le\lambda_R\le C,\qquad
+   \kappa_p=\min\{1,6-4p\}.
+   }
+   \tag{4}
+  \]
+  Also,
+  \[
+   \boxed{\displaystyle
+   \limsup_{R\to\infty}\frac{A(R)}{R^p}\ge c,
+   \quad\text{equivalently}\quad
+   \limsup_{R\to\infty}R^{3-2p}\lambda_R\ge c.
+   }
+   \tag{5}
+  \]
+  The new all-scale term \(R^{3p-3}\) improves the elementary gradient lower bound only when \(p>5/4\). Equation (5) is a subsequential lower bound, not an all-scale \(R^p\) bound. At the endpoint \(p=3/2\), the corresponding conclusion is
+  \[
+   \boxed{
+   A(R)\ge\frac{cR^{3/2}}{1+\log R},
+   \qquad \lambda_R\ge\frac c{1+\log R}.
+   }
+   \tag{6}
+  \]
+  The strict-\(p\) analytic consequence below also lower-bounds the actual response to fixed normalized heating and cooling. None of these estimates proves \(A(R)\asymp\chi_R\), a positive limit of \(\lambda_R\), energy-variance vanishing, or exclusion of a Gaussian spin limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#statement
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response-review.md
+relation_list:
+- type: use
+  target_id: base2-finite-four-spin-response
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#rooted-convolution
+  note: 取两个相同标记并按固定源先体积、后远源极限，得到式 (12)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/local-odd-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/rooted-thermal-response.md#statement
+  note: 固定局域奇量的全方向比极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,18 @@
+id: u332-e-degree-two-elimination-contact-subtraction
+kind: conclusion
+title: 度二消元的截肢公式保留接触减项
+claim: 将度二顶点 x 的自旋消元，令 H=G_RR 为剩余自旋的边缘协方差，c 为局部线性条件均值的系数列。对任意给定三源向量 D，原稿给出 Γ_R=H⁻¹D_R−cΓ_x。源不含 x 时 Γ_x=0；源含 x 时一般 Γ_x>0，即使边缘模型给出非负分量，也不能丢弃这个接触减项。度三非邻居关系 Γ_z=(τ_x/d)Q_xz 也只把问题转成逆协方差符号，未证明一般逐项 cone。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-dlr-four-point-amputation.md#42-消去度二顶点的直接归纳会出现一个减项
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-amputation-and-degree-four.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-amputation-root.md
+  note: 独审明确保留 Schur 消元的负接触项，未由正定性推出单个非对角符号。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

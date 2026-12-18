@@ -1,0 +1,22 @@
+id: u337-hg-two-aperture-influence-kernel
+kind: conclusion
+title: 两孔精确核与实际平面的统一条件影响
+claim: 令 Γ_r 从原格点删去除两个孔口外的平面点，Ξ(r)=〈τ₀τ_r〉_{Γ_r,0}，b(r)=tanh²β_c S_H(r)。则 Ξ(r)=tanh(β_c1_{|r|₁=1}+2 arctanh b(r))≤G((0,r))。固定其余任意平面模式后，实际平面单点条件 law 在另一点翻转时的 TV 差≤Ξ(r)；条件使用 canonical 核，不假定平面边缘是两体 Gibbs law。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#3-两孔比较核同一半空间二点函数的另一作用
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG12–HG15；对所有确定钉模式一致。
+relation_list:
+- type: use
+  target_id: u337-e-aperture-exact-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#3-两孔比较核同一半空间二点函数的另一作用
+  note: HG14 使用 AP 任意确定孔与钉模式的 canonical 条件核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

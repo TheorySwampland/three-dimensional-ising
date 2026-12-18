@@ -1,0 +1,24 @@
+id: u333-fi-nk-normal-cubic-inverse-stability
+kind: conclusion
+title: Tight inverse Gram norms in normal-ordered coefficient coordinates
+claim: For the same1<p<3/2 sparse masks, the finite-energy linear capG_B≥ηI and TC’s cubic Schur lower boundS_B≥c₃I imply rᵀΓ_B^(−1)r≤C_(η,c₃)(1+||K_B||op²)(||r₁||²+||r₃||²). Thus||Γ_B^(−1)||op is tight, with bad-mask probability≤C/(M−√6s₂)² forM>√6s₂. This is normal-ordered-coordinate probabilistic inverse stability, not a deterministic full raw-Gram bound or convergence of the complete cubic optimum.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md#8-a-usable-inverse-stability-consequence-of-the-finite-schur-lemma
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-normal-ordered-kernel.md
+relation_list:
+- type: use
+  target_id: u333-fi-nk-cross-gram-tightness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md#8-a-usable-inverse-stability-consequence-of-the-finite-schur-lemma
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/top-degree-coercivity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md#8-a-usable-inverse-stability-consequence-of-the-finite-schur-lemma
+  note: Uses the frozen TC cubic Schur-complement bound; changing raw cubics by linear terms preserves that complement.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,20 @@
+id: u333-o-historical-erasure-partition-identity
+kind: conclusion
+title: Historical erased pieces give the exact retained-core compensation identity
+claim: For finite graphs, freeze each erased piece at its erasure time. CP11 gives e^(C_k^B)=(1+t)^n_B Z_Bk(0)∏_(P∈P_k)Z_P(0)/Z_B0(0), with n_B=b(B₀)−b(B_k)−Σ_Pb(P). Later queries in an erased piece add no retained-core compensation and its later partition cannot replace the frozen one. On a cubic subgraph, κ_*n_B≤C_k^B≤log(1+t)n_B (CP12). This is an auxiliary-process identity, with no spatial or exponential-moment bound on the internal count.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md#6-what-the-partition-formula-becomes-under-consistent-erasure
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md
+relation_list:
+- type: use
+  target_id: u333-o-consistent-core-prefix-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md#6-what-the-partition-formula-becomes-under-consistent-erasure
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

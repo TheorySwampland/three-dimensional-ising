@@ -1,0 +1,24 @@
+id: u339-articulation-clock-response
+kind: conclusion
+title: 单关节点分支的非线性有效场与 clock 响应
+claim: 任意含环核心和单点附着含源分支，实际 log MGF 的偶/奇部分给核心非线性有效场。保留三次项得到 D_H=D_Γ(a)+4Σb_iF_Γ,a(i)-C₄，b_i≥0、不假定C₄符号；固定分支只变核心耦合时 C₄ 抵消。原 lattice 显式立方 GHS 分支项为O(1/N)，剩余正钉曲率加权量仍是未付正幅度输入。 后续 pinned-curvature 在该原分配范围证明此候选加权曲率仅 O(1/N)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/collective-clock-response.md#2-exact-source-reduction-at-single-attachment-vertices
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-collective-clock-response.md
+relation_list:
+- type: use
+  target_id: u339-binary-edge-fourth-gain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/collective-clock-response.md#2-exact-source-reduction-at-single-attachment-vertices
+  note: 原稿明确采用的前项或来源。
+- type: refer
+  target_id: u339-one-port-curvature-budget
+  note: 后续来源排除此前保留的 CCR9 正幅度目标；不否定有限恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

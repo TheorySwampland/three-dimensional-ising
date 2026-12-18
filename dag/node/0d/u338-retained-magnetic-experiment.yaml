@@ -1,0 +1,30 @@
+id: u338-retained-magnetic-experiment
+kind: conclusion
+title: Information retained by two source experiments on the actual grid
+claim: For summable source fields h,k, the relative-entropy loss under the actual grid observation is the average conditional relative entropy and lies between zero and B_r(h−k)/2. The same bound holds with h,k interchanged. For a finite source family, the full-minus-grid Fisher matrix is the actual tilted conditional covariance average and satisfies 0 ⪯ I_full−I_r ⪯ A. The retained score uses the tilted conditional mean; the error depends on the source difference. For T=P_rX and conditional Hessian budget A, Cov_{μ_θ}(X|T)≼(1+θᵀAθ)A pathwise (RE12). Consequently Fisher loss is bounded by that matrix, and the two-parameter entropy loss is at most ½(θ−η)ᵀA(θ−η)[1+max{θᵀAθ,ηᵀAη}] in either direction (RE14). This holds for all finite real parameter vectors; the extra term pays tilted conditional-mean variation inside one predictor value. Reconstruct from the actual tilted T=P_rX marginal using the original zero-field conditional law given T. If b=B_r(h), forward KL is ≤b/2+b²/32, reverse KL≤b/2 and TV≤√b/2 (RE19). The same full-grid kernel has both KL bounds b/2. A separate canonical predictor-only tilt has the explicit pressure and directed-KL costs RE20. All bounded tests of the full spin configuration are covered, while the actual T law remains unknown. For centered X,Z on one standard Borel space, with Z observed by U, assume Eexp(v·X)≤exp(vᵀVv/2) and Eexp(v·(X−Z))≤exp(vᵀEv/2). Then Fisher loss is ≤C₀e^{(3/2)θᵀVθ+18θᵀEθ}E and the common zero-field conditional kernel reconstructs both directed KL distances within ½C₀e^{(3/2)θᵀVθ+18θᵀEθ}θᵀEθ (RE44–45); RE44 gives the two-parameter source-difference bound. No conditional subgaussianity or independence is assumed. The original harmonic source map supplies the joint residual matrix E_ij=β_c^{-1}〈(a_i)_I,L_r^{-1}(a_j)_I〉 (RE46). For normalized Schwartz probes V≼C_fI and ||E||≤C_fr²/χ_L; the joint-Laplace theorem therefore preserves the whole bounded magnetic experiment whenever r²/χ_L→0. The same fixed-grid linear path preserves the squared physical source separation. Its budget differs from the nonlinear predictor’s potentially sharper χ_r/χ_L. On a fixed physical-scale interval and one fixed grid, the actual mixed physical/magnetic Fisher loss is at most Cq(1+Cq|θ|²)(|θdot|+|θ||tdot|)², q=χ_r/χ_R. The true source derivative and tilted conditional means are retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md#2-two-source-experiments-on-the-same-actual-grid
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md#3-compression-to-the-nonlinear-conditional-source-mean
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md#4-a-parameter-independent-reconstruction-of-the-spin-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md#101-general-concentration-transfer
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md#102-interface-with-the-original-harmonic-grid-construction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md#6-physical-source-motion-with-one-fixed-observation
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-magnetic-experiment-batch-07.md
+relation_list:
+- type: use
+  target_id: u338-grid-field-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md#1-original-state-and-the-conditional-hessian-budget
+  note: 采用真实格胞 DLR/DSS 条件 Hessian 预算。
+- type: use
+  target_id: u338-harmonic-grid-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md#10-a-linear-statistic-from-a-joint-laplace-residual-bound
+  note: 线性统计量的专门应用采用 harmonic residual Laplace 控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

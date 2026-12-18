@@ -1,0 +1,26 @@
+id: u337-m-iid-all-moment
+kind: conclusion
+title: 外部 iid 顶点稀释的全部偶矩与复变换比较
+claim: 先按 retention q 独立采样 D，再用每个环境各自归一化的 induced canonical free Ising law。0≤beta≤beta_c、非负可和源及每个 k≥1，annealed 2k 矩≤完整 homogeneous beta_eff=atanh(q^(1/3)tanh beta) 的 2k 矩≤(2k−1)!!V_eff^k。重复物理标签的 activity mask 保留；实/复 profile 的偶绝对矩可取绝对系数作期望上界；对实源另给整复平面变换预算。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#2-the-all-even-iid-comparison-with-repeated-activity-retained
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#3-fixed-source-limits-and-legitimate-absolute-coefficient-bounds
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-iid-dilution-field-collapse.md
+relation_list:
+- type: use
+  target_id: u3310-iid-variance-attenuation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#10-exact-source-use-and-mathematical-limits
+  note: 采用 IID2 六 half-edge / normalized tangent 构造并扩展至全部偶阶。
+- type: use
+  target_id: u337-m-lower-gaussian-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#2-the-all-even-iid-comparison-with-repeated-activity-retained
+  note: CDG6–9 / Defect WI 的 repeated-label Wick 输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u339-conditional-first-zero-order
+kind: conclusion
+title: First-zero transfer conditional on raw coupling order
+claim: Fix a finite nonnegative source on nested finite free graphs with only nonnegative added couplings, and write q=v/V∈(0,1]. If the raw first-zero order premise (RO) holds for this comparison, then y₁,+≤q^{−1/2}y₁,−; a smaller-law bound y₁,−≤T gives K_+≥12q²/T⁴. These conclusions pass through fixed-source free exhaustion under (RO) at every finite comparison. The premise remains required, including for the stated constant-depth critical-source application.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-order-transfer.md#what-a-valid-proof-of-raw-order-would-buy
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-zero-order-transfer.md
+relation_list:
+- type: use
+  target_id: u339-polynomial-zero-boundary-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-order-transfer.md#what-a-valid-proof-of-raw-order-would-buy
+  note: 原稿明确采用的前项或来源。
+- type: assume
+  target_id: u339-raw-first-zero-coupling-order-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-order-transfer.md#what-a-valid-proof-of-raw-order-would-buy
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

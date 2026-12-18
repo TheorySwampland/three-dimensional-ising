@@ -1,0 +1,25 @@
+id: defect-parity-remainder-moment
+kind: conclusion
+title: 高 replica remainder 的全阶矩与 actual-source transport
+claim: 0≤J≤β_c 的真实 ferromagnetic 背景，H_a 满足 ||H_a||_p≤Cp²||a||₂，允许 ℓ² completion；若 actual source lift density≤e^η，则 ||H_a||_{Lq(source)}≤C(q+η)²||a||₂，并将 score error/conditional variance 运到原 source law。原 critical window 得 O(R^{3/2}log²R) allowance。该 moment argument 不由 covariance 可和性自动推出，亦未推广到 signed 背景。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md#higher-replica-remainder-moments-and-actual-source-transport
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/replica-remainder-moment-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md#higher-replica-remainder-moments-and-actual-source-transport
+  note: 使用 allocation symmetrization 与四 pairing layer。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md#higher-replica-remainder-moments-and-actual-source-transport
+  note: actual source density ceiling 保持原正 Gram kernel 与 normalizer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

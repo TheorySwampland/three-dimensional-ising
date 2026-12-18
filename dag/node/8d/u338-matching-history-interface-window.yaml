@@ -1,0 +1,25 @@
+id: u338-matching-history-interface-window
+kind: conclusion
+title: A positive matching mean requires a history-interface window
+claim: For dominated nonnegative probes fixed with h before the vacuum label, the entire q-averaged matching cost obeys Mcal_K(f,g)≤min{C₀b(K)F_*^fF_*^g,81C₀W_fW_g/[θ(b(K)+1)]} (VI40). In the original Gaussian family n_N=N³/Γ_N, Mcal_{K_h}≤min{1,a₀b/n_N,B₀n_N/(b+1)} (VI42). Hence Mbar_N≥δ implies ν_N(δn_N/(4a₀)<b(K_h)<4B₀n_N/δ)≥δ/2 (VI44). The bound is conditional on a positive matching mean; the proved √Γ_N lower-tail scale does not pay this n_N-window or a positive source cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#9-a-necessary-window-in-the-history-interface-itself
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-vacuum-parity-interface-batch-39.md
+relation_list:
+- type: use
+  target_id: u338-vacuum-parity-interface-count
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#9-a-necessary-window-in-the-history-interface-itself
+  note: VI40 averages the PMB/PW cost envelope using VI6 and VI14.
+- type: use
+  target_id: u338-two-sided-parity-cost-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md#9-a-necessary-window-in-the-history-interface-itself
+  note: VI39 explicitly adopts the reviewed PMB/PW mixed matching bounds.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

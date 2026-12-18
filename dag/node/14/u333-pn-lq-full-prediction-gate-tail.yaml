@@ -1,0 +1,20 @@
+id: u333-pn-lq-full-prediction-gate-tail
+kind: conclusion
+title: Every fixed q greater than one has an actual full-pool energy bound
+claim: For any original pre-color j≥0 with A_q=||j||_q<∞, fixed finite q>1 and v=q/(q−1), retain the same selected nonlinear predictor, complete record and original Gaussian pool. Let s=Var_Bρ+δ and use LQP12’s explicit Ψ_u(s)={s[1+(2log(A_u*/s))^(u−1)]}^(1/u), Ψ_u(0)=0, A_u*=2+2^(ceil(u+1)+1)ceil(u+1)!, D_u=[1+2√2(3/2)^(1/u)]². At the observer-measurable gate X=W_E/λ≤L, energy E_(j,L)≤α²L²A_qD_(2v)Ψ_(2v)(s)². The full-energy difference is at most T_q(A_q,ε_L), where ε_L=E[j1_(X>L)]≤A_q min(1,(K₂/L)²)^(1/v), T_q(A,ε)=16v²ε[ℓ²+2ℓ+2], ℓ=log(2^(1/v)A/ε). Zero masses use the stated zero convention. LQP21 takes the infimum of these two paid terms over L. Since K₂≤√2/p_D at every real critical Gaussian scale, bounded A_q and α give full-energy decay when s→0. Normalized decay retains A_q/m; dividing by α² retains the tail cost. No q=1 endpoint is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-lq-selection-and-whole-pool-prediction.md#4-every-q1-actual-pool-gate-actual-tail-and-ungated-energy
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-lq-selection-and-whole-pool-prediction.md#1-exact-experiment-target-and-costs
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-lq-selection-and-whole-pool-prediction.md#2-the-original-conditional-posterior-calculations-still-apply-to-this-j
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-lq-selection-and-whole-pool-prediction.md#3-source-biased-moments-with-explicit-constants
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-lq-selection-and-whole-pool-prediction.md
+  note: Complete independent review of LQP1–34, actual posterior, norm, tail and record-family costs; PASS with zero mandatory changes, blockers or proof repairs.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

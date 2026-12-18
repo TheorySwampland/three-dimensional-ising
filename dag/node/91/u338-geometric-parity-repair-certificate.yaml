@@ -1,0 +1,23 @@
+id: u338-geometric-parity-repair-certificate
+kind: conclusion
+title: Actual retained-edge parity repair gives a full-response lower certificate
+claim: For H=E∖K and feasible even A, define g_A^H(ω;w)=inf_{F⊂H finite, ∂F=A}[S_w^H(ω∪F)−S_w^H(ω)], with zero for infeasible labels (GR7). Equivalently it is the least increase over every ordered upper configuration satisfying parity (GR9–10), not an optimal transport law. Cov_{φ_H}(S_w^H,I_A)≥g_A φ_Hg_A^H (GR14). With the actual independent vacuum label and fresh deleted FK law, P_K=∑_Bq_K(B)φ_Hg_{∂B}^H satisfies Mcal_K≤P_K≤R_K≤L_K≤V_E (GR15–16). Original-history and dominated far-source averages preserve this inequality without a query-count moment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md#3-conditional-covariance-and-the-full-vacuum-average
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md#2-repair-by-actual-retained-edges
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md#7-original-histories-source-envelopes-and-the-remaining-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-geometric-parity-repair-response-batch-42.md
+relation_list:
+- type: use
+  target_id: u338-vacuum-parity-conditioned-outside-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md#1-result-and-the-law-it-preserves
+  note: GR4 adopts the exact PM mixture, true vacuum marginal and canonical fixed-K passage.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

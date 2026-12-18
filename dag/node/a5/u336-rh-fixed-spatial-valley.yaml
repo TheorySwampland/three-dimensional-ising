@@ -1,0 +1,30 @@
+id: u336-rh-fixed-spatial-valley
+kind: conclusion
+title: 完整反射数值泛函仍允许辅助空间 covariance 尺度谷
+claim: RH1–4：单一 massive lattice Green hierarchy 有实际 Gaussian law、coordinate site/bond RP、MMS、列明 Fourier/IR 性质，并使完整 native DCP 数值反射泛函全尺度有正下界，但χ_G/R³ᐟ² 的limsup∞、liminf0；亦有严格4/3与强 bubble growth。sign field 为 bounded associated full-pattern-support RP law，保留列明对应性质，未声称全部 Fourier 单调。无 nearest-neighbor Gibbs/current switching 等，故非 Ising 反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-spatial-reflected-hierarchy.md#1-statement-exact-geometry-and-scope
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-spatial-reflected-hierarchy.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-hs-fixed-scalar-valley
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-spatial-reflected-hierarchy.md
+  note: §1、§8 明确采用 HS 固定 hierarchy 的尺度与峰谷 bookkeeping，补实际 lattice kernel 反射差。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-spectral-endpoint.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-spatial-reflected-hierarchy.md
+  note: RH §7/§9明确采用SC的Gaussian/sign law与resolvent RP、heat-kernel MMS构造，hierarchy另由HS提供。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-reflected-flux.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-spatial-reflected-hierarchy.md
+  note: RH §9采用RF的精确native reflected geometry；不将其实际Ising等价定理施于辅助field。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,24 @@
+id: u333-fi-latent-smooth-sufficiency
+kind: conclusion
+title: Finite smooth noisy-record sufficiency for bounded Lipschitz targets
+claim: Under LP7 and the fixed-profile condition LP8, the squared projection loss from the full record to the finite noisy coarsening is at most $2E_p d_{\rm BL}(\mathcal P_R,\mathcal N_R)^2+2C\alpha e_J+2\epsilon^2\alpha B_0/c_J$, uniformly over the unit bounded-Lipschitz class. First take the scale limsup along the stated Binder-vanishing SQ subsequence, then $\epsilon\downarrow0$ at fixed $J$, then $J\to\infty$. This proves LP10 with exactly the declared order; no fixed decoder independent of $R$ or preidentified limiting covariance is inserted. The targets have v_i^a=w_iφ_a(i/R) for fixed bounded Lipschitz profiles, at a fixed allowed positive small strength. There is one countable C_c^∞ observation family independent of the scale, and the conclusion covers the complete posterior energy of every unit bounded-Lipschitz target function against its finite noisy coordinates. It does not establish the separated-plane CP17, erasure-posterior sufficiency or a unique field limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/latent-posterior-weak-comparison.md#7-finite-smooth-noisy-record-sufficiency-for-all-bounded-lipschitz-targets
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-latent-posterior-weak-comparison.md
+relation_list:
+- type: use
+  target_id: u333-fi-latent-weak-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/latent-posterior-weak-comparison.md#7-finite-smooth-noisy-record-sufficiency-for-all-bounded-lipschitz-targets
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/latent-posterior-weak-comparison.md#8-ordered-limits-dependencies-and-remaining-boundaries
+  note: LC 空间线性紧性；§6 明证固定 profile 延伸。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

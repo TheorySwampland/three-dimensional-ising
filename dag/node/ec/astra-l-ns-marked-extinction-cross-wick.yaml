@@ -1,0 +1,25 @@
+id: astra-l-ns-marked-extinction-cross-wick
+kind: conclusion
+title: The marked cross-Wick extinction measure
+claim: For the four-mark extinction measures, ME11 gives 0≤ν_2≤D/2, ν_1=Ξ−D+ν_2 and D/2≤Ξ−ν_1≤D, where Ξ(abxy)=π(a,x)π(b,y)+π(a,y)π(b,x) has mass two. The variation mass ||Ξ−ν_1||=2δ−Eℓ lies in [δ,2δ]. Domination is only for the four-mark marginal, with history averaged out; it does not replace the actual capture law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md#3-the-exact-marked-finite-measure
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p23-marked-island.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-two-color-extinction-balance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md#3-the-exact-marked-finite-measure
+  note: ME4 逐 target pair telescope SE 灭绝公式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md#3-the-exact-marked-finite-measure
+  note: ME6–7 使用同原完整 component 的 coefficientwise deletion identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

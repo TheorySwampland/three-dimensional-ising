@@ -1,0 +1,22 @@
+id: u332-l-vacuum-two-edge-cut
+kind: conclusion
+title: Distinct-edge covariance as a vacuum two-edge-cut probability
+claim: 'On a finite zero-field graph with arbitrary finite positive couplings, for distinct edges e={a,b} and f={c,d}, let P_ef={N_e=N_f=1, c not connected to d in N−1_e−1_f} under two independent sourceless currents on the same graph. Then j_e j_f Cov_j(τ_e,τ_f)=P_j^(empty,empty)(P_ef)/2 (ABP12). Shared endpoints are allowed. The diagonal is a different identity: Var_j(τ_e)=P_j^(empty,empty)(a not connected to b) (ABP13); ABP12 is never used with e=f. Substitution in the original NBB formula gives the exact nonnegative fee integral, retaining its shared-edge diagonal contribution. The infinite-volume assertion is a numerical limit of finite-graph event probabilities, not an identification with a newly defined infinite global cut event.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-boundary-parity-completion.md#5-the-exact-distinct-edge-covariance-as-a-vacuum-two-edge-cut-probability
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-boundary-parity-completion.md#6-exact-substitution-in-nbb-including-common-edges
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-actual-boundary-parity-completion.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-boundary-parity-completion.md#5-the-exact-distinct-edge-covariance-as-a-vacuum-two-edge-cut-probability
+  note: 采用 NBB7–10 的实际插值及固定外体积极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

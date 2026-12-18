@@ -1,0 +1,25 @@
+id: u3310-annulus-source-propagator-gain
+kind: conclusion
+title: The complete SCT source pairing gains the reflected propagator
+claim: Assume G(x,y)≤C_G(1+‖x−y‖∞)⁻²Δ and b_a=c_Φa^{3−Δ}, 1/2<Δ<1. For the actual six separating planes, the reflected source pairing is O(R⁻²Δ). The complete source-dependent SK response is bounded by CΣ_γC_{a,θγ}(ρ)J_{a,4}(H^γ); coefficient size A_R and spatial gradient size A_R/R give Ca⁻¹ᐟ²R^{1/2−2Δ}A_R. The negative mesh power remains at every fixed R.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#4-the-complete-nonseparable-sk-response-gains-the-same-propagator
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-physical-sct-source-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#4-the-complete-nonseparable-sk-response-gains-the-same-propagator
+  note: AN14–17 use exactly SK's source Fourier expansion and source Sobolev count.
+- type: use
+  target_id: u3310-annulus-two-crossing-source-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#4-the-complete-nonseparable-sk-response-gains-the-same-propagator
+  note: AN15 uses the centered two-field OS estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

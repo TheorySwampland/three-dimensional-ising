@@ -1,0 +1,24 @@
+id: u338-periodic-schur-contact
+kind: conclusion
+title: Covariance comparison for the actual periodic coarse field
+claim: For the actual period-seven coarse observable U_N and fixed real Schwartz probes, |Cov(M_N(f),M_N(g))−Cov(U_N(f),U_N(g))| ≤ C_{f,g}N³. With the common original normalizer, the error is at most C/χ_ceil N. The estimate controls each fixed finite covariance matrix, but neither sign of the full covariance difference is asserted. The conditional residual is projection onto all square-integrable trace functions and is not replaced by the larger residual from linear regression onto retained spins. For the actual period-seven star relocation source, Var(M_{d_N(f)})≤C_fN, while its covariance with M_N(g) is O(N³) and two relocation sources have covariance O(N) (PC16–18). The proof retains the zero-frequency second-order cancellation and all six nonzero aliases. Absolute coefficient envelopes lose this improvement; no critical exponent or Riesz asymptotic is assumed. For the true trace-conditional residual, γ=(1/7)∑_{z∈S}E(R₀R_z) is exponentially summable and γ≥(6/7)sech²(6β_c)>0. Its common-cell covariance is γN³∫fg+O(N) (PC28–29), and the N^{-3/2} residual has covariance γ∫fg+O(N^{-2}). It is exactly orthogonal to trace functions and asymptotically uncorrelated with the normalized original field (PC34); neither statement proves independence or a Gaussian residual law. Every fixed log-scale derivative of the original-minus-coarse covariance is O(N³) (PC36). For their own-variance Gaussian normalizers, B/A→1 and all fixed logarithmic normalizer/speed differences are O(χ_N^{-1}), hence integrable in log scale (PC39–41). Thus A(N)/N^κ and B(N)/N^κ have the same positive limiting amplitude iff the coarse centered speed primitive converges (PC42). No Ising or Lee–Yang property of the nonlinear coarse field is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/periodic-schur-comparison-batch-12.md#4-covariance-comparison-for-the-one-actual-coarse-field
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/periodic-schur-comparison-batch-12.md#3-signed-relocation-has-variance-of-order-n
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/periodic-schur-comparison-batch-12.md#5-the-conditional-residual-has-a-strictly-positive-contact-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/periodic-schur-comparison-batch-12.md#6-gaussian-scale-derivatives-and-the-existing-amplitude-criterion
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-periodic-schur-comparison-batch-12.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-decimation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/periodic-schur-comparison-batch-12.md#1-original-model-adopted-results-and-the-exact-coarse-observable
+  note: 完整采用 PD1–PD29 指定周期星、原条件混合律与 degree-five 路径预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

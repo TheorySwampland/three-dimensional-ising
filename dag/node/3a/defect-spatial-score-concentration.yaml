@@ -1,0 +1,29 @@
+id: defect-spatial-score-concentration
+kind: conclusion
+title: 任意边支持的空间能量行列式集中界
+claim: 实际 |κe|≤βc 的 canonical 有符号态、任意有限实边系数 d（允许共端点），标记端点 Gram 矩阵 P(d) 给 |λ|r<1 时 log E exp(λX_d)≤(1/2)∑_{n≥2}|λ|^n TrP^n/n≤H²λ²/[4(1−|λ|r)]。H,r≤C||d||_(3/2)；尾界 2e^-t 的阈值为 H√t+rt，任意熵 h 改律的均值移动≤H√h+rh。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md#endpoint-kernel
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/spatial-score-concentration-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md#endpoint-kernel
+  note: 重复端点系数一比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md#endpoint-kernel
+  note: 继承非负矩阵 Riccati 比较机制。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/local-vacuum-entropy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md#endpoint-kernel
+  note: 离散 potential 估计使用 maximal 估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

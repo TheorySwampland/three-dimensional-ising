@@ -1,0 +1,25 @@
+id: u3310-actual-spin-record-budget
+kind: conclusion
+title: Actual spin records have a squared-attachment prediction budget
+claim: In a deterministic downward free state under the original-mesh bump premise, conditioning on a finite true spin record S gives field prediction energy at most Σ_{u∈S}h(u)²≤Cq_a²|S|; the same budget controls Lipschitz whole-field prediction variance. For an independent-seed policy observing only past true-spin answers, the full stopped transcript has budget EΣ_{i≤T}h(U_i)²≤Cq_a²ET, including the stopping decision.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-transfer-response.md#3-the-original-critical-mesh-and-downward-states
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-transfer-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-pinning-field-coupling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-transfer-response.md
+  note: FT10–11使用MI/DS同一单附件和固定空间。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-transfer-response.md#1-finite-graph-and-the-primary-boundary-inequality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-transfer-response.md
+  note: 原稿明确采用DSS边界影响定理，定位该稿的输入范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

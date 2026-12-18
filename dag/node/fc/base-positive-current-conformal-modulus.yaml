@@ -1,0 +1,29 @@
+id: base-positive-current-conformal-modulus
+kind: conclusion
+title: 一个正体探针亏损控制全固定阶共形响应
+claim: 在欧氏且完整尺度协变、无接触 Riesz 协方差的既存原 Ising 场前提下，固定四个正分数 Poisson 核体探针的归一化四阶亏损 δ 对每个固定阶数 n 和分离紧集 K 给 |KS_n|/G_n≤C_{K,n}δlog^{13}(e/δ)。δ=0 按零解释；固定非零 δ 不迫使缺陷消失，常数不对阶数、碰撞或体点趋边界一致。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#one-bulk-value-controls-the-boundary-response
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-quantitative-separated-analyticity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#setting
+  note: 采用共同复邻域与解析界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/coulomb-probe-modulus.md#every-mixed-moment-and-characteristic-function
+  evidence_location: research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#setting
+  note: 采用全阶 Ising Wick 亏损比较。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#setting
+  evidence_location: research/critical-3d-ising-conformal-limit/work/conformal-response-bound.md#setting
+  note: 欧氏、完整尺度协变及 Riesz 协方差仍为条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

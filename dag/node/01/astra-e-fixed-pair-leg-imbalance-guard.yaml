@@ -1,0 +1,22 @@
+id: astra-e-fixed-pair-leg-imbalance-guard
+kind: conclusion
+title: A fixed-pair visit bound cannot discard the two-leg imbalance
+claim: On the free path 0–1–2–3 with tanh K=t and fixed cd=(0,3), both inner vertices belong to the augmented component with probability one. Replacing the oriented two-visit expression by 2G(x,y)√(u_xv_xu_yv_y)/G(c,d) gives 2t, equal to 10/13<1 at t=5/13. The fixed cd law also differs from the rank-one source mixture δ_c+δ_d.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#7-verification-boundary
+  note: Independent exact spin/current calculations check fixed endpoint channels, repeated labels, zero couplings, conditional avoidance, two oriented visits and capacity trials; rational spectral-floor tests cover parameter arithmetic, not the infinite spectral input.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths
+  note: Discarding the two distinct covariance legs or replacing prescribed endpoints by their rank-one source mixture in the visit-capacity estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u3310-shear-surface-source-cost
+kind: conclusion
+title: The actual shear source cost has a surface-exponential bound
+claim: For integer L≥1 and the exact SSH plaquette, source space and single-vacuum HT boundary law, c_L(V,x)≤exp(2βb_L)tanh(β)^{−t_L}, with b_L=72L²−72L+20 and t_L=48L²+16L+15. The bound is uniform in outer volume, source dimension, signs, redundancies and small positive Gram eigenvalues, for both legal coordinate site and bond reflections. It improves the volume-exponential sufficient bound but gives no polynomial cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/folded-source-next.md#1-the-new-estimates-and-their-scope
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch24-folded-source-review.md
+relation_list:
+- type: use
+  target_id: u3310-shear-os-quotient-source-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/folded-source-next.md#1-the-new-estimates-and-their-scope
+  note: The object and exact source quotient are SSH17; this manuscript improves SSH27's bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

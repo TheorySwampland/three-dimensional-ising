@@ -1,0 +1,35 @@
+id: u333-uht-high-load-consequence
+kind: conclusion
+title: High-load consequences of a hypothetical score
+claim: For the true cut-incidence load a_R(K)=λ_R⁻¹∑_(e∈∂_E K)F_(Z³\K)(u_e), retaining repeated outside endpoints, put T_R(ℓ)={a_R>ℓ}, b_R(ℓ)=b₀ℓ²(1+log R)²/R and D_R(ℓ)=[C_R(whole)−b_R(ℓ)]_+. UHT18 gives μ_R(T_R)≥D_R²/(A₁τ_R⁴), ν_R(T_R)≥D_R²/(A₂τ_R⁶), and P_R(T_R)≥D_R⁴/(9A₂²L_Rτ_R¹²). If a stipulated admissible family has liminf C_R(whole)≥c_*>0 over real R and deterministic ℓ_R=o(√R/(1+log R)), UHT19 gives the corresponding scaled liminf lower bounds. These are scaled lower bounds; they do not give uniform positive ordinary probability or unweighted selected mass, and the positive score has not been proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#5-high-load-consequences-of-a-hypothetical-score
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/review/complete-independent-review.md#1-整篇裁决与范围
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author-acceptance/actual-author-response.md#decision-and-exact-objects
+  note: The single complete nonauthor review covers UHT1–22 and all unnumbered claims of UHT-v1; its PASS is limited to the stated uncapped mass/probability costs and conditional tail consequences. It does not establish any positive score or unpaid tail rate.
+relation_list:
+- type: use
+  target_id: u333-uht-weighted-mass-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#5-high-load-consequences-of-a-hypothetical-score
+  note: UHT18 applies both UHT6 mass inequalities to the target-blind high-load event.
+- type: use
+  target_id: u333-uht-target-blind-probability-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#5-high-load-consequences-of-a-hypothetical-score
+  note: UHT18 applies UHT7 to T_R(ℓ); the load is target-blind even though the complete record and j may contain x,y.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/author/uncapped-original-boundary-load.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#5-high-load-consequences-of-a-hypothetical-score
+  note: ULB7 supplies C_R(a_R≤ℓ)≤b₀ℓ²(1+log R)²/R in the already uncapped j≤ξ class.
+- type: assume
+  target_id: u333-uht-positive-score-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#5-high-load-consequences-of-a-hypothetical-score
+  note: Only the scaled liminf consequences UHT19 assume a positive all-real coalescence score floor; the fixed-R inequalities UHT18 do not.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

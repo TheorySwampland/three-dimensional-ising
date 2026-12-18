@@ -1,0 +1,50 @@
+id: base2-matched-cubic-budget
+kind: conclusion
+title: Exact cancellation in the matched cubic budget
+claim: |-
+  Let \(B_t=K R_t^{-1}\). The full optimal linear predictor of \(X\) is \(\sqrt t K R_t^{-1}Y_t\). Orthogonal projection gives the exact positive-semidefinite nonlinear prediction deficit
+
+  \[
+  \Sigma_t
+  =E\big[(m_t-\sqrt t K R_t^{-1}Y_t)
+  (m_t-\sqrt t K R_t^{-1}Y_t)^{\mathsf T}\big]
+  =B_t-E D_t.
+  \tag{4}
+  \]
+
+  Write the whitened matched density and its score as
+
+  \[
+  h_t(z)=\frac{dP_t}{dQ_t}(R_t^{1/2}z),\qquad
+  s_t(z)=\nabla\log h_t(z)
+  =\sqrt t R_t^{1/2}m_t(R_t^{1/2}z)-tKz.
+  \tag{5}
+
+  \[
+  \boxed{J_t\le t^3B_3,\qquad
+  0\le\mathcal E(t)\le t^3B_3/6.}
+  \tag{7}
+  \]
+
+  No smallness condition on \(t\kappa\) is used. These estimates pass to a fixed finite observed marginal of the specified infinite-volume free state by fixed-support free-box exhaustion.
+
+  Uniform operator-norm and cubic-trace budgets give, for some exponent r>1, uniform W^(1,r) bounds for the matched likelihood and for source-marked likelihoods with uniformly bounded fourth source moment. At the natural plane scale, the covariance envelope supplies the sufficient cubic range Δ<2/3; necessity for matched approximation is not claimed. Whitening preserves the original diagonal Gaussian channel and its actual Ising posterior.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md#exact-cancellation
+- research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md#rényi-and-sobolev-consequence
+- research/critical-3d-ising-conformal-limit-2/msg/matched-reference.md#finding
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md#exact-cancellation
+  note: 采用真实输出 LSI 及 Herbst/熵 tilt 推导
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

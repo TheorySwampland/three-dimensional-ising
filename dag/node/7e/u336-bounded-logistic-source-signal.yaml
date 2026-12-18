@@ -1,0 +1,21 @@
+id: u336-bounded-logistic-source-signal
+kind: conclusion
+title: Uniform lower signal for the bounded logistic observation
+claim: For the original nonnegative Ising source and source-aligned statistic T=Σ_i u_i²s_iq_i/√A, assume A>0 and D_u(G∘G)D_u≼I. Original allocation FKG gives the nonnegative tail B(s)=E[d1_{T>s}] and the representation E[dH(T)]=2∫₀∞H′(s)B(s)ds. The logistic signal satisfies b_θ≥θ(1−3θ²)√A. At θ=1/3, b_{1/3}≥2√A/9, the f/g-output total variation distance is at least 2√A/9, and the source-to-base χ² information is at least 4A/81. These bounds have no source-volume or observation-dimension loss. The observed common mode is exactly one, and Cov(f,g|Y=y)=b_theta²−delta (LD6,LD11); the required source-specific sign is unpaid. The legal one-coordinate alternative has certificate lambda² sum_i pi_i s_i²<=delta; pi_i proportional to u_i² gives lambda²A/sum_i u_i² (LD21–22). The fixed-window identities pass to the actual critical state and fixed nonnegative summable sources.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/low-dimensional-allocation-observation.md#3-a-uniform-lower-bound-for-the-logistic-source-signal
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/low-dimensional-allocation-observation-review.md
+relation_list:
+- type: use
+  target_id: u336-directional-allocation-laplace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/low-dimensional-allocation-observation.md
+  note: LD4 使用全阶系数比较中的第三系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u337-wc-smooth-output-and-prediction-scale
+kind: conclusion
+title: H2 alone gives the matching ordinary prediction scale at every strength
+claim: For fixed nonzero nonnegative Schwartz f and compact smooth nonzero nonnegative plane h, observe a set containing h’s lattice support. The exact compression is O_a(h)=√λ_aT_a(h)+W_a(h), with independent Gaussian W_a of variance a²Σh(az)². Under H2 alone, for all sufficiently small real meshes and every t_a≥0, c_f,h λ_a/(1+λ_a)≤E[E(U_a(f)|Y_Ka)²]≤C_f min{1,λ_a}. These are ordinary source-information bounds, compatible with Gaussian fields; they do not prove full recovery or positive nonlinear excess.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#7-exact-smooth-output-interface-and-what-a-lower-bound-means
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC32–WC36 and WC52–WC54; all strengths at each sufficiently small mesh.
+relation_list:
+- type: use
+  target_id: u337-e-bulk-to-directional-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#closing-the-two-point-input-using-h2-alone
+  note: WC52–WC54 explicitly use BS Theorem BS3 and BS16; BS4 and a bulk law limit are not required.
+- type: use
+  target_id: u337-wc-subscale-source-experiment-collapse
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#7-exact-smooth-output-interface-and-what-a-lower-bound-means
+  note: WC54 combines the complete-plane upper information bound with a fixed smooth-output projection.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

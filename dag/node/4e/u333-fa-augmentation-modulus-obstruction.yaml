@@ -1,0 +1,25 @@
+id: u333-fa-augmentation-modulus-obstruction
+kind: conclusion
+title: Vanishing augmentation gains with fixed root parameters
+claim: For any 0<t₀<g_*<1, the finite ferromagnetic network family in §5 has full root correlation g≡g_* and actual root-edge parameter tanh J_uw≡t₀, while α_u,α_w→0 and (−δ_u/q_u)_+→g_*²(1−g_*²)/(1+g_*²)>0 (27). The family rules out a uniform modulus for |Ω_w−Ω_u| using only the two gains and these root parameters, as well as any function of the pair of gains vanishing at (0,0). Pendant source paths may move the three ports to arbitrary distances without changing these quantities. A separate construction gives uniform J (including J=β_c) on finite induced three-dimensional thin domains, where the full root correlation tends to a fixed value. That construction does not hold both root parameters exactly fixed as in the nonuniform network family. These thin domains do not satisfy the original full-lattice per-port displacement-ratio inputs, so they are not counterexamples to the actual infinite critical conclusion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-only-modulus-obstruction.md#5-fixed-full-correlation-and-fixed-actual-root-edge
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-augmentation-only-modulus-obstruction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/rooted-multiplicity-covariance-sign.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-only-modulus-obstruction.md#5-fixed-full-correlation-and-fixed-actual-root-edge
+  note: 原五环完整源规范和 parity 连接公式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-only-modulus-obstruction.md#5-fixed-full-correlation-and-fixed-actual-root-edge
+  note: 两方向 augmentation 非负及精确源变动身份。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

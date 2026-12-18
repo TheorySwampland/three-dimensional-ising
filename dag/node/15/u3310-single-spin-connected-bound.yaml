@@ -1,0 +1,25 @@
+id: u3310-single-spin-connected-bound
+kind: conclusion
+title: All fixed one-spin connected blocks are smooth and small
+claim: Under the original-mesh positive-bump premise M0, for every fixed odd external degree and fixed derivative order m, the smooth one-spin connected block obeys sup_z max_{|α|≤m}|∂^ατ_{a,I}(z)|≤Ca³/|b_a| times the source seminorms. Every unit lattice difference gains a factor a. The adopted translation-box argument removes MMS from the core SC9–SC27 estimate, on sufficiently small original meshes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md#proposition-sc-a-all-fixed-one-spin-connected-blocks-are-smooth-and-small
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shell-cancellation-response.md
+relation_list:
+- type: use
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md
+  note: SC13使用§3有限图Ising配对界与矩转移。
+- type: use
+  target_id: u3310-two-leg-wick-suppression
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md
+  note: §9明确采用WM3–7平移盒协方差证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

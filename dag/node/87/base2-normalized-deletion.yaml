@@ -1,0 +1,49 @@
+id: base2-normalized-deletion
+kind: conclusion
+title: One actual deletion
+claim: |-
+  Applying (5) to (3) proves the cross-source normalized estimate
+  \[
+  \boxed{
+  E_{Q_{w,H}}q_h(H\setminus K)
+  \le\min\{1,\Omega(d,\varepsilon_{w,h})\}
+  \le\min\{1,\Omega(d,\sqrt{q_w(H)d})\}.
+  }
+  \tag{6}
+  \]
+  The monotonicity of \(\Omega\) in its nonnegative arguments justifies the second inequality. If \(d=0\), the left side is zero directly from annealed contraction and the extinction convention.
+
+  For the same deletion and observing source, put \(\delta=q_w(H)\). The exact one-deletion identity gives \(\varepsilon_{w,w}=\delta\), so
+  \[
+  \boxed{
+  E_{Q_{w,H}}q_w(H\setminus K)
+  \le\min\left\{1,\frac{3+\sqrt5}{2}\,\delta\right\}.
+  }
+  \tag{7}
+  \]
+  The scalar equality construction has \(v=(\sqrt5-1)/2\) on its \(q=1\) event. This explains the constant, without claiming that the construction is a current-component law.
+
+  For the actual successive deletion history, with q_j=D_w(A_j)/(2V_w(A_j)²) and extinct sources assigned zero, E max_(0≤j≤m)q_j≤min{1,δ[1+min(m,log(1/δ))]+2mδ}, with the entire bound read as zero at δ=0. Hence δ_N→0 and m_Nδ_N→0 control the changing-normalization defect throughout the history. Critical passage fixes source scale and finite step count before free exhaustion; it gives finite-box limsup and subsequential conditional-moment-law conclusions, without uniqueness on an arbitrary infinite punctured domain.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#one-actual-deletion
+- research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#actual-deletion-history
+- research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#prescribed-critical-state-and-scope
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#actual-deletion-history
+  note: 原不归一化亏损超鞅与 2mδ 方差预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/normalized-deletion-defect.md#finite-law
+  note: 实际两源删除恒等式与第四累积量 Cauchy–Schwarz。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

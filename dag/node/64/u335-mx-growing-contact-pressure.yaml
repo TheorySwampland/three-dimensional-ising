@@ -1,0 +1,22 @@
+id: u335-mx-growing-contact-pressure
+kind: conclusion
+title: 增长实倾斜窗口的相对接触压强
+claim: 对原无迹源的真实 ν_N^(t,λ)，任意确定 T_N≥1、T_N=o(N³/²) 都满足 sup_(|t|,|λ|≤T_N)|Δ₁,N/λ²−χ₁/2|→0 及 sup|νI₁,N/λ−χ₁|→0，在 λ=0 连续延拓。该结论是相对二次渐近，不控制剩余预测压强或增长参数下创新的完整方差。真实奇边缘的小多体预测倾斜在该窗口最终具有 FKG 正关联。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-response.md#2-直接实微分改进接触压强并容许增长参数
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-16.md#6-独立审查有限校准与保留的失败边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-review.md
+relation_list:
+- type: use
+  target_id: u335-mt-weak-multibody-dlr
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-response.md#1-原对象与采用范围
+  note: MX5 采用 MT8–12 的真实弱多体扰动比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

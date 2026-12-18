@@ -1,0 +1,28 @@
+id: u332-l-boundary-contact-head-calibration
+kind: conclusion
+title: Boundary contacts lower-bound the exact head and upper-bound nonconnection
+claim: Keep the original critical free FK root-cluster law on B_T with dν_(R,T)^f=|K∩B_R|dφ_(B_T)^f/χ_(R,T)^f, U=K⁺, t=floor T≥4, GOOD={U⊂B_(t−1)}, and independent original infinite double-vacuum currents. Let M_t(U) count actual edges from U to ∂B_t, c_β=sinh²β e^(−22β), κ_β=sech²β. Every allowed TSB surviving head obeys h_T(K)≥c_βM_t(K⁺) on GOOD (BCT6). The original nonconnection probability satisfies q_T(K)≤κ_β^M_t(K⁺), hence Q_(R,T)≤∫_GOOD κ_β^M_t(K⁺)dν_(R,T)^f, retaining zero on BAD (BCT9). The supported exact root set K_t=B_(t−2) has M_t(K_t⁺)=6(2t−3)², so its head grows and its joint crossing probability tends to one (BCT10). Its probability is positive at each fixed scale, with no uniform mass estimate; these are not a counterexample to an original averaged floor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#the-joint-nonconnection-event-retains-the-same-obstruction
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#a-lower-bound-for-every-surviving-exact-head
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#a-supported-calibration-and-the-remaining-scope
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-head-response-and-boundary-calibration.md
+  note: One complete nonauthor review covers both RW1–20 and BCT1–10.
+relation_list:
+- type: use
+  target_id: u332-l-ordered-terminal-block-negligibility
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#a-lower-bound-for-every-surviving-exact-head
+  note: Uses the exact TSB pruning/head and terminal-suffix contract; each selected two-vertex event already has one seed contact.
+- type: use
+  target_id: u332-l-ordered-head-terminal-fk-average
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md#a-lower-bound-for-every-surviving-exact-head
+  note: Uses the exact TSB pruning/head and terminal-suffix contract; each selected two-vertex event already has one seed contact.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

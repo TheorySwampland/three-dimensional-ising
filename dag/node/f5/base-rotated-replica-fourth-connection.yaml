@@ -1,0 +1,78 @@
+id: base-rotated-replica-fourth-connection
+kind: conclusion
+title: A rotated-replica connection criterion
+claim: |-
+  First work in a finite free graph. Take independent Ising configurations \(\sigma,\sigma'\) at the same inverse temperature and put
+
+  \[
+  a_x=\frac{\sigma_x+\sigma'_x}{2},\qquad
+  b_x=\frac{\sigma_x-\sigma'_x}{2},\qquad
+  \rho_x=\sigma_x\sigma'_x.
+  \tag{21}
+  \]
+
+  Exactly one of \(a_x,b_x\) is nonzero: \(a_x=\sigma_x\mathbf1_{\{\rho_x=+1\}}\), \(b_x=\sigma_x\mathbf1_{\{\rho_x=-1\}}\). The two-replica interaction is
+
+  \[
+  \beta\sum_{xy}(\sigma_x\sigma_y+\sigma'_x\sigma'_y)
+  =2\beta\sum_{xy}(a_xa_y+b_xb_y).
+  \tag{22}
+  \]
+
+  Conditional on \(\rho\), the nonzero \(a\)- and \(b\)-spins are independent free Ising systems on their respective induced subgraphs, each with coupling \(2\beta\). Give each color its ordinary conditional FK representation, with edge parameter \(1-e^{-4\beta}\). Let \(\Gamma\) consist of \(\rho\) and the two bond configurations. Given \(\Gamma\), all active clusters in both colors have independent fair signs. The two colors are vertex-disjoint, and their bond configurations are not independent after averaging over \(\rho\).
+
+  Write \(A_{ij}^+\) for the event that labels \(i,j\) belong to the same active plus cluster, and define \(A_{kl}^-\) similarly. Activity is part of the event, including when labels coincide. If \(G_{ij}=\mathbb E\sigma_i\sigma_j\), then
+
+  \[
+  \mathbb P_\Gamma(A_{ij}^{\pm})=\frac12G_{ij},
+  \qquad
+  \mathbb P_\Gamma(A_{12}^+\cap A_{34}^-)
+  =\mathbb E[a_1a_2b_3b_4].
+  \tag{23}
+  \]
+
+  Consequently,
+
+  \[
+  \boxed{\quad
+  U_4(x_1,x_2,x_3,x_4)
+  =8\operatorname{Cov}_{\Gamma}
+  \bigl(\mathbf1_{A_{12}^+},\mathbf1_{A_{34}^-}\bigr).
+  \quad}
+  \tag{25}
+  \]
+
+  The familiar Ising sign \(U_4\le0\) is therefore negative correlation between these particular cross-color events. Proposition 6 of the cited source supplies negative association for the broader class of increasing cross-color observables, but the particular sign in (25) already follows from the retained Ising fourth inequality.
+
+  For four distinct vertices whose paired endpoints are connected by positive couplings, the two-point denominators are positive; this includes the connected free boxes of the target model. Combining (23)–(25) with the original current identity gives the exact normalized relation
+
+  \[
+  \boxed{\quad
+  \frac{-U_4}{2G_{12}G_{34}}
+  =1-
+  \frac{\mathbb P_\Gamma(A_{12}^+\cap A_{34}^-)}
+  {\mathbb P_\Gamma(A_{12}^+)\mathbb P_\Gamma(A_{34}^-)}.
+  \quad}
+  \tag{26}
+  \]
+
+  The left side is the usual sourced-current connection probability. Thus a quantitative relative negative-association gap in this coupled representation is exactly the required current lower bound, with the same pairing normalization. The equality does not replace that gap by mere strict negativity at each finite mesh.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion
+- research/critical-3d-ising-conformal-limit-defect/msg/bulk-frontier-update.md#new-source-interface
+- research/critical-3d-ising-conformal-limit-defect/msg/bulk-frontier-update.md#four-point-calculation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#remaining-estimate-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md#exact-current-identity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-rotated-replica-connection-criterion
+  note: 连接原 current 归一化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

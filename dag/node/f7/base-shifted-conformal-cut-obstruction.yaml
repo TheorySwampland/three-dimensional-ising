@@ -1,0 +1,26 @@
+id: base-shifted-conformal-cut-obstruction
+kind: conclusion
+title: A shifted-cut endpoint norm cannot be normalized by a cut-only scalar
+claim: Assume C(x)=A|x|^{-p}, p=2Δ, 1<p<2. For x=tν with t>a>0 and τ²at<1, the weighted one-endpoint norm equals A[2(t−a)]^{-p}[(1+τ²a²)/(1−τ²at)]^p. For a>0 the factor depends on t and cannot be removed for all endpoints by a scalar depending only on the cut and τ; it diverges as τ²at↑1. The explicit two-endpoint reflected tuple also has a positive conformal discriminant inside the strict tube, forbidden for every real Euclidean configuration. Neither obstruction is a counterexample to conformal invariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/conformal-cut-defect.md#one-endpoint
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/conformal-cut-defect.md#review
+  note: The complete-note review covers the primary-weight convention, residual norm factor, cross-ratio labels, real Euclidean discriminant, strict-tube witness and the restriction to this transport.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/conformal-cut-defect.md#convention-and-primary-weight
+  note: 采用端点簇向量与极化 Gram 恒等式。
+- type: rule_out
+  target_id: base-gap-complex-reflected-control
+  evidence_location: research/critical-3d-ising-conformal-limit/work/conformal-cut-defect.md#meaning-for-the-conformal-route
+  note: Rules out identifying the complex reflected endpoint norm with a real reflected-cluster norm through a common complex Möbius transformation or scalar primary-weight normalization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

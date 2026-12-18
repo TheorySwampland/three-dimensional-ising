@@ -1,0 +1,22 @@
+id: astra-e-comparable-source-forest-transfer
+kind: conclusion
+title: Comparable source profiles inherit the forest collision bound
+claim: On a finite forest, suppose nonnegative w,v have the same positive support and 0<m≤v_i/w_i≤M there. With R=M/m and τ=t_max, Θ_{w,v}≤min{1,(1+τ)(R+R^(−1))δ_{w,v}/2}. Each source keeps its own variance and the mixed physical fourth defect. The statement does not cover disjoint sources. For the same-source homogeneous long-path family, δ→0 but Θ/δ→1+2t²/(1+4t+t²)>1. Thus the common-source augmentation correction need not be o(δ).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-source-forest-comparison.md#5-the-positive-remainder-and-a-nearby-source-consequence
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-source-forest-comparison.md#6-nonzero-amplification-at-small-common-source-defect
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-common-source-forest-comparison.md
+relation_list:
+- type: use
+  target_id: astra-e-common-source-forest-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-source-forest-comparison.md#5-the-positive-remainder-and-a-nearby-source-consequence
+  note: 对几何均值源 z=√wv 应用共同源界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

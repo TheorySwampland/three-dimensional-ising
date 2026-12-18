@@ -1,0 +1,25 @@
+id: astra-e-critical-mean-field-transport-gap
+kind: conclusion
+title: Source-resolved transport can vanish at a non-Gaussian limit
+claim: For the canonical complete-graph model K_n=1/n with unit source, n^(−3/4)M_n converges with all moments to the classical density proportional to e^(−y⁴/12). Its physical defect tends to δ_*=(3/2)(1−v₀^(−2))>0, while √n C_n=√n C_n^sym→2v₀, v₀=√12 Γ(3/4)/Γ(1/4). Hence both transport certificates vanish relative to the defect. This rules out a graph-uniform reverse modulus δ≤ω(C^sym) with ω(r)→0; growing degree and size-dependent coupling are essential qualifications.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md#1-original-laws-and-statement
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md#7-consequence-for-the-original-target-and-evidence-boundary
+  note: Exact finite exchangeable transport, repeated-source normalization and current/spin comparisons; canonical K_n=1/n asymptotics are kept distinct from rational tanh K=1/n fixtures.
+relation_list:
+- type: use
+  target_id: astra-e-exchangeable-source-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md#1-original-laws-and-statement
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md#research-decision
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md#7-consequence-for-the-original-target-and-evidence-boundary
+  note: Rules out inferring a positive source-conditioned or pairing-optimized transport certificate merely from a positive limiting physical defect, even in a genuine pair-Ising sequence.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

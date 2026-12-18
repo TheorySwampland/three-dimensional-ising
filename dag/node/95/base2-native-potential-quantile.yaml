@@ -1,0 +1,89 @@
+id: base2-native-potential-quantile
+kind: conclusion
+title: Localized mass and potential alternative
+claim: |-
+  Fix a finite deterministic observation set \(I\). Put
+
+  \[
+   Z=|\mathcal A\cap I|,\qquad
+   T=\mathbb EZ=\frac1V\sum_{u\in I}F_u^2,\qquad
+   R=\mathbb EZ^2,
+  \]
+
+  \[
+   L_I(S)=|S\cap I|,\qquad
+   \ell_I=\mathbb E_{Q_w}L_I,\qquad
+   J_I(S)=\sum_{u\in I}J_u(S),\qquad
+   A_I(S)=\sum_{u\in I}A_u(S).
+  \]
+
+  Conditional expectation over the exterior gives
+
+  \[
+   Q_I(r):=\mathbb E[Z\mid r]
+   \le L_I(S)+J_I(S)\le L_I(S)+A_I(S).
+   \tag{9}
+  \]
+
+  Here \(Q_I(r)\) is a scalar conditional expectation, distinct from the native probability law \(Q_w\). Jensen gives
+  \(\mathbb E Q_I^2\le R\). In particular, for \(T>0\),
+
+  \[
+   Q_w\bigl(L_I+J_I>T/2\bigr)
+   \ge\frac{T^2}{4R}.
+   \tag{10}
+  \]
+
+  Let \(\mathcal L\) be any event determined by the native record, and write \(\epsilon=Q_w(\mathcal L^c)\). Since \(L_I\le T/4\) and \(L_I+J_I>T/2\) imply \(J_I>T/4\), Markov's inequality gives the finite quantile bound
+
+  \[
+   \boxed{
+   Q_w\bigl(\mathcal L,\ J_I>T/4\bigr)
+   \ge \frac{T^2}{4R}-\epsilon-\frac{4\ell_I}{T}.
+   }
+   \tag{11}
+  \]
+
+  A negative right-hand side is read as a trivial bound. The same conclusion holds with \(A_I\) in place of \(J_I\). The localized mean estimate is
+
+  \[
+   \boxed{
+   \mathbb E_{Q_w}[1_{\mathcal L}J_I]
+   \ge T-\ell_I-\sqrt{R\epsilon}.
+   }
+   \tag{12}
+  \]
+
+  The reviewed augmented two-visit estimate provides the explicit bound
+
+  \[
+   R\le\frac2V\sum_{u,v\in I}G_H(u,v)F_uF_v.
+   \tag{13}
+  \]
+
+  Equations (11)–(13) use no lower contact inequality and are independent of any conjectured mixed-domain triangle bound.
+
+  For w_N(x)=f(x/N), with fixed smooth nonzero nonnegative f supported in [−1,1]³, I=Λ_N, and two-sided critical powers 1<p≤3/2, fixed L,c,η>0 give Q(S⊂Λ_(LN), L_I(S)+J_I(S)≥cχ_N)≥η, χ_N=N^(3−p). If 1<p<3/2 and δ_N→0, J_I alone has such a localized quantile and E[1_(S⊂Λ_(LN))J_I]≥cχ_N. At p=3/2 that conclusion requires δ_N log(2+N)→0. These are original-record averages over the root set I, not bounds for individual roots or histories.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#localized-mass-and-potential-alternative
+- research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#critical-scale-and-physical-fourth-defect
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential-review.md
+relation_list:
+- type: use
+  target_id: base2-native-boundary-potential
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#localized-mass-and-potential-alternative
+- type: use
+  target_id: base2-native-capacity-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#critical-scale-and-physical-fourth-defect
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md#original-critical-state
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

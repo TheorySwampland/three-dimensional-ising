@@ -1,0 +1,19 @@
+id: u332-e-relative-deletion-window-free-prefix
+kind: conclusion
+title: The deleted covariance removes the exit-flux factor from IIC prefix variation
+claim: For finite disjoint deleted edge sets B,K in the actual critical lattice, RD4 gives 0≤a_B(x)−a_(B∪K)(x)≤JΣ_(uv∈K)[G^B(x,u)a_B(v)+G^B(x,v)a_B(u)]. When a_B(x)>0 define P_B(x,K) by dividing this right side by a_B(x). If both conditioned IIC laws are defined and K avoids every potentially inspected edge of a finite first-exit window, their entire prefix laws, including every tested integer count, have TV≤min{1,P_B(x,K)}. For B empty this is ≤min{1,JΣ_(uv∈K)(G(x−u)+G(x−v))}≤C|K|/(1+d(x,K)), with no window radius or unnormalized exit flux. In particular |K|≤CR^(3δ), d≥R and δ<1/3 give an integrable logarithmic-scale error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/relative-deletion-potential.md#2-keep-the-deleted-covariance-before-the-endpoint-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/relative-deletion-potential.md#3-sum-the-exit-continuation-before-dominating-it
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/relative-deletion-potential.md#4-every-tested-integer-count-is-retained
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-history-forgetting.md
+  note: Corrected RD1–RD21 pass; RD21 explicitly retains a_K(x)>0. Review also covers NH separately.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

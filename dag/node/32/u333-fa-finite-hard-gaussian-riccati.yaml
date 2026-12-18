@@ -1,0 +1,21 @@
+id: u333-fa-finite-hard-gaussian-riccati
+kind: conclusion
+title: 原外部目标的有限 Gaussian Riccati 上界
+claim: 取外部正 envelope Z=Σ_(j∉I)b_jσ_j、s_i=tq_i、q_i>0。在原 free induced 外部图上定义 c_i=Σ_(j∉I)b_jG_((Λ∖I)∪{i})(i,j)（仅完整内边界 B 非零），K=Σ_(i∈B)c_i²/q_i。实际 Gaussian filtering 与 FKG 给 D_Z′(t)≤−D_Z(t)²/K，故 Δ_(tq)(F)≤D_Z(t)≤D_Z(0)/(1+tD_Z(0)/K)≤min{D_Z(0),K/t}（HG13–HG14）；K=0 时差为零。平直单侧边界的叶子恒等式为 c_i=tanh β Σ_jb_jG_D(i↑,j)。无需 Gibbs spectral-gap 假设，且不以未证 killed-walk kernel 或表面幂律替代该 free-exterior 势。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-versus-gaussian-exterior-energy.md#4-fkg-与-gaussian-filtering-的有限-riccati-界
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-hard-versus-gaussian-exterior-energy.md
+  note: 独立非作者完整复核覆盖 HG1–HG20；root 冻结前的 Riccati 重算与 patch/whole-boundary 范围建议属于作者侧参与，不另计独立复核。
+relation_list:
+- type: use
+  target_id: u333-fa-hard-soft-positive-envelope-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-versus-gaussian-exterior-energy.md#4-fkg-与-gaussian-filtering-的有限-riccati-界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u333-fq-source-pair-product-tail
+kind: conclusion
+title: Fixed-product endpoint tails and hidden-record comparison
+claim: For fixed m independent source-pair priors with any common kernel conditional on all marks, the reverse marked density ℛ=∏_(j=1)^m r_R(a_j,b_j) satisfies P̃{ℛ>s}≤min{1,D_m s^−2(1+log_+s)^(m−1)} (PRW15). If ε=ẼU for common 0≤U≤1, then EU≤min{1,C_m√ε[1+log(1/ε)]^((m−1)/2)}, with value zero at ε=0 (PRW18). Under a common hidden observation Y the density is Ẽ[ℛ|Y]; the same tail form holds with a changed constant, and for one pair the constant is 4A₂ (PRW20–21). Constants need not be uniform for growing m, and conditional current kernels are unchanged.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-pair-endpoint-reweighting-on-h-scales.md#4-fixed-products-of-source-pair-priors
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-pair-endpoint-reweighting-on-h-scales.md#5-product-event-and-bounded-mean-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-pair-endpoint-reweighting-on-h-scales.md#6-hidden-records-and-conditional-densities
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-pair-endpoint-reweighting-on-h-scales.md
+relation_list:
+- type: use
+  target_id: u333-fq-source-pair-weak-l2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-pair-endpoint-reweighting-on-h-scales.md#4-fixed-products-of-source-pair-priors
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

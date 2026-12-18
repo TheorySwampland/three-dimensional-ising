@@ -1,0 +1,21 @@
+id: defect-separating-slab-contraction
+kind: conclusion
+title: Quantitative contraction across a separating slab
+claim: In a nearest-neighbor finite box in ℤ³, let Π_h,ℓ include the entire transverse section at each of ℓ≥1 levels. Assume all source supports avoid the slab, one fixed source profile lies on its left and another on its right. Every collision component contributing to Q_G meets at least ℓ slab vertices. Uniform marking at rate λ gives E Q_Dt≤e^(−tλℓ)Q_G; λ=1/ℓ gives e^(−t) contraction. Marking a single full separating plane gives zero expected remaining deficit. These are relative estimates, not lower bounds on Q_G, and a compact plane patch has no such implication.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md#quantitative-separator-contraction
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/collision-clearing-review.md
+relation_list:
+- type: use
+  target_id: defect-vacuum-clearing-transform
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md#quantitative-separator-contraction
+  note: 使用精确 Laplace transform 与确定性 slab 穿越。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

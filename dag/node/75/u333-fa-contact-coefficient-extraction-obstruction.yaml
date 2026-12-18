@@ -1,0 +1,26 @@
+id: u333-fa-contact-coefficient-extraction-obstruction
+kind: conclusion
+title: Two plane holes obstruct coefficientwise transfer of current contact counts
+claim: For the original sourced-plus-vacuum component, K(A)=G_H(a,b)P(C_a∩P⊂A)=Σ_(B⊂A)k(B) has k(B)≥0 and K(A)≤f(A)=G_(D_A)(a,b). For two nonadjacent holes z,w, set f_z=G_(H+)(a,z+), g_z=G_(H−)(z−,b), and c_±=G_(H±)(z±,w±). FH13 gives the second finite difference of f as −t⁶c_+c_−(f_zg_z+f_wg_w)/(1+t⁴c_+c_−)<0 when the factors are positive. The corresponding coefficient of K is nonnegative and can have positive original current mass in an ordinary finite critical box. Thus the pointwise upper bound cannot be Möbius-inverted into contact-count upper bounds. Nonnegative subset averaging remains valid but retains a growing partner-count cost; Bernoulli averaging keeps E_A f(A) with its quotient inside expectation. For normalized contact Laplace strength λ, q=exp(−λa_R)→1 as a_R→0, so sparse q→0 holes address a different limit. No contact lower-tail or amplitude estimate results.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/halfspace-contact/finite-hole-parity-checkpoint.md#3-why-coefficient-extraction-from-the-domain-upper-bound-fails
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/halfspace-contact/finite-hole-parity-checkpoint.md#4-a-nonnegative-averaging-attempt-and-its-remaining-cost
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/halfspace-contact/finite-hole-parity-checkpoint.md
+  note: Completed finite calculation in an input checkpoint; root’s full adoption read is recorded in halfspace-contact-source-audit, but no separate complete independent FH review is identified.
+relation_list:
+- type: use
+  target_id: u333-fa-finite-hole-parity-partition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/halfspace-contact/finite-hole-parity-checkpoint.md#3-why-coefficient-extraction-from-the-domain-upper-bound-fails
+- type: use
+  target_id: u333-fq-single-contact-halfspace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/halfspace-contact/finite-hole-parity-checkpoint.md#3-why-coefficient-extraction-from-the-domain-upper-bound-fails
+  note: Only the inherited original-component/exterior pointwise domain comparison is used.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

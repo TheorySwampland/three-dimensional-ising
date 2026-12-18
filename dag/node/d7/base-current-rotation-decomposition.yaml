@@ -1,0 +1,32 @@
+id: base-current-rotation-decomposition
+kind: conclusion
+title: Exact fourth-cumulant rotation response
+claim: Under the stated isotropic covariance limit, choose four compact smooth tests with pairwise separated supports. With H_a=C_a(z₂−z₁)C_a(z₄−z₃) and sourced-current connection probability Π_a, the fourth Ward response is D_(4,a)=−2a¹²ΣFH_a B_aΠ_a−2a¹²ΣFΠ_a B_aH_a+E_a, |E_a|≤C_fa. No regularity of Π_a is needed. The covariance term vanishes by the annular derivative estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#exact-fourth-cumulant-response
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#review-and-remaining-estimate
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#exact-fourth-cumulant-response
+  note: 采用精确四源连接恒等式。
+- type: use
+  target_id: base-covariance-gradient-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#exact-fourth-cumulant-response
+  note: 本稿协方差差分升级。
+- type: assume
+  target_id: base-covariance-gradient-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#exact-fourth-cumulant-response
+  note: 原稿规定的完整纯幂 Riesz 协方差极限。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md
+  note: 后续同前提下已解决该带符号消去。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

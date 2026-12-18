@@ -1,0 +1,21 @@
+id: base2-posterior-resolvent-optimizer-identity
+kind: conclusion
+title: Revealing one spin adds a nonnegative resolvent optimizer term
+claim: Given a full native record, let C be its conditional plane covariance, f the covariance with a positive bulk source, γ exceed every covariance norm in the fixed finite experiment, A=I−C/γ, r=A^(−1)f and B=fᵀr. Revealing an unpinned site i of conditional variance v_i gives E_iB′−B=−γ(r_i²−f_i²)/v_i+E_i[(r′−r)ᵀA′(r′−r)]. The last term is nonnegative and cannot be dropped in a decay estimate. This follows from the exact conditional covariance updates and the variational formula for B; it supplies no annealed fixed-β_c screening conclusion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#thirty-second-research-batch
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#thirty-second-research-batch
+  note: The batch end explicitly records independent checking of the adaptive resolvent calculation; that scope is retained.
+relation_list:
+- type: refer
+  target_id: base2-gap-posterior-optimizer-update
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#thirty-second-research-batch
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

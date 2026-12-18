@@ -1,0 +1,26 @@
+id: base-replica-overlap-limit
+kind: conclusion
+title: Replica product field on the selected Coulomb sequence
+claim: Retain the quadratic selector, with χ_r/χ_N≤C_a(r/N)^a and χ_N≥c_aN^a for a fixed a∈(3/2,2). For two independent lattice replicas, (X_N,X′_N,Ψ_N) converges in (S′)³ with every mixed Schwartz moment to (Φ,Φ′,ΦΦ′), where Ψ_N(h)=χ_N^(−1)Σ_xh(x/N)σ_xσ′_x and the product is the L² mollification limit. Its covariance is C(x−y)²=I_Q^(−2)|x−y|^(−2), with no factor two. For independent Bernoulli sampling with s_Nχ_N²/N³→τ>0, the sampled overlap field converges jointly with the replicas and all mixed moments to ΦΦ′+τ^(−1/2)W₃, with W₃ independent standard white noise. Given the complete sampling mask, for every fixed finite vector V_N from the two spin fields, overlap field and sampling noise, E[H(V_N)|B_N]→EH(V) in L² over masks for every bounded continuous H and every polynomial H. This does not assert sufficiency of the entire microscopic pin record.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#product-field-limit
+- research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#sparse-overlap-observation
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-euclidean-nonzero-tangent
+  evidence_location: research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#product-field-limit
+  note: 采用指定库仑选择序列及其内尺度包络。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md#product-field-limit
+  note: Schwartz 紧性与矩转移方法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

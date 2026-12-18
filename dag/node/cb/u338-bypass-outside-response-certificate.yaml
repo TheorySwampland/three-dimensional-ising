@@ -1,0 +1,27 @@
+id: u338-bypass-outside-response-certificate
+kind: conclusion
+title: Single-edge loss comparison and actual multi-block bypass certificates
+claim: For one deleted edge e={u,v} with a retained ℓ-step bypass, the actual outside response and full variance loss satisfy R_e≥(c_ℓ/2)A_e and R_e≥c_ℓD_e/(2+c_ℓ), where A_e is clipping loss (BP18). For general K, the fixed S^{E∖K} telescope with actual intermediate laws and normalizers gives the nonnegative BP22 certificate B(K;w)≤R_K(w)≤V (BP23). It averages under the unchanged original history, including h-dependent test sources bounded by w and restricted outside the MB buffer (BP29–31). No positive average of the new far two-cluster certificate is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md#4-one-deleted-edge-feedback-controls-the-complete-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md#5-general-deleted-sets-and-the-actual-parity-normalizer
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md#7-infinite-passage-and-the-unchanged-original-history-law
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-bypass-source-mass-batch-33.md
+relation_list:
+- type: use
+  target_id: u338-retained-bypass-parity-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md#5-general-deleted-sets-and-the-actual-parity-normalizer
+  note: BP22–23 insert BP5 term by term in the positive parity expansion.
+- type: use
+  target_id: u338-history-surface-buffer-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md#7-infinite-passage-and-the-unchanged-original-history-law
+  note: BP30–31 explicitly adopt MB’s unchanged-history far-source mask and error.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

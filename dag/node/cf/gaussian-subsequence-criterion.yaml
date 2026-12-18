@@ -1,0 +1,26 @@
+id: gaussian-subsequence-criterion
+kind: conclusion
+title: Consequence on a Gaussianizing branch
+claim: Suppose a sequence of real scales $N_j\to\infty$ satisfies $B_{N_j}\to0$. Choose a further subsequence on which $C_{N_j}\to C$ and $T_{N_j}\to T$ as above. The retained variance-normalized field tightness and moment bounds allow the same subsequence to converge in $\mathcal S'$; SD21 identifies the field limit as the centered Gaussian field with covariance $C$. Formula SD17 gives the same first correction to every fixed mixed moment. This is a conditional conclusion on a sequence with $B_N\to0$, not a proof that such a sequence exists.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md#6-consequence-on-a-gaussianizing-branch
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-defect-tangent.md
+  note: 正的 $\limsup B_N$ 可给非 Gaussian 场子序列，但该正性仍需另证。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md#6-consequence-on-a-gaussianizing-branch
+  note: 原稿 §3 的全阶累积量估计，以及采用的场紧性、统一矩界。
+- type: use
+  target_id: positive-probe-defect-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md#6-consequence-on-a-gaussianizing-branch
+  note: 只用于非 Gaussian 分支向每个正测试传递，不是 Gaussian 化证明的前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

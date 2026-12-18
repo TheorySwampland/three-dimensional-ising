@@ -1,0 +1,26 @@
+id: base-local-iic-avoidance-direction
+kind: conclusion
+title: 局部 IIC 收敛仅提供避让上界
+claim: 原双源 current 远源避让满足 limsup≤θ≤e^{-2β_c}；在双侧幂律与定量 mixing 下有 θ_R+C_p/√log(N/R) 上界。正 θ 不能给正响应下界；宏观热响应若趋零而 θW>0，原稿式 (19) 强制非零的远处重连逃逸质量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#local-convergence-and-its-direction
+- research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#macroscopic-response-implication
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/quantitative-current-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#local-convergence-and-its-direction
+  note: 采用局部 IIC quantitative mixing 范围。
+- type: use
+  target_id: base-current-thermal-avoidance-identity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-thermal-response.md#local-convergence-and-its-direction
+  note: 将局部避让方向转换为响应界与逃逸恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u332-e-collision-palm-branch-mean
+kind: conclusion
+title: Collision-conditioned weighted occupied-branch mean
+claim: In the prescribed critical free state on ℤ³, fix nonzero nonnegative f∈C_c^∞ and its original self-source f_R. Under the actual four-mark collision event E₄, let L_{h_R} count distinct-edge degree-at-least-three vertices of the complete occupied component, weighted by h_R(z)=exp(−‖z−Rz₀‖₁/R). Taking the genuine free outer-box limit first, E_{Q̂_R}L_{h_R}≥c_fχ_R for every sufficiently large real R (CPB2), and its ratio to the ordinary bubble at radius AR is at least c_{f,A}√χ_R→∞ (CPB3). This is a conditional mean, not a high-probability or hard-window branch bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md#1-result-and-the-observation-it-controls
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-collision-conditioned-branch-mass.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-occupied-branch-domination.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md#1-result-and-the-observation-it-controls
+  note: §3 的 WB 条件指数费用，条件化只付 log(1/δ)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-conditioned-branch-mass.md#1-result-and-the-observation-it-controls
+  note: §6 采用 OC 的实际碰撞条件质量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

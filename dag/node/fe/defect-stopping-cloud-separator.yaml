@@ -1,0 +1,22 @@
+id: defect-stopping-cloud-separator
+kind: conclusion
+title: Conditional separator bounds for the stopping-core cloud
+claim: Fix a complete charge-stopping record α, with exposed core A, queried edges F and U=V(F). For any finite deterministic enclosure D⊇U and its ambient inner boundary Γ, every z∉D satisfies P_G(z∈K|α)≤min{1,∑_{b∈Γ}G_c(b,z)²}. For T∩D=∅, the hitting probability is at most min{1,∑_{b∈Γ}12K_*/[1+2dist∞(b,T)]}. Nonnegative exterior occupation weights fixed by the record satisfy the corresponding summed Green-square bound. The finite-box screen requires its cubes to fit; the statement passes at fixed source scale to almost every actual critical record.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/core-separator-bound.md#a-deterministic-enclosing-set
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/core-separator-bound-review.md
+  note: Complete SB1–SB16a audit; the reviewer contributed the separator route during development.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/charge-stopping-core.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/core-separator-bound.md#accepted-conditional-setting
+  note: The accepted conditional cloud, localized restoration, diagonal screen and record passage are the explicitly retained inputs.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

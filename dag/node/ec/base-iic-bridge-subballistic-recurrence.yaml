@@ -1,0 +1,30 @@
+id: base-iic-bridge-subballistic-recurrence
+kind: conclusion
+title: 两端 IIC 的零速桥链、超线性体积与复现
+claim: 在 (H) 与两端替代下，有向桥链在桥 Palm 律下平稳遍历且有限均块体积，桥锚位移/指标→0；每条原 backbone 次弹道，原根簇 |C_n∩Λ_R|/R→∞ 几乎必然。并集及各 constituent 的支持或 current-count 电导随机游走复现。无速度率、二阶块矩或独立簇交会结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#subballistic-traversal-and-volume
+- research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#recurrence-on-the-support-graph
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#verification
+relation_list:
+- type: use
+  target_id: base-iic-bridge-block-volume
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#stationary-bridge-chain
+  note: 采用桥端加权有限块体积与 mass transport。
+- type: use
+  target_id: base-iic-end-dichotomy
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#subballistic-traversal-and-volume
+  note: 采用两端结构与 tail triviality。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#subballistic-traversal-and-volume
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-bridge-growth.md#subballistic-traversal-and-volume
+  note: 双侧幂律 (H) 及两端替代。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

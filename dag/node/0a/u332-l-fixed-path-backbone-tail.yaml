@@ -1,0 +1,21 @@
+id: u332-l-fixed-path-backbone-tail
+kind: conclusion
+title: Fixed-path control of complete backbone tails
+claim: Let every retained edge have coupling β_c and H be a fixed retained subgraph of Z³. Adopt DV2 and its finite-volume version, Q_G^0(C_z not contained in B_M)≤m_M(z)² with m_M(z)→0. If distinct a,v are joined by a fixed simple retained path π and τ_π=∏_(e∈π)tanh(β_c)>0, then Σ_{ζ:P_ζ not contained in B_M}ρ_G(ζ)≤τ_π^(−1)Σ_(z∈V(π))m_M(z)² (CBP18), uniformly in containing outer G for a fixed deterministic backbone order. The factor τ_π^(−1) may be exponentially large; π and M are fixed before the outer limit, then M grows. No moving-source bound or quantitative magnetization rate is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md#5-a-fixed-path-control-of-complete-backbone-tails
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-cavity-backbone-pair-bound.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md#5-a-fixed-path-control-of-complete-backbone-tails
+  note: 采用 DV2 的实际 deleted-domain 真空逃逸与临界加边界磁化趋零。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

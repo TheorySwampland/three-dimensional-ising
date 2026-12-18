@@ -1,0 +1,21 @@
+id: astra-e-quartic-overlap-source-remainder
+kind: conclusion
+title: Quartic overlap prediction isolates the next mixed-source tensor
+claim: For matched finite Ising overlaps with H=M²−V, nonnegative source, B=||G∘G|| and A=ΣF_i⁴, I_e,≤4(s)≤2s²BA+s⁴||Γ₄||F²/24. Consequently R₄(s)≥sA/(1+sB)−2s²BA−s⁴||Γ₄||F²/24−D₄/2, and at s=1/(4B), R₄/V²≥3r/40−||Γ₄||F²/(6144B⁴V²)−D₄/(2V²). Γ₄ contains the extra source-square insertion; the pure overlap tensor is a different object.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#2-quartic-prediction-and-the-next-source-remainder
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#5-dependency-audit-and-checks
+  note: Exact full polynomial Gram matrices, mixed-cumulant source identities and simultaneous regressions, independent Gaussian-Hermite leading residuals, repeated-index tanh coefficients, and direct BMS resummation/tail checks; no all-order convergence is inferred.
+relation_list:
+- type: use
+  target_id: astra-e-finite-degree-cumulant-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/polynomial-cumulant-hierarchy.md#2-quartic-prediction-and-the-next-source-remainder
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,45 @@
+id: base2-wick-gaussian-likelihood
+kind: conclusion
+title: Gaussian moment consequence for matched likelihood
+claim: |-
+  For the natural plane readout \(X_{a,i}=\sqrt\alpha\,c\,a^{1-\Delta}\sigma_i\), put \(p=2\Delta\). Its unwhitened tensor step kernel is \(\alpha^{N/2}\) times the covariance-Wick kernel of the normalized field \(c\,a^{-\Delta}\sigma_i\).
+
+  Assume additionally that, on a smooth nonnegative plane envelope which is at least one on \(D\), the normalized spin smear has moments converging to those of the centered Gaussian with its limiting covariance. This is supplied by the hypothetical joint Gaussian bulk/trace branch in [matched-tensor-control.md](matched-tensor-control.md); it is an additional hypothesis here, not a consequence of (2).
+
+  \[
+  \boxed{\quad
+  \|\mathcal T_{a,N}\|_F=\|t_{a,N}\|_{L^2(D^N)}
+  \longrightarrow0
+  \quad\hbox{for every fixed }N\ge3.
+  \quad}
+  \tag{G5}
+  \]
+
+  Whitening contracts these tensor norms, so (G5) supplies the unmarked all-fixed-degree hypothesis of the matched likelihood/OU bridge in [matched-reference.md](matched-reference.md). That existing bridge then gives matched likelihood convergence. The proof here has no isolated-degree cutoff and does not require constants controlled uniformly in \(N\).
+
+  The retained analytic range is 1<p=2Δ<4/3, with fixed plane patch and fixed finite strength. The Gaussian envelope-moment premise is not implied by the covariance upper bound, and the marked triple-collision theorem alone does not prove the unchanged-source posterior conclusion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md#gaussian-moment-consequence
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/wick-cycle-review.md#gaussian-moment-consequence
+relation_list:
+- type: use
+  target_id: base2-wick-pair-diagonal
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md#gaussian-moment-consequence
+  note: G4 的 L¹ 收敛加 P1 控制所有 pair diagonal 得 G5。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/matched-reference.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md#gaussian-moment-consequence
+  note: 已有 all-fixed-degree/OU bridge 把 G5 转为 matched 似然。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/matched-tensor-control.md#consequence-under-the-gaussian-branch
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md#gaussian-moment-consequence
+  note: 正包络 Gaussian 矩与 trace 论证作为另加分支前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

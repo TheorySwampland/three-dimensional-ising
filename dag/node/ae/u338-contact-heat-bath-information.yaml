@@ -1,0 +1,26 @@
+id: u338-contact-heat-bath-information
+kind: conclusion
+title: Local heat-bath updates retain a physical-scale experiment
+claim: For two genuine Gaussian magnetic sources h = θa_{L,c}, k = ηa_{M,c} in a fixed scale window L,M ∈ [R,bR] and bounded amplitudes, let Q = E₀S_{h−k}². For every n ≥ 0, squared Hellinger distance between μ_h and μ_hK_k^n is at most n E_k(sqrt(dμ_h/dμ_k)) ≤ n d₂/8 ≤ C_b nQ/χ_R. For n at most a sufficiently small fixed multiple of χ_R, both directed KL distances, squared Hellinger distance and TV distance to μ_k retain orders Q,Q,Q,sqrt Q. For bounded-amplitude Gaussian source pairs in one fixed scale window, d₂=∑_x(h_x−k_x)² is comparable to Q/χ_R, uniformly even when amplitudes or separations vanish arbitrarily fast (CT9). The squared coefficients admit one Schwartz envelope proportional to Q/A_c(R)² (CT10). This relative estimate separates local DLR dissipation from the global magnetic covariance metric. The sum of the two separate first-parity conditional entropy losses equals κd₂/2 up to the stated vanishing relative error, with d₂=Σ_x(h_x−k_x)². Its ratio to the full source KL is comparable to χ_R^{−1}; this is not two successive updates.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-response-batch-10.md#6-many-local-updates-retain-the-genuine-scale-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-response-batch-10.md#2-microscopic-norm-of-an-arbitrarily-small-scale-difference
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-response-batch-10.md#4-relative-entropy-of-one-genuine-parity-update
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-contact-response-batch-10.md
+relation_list:
+- type: use
+  target_id: u338-pointwise-dilation-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-response-batch-10.md#1-original-state-and-the-precise-scale-family
+  note: 采用 SC09 真实磁源距离和小倍率范数。
+- type: refer
+  target_id: u338-local-contact-query-cost
+  note: 残差结构祖先见 unit 3.3.2；仅作对象关联。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

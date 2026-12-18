@@ -1,0 +1,21 @@
+id: defect-line-coupling-equivalence
+kind: conclusion
+title: 单行耦合变化的完整 Gibbs 律平方可和分类
+claim: 两个任意 canonical |κ|≤β_c 背景仅在一行互不相交横向键上不同，令 S=Σ_jd_j²。S<∞ 当且仅当完整自旋配置律互相绝对连续；两向 KL 与 S 双边可比且 affinity 有 exp(−cS) 双边界，S=∞ 时互奇异。序列 TV→0/1 分别等价于 S→0/∞。这是该单行几何完整配置结论，不是单 slice 的分类。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-coupling-equivalence.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/line-coupling-equivalence-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-coupling-equivalence.md#statement
+  note: 使用 off-diagonal row-energy inverse-square bound。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

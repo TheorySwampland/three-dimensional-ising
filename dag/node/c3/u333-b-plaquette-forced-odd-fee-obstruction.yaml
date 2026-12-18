@@ -1,0 +1,25 @@
+id: u333-b-plaquette-forced-odd-fee-obstruction
+kind: conclusion
+title: High positive-plaquette density does not bound the forced-odd-component fee
+claim: Let $D$ be a finite box made of whole cubes, choose adjacent generating marks $a,b$ with $e_0=\{a,b\}$, set all crossing counts to zero, and prescribe $n_1(e)=2+1_{\{e=e_0\}}$, $n_2(e)=0$ on internal edges. These actual allowed integer arrays have $\partial n_1=a\triangle b$, $\partial n_2=\varnothing$, $L_\square\ge|D|/8$ and RPC’s forced-odd-component count $n_D(\eta)=|D|-1$ (BLC30). They have positive finite weights and, at each fixed $D$, positive probability in the original supported critical cylinder. No retained-selector value is asserted. Thus high raw plaquette density alone does not uniformly shrink the parity-conditioned connectivity exponent; this distinguishes two finite geometric quantities rather than giving a critical selected-scale counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#8-why-these-cycles-do-not-automatically-pay-the-remaining-fee
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/blc/reviewer/complete-independent-review.md#1-裁决与严格采用范围
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/root-parity-connectivity-conditioning-of-selected-boundary-weights.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#8-why-these-cycles-do-not-automatically-pay-the-remaining-fee
+  note: BLC30 uses RPC’s forced-odd-component count and fixed-root cylinder formula.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/root-parity-connectivity-conditioning-of-selected-boundary-weights.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#8-why-these-cycles-do-not-automatically-pay-the-remaining-fee
+  note: Using high positive-support plaquette density alone to uniformly bound RPC’s forced-odd-component spanning-tree exponent or to pay its remaining parity-connectivity fee.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

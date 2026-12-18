@@ -1,0 +1,26 @@
+id: u338-fixed-count-query-roots
+kind: conclusion
+title: Fixed-count query roots and the comparison atom at zero
+claim: For N ≥ c₀B², let μ_X and μ_N be the complete variance-weighted inverse-square root measures and ν_N = μ_X+(v_N/2)δ₀. For bounded Lipschitz h on the fixed compact interval, |∫h d(μ_N−ν_N)| ≤ C Lip(h)/log(e+N)+C||h||∞/N. The normalized measures satisfy W₁(Π_N,(Π_X+v_Nδ₀)/(1+v_N)) ≤ C/log(e+N). All roots and multiplicities are included; the explicit zero atom is a comparison measure and is not an actual zero of F_N. For the actual positive-source spin sampler and every integer N≥1, F_N has only imaginary zeros and a paired product with total inverse-square-root mass (1+v_N−1/N)/2 (QZ7). The exact Jensen-polynomial formula QZ8 handles odd counts, multiplicities and degree loss. This is scalar positive-source preservation; it is not a multivariate theorem for the all-Schwartz random field.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-zero-batch-09.md#4-the-complete-root-measure-and-the-explicit-atom-at-zero
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-zero-batch-09.md#theorem-qz1
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-query-zero-batch-09.md
+relation_list:
+- type: use
+  target_id: u338-random-query-field-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-zero-batch-09.md#1-original-normalized-source-and-the-actual-record
+  note: 采用 RQ 固定次数真实抽样通道。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#1-original-source-and-adopted-antecedent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-zero-batch-09.md#1-original-normalized-source-and-the-actual-record
+  note: 采用 MR 有限正源根表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

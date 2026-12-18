@@ -1,0 +1,33 @@
+id: base-white-free-domain-transfer
+kind: conclusion
+title: White tangent transfer to a fixed free cube
+claim: Suppose the susceptibility-normalized covariance measures converge to δ₀ along integers N_j. For a fixed cube Q=(0,ℓ)³, take critical free-boundary spins in D_N={1,…,⌊ℓN⌋−1}³ and extend their normalized field by zero. Along the same sequence, Z_(N_j) converges in strong S′, with all mixed Schwartz moments, to white noise restricted to Q and extended by zero. No exponent, covariance power law or rate is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#statement
+  note: 采用白协方差的 Gaussian 律识别。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/near-critical-normalization.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#statement
+  note: 采用 FK 包络耦合。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#statement
+  note: 采用 sliding IR 外尾以求和 images。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#statement
+  note: 强 S′ 紧性及全部矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

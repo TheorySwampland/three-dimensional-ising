@@ -1,0 +1,45 @@
+id: base2-product-record-envelope
+kind: conclusion
+title: Finite product-record comparison
+claim: |-
+  Let \(\sigma\in\{-1,1\}^{\Lambda}\) have any finite Ising law with nonnegative pair couplings and arbitrary site fields. Given \(\sigma\), observe independent site records
+
+  \[
+  \mathbb P(dy\mid\sigma)=\prod_{i\in\Lambda}Q_i^{\sigma_i}(dy_i).
+  \tag{1}
+  \]
+
+  Each output space is standard Borel. An unobserved site has the same channel law for both signs. Gaussian site records, independent erasures, and exact site reveals are examples. The record \(Y=(Y_i)_{i\in\Lambda}\) is the complete record in (1).
+
+  Let \(M=\sum_i w_i\sigma_i\), with \(w_i\ge0\). For any real observable \(F\) such that both \(M+F\) and \(M-F\) are increasing in the spin coordinates,
+
+  \[
+  \boxed{\quad
+  \operatorname{Var}\mathbb E[F\mid Y]
+  \le \operatorname{Var}\mathbb E[M\mid Y].
+  \quad}
+  \tag{2}
+  \]
+
+  Here and below a constant in \(M\) would not affect the conclusion.
+
+  The complete-product-record condition matters. For two independent fair spins, the processed record \(Y=\sigma_1\sigma_2\) predicts neither individual spin but determines their product. It is not itself a sitewise product record. Once (2) has been established using a small prediction bound for a complete product record, every further processing inherits the resulting upper bounds by conditional-expectation contraction. One cannot replace the right side of (2) by the odd prediction from an arbitrary processed record.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#finite-product-record-comparison
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence-review.md
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md
+  note: 原稿明确延伸既有边界 envelope 论证。 本条保留来源归属比较；新稿给出自足推导，不凭“延伸”字样登记证明依赖。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/even-response-adoption-review.md
+  note: 原稿承接 product-record odd-to-even 比较。 本条保留来源归属比较；新稿给出自足推导，不凭“延伸”字样登记证明依赖。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

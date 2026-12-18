@@ -1,0 +1,71 @@
+id: base2-native-square-root-mass
+kind: conclusion
+title: Square-root native mass
+claim: |-
+  Assume the two-sided critical estimate
+
+  \[
+  c(1+|x-y|)^{-p}\le G(x,y)\le C(1+|x-y|)^{-p},
+  \qquad 1<p\le3/2.
+  \tag{12}
+  \]
+
+  Use the unchanged source \(w_{N,x}=f(x/N)\), with fixed nonzero nonnegative smooth \(f\) supported in \([-1,1]^3\), and set \(v=w=w_N\). Write
+
+  \[
+  \chi=N^{3-p},\qquad
+  B_N=\begin{cases}N^{3-2p},&p<3/2,\\\log(2+N),&p=3/2.\end{cases}
+  \]
+
+  Fix \(L\ge1\), let \(I_N=\Lambda_{LN}\), and put \(m_N=E_{Q_w}|S\cap I_N|\). The original critical variance satisfies \(V\asymp N^3\chi\), while \(c_L\chi\le F_x=\sum_aw_aG(a,x)\le C_L\chi\) on \(I_N\). Thus the exact full augmented occupation is \(q_A(x)=F_x^2/V\ge c_LN^{-p}\) there.
+
+  \[
+  \boxed{
+  m_N\le C_L\sqrt{\delta_NN^3B_N}
+  \le\begin{cases}
+  C_L\sqrt{\delta_N}\,\chi,&1<p<3/2,\\
+  C_L\sqrt{\delta_N\log(2+N)}\,\chi,&p=3/2.
+  \end{cases}}
+  \tag{15}
+  \]
+
+  This replaces the earlier fourth-root defect factor in the localized native mass bound. It concerns the original native law and a fixed observation box; no random-domain covariance is replaced.
+
+  The existing [localized mass quantile](native-decoration-capacity.md), equation (9c), supplies fixed \(L,c,\eta>0\) with
+
+  \[
+  Q_w(S\subseteq\Lambda_{LN},\ |S|\ge c\chi/B_N)\ge\eta.
+  \]
+
+  Hence \(m_N\ge c'\chi/B_N\). Combining with (15) proves the direct mass consequence
+
+  \[
+  \boxed{
+  \delta_N\ge\begin{cases}
+  cN^{-2(3-2p)},&1<p<3/2,\\
+  c[\log(2+N)]^{-3},&p=3/2.
+  \end{cases}}
+  \tag{16}
+  \]
+
+  The endpoint follows from its own logarithmic estimate, not from a limit of constants in a strict-power theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#square-root-native-mass
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md
+relation_list:
+- type: use
+  target_id: base2-native-augmented-collision
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#square-root-native-mass
+- type: use
+  target_id: base2-native-local-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#square-root-native-mass
+  note: 采用条件装饰直接局域质量式 (9c)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

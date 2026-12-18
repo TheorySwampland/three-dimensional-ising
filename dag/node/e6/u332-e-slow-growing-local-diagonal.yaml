@@ -1,0 +1,18 @@
+id: u332-e-slow-growing-local-diagonal
+kind: conclusion
+title: A qualitative all-Schwartz diagonal for growing local observables
+claim: For any sequence of fixed local odd observables $H_j$ with $L(H_j)\ne0$, one can choose increasing thresholds $N_j\ge j[1+\operatorname{diam}(\operatorname{supp}H_j)]$ so that $H(N)=H_j/L(H_j)$ on $[N_j,N_{j+1})$ has residual tending to zero in every finite $L^p$ on every Schwartz test and in law in strong $\mathcal S\prime$. The thresholds use the test-uniform covariance bound (5.1) and absorb each fixed moment constant. This ensures support diameter $o(N)$, but gives no prescribed positive power growth of the support or an independent limit for the spin field.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-block-normalization.md#5-what-a-qualitative-diagonal-argument-does-and-does-not-yield
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-block-full-sequence.md
+  - research/critical-3d-ising-conformal-limit-2/msg/block-shape-adoption-review.md#linear-block-range
+  note: The independent review supplement explicitly covers the strengthened all-Schwartz diagonal construction. The adoption explicitly checks the linear upper/lower radius scale, large-block variance and qualitative all-Schwartz diagonal; it excludes later majority-moment improvements.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

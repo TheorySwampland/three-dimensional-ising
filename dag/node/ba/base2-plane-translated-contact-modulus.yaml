@@ -1,0 +1,46 @@
+id: base2-plane-translated-contact-modulus
+kind: conclusion
+title: Translation modulus of the leading contact kernel
+claim: |-
+  Let \(d=|s-t|\), with \(1\le d\le R\). The selected native additive-gradient bound used in [flow (13)](plane-clearing-covariance-flow.md#quantitative-plane-trace) is
+
+  \[
+  \boxed{
+  E_{Q_R}\!\left[(a_RM_s^L-a_RM_t^L)^2\right]
+  \le C_{A,L}\left[(|s-t|/R)^{1/2}+\delta_R^{1/3}\right].
+  }
+  \tag{50}
+  \]
+  When \(s=t\), the difference is exactly zero. The estimate is for the fixed cross-source mixture \(Q_R\); it is not uniform over individual endpoint pairs.
+
+  Whole-component localization adds C/L to the Markov bound obtained from (50), giving the whole-plane pairwise probability modulus with its ε^(−2) factor. On a vanishing-defect branch this controls displacement o(R). It is not a whole-plane L² bound, a simultaneous supremum over all heights or exclusion of a zero-contact atom.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#translation-of-the-leading-kernel
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#whole-plane-probability-modulus-and-passage
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md#translated-plane-modulus-supplement-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-two-hit-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#uniform-quartic-remainder
+  note: 两平面正余项求和由 exact (45) 起步。
+- type: use
+  target_id: base2-plane-full-profile-bracket
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#uniform-quartic-remainder
+  note: 采用 flow (4),(8),(13) 的 near/far quartic 与 profile estimates。
+- type: use
+  target_id: base2-plane-whole-contact-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#whole-plane-probability-modulus-and-passage
+  note: C/L 定位将 finite patch L² 转 whole-plane probability modulus。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#3-a-native-spatial-condition-that-supplies-strong-hilbert--schmidt-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#translation-of-the-leading-kernel
+  note: native additive-gradient bound 进入 (48)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

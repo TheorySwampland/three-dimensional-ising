@@ -1,0 +1,21 @@
+id: u339-thermal-susceptibility-endpoint
+kind: conclusion
+title: 完整磁化率端点的谱与空间长度
+claim: 原亚临界端点律P(X=x)=G_β(x)/χ_β，a=6C*εχ_N^c，实际谱概率满足π([cλ_N,∞])≤(1+c^-1)a。a≤1/256时以至少5/8概率每个坐标都超过N/(16√a)；各正阶矩与固定分位数有相应长度下界。εχ_N^c→0时这些长度/N趋∞；平方根尺度加强仍需χ_N^c=o(N²)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/thermal-endpoint.md#1-model-and-finite-scale-statement
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/thermal-endpoint-review.md
+relation_list:
+- type: use
+  target_id: u339-thermal-mass-critical-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/thermal-endpoint.md#1-model-and-finite-scale-statement
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: u332-e-quantitative-finite-deletion-amplitude
+kind: conclusion
+title: Quantitative local mixing gives an explicit finite-deletion amplitude rate
+claim: For deterministic deleted edges B whose endpoints and source x lie in Λ_n, let d_B=μ^∅(n_B=0)>0 and a_B(x)=μ^(x∞)(n_B=0)/d_B. If y∉Λ_N and n≤N^(1/600), then |G^B(x,y)/G(x,y)−a_B(x)|≤min{1,C/[d_B√log N]}. Since d_B≥exp(−β_c|B|), deterministic growing B_N with |B_N|≤(1/2−ε)β_c⁻¹loglog N have error at most C(log N)^(−ε), retaining the support restriction. No positive lower bound on a_B is needed; deletions isolating the source may have a_B=0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/mixing-normalization-interface.md#1-uniform-convergence-of-the-actual-finite-deletion-ratio
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-quantitative-current-mixing.md
+  note: The separately recorded §11 complete audit passes NI1–NI16, with the zero-count denominator, edge-count cost and local-radius condition.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

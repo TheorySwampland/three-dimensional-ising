@@ -1,0 +1,20 @@
+id: u332-l-fk-pendant-escape-obstruction
+kind: conclusion
+title: An induced pendant vertex preserves covariance but creates FK escape
+claim: Take A=B_T, u=(T,0,0), v=(T+1,0,0), and H=A union {v} with all induced nearest-neighbor edges at β_c. The added leaf leaves the entire spin marginal on A unchanged, while its FK bridge opens independently with probability τ=tanh(β_c). Thus χ_(H,B_R)−χ_(A,B_R)=0 but E_H(B_R,A)=τΣ_(x∈B_R)φ_A(0 connected to x,0 connected to u)>0 (FBR30). The exact ratio is 1 if u is outside K and 1−tanh(β_c) if u∈K (FBR31). This rules out a generic escape bound by a constant times the free-box two-point difference, without ruling out an estimate exploiting the full exterior of Z³.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md#9-the-induced-nearest-neighbor-pendant-diagnostic
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fk-root-mass-boundary-remainder.md
+relation_list:
+- type: use
+  target_id: u332-l-fk-root-boundary-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md#9-the-induced-nearest-neighbor-pendant-diagnostic
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

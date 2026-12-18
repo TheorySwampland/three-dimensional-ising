@@ -1,0 +1,21 @@
+id: u339-conditional-component-score-covariance
+kind: conclusion
+title: Conditional component-score covariance in the actual channel
+claim: Keep the exact component normalization π_(k,z)=Q_kR_C²/a_k and Y_k=−log a_k in the finite original experiment. For Σ_k=Cov_(π_k,z)(d_C), CCS4–5 give E_πexp(v·d_C)≤exp{Y_k+ρ||v||²/4} and 0≼Σ_k≼ρ(log2+2Y_k)I. Under the actual output, every finite-energy tensor test F and 0<tρ<1 obey E[||Σ_k||_op||F||²]≤2a_ρ(t)E||∇F||²+[ρlog2+2b_ρ(t)]E||F||² (CCS7), with RSM’s coefficients. The complete curl still requires the original conditional matrix variance and its energy in CCS9–10; the operator bound does not pay those contractions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/conditional-component-score-covariance-checkpoint.md#2-a-pointwise-directional-exponential-bound
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/conditional-component-score-covariance-full-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/actual-root-score-multiplier-and-variable-curl.md#2-entropy-under-the-actual-output
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/conditional-component-score-covariance-checkpoint.md#3-actual-moments-and-a-varying-test-multiplier
+  note: CCS7 uses RSM7–8 actual-output entropy estimates; it does not reverse the root-score inequality or identify it with the conditional score covariance.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

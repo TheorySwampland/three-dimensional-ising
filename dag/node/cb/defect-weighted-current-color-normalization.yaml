@@ -1,0 +1,23 @@
+id: defect-weighted-current-color-normalization
+kind: conclusion
+title: The four-source current gap equals a weighted cross-color association gap
+claim: For four independently weighted nonnegative spin sums M_i in a finite free zero-field ferromagnet, C₁₂C₃₄>0, use independent rotated replicas with active plus/minus FK connection variables A_xy^± and Q_ij^±=∑_(x,y)w_i(x)w_j(y)A_xy^±. Then −κ(M₁,M₂,M₃,M₄)/(2C₁₂C₃₄)=1−E(Q₁₂^+Q₃₄^-)/(EQ₁₂^+ EQ₃₄^-). The same ratio equals E_π p, where π weights each source quadruple by ∏w_i G₁₂G₃₄/(C₁₂C₃₄), and p is connection of the original source pairs in their two-current union. The colors are coupled, not sampled independently. Every common field multiplier cancels. At fixed source scale, thermodynamic cumulants pass through spin moments; no growing nonlocal-event convergence or positive mesh-uniform gap follows from the identity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/bulk-frontier-update.md#four-point-calculation
+- research/critical-3d-ising-conformal-limit-defect/msg/bulk-nongaussian-literature.md#exact-normalization
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/bulk-frontier-update.md#remaining-estimate
+  note: The source records an independent algebra review of the factor eight, finite free zero-field scope, weighted normalization and association direction.
+relation_list:
+- type: use
+  target_id: base-rotated-replica-fourth-connection
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/bulk-frontier-update.md#four-point-calculation
+  note: The weighted identity explicitly contracts the pointwise rotated-replica covariance formula with four independent source weights.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

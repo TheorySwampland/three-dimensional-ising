@@ -1,0 +1,20 @@
+id: u333-fi-signed-response-integral
+kind: conclusion
+title: The signed boundary remainder is an exact Ising response integral
+claim: For any real observable $R$ on the finite spin space, $E_{\mu_0}|E_{\mu_0}[R\mid\sigma_B]|^2=(E_{\mu_0}R)^2+\int_0^\infty\mathbf E\sum_{z\in B}\operatorname{Cov}_{Y(s)}(R,\sigma_z)^2\,ds$. Applied to $R=X-P$ in the symmetric free box, this is exactly the gluing defect $\|U_X-PV\|_0^2/\|V\|_0^2$, retaining the full $V$ and all signed cancellations. For a signed linear predictor the response sum is taken with its signs before squaring; for nonlinear $P$ the energy identity still holds but is no longer a two-point-only statement. The observation is the original finite-graph channel $Y_z(s)=s\sigma_z+W_z(s)$ with independent Brownian motions at the observed spins; the posterior changes only the fields on that original graph.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#2-an-exact-energy-identity-with-the-entire-gluing-denominator-retained
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-gaussian-observation.md
+relation_list:
+- type: use
+  target_id: u333-fi-actual-gluing-norm
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#2-an-exact-energy-identity-with-the-entire-gluing-denominator-retained
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

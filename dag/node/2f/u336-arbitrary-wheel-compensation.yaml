@@ -1,0 +1,32 @@
+id: u336-arbitrary-wheel-compensation
+kind: conclusion
+title: 任意八条 wheel 强度的 native compensation 与任意网格强度
+claim: AW24–36：五顶点原自由零场 wheel 的八条独立有限非负原强度，opposite pair native covariance 有显式四角非负 certificate，位于 λD+dN0/(4T²) 与 D/2，严格正等价原矩 m,n,D均正。exact degree-two 原边缘先消元后 doubling，将结论传至九顶点十二边 planar grid 的所有独立非负强度。保留零边界；未声称任意零边图结构 iff 或任意 exterior/native covariance。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch36-arbitrary-wheel/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-native-parity-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md
+  note: AW26采用 NG universal parity compensation identity。
+- type: use
+  target_id: u336-native-half-covariance-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md
+  note: AW27的D/2上界采用NQ原条件GKS residual。
+- type: use
+  target_id: u336-native-three-terminal-refinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-arbitrary-wheel/arbitrary-strength-wheel-native-compensation.md
+  note: AW29–35 degree-two精确原边缘与native covariance传递保留TI的完整假设。
+- type: refer
+  target_id: u336-three-parameter-wheel
+  note: NW三参数定理是先前受限强度族；AW不以仅核对旧参数样本代替全八强度证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

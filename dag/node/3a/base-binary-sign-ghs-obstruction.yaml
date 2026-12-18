@@ -1,0 +1,39 @@
+id: base-binary-sign-ghs-obstruction
+kind: conclusion
+title: A finite Gaussian sign law violates GHS
+claim: |-
+  The general inverse-\(M\) sign construction does not inherit GHS. An explicit finite example makes the missing condition concrete. Let \(Z,Z_1,Z_2,Z_3\) be independent standard Gaussians and set
+
+  \[
+  X_0=Z,\qquad X_i=(Z+\sqrt{99}\,Z_i)/10\quad(1\le i\le3).
+  \]
+
+  Its precision has \(K_{00}=34/33\), \(K_{ii}=100/99\), \(K_{0i}=-10/99\), and all other off-diagonal entries zero. Thus all preceding finite sign inequalities apply. Tilt its sign law by \(e^{h\sigma_0}\), where \(h=\tfrac12\log39\) and \(q=\tanh h=19/20\). Put
+
+  Here \(\Phi\) denotes the one-dimensional standard Gaussian distribution function only in this paragraph. Conditioning on \(Z\) makes the leaves independent. Consequently their third cumulant is exactly
+
+  \[
+  \kappa_h(\sigma_1,\sigma_2,\sigma_3)
+  =q[T-3ab+2q^2a^3].
+  \tag{31}
+  \]
+
+  \[
+  \begin{aligned}
+  \kappa_h(\sigma_1,\sigma_2,\sigma_3)
+  &\ge qA^2\varepsilon^3
+  \left[\frac{4q^2}{\pi}-1-\frac{7\varepsilon^2}{1-\varepsilon^2}\right]\\
+  &>qA^2\varepsilon^3\frac{16973}{217800}>0.
+  \end{aligned}
+  \tag{32}
+  \]
+
+  This contradicts the nonpositive third cumulant required by GHS in nonnegative fields. It prevents promoting the binary comparison class to ferromagnetic pair-Ising laws or their marginals merely from the proved properties. It does not assert that the particular stationary fields (21) have this finite-star marginal, nor does it settle GHS for those particular fields.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/normalization-cycle-obstruction.md#ghs-boundary
+topic_list:
+- obstruction
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

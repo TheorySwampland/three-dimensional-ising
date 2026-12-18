@@ -1,0 +1,21 @@
+id: defect-signed-unicyclic-three-energy
+kind: conclusion
+title: Coefficient-one three-energy comparison on signed unicyclic graphs
+claim: Let a finite simple connected free zero-field Ising graph have exactly one cycle and arbitrary finite real couplings κ, including zeros. For any finite positive reference J≥|κ|, the absolute third cumulant of three actual edge energies, with repetitions allowed, is bounded by the eight endpoint-labeled Gaussian triangle products formed from G_J. Additional positive-reference edges are allowed. Repeated-probe comparisons hold for arbitrary pair observables on any finite graph. The theorem does not establish three arbitrary pair observables on a general signed graph or the general signed multicyclic case.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/signed-cycle-three-energy.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/signed-cycle-three-energy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/signed-cycle-three-energy.md#repeated-probe
+  note: The repeated-probe statement explicitly adopts the energy covariance envelope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

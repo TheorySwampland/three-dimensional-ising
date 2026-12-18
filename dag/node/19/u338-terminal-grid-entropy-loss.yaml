@@ -1,0 +1,22 @@
+id: u338-terminal-grid-entropy-loss
+kind: conclusion
+title: Terminal-grid entropy loss and innovation variance
+claim: For two real summable source tilts μ_b and ν = μ_c of the prescribed critical state, let L_{r,s} be the relative-entropy loss under coarsening from F_r to F_s, r | s, and let B_{r,s}^ν(W) be the final-law innovation variance of W = F_{c−b}. Then |L_{r,s}−B_{r,s}^ν(W)/2| ≤ (2/3)(S_r+S_s) ≤ 4S_s/3, with 0 ≤ L_{r,s} ≤ A_s/2 and 0 ≤ B_{r,s}^ν(W) ≤ A_s. The baseline field may be arbitrarily signed and large and does not enter the constants. For source displacement w between L and L′ in one fixed scale window, A_s(w)≤Cθ²δ²q, max_Ca_C≤Cθ²δ²q(s/R)³, and S_s(w)≤C|θ|³|δ|³q^{3/2}(s/R)^{3/2}, δ=log(L′/L) (SS19). Constants remain uniform as δ→0. With unequal strengths, the source distance becomes |θ′−θ|+|θ||δ|. The baseline may be signed and large; these are source-displacement bounds.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-source-response-batch-04.md#1-result-and-the-four-parameters
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-source-response-batch-04.md#4-physical-scale-coefficient-budget
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-scale-source-response-batch-04.md
+relation_list:
+- type: use
+  target_id: u338-all-real-cell-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-source-response-batch-04.md#2-why-the-tilted-baseline-still-has-the-needed-cell-control
+  note: 采用任意带符号倾斜下的胞压力三阶预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

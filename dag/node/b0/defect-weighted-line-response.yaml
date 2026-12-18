@@ -1,0 +1,21 @@
+id: defect-weighted-line-response
+kind: conclusion
+title: 平方可和行源的加权传播与实指数集中
+claim: 任意临界支配 signed/in-homogeneous 基线，d∈ℓ² 的中心化行能量以 endpoint P(d) 控制：H²≤4B²q²||d||²，r≤12B||d||∞[1+log(||d||2/||d||∞)]；式(10)局部 MGF 与式(11)集中成立，固定 ℓ² score 实际有所有实指数矩及 entire MGF，不声称全局零点不存在。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md#weighted-kernel
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/weighted-line-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md#weighted-kernel
+  note: 系数一比较使有限正参考传播可控。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

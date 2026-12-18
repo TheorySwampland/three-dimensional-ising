@@ -1,0 +1,28 @@
+id: u333-p-selected-small-ball-moment
+kind: conclusion
+title: Nonasymptotic selected-moment payment
+claim: In the same physical joint with $U=M_1M_2/V$, actual completed density $0\le j\le B$, and mass $m$, QAC11 gives $u_2=\int U^2dF\ge a^4[m-B\sqrt{6C_0\max\{a,s_\delta\}}]_+$ for every $a>0$. For $m>0$, $\delta(B/m)^8\le6/(96C_0)^4$ implies $u_2\ge3m^9/[4(96C_0)^4B^8]$ (QAC13). The eighth-power cost remains when $B$ grows. On any stipulated family with the same original sources and completed measures, fixed $0<B<\infty$, $\delta_R\to0$, and $\liminf m_R\ge b_*>0$, QAC14 gives a positive lower limit for $u_{2,R}$. Such a collapse family is not asserted to exist.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md#4-a-nonasymptotic-selected-moment-payment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-moment-anti-concentration-and-gaussian-response.md#2-a-finite-measure-anti-concentration-lemma
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-moment-anti-concentration-and-gaussian-response.md#4-quantitative-small-intervals-from-a-fourier-kernel
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-moment-anti-concentration-and-gaussian-response.md#5-positive-selected-moment-on-a-stipulated-collapse-family
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quantitative-lee-yang-small-ball-and-selected-moment.md#0-exact-target-independent-preparation-and-disposition
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-moment-anti-concentration-and-gaussian-response.md#0-exact-target-disposition-and-preparation-boundary
+relation_list:
+- type: use
+  target_id: u333-p-lee-yang-uniform-small-ball
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md#4-a-nonasymptotic-selected-moment-payment
+- type: use
+  target_id: u333-p-completed-physical-density
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md#3-the-exact-natural-source-bias-and-the-actual-completed-density
+  note: 保留 h_F≤Bh_w 与原 source-bias L2 范数，不用 selected 副本独立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

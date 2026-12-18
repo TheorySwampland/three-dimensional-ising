@@ -1,0 +1,21 @@
+id: defect-source-core-pruning-core-obstruction
+kind: conclusion
+title: 端点 core 精确分解及条件化真空反例
+claim: 最小 terminal block-cut core 的余图必须保留 core 顶点，条件纤维是每余分量至多触及一个 core 点的 separation-conditioned 真空流；式(12)–(16)给精确权重、冷却比与熵恒等式。诱导立方有限例子显示其余图平均度可高于完整真空，另有固定根占用条件后的 coefficient-one 记录支配失败；不能点态搬用普通诱导补域抵消。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/source-core-pruning.md#exact-terminal-core
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/source-core-pruning-review.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/critical-response-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-core-pruning.md#exact-terminal-core
+  note: Extending the ordinary-domain vacuum cancellation interface pointwise to the pruned terminal core; its exterior is a separation-conditioned vacuum flow, not the ordinary deleted-vertex domain.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

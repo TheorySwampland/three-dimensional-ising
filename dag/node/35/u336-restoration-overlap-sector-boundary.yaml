@@ -1,0 +1,29 @@
+id: u336-restoration-overlap-sector-boundary
+kind: conclusion
+title: Restoration covariance and root coalescence occupy different overlap sectors
+claim: In the actual fixed free-hole vacuum kernel with nonnegative summable f, Cov(M_f²,σ_aσ_b)=4E[F_{C(a)}F_{C(b)}1_{q_C(a)≠q_C(b)}] (PB7), whereas root coalescence uses distinct same-color components. The fixed-hole CS/MP restoration score obeys 0≤V^(−1)E[jXc(K;w)]≤D_R≤(√2B/p)√δ_R (PB9–10), so its direct original-normalized transfer vanishes under collapse. This does not assert that coalescence vanishes or transfer the peer's different subcritical sourced-row law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch38-saturated-ports/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md
+  note: PB §4采用CS finite deterministic comparison并按固定cut/ summable source通过到critical hole。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md
+  note: PB10采用RPF17的原jX删除variance预算。
+- type: use
+  target_id: u332-l-multiport-alternating-loop-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md
+  note: PB9采用MP1–12及其fixed-hole loop-series passage，不采用MP15不同subcritical row。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,18 @@
+id: astra-e-fixed-count-likelihood-covariance
+kind: conclusion
+title: Count projection retains an exact conditional likelihood covariance
+claim: For every count k with q_k>0, l_uv(k)=c₀[l_up(k)l_vp(k)+Cov_Qp(L_up,L_vp|M=k)]+E_Qp[R|M=k], where c₀=2C_upC_vp/(C_uvV_p) and R(S)=(V_p/C_uv)[A_uv/A_p−2A_upA_vp/A_p²]. All four source normalizers are retained. On tree supports R≤0, but that does not bound the conditional covariance. In the plane-path example the covariance is positive and its weighted contribution stays order one even while the separate mixed count likelihoods tend to one.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-count-source-comparison-audit.md#4-the-missing-conditional-covariance-is-exact
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fixed-count-source-comparison-audit.md#review-object-and-verdict
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fixed-count-source-comparison-audit.md#4-count-entropy-and-original-model-scope
+  note: FC1–FC16 at frozen SHA256 f54b1d519be51f01e8209388729d4c641a7024ddb8e3f778704c7ed044317bb8, matching current bytes; complete tree-support sums, conditional covariance, and bounded count-one contribution.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

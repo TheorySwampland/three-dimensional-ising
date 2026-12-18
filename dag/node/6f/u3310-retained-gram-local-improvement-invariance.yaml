@@ -1,0 +1,27 @@
+id: u3310-retained-gram-local-improvement-invariance
+kind: conclusion
+title: Local improvements and fixed smoothing leave the retained stress criterion unchanged
+claim: For the original Gram matrix, cap, threshold and projector held fixed, |N_(a,4,+)^(T⁰+I)−N_(a,4,+)^(T⁰)|≤B_(a,4)(I), without an inverse-threshold cost. Under sampled M0 with a⁵/b_a²→0, or separately the stated pointwise-power regime, all mesh-first inner limsups coincide, including infinite values and compact-source-family versions. Fixed finite smoothing with total weight one and zero first moment belongs to this class. The complete recentered physical correction response is ≤C|p|a^(2Δ−1)R^(1−4Δ) under the power premise; applying that sharper literal-shell statement to a general seed additionally needs its actual inversion character. GT27 remains unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#0-result-and-the-exact-remaining-problem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#5-full-source-sobolev-norm-and-invariance-of-gt27
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#actual-signed-physical-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#6-a-scalar-improvement-using-only-original-nn-bonds
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#7-failure-boundary-and-remaining-estimate
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-local-second-difference-os-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#5-full-source-sobolev-norm-and-invariance-of-gt27
+- type: refer
+  target_id: u3310-retained-gram-sct-bound-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#7-failure-boundary-and-remaining-estimate
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u333-fq-clipped-four-current-attachment-budget
+kind: conclusion
+title: A clipped original four-current budget bounds extra attachment
+claim: Draw two independent original sourced-plus-vacuum pairs with sources w,v. Let T be the first sourced current’s positive component, C its augmented component, C′ the second pair’s component, and ε_I=P(C′∩T=∅,C∩C′∩I≠∅). With J_T(u)=Σ_(e:D↔T)A_e^T(u), h_v(T)=P_v(C′ hits T), define B_I,v(T)=min{1−h_v(T), V_v^−1Σ_(u∈I∖T)F_v,D(u)²J_T(u)}. Then ε_I≤E_wB_I,v(T) (ZA15); keeping π_v,T(u) gives a stronger bound. Fixed-source true free exhaustion and summable-source restoration pass it at every fixed width. For the original full Gaussian, ε_R≤E_wB_(Q_MR,w_R)(T)+C/M, M≥4 (ZA16). Each of E prediction(C)/V, ECap(C), and ECap(C∖T) is at most2δ_R−δ_R²+C/M+E_wB_(Q_MR,w_R)(T), separately (ZA17).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/zero-crossing-attachment-and-retained-avoidance.md#4-the-actual-four-current-upper-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-zero-crossing-attachment-and-retained-avoidance.md
+relation_list:
+- type: use
+  target_id: u333-fq-zero-crossing-accessible-edge-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/zero-crossing-attachment-and-retained-avoidance.md#4-the-actual-four-current-upper-bound
+- type: use
+  target_id: u333-fq-retained-avoidance-original-denominator
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/zero-crossing-attachment-and-retained-avoidance.md#4-the-actual-four-current-upper-bound
+- type: use
+  target_id: u333-fq-single-positive-attachment-capacity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/zero-crossing-attachment-and-retained-avoidance.md#5-fixed-width-infinite-passage-and-the-paid-spatial-tail
+  note: PT’s first-positive-component prediction/capacity input is retained; the complete-component C/M tail is separately credited to CT.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

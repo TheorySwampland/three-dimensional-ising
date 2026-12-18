@@ -1,0 +1,27 @@
+id: u332-l-root-variance-certificate-floor
+kind: conclusion
+title: DSS 根方差上证书的有限能量下限
+claim: DSS 单边界比较保留 Cov_h(σ_a,σ_b)≤G₀(a,b)(1−m_a(h)²)，是已有定理的直接形式。在原 Gaussian 局域场行，所得上证书 Dχ∫(1−m₀(u)²)du 介于固定正倍 Dχ√C_R 与 Dχ√C_R；对真实损失阈值 η≥C_R^{-1}，优化幅度证书仍≥e^{-1}sech²(6β_c)Dχ。下界的是该上证书，不是响应或损失事件概率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-root-variance-certificate-finite-energy-floor.md#1-the-full-variance-factor-in-the-published-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-root-variance-certificate-finite-energy-floor.md#3-finite-energy-fixes-the-size-of-this-variance-integral
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-root-variance-certificate-finite-energy-floor.md#4-the-accepted-cp-small-loss-use-has-a-corresponding-positive-floor
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-root-variance-certificate-finite-energy-floor.md
+relation_list:
+- type: use
+  target_location: https://arxiv.org/abs/2107.09243v3
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-root-variance-certificate-finite-energy-floor.md#1-the-full-variance-factor-in-the-published-comparison
+  note: 采用 DSS Theorem 1.1、equation (3.2) 的保留根方差因子。
+- type: use
+  target_id: u332-l-positive-clock-laplace-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-root-variance-certificate-finite-energy-floor.md#1-the-full-variance-factor-in-the-published-comparison
+  note: 仅小损失证书 RV10–11 采用已接受 CP；根方差界不依赖 CP。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

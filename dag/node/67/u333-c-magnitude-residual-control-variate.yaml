@@ -1,0 +1,17 @@
+id: u333-c-magnitude-residual-control-variate
+kind: conclusion
+title: A source-free magnitude residual can improve a multicoordinate estimator
+claim: For two distinct positive-rate observation copies i,j, possibly at one physical site, put $T_i=\theta_i\xi_i$, $\bar e_i=ET_i^2$, $H_i=e_i(\mathcal M)-\bar e_i$, $v_i=\operatorname{Var}e_i(\mathcal M)$ and $c_{ij}=G(x_i,x_j)^2$. Although $E(d_RH_iT_j)=0$, $E(T_iH_iT_j)=v_i\bar e_jc_{ij}$ (MQ8–MQ9). The control variate $P=T_i-c_{ij}H_iT_j$ keeps $E(d_RP)=\bar e_iF_R(x_i)^2/V_R$ and has $EP^2=\bar e_i-v_i\bar e_jc_{ij}^2<\bar e_i$ when $c_{ij}>0$ (MQ10). It strictly improves the single-$T_i$ Rayleigh ratio when that source covariance is positive. It is not a comparison with every optimized additive estimator; the residual product is outside the old square-free class and inside the magnitude-adapted class.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/magnitude-adapted-low-degree-physical-information.md#2-a-source-free-residual-can-still-improve-a-multicoordinate-estimator
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/magnitude-adapted-low-degree-physical-information.md#1-the-unchanged-physical-kernel-and-the-enlarged-space
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-magnitude-adapted-low-degree-physical-information.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

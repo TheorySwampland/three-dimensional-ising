@@ -1,0 +1,27 @@
+id: base-geometric-drift-criterion
+kind: conclusion
+title: Regular variation is convergence of the drift
+claim: For the Ising family with uniform covariance control and a fixed smooth test, the exact ratio identity log[b(e^(−t))/b(e^(−t−h))]=∫_t^(t+h)k(s)ds gives b(a) regularly varying with index κ if and only if k(t)→κ. A positive constant amplitude for the pure-power normalization is equivalent to convergence of ∫_(t₀)^∞[k(t)−κ]dt to a finite real value. Drift convergence alone does not imply this amplitude condition. For the fixed radial plateau normalization, k=Q_t(ψ,−x·∇ψ) is nonnegative and bounded, with bounded derivative. On a countable dense rational Schwartz subspace, absolute integrability of D_t(f)=iE[e^(iY_t(f))Y_t(Af−k(t)f)] gives full strong S′ law and mixed-moment convergence, with characteristic-value error bounded by ∫_t^∞|D_s(f)|ds. Equivalently sufficient is absolute integrability of every mixed-moment drift. Full law convergence only forces D_t(f)→0; this weaker necessary condition does not by itself ensure convergence. No model-specific integrable drift estimate is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/scale-drift.md#regular-variation-is-convergence-of-the-drift
+- research/critical-3d-ising-conformal-limit/work/scale-drift.md#differentiating-geometric-scale
+- research/critical-3d-ising-conformal-limit/work/scale-drift.md#a-law-convergence-criterion
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/scale-drift.md#result-of-this-pass
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/normalization-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/scale-drift.md#regular-variation-is-convergence-of-the-drift
+  note: 采用精确尺度关系与方差规范。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/scale-drift.md#regular-variation-is-convergence-of-the-drift
+  note: 采用统一协方差、紧性和矩确定性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

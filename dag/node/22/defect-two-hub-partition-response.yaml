@@ -1,0 +1,19 @@
+id: defect-two-hub-partition-response
+kind: conclusion
+title: The exact two-hub partition and fourth-cumulant response identity
+claim: In a finite free zero-field ferromagnet, use μ_C=G_C P^{C,∅}, C=(a,b,c,d), g=G_zw and Q_C=−U₄(C). Let T be the all-six-connected mass, D the abcd|zw mass, and H the sum of the six 3+3 terminal partitions separating the hubs. Then ∑_{ij|kℓ}G_ijzw G_kℓzw−gG_Czw=2(T+D+H)=∑F_ijF_kℓ+g²Q_C+g∂_{Jzw}Q_C, where F_ij=G_ijzw−gG_ij. The derivative equals ∑_{i∈C}[G_iz Q_(C\i,w)+G_iw Q_(C\i,z)]−U₆(C,z,w). The identities retain repeated marked occurrences, including coincident hubs. U₆≥0 yields the stated upper bound with the shifted fourth-cumulant terms; no derivative sign or double-current FKG is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md#exact-partition-identity
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md#exact-response-form
+- research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching.md#finite-upper-bound
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/two-hub-switching-review.md
+  note: Independent partition/algebra audit covers the distinct-terminal identities and finite upper bound. The recorded research-lead review covers repeated occurrences, smearing, local-moment limit passage and critical exponents.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

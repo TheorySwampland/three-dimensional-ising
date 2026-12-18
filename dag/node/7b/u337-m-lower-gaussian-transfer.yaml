@@ -1,0 +1,26 @@
+id: u337-m-lower-gaussian-transfer
+kind: conclusion
+title: 任意下耦合自由律向自身协方差 Gaussian 的统一转移
+claim: 原最近邻参考 J*=beta_c、确定非负可和 envelope w_a，任意 0≤J≤J* 的 canonical free 律和有限维实 profiles |v_j|≤w_a，其固定混合矩与自身 covariance C 的 Wick 矩差≤原正 envelope 对应 pairing deficit；复变换差≤e^(S²V_a/2)(1−e^−B_a(S))。若 V_a 有界且一个正幅度的 B_a 趋零（或原四阶亏损趋零），则对全部下耦合、真空洞和支配 profiles 一致给 BL 距离趋零及固定阶混合矩转移；不要求 covariance 保留或具有共同极限，不是 TV 收敛。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coupling-downward-gaussian-transfer.md#3-exact-signed-vector-comparison-with-its-own-gaussian
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coupling-downward-gaussian-transfer.md#5-uniform-exponential-integrability-and-matching-covariance-laws
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-coupling-downward-gaussian-transfer.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coupling-downward-gaussian-transfer.md#2-credited-finite-comparisons-and-their-fixed-source-passage
+  note: 仅采用 CP1–15：正标量亏损积分及固定可和源 passage。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coupling-downward-gaussian-transfer.md#2-credited-finite-comparisons-and-their-fixed-source-passage
+  note: WI 的全部 labeled pairing remainder 随耦合单调，含重复标记。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

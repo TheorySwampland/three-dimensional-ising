@@ -1,0 +1,21 @@
+id: u333-fi-latent-weak-posterior
+kind: conclusion
+title: Latent posterior weak comparison for complete Gaussian bulk records
+claim: Use the prescribed infinite critical free zero-field Ising state, the same SQ radii, and fixed-dimensional deterministic targets satisfying $|v_i^a|\le C_aw_i$. Fix $\alpha>0$ with $4\alpha$ in BD's small-strength range. On every subsequence of the same SQ list with $\delta_R\to0$, $E_{p_Y}[d_{\rm BL}(\mathcal P_R(Y),N(m_R(Y),H_R))^2]\to0$, uniformly over the displayed target bounds. The arrays may vary with $R$, singular $H_R$ is permitted, and neither $K_R$ nor $H_R$ is required to have a unique limit. The targets use the original Gaussian-source variance normalization. The convergence is in squared bounded-Lipschitz distance under the actual output law, not posterior total variation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/latent-posterior-weak-comparison.md#1-original-experiment-and-assertions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-latent-posterior-weak-comparison.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-output-density.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/latent-posterior-weak-comparison.md#8-ordered-limits-dependencies-and-remaining-boundaries
+  note: BD 完整较强输出 TV 与新的降级/反卷积论证；不采用 MP 根目标定理。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

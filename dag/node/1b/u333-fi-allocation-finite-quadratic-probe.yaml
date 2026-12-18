@@ -1,0 +1,21 @@
+id: u333-fi-allocation-finite-quadratic-probe
+kind: conclusion
+title: A finite quadratic probe for the common allocation mode
+claim: In any finite zero-field ferromagnetic Ising model with finite nonnegative couplings and nonzero nonnegative source weights, let $m=E[(X^2+Y^2)/(2V)\mid q]$ for independent replicas and $q_i=\sigma_i\tau_i$. For finite $A,B$ each containing positive source weight and $K=A\cup B$, the original pair mass and probe quantities of MP3–MP4 satisfy $\operatorname{Var}(m)\ge\operatorname{Var}(m_K)\ge(2p_{AB}-2\delta VM_{AB})_+^2/(9B_AB_B)$. The statement requires neither disjoint boxes nor a lattice, and retains all physical source repetitions and repeated moment indices.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/macroscopic-even-allocation-probe.md#1-original-variables-and-the-finite-statement
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-macroscopic-even-allocation-probe.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/macroscopic-even-allocation-probe.md#2-exact-coefficient-and-the-accumulated-defect-cost
+  note: 既有 QB31–32 pointwise overlap covariance。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

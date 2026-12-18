@@ -1,0 +1,26 @@
+id: u336-ts-finite-source-compensation
+kind: conclusion
+title: 三源及有限支持源的 M-matrix 补偿系数
+claim: TS1–3：有限零场自由铁磁图、完整 overlap precision 为 M-matrix 时，至多三位置非负源满足 E_I+4D₀/3≤7K/3；m≥2 位置有 λ_m=(m+4)/3 的 E_I+(λ_m−1)D₀≤λ_mK。若三源另满足每对 w_cG_ca≥4w_a/5，则系数二成立。条件按实际有效 block 源可拼接至 cactus；不声称支持无关常数或原 cubic M-matrix 性。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch18-three-source-compensation.md#4-an-exact-compensated-remainder
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch18-review-three-source-compensation.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-cm-two-source-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch18-three-source-compensation.md
+  note: §1–2 采用 CM endpoint bound。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch18-three-source-compensation.md
+  note: §6 使用 CC 的实际 block 源和精确补偿。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

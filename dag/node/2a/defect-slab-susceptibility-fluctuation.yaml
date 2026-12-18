@@ -1,0 +1,25 @@
+id: defect-slab-susceptibility-fluctuation
+kind: conclusion
+title: 完整 slab 条件 susceptibility 的匹配律涨落
+claim: U=Var(B_N|slab) 与实际无条件 V_N 的 L²(P_u) 距离由式(4) T_slab 控制；固定 h 为 O(√N log^(3/2)N)，h=o(log N) 为 N^(1/2+o(1))。有限观测和有限宽均统一；较大厚度保留 e^(4βh) 成本，不能声称多项式厚度界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/slab-susceptibility-fluctuation.md#statement-and-constant
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/slab-susceptibility-fluctuation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-fluctuation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-susceptibility-fluctuation.md#statement-and-constant
+  note: 采用 shorter reflected physical-source 的完整平面涨落界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/tilted-slab-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-susceptibility-fluctuation.md#statement-and-constant
+  note: 采用统一有限宽 Fisher 估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

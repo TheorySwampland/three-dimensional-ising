@@ -1,0 +1,21 @@
+id: u3310-ri-no-global-iid-containment
+kind: conclusion
+title: Ordinary RI cannot contain a fixed positive-density iid deletion set
+claim: For every fixed finite RI level v, the ordinary obstacle on the entire lattice cannot stochastically contain iid vertex deletion of any fixed density ρ>0. Its avoidance of Q_L is at least e^{−CvL}, using cap_g(Q_L)≤CL, whereas such containment would force avoidance at most (1−ρ)^{|Q_L|}. This excludes every coupling with that set inclusion, not a source-specific variance comparison or a separately justified finite-window comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#7-why-this-domination-cannot-be-assigned-to-interlacement-obstacles
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch28-iid-dilution-review.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#7-why-this-domination-cannot-be-assigned-to-interlacement-obstacles
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md#7-why-this-domination-cannot-be-assigned-to-interlacement-obstacles
+  note: Assigning IID2–19 to ordinary RI merely by matching singleton retention and asserting global iid-deletion containment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-ordinary-fold-reveal-transport-identity
+kind: conclusion
+title: Full reveal increments retain conditional-distribution transport
+claim: For a conditional reveal probability p and fixed-bit functions H₁,H₀, the full reveal increment is δ_iH=E(∂_iH|past)+p(E₁H₀−E₀H₀)+(1−p)(E₁H₁−E₀H₁). For increasing H, the last two terms are nonnegative by conditional allocation FKG. Doob covariance uses the full increments. In the paired line example their direct products vanish but the transport contribution carries positive covariance, so it cannot be dropped or uniformly bounded by direct paired energy.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-direct-insertion-obstruction.md#4-where-the-missing-covariance-resides
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ordinary-fold-direct-insertion-obstruction.md
+  note: Independent nonauthor review passes the matching DI1–DI12 finite-line calculation and its paired-only scope. The author uses exact finite tree algebra and no numerical tests; arbitrary separated point sources are retained.
+relation_list:
+- type: refer
+  target_id: astra-e-ordinary-fold-paired-direct-insertion-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-direct-insertion-obstruction.md#4-where-the-missing-covariance-resides
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

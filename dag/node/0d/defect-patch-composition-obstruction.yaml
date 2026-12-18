@@ -1,0 +1,25 @@
+id: defect-patch-composition-obstruction
+kind: conclusion
+title: generic rational polygon 的当前 patch 方法尖锐障碍
+claim: 对 W=XY²Z³ 的 γ_N=W^NZ^N(W⁻¹)^NZ⁻ᴺ，任何有限 coordinate-plane/45° staircase whole-module patch decomposition 都有总 perimeter≥(4/9)Nlog(N/4)、既有 patch bound 总价≥Nlog²(N/4)/18；与 dyadic 上构造匹配 Θ(NlogN)、Θ(Nlog²N)。同位移固定 periodic word 或 O(N) 局域修补仅改 O(N) 费用。此为现有 decomposition-and-bound 方法下界，不是 Ising free energy 下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/patch-composition-obstruction.md#loop-and-allowed-patch
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/diagonal-loop-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/patch-composition-obstruction.md#loop-and-allowed-patch
+  note: 使用既有可控 staircase patch library 的几何约定。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/patch-composition-obstruction.md#loop-and-allowed-patch
+  note: 使用 dyadic 上构造确认方法量级尖锐。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/digitization-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/patch-composition-obstruction.md#loop-and-allowed-patch
+  note: 使用 ordered bounded-distance digitization 的 O(N) filling。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

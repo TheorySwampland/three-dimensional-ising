@@ -1,0 +1,26 @@
+id: u333-fi2-same-mask-appell-cubic-cross-operator
+kind: conclusion
+title: The same-mask Appell bound pays the cubic/fifth cross operator
+claim: On an original complete good mask with observed-law heat-bath gap g₀=1−q₀>0, the Appell synthesis map has ||A₅||²≤120g₀^(−5). Identifying its projection onto the complete cubic addition gives ||S₃^(−1/2)H₃₅||op²≤120g₀^(−5) and ||H₃₅ᵀS₃^(−1)r₃||²≤120g₀^(−5)Δ_(3,B), with zero correction for an empty cubic space. This retains the correlated same-mask correction and does not make it an O(α⁵) term.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md#4-the-precise-additional-closure-supplied-by-ap-and-qf
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-appell-quintic-and-degree-response.md
+  note: The coordinating proof reviewer explicitly did not author FI and records FI1–5 passing in their stated same-law scope.
+relation_list:
+- type: refer
+  target_id: u333-fa-complete-fifth-schur-correction-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md#4-the-precise-additional-closure-supplied-by-ap-and-qf
+  note: FI4 identifies the complete cross operator; the pending QF record states the resulting complete fifth Schur gain. The statements are not merged merely because one supplies the other.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/appell-schur-layer-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md#4-the-precise-additional-closure-supplied-by-ap-and-qf
+  note: FI3 explicitly adopts the separate same-law Appell synthesis norm; FI4 identifies its projection onto the complete cubic addition.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: fixed-power-amplitude-condition
+kind: conclusion
+title: The separate fixed-power signed primitive
+claim: For a candidate $\kappa=3-\Delta\in(2,5/2)$, define $A_\kappa(t)=\tfrac12\log V_{e^t}-\kappa t$. Then $A_\kappa(v)-A_\kappa(u)=\int_u^v(k_t-\kappa)\,dt$. A fixed finite nonzero power amplitude is equivalent to $\lim_{T\to\infty}\sup_{v\ge u\ge T}|\int_u^v(k_t-\kappa)\,dt|=0$ for one proved $\kappa$ in the required interval. If it converges to $A_\infty$, choosing the fixed constant $c=e^{-A_\infty}$ matches the reference variance normalization asymptotically. Existence of $\kappa$ is part of the missing assertion; the estimates above have not closed it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deterministic-scale-interface.md#5-the-separate-fixed-power-signed-primitive
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md#6-fixed-pure-powers-the-separate-scalar-amplitude
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/mixing-normalization-interface.md#4-the-fixed-pure-power-primitive-remains-a-different-estimate
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-deterministic-scale-interface.md#3-mgf-primitive-and-amplitude
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lee-yang-coordinates.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-quantitative-current-mixing.md
+  note: 复核覆盖条件归约；固定纯幂幅度尚未建立。 The added review sources cover the Lee–Yang coordinate primitive and the NI1–NI16 normalization-interface formulation.
+relation_list:
+- type: assume
+  target_id: fixed-power-signed-amplitude-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deterministic-scale-interface.md#5-the-separate-fixed-power-signed-primitive
+  note: 尾部 Cauchy 条件与指数存在仍是待建立的前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

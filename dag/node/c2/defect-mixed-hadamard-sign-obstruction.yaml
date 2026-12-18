@@ -1,0 +1,17 @@
+id: defect-mixed-hadamard-sign-obstruction
+kind: conclusion
+title: The mixed Hadamard expansion cannot make both signs positive
+claim: For the standard orthogonal Hadamard transform (a,b,c,d) of two positive-reference J replicas and two signed κ replicas, each edge has diagonal coefficient (J+κ)/2 and cross terms a_xb_y+b_xa_y+c_xd_y+d_xc_y with coefficient (J−κ)/2. Under the uniform single-site spin law E[abcd]=−1/2. Flipping the sign of d repairs that fourth moment but makes the c,d cross coefficients negative when J>κ. Thus this standard four-replica proof scheme cannot simultaneously invoke nonnegative base monomial moments and nonnegative interaction coefficients. It is not a counterexample to normalized signed energy domination.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/energy-product-analytic-review.md#generic-four-replica-obstruction
+topic_list:
+- defect
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/energy-product-analytic-review.md#generic-four-replica-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/energy-product-analytic-review.md#generic-four-replica-obstruction
+  note: Applying generic local Ginibre positivity to this mixed-reference Hadamard expansion by asserting simultaneous positivity of its base moments and interaction coefficients.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

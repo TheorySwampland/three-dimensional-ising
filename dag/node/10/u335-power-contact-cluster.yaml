@@ -1,0 +1,29 @@
+id: u335-power-contact-cluster
+kind: conclusion
+title: 纯幂紧性下的标量碰撞预算与聚类
+claim: 在固定纯幂全族紧性的等价条件下，任一 law 子极限几乎处处满足 0≤S₂ₙ≤CⁿΣ_π∏_{i,j∈π}|xᵢ−xⱼ|^(−α)，奇数核为零；偶数核局部属于 Lᵖ（p<3/α）。有限 mesh 的碰撞质量≤C_{R,n}(a+ε)^(3−α)。该子极限具有完整 Schwartz 张量聚类；次数分别为 p、q 的固定多项式柱函数的协方差有 (1+|t|)^(−α)[log(2+|t|)]^((p+q−2)/2) 上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/power-tightness.md#3-全阶标量核与聚类的推论
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-power-tightness.md
+relation_list:
+- type: use
+  target_id: u335-power-tightness-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/power-tightness.md#3-全阶标量核与聚类的推论
+  note: 采用等价条件提供全尺度二点上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md#4-一个明确的碰撞预算
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/power-tightness.md#3-全阶标量核与聚类的推论
+  note: 逐配对碰撞积分。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cluster-transfer.md#2-有限自旋上的有符号-lipschitz-协方差界
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/power-tightness.md#3-全阶标量核与聚类的推论
+  note: 采用 FKG 四个单调包络的聚类论证。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

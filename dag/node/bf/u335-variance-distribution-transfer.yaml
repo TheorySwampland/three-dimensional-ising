@@ -1,0 +1,21 @@
+id: u335-variance-distribution-transfer
+kind: conclusion
+title: 块方差规范的整个分布均方转移
+claim: 在固定谐振子 Hilbert 标度中，块方差规范的真实同概率空间辅助场与自旋场满足 E||Y_L−Ψ_L||²_{−6}≤C(L⁻⁴+L³/Γ_L²)≤C′L⁻¹。两族具有相同的强 S′ 子序列 law 极限，每个极限非零；全部固定 Schwartz 混合矩也转移。这些结论不需要先选出 Δ_σ。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/variance-auxiliary.md#4-整个分布的均方误差
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cluster-auxiliary.md
+relation_list:
+- type: use
+  target_id: variance-normalized-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/variance-auxiliary.md#4-整个分布的均方误差
+  note: 采用逐测试误差和已知块方差矩界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

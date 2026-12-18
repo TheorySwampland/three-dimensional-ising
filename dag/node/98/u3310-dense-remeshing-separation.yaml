@@ -1,0 +1,21 @@
+id: u3310-dense-remeshing-separation
+kind: conclusion
+title: Dense microscopic remeshing separates complete laws but preserves smooth fields
+claim: In the prescribed critical free state, rotating N separated elementary plaquettes gives an exact pushforward Gibbs law on the rewired graph. The full laws have TV distance at least 1−exp(−cN), and the nonnegative pair interpolation has Fisher information at least cN. Nevertheless the coupled smooth-field difference is bounded in each finite Lᵖ by C_{p,f}|b_a|a⁻¹ᐟ²; for a specified smooth test this exponent is sharp in L². Along the pair interpolation, all s,t∈[0,1] satisfy D(μ_s‖μ_t)≥γ_βN(s−t)²/2 and TV(μ_s,μ_t)≥1−exp[−γ_βN(s−t)²/8]. For permutations within disjoint lattice cubes of side at most an integer M≥2, identity outside, with 0<a≤1 and aM≤1, the smooth-field Lᵖ error is at most C|b_a|M²a⁻¹ᐟ²p₈(f), and E‖Φ_a^π−Φ_a‖²_{−8}≤Cb_a²M⁴a⁻¹. These endpoint comparisons do not identify the field laws at intermediate interpolated couplings.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/dense-remeshing.md
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-dense-remeshing.md
+relation_list:
+- type: use
+  target_id: u3310-local-averaging-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/dense-remeshing.md
+  note: §4采用前批series-decoration中完整signed Gaussian domination，块内零荷给进一步收益。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

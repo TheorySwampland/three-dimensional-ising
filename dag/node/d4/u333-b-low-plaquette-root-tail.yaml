@@ -1,0 +1,22 @@
+id: u333-b-low-plaquette-root-tail
+kind: conclusion
+title: Large original roots with low positive-plaquette density have exponential probability cost
+claim: For the two original integer currents on the nearest-neighbor cubic graph, let $L_\square(K,N)$ be the maximum number of vertex-disjoint elementary plaquettes whose four original edges are positive in the complete raw root. At fixed $J>0$, put $\vartheta=\tanh^8J$, $a_\square=\vartheta/32$, $C_\vartheta=(1-e^{-\vartheta/8})^{-1}$, $c_\vartheta=\vartheta/128$ and $\mathcal D=\{L_\square\le a_\square|K|\}$. BLC11 gives $P(|K|\ge8k,L_\square\le\vartheta k/2)\le e^{-\vartheta k/8}$ for every fixed source pair and original mixture. BLC13–14 give $P(\mathcal D,|K|\ge h)\le C_\vartheta e^{-c_\vartheta h}$ and $E[j1_{\mathcal D}1_{\{|K|\ge h\}}]\le BC_\vartheta e^{-c_\vartheta h}$ for real $h\ge16$. The finite boxes contain whole exploration cubes; the critical application uses the actual complete-root law. All raw support trees and roots with cycle rank at most $a_\square|K|$ are included, but not all cyclic roots.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#4-exponential-cost-of-a-small-local-cycle-density
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#3-a-root-exploration-with-untouched-internal-plaquettes
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/blc/reviewer/complete-independent-review.md#1-裁决与严格采用范围
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/root-parity-connectivity-conditioning-of-selected-boundary-weights.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#2-conditional-parity-law-before-conditioning-on-the-root
+  note: BLC4–5 restate RPC9–11’s original factorial parity law before any complete-root conditioning.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

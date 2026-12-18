@@ -1,0 +1,31 @@
+id: base2-regression-tv-stability
+kind: conclusion
+title: A regression stability bound
+claim: |-
+  Here is the dimension-free transfer needed after (ML). Let \(P,Q\) be any two joint laws of \((T,Y)\), and suppose \(\ell(Y)=\mathbb E_Q[T\mid Y]\). Put \(Z=T-\ell(Y)\), assume
+
+  \[
+  \mathbb E_P Z^4+\mathbb E_Q Z^4\le C_4,
+  \qquad \delta=\|P-Q\|_{L^1}\le1,
+  \]
+
+  and set \(g(Y)=\mathbb E_P[Z\mid Y]\). Then
+
+  \[
+  \boxed{\mathbb E_Pg(Y)^2\le C(C_4)\,\delta^{1/2}.}
+  \tag{10}
+  \]
+
+  Choosing \(L=\delta^{-1/4}\) proves (10). The case \(\delta=0\) follows directly. No density lower bound and no posterior moment assumption under the other law are needed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#a-regression-stability-bound
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/source-filtering-review.md#regression-transfer
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

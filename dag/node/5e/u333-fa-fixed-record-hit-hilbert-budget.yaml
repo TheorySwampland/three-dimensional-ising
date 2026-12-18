@@ -1,0 +1,27 @@
+id: u333-fa-fixed-record-hit-hilbert-budget
+kind: conclusion
+title: Conditioned current hits as a fixed-record Hilbert variance
+claim: 'On the finite original law with arbitrary finite fields and a fixed finite hard set I, form Ψ_I=(E[Z|σ_I],(√W_Z(C)r_C^I)_{C∩I=∅}). For every B⊂I, D9 identifies the conditional hit functional on I∖B with E[‖Ψ_I−E(Ψ_I|σ_B)‖²|σ_B]. Each next pin i∈I∖B has the nonnegative decrement D10: its actual target-prediction gain plus deletion-likelihood increment squares. Under original rational clocks π_i(α)=αq_i/(1+αq_i), D13 is the exact hazard-weighted drift, H(α)=Δ_Z(α)+L(α), and D15 gives H(α)≤H_h(I)min{1,Σ_i(1+αq_i)⁻¹}. This is a finite-record theorem; no scale-uniform recovery follows.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditioned-hit-hilbert-and-disagreement.md#3-a-fixed-full-record-hilbert-vector
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditioned-hit-hilbert-and-disagreement.md#4-the-original-complete-erasure-clocks-and-their-actual-gains
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditioned-hit-hilbert-and-disagreement.md
+  note: D1–D15 on a finite graph with a fixed finite terminal record; general exterior-pin sign and R-first recovery excluded.
+relation_list:
+- type: use
+  target_id: u333-fa-conditional-hit-gain-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditioned-hit-hilbert-and-disagreement.md#3-a-fixed-full-record-hilbert-vector
+  note: D7 extends the common original likelihood martingale to the stated signed-field law.
+- type: refer
+  target_id: u333-fa-pin-hit-payment-sign-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditioned-hit-hilbert-and-disagreement.md#3-a-fixed-full-record-hilbert-vector
+  note: D10 pays the sign for i in the hit set and the stated separator case, not general exterior pins.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

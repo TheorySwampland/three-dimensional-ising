@@ -1,0 +1,66 @@
+id: base-holder-composition-obstruction
+kind: conclusion
+title: Finite Hölder composition cannot improve the optimized direct bound
+claim: |-
+  Let \(\mu_0\) be a finite positive measure on a space \(\Omega\), let \(T:\Omega\to\mathbb R^d\), and set
+
+  \[
+  d\mu_\theta=e^{-\theta\cdot T}\,d\mu_0,\qquad
+  \mathcal A(\theta)=\mu_\theta(\Omega),\qquad
+  I(\theta)=\mu_\theta(\mathcal E)
+  \tag{1}
+  \]
+
+  for a fixed measurable event \(\mathcal E\). Work in a convex parameter domain on which all indicated masses are finite and positive. If \(I(0)=0\), absolute continuity gives \(I(\theta)=0\), so assume \(I(0)>0\). Define
+
+  \[
+  B(\theta)=\log\frac{\mathcal A(\theta)}{\mathcal A(0)},\qquad
+  h(\theta)=\log\frac{I(\theta)}{\mathcal A(0)}.
+  \]
+
+  Now take any finite sequence \(a_0=0,a_1,\ldots,a_r=\theta_*\), with possibly different exponents \(q_j>1\). Write
+
+  \[
+  \alpha_j=1-\frac1{q_j},\qquad
+  c_j=a_{j-1}+q_j(a_j-a_{j-1}),\qquad
+  A=\prod_{j=1}^r\alpha_j,
+  \]
+
+  \[
+  w_j=(1-\alpha_j)\prod_{k=j+1}^r\alpha_k.
+  \]
+
+  The parameter on the right belongs to the domain because it is a convex combination of the \(c_j\). A direct application of (2), with \(a=0\), \(b=\theta_*\), and \(q=(1-A)^{-1}\), independently proves
+
+  \[
+  h(\theta_*)\le
+  A h(0)+(1-A)B\!\left(\frac{\theta_*}{1-A}\right).
+  \tag{5}
+  \]
+
+  Thus the direct upper-bound value in (5) is no larger than the value produced by the sequence in (3). Equation (4) compares the two bounds; it is not used to infer (5) by reversing an inequality.
+
+  After optimizing \(q\), no such finite sequence beats the optimized direct bound. This includes nonlinear and nonuniform paths, changes in the order of the coordinates, and step lengths or exponents chosen from preceding deterministic estimates. It does not cover changing the event, changing the source-weight profile, or selecting random coupling configurations as a function of the sampled currents. If exact endpoint source-law entropy H(1) is at least initial rarity ℓ, the optimized certificate is only p(1)≤1. Uniform local weakening at the displayed variance-collapse schedules has N³s²≫log N and satisfies this condition; finite same-event compositions cannot improve it. This excludes the certificate, not actual defect transfer.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md#positive-exponential-measure-lemma
+- research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md#exact-endpoint-cost
+- research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md#consequence-at-the-available-collapse-scale
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md#curvature-metric-and-limitation
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md#application-to-source-currents
+  note: 原稿精确 source-mass Hölder 比较。
+- type: use
+  target_id: base-thermal-path-defect
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-tilt-budget.md#consequence-at-the-available-collapse-scale
+  note: 将已有坍缩时间代入熵成本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

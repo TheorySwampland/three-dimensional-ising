@@ -1,0 +1,21 @@
+id: u332-e-hard-plane-schwartz-energy
+kind: conclusion
+title: Fixed Schwartz-source hard-plane energy convergence
+claim: For each fixed real Schwartz source $\varphi$, keep the same original $\lambda_R$ and kernel subsequence as HPC5. Define $\ell_\varphi(p)=\int\widehat\varphi(q,p)F(q,p)dq$, $v_\varphi=\int|\widehat\varphi|^2F$, and $J_\varphi=\int|\ell_\varphi(p)|^2/m(p)dp$, with zero quotients where $m=0$. HPC40 gives convergence of the full variance, complete-plane linear energy and residual, divided by $R^3\lambda_R$, to $v_\varphi$, $J_\varphi$ and $v_\varphi-J_\varphi$. No uniform positive variance or recovered part is claimed for every Schwartz source, and no moving-source or point-target limit is included.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md#8-a-proved-extension-for-each-fixed-schwartz-source
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-hard-plane-linear-energy-continuity.md
+relation_list:
+- type: use
+  target_id: u332-e-hard-plane-linear-continuity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md#8-a-proved-extension-for-each-fixed-schwartz-source
+  note: The fixed-source corollary keeps the same actual kernel subsequence and projection construction.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

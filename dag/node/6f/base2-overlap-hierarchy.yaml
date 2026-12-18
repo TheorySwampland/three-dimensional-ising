@@ -1,0 +1,40 @@
+id: base2-overlap-hierarchy
+kind: conclusion
+title: Finite vertex-transitive models with unbounded full-overlap prediction
+claim: |-
+  If this output exceeds \(R\), stop. Otherwise it is the next finite base. The procedure must stop after at most \(\lfloor2(R-1)/\epsilon\rfloor+1\) enlargements. Every selected model is finite, vertex-transitive, and ferromagnetic, and every source is its uniform magnetization. No infinite block is substituted into a later finite model, and no uniform finite-size rate across different bases is asserted.
+
+  Thus for every finite \(R>1\) there exists such a model with
+
+  \[
+  \boxed{\mathbb E m(q)^2>R\kappa.}
+  \tag{27}
+  \]
+
+  The unbounded ratio in (27) disproves the proposed stronger control of all overlap information. Equation (28) explains why it does not disprove a positive lower bound on \(\kappa/[f^{\mathsf T}C_0^{-1}f]\), nor the corresponding nonnegative-charge inequality. No conclusion about the critical cubic scaling limit follows.
+
+  The exact overlap identity is Var(E[M_σ²|q])=E m(q)²−κ. It uses the true doubled-coupling agreement/disagreement decomposition. The finite construction has variable couplings and growing degree and is not a fixed-coupling critical cubic counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/overlap-hierarchy-obstruction.md#finite-induction-and-scope
+- research/critical-3d-ising-conformal-limit-2/msg/overlap-hierarchy-obstruction.md#exact-overlap-law-and-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-overlap-versus-augmented-meeting.md
+- research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#sixteenth-research-batch
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/overlap-hierarchy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/overlap-hierarchy-obstruction.md#finite-block-enlargement
+  note: 采用同一固定基底有限冷却块构造及混合矩极限。
+- type: rule_out
+  target_id: base2-gap-cyclic-inverse-bubble
+  evidence_location: research/critical-3d-ising-conformal-limit-2/output/status.md#current-investigation
+  note: 'Current investigation, final paragraph: replacing the inverse-bubble comparison''s linear projection by full overlap prediction has actual finite counterexamples. The original linear-coordinate comparison remains open.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

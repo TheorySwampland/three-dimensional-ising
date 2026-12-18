@@ -1,0 +1,21 @@
+id: u333-c-complete-current-natural-input-error
+kind: conclusion
+title: Exact error parts for natural-input sampling of complete currents
+claim: Use the original full-Gaussian priors $p_R(U)=w_4su/V_R^2$, $q_R(U)=w_4z/(c_RV_R^2)$, $\xi_R=z/(su)$ and the full colored-FK feasibility inputs. GN’s common sampler, now with complete integer-current output and the same appended nominal record, is Q-exact. With $f_R=1_{\{x\ne y\}}h_U/s$, its other output satisfies $\widehat P_R-P_R=\nu_Q-\nu_P$ and $|\widehat P_R-P_R|=\nu_Q+\nu_P$, where $\nu_P=p_Rf_RP^U$, $\nu_Q=p_Rf_RQ^U$, and $d\nu_Q/dQ_R=1_{\{x\ne y\}}c_Ru h_U/z\le c_R$ (NWA4–8). Both masses are $\epsilon_R=E_{p_R}f_R$, probability TV equals $\epsilon_R\le CR^{-2/3}$ at every real R, and $\xi_R\nu_Q=c_Rf_RQ_R$. When x differs from y the complete laws are singular by source parity even if a=b makes the record constant; when x=y they agree. This is the unrestricted sampler using target current probabilities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md#2-the-gn-sampler-on-complete-currents-and-its-exact-error-parts
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md#1-original-laws-complete-outputs-and-adopted-contracts
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-input-approximation-and-original-completed-loss.md
+relation_list:
+- type: use
+  target_id: u333-c-natural-input-whole-record-rate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md#2-the-gn-sampler-on-complete-currents-and-its-exact-error-parts
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

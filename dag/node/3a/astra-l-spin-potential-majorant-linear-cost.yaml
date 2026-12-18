@@ -1,0 +1,29 @@
+id: astra-l-spin-potential-majorant-linear-cost
+kind: conclusion
+title: The valid spin-potential entropy majorant has linear cost on retained original mass
+claim: Let U₀(S)=Σ_Su_R, V₀(S)=Σ_Sv_R. SV18 controls small sampled coefficients by Q_uv(U₀V₀<ε)≤CR^(3/2)ε. Combining this with potential decay gives, for every finite N, C_(R,L,N)≥λR(m_N−e_R)₊, λ=log(1/ρ), e_R=C[R^(9/2)ρ^R+R^(3/2)ρ^(R/2)]→0. At the actual polynomial PS cutoff N_R, liminf m_N_R≥1−C/L and liminf C/R≥λ(1−C/L)₊. For sufficiently large fixed L, J_R≤(3/2)logR+C makes this upper-bound budget non-sublogarithmic. The result does not lower-bound the true within-bin KL or refute PS16; compensating source/count/bin effects remain possible.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-spin-potentials-on-the-actual-current-support.md#5-the-proposed-logarithmic-budget-is-large-on-actual-retained-mass
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-spin-potentials-on-the-actual-current-support.md#6-precise-failure-boundary-and-possible-compensation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p69-ordinary-spin-potentials-on-the-actual-current-support.md
+  note: 'P69 SV17–22: actual retained-mass lower bound for this particular majorant, with fixed-L limit order.'
+relation_list:
+- type: use
+  target_id: astra-l-original-support-spin-potential-decay
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-spin-potentials-on-the-actual-current-support.md#5-the-proposed-logarithmic-budget-is-large-on-actual-retained-mass
+- type: use
+  target_id: astra-l-spin-potential-entropy-majorant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-spin-potentials-on-the-actual-current-support.md#5-the-proposed-logarithmic-budget-is-large-on-actual-retained-mass
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-spin-potentials-on-the-actual-current-support.md#6-precise-failure-boundary-and-possible-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-spin-potentials-on-the-actual-current-support.md#6-precise-failure-boundary-and-possible-compensation
+  note: Only paying PS16 through the particular positive logarithmic majorant SV10 by o(J_R) is ruled out. SV9–10 remain valid and no lower bound for the true KL follows.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

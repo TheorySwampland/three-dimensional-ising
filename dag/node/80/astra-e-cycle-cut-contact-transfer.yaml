@@ -1,0 +1,22 @@
+id: astra-e-cycle-cut-contact-transfer
+kind: conclusion
+title: Finite deletion transfers common-source contact with its surviving variance
+claim: For a deterministic vertex deletion S in a finite free zero-field ferromagnet, put s=V_D/V, ℓ=1−s, h=P(K∩S≠∅), and b=min{1,Σ_{z∈S}F_z²/V}. Then 0≤ℓ≤h≤b, Θ_H≤2h−h²+s²Θ_D, and s²δ_D≤δ_H+12ℓ log(3/ℓ). If the remainder is a forest, Θ_H≤min{1,2δ_H+2b−b²+24b log(3/b)}. A feedback vertex set of size k permits b to be replaced by min{1,k√δ_H}; the deletion must be chosen before the sampled current. Products s²δ_D and s²Θ_D are defined as zero on source extinction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-cut-contact-stability.md#1-model-and-theorem
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-cut-contact-stability.md#6-evidence-provenance-and-research-decision
+  note: Exact finite spin/current/FK checks cover all vertex deletions in seven small graphs, source extinction, hidden vertices, and rigorous rational logarithmic bounds.
+relation_list:
+- type: use
+  target_id: astra-e-common-source-forest-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-cut-contact-stability.md#1-model-and-theorem
+  note: The forest remainder uses the existing same-source forest bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

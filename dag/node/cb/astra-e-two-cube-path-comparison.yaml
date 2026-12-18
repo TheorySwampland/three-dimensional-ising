@@ -1,0 +1,26 @@
+id: astra-e-two-cube-path-comparison
+kind: conclusion
+title: Two homogeneous cubes joined by a source-bearing path retain the collision margin
+claim: Nonnegative root loading and transport across a fresh source-free edge preserve the specified rooted Gram certificate. Consequently two homogeneous cube blocks, at separately chosen finite nonnegative couplings, joined by a finite fresh path with arbitrary nonnegative source weights and couplings satisfy F_H(w)≥Σ_iw_i⁴ and A_H≤2δ_H−Σ_iw_i⁴/v_H²<2δ_H for every nonzero nonnegative source. Further interblock edges are excluded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md#4-root-loading-and-root-transport-preserve-the-certificate
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md
+  note: Finite spin/current checks and replay of the inherited cube certificate.
+relation_list:
+- type: use
+  target_id: astra-e-cube-root-bouquet-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md#4-root-loading-and-root-transport-preserve-the-certificate
+  note: 继承 homogeneous-block rooted cube computer-assisted 输入。
+- type: use
+  target_id: astra-e-bridge-gram-positivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bridge-gram-transfer.md#4-root-loading-and-root-transport-preserve-the-certificate
+  note: 最后一桥应用 conditional positivity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

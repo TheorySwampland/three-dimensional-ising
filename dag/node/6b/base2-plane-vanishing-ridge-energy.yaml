@@ -1,0 +1,55 @@
+id: base2-plane-vanishing-ridge-energy
+kind: conclusion
+title: A vanishing ridge with small total innovation
+claim: |-
+  Choose \(0<\eta_0\le1\), \(0<\alpha<2/7\), and
+  \(\eta(t)=\eta_0(1+t)^{-\alpha}\). The ridge innovation \(J_{\eta(t),t}\) is exactly (51), with its coefficient chosen before the query. Equations (55)--(56) give at each jump
+
+  In particular, on the vanishing-defect branch,
+  \[
+  \boxed{
+  \eta(t)=\delta_R^{1/1176}(1+t)^{-1/7},\qquad
+  \eta(t)\longrightarrow0\quad(t\to\infty),\qquad
+  E\sum_{t>0}J_{\eta(t),t}\le C\delta_R^{1/168}.
+  }
+  \tag{72}
+  \]
+
+  The ridge can therefore vanish over the whole finite experiment without a large total innovation. Its drift still matters. Taking expectations in (52), and then using eventual removal of the finite plane, gives
+  \[
+  \boxed{
+  E\ell_\infty-f_0^{\mathsf T}(K_0+\eta_0I)^{-1}f_0
+  =E\int_0^\infty
+   \bigl(\eta(t)^2-\eta'(t)\bigr)\|\beta_{\eta(t),t}\|_2^2\,dt
+   +E\sum_{t>0}J_{\eta(t),t}.
+  }
+  \tag{73}
+  \]
+  Both terms on the right are nonnegative for this decreasing ridge. Finite-time identities and monotone convergence justify the expectation identity; no claim of a global \(L^2\) bound for its scalar martingale is needed. Equation (72) controls only the second term. Subtracting the original regularization bias \(q_R(\infty)-f_0^{\mathsf T}(K_0+\eta_0I)^{-1}f_0\) leaves the unregularized leakage (47), and no bound here controls the resulting drift difference.
+
+  More generally, with A_f=E Q_∞^f and A_p=E Q_∞^(f^p), for 0<η₀≤1 and 0<α<2/7 the ridge η(t)=η₀(1+t)^(−α) satisfies EΣ_(t>0)J_(η(t),t)≤C_α[η₀^(−1)A_f^(1−α)+η₀^(−7)A_p^(1−7α/2)]. This controls the innovation term in the final identity; its separate nonnegative drift integral remains, and no bound on the resulting unregularized drift difference is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#plane-source-tail-and-vanishing-ridge-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-ridge-innovation
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08
+  note: 使用 (51),(55),(56) 的 pathwise predictable ridge estimate。
+- type: use
+  target_id: base2-plane-source-noise-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08
+  note: plane bracket ν=2 tail 支付 weighted moment。
+- type: use
+  target_id: base2-plane-all-strength-profile
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08
+  note: bulk bracket ν=1 tail 与 total smallness。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

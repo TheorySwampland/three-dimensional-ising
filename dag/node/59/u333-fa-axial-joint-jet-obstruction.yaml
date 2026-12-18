@@ -1,0 +1,21 @@
+id: u333-fa-axial-joint-jet-obstruction
+kind: conclusion
+title: 全部轴向 jet 与反射正仍不足以给联合二阶展开
+claim: 存在中心化、平移不变的三分量 Gaussian 格点场 Q，满足 Σ_iQ_i=0，底层顶点场和无向边场在所列原生反射面反射正，局部 Q 在真正半侧支撑时继承正型，并可构造正转移。协方差乘子满足 0≼F(k)≼4P 与 ‖F(k)−4P‖≤CΣ_i(1−cos k_i)，每条完整坐标轴上精确 F(te_j)=4P。然而 F(k)−4P≠o(|k|²)，沿 k=(t,t,t) 该商趋于 −P/3。普通法向 Fourier 密度一致趋轴线，二次加权正谱矩却不连续；这实现了原 Ising 来源仍缺少的一致可积性，没有破坏其已证结论。 原稿明确说明不存在另一个联合二次 Taylor 多项式。附近纤维的二次谱尾不一致小，几乎为零的无权质量聚集到 r=1，乘逆三阶核后留下正有限质量。该辅助局部量是全局翻转下为奇的无界 Gaussian 线性量；原 Ising 方向键为偶，故本例没有反驳实际 Ising 定理，也不决定实际模型最终是否有联合二阶展开。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/axial-jet-obstruction.md#1-结论
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-axial-jet-obstruction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-reflection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/axial-jet-obstruction.md#1-结论
+  note: 沿用 §§3–5 GFF Hessian 比较与普通/反射范数区分，新增联合余项和合法边接触补法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

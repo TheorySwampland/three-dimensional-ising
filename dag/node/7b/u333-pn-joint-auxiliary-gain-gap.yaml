@@ -1,0 +1,20 @@
+id: u333-pn-joint-auxiliary-gain-gap
+kind: question
+title: The auxiliary gain and signed cost must be paid together
+claim: FNC’s sufficient root-block route requires actual control of C_R+M_R on the same original completed measure. Q_R is already small on the stipulated fixed-B Binder-collapse family, but no nonnegative C_R, macroscopic gain floor or positive limiting sum is proved. The four-cycle excludes dropping the signed term by a universal sign argument. This route is sufficient, not necessary for the entire J_R.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-current-fk-completion-and-native-variance-comparison.md#8-contribution-and-remaining-task
+topic_list:
+- pool
+relation_list:
+- type: refer
+  target_id: u333-pn-native-auxiliary-signed-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-current-fk-completion-and-native-variance-comparison.md#8-contribution-and-remaining-task
+- type: refer
+  target_id: u333-b-boundary-signed-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-current-fk-completion-and-native-variance-comparison.md#8-contribution-and-remaining-task
+  note: The later formal BCR finding constrains this signed sum through the boundary-pair response, without paying a positive floor.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

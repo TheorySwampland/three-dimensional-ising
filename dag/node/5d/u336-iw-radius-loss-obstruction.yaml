@@ -1,0 +1,25 @@
+id: u336-iw-radius-loss-obstruction
+kind: conclusion
+title: Radius escape alone does not force macroscopic source-variance loss
+claim: For any finite deleted vertex set P and 0<β≤β_c, the original-normalized source-variance loss is at most (96β_c+8)|P|λ_R/W_R (IW22). On the explicit branch a_R=λ_R/R²→0, straight lattice paths can have radius/R→∞ while this loss tends to zero. They have positive probability in each fixed subcritical source-current component law, but no scale-uniform mass is supplied; this is not a counterexample to an averaged low-loss tail theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md#6-why-radius-escape-alone-cannot-supply-the-loss-tail
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch20-review-inverse-loss.md
+relation_list:
+- type: use
+  target_id: u336-nb-native-boundary-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md
+  note: §6 使用 NB 的固定summable-source passage方式，有限variance derivative由Lebowitz支付。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md#6-why-radius-escape-alone-cannot-supply-the-loss-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md#6-why-radius-escape-alone-cannot-supply-the-loss-tail
+  note: A deterministic radius-to-macroscopic-full-source-loss implication on the explicit branch λ_R/R²→0.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

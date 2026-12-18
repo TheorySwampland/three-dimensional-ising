@@ -1,0 +1,27 @@
+id: defect-parity-spatial-response
+kind: conclusion
+title: parity excess 的精确 quartic 余项与全空间 ℓ³ 响应预算
+claim: 原四-source normalization 下 Δ_e=G_e³∂_JelogD_R+G_e²B_e/D_R，B_e≥0 是三种 pair-energy covariance products 之和；细化原 bond 比较而不重复声称旧 product lower bound。actual source entropy 控制整个 cubic lattice 的 ℓ³ norm，critical ||∂_JlogD_R||₃≤ClogR、||B||₃≤CD_RlogR，并给 D_R≥c||B||₃/logR 的 collective lower certificate；尚无该 norm 的充分下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md#exact-positive-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-parity-intake-and-ordinary-site-gap.md#3-what-the-thermalparity-response-actually-proves
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-spatial-response-budget-review.md
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-source-transport-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md#exact-positive-remainder
+  note: 使用已建立的 Δ、clock covariance 和原 source law。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md#exact-positive-remainder
+  note: 使用 finite-test entropy concentration，再经 duality 建立全空间 summability。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

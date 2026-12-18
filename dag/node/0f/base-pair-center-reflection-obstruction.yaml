@@ -1,0 +1,52 @@
+id: base-pair-center-reflection-obstruction
+kind: conclusion
+title: Center-based reflection positivity fails for a separated pair
+claim: |-
+  For a pair centered at \(x\) with internal displacement \(r\), reflection sends its label to \(\theta_n r\). Formally, with centered pair \(P_r(x)\),
+
+  \[
+  \theta_nP_r(x)=P_{\theta_n r}(\theta_nx).
+  \tag{25}
+  \]
+
+  The positive reflected kernel couples labels \(r\) and \(\theta_n s\), rather than keeping arbitrary labels fixed. In addition, both pair endpoints must lie inside the positive half-space. For a fixed nonzero physical separation, this demands a positive margin depending on the normal projection of that separation. It does not give the full-halfspace hypothesis used above. Smearing the endpoints or averaging a cubic orbit does not remove this support condition.
+
+  The following exact Ising example isolates the issue even when reflection fixes the pair label. In the one-dimensional zero-field nearest-neighbor chain, let \(t=\tanh\beta\in(0,1)\). The bond variables are independent with mean \(t\). For an even integer \(L\), put
+
+  \[
+  O_L(x)=\sigma_{x-L/2}\sigma_{x+L/2}-t^L.
+  \]
+
+  Cancellation of overlapping bond products gives
+
+  \[
+  K_L(n)=\operatorname{Cov}(O_L(0),O_L(n))
+  =\begin{cases}
+  t^{2|n|}-t^{2L},&|n|\le L,\\
+  0,&|n|\ge L.
+  \end{cases}
+  \tag{26}
+  \]
+
+  Reflection about zero fixes the unordered internal pair. Nevertheless, for \(L=4\), center-based reflection positivity at positive centers \(1,2\) would require positivity of
+
+  \[
+  \begin{pmatrix}
+  t^4-t^8&t^6-t^8\\
+  t^6-t^8&0
+  \end{pmatrix},
+  \]
+
+  whose determinant is \(-(t^6-t^8)^2<0\). The original spin measure is reflection positive; these two pair observables simply do not have their full support strictly on the positive side. This is a counterexample to the proposed inheritance rule for fixed-size composites, not a counterexample to the three-dimensional critical target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#why-a-separated-pair-is-different
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

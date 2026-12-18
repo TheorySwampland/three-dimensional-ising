@@ -1,0 +1,46 @@
+id: base2-anisotropic-axial-jet
+kind: conclusion
+title: Second-order axial consequence
+claim: |-
+  Date: 2026-10-07. The preceding proof has a further consequence for each canonical axial restriction. Its quadratic coefficient exists, its positive covariance tail has a finite second moment, and the resulting nearest-neighbor derivative contact can be identified. These are statements in the same actual critical state. They do not establish a joint quadratic Taylor expansion of the three-dimensional multiplier.
+
+  Fix an axis \(j\), use the closed-octant representative specified after (37), and define
+  \[
+   \mathsf F_j(t)=\mathsf F(t e_j),\qquad
+   C_n^{(j)}=\frac1{2\pi}\int_{-\pi}^{\pi}
+   e^{int}\mathsf F_j(t)\,dt.
+   \tag{47}
+  \]
+  The negative half of the axis is defined by evenness and the endpoints periodically. These coefficients are Fourier coefficients of the canonical transverse zero mode. No absolute convergence of a transverse covariance sum is being assumed.
+
+  Every Fourier coefficient therefore converges, and all the matrix Hausdorff inequalities pass to (47). In particular, there is a finite positive matrix measure \(M_j\) on \([0,1]\), annihilating \(\mathbf1\), such that
+  \[
+   C_n^{(j)}=\int_{[0,1]}\lambda^{n-2}\,dM_j(\lambda)
+   \succeq0\quad(n\ge2).
+   \tag{48}
+  \]
+  One may construct this measure by polarization of the scalar Hausdorff measures; uniqueness of their moments makes the resulting matrix measure positive. It has no atom at \(1\), since the Fourier coefficients of the continuous density \(\mathsf F_j\) tend to zero. This passage never specializes the original almost-everywhere representation to an unverified exceptional fiber.
+
+  For the canonical axial representative, F(te_j)=κP+t²B_j+o(t²), Σ_(n≥2)n²||C_n^(j)||<∞ and n³||C_n^(j)||→0. Cubic symmetry leaves the stated common longitudinal/transverse coefficients and the nearest-neighbor derivative contact (56). With the square-root-area normalized finite transverse source, transverse exhaustion first and then N→∞ give N||H_(N,L)||_θ²→0. No joint three-dimensional quadratic expansion or fixed-aspect L≍N gain is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#second-order-axial-supplement
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#transverse-zero-mode-reflection-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-symmetric-source.md#4-新增轴向补充完整局部复核
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md#dated-supplement-axial-second-order-covariance
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hq-audit.md#1-source-identity-and-certification-scope
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md
+  note: 'The added HQ audit’s complete source scope includes the dated axial supplement through equation (60). This is checking of the canonical axial restriction and its second-order consequence, not a joint three-dimensional quadratic Taylor theorem; the separate §§8–9 review is excluded. Fixed ebb004c version: contact (1)–(60), core variance proof, specified auxiliary and N4–N9 transfer inputs; no thermal module or later fiber refinements certified.'
+relation_list:
+- type: use
+  target_id: base2-anisotropic-contact-gradient
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#weighted-covariance-sum
+  note: 原 O(t²) 乘子余项与正 transfer measure 给式 (51)–(53)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

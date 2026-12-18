@@ -1,0 +1,16 @@
+id: astra-e-sparse-transcript-entropy
+kind: conclusion
+title: Full sparse spin transcripts have an off-diagonal entropy bound
+claim: For a finite zero-field ferromagnet and any spin-independent mask B, let P be the full transcript law(B,selected spins) and Q use the same mask with independent fair signs. Then H(P|Q)≤log2 Σ_(i<j)P(B_i=B_j=1)G_ij², with no diagonal term; log2 is optimal for this all-graph bound. For independent Bernoulli p_i, put E₂=Σ_(i<j)p_ip_jG_ij² and R₄=Σ_i p_i[(Σ_(j<i)p_jG_ij²)²+Σ_(j<i)p_j(1−p_j)G_ij⁴]. Then H≤min{log2 E₂,E₂/2+16(log2−1/2)R₄}; R₄≤ηE₂+E₄, with η=max_iΣ_(j≠i)p_jG_ij² and E₄=Σ_(i<j)p_ip_jG_ij⁴ (2–10). Dependent masks must keep their pair inclusion probabilities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-transcript-entropy.md#1-exact-experiment-and-finite-entropy-theorem
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-transcript-entropy.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

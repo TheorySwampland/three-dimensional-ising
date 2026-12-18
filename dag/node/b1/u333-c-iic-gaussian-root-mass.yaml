@@ -1,0 +1,24 @@
+id: u333-c-iic-gaussian-root-mass
+kind: conclusion
+title: Complete Gaussian root mass
+claim: For $M_R=\sum_y w_R(y)\mathbf1_{\{y\in C_0^\infty\}}$, the all-real statement is $EM_R=\lambda_R$ and $\lambda_R^2\le EM_R^2\le2\lambda_R^2$ (GM13). For $T_{R,L}=\sum_{|y|_\infty>LR}w_R(y)\mathbf1_{\{y\in C_0^\infty\}}$, $R>0,L\ge0$, $ET_{R,L}\le2\sqrt2e^{-L^2/4}\lambda_R$ and $ET_{R,L}^2\le16e^{-L^2/2}\lambda_R^2$ (GM15). These estimates concern deterministic observers and do not say the infinite IIC component stays in a bounded box. GM14 also gives $\mathsf I(M_R\ge\theta\lambda_R)\ge(1-\theta)^2/2$ for $0<\theta<1$, and $\mathsf I(M_R\ge A\lambda_R)\le\min\{1,2/A^2\}$ for $A>0$. These estimates use the mass at its own susceptibility normalization and do not determine that normalization’s power.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#4-complete-gaussian-root-mass
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-root-mass-in-the-original-current-iic.md
+relation_list:
+- type: use
+  target_id: u333-c-iic-two-hit-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#4-complete-gaussian-root-mass
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#1-objects-and-inherited-inputs
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md#4-complete-gaussian-root-mass
+  note: 采用旧 Gaussian 卷积最大值和谱 dilation。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

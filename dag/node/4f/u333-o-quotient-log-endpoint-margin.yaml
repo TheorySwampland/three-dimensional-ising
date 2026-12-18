@@ -1,0 +1,21 @@
+id: u333-o-quotient-log-endpoint-margin
+kind: conclusion
+title: Fixed endpoint budgets retain every power and logarithm in the posterior rates
+claim: 'Fix $0<\vartheta<1/(2C_0)$ with $x_R\le\vartheta\log\mathfrak b_R$, and put $\eta=C_0\vartheta\in(0,1/2)$. BQ16 gives $J_o=O_\vartheta((\log\mathfrak b_R)^{5/4}\mathfrak b_R^{-1/4+\eta/2})$ and $J_e=O_\vartheta((\log\mathfrak b_R)^{3/2}\mathfrak b_R^{-1/2+\eta/2})$. The bound for $\operatorname{TV}(\overline P_M,P_M)$ is $O_\vartheta((\log\mathfrak b_R)^{3/4}\mathfrak b_R^{-1/4+\eta/4})$, and the bounds for $\operatorname{TV}(P_M^\pm,P_M)$ and $\operatorname{TV}(P_M^+,P_M^-)$ are $O_\vartheta((\log\mathfrak b_R)^{5/8}\mathfrak b_R^{-1/8+\eta/4})$. The bounds for $\Theta_M$ and $I(B;M)$ have the same order as the displayed bound for $J_o$. The same source also admits a moving endpoint margin: at nonzero-budget radii, 0≤x_R≤[log b_R−log log b_R−ω_R]/(2C₀) with nonnegative right-hand side and ω_R→∞ gives U_o=O(e^(−ω_R/2))→0. Here b_R denotes the same original BQ3 mathfrak b_R. A fixed margin where this numerical envelope fails to vanish limits that bound only and is not an actual-model counterexample.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/budget-complete-physical-quotient.md#4-fixed-endpoint-budget-all-powers-and-logarithms-retained
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/budget-complete-physical-quotient.md#5-what-happens-at-the-formal-endpoint-coefficient
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-budget-complete-physical-quotient.md
+relation_list:
+- type: use
+  target_id: u333-o-complete-quotient-envelope-domain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/budget-complete-physical-quotient.md#4-fixed-endpoint-budget-all-powers-and-logarithms-retained
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

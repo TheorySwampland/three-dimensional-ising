@@ -1,0 +1,21 @@
+id: u3310-ri-anchored-finite-pattern-insertion
+kind: conclusion
+title: 有 occupied anchor 的连通有限 pattern 保留全部插入费用
+claim: 令 P 为非空有限顶点集，a∉P，且 {a}∪P 的原 NN 诱导图连通。普通 RI 在 P 外 occupation 条件下满足 P(P⊂O^u|F_(Pᶜ))≥6^(−2|P|)1_{a∈O^u}。固定 spanning-tree 的闭遍历作为完整轨迹前缀，不要求 P 原先全 vacant；原来部分或全部 occupied 都允许。指数费用完整保留，不能无代价推广为宏观形状事件。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp9-有-anchor-的有限-pattern
+source_label: TP9
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch46-star-thermal-ri-positive-budget-review.md
+relation_list:
+- type: use
+  target_id: u3310-ri-occupied-neighbor-insertion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp9-有-anchor-的有限-pattern
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

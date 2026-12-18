@@ -1,0 +1,25 @@
+id: u332-e-native-general-target-budget-equivalence
+kind: conclusion
+title: Native mean growth is equivalent to the thermal-plus-even budget at each admissible target scale
+claim: After fixed-R free exhaustion in the prescribed critical state, let nonnegative summable source/observer arrays satisfy ||g_R||∞/s_R→0 for a deterministic s_R→∞. Then liminf E_native N_(g_R)/s_R>0 iff liminf(T_R+R_R)/s_R>0, also along any prescribed unbounded subsequence. For fixed nonzero nonnegative Schwartz f_R, g_R=f_R and s_R=χ_R, the retained quadratic bound upgrades a positive mean to a positive native mass quantile and matches the existing low-affine-penalty gate. At a smaller target s_R the same input gives only probability ≥c²s_R²/(4C_fχ_R²), which may vanish. Neither lower budget is established by this equivalence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-thermal-response-and-even-remainder.md#6-fixed-scale-critical-passage-and-target-scales
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-thermal-and-cycle-remainder.md
+  note: The review preserves the broad NT16 array setting, the narrower fixed-profile assumptions for χ-scale quadratic control, and fixed-R-first order without an infinite-volume thermal derivative.
+relation_list:
+- type: use
+  target_id: u332-e-native-thermal-even-remainder-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-thermal-response-and-even-remainder.md#6-fixed-scale-critical-passage-and-target-scales
+- type: refer
+  target_id: u332-e-native-low-penalty-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-thermal-response-and-even-remainder.md#6-fixed-scale-critical-passage-and-target-scales
+  note: The source explicitly connects the fixed-profile χ-scale mean to AF; the new thermal-plus-remainder functional remains distinct.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

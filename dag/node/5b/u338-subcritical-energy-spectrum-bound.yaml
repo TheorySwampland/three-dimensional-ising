@@ -1,0 +1,21 @@
+id: u338-subcritical-energy-spectrum-bound
+kind: conclusion
+title: Original subcritical energy response and its full spectrum
+claim: In the original homogeneous free state β∈[β_*,β_c), let χ_β be the finite spin susceptibility and p the pressure per site with every unoriented bond counted once. Then 0≤p″(β)≤C√(1+χ_β′/χ_β) (SR15). Every finitely supported signed bond probe has variance at most this coefficient times its ℓ² norm squared (SR16), and the continuous full bond-energy Fourier matrix satisfies 0≼Ê_β(k)≼C√(1+χ_β′/χ_β)I₃ at every momentum (SR17). No classical-amplitude branch or spectral monotonicity is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md#4-energy-rows-pressure-and-the-energy-spectrum
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spectral-response-batch-14.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-response-batch-14.md#1-model-pressure-convention-and-inherited-inputs
+  note: Adopts the marked-edge Gram and correlation-ratio dispersion (9)–(12), with a new summable all-space weight.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

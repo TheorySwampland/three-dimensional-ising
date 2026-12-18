@@ -1,0 +1,21 @@
+id: defect-parity-conditional-information-floor
+kind: conclusion
+title: A conditional variance floor after complete parity observation
+claim: For four independent canonical zero-field cubic Ising replicas with \(|J_e|\le\beta_c\) and a finitely supported real edge field \(d\), the full energy score satisfies \(\operatorname{Var}_{\mathbb V_J}(B_d\mid\mathscr P)\ge c_*\|d\|_2^2\) for almost every complete parity, where \(c_*=e^{-88\beta_c}/18\). The vacuum conditional-variance floor survives every absolutely continuous parity reweighting, including the actual source law. No infinite-support physical score is constructed. In the source application, both directed entropy gaps have coefficient \(c_*/2\), with their respective endpoint source laws retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-conditional-information-floor.md#conditional-variance-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-conditional-information-floor-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-conditional-information-floor.md#conditional-variance-theorem
+  note: 应用到 source family 时使用共同 support、exact source Fisher/entropy decomposition。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: base3-free-boundary-propagation-window
+kind: conclusion
+title: Parameter-independent magnetic reconstruction
+claim: The ordered FK envelope coupling gives E|U_i(σ_g)−U_i(σ_0)|²≤C_i²Δv, where Δv=E_gŪ²−E_0Ū². Its two conditional kernels do not depend on the magnetic parameter. On compact real parameter sets, both complete magnetic reconstruction errors are at most C_K√Δv. For inside sources in (7) this is at most C_K√(q/(1−q)); joint reflected-half sources have error O_K(√(gs)), and sources in only one half have error O_K(gs). The concrete sufficient windows are g_N√(Nχ_∂(CN))→0 for cubes and g_Nχ_∂(CN)→0 for reflected half-space patches. They preserve the classical bulk covariance, complex magnetic normalizers and every fixed source derivative uniformly on compact sets, including joint two-half sources in the reflected case. The source gives choices with Ng_N→∞, but no fixed positive crossing coupling.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/free-boundary-propagation.md#parameter-independent-magnetic-reconstruction
+- research/critical-3d-ising-conformal-limit-3/work/free-boundary-propagation.md#cube-and-reflected-half-space
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-free-boundary-propagation-resolvent
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-boundary-propagation.md#parameter-independent-magnetic-reconstruction
+  note: 采用有限 boundary resolvent 方差预算
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-boundary-propagation.md#parameter-independent-magnetic-reconstruction
+  note: 采用真实自由表面 χ∂=o(N)
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-boundary-propagation.md#parameter-independent-magnetic-reconstruction
+  note: 采用 ordered Wick 增量升级完整复 normalizer
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-boundary-propagation.md#parameter-independent-magnetic-reconstruction
+  note: 采用 ordered FK envelope coupling
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

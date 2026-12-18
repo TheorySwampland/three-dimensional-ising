@@ -1,0 +1,25 @@
+id: u333-fi-odd-total-critical-root-transport
+kind: conclusion
+title: Uniform qualitative critical transport for any fixed odd port number
+claim: For fixed rootsu,v∈Λ_n, fixed oddk, ports outsideΛ_m andn+1≤R<m, the complete exterior total-currentTV, |Ω_u−Ω_v| and|f_v/f_u−1| are together at mostC_(κ,k,n)[mfrak_n(R)+m^(−κ)+R²(m−R)^(−κ)],κ<1/3. ChoosingR=⌊m^(κ/4)⌋ gives convergence to zero uniformly over allowed port geometries. The same qualitative modulus controls the joint exterior total current and complete root-marked port partition. The actual pair-current mixing modulus remains qualitative; roots stay in a fixed box and no first-order or conformal estimate follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md#theorem-5-actual-critical-odd-source-transport
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md#the-complete-marked-port-partition
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-odd-source-total-current-mixing.md
+relation_list:
+- type: use
+  target_id: u333-fi-odd-total-finite-exterior-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md#6-uniform-critical-estimates-for-any-fixed-odd-number-of-ports
+- type: refer
+  target_id: u333-fq-multiplicity-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-total-current-mixing.md#7-what-supplies-the-new-control-and-what-remains-open
+  note: The source declares the qualitative fixed-odd-source root-transport version closed. The registered composite gap also asks for signed/cancellation control and is not closed wholesale by this qualitative result.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

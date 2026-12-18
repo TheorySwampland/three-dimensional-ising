@@ -1,0 +1,27 @@
+id: u337-m-fold-quadratic-interface
+kind: conclusion
+title: 统一有符号折叠支配的原二次型必要条件
+claim: 若原物理有限距离折叠满足一个全有限支撑统一 U(C)，则 C≥1 且原任意有限块对称 P 满足 Var(sigmaᵀP sigma)≤2C tr(PGPG)，等价于原四阶累积量收缩的上界。仅在相隔趋无穷的独立块极限类，这一条件与比较等价；C_far≥(1+g²)/(1−g²) 由两点块给出。未识别原有限距离最优常数，也未否证任意更大的 C。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#3-the-exact-arbitrary-matrix-limit-and-its-fourth-cumulant
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-folded-quadratic-energy-interface.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-boundary-exhaustion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#2-the-original-state-and-the-fixed-block-separation-limit
+  note: FE4 支付原态唯一性及固定块分离。
+- type: assume
+  target_id: u337-uniform-signed-fold-domination-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#1-the-question-and-the-necessary-interface
+- type: refer
+  target_id: u337-m-signed-fold-obstruction
+  note: FPO 排除 C=1；本条给任意有限 C 的必要条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

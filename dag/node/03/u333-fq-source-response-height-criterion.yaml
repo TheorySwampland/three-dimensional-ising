@@ -1,0 +1,26 @@
+id: u333-fq-source-response-height-criterion
+kind: conclusion
+title: A height criterion for original-clock positive probability
+claim: In the unchanged synchronous original current experiment, let z_k be the source-normalized remaining response, a_k the normalized first-color extinction loss, A=Σa_k, and b_k≤a_k a predictable nonnegative tested subclock with B=Σb_k and 𝒦_g(f)=EΣb_kf_k. For 1<p≤2, EB^p≤p𝒦_g(z^(p−1)) (RHC7). The height cutoff B_H has EB_H²≤2H EB_H≤4H. If EB≥1 and ε_H=𝒦_g(z>H)≤1/2 for one fixed H, then E[B;A≤128H]≥1/4 and P{B≥1/8,A≤128H}≥1/(1024H) (RHC10). RHC11 relates response UI and height tightness through successive cutoff limits. The actual critical good-clock height premise remains unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md#2-a-height-budget-for-a-predictable-part-of-the-original-clock
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md#1-the-unchanged-response-process
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-response-height-and-cycle-obstruction.md
+relation_list:
+- type: use
+  target_location: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md#1-the-unchanged-response-process
+  note: RHC4–RHC5 adopt fixed-real-scale no loss before deriving the conditional future-loss budget.
+- type: use
+  target_location: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b969cab94f66755a9c9ccb0e8ac2c3528c541c82
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md#2-a-height-budget-for-a-predictable-part-of-the-original-clock
+  note: RHC6 uses XC3’s nonnegative predictable per-target loss. The positive good-clock premise remains conditional.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

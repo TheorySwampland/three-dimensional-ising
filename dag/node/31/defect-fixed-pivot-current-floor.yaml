@@ -1,0 +1,21 @@
+id: defect-fixed-pivot-current-floor
+kind: conclusion
+title: Fixed-pivot current lower bound
+claim: |-
+  In a finite zero-field ferromagnetic Ising model with J_e≥0, let T_z(a,b,c,d) be the two-current mass, normalized by Z_∅², of the event that all named physical locations a,b,c,d,z belong to one component. Repetitions are permitted; source sets use symmetric difference, while marked locations remain in the event. Then T_z(a,b,c,d)≥−½G_az U₄(b,c,d,z)≥G_azG_bzG_czG_dz. Since the mass is invariant under source-label permutations, the first lower bound may be maximized over the four distinguished source labels.
+
+  All four source coordinates are summed independently with nonnegative weights, retaining coincidences, and T_z≥∏_(r=1)^4〈M_rσ_z〉. Nonnegative finite pivot weights preserve the bound. Fixing finite smear and pivot weights before critical free exhaustion yields liminf_ΛΣ_zρ(z)T_z^Λ≥S_(ρ,crit). Conversion to a cumulant lower bound retains the actual conditional occupation divisor: when 0<C_*<∞, −κ_crit(M₁,M₂,M₃,M₄)≥2S_(ρ,crit)/C_*. A useful quantitative upper bound for that divisor remains additional work.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/current-localization.md#statement
+- research/critical-3d-ising-conformal-limit-defect/work/current-localization.md#four-smear-consequence
+- research/critical-3d-ising-conformal-limit-defect/work/current-localization.md#volume-limit
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/current-localization-proof-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

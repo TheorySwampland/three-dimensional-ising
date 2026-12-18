@@ -1,0 +1,85 @@
+id: base-auxiliary-chain-rule-defect
+kind: conclusion
+title: Exact Gaussian lift and the discrete chain-rule defect
+claim: |-
+  An independent representation exposes a different obstruction. Write \(J=\beta\,\mathrm{Adj}_\Lambda\), choose \(\alpha>6\beta\), and set \(M=\alpha I+J\), \(Q=M^{-1}\), \(m_0=\alpha+6\beta\). The joint weight
+
+  \[
+  \exp[-\phi^TQ\phi/2+\phi\cdot\sigma]
+  \]
+
+  has precisely the Ising spin marginal, because Gaussian integration produces
+  \(\exp(\sigma^TM\sigma/2)\) and its diagonal term is constant. Its continuous marginal has
+
+  \[
+  S(\phi)=\frac12\phi^TQ\phi-\sum_x\log\cosh\phi_x.
+  \]
+
+  Under this exact coupling,
+  \(\phi=M\sigma+\eta\), where \(\eta\sim N(0,M)\) is independent of \(\sigma\). For
+  \(\Psi_a(f)=(c/m_0)a^{3-\Delta}\sum_xf(ax)\phi_x\),
+  the difference from \(\Phi_a(f)\) has deterministic part \(O(a^{2-\Delta})\) and Gaussian variance \(O(a^{3-2\Delta})\), for support away from the box boundary. Thus this lift preserves the proposed smeared limit and its moments if the stipulated spin moment bounds hold.
+
+  For every antisymmetric real matrix \(L\), ordinary finite-dimensional integration by parts gives
+
+  \[
+  \mathbb E[dF(L\phi)]=\mathbb E[F R_L],
+  \qquad
+  R_L=\frac12\phi^T[Q,L]\phi
+  -\sum_x\tanh\phi_x(L\phi)_x.
+  \tag{17}
+  \]
+
+  Take the uncut lattice rotation \(L=X_1D_{2,a}-X_2D_{1,a}\), where \(X_j\) is multiplication by \(ax_j\). In the infinite-lattice bulk,
+
+  \[
+  [M,L]=0
+  \tag{18}
+  \]
+
+  The remaining bulk issue is the failure of a discrete chain rule for \(U=\log\cosh\). On an oriented bond put
+
+  \[
+  B(s,t)=\frac{t-s}{2}[U'(s)+U'(t)]-[U(t)-U(s)],
+  \qquad
+  H(t)=U(t)-\frac12tU'(t).
+  \]
+
+  The exact identity
+
+  \[
+  \frac12[U'(s)t-U'(t)s]=H(t)-H(s)+B(s,t)
+  \]
+
+  rewrites the potential term in (17) as a sum of \(v_\mu(ax)B(\phi_x,\phi_{x+e_\mu})/a\), plus explicit telescoping boundary terms, for \(v=(-y_2,y_1,0)\). Although
+
+  \[
+  |B(s,t)|\le\frac{\|U'''\|_\infty}{12}|t-s|^3
+  =\frac{|t-s|^3}{9\sqrt3},
+  \]
+
+  microscopic increments do not shrink:
+
+  \[
+  \operatorname{Var}(\phi_x-\phi_{x+e_\mu}\mid\sigma)=2(\alpha-\beta).
+  \tag{20}
+  \]
+
+  Therefore the disappearance of the Gaussian component after smearing does not justify dropping the nonlinear lattice defect. Inserted cancellations or renormalization estimates are still required. Neither the separate free-box boundary terms nor the infinite uncut sums in this discussion may be discarded without estimates. Compactly supported generators avoid defining those sums but retain their total residual in (17).
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md#exact-gaussian-lift
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md#check
+relation_list:
+- type: use
+  target_id: exact-auxiliary-field
+  evidence_location: research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md#exact-gaussian-lift
+  note: 采用相同正定 Gaussian 联合表示；本稿展示其有限图早期形式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

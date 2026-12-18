@@ -1,0 +1,21 @@
+id: u337-joint-force-binder-criterion
+kind: conclusion
+title: Binder convergence and the signed joint-force primitive
+claim: For fixed N₀≥1, let F_N=E[(T_N−Y_N)R_N(Y_N²−1)]. The exact remainder ε_N=Ḃ_N−4F_N is absolutely integrable against dN/N, since |ε_N|≤C/N. Consequently B_N has a limit as real N→∞ if and only if the signed primitive ∫ from N₀ to N of F_s ds/s has a limit. The primitive is bounded because 0≤B_N≤2. Neither boundedness nor this equivalence proves that either limit exists, or that F_N is absolutely integrable. Conditioning on (Y_N,R_N) retains the same force response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/quantitative-mixed-stein-dilation.md#6-the-unsmoothed-joint-force-and-integrated-interfaces
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-quantitative-mixed-stein-dilation.md
+relation_list:
+- type: use
+  target_id: u337-mixed-dlr-dilation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/quantitative-mixed-stein-dilation.md#6-the-unsmoothed-joint-force-and-integrated-interfaces
+  note: 直接积分 QMS7 的可积 O(N⁻¹) 误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

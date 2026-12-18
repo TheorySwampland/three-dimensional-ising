@@ -1,0 +1,18 @@
+id: base3-multisource-thermal-response-transport
+kind: conclusion
+title: Covariance transport and its actual Fisher length
+claim: For a fixed finite nonnegative probe vector with coefficients bounded by K_i times the compensated source, let ℓ²=∑K_i² and observe Z_t with independent Gaussian noise ε>ℓ. With Γ_t=E_tYYᵀ, A_t=Γ_t+ε²I and S_t′=(Γ_t′A_t^{−1}/2)S_t, S₀=A₀^{1/2}, the transported record S_t^{−1}Z_t has covariance exactly I. Its actual Fisher length satisfies ∫₀ᵀ√I_tr,ε(t)dt≤C_{ε,K,d,T}D₀. The transport, including any rotation, is fixed by the displayed flow. The source also bounds the time integral of the actual-density weighted residual after subtracting the moving covariance Gaussian density derivative by C_{ε,K,d,T}D₀. This is a density-derivative residual with the actual denominator, not a difference of scores under two different laws, and retains ε>ℓ.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/multisource-thermal-response.md#covariance-transport-and-its-actual-fisher-length
+- research/critical-3d-ising-conformal-limit-3/work/multisource-thermal-response.md#density-derivative-after-gaussian-subtraction
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: base3-collective-thermal-response-curve
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/multisource-thermal-response.md#wick-remainder-budget-for-the-whole-record
+  note: 原全阶 Wick variation 与正 envelope contraction。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

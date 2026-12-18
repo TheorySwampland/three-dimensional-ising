@@ -1,0 +1,27 @@
+id: u333-b-spatial-thermal-interface
+kind: conclusion
+title: A spatial coin-noise budget gives a conditional physical-source interface
+claim: At the original critical free nearest-neighbor state on $\mathbb Z^3$, use the full Gaussian source at each real $R\ge1$ and deterministic finite edge coefficients $c_R$. Then $Q_{c_R}=q_*\sum_ec_{R,e}^2$; bounded coefficients on a fixed multiple of the radius-$R$ window give $Q_{c_R}=O(R^3)$ (LTS25–26). On one specified real-$R$ family, if $\tau_{c_R}>0$, $\liminf |D_{c_R}|/\sqrt{2\tau_{c_R}}=d_*>0$ and $Q_{c_R}/\tau_{c_R}\to0$, then $\liminf v_{{\rm spin},R}\ge d_*^2$, $|D_{c_R}-\Delta_{c_R}^{\rm spin}|/\sqrt{2\tau_{c_R}}\to0$ and $\liminf\|h_{w_R}\eta-\eta\|_{\rm TV}\ge d_*^4/32$. The positive thermal ratio and sufficient super-volume energy variance are not proved here. The weaker LTS27 condition $\liminf_R D_{c_R}^2/(2\tau_{c_R}+4Q_{c_R})>0$ already gives a positive full-colored variance floor, and gives one beyond the coloring density if $a_R\to0$ on that same family. This does not assert the stronger physical-response transfer or existence of the family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#6-what-the-actual-nearest-neighbor-geometry-pays
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-thermal-scores-and-the-original-colored-variance-gap.md
+relation_list:
+- type: use
+  target_id: u333-b-thermal-colored-variance-witness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#6-what-the-actual-nearest-neighbor-geometry-pays
+- type: use
+  target_id: u333-b-local-thermal-physical-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#6-what-the-actual-nearest-neighbor-geometry-pays
+- type: assume
+  target_id: u333-gap-lts-physical-source-thermal-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#6-what-the-actual-nearest-neighbor-geometry-pays
+  note: LTS27–28 的正热比率和噪声/能量比消失属于前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

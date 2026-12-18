@@ -1,0 +1,23 @@
+id: u337-m-iid-normalized-collapse
+kind: conclusion
+title: All moments and entire transforms collapse at fixed retention
+claim: For X_R=U_(w_R,D)/sqrt(V_R) and conditional variance s_R in [0,1], E|X_R|^(2k) and E s_R^k are at most (2k-1)!! a_R(q)^k. At each fixed q<1, ||X_R||_p=O_(p,q)(R^-1/2), ||s_R||_k=O_(k,q)(R^-1), and |E exp(zX_R)-1|<=exp(|z|^2 a_R(q)/2)-1 tends locally uniformly to zero. For varying retention, liminf E s_R>0 requires q_R->1; no rate or sufficiency is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#6-all-moments-entire-transforms-and-the-necessary-retention-boundary
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-iid-dilution-field-collapse.md
+relation_list:
+- type: use
+  target_id: u337-m-iid-all-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#6-all-moments-entire-transforms-and-the-necessary-retention-boundary
+- type: use
+  target_id: u337-m-critical-shell-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iid-dilution-field-collapse.md#5-the-full-gaussian-source-and-its-original-variance
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

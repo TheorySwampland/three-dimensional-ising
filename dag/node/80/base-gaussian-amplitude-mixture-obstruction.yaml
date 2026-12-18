@@ -1,0 +1,39 @@
+id: base-gaussian-amplitude-mixture-obstruction
+kind: conclusion
+title: A Gaussian amplitude mixture fails clustering and the Ising fourth sign
+claim: |-
+  Let \(T\) be independent of \(G_\Delta\), bounded and nonnegative, with \(\mathbb E T^2=1\) and \(\operatorname{Var}(T^2)>0\). Define \(H=T G_\Delta\). For example, \(T=0\) or \(\sqrt2\), with equal probabilities, suffices.
+
+  The covariance of \(H\) is still \(Q_\Delta\). Its moments are those of \(G_\Delta\) multiplied by \(\mathbb E T^n\), so they retain Euclidean and Möbius covariance, smoothness, and the displayed factorial bound with a larger constant. Reflection positivity is retained because its law is a convex mixture of reflected-positive Gaussian laws. But for nonzero real \(f\),
+
+  \[
+   \kappa_4(H(f))=3\operatorname{Var}(T^2)Q_\Delta(f,f)^2>0,
+  \]
+
+  so the field is non-Gaussian.
+
+  This apparent construction fails clustering. For real \(f,g\) with nonzero covariance norms,
+
+  \[
+   \lim_{|y|\to\infty}\mathbb E[H(f)^2H(\tau_y g)^2]
+   =\mathbb E T^4\,Q_\Delta(f,f)Q_\Delta(g,g),
+  \]
+
+  whereas the product of the second moments is only \(Q_\Delta(f,f)Q_\Delta(g,g)\). The nonzero difference is \(\operatorname{Var}(T^2)Q_\Delta(f,f)Q_\Delta(g,g)\).
+
+  There is a second obstruction to identifying this field with the requested lattice limit. The zero-field ferromagnetic Ising Lebowitz inequality states that the truncated four-spin correlation is nonpositive. For nonnegative test weights, summation preserves the sign, and moment convergence would preserve it in the limit. Thus the target must satisfy \(\kappa_4(\Phi(f))\le0\) for nonnegative Schwartz \(f\). The mixture above has the opposite strict sign. For a primary account of the lattice inequality see Lebowitz, *More Inequalities for Ising Ferromagnets*. A full random-current derivation of the related four-point identity is reproduced in Rychkov–Simmons-Duffin–Zan, Appendix B.
+
+  Neither the failure of this construction nor the Gaussian example proves that a non-Gaussian clustering field with the desired properties is impossible. They isolate two invalid shortcuts.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/formulation-audit.md#failed-non-gaussian-modification
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: base-gaussian-consistency
+  evidence_location: research/critical-3d-ising-conformal-limit/work/formulation-audit.md#failed-non-gaussian-modification
+  note: 使用前节定义的 Gaussian 比较场。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

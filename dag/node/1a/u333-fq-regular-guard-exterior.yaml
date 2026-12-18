@@ -1,0 +1,23 @@
+id: u333-fq-regular-guard-exterior
+kind: conclusion
+title: 正则保护半径给出全部外尺度的移根比较
+claim: 定理3.1：对每个固定0<ν<1/5，存在C_ν,S_ν，使所有实数S≥S_ν、1≤h≤S^ν满足 sup_(x,x′∈Λ_h,p∉Λ_S) TV(μ_xp|𝓔_ΛS,μ_x′p|𝓔_ΛS)≤C_ν/log S（GS8）。此过程对每个充分大的S重新选择一组实际正则半径，正则性常数及保留比例不依赖S或源位置；没有先把外尺度限制到某条正则子列。 观察的是单 current 的完整外部整数计数，并包含跨界边；仅在所选保护半径 $H=R_*/8$ 使用 $g_*(H)\ge cH^{-5/3}$，没有建立全尺度纯幂。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-guard-source-windows.md#3-对每个外尺度选保护半径不抽取尺度子列
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-regular-guard-source-windows.md
+relation_list:
+- type: use
+  target_id: u333-fq-regular-annulus-abundance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-guard-source-windows.md#1-被复用的实际定理
+- type: use
+  target_id: u333-fq-quadratic-annular-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-guard-source-windows.md#1-被复用的实际定理
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

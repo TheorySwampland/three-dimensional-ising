@@ -1,0 +1,68 @@
+id: base-ginibre-boundary-compensation
+kind: conclusion
+title: Exact current identity with nonnegative boundary compensation
+claim: |-
+  Choose four distinct labels with \(G^{\mathrm f}_{V,K}(x_1,x_2)>0\) and \(G^{\mathrm f}_{V,K}(x_3,x_4)>0\). Abbreviate these correlations by \(G_{12}\) and \(G_{34}\). The replica identity gives \(\mathbb P(A^+_{12})=G_{12}/2\), \(\mathbb P(A^-_{34})=G_{34}/2\), and \(U_4=8\operatorname{Cov}(\mathbf1_{A^+_{12}},\mathbf1_{A^-_{34}})\). Combining this with the current switching identity, define
+
+  \[
+  p_G=\frac{-U_4}{2G_{12}G_{34}}
+  =1-\frac{\mathbb P(A^-_{34}\mid A^+_{12})}{G_{34}/2}.
+  \tag{13}
+  \]
+
+  This is the sourced-current connection probability and lies in \([0,1]\). Under \(A^+_{12}\), reveal the full plus cluster \(C=C^+_{x_1}\); it contains \(x_2\). The events \(E_C\) for sets containing both labels partition \(A^+_{12}\). Consequently,
+
+  \[
+  \boxed{\quad
+  p_G
+  =1-\frac{2\mathbb E[H_C(x_3,x_4)\mid A^+_{12}]}{G_{34}}.
+  \quad}
+  \tag{14}
+  \]
+
+  Define the nonnegative boundary compensation
+
+  \[
+  \Delta_C(u,v)
+  =H_C(u,v)-\frac12G^{\mathrm f}_{V\setminus C,K}(u,v)\ge0.
+  \]
+
+  It is zero when an endpoint is deleted. Equation (14) becomes
+
+  \[
+  \boxed{\quad
+  p_G=
+  \frac{G_{34}
+  -\mathbb E[G^{\mathrm f}_{V\setminus C,K}(x_3,x_4)\mid A^+_{12}]
+  -2\mathbb E[\Delta_C(x_3,x_4)\mid A^+_{12}]}
+  {G_{34}}.
+  \quad}
+  \tag{15}
+  \]
+
+  Ordinary GKS domain monotonicity makes \(G_{34}-G^{\mathrm f}_{V\setminus C,K}(x_3,x_4)\) nonnegative. Its conditional expectation measures the decrease from removing \(C\); the last term in (15) is the increase induced by the overlap boundary field. Dropping that nonnegative increase yields only
+
+  \[
+  0\le p_G\le
+  1-\frac{\mathbb E[G^{\mathrm f}_{V\setminus C,K}(x_3,x_4)\mid A^+_{12}]}{G_{34}}.
+  \tag{16}
+  \]
+
+  Thus deletion damage is an upper envelope for the normalized defect. A lower bound on that damage alone does not give a lower bound on \(p_G\). Any successful estimate using (15) must also control the boundary compensation. The nonnegativity of \(p_G\) controls compensation after the conditional average; it asserts no such domination separately for every possible cluster.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md#exact-current-identity-and-compensation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md#critical-model-scope
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md#exact-current-identity
+  evidence_location: research/critical-3d-ising-conformal-limit/work/ginibre-cluster-deletion.md#exact-current-identity-and-compensation
+  note: 采用原双电流 switching 对四阶缺陷的精确归一化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

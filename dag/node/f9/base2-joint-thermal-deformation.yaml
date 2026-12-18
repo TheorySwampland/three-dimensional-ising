@@ -1,0 +1,33 @@
+id: base2-joint-thermal-deformation
+kind: conclusion
+title: Thermal deformation without a Gaussian premise
+claim: |-
+  The energy exponential estimate also controls thermal deformation on a possibly non-Gaussian branch. Retain only the upper power bound in (1), the normalization (2), and the cell energy fields (19). The common spin covariance envelope and (22) give joint tightness. Suppose that along a joint subsequence their law converges to \(\nu\), a law of \((\Psi,\mathcal E_1,\mathcal E_2,\mathcal E_3)\), with no Gaussian or independence assumption. Fix a directional Schwartz profile \(\mathbf h=(h_1,h_2,h_3)\), set \(\mathcal E(\mathbf h)=\sum_\nu\mathcal E_\nu(h_\nu)\), and use its cell-average bond coefficients \(b_N\). For sufficiently small signed \(\lambda\), or for every fixed \(\lambda=-t\le0\) if all \(h_\nu\ge0\), the actual free state at \(K_e=\beta_c+\lambda b_{N,e}/\chi_N\) satisfies
+  \[
+   \mathcal L_{K_N}\bigl(\Phi_N,\mathcal E_{N,1},
+                              \mathcal E_{N,2},\mathcal E_{N,3}\bigr)
+   \ \Longrightarrow\
+   d\nu_\lambda=
+   \frac{e^{\lambda\mathcal E(\mathbf h)}}
+        {\int e^{\lambda\mathcal E(\mathbf h)}\,d\nu}\,d\nu,
+   \tag{33}
+  \]
+  with all fixed mixed Schwartz spin and energy moments. The observables on the left retain their original critical energy centering. To prove (33), use the exact summable-interaction Gibbs density, joint weak convergence, and exponential uniform integrability at a strictly larger parameter supplied by (29), or by the all-strength negative bound. These pass the numerator and denominator of every bounded continuous joint test. Hölder, the higher energy moments, and the spin bounds (18) supply uniform integrability for each polynomial joint test. The profile is fixed so that \(\mathcal E_N(\mathbf h)\) is a continuous joint-field evaluation; an arbitrary \(N\)-dependent profile would instead require convergence jointly with its energy variable. No unchanged-spin conclusion is asserted here. Such a conclusion in the Gaussian case used the separate independence proof.
+
+  The Gaussian-branch conclusions are conditional theorems about the actual critical Ising state. The Gaussian branch itself, the critical power, and a nonzero or unique energy limit are not proved. An independent or vanishing energy sector is consistent with those conclusions. Equation (33) describes a controlled joint deformation without assuming that branch. No positive microscopic thermal response, Gaussian exclusion, susceptibility-scale native growth, or conformal uniqueness follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#thermal-deformation-without-a-gaussian-premise
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence-review.md
+relation_list:
+- type: use
+  target_id: base2-bare-energy-integrability
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#thermal-deformation-without-a-gaussian-premise
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-fq-six-cycle-endpoint-obstruction
+kind: conclusion
+title: The general six-cycle plane envelope fails at p≥5/3
+claim: If K contains a plane box of positive side length, the general positive envelope has annular lower mass c_(K,p)r^(10−6p) (SE24). Hence ∫F_a² has at least logarithmic divergence as a↓0 when p=5/3, and power divergence for p>5/3. The uniform L² theorem for all kernels (a+|x−y|)^−p cannot extend to p≥5/3. This does not rule out additional cancellations in a special connected Ising kernel.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/six-cycle-envelope-audit.md#10-the-endpoint-p53-for-the-general-envelope
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/six-cycle-envelope-audit.md#11-conclusion-and-scope-of-this-verification
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/six-cycle-envelope-audit.md#6-uniform-l2-stronger-l2q-and-small-diagonals
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/six-cycle-envelope-audit.md#10-the-endpoint-p53-for-the-general-envelope
+  note: Extending the generic positive-envelope uniform L² bound to p≥5/3 without additional Ising cancellation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

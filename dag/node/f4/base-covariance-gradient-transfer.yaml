@@ -1,0 +1,22 @@
+id: base-covariance-gradient-transfer
+kind: conclusion
+title: Covariance derivative improvement
+claim: For p=2Δ in (1,2), assume the proposed second-moment convergence with prescribed isotropic covariance C(r)=|r|^(−p). The centered lattice difference satisfies a³Σ_(ρ≤|r|≤R)|D_(i,a)C_a(r)−∂_iC(r)|→0. Derivatives also converge uniformly on compact sets avoiding both the origin and r_i=0, and the lattice angular derivative tends to zero in annular L¹. The positive spectral representation supplies the extra convexity; the isotropic limit remains an assumption. Along any subsequence where the susceptibility-normalized interpolated covariance profiles converge locally uniformly off zero to H, the cellwise centered lattice derivatives converge to the weak derivatives of H in every finite L^q_loc away from zero. This is unconditional for a chosen profile subsequence and does not select a unique, homogeneous or radial profile.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#derivative-improvement
+- research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#tangent-profile-consequence
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#review-and-remaining-estimate
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/two-point-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/rotation-response-route.md#derivative-improvement
+  note: 采用原稿既有加性梯度及离零值收敛。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

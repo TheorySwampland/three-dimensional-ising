@@ -1,0 +1,29 @@
+id: u332-l-union-kernel-positivity-width
+kind: conclusion
+title: Positive semidefiniteness of the averaged fixed-pair union kernel
+claim: 'On a finite graph with nonnegative finite couplings, DSS gives Cov_g(σ_a,σ_b)≤G(a,b) for every real inhomogeneous field g (DG10). For every finite real probe f, the zero-field curvature yields Σ_(i,j)f_if_jH_ab(i,j)≥0, with H_ab(i,j)=K₄(a,b,i,j)/2=−U₄(a,b,i,j)/2 (DG14). All repeated physical labels are included. The credited fixed-pair union identity is H_ab(i,j)=G(a,b)E^(ab,empty)d_(C_union)(i,j) (DG15). Averaging is essential: this does not establish positivity of a realized hole matrix or of analogous native or bare averaged matrices. For each fixed 0<β<β_c and i,j, the susceptibility sum Q_β(i,j)=Σ_y[−U₄(0,y,i,j)]/2 converges absolutely, and its kernel is positive semidefinite on finitely supported real tests. The actual rerooting identity then gives A_union(R/α)≥[e³(2+α√(2π))⁶]^(−1)A_union(R) for R>0 and α≥1, uniformly in β and R.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-positivity-and-uniform-gaussian-width-comparison.md#2-the-precise-published-input-and-its-finite-curvature-consequence
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-positivity-and-uniform-gaussian-width-comparison.md#3-genuine-infinite-susceptibility-kernel-and-every-summability-step
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-positivity-and-uniform-gaussian-width-comparison.md#6-full-gaussian-summation-with-an-explicit-all-width-constant
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/dss-fourpoint-kernel-formation.md#2-finite-arbitrary-direction-curvature
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-positivity-and-uniform-gaussian-width-comparison.md#1-the-actual-model-component-law-and-result
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-positivity-and-uniform-gaussian-width-comparison.md
+relation_list:
+- type: use
+  target_location: https://arxiv.org/abs/2107.09243v3
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-positivity-and-uniform-gaussian-width-comparison.md#2-the-precise-published-input-and-its-finite-curvature-consequence
+  note: 原稿具体采用 DSS Corollary 1.3 的任意实场逐项 covariance 支配。
+- type: use
+  target_id: u332-l-polarized-native-bare-four-slot-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dss-positivity-and-uniform-gaussian-width-comparison.md#2-the-precise-published-input-and-its-finite-curvature-consequence
+  note: 采用 PR10 固定源 union loss 的四阶恒等式与完整分量 passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

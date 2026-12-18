@@ -1,0 +1,21 @@
+id: u339-weighted-path-exponential-threshold
+kind: conclusion
+title: Exponential threshold for weighted current occupation on a fixed-coupling path
+claim: On the free path 0,…,N with fixed t=tanh J∈(0,1), take w_i=t^(N−i) and q_i=w_i/(Gw)_i. Then q_iF_i=w_i and ‖√QG√Q‖=1. Under the original complete source-plus-vacuum rooted law Q₀, S=Σ_{i∈C}q_i converges without rescaling to Exp(1), with E S^m→m!. Moreover E e^{λS}→(1−λ)⁻¹ for λ<1, E e^S=log(N+1)+O_t(1), and E e^{λS}≍(N+1)^{λ−1} for λ>1. Thus a universal finite-class exponential moment bound is impossible at λ≥1; none is proved for 0<λ<1.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md#1-meaning-and-exact-scope
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/actual-magnitude-leaf-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md#1-meaning-and-exact-scope
+  note: 仅采用ALB1/ALB9原有限模型与完整根分量合同，未采用后验pair结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u332-e-gradient-cumulative-response
+kind: conclusion
+title: A negative cumulative Gaussian energy correlation
+claim: Writing 𝒥(T)=∫_{t₀}^T[−Cov(K_{e^t},Y_{e^t}²)/B_{e^t}]dt, the actual law satisfies 𝒥(T)=(1/3)∫c_{e^t}dt−(1/12)log(B_{e^T}/B_{e^{t₀}})+O(1), with an error bounded independently of T. Its long-time average has liminf at least 1/6 and limsup at most 49/144. For every 0<η<1/6 there are arbitrarily large scales with Cov(K_N,Y_N²)≤−ηB_N and ‖E[K_N|Y_N]−EK_N‖₂≥ηB_N/√2. The underlying exact fourth-moment flow is B_N′=4c_NB_N+12Cov(K_N,Y_N²) plus the stated exponentially small error. Consequently the conditional energy cannot be replaced by an o(B_N) residual at every sufficiently large scale; a pointwise strict sign is a separate later result.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#6-the-native-law-forces-a-negative-cumulative-energy-correlation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#5-the-fourth-defect-equation-is-a-kinetic-connected-four-point-response
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-law-flow-independent.md
+relation_list:
+- type: use
+  target_id: u332-e-gaussian-heat-law-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#6-the-native-law-forces-a-negative-cumulative-energy-correlation
+  note: 由原MGF热流提取四阶系数并使用其指数误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

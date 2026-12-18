@@ -1,0 +1,22 @@
+id: u338-fair-low-prefix-entropy-observer
+kind: conclusion
+title: A single fair observer with arbitrarily slow prefix-entropy growth
+claim: There exists one history-preplanned observer, independent of source scale N and horizon m and fair on every configuration, for which Hbar_{N,m}≤min{m log2,(8/s)(1+⌊log₂m⌋)+4/s}, s=sech²(6β_c), at every real N≥4 (LE1). More generally, for any prescribed nondecreasing integer a(m)→∞, one fixed calendar and observer give Hbar_{N,m}≤min{m log2,(8a(m)+4)/s} (LE20). If a=o(m), the prefix entropy is uniformly o(m). This exploits the lack of a quantitative fairness rate and gives no efficient response capture or spatial query bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fair-low-prefix-entropy-batch-27.md#0-the-result-and-the-order-it-concerns
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fair-low-prefix-entropy-batch-27.md#31-any-prescribed-slowly-diverging-envelope
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-fair-low-prefix-entropy-batch-27.md
+relation_list:
+- type: use
+  target_id: u338-prefix-entropy-geometric-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fair-low-prefix-entropy-batch-27.md#1-original-experiment-and-adopted-spatial-estimate
+  note: The construction uses PG’s actual mixed-pin spatial entropy cost, preserving the upper/lower laws and original history prior.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

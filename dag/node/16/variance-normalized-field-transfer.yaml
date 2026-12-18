@@ -1,0 +1,25 @@
+id: variance-normalized-field-transfer
+kind: conclusion
+title: 每个固定矩的误差
+claim: Gaussian 矩与其标准差成比例，故对每个固定 $p_0<\infty$，$\|Y_L(f)-\Psi_L(f)\|_{p_0}\le C_{p_0,f}(L^{-2}+L^{3/2}/\Gamma_L)\le C'_{p_0,f}L^{-1/2}$。最后一步才使用临界下界 (1.4)。只知 $\Gamma_L^2/L^3\to\infty$ 时，也足以得到差趋零，但不必有这里的显式速率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/variance-auxiliary.md#3-每个固定矩的误差
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/variance-auxiliary.md#1-输入及其归属
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cluster-auxiliary.md
+relation_list:
+- type: use
+  target_id: exact-auxiliary-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/variance-auxiliary.md#2-精确分解
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/variance-auxiliary.md#1-输入及其归属
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/variance-auxiliary.md#1-输入及其归属
+  note: 原稿 §1 采用的块方差矩界与临界二点下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

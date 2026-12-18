@@ -1,0 +1,26 @@
+id: u336-ee-grid-and-sharpness
+kind: conclusion
+title: 偶后验线性相关损失的原 grid 应用与 sharpness
+claim: EE29–35：原临界硬 grid 的偶方差为 O(R⁻²ᐟ³)A_e、δ_Y=A_e[1+O(R⁻²ᐟ³)]，但δ_Y/δ_R→0。有限 star-leaf 家族在固定 admissible 几何常数下 V_m/A_e≥a/50，排除一般 O(a²A_e) 改善；该例度数和耦合随规模变，不是原 cubic 临界反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-even-posterior-certificate.md#9-actual-critical-application-and-its-remaining-cost
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch17-review-even-posterior.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-ee-complete-even-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-even-posterior-certificate.md
+  note: §9 应用 EE9–10，§10 给同一定理阶数的实际有限图下例。
+- type: use
+  target_id: u336-ho-critical-hard-grid
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-even-posterior-certificate.md
+  note: EE29 明确沿用 HO 的 grid 与原 source envelope。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

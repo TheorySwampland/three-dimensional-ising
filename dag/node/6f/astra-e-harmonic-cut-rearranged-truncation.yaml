@@ -1,0 +1,21 @@
+id: astra-e-harmonic-cut-rearranged-truncation
+kind: conclusion
+title: Every harmonic cut truncation gives a rearranged probability bound
+claim: In the finite frozen-base network, for θ<1 put c_m=E[Σ_{k≤m}W_k|disconnection]. Then θ≥(θ₀+c_m)/(1+c_m), with equality for the full sum. At θ=1 use the unnormalized expansion because conditional disconnection is undefined. The all-order value is independent of the chosen base-measurable auxiliary metric, while each finite truncation may depend on it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#3-exact-expansion-and-every-finite-truncation
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#6-evidence
+  note: Independent connected level-cut and disconnected insertion calculations use rational Dirichlet/access solves and verify each cut cardinality. Checks include forced cycles, parallel edges, hidden components and zero-probability edges; the 4096-support cubic cell is conditional Bernoulli, while a separate physical-source calculation compares direct fourth moments.
+relation_list:
+- type: use
+  target_id: astra-e-harmonic-cut-positive-expansion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#3-exact-expansion-and-every-finite-truncation
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

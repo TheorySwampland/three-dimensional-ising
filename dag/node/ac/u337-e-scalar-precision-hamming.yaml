@@ -1,0 +1,16 @@
+id: u337-e-scalar-precision-hamming
+kind: conclusion
+title: 有限能量强制整窗逐位恢复的指数精度
+claim: 原平面窗N_a位、Y_a=S_a+η_aZ，任意随机逐位解码平均错误d_a满足 N_a[h(p*)−h(d_a)]≤I(τ;Y)≤(1/2)log(1+VarS_a/η_a²)，p*=(1+e^(12β_c))^(−1)。若log_+(1/η_a)=o(N_a)则liminf d_a≥p*；d_a→0要求liminf log_+(1/η_a)/N_a≥h(p*)。无H2，且不把全位恢复必要精度当作固定bulk likelihood恢复条件。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/recovery-obstruction.md#10-root-种子有限能量信息容量与平均逐位错误
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-recovery-obstruction.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

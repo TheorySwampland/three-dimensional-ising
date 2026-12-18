@@ -1,0 +1,21 @@
+id: astra-e-transport-coordinate-hermite-tail
+kind: conclusion
+title: Hermite truncation is controlled in nonlinear transport coordinates
+claim: For a real linear source u, F=G|u| and complete posterior p_u, the all-strength transport gives ||p_u∘Ψ−Π_≤m(p_u∘Ψ)||₂²≤exp(κ)(Σ_i a_i²F_i²)/(m+1). The projection is a Gaussian Hermite projection after the full nonlinear, model-dependent map Ψ. It is not a polynomial of the original readout and does not establish sufficiency of finitely many continuum spatial modes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#4-what-can-and-cannot-be-truncated
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#7-verification-boundary
+  note: Exact finite signed-field Ising covariances check log-Hessian identities, norm bounds, Bayesian covariance drift and noncommutative algebra, with Gaussian calibrations and negative controls. The global transport/functional inequalities rely on the written ODE argument and cited DSS/Gaussian inputs.
+relation_list:
+- type: use
+  target_id: astra-e-gaussian-output-all-strength-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#4-what-can-and-cannot-be-truncated
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

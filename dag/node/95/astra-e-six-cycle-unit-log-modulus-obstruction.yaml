@@ -1,0 +1,25 @@
+id: astra-e-six-cycle-unit-log-modulus-obstruction
+kind: conclusion
+title: A six-cycle violates the unit logarithmic augmentation modulus
+claim: Two parallel three-edge paths at the fixed coupling K=log 7 have η>q(1−log q). A series chain of m identical blocks has Q_m=q^m and E_m=q^m[1+m(η/q−1)]>Q_m(1−log Q_m), with Q_m→0. Pendant paths preserve these probabilities for four distinct labels whose mutual distances grow on fixed-coupling cubic subgraphs. Both probabilities still vanish; larger coefficients and other vanishing moduli are not excluded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#3-an-exact-six-cycle-counterexample
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#7-verification-and-maintenance-boundary
+  note: Independent full-current oracles verify the series/parallel formulas and small networks including pendant sources; exact rational certificates handle the six-cycle and block-evaluated common-source witness. Uniform envelopes use analytic induction.
+relation_list:
+- type: use
+  target_id: astra-e-two-terminal-parallel-current-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#3-an-exact-six-cycle-counterexample
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#6-relation-to-the-original-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#3-an-exact-six-cycle-counterexample
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

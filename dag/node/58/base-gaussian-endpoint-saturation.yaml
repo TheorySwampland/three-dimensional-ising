@@ -1,0 +1,52 @@
+id: base-gaussian-endpoint-saturation
+kind: conclusion
+title: One scalar saturation determines the Gaussian field limit
+claim: |-
+  Fix \(\lambda>1\) and any integer sequence \(N_j\to\infty\). Then
+
+  \[
+  \boxed{
+  \frac{\chi_{\lfloor\lambda N_j\rfloor}}{\chi_{N_j}}
+  \longrightarrow\lambda^2
+  \quad\Longleftrightarrow\quad
+  Y_{N_j}\longrightarrow\mathsf G
+  \text{ in law and every mixed Schwartz moment}.
+  }
+  \tag{18}
+  \]
+
+  \[
+  \frac{\chi_{\lfloor\lambda N_j\rfloor}}{\chi_{N_j}}
+  \longrightarrow1
+  \quad\Longleftrightarrow\quad
+  Y_{N_j}\longrightarrow\mathsf W
+  \text{ in law and every mixed Schwartz moment}.
+  \tag{19}
+  \]
+
+  In particular, (18) applied to all integers \(N\) is a full normalized-law convergence criterion involving only one scalar ratio at one fixed scale. The special rigidity of the extremal ratio replaces the two incommensurate scale conditions needed in the general normalization theorem. It still does not fix a pure-power amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#one-scalar-saturation-determines-the-field-limit
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#remaining-normalization-problem-and-review
+relation_list:
+- type: use
+  target_id: base-one-test-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#one-scalar-saturation-determines-the-field-limit
+  note: 紧性及统一矩界用于所选序列的全部极限。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#one-scalar-saturation-determines-the-field-limit
+  note: 协方差测度及尺度比极限。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#one-scalar-saturation-determines-the-field-limit
+  note: 采用库仑协方差的 Gaussian 刚性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

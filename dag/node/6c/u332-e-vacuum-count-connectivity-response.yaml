@@ -1,0 +1,18 @@
+id: u332-e-vacuum-count-connectivity-response
+kind: conclusion
+title: Vacuum count bias has an exact connectivity-preserving response
+claim: On a finite connected graph with positive finite couplings, e=uv, J=J_e, t=tanhJ, g=G(u,v), Q=μ_empty⊗μ_T and Q⁺=μ_uv⊗μ_T, every nonnegative total-connectivity/list statistic F obeys E_Q[n₀(e)F]=Jg E_Q⁺F. For signed F the required condition is E_Q[n₀(e)|F|]<∞, equivalently E_Q⁺|F|<∞. Thus Cov_Q(n₀(e),L_v^a)=Jgα^a and Cov_Q(n₀(e)−JΨ,L_v^a)=Jt E_QM_u^a, Ψ=t^(1−2 parity(n₀(e))). The remainder has conditional mean zero given all other vacuum counts. Holding the list, second-color law and mixture weights fixed, ∂_(logJ_e^(0))E_QL_v^a is the same Jgα^a; this is a vacuum-color derivative, not a common physical temperature derivative.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-count-response.md#finite-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-count-response.md#limit-and-derivative-scope
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-vacuum-count-response.md
+  note: Recorded VC1–VC13 PASS retains count-weighted integrability and the fixed-source passage. Root contributed the final relative-remainder corollary; that role is distinct from independent review.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

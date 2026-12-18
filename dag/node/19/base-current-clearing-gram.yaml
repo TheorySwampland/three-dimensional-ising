@@ -1,0 +1,43 @@
+id: base-current-clearing-gram
+kind: conclusion
+title: Clearing the observed current component
+claim: |-
+  The hitting matrix has an additional positive semidefinite representation. Sample two sourceless currents on \(V\), let \(C(B)\) be the union of all their components meeting \(B\), and put \(R_B=V\setminus C(B)\). Write \(G_{R_B}\) for the free covariance on the induced remaining graph, extended by zero whenever either labelled endpoint is missing. Then
+
+  \[
+  \boxed{
+  K_{xy}(B)=\mathbb E^{0,0}_V[G_{R_B}(x,y)],
+  \qquad
+  H(B)=G_V-\mathbb E^{0,0}_V[G_{R_B}].
+  }
+  \tag{15b}
+  \]
+
+  Taking expectations and telescoping yields
+
+  \[
+  \boxed{
+  H(B)=\mathbb E\sum_{j=1}^kv_jv_j^{\mathsf T},
+  \qquad 0\preceq H(B)\preceq G_V.
+  }
+  \tag{15c}
+  \]
+
+  The upper matrix bound follows because the remaining covariance in (15b) is positive semidefinite. Also \(H_{bz}(B)=G_{bz}\) for \(b\in B\). These matrix facts are independent of the entrywise remainder proof in (12); they do not prove that \(S(B)=H(B)-P(B)\) is positive semidefinite.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#clearing-the-observed-current-component
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#verification
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md#source-component-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md#clearing-the-observed-current-component
+  note: 单组件因子分解扩展到观察集。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

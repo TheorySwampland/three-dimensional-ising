@@ -1,0 +1,25 @@
+id: u332-l-pendant-arm-pointwise-root-mean-obstruction
+kind: conclusion
+title: The source-weighted root mean has no universal pointwise comparison to the maximum row
+claim: 'Using the retained critical susceptibility divergence, first select a finite core with large critical row, next a subcritical β preserving that large finite row, and only then sufficiently long arms. For every η>0 this produces a genuine induced S_L with Σ_pr_(S_L)(p)s_L(p)/[R_(S_L)κ_(S_L)]<η, κ=max_ps_L(p) (ARM5). Every such finite set has positive original susceptibility-mixture Q probability by RRT6. Thus no positive constant uniform over subcritical parameters and Q-supported finite sets compares the reversible source-root mean to the maximum. The actual probability may be very small: this does not refute E_Qκ≤constant B or any separately proved annealed estimate.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-root-mean-and-pendant-arm-obstruction.md#3-no-deterministic-scale-uniform-comparison-without-an-annealed-claim
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-component-root-bias-and-rerooting.md
+  note: Conditional independent PASS for all ARM1–5 under the explicit RRT143 and retained critical-divergence premises; this is not an additional RRT review vote.
+relation_list:
+- type: use
+  target_id: u332-l-pendant-arm-source-root-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-root-mean-and-pendant-arm-obstruction.md#3-no-deterministic-scale-uniform-comparison-without-an-annealed-claim
+- type: rule_out
+  target_id: u332-annealed-maximum-row-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-root-mean-and-pendant-arm-obstruction.md#3-no-deterministic-scale-uniform-comparison-without-an-annealed-claim
+  note: Rules out replacing the weighted mean by the maximum through a universal pointwise factor, not the annealed target.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

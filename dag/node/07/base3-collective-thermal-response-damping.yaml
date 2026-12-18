@@ -1,0 +1,27 @@
+id: base3-collective-thermal-response-damping
+kind: conclusion
+title: A paid collective conditional contrast
+claim: For a native edge uv in the actual ferromagnetic background, let K_± be the raw fourth deficits conditioned on σ_uσ_v=±1. With h_uv=(a_u+a_v)[1−(|a_u−a_v|/(a_u+a_v))⁴], interpreted as zero when the sum vanishes, K_+−K_-≥h_uvH_u^+. Here H_u^+=(H_{t,u}+H_{t,v})/(1+g_e)+3A_e(F_{t,u}+F_{t,v})/(1+g_e)² exactly. Consequently C_e≥6g_eA_e²/(1−g_e²)+(1−g_e)h_uv(H_{t,u}+H_{t,v})/2. On the same original variance-one compensated path for a fixed smooth nonnegative source, let C_(N,t) be the raw fourth-deficit derivative when every cooled native edge is heated at rate β_c, before compensation. Uniformly for t∈[0,T], C_(N,t)≥L_(N,t)+[6β_c(1−ρ)−o_N(1)]D_(N,t) and C_(N,t)≤C_(f,T)χ_N D_(N,t)^(3/4)D_(N,0)^(1/4), with ρ=G_c(e₁) and the source-defined nonnegative local quadratic term L. The finite lower coefficient is c_N(T)=6β_c m_N(T)−C_(f,T)N^(−1/4)→6β_c(1−ρ)>0, and D_t≤D₀exp(4t−c_N(T)θ_N(t)). These are constant-size damping and source-sensitive upper estimates, not a positive original-deficit floor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#a-paid-collective-conditional-contrast
+- research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#source-sensitive-thermal-upper-bound
+- research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#actual-normalization
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: base3-cyclic-response-conditioning
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#a-paid-collective-conditional-contrast
+  note: 准确 K+−K− bond-conditioning identity。
+- type: use
+  target_id: base3-collective-thermal-response-fourth-root
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#a-paid-collective-conditional-contrast
+  note: 支付 near-zero weights 的源比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-matching-sixth-ursell-and-initial-fourth-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-thermal-response.md#source-sensitive-thermal-upper-bound
+  note: upper bound 采用 narrow mixed-sixth sign，非一般高阶单调。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

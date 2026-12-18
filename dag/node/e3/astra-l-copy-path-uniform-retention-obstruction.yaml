@@ -1,0 +1,22 @@
+id: astra-l-copy-path-uniform-retention-obstruction
+kind: conclusion
+title: A finite copy graph rules out path existence as a uniform-retention argument
+claim: The fixed double-rail copy calibration in FPC §9 has a legal source allocation and an input left source path, but retaining that path through m doubled rungs has exact probability 2^(−m). Thus existence of the two input first-current source paths and legality of the output allocation alone do not supply a uniform positive retained fraction. This is a finite copy-kernel calibration, not a counterexample to an averaged bound in the original critical model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-source-path-colour-retention.md#9-one-finite-copy-calibration-of-the-uniform-retention-question
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p51-path-retention-and-projected-attachment.md
+  note: P51 FPC finite copy calibration; no new critical counterexample is inferred.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-source-path-colour-retention.md#9-one-finite-copy-calibration-of-the-uniform-retention-question
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-source-path-colour-retention.md#9-one-finite-copy-calibration-of-the-uniform-retention-question
+  note: Only the proposed inference from input paths and legal allocation to a uniform colour-retention fraction is ruled out; the path fact itself remains valid.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

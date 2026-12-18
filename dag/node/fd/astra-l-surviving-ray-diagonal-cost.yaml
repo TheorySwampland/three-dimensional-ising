@@ -1,0 +1,21 @@
+id: astra-l-surviving-ray-diagonal-cost
+kind: conclusion
+title: The ray envelope demands a stronger conditional collision budget
+claim: Because s_β(n)≤(1−t)^(−1), ST16 gives U_R≥(1−t)²V∫j_βΣ_np_β(n)²dμ. A bounded U_R therefore requires that exact conditional collision integral to be O(1/V). In contrast, the actual cost’s diagonal only forces C_β≥(V/Θ_R²)Σp²; the ray certificate loses Θ_R², diverging on the stated H family. On each actual record with |I_β|≤KR, U_β≥(1−t)²V/(KR); no probability of that event is asserted. These are lower bounds on the proposed upper envelope, not on the true trial cost or a refutation of active capture.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md#5-why-the-guaranteed-geometry-has-not-paid-this-mean
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p40-original-trial-and-source-costs.md
+  note: 'P40 ST15–20: the envelope’s exact limitation, not a critical-model counterexample.'
+relation_list:
+- type: refer
+  target_id: astra-l-surviving-ray-trial-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md#5-why-the-guaranteed-geometry-has-not-paid-this-mean
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,16 @@
+id: defect-disorder-cycle-cost
+kind: conclusion
+title: Cycle lower bound for signed disorder cost
+claim: |-
+  In a finite free zero-field Ising graph with finite positive coupling magnitudes, let R_τ=Z_τ/Z₊, F_τ=−log R_τ and t_e=tanh K_e. For nonempty pairwise edge-disjoint even subgraphs C₁,…,C_m with sign product τ(C_i)=−1, put r_i=∏e∈C_i t_e. Then 0<R_τ≤∏i(1−r_i)/(1+r_i) and F_τ≥∑i log[(1+r_i)/(1−r_i)]. Ordinary simple cycles are sufficient.
+
+  The cycle bound is sharp on a disjoint union of the specified frustrated cycles. In a cubic free box a four-coloring selects an edge-disjoint class of at least ceil(N/4) frustrated plaquettes, giving F_τ≥ceil(N/4)κ(β). For an interior closed dual line N=|L|, and a|L_a|→ℓ>0 forces 〈D_(Σ_a)〉≤exp[−κ(β_c)ℓ/(4a)+o(a^(−1))]. Any deterministic multiplier giving a nonzero limiting expectation must therefore have log M_a≥κ(β_c)|L_a|/4+O(1). This is necessary exponential ultraviolet renormalization; it does not prove a pure perimeter law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/graphical-estimate.md#cycle-theorem
+- research/critical-3d-ising-conformal-limit-defect/work/graphical-estimate.md#cubic-line-corollary
+topic_list:
+- defect
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

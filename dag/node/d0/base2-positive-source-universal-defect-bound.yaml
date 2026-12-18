@@ -1,0 +1,41 @@
+id: base2-positive-source-universal-defect-bound
+kind: conclusion
+title: A finite universal defect lower bound
+claim: |-
+  First let \(H\) be finite, let \(w\ge0\) be nonzero, and write
+  \[
+  V=\operatorname{Var}_H\sum_xw_x\sigma_x,\qquad
+  D=-\kappa_{4,H}\!\left(\sum_xw_x\sigma_x\right),\qquad
+  \delta=\frac{D}{2V^2},\qquad
+  F_H(z)=\sum_xw_xG_H(x,z),\qquad W=\sum_xw_x.
+  \tag{17}
+  \]
+
+  For use at the bulk scale, a finite universal defect lower bound follows from the already reviewed [visited-loss identities](visited-deletion-loss.md), equations (3), (8), and (9). Those identities give \(p_x=F_H(x)^2/V\le m_x\) and \(\delta=\sum_xw_xF_H(x)m_x/V\). Weighted Hölder, together with \(\sum_xw_xF_H(x)=V\), yields
+  \[
+  \boxed{
+  \delta\ge\frac{\sum_xw_xF_H(x)^3}{V^2}
+  \ge\frac{V}{W^2}.
+  }
+  \tag{20}
+  \]
+  All quantities in this inequality use the original source and original finite graph.
+
+  For the stated fixed-shape actual critical bulk sources, the original variance comparison yields δ_R≥cχ_R/R³. This is a vanishing-scale lower bound and supplies no positive macroscopic limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#fixed-source-query-obstruction
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md#fixed-source-query-supplement-2026-10-07
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#fixed-source-query-obstruction
+  note: 原稿由 visited-loss (3),(8),(9) 与 weighted Hölder 得式 (20)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

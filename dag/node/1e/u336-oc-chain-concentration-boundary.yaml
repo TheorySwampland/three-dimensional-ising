@@ -1,0 +1,21 @@
+id: u336-oc-chain-concentration-boundary
+kind: conclusion
+title: A one-dimensional concentration boundary
+claim: In the infinite nearest-neighbor chain with 0<τ=tanh β<1, the actual susceptibility endpoint mixture has |C|=|Y|+L+R+1, where P(Y=y)=τ^{|y|}/χ and independent L,R have P(L=k)=(1−τ²)τ^(2k). As τ↑1, |C|/χ converges in law to Exp(2)+Gamma(2,4), and P^χ(|C|<χ/2)→1−4/e+5/e²>0. Diverging susceptibility and the actual source mixture do not force relative mass concentration in the general ferromagnetic class. This does not establish a low-loss event for the original 3D law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch21-current-occupancy.md#6-a-separate-one-dimensional-concentration-boundary
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch21-review-current-occupancy.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: refer
+  target_id: u336-oc-actual-occupancy-quantile
+  note: 同一真实 mixture construction 的异维度适用边界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

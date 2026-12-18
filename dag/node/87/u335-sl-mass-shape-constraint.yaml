@@ -1,0 +1,22 @@
+id: u335-sl-mass-shape-constraint
+kind: conclusion
+title: 原完整簇质量的谱混合形状约束
+claim: 原 complete 质量 q(C) 在同 SQ 的 δ_R→0 假设分支上接近谱指数混合后，原尾概率满足 e^(−K₀x)−o(1)≤P(q(C)>x)≤e^(−x)+o(1)，误差对 x≥0 一致；参照密度完全单调且一致有界。固定位置尾部或后移等长区间的固定正违约足以排除该分支。原文未证明任何违约；固定尺度原质量为纯原子，故与连续参照的 TV 始终为一。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-component-mass-law.md#8-新的原几何形状约束与非高斯见证
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-17.md#2-主稿与复核
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-spectral-component-mass-law.md
+relation_list:
+- type: use
+  target_id: u332-e-original-mass-spectral-mixture
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-component-mass-law.md#8-新的原几何形状约束与非高斯见证
+  note: §8 explicitly uses SL5 to pass the moving spectral-mixture tail bounds to the original component law with a uniform o(1); §1 identifies that W₃ core as MS.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

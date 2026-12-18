@@ -1,0 +1,18 @@
+id: base3-compensated-endpoint-profile
+kind: conclusion
+title: Variance-one endpoint profile
+claim: 'For the completely cooled endpoint, with q_N=Σw²/V_N and g_N=Σ_x(w_x√V_N/Σw²)⁴, all fixed moments follow this classification: g_N→0 gives N(0,1) and D_*=2g_N+o(g_N); g_N→g∈(0,∞) gives the variance-one density proportional to exp(α(g)x²/2−gx⁴/12); g_N→∞ gives the symmetric ±1 law and D_*=2−6/g_N+o(g_N^(−1)). In every regime T_{*,N}q_N→1. The intermediate deficit D(g) is strictly increasing from 0 to 2; the actual regime is not selected. The actual expectation-preserving path extends uniquely to a finite endpoint T_* with θ(T_*)=1, and is one-sided C¹ there. All pre-endpoint couplings remain ferromagnetic; no continuation beyond complete cooling is asserted.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#endpoint-profile
+- research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#exact-continuation-to-complete-cooling
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-local-magnetic-response-path
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#endpoint-profile
+  note: 延伸原有准确补偿路径至完全冷却。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

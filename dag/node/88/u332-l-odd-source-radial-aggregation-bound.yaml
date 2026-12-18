@@ -1,0 +1,22 @@
+id: u332-l-odd-source-radial-aggregation-bound
+kind: conclusion
+title: Actual odd-source aggregation is bounded by the radial pressure deficit
+claim: At criticality with full Gaussian w_R, put C_R=EX_R², δ_R=(3C_R²−EX_R⁴)/(2C_R²), a=u/√C_R, b_x=aw_R(x), F_R(a)=log E exp(aX_R), K_R(u)=F_R(u/√C_R). The actual experiment chooses x with weight w_R(x)m_b(x)/F_R′(a), then the one-source physical current R_b^{x}. Keep all positive physical edges; A=∂_E n and A_x=A△{x}. Its event H_x={|A_x∩C_x|≥2} has probability q_R(u)≤1−uK_R″(u)/K_R′(u)≤(2δ_Ru²/3)(1+δ_Ru²/3), and ∫₀ᵁq_R(u)du/u≤−log(K_R′(U)/U)≤log(1+δ_RU²/3) for every R≥1,u,U>0 (OIA4–OIA5). The finite covariance-row sum retains the even-ghost factor to pay the toggled-site weight. In infinite volume the threshold remains two; no parity or finiteness of each limiting component is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md#1-actual-weighted-quantity-and-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md#3-summing-the-covariance-row-and-retaining-the-even-ghost-factor
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-odd-incidence-aggregation-and-radial-response.md
+relation_list:
+- type: use
+  target_id: u332-l-summable-field-physical-current-construction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md#5-fixed-summable-source-actual-infinite-currents-and-finite-witnesses
+  note: OIA22 passes the threshold-two event by finite witnesses under these actual source-root laws; it does not assert convergence of the whole nonlocal finite event.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

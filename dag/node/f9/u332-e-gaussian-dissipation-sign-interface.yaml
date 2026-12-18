@@ -1,0 +1,26 @@
+id: u332-e-gaussian-dissipation-sign-interface
+kind: conclusion
+title: The first missing Gaussian dissipation sign
+claim: For the actual normalized Gaussian source, λ_ND_N(z)−N²𝒟(|z|f_N)=z²⟨a_N,d_{N,|z|}⟩_{ν_N}−ε_N(z), with |ε_N(z)|≤CN⁻²|z|⁴B_N. Pointwise dissipation domination would follow from ⟨a_N,d_{N,z}⟩_{ν_N}≤0. For convergence, a logarithmically integrable bound on its positive part at each fixed real tilt would suffice; neither estimate follows from the currently proved bounds. The fourth-order leading term retains the actual opposite-pin versus aligned-pin gradient-variance residual R_N. Endpoint positivity and half-contraction control quadratic forms and magnitudes, but do not supply its required signed radial estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-dissipation-sign-gap.md#1-the-proposed-inequality-and-the-exact-first-missing-sign
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-dissipation-sign-gap.md#3-why-convexity-and-the-endpoint-contraction-do-not-fill-the-gap
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-dissipation-sign-gap.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lattice-deficit-dissipation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-dissipation-sign-gap.md#1-the-proposed-inequality-and-the-exact-first-missing-sign
+  note: GS2采用RD32的原lattice-source耗散恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-pinning-residual.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-dissipation-sign-gap.md#1-the-proposed-inequality-and-the-exact-first-missing-sign
+  note: GS11保留实际两pin残差，已知正性不支付缺失下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

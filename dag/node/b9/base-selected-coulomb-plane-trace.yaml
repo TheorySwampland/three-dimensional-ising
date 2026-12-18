@@ -1,0 +1,25 @@
+id: base-selected-coulomb-plane-trace
+kind: conclusion
+title: 选定 Coulomb 序列的自旋平面迹与预测恢复
+claim: 具有 χ_m/χ_N≤C_a(m/N)^a、1<a<2 小尺度包络的 Coulomb 序列，其 (Nχ_N)^{-1/2} 平面自旋涂抹与体场联合全矩收敛到 Coulomb 平面迹。全部对侧半空间预测可由固定平面涂抹逼近，线性目标在全部微观平面自旋线性空间的投影误差趋零；附带平面条件 Dirichlet 极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#prediction-from-the-spin-plane
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/coulomb-boundary-saturation.md#exact-lattice-upper-bound
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#prediction-from-the-spin-plane
+  note: 应用半空间范数夹逼。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#selected-sequence
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-plane-trace.md#selected-sequence
+  note: 额外选择尺度小尺度包络，不自动适用于任意 Coulomb 序列。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

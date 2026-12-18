@@ -1,0 +1,19 @@
+id: u334-n3-gaussian-regression-cubic-likelihood
+kind: conclusion
+title: The exact Gaussian posterior residual starts at the fourth-cumulant tensor
+claim: For the finite true Ising/Gaussian record u_i=√s_iσ_i, let A=Euuᵀ, v=EXu, b=(I+A)^(−1)v, ℓ(y)=E exp(u·y−|u|²/2), n(y)=E[Xexp(u·y−|u|²/2)] and h=n−ℓb·y. The complete nonlinear advantage is exactly ∫h²/ℓdγ. With X°=X−b·u, h is odd, its first Hermite layer vanishes, and H₃h=(1/3!)Σ_ijkκ₄(X°,u_i,u_j,u_k)H_ijk, with squared norm (1/3!)Σ|κ₄|², including repeated coordinates. For matched s_i=αw_i/λ, |√s_ib_i|≤αw_i/(1−α), so the same-source SQ cubic budget yields ‖H₃h‖₂²≤Cα³Vδ^(2/3). The weighted cubic estimate keeps the true likelihood denominator through 27(Eγℓ^(−2))^(1/2), rather than replacing the output law by Gaussian noise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-posterior-cubic-reduction.md#3-exact-gaussian-density-algebra-and-the-residual-source
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-posterior-cubic-reduction.md#4-likelihood-weighting-does-not-destroy-the-cubic-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-complete-posterior-tail.md#pt1-有限原先验与精确残余
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-posterior-cubic-reduction.md
+  note: Recorded PASS applies to corrected PC v2; the missing plus in the old PC5 display is not adopted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

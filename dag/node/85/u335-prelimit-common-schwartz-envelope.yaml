@@ -1,0 +1,22 @@
+id: u335-prelimit-common-schwartz-envelope
+kind: conclusion
+title: 紧场族的预极限共同 Schwartz 亚高斯包络
+claim: 对文中零场铁磁自旋场的任一紧族或依分布收敛序列，存在全部索引和阶数共用的 N,A,B，使 E exp(tX_a(f))≤exp(A²t²p_N(f)²/2)、sup_a E|∏_{j=1}^nX_a(f_j)|≤B^n√(n!)∏p_N(f_j)。p_N(f)=sup_x(1+|x|)^N|f(x)|。因此 Schwartz 移动测试 f_a→f 在每个固定 Lp 中给 X_a(f_a)−X_a(f)→0，且保留 p_N 意义的给定速率。这是预极限统一性，不仅极限场的共同增长界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-neighbor-moment.md#3-预极限的共同半范数
+topic_list:
+- regularity
+verification:
+  status: no_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-neighbor-moment.md#3-预极限的共同半范数
+  note: 本轮只读原稿明确陈述；尚未定位对该新增陈述单独的既有非作者复核，不以文件名或其他段的PASS扩张。
+relation_list:
+- type: refer
+  target_id: u334-schwinger-common-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-neighbor-moment.md#3-预极限的共同半范数
+  note: 文中明确复用邻unit极限场共同增长并补充预极限族一致性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

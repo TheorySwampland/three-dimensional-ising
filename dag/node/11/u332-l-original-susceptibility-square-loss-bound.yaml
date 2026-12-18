@@ -1,0 +1,26 @@
+id: u332-l-original-susceptibility-square-loss-bound
+kind: conclusion
+title: The actual susceptibility probability has a square-loss upper bound
+claim: At the original β_R(s), retain full Gaussian w_R, critical C_R, λ_R=C_R/W_R, ν=DQ with D=χ_β/λ_R, ρ=V_β(w_R)/C_R, ε=K_β(w_R)/(2C_R²)≤δ_R, and a_R=F_0/λ_R. For the same complete component and induced hole put r=Δ_S/C_R and k=(K_β(w_R)−K_(β,D)(w_R1_D))/(2C_R²). The accepted DL identity S₆=12ν(r²)+4ν(k) and SX’s row bound give E_Q[r²+k/3]≤(4/3)a_R√ε. Exact full-Gaussian convolution gives a_R≤c_Rρ, c_R=W_R/W_(R/√2)∈[1,2^(3/2)], so E_Q[r²+k/3]≤(8√2/3)ρ√ε≤(8√2/3)√δ_R (SX25). Hence Q(r≥η)≤min{1,4a_R√ε/(3η²)}; on any hypothetical collapsing-deficit family r→0 in second mean. Conversely J/D=E_Qr⁻¹ᐟ²≥[(4/3)a_R√ε]^(-1/4) (SX27). These are a large-loss upper tail and an inverse lower requirement, not the required small-loss or inverse upper bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#4-the-exact-original-magnetic-normalization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#5-gaussian-convolution-pays-the-geometric-factor-at-every-width
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#6-actual-probability-consequence-and-the-unresolved-direction
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-susceptibility-row-sixth-cumulant-bound.md
+relation_list:
+- type: use
+  target_id: u332-l-positive-source-fixed-pair-sixth-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#4-the-exact-original-magnetic-normalization
+- type: use
+  target_id: u332-l-original-sixth-row-relative-variance-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md#4-the-exact-original-magnetic-normalization
+  note: Uses precisely DL28–DL29 in the same original susceptibility measure, not a same-profile prior with a dropped density.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

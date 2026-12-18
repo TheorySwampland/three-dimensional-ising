@@ -1,0 +1,24 @@
+id: astra-e-unequal-strength-quadratic-overlap-budget
+kind: conclusion
+title: The quadratic bounds extend to unequal independent Gaussian strengths
+claim: For Y_i=√q_iX_i+Z_i, q_i≥0, put C_q=diag(√q)Cdiag(√q), b_q=||C_q|| and a_q=Σ_iq_iF_i⁴. Then I_e,2(q)≤2b_qa_q and R₂(q)≥a_q/(1+b_q)−2b_qa_q−D₄/2. When b_q≤1/2 the restricted quadratic gap is ≥2(1+b_q)/(1+2b_q+4b_q²). The q_i are Gaussian strengths, not Bernoulli probabilities; zero strengths are allowed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-overlap-information.md#7-unequal-coordinate-observation-strengths
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-overlap-information.md#8-critical-model-applicability-and-verification
+  note: Exact spin/replica covariance tables, full signed quadratic feature PSD bounds and regressions, independent indexed-Wick/matrix-trace calculations, heterogeneous strengths and source-bearing hidden sites; Gaussian-Hermite checks identify the fixed-volume s⁴ residual coefficient.
+relation_list:
+- type: use
+  target_id: astra-e-quadratic-overlap-variance-and-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-overlap-information.md#7-unequal-coordinate-observation-strengths
+- type: use
+  target_id: astra-e-complete-quadratic-overlap-source-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-overlap-information.md#7-unequal-coordinate-observation-strengths
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

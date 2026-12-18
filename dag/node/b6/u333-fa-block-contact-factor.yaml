@@ -1,0 +1,25 @@
+id: u333-fa-block-contact-factor
+kind: conclusion
+title: A contact Gaussian factor under scalar block normalization
+claim: Keep the contact field and finite block systems of CN1 and CN12–CN13. Let Ξ_N(f)=λ_NΣ_xσ_xf(x/N), with deterministic λ_N satisfying N³λ_N²→0, and assume Ξ_N converges as a strong Schwartz law. Every already fixed joint limit (Ξ,Q) then has (Ξ,Q) equal in law to (Ξ̃,Y+W), with W independent of (Ξ̃,Y) and Cov(W)=vPδ, v=e^{−24β_c}/(2·12³)>0 (BN4). No power representation of λ_N is assumed. The factor is constructed on a new probability space. The block-variance normalization and a fixed nonnegative compact positive-probe variance normalization satisfy the stated coefficient condition. Both white and nonwhite spin tangents are allowed; the factor theorem proves neither spin non-Gaussianity nor fixed-power full-sequence convergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/block-normalized-contact-noise.md#1-the-exact-scalar-coefficient-condition
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-block-normalized-contact-noise.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-noise.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/block-normalized-contact-noise.md#1-the-exact-scalar-coefficient-condition
+  note: 明确复用 CN1–46 中的有限块 Gaussian 因子构造和强接触场紧性；不使用条件 HQ/CN47。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/block-normalized-contact-noise.md#1-the-exact-scalar-coefficient-condition
+  note: 仅 χ_R 发散保证块规范条件；H2 给非最优对数率。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u336-theta-native-terminal-covariance
+kind: conclusion
+title: generalized theta 的指定端点与每个 pair 核非负协方差
+claim: TR29–32：任意有限非负非均匀强度、由有限条内部顶点不交 u-v 路径组成的 generalized theta，K_uv 与每个 native pair 核协方差非负；one-branch even 集也成立。TR8–9 保留精确双端压缩的非负 posterior-variance remainder，one-branch 原 connected-correlation 分解与不同 branch 的 separator 下界各有明确范围。未证明该图任意两个内点 pair 的全部协方差或整个数组 association。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-terminal-covariance-refinement.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch32-review-terminal-refinement.md
+relation_list:
+- type: use
+  target_id: u336-two-terminal-signed-refinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-terminal-covariance-refinement.md
+  note: TR8–9 是 TT T11 中 B=∅ 的既有正类的 native covariance 推论。
+- type: use
+  target_id: u336-complete-cycle-baseline
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-terminal-covariance-refinement.md
+  note: TR29 one-branch 压缩后以 CM50 支付原环符号。
+- type: use
+  target_id: u336-native-common-root-association
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-terminal-covariance-refinement.md
+  note: TR30–31 对不同 branch 和共享端点应用 NQ separator/common-root 结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

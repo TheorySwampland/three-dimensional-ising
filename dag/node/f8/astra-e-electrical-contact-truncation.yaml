@@ -1,0 +1,22 @@
+id: astra-e-electrical-contact-truncation
+kind: conclusion
+title: Every electrical contact order gives a physical defect lower bound
+claim: In the actual finite common-source two-current experiment, freeze the marked parity base and contract its forced components. Under full disconnection, let W_k be the source-defined positive harmonic-cut weight of k optional contact edges, with odds sinh²K_e, and c_m=E_tildeΠΣ_{k≤m}W_k. For δ<1, δ=θ₀+(1−δ)E_tildeΠΣ_{k≥1}W_k and δ≥(θ₀+c_m)/(1+c_m)≥c_m/(1+c_m). The truncated hierarchy is positive, not a Taylor expansion; at δ=1 the unnormalized identity is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/electrical-source-contact.md#2-all-contact-orders-and-a-lower-bound-at-each-truncation
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/electrical-source-contact.md#verification
+  note: Finite order-by-order harmonic-cut/insertion checks, access-resistance solves, original source-parity and spin-moment comparisons. Cubic-cell checks are pure Bernoulli support checks, not enumeration of all Ising parities.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/electrical-source-contact.md#2-all-contact-orders-and-a-lower-bound-at-each-truncation
+  note: The source explicitly applies the companion all-cut theorem after contracting every forced parity component.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

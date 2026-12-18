@@ -1,0 +1,25 @@
+id: u335-complete-posterior-hybrid
+kind: conclusion
+title: 完整 erasure/Gaussian posterior 向量的 C⁴ 比较
+claim: 有限零场铁磁图、正方差一线性目标，独立 erasure 概率 π_i≤1/2 与全部坐标 Gaussian 精度 s_i=π_i/(1−π_i) 的完整 Lipschitz 目标 posterior 向量满足 PI7 的 C⁴ hybrid 预算 A₂,A₃,A₄，并有真实 martingale 概率尾。Gaussian 坐标不删到实现的 erasure mask；适用于独立几何条件化。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-response.md#3-a-fourth-order-hybrid-theorem-for-the-law-of-a-posterior-vector
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-response.md#3-a-fourth-order-hybrid-theorem-for-the-law-of-a-posterior-vector
+  note: 采用单通道回归、binary filtering 与 hybrid 背景。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md#2-同一自旋记录中的精确-martingale-收缩
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-information-response.md#3-a-fourth-order-hybrid-theorem-for-the-law-of-a-posterior-vector
+  note: 采用正目标 ordered pin 半跳界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

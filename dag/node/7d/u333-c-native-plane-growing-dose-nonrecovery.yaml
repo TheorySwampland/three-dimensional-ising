@@ -1,0 +1,25 @@
+id: u333-c-native-plane-growing-dose-nonrecovery
+kind: conclusion
+title: A growing-dose nonrecovery bound for the constrained native-informed query class
+claim: On the same stipulated SQ branch with $\delta_R\to0$, set $N_R=\lfloor\log(1/\delta_R)/(136\log7)\rfloor$ when $N_R\ge2$. Uniformly over all strategies in PQC4, the full posterior risk satisfies $\mathcal R_R\ge1-P_R^{\rm plane}/V_R-C\{\delta_R^{1/17}+\sqrt{(1+S)/N_R}+7^{-N_R}+S/R+S^2R\log(2+R)/\lambda_R\}$ (PQC17). With $S_R=N_R^\alpha$, $0<\alpha<1$, or more generally $S_R=o(N_R)$, the errors vanish. The existing single-plane linear residual floor then gives $\liminf\inf_{\rm admissible\ strategies}\mathcal R_R\ge c_{\rm pl}>0$ (PQC21), even with the complete native hard record initially given. Horizons enter only through dose. The result is for this actual intensity-limited query class, not arbitrary adaptive exploration or a nonlinear hard-plane theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/native-informed-plane-queries-under-intensity-ceilings.md#4-a-paid-growing-dose-estimate-from-existing-one-ray-transforms
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/native-informed-plane-queries-under-intensity-ceilings.md#5-explicit-growing-window-and-actual-nonrecovery
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-native-informed-plane-queries-under-intensity-ceilings.md
+relation_list:
+- type: use
+  target_id: u333-c-native-plane-transcript-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/native-informed-plane-queries-under-intensity-ceilings.md#4-a-paid-growing-dose-estimate-from-existing-one-ray-transforms
+- type: use
+  target_id: u333-fq-separated-plane-linear-continuity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/native-informed-plane-queries-under-intensity-ceilings.md#5-explicit-growing-window-and-actual-nonrecovery
+  note: PQC20 explicitly adopts MPC5 at the single fixed plane; the new comparison makes that linear floor applicable to the constrained nonlinear transcripts.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

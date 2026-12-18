@@ -1,0 +1,24 @@
+id: u333-o-cubic-detour-core-discount
+kind: conclusion
+title: A cubic finite-deletion detour pays local KL under a positive core discount
+claim: If $x,y$ remain connected after deleting $m$ edges of the full nearest-neighbor lattice $\mathbb Z^3$, UG8 gives a surviving simple path of length at most $(2(\|x-y\|_\infty+m+1)+1)^3-1$. For every fixed $\epsilon>0$, UG12 gives the pathwise marked estimate $e^{-\epsilon C_k^B}\mathcal D_k\le K_{\epsilon,t}(1+\|x-y\|_\infty^3)v_k$. The compensator is the pre-query compensator and the current edge is already paid. No terminal covariance guard is used; the displayed constant diverges as $\epsilon\downarrow0$. The last allowed low-covariance answer remains counted with its prequery factors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/ambient-core-restoration-and-discounted-kl.md#3-a-cubic-detour-and-absorption-by-a-positive-discount
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-ambient-core-restoration-and-discounted-kl.md
+relation_list:
+- type: use
+  target_id: u333-o-ambient-core-restoration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/ambient-core-restoration-and-discounted-kl.md#3-a-cubic-detour-and-absorption-by-a-positive-discount
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/guarded-target-secants-and-core-kl-payment.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/ambient-core-restoration-and-discounted-kl.md#3-a-cubic-detour-and-absorption-by-a-positive-discount
+  note: 采用 CK5 的真实两个可行 post-answer 源 secant，不改变 Bernoulli 条件核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

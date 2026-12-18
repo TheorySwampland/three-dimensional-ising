@@ -1,0 +1,29 @@
+id: base3-growing-bulk-response-window
+kind: conclusion
+title: Explicit growing observation window
+claim: For sufficiently small d_N and sufficiently large α, the complete-record TV error is bounded by C/(1+α)+C exp{−c exp[−Cαlog(2+α)]log(1/d_N)}, uniformly in ν. The explicit choice α_N=√loglog(e^e+d_N^{−1}) tends to infinity and makes the error vanish. The Gaussian reference has the actual covariance C_{N,ν}; for the original critical law it may be replaced by N(0,I+α_NC) if α_N||C_{N,μ}−C||HS→0. The full proved window is any deterministic α_N→∞ with α_N log(2+α_N)=o(log log(1/d_N)). It is uniform over all zero-field ferromagnetic weakenings dominated by the original critical couplings, including the actual crossover path, and uses their exact current lattice covariance. Replacing it by the continuum operator additionally requires α_N||C_N−C||_HS→0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/growing-bulk-response.md#explicit-growing-window
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/bulk-observation-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/growing-bulk-response.md#explicit-growing-window
+  note: 采用完整共同白空间记录
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/growing-bulk-response.md#explicit-growing-window
+  note: 提供全实尺度 d_N→0
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md#2-positive-source-lemma
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/growing-bulk-response.md#explicit-growing-window
+  note: 采用 corrected Lee–Yang 全 chaos 小强度预算
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/growing-bulk-response.md#explicit-growing-window
+  note: 只采用第四阶 raw remainder 的弱化单调性
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: base2-axial-amplitude-from-smeared
+kind: conclusion
+title: Axial amplitude without a pointwise-limit assumption
+claim: |-
+  Let \(G(z)=\langle\sigma_0\sigma_z\rangle_{\beta_c}^{\mathrm f}\), \(q(n)=G(ne_1)\), and \(p=2\Delta\). Assume only that the pure-power covariances satisfy, for all real compact smooth tests,
+
+  \[
+  c^2 N^{-(6-p)}\sum_{x,y\in\mathbb Z^3}G(y-x)f(x/N)g(y/N)
+  \longrightarrow
+  A\iint f(u)g(v)|u-v|^{-p}\,du\,dv.
+  \tag{1}
+  \]
+
+  Here \(A>0\); the target has \(A=1\). Then
+
+  \[
+  \boxed{q(N)\sim (A/c^2)N^{-p}.}
+  \tag{2}
+  \]
+
+  This check avoids an unnecessary appeal to the more substantial locally uniform lattice-hierarchy theorem. It does not prove (1), and it does not show that an axial asymptotic alone implies isotropy without additional lattice reflection information.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/conformal-audit.md#axial-amplitude-without-a-pointwise-limit-assumption
+topic_list:
+- moment
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

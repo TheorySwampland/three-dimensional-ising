@@ -1,0 +1,22 @@
+id: u334-gpc-fixed-ball-query-count
+kind: conclusion
+title: Query-origin count in a fixed centered Gaussian region
+claim: For deterministic M≥0, N_k(M)=∑_{i≤k}1_{|z_i|₂≤MR} satisfies N_k(M)≤e^{M²/2}Q_k^w. Consequently C_H{N_k(M)>6e^{M²/2}λ_Rp^{-1}(u_R+t)²}≤min{M_H,3e^{-t/8}}. This counts only origins in that fixed centered ball through the charged prefix; it does not control origins outside the ball, maximum prefix displacement, a random recentered region, or the full future ordinary lifetime τ.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-prefix-clock-2026-10-13/actual-attachment-gaussian-prefix-clock.md#5-exact-remainder-restriction-and-the-limited-unweighted-implication
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/gaussian-prefix-clock-2026-10-13/complete-independent-review.md#6-gpc1415原余项与有限的计数后果
+  note: The complete nonforming GPC review covers the fixed centered-ball count in GPC15 and its stated limitations.
+relation_list:
+- type: use
+  target_id: u334-gpc-paid-clock-tail-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-prefix-clock-2026-10-13/actual-attachment-gaussian-prefix-clock.md#5-exact-remainder-restriction-and-the-limited-unweighted-implication
+  note: GPC15 applies the paid clock tail after N_k(M)≤e^{M²/2}Q_k^w.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

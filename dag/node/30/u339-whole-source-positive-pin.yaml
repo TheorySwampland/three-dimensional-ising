@@ -1,0 +1,25 @@
+id: u339-whole-source-positive-pin
+kind: conclusion
+title: 整源正场和任意正钉的原两点费用
+claim: 有限铁磁正源、非负场/硬正钉，m≤Λ_h=Σ tanh(h_i)F_i，0≤V-v≤m²、0≤-κ₃,h(M)≤2mv，且-8Vm²-2m⁴≤D_h-D₀≤6Vm²+m⁴。原尺度Θ_N=Λ_h/√V_N→0使实际钉源方差、固定整函数与响应传原态；硬钉位置任意但按 distinct 物理点计费。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/pin-source-response.md#3-one-auxiliary-spin-gives-the-exact-fourth-order-comparison
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-pin-source-response.md
+relation_list:
+- type: use
+  target_id: u339-one-port-curvature-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/pin-source-response.md#3-one-auxiliary-spin-gives-the-exact-fourth-order-comparison
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_id: u339-fourth-order-variance-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/pin-source-response.md#3-one-auxiliary-spin-gives-the-exact-fourth-order-comparison
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

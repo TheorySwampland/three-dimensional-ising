@@ -1,0 +1,29 @@
+id: defect-plane-susceptibility-higher-moment
+kind: conclusion
+title: 完整 plane susceptibility 的全阶矩与 distinct law transport
+claim: 同 reflected critical-dominated setup，||U_N−VarB_N||_{Lp(P_u)}≤Cp²N^{1−1/p}[1+log(2N)]^{3/p}（p≥2），常数不依 p、N、观察数或 width。actual mixed law Q_{u,t} 的 normalized susceptibility 在 8β²K²d²<1 时所有固定 Lr→1；opposite uniform endpoint 则需独立 density estimate，(2N+1)d_N²≤γlog(2N+1)、γ<2/C_E 足够。两 transported laws、定义 susceptibility 的 baseline 均保留。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-higher-moment.md#every-finite-moment-under-the-actual-mixed-law
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/plane-susceptibility-higher-moment-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-fluctuation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-higher-moment.md#every-finite-moment-under-the-actual-mixed-law
+  note: 使用 cross-fourth-cumulant 和 canonical finite-observation passage。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-slab-entropy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-higher-moment.md#every-finite-moment-under-the-actual-mixed-law
+  note: 使用 actual mixed density 比较。
+- type: use
+  target_id: defect-opposite-endpoint-density
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/plane-susceptibility-higher-moment.md#opposite-uniform-endpoint
+  note: opposite endpoint addendum 使用实际 endpoint-density variance refinement。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

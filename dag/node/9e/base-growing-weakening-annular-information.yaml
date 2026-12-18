@@ -1,0 +1,25 @@
+id: base-growing-weakening-annular-information
+kind: conclusion
+title: 增长删键预算下的环域信息消失
+claim: 原临界态固定穿孔环域探针、固定正噪声，对总减弱量 L_a：两点幂律上界下双向熵≤CL_a a^{2Δ}；共同实际方差规范下无条件≤CL_a ω(a)²a^{1/3}，ω(a)→0。支持可数向外尺度及平方可和加权角向探针，因此 O(a^{-1/3}) 个完整删键仍不可检测。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#annular-observation-and-spatial-weight
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#review
+relation_list:
+- type: use
+  target_id: base-vector-weakening-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#power-normalization
+  note: 使用有限向量熵界。
+- type: use
+  target_id: base-strict-susceptibility-growth
+  evidence_location: research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#actual-variance-normalization
+  note: 使用严格真实网格规范模量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

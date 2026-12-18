@@ -1,0 +1,21 @@
+id: astra-l-bounded-pool-gate-removal
+kind: conclusion
+title: Retained mass and the cost of removing the pool gate
+claim: For the original critical full-Gaussian pool, ε_L=E[j1_{X>L}]≤2B/(p_D²L²) and m_L=m−ε_L. The observer-measurable gate leaves the conditional predictor unchanged on the gate, even if j is not observer-measurable. QPE21 bounds E_j(α)−E_j,L(α) by 16ε_L[log²(2B/ε_L)+2log(2B/ε_L)+2]. After division by α_R², this tail cost remains.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md#4-what-the-bounded-gate-retains-and-what-its-removal-still-costs
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p64-prediction-at-weak-observation-strength.md
+relation_list:
+- type: use
+  target_id: astra-l-same-observer-nohit-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md#4-what-the-bounded-gate-retains-and-what-its-removal-still-costs
+  note: QPE21 采用 P62 原物理指数尾和 layer-cake 支付；门可测使条件预测在门上保持。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

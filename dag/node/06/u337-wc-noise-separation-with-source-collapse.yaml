@@ -1,0 +1,26 @@
+id: u337-wc-noise-separation-with-source-collapse
+kind: conclusion
+title: Pure-noise separation can coexist with collapse of the source experiment
+claim: For any spin-input noisy output, TV(P_K,t^q,N(0,I_k))≥1−16(1+t)/(kt²). The statistic ΣY_i² is independent of the entire spin sample and every source parameter. For k_a≈a⁻² and t_a=a^γ with 2−2Δ<γ<1, the noise-reference TV tends to one, while under E_Δ the complete fixed-source experiment collapses because λ_a→0. This original-model separation detects an ancillary single-spin effect, not a non-Gaussian four-point amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#9-ultraviolet-normalization-versus-source-information
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC46–WC48; E_Δ only for the source-collapse part.
+relation_list:
+- type: use
+  target_id: u337-wc-subscale-source-experiment-collapse
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#9-ultraviolet-normalization-versus-source-information
+  note: WC48 combines the subscale source bound with the independent square statistic.
+- type: rule_out
+  target_id: u337-wc-nonlinear-natural-scale-floor-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#9-ultraviolet-normalization-versus-source-information
+  note: Rules out using positive ultraviolet detection or separation from pure Gaussian noise as a non-Gaussianity certificate for the source response.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

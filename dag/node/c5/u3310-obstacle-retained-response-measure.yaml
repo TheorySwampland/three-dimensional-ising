@@ -1,0 +1,25 @@
+id: u3310-obstacle-retained-response-measure
+kind: conclusion
+title: Actual obstacle loss splits into endpoints and an atomless retained-response measure
+claim: For the original critical NN free model, fixed nonzero summable w≥0 and an admissible ORM probe, V_w−E V_w((O^u)^c)=∫₀ᵘH_w(s)ds+I_w(u), where H_w(s)=EΣ_(x,y retained)w_xw_yG_(retained)(x,y)cap_k{x,y} lies between V̄_w(s)/γ and 2V̄_w(s)/γ. The actual cumulative retained-endpoint response I_w is continuous, nondecreasing and zero at zero. Thus 0≤1−A_w(u)−I_w(u)/V_w≤2u/γ. The measure is nonnegative and atomless; no pointwise limiting density or absolute continuity is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md#1-model-probe-and-conclusions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md#3-exact-finite-ising-loss-and-the-endpoint-rate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md#5-infinite-volume-integrate-the-response-before-passing-to-the-limit
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch27-obstacle-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-avoidance-law-finite-union-generator
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md#3-exact-finite-ising-loss-and-the-endpoint-rate
+- type: use
+  target_id: u3310-critical-uniform-induced-domain-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md#5-infinite-volume-integrate-the-response-before-passing-to-the-limit
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

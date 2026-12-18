@@ -1,0 +1,69 @@
+id: defect-finite-pattern-entropy-remainder
+kind: conclusion
+title: Transported entropy remainder
+claim: |-
+  Write \(\mathcal I_k\), \(N_k\), and \(L_N\) for the explicit constants of the pinning theorem. Its same bound \(\mathcal I_k=O_{\beta,K}(\log(k+1))\) also holds for observing \(D\) under the reflected finite-segment family at every source length:
+
+  \[
+  I_{N,D}(\theta)\le\mathcal I_k,
+  \qquad N\ge1,\quad0\le\theta\le1.
+  \tag{18}
+  \]
+
+  Let \(P_{N,\theta}^D\) be the finite-observation law of this reflected finite-segment family. For \(s<t\), put \(d=t-s\), and let \(U_{N,u}\) be the conditional susceptibility computed in the actual full state at amplitude \(u\). The exact conditional exponential identity gives
+
+  \[
+  \begin{aligned}
+  D(P_{N,t}^D\Vert P_{N,s}^D)
+  &=\int_s^t(u-s)I_{N,D}(u)\,du+\mathcal R_t,\\
+  D(P_{N,s}^D\Vert P_{N,t}^D)
+  &=\int_s^t(t-u)I_{N,D}(u)\,du+\mathcal R_s,
+  \end{aligned}
+  \tag{19}
+  \]
+
+  \[
+  \operatorname{TV}(P_{N,t}^D,P_{N,u}^D)
+  \le\tfrac12\sqrt{\mathcal I_k}|t-u|,
+  \qquad
+  \boxed{\quad
+  |\mathcal R_t|,\ |\mathcal R_s|
+  \le\frac{M_k\sqrt{\mathcal I_k}}6\,d^3.
+  \quad}
+  \tag{20}
+  \]
+
+  \[
+  \boxed{\quad
+  J(P_{N,s}^D,P_{N,t}^D)
+  \le\mathcal I_kd^2+
+  \frac{M_k\sqrt{\mathcal I_k}}3\,d^3,
+  \qquad N\ge1.
+  \quad}
+  \tag{21}
+  \]
+
+  The same absolute remainder statement and upper bound hold for the actual homogeneous laws \(P_s^D,P_t^D\). They follow either by the uniform finite-pattern passage above or directly from the continuously twice differentiable log probabilities in (16). In the direct proof the transported function is \(\partial_u^2\log P_u^D\), whose matching mean equals \(-I_D(u)\); no infinite full-row conditional variance is defined.
+
+  The cubic term has a polynomial observation-size cost. Equations (19)–(21) quantify the genuine conditional-susceptibility transport on finite observations and improve the leading small-amplitude coefficient when that remainder is negligible. They do not imply \(O(d^2\log k)\) entropy uniformly at fixed strength or the desired complete-slab bound \(O(d^2[h+\log N])\).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/pinned-susceptibility-contrast.md#transported-entropy-remainder
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/pinned-susceptibility-contrast-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-pattern-line-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-susceptibility-contrast.md#transported-entropy-remainder
+  note: 使用 logarithmic finite-observation Fisher。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/mixed-slab-entropy.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-susceptibility-contrast.md#transported-entropy-remainder
+  note: 使用 exact conditional susceptibility entropy identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,82 @@
+id: base2-endpoint-occupation-resolvent
+kind: conclusion
+title: Occupation law and every fixed strength
+claim: |-
+  Let \(u_f=\mathcal C f\), \(T_g=M_{\sqrt g}\mathcal C_I M_{\sqrt g}\), and \(v_g=\sqrt g\,u_f|_I\). The complete-record source theorem gives at each fixed finite strength
+  \[
+  \frac{E\operatorname{Var}(U_a\mid Y_a)}{V_a}
+  \longrightarrow
+  \mathcal R_f(\alpha g)
+  :=1-\frac\alpha V
+  \langle v_g,(I+\alpha T_g)^{-1}v_g\rangle.
+  \tag{21}
+  \]
+  For a source overlapping the observed region, its auxiliary-record proof remains valid: append independent Gaussian source coordinates, and combine repeated observations at a site by an orthogonal noise rotation. This leaves one native diagonal coordinate with summed precision and independent pure-noise coordinates. The bulk Hessian theorem applies to the resulting fixed bounded amplitude profile, and the auxiliary statistic is still the unchanged source plus independent noise. No separation is required for this extension of the regression argument.
+
+  Nonnegative linear combinations of compact continuous tests identify all joint Laplace transforms. The first-moment density bound removes boundary collars and permits the usual smooth approximation. These transforms determine a unique locally finite occupation-measure law \(\mu_f\), along the entire specified Gaussian candidate sequence, with
+  \[
+  \boxed{
+  E e^{-\mu_f(g)}
+  =\frac{\langle f,\mathcal C_g f\rangle}{\langle f,\mathcal C f\rangle},
+  \qquad
+  \mathcal C_g=\mathcal C-
+  \mathcal C M_{\sqrt g}(I+T_g)^{-1}M_{\sqrt g}\mathcal C.}
+  \tag{23}
+  \]
+  No raw Gaussian square, ordinary Fredholm determinant, or trace-class claim is needed at \(p=3/2\). The resolvent is a bounded-operator expression paired with compact sources.
+
+  For arbitrary nonnegative compact sources and any fixed compact observation region, choose a positive plateau source dominating them. The exact source-record domination in [the deletion-covariance theorem](augmented-deletion-covariance.md#observation-covariance) transfers (20) and tightness to their source-current laws when their variance or cross-covariance normalizer has a positive limit. Applying the original-source or cross-source version of (21), then the same analytic continuation, proves (23) without requiring that those original sources have a plateau. For two such sources \(f_+,f_-\), the cross version is
+  \[
+  \boxed{
+  E e^{-\mu_{+-}(g)}
+  =\frac{\langle f_+,\mathcal C_g f_-\rangle}
+         {\langle f_+,\mathcal C f_-\rangle}.}
+  \tag{24}
+  \]
+  This transfer preserves their original endpoint weights; it does not replace the source experiment by its envelope.
+
+  Finally subtract (22), now valid at every fixed strength, from the exact posterior identity and use (21). For the original source or positive cross-source law,
+  \[
+  \boxed{
+  E_Q\left[e^{-\alpha\mu_a(g)}
+         \chi^2(P_{a,C}\Vert P_a)\right]\longrightarrow0
+  \qquad(0<\alpha<\infty).}
+  \tag{25}
+  \]
+  The unweighted conclusion (20) is claimed only at sufficiently small strength. Equation (25) uses the nonnegative exact difference and analytic continuation of the limiting occupation transform, not a strong-strength inverse-density bound.
+
+  For positive cross sources on opposite sides of a separated slab, the resolvent law additionally gives positive probability that the limiting normalized slab occupation is zero. This concerns the limiting occupation measure along the stated Gaussian candidate sequence; it does not say that a finite microscopic connecting component avoids the slab.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#occupation-law-and-every-fixed-strength
+- research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#positive-zero-mass-slab-bridge
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/current-observation-review.md
+relation_list:
+- type: use
+  target_id: base2-augmented-covariance-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#occupation-law-and-every-fixed-strength
+  note: 端点协方差转移及支配源
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/bulk-hessian-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#occupation-law-and-every-fixed-strength
+  note: Gaussian 分支完整体记录似然
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#occupation-law-and-every-fixed-strength
+  note: 原源预测转移
+- type: use
+  target_id: base2-gaussian-slab-germ
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#occupation-law-and-every-fixed-strength
+  note: 正 slab 残差证明零质量原子
+- type: use
+  target_id: base2-actual-observation-current
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/current-observation-occupation.md#occupation-law-and-every-fixed-strength
+  note: 用精确非负差 (3) 配合已识别 Laplace 变换，得每固定强度占用加权修正消失。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

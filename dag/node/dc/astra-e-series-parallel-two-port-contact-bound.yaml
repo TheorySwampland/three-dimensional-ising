@@ -1,0 +1,25 @@
+id: astra-e-series-parallel-two-port-contact-bound
+kind: conclusion
+title: Edge-built series-parallel blocks have a sharp coefficient-one contact bound
+claim: Every finite edge-built two-terminal series-parallel ferromagnetic block obeys 0≤h_J≤g_J<1, with strict h<g when g>0 at finite size. Parallel bundles of identical two-edge t=1/2 paths have g_p=tanh[p atanh(1/4)] and h_p=1−(24/25)^p, so h_p/g_p→1. This sharpness family has growing terminal degree; the bound is not proved here for arbitrary two-terminal blocks. Three parallel three-edge t=9/10 paths give h>1/2, excluding extension of the serial-only half cap to parallel blocks.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#4-a-sharp-bound-for-edge-built-series-parallel-blocks
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#6-evidence-and-limits
+  note: Source reports induced-spin/current recurrence and independent five-state checks of looped constituent composition, full source-bearing substitutions, projected laws, collision products, the theta half-cap guard and exact finite-chain formulas. No count truncation; asymptotics are written, not fitted.
+relation_list:
+- type: use
+  target_id: astra-e-two-port-exact-contact-composition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#4-a-sharp-bound-for-edge-built-series-parallel-blocks
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#4-a-sharp-bound-for-edge-built-series-parallel-blocks
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#4-a-sharp-bound-for-edge-built-series-parallel-blocks
+  note: Excludes extending the serial-only h<1/2 cap to the broader parallel class; h≤g and the physical factor-two target are not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

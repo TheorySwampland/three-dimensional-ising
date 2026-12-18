@@ -1,0 +1,27 @@
+id: u334-n7-replica-recovery-gaussian-ceiling
+kind: conclusion
+title: A full-replica lift bounds every finite allocation-only recovery experiment
+claim: For the original positive-source marked fair sign observed only through q_K of two independent spin replicas, the positive lift has sign masses P²/C and Q²/C, P=(X+Y)/2,Q=(X−Y)/2. Its total replica tilt is (X²+Y²)/(2C) and posterior sign is 2XY/(X²+Y²). For every deterministic finite K and observation-only randomized decoder, e_psi≥e_K^*≥[1−(E|Z|)²]/2, Z=X/sqrt(C). Every square statistic has Theta_T=(EST)²/ET²≤B(Z)=E[2Z²Z′²/(Z²+Z′²)]≤1 (RL7–8). Along any actual positive-source family with delta→0, uniformly for varying deterministic finite observers, liminf e_K^*≥(1−2/pi)/2 and limsup Theta_T≤1/2. These are data-processing ceilings, not claimed attainable by allocation-only observations or by adaptive hidden-mark decoders.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/replica-recovery-ceiling-batch20.md#2-an-exact-more-informative-experiment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/replica-recovery-ceiling-batch20.md#3-the-gaussian-ceiling-is-explicit-and-uniform-over-observations
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/replica-recovery-ceiling-batch20.md#1-model-credited-input-and-normalization
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-replica-recovery-batch20.md
+relation_list:
+- type: refer
+  target_id: u334-n5-marked-sign-decoding-defect-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/replica-recovery-ceiling-batch20.md#2-an-exact-more-informative-experiment
+  note: Same original marked-sign observation law and denominator; RL’s new ceiling is not obtained by reusing the old numerical recovery threshold.
+- type: refer
+  target_id: u334-n5-marked-sign-mmse-defect-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/replica-recovery-ceiling-batch20.md#2-an-exact-more-informative-experiment
+  note: Same original marked-sign observation law and denominator; RL’s new ceiling is not obtained by reusing the old numerical recovery threshold.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

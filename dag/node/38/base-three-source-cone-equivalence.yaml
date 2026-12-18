@@ -1,0 +1,35 @@
+id: base-three-source-cone-equivalence
+kind: conclusion
+title: Three-site first-zero cone equivalence
+claim: |-
+  Fix any graph satisfying the hypotheses of (1). Define its fourth cumulant with one varying site by
+
+  \[
+  U_4(x,a,b,c)=\mathbb E\sigma_x\sigma_a\sigma_b\sigma_c
+  -G_{xa}G_{bc}-G_{xb}G_{ac}-G_{xc}G_{ab}.
+  \tag{12}
+  \]
+
+  The following two properties of this fixed graph are equivalent:
+
+  * Equation (3) holds for every nonzero nonnegative source supported on at most three sites.
+  * For every ordered triple \((a,b,c)\), including repeated sites,
+
+  \[
+  \boxed{-Q\,U_4(\mathord\cdot,a,b,c)\geq0.}
+  \tag{13}
+  \]
+
+  This is an equivalence of two unproved general-graph properties, not an assertion that (13) holds on every ferromagnetic graph. The tree theorem proves both properties for trees.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md#three-site-equivalence
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md#first-zero-restriction
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

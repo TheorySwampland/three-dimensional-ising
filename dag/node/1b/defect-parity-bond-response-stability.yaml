@@ -1,0 +1,26 @@
+id: defect-parity-bond-response-stability
+kind: conclusion
+title: parity bond excess 的双向完整响应比较与短 cooling 稳定
+claim: 原 positive source parity 任意 Walsh excess≥0，但不代表 sitewise stochastic domination。physical bond Δ_e/G_e² 与完整 ∂_{J_e}logD_R 在式 (12) 中双向可比；由 spatial score concentration 得 critical δ_R、mean kernel remainder ≤CR²logR，cooled allowance 保留实际 entropy/loss。Gronwall 给 D_R(u_R)/D_R(0)→1 的充分条件 u_RR²logR→0，原 staircase 不在此区间。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md#parity-moment-and-bond-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-parity-intake-and-ordinary-site-gap.md#3-what-the-thermalparity-response-actually-proves
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-fan-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md#parity-moment-and-bond-comparison
+  note: 用实际 source entropy 控制 full score 与 parity score。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md#parity-moment-and-bond-comparison
+  note: 采用 binary orbit covariance 及 source mean。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

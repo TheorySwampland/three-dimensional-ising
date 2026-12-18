@@ -1,0 +1,22 @@
+id: u335-independent-contact-noise
+kind: conclusion
+title: 实际中心键场的独立 Gaussian 接触噪声
+claim: CLT 规范的共同中心键场 𝒬_N(h)=N⁻³/²∑_xh(x/N)ᵀQ(x) 在强 S′ 中紧。每个子序列极限具有 law 表示 𝒬=Y+W，其中 W 与 Y 独立，W 是协方差 v〈Ph,Pg〉、v>0 的中心 Gaussian 白噪声。对 Δ<3/2 的已有自旋场强 S′ law 序列，每个联合子极限也可表示为 (Φ̃,Y+W)，且 W 与整个 (Φ̃,Y) 独立。该结论不是原微观概率空间中的逐样本分拆。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-noise.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-noise.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-contact-noise.md
+  note: Exact current610-line CN1–CN46 at9f008996, including full-field factor and joint spin law; CN47 only under exact HQ and no new whole-HQ certification. Unavailable older publication bytes were not assumed identical.
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md#2-中心对称键的普通有界协方差
+  note: 只采用普通有界协方差；不依赖更强 HQ。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

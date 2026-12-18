@@ -1,0 +1,21 @@
+id: u332-e-fourth-cumulant-psd
+kind: conclusion
+title: Positive semidefiniteness of the fixed-pair fourth-cumulant matrix
+claim: For every finite zero-field Ising ferromagnet with finite nonnegative pair couplings and every fixed pair a,b, the matrix D^{ab}_{ij}=−U₄(i,j,a,b) is positive semidefinite. Repeated labels retain their spin algebra; in particular D^{aa}=2G_{·a}G_{·a}ᵀ. The corresponding aligned/opposed double-pin Schur comparison gives Cov_h⪰Cov_H on the same graph when H_i≥|h_i|. It does not imply Cov₀⪰Cov_h for arbitrary mixed-sign h; the source explicitly replaces the earlier scratch status in which the PSD proof was missing.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md#1-the-theorem-and-its-source
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md#2-a-fourth-cumulant-slice-is-positive-semidefinite
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md#3-universal-equivalence-with-an-absolute-field-loewner-comparison
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md#8-current-status
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-hessian-and-loewner.md#3-full-hessian-derivation-on-a-finite-graph
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: https://arxiv.org/pdf/2107.09243v3
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md#1-the-theorem-and-its-source
+  note: 原稿从 DSS Corollary1.3 的任意有符号场两点covariance支配在零点作Hessian。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: defect-logarithmic-collision-tightness
+kind: conclusion
+title: Logarithmic improvement of collision-component escape
+claim: For the original critical collision-component law, put m_R=min_{|v|∞≤2C₀R}G(v), A_R=R⁴/(log R)² and λ_R=R²m_R/log R. Then λ_R→∞ and, uniformly for L≥2C₀R+1, ν_R,crit(K⊄Λ_L)≤min{1,(24K_IR/λ_R²)A_R/L}. Thus the earlier CR⁴/L estimate improves to o(R⁴/[L(log R)²]), with the little-o factor independent of L in this range. For every fixed 0<p<1, E[(𝓡(K)/A_R)^p]→0, so the explicit cutoff L_R=A_R has vanishing escape probability.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/critical-component-tightness.md#result
+- research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness.md#consequence-for-the-actual-component-law
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-component-tightness-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-component-tightness.md
+  note: 明确采用 reviewed all-scale axial logarithmic 输入。
+- type: use
+  target_id: defect-collision-component-escape
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/critical-component-tightness.md
+  note: 仅把更强 m_R 代入原逃逸定理。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

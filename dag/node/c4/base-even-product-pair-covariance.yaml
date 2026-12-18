@@ -1,0 +1,35 @@
+id: base-even-product-pair-covariance
+kind: conclusion
+title: Covariance comparison for an even spin product
+claim: |-
+  For a finite graph \(H\), write \(\sigma_A=\prod_{v\in A}\sigma_v\), interpreting repeated spin factors modulo two, and put
+
+  \[
+  C_H(xy;A)
+  =\operatorname{Cov}_H(\sigma_x\sigma_y,\sigma_A),
+  \qquad x\ne y.
+  \]
+
+  If \(A\) has even cardinality, then
+
+  \[
+  \boxed{
+  0\le C_H(xy;A)
+  \le\sum_{\{v,w\}\subset A}C_H(xy;\{v,w\}).
+  }
+  \tag{1}
+  \]
+
+  The sum is over unordered pairs of distinct vertices. Overlaps between \(A\) and \(\{x,y\}\) are allowed. The lower bound is the second Griffiths inequality. The following proof supplies the upper bound without an assumption about the sign of a higher truncated correlation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-deletion-response.md#covariance-comparison
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-deletion-response.md#verification-and-remaining-task
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

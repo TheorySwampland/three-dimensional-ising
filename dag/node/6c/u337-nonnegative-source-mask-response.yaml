@@ -1,0 +1,22 @@
+id: u337-nonnegative-source-mask-response
+kind: conclusion
+title: Nonnegative source masks preserve the response sign
+claim: For every finite array a_xy>=0, F_a=sum a_xy q_xq_y has nonnegative response B(a,W)=-2Cov(F_a,W), as does every nonnegative submask; reveal and residual identities apply to these masks. For a finite nonnegative plane linear source T, the pair response Gamma_xy=-2Cov(q_xq_y,T^2) satisfies 0<=Gamma_xy<=2K_T(x)K_T(theta y), where K_T(x)=sum_i t_iG(x,i). Repeated source and plane vertices are permitted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#4-source-masks-preserve-positivity
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-reveal.md
+  note: 独立完整审稿覆盖两项修订后的 author v2。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md#4-source-masks-preserve-positivity
+  note: 反射符号来自 CC；上界另用零场 GKS 与普通 Lebowitz 两对 covariance。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

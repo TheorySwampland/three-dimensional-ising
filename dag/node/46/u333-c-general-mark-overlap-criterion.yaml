@@ -1,0 +1,22 @@
+id: u333-c-general-mark-overlap-criterion
+kind: conclusion
+title: Exact overlap criterion for general physical-mark natural inputs
+claim: For each ordered physical tuple $U=(a,b,x,y)$, keep the actual proper-T target records $P^U,Q^U$, and positive full colored-FK inputs $\alpha_U=B_A$, $\beta_U=B_C$, with $A=a\triangle b$, $C=A\triangle x\triangle y$. Put $s=g(A)$, $z=g(C)$ and $h=B(F_A\cap F_C)$. A pair of output probabilities $(P_*,Q_*)$ is attainable by one common kernel exactly when $(sP_*\wedge zQ_*)(\mathrm{Records})\ge h$ (GN5). With $I_U=\int\min(s\,dP^U,z\,dQ^U)$ and $d_U=(h-I_U)_+$, error budgets are feasible exactly when $s\epsilon_P+z\epsilon_Q\ge d_U$; the frontier $(\theta d_U/s,(1-\theta)d_U/z)$ is attained (GN9–GN10). All repeated/empty-source degeneracies are included. Sufficiency uses complete FK feasibility events and unrestricted probability kernels; it is not a finite-inspection, online, or selected-spin construction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md#2-exact-criterion-and-all-degeneracies
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md#1-actual-experiments-and-the-positive-input-for-every-mark-tuple
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-general-mark-overlap-and-gaussian-record-approximation.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-natural-prefix-error-and-deficit-scale.md#1-the-original-law-and-the-two-specified-natural-inputs
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md#1-actual-experiments-and-the-positive-input-for-every-mark-tuple
+  note: GN adopts NA/NFK’s positive general-source colored-FK input B_C; this is distinct from NA’s later local-error lower bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

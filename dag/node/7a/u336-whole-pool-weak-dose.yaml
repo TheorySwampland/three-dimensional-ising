@@ -1,0 +1,29 @@
+id: u336-whole-pool-weak-dose
+kind: conclusion
+title: 真实 hidden-selection 全池矩阵与弱剂量展开
+claim: WD6–9 定义真 selected conditional matrix C_zt=E[jUσ¹_zσ²_t|β]/E[j|β] 及其 weighted Hilbert–Schmidt mass H、Gaussian absolute bilinear coefficient B。固定原 corridor、0≤j≤ξ时，energy/α²=H+O_D(α)，最优 bounded response/α及显式 sign-quadratic 测试 response/α均为B+O_D(α)；任意同族 α_R→0无需相对速度。WD24–30 给 H 与 B 的正 liminf 等价及与旧 scalar coefficient 的精确正交分解；没有证明正 matrix mass。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch35-whole-pool-weak-dose/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md
+  note: WD5、WD7、WD9 的 uniform remainder 依赖 CMU7 实际 mixed moments。
+- type: use
+  target_id: u336-uncapped-monochromatic-block-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md
+  note: WD5 采用 UB6 同 first-sign |U|和U² transfer；§6 对照旧 block contribution。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md
+  note: WD §3及§7明确采用 P64 原物理 kernel 的两个 global-phase symmetry 和 binary observation method。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

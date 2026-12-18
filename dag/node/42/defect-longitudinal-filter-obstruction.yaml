@@ -1,0 +1,25 @@
+id: defect-longitudinal-filter-obstruction
+kind: conclusion
+title: 固定线性滤波的 white-noise 导数与位移障碍
+claim: 固定有限 filter b 的首个非零 moment 阶数 m 给 a^{3/2−m}D_{a,b}(h)→(−1)^mμ_mY(h^{(m)})/m!，所有 fixed-test mixed moments 收敛。m=0,1 时位移规范不紧，m≥2 时全部有限 Lp 以 O(a^{m−3/2})趋零；混合两个分量的任意有限 matrix filter 仍不紧或零，但该扩展不依赖 joint Gaussian。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/longitudinal-filter-obstruction.md#filter-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/longitudinal-filter-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/longitudinal-filter-obstruction.md#filter-theorem
+  note: 使用单分量 weighted CLT。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/longitudinal-filter-obstruction.md#filter-theorem
+  note: 使用移动 Schwartz test 的统一全阶矩界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

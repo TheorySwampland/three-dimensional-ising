@@ -1,0 +1,25 @@
+id: u3310-gaussian-cylinder-remainder
+kind: conclusion
+title: The complete Gaussian remainder against smooth cylinder tests
+claim: For F∈C_b² and any bounded original-spin multiplier H, the complete conditional Gaussian remainder of degree at least two satisfies |E[HRF(Y)]|≤Cb_a²a⁻⁴Σ_{p,q}‖f_p‖∞‖f_q‖∞‖∂_{pq}F‖∞. No (M) is required, while the same remainder has conditional variance of order a⁻⁵. The low-degree response retains Gaussian smoothing and does not establish full weak Ward cancellation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-cylinder-response.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-gaussian-cylinder-response.md
+relation_list:
+- type: use
+  target_id: u3310-geometric-score-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-cylinder-response.md
+  note: GC19–20用GS的ordered-pair投影给完整余项下界。
+- type: refer
+  target_id: u3310-conditional-gaussian-ward-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-cylinder-response.md
+  note: 两稿处理同一高阶余项但测试类与去卷积方式不同。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

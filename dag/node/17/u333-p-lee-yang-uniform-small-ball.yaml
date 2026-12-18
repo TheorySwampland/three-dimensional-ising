@@ -1,0 +1,23 @@
+id: u333-p-lee-yang-uniform-small-ball
+kind: conclusion
+title: Uniform-center Lee–Yang small-ball bound
+claim: For the original Lee–Yang scalar $Z=M/\sqrt V$, write $\delta=(3-EZ^4)/2$ and $s_\delta=(\delta/6)^{1/4}$. QAC4 gives $0\le\phi_Z(t)\le e^{-t^2/2}$ for $|t|\le s_\delta^{-1}$, with an infinite band when $\delta=0$. For every $a>0$ and real center $x$, QAC6 gives $P(|Z-x|\le a)\le C_0\max\{a,s_\delta\}$, where $C_0=\sqrt{2\pi}/[\sin(1/2)/(1/2)]^2$; the right side may be replaced by its minimum with one. No large-frequency bound beyond the stipulated band, local central limit theorem, or Gaussian density of the actual observable is assumed. The statement starts from the original finite ferromagnet with a nonnegative source and passes to its original critical law at each fixed source; no stronger scaling-limit hypothesis is inserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md#2-a-finite-fourier-band-with-a-gaussian-upper-envelope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-moment-anti-concentration-and-gaussian-response.md#4-quantitative-small-intervals-from-a-fourier-kernel
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quantitative-lee-yang-small-ball-and-selected-moment.md#0-exact-target-independent-preparation-and-disposition
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-moment-anti-concentration-and-gaussian-response.md#0-exact-target-disposition-and-preparation-boundary
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md#1-original-scalar-and-the-precise-old-leeyang-input
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md#2-a-finite-fourier-band-with-a-gaussian-upper-envelope
+  note: 原文采用 Newman Theorem 1/Proposition 2 的非负源乘积合同；不用已撤回 actual-spectator 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

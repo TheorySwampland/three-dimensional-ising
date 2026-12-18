@@ -1,0 +1,23 @@
+id: astra-e-augmented-overlap-branch-vertex-moment
+kind: conclusion
+title: Common occupied-branch vertices retain the augmented overlap moment bound
+claim: In the finite free ferromagnetic experiment of AS1, choose ordered marks with mass w_aw_bG(a,b)/V for nonzero w≥0 and the complete marked sourced-plus-vacuum component K. For two independent copies K,K′ and a finite deterministic observer D, let J_D=|K∩K′∩D|. If each observing vertex has at least three incident edges at the common coupling β>0, let J_D^br retain vertices of occupied union degree at least three in each copy. With ϑ_β=tanh⁶β, E J_D^br≥ϑ_β²E J_D and E(J_D^br)²≤E J_D² (AS4). The AS3 Paley–Zygmund lower bound therefore applies at threshold tϑ_β²E J_D with its probability multiplied by ϑ_β⁴. The full source law is unchanged; occupied union degree, native odd degree and induced degree are distinct.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#1-exact-finite-source-averaging
+topic_list:
+- current
+verification:
+  status: no_check
+relation_list:
+- type: use
+  target_id: astra-e-source-cluster-bubble-collision
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#1-exact-finite-source-averaging
+  note: AS4 applies the same AS3 second-moment bound, with the displayed occupied-branch factors retained.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#1-exact-finite-source-averaging
+  note: AS4 explicitly adopts the peer OL7 parity/padding comparison.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

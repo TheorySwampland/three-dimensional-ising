@@ -1,0 +1,25 @@
+id: defect-retained-cost-compensation
+kind: conclusion
+title: 保留真空损失的单侧截断补偿
+claim: 原记录、原窗口、原阶梯下，基线边损失减平均冷却损失由 min{基线损失,局域平均热模} 控制；RC7–RC8 给 δ0=S−E Cτ 的精确补偿恒等式和可截断观察者。给实际保留均值的固定比例退款，但未证明剩余上界低于实际 S 的有用比例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/retained-cost-compensation.md#exact-compensated-identity
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/retained-cost-compensation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/retained-cost-compensation.md#exact-compensated-identity
+  note: RC8 采用精确得分与熵恒等式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/retained-cost-compensation.md#exact-compensated-identity
+  note: 实际原窗口查询比较用于严格均值折扣。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u332-e-real-tilt-gradient-loss
+kind: conclusion
+title: Quantitative real-tilt loss of the actual Gaussian gradient energy
+claim: For the same actual even Gaussian source with $EY_N^2=1$ and its odd gradients $Z_{i,N}$, define $Q_N(z)=E[K_Ne^{zY_N}]/Ee^{zY_N}$ and $S_N=\sum_{i,a}f_N(a)(Gf_N)_a\operatorname{Cov}(Z_{i,N},\sigma_a)^2$. The scalar free-volume passage gives $Q_N(0)-Q_N(z)\ge\zeta(z)S_N$ for every real z, where $\zeta(z)=2(1-e^{-z^2/2})/[3-2e^{-z^2/2}]$ (AI23). Reflection keeps the tilted gradient means zero. The diagonal payment S_N is not replaced by a fixed fraction of the full fourth curvature or Binder defect, and no inverse infinite covariance operator is defined.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/inverse-covariance-real-tilt.md#4-passage-to-the-actual-critical-gaussian-source
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pinning-and-inverse-covariance.md
+relation_list:
+- type: use
+  target_id: u332-e-inverse-field-covariance-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/inverse-covariance-real-tilt.md#4-passage-to-the-actual-critical-gaussian-source
+  note: The section passes the finite scalar covariance inequality to the actual critical Gaussian gradients.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

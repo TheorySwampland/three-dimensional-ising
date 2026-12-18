@@ -1,0 +1,61 @@
+id: base2-buffer-response
+kind: conclusion
+title: Exact cyclic-buffer response
+claim: |-
+  Let `H=(V,E)` be a finite graph with zero-field Ising couplings `K_e>=0`, all finite. Fix a query edge set `F subset E`, retaining every vertex as a singleton when necessary. Draw independent spins `sigma,tau` in the original Ising measure, set `q_x=sigma_x tau_x`, and draw independent auxiliary bonds conditionally on the spins. An edge can be open only if both replicas align on it; on an eligible edge its opening probability is
+
+  \[
+  p_e=1-e^{-4K_e}.
+  \]
+
+  Write `omega` for the full bond configuration and `omega_F` for its restriction to `F`. Put
+
+  \[
+  C_{uv}=\mathbf 1\{u\leftrightarrow v\text{ in }\omega\},
+  \qquad
+  A^F_{xy}=\mathbf 1\{x\leftrightarrow y\text{ in }\omega_F\}.
+  \]
+
+  All expectations and covariances below are in this original annealed spin/bond law. The full connectivity has expectation `G_H(u,v)`, while restricted connectivity is a different observable.
+
+  **Proposition.** Let `e={u,v}` be an edge outside `F`. For any bounded function `A=A(q,omega_F)` with no explicit dependence on `K_e`,
+
+  \[
+  \boxed{\frac{\partial}{\partial K_e}\mathbb E_H A
+         =2\operatorname{Cov}_H(A,C_{uv}).}
+  \tag{1}
+  \]
+
+  At `K_e=0`, the formula means a right derivative. In particular,
+
+  \[
+  \frac{\partial}{\partial K_e}\mathbb P_H(x\leftrightarrow y\text{ in }\omega_F)
+   =2\operatorname{Cov}_H(A^F_{xy},C_{uv}).
+  \tag{2}
+  \]
+
+  For a deterministic nonnegative source `w`, with fragment quadratic mass
+
+  \[
+  Q_F=\sum_{D\text{ component of }\omega_F}
+             \left(\sum_{x\in D}w_x\right)^2,
+  \]
+
+  one also has
+
+  \[
+  \boxed{\frac{\partial}{\partial K_e}\mathbb E_H Q_F
+         =2\operatorname{Cov}_H(Q_F,C_{uv}).}
+  \tag{3}
+  \]
+
+  Integrating the exact external-edge response along the external-coupling opening path expresses the difference between the original captured quadratic mass and the free-F baseline. The sign of the connectivity/mass covariance is not proved, so this is not capture monotonicity. The distinct all-open-edge event has external-coupling monotonicity from its nonnegative spin expansion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-geometry.md#exact-cyclic-buffer-response
+- research/critical-3d-ising-conformal-limit-2/msg/native-geometry.md#integral-form-and-the-missing-sign
+topic_list:
+- overlap
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

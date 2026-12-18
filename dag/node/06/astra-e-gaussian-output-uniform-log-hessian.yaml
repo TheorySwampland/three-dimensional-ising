@@ -1,0 +1,17 @@
+id: astra-e-gaussian-output-uniform-log-hessian
+kind: conclusion
+title: The coordinate Gaussian output has a susceptibility-controlled log-Hessian
+claim: For a finite zero-field pair ferromagnet with hidden vertices retained, observe Y=Aσ_I+Z with diagonal A≥0 and independent standard Gaussian noise. Let G be the original observed covariance and κ=||AGA||op. The output likelihood f_A(y)=exp(−tr A²/2)Eexp((Ay)·σ_I) obeys P_tf_A=f_(exp(−t)A) and 0⪯∇²log P_tf_A(y)⪯exp(−2t)κI for all y,t≥0. This scalar operator-norm majorant does not assert C_h⪯G in Loewner order at signed fields; dense readouts introduce extra interactions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#1-the-actual-likelihood-and-a-uniform-log-hessian-bound
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md#7-verification-boundary
+  note: Exact finite signed-field Ising covariances check log-Hessian identities, norm bounds, Bayesian covariance drift and noncommutative algebra, with Gaussian calibrations and negative controls. The global transport/functional inequalities rely on the written ODE argument and cited DSS/Gaussian inputs.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

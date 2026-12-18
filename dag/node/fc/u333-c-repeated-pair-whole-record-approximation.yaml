@@ -1,0 +1,16 @@
+id: u333-c-repeated-pair-whole-record-approximation
+kind: conclusion
+title: All repeated-pair marks admit a small restricted whole-record approximation
+claim: In the original full Gaussian mark mixture, let D={U=(a,b,a,b)} with arbitrary separation, p_ab=w_a²w_b²g_ab²/V² and q_ab=w_a²w_b²/(cV²). The full-FK minimum restricted joint TV is exactly sum_(a≠b)min(p_ab/g_ab,q_ab)d_ab (FKM14), attained by a markwise endpoint kernel. Even after arbitrary common input preprocessing retaining U, ignoring the input and sampling the actual Q^U record gives e_Q^D=0 and e_P^D≤D_R^rep=V^(-2)sum_ab w_a²w_b²G(a−b)²≤delta_R (FKM15). At all real scales D_R^rep is comparable to b_R/(R³lambda_R²) and ≤C/(R³lambda_R)≤CR^(-3). This controls only the repeated-pair sector, without conditioning its prior; it does not give o(delta), global four-mark error or a completed/native weighted response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-record-natural-input-deficiency.md#4-exact-integration-on-all-repeated-pair-marks-with-the-original-priors
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whole-record-natural-input-deficiency.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

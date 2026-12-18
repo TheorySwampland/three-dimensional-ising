@@ -1,0 +1,21 @@
+id: u333-fi2-paired-defect-upper-order-no-coercivity
+kind: conclusion
+title: Upper slice order does not repair the formal quartic coercivity obstruction
+claim: The existing formal family n=m², G_ii=1 and G_ij=1/m also satisfies0≤T_(st,··)/G_st≤G for every normalized slice, including repeated sources, while retaining the peer example’s vanishing inverse-bubble coercivity ratio. Thus adding the new upper contraction order cannot turn those algebraic conditions alone into a dimension-independent non-Gaussian lower bound. The formal tensor is not asserted to be an actual Ising fourth moment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md#5-an-existing-algebraic-obstruction-survives-the-upper-order
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-paired-defect-contraction.md
+relation_list:
+- type: use
+  target_id: base2-quartic-slice-no-coercivity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md#5-an-existing-algebraic-obstruction-survives-the-upper-order
+  note: The source checks the additional upper order on the same previously constructed formal family; it is a stronger obstruction scope, not a new actual-Ising counterexample.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

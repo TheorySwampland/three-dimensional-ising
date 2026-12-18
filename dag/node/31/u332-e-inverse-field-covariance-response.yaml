@@ -1,0 +1,19 @@
+id: u332-e-inverse-field-covariance-response
+kind: conclusion
+title: Inverse-covariance response and a retained diagonal potential
+claim: For a finite Ising ferromagnet with finite nonnegative pair couplings and $h\ge0$, put $C_h=\operatorname{Cov}_h(\sigma)$ and $Q_h=C_h^{-1}$. Then $\partial_{h_a}Q_h\succeq[2m_a(h)/(1-m_a(h)^2)]e_ae_a^{\mathsf T}$ (AI2). Integrating gives $Q_h\succeq Q_0+\operatorname{diag}p(h)$, where $p_a(h)=\int_0^1 2h_am_a(th)/(1-m_a(th)^2)dt\ge\max\{\sinh^2h_a,h_am_a(h)\}$. For a positive source f, AI17 gives $C_{zf}\preceq[G^{-1}+\alpha_v(z)D_f]^{-1}$, with $D_f=\operatorname{diag}(f_a(Gf)_a)$ and $\alpha_v=2(1-e^{-vz^2/2})/v$. No entrywise sign or M-matrix property of the inverse is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/inverse-covariance-real-tilt.md#1-finite-graph-and-differential-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/inverse-covariance-real-tilt.md#2-integrated-diagonal-potential
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/inverse-covariance-real-tilt.md#3-positive-source-and-a-resolvent-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pinning-and-inverse-covariance.md
+  note: The independent review covers the finite inverse response and its scalar critical-state passage, adopting the retained native Loewner input.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

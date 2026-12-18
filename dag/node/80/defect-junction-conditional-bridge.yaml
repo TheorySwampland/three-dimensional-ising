@@ -1,0 +1,21 @@
+id: defect-junction-conditional-bridge
+kind: conclusion
+title: Canonical conditional junction bridge
+claim: In the actual critical junction, the selected rung coupling is −βc on rows n≤0 and +βc on n≥1. Let K_j=Cov_J(X₁,X₁₊ⱼ), T(n,m)=κ_J(X₁,X_n,X_m), and Δ(n,m) be the difference of covariances conditioned on X₁=+1 and X₁=−1. With s=sinh(2βc), b=tanh βc and v₀=sech²βc, T(n,m)+sK_{n−1}K_{m−1}=(v₀/2)Δ(n,m) and C_J(n,m)−C_J(n−1,m−1)=bΔ(n,m). The tensor Δ is absolutely summable, and C_X(k)=K_k+b∑r≥2Δ(r,r+k) for k≥0, with absolute convergence. Neither conditional covariance tensor is separately asserted to have an anchored absolute double sum.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-conditional-response.md#canonical-conditional-bridge
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-conditional-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-conditional-response.md
+  note: 采用既有connected relocation、third tensor绝对可和与profile。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

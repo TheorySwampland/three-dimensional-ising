@@ -1,0 +1,25 @@
+id: base3-native-loop-capacity-query
+kind: conclusion
+title: Capacity of queries prescribed from the original marks
+claim: Assume A_c>0 and use the original nonzero nonnegative smooth compact source. Before sampling the parity graph, prescribe m_N query vertices from the ordered source marks, allowing repetition and independent auxiliary randomness. For T_N the union of their actual unmarked components, E cap_G(T_N∩U_N)≤C_Lm_Nlog(2+N), and Q(cap_G(T_N)≥h)≤min{1,Cm_Nlog(2m_N)/h} for m_N≥1 and h>0. The latter bound includes the entire queried union.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md#queries-prescribed-from-the-original-marks
+topic_list:
+- current
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-thermal-response-and-even-remainder.md#4-removing-the-native-component-average-from-the-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md#queries-prescribed-from-the-original-marks
+  note: 采用 fixed-pair complete unmarked-component subprobability exchange
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-cycle-localization.md#82-finite-first-exit-cylinders-and-the-critical-three-dimensional-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md#queries-prescribed-from-the-original-marks
+  note: 采用 single vacuum current arm tail C/(1+r)
+- type: use
+  target_id: base3-native-momentum-response-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md#queries-prescribed-from-the-original-marks
+  note: 采用 A_c>0 下真实双边 Coulomb bound
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

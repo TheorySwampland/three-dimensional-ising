@@ -1,0 +1,20 @@
+id: astra-e-gap-critical-finite-bond-efficiency
+kind: question
+title: A positive original critical finite-bond response efficiency
+claim: The source-current dilution route still needs original critical edge amplitudes with a nondegenerate R_src=A/(BV²) and a positive finite-response efficiency γ_fin=E_fin/(kA), where E_fin=Σ_{e=ij}max(F_i²,F_j²)L_e. At bounded physical coupling γ≤γ_fin≤γ/(1−tanh K_max), so exact one-edge resummation alone cannot supply it. The displayed positive-defect consequence also retains the manuscript’s qualified mixed-bond proof input. Here A=Σ_{i∈D}F_i⁴, B=||(G_ij²)_{i,j∈D}||, and k=max_iΣ_{e∋i}a_e.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md#5-the-strengthened-source-current-dilution-certificate
+topic_list:
+- current
+relation_list:
+- type: refer
+  target_id: astra-e-qualified-finite-bond-dilution
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md#5-the-strengthened-source-current-dilution-certificate
+- type: refer
+  target_id: astra-e-diffuse-tree-bond-efficiency-guard
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/finite-bond-resummation.md#5-the-strengthened-source-current-dilution-certificate
+  note: The source explicitly identifies the branching example as a guard against obtaining efficiency from nondegenerate source ratio alone.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

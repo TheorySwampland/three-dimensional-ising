@@ -1,0 +1,47 @@
+id: base2-boundary-update-flux
+kind: conclusion
+title: Boundary conditional flux
+claim: |-
+  A heat-bath update on the reflection plane has an exact flux formula whose sign is not fixed. The following finite-cylinder construction proves both signs in the original critical cubic state. It tests a possible extension of the interior correction argument; it does not produce a new stress estimate.
+
+  Keep the site reflection and write \(\overline H_+=\{x_0\ge0\}\). Only in this supplement, the initial witness may depend on plane spins. For any real cylinder \(F\), define the raw centered reflected form
+  \[
+   \mathcal R(F)=E[(\theta(F-EF))(F-EF)].
+  \]
+  For an \(\overline H_+\)-measurable cylinder this is nonnegative by the finite-plane conditioning proof and free exhaustion. For a general cylinder it need not be nonnegative.
+
+  Let \(x=\theta x\) lie on the plane and put
+  \[
+   m_x=\tanh\!\left(\beta_c\sum_{y\sim x}\sigma_y\right),
+   \qquad v_x=1-m_x^2,\qquad
+   \partial_xD=\frac{D(\sigma_x=1)-D(\sigma_x=-1)}2.
+  \]
+  The single-site conditional projection \(\mathsf E_x\) commutes with \(\theta\), preserves means, and satisfies
+  \((I-\mathsf E_x)D=(\sigma_x-m_x)\partial_xD\).
+  Its ordinary \(L^2\) self-adjointness and idempotence therefore give
+  \[
+   \boxed{
+   \begin{aligned}
+   \mathcal F_x(D)
+   &:=\mathcal R(D)-\mathcal R(\mathsf E_xD)\\
+   &=E[\theta((I-\mathsf E_x)D)(I-\mathsf E_x)D]\\
+   &=E[v_x(\theta\partial_xD)\partial_xD].
+   \end{aligned}
+   }
+   \tag{25}
+  \]
+  The last equality conditions only on the other spins at one site. A strictly \(H_+\)-measurable \(D\) does not depend on \(\sigma_x\), so \(\mathsf E_xD=D\) and (25) is zero. Nonzero flux concerns the boundary-touching class. Its updated representative generally depends on both halves, so \(\mathcal R(\mathsf E_xD)\) is a raw form, not the squared norm of an admissible half-space state.
+
+  The finite-cylinder witnesses give both signs in the actual critical state. A four-pattern projection retains global spin-flip evenness and spatial-axis-exchange oddness. Thus the failure is within those symmetry sectors as well; it concerns the raw form after the representative crosses the plane and does not violate original reflection positivity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#dated-supplement-boundary-conditional-flux
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response-review.md#dated-supplement-boundary-conditional-flux
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

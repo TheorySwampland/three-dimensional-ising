@@ -1,0 +1,29 @@
+id: u336-native-vector-two-terminal
+kind: conclusion
+title: 双端 refinement 的完整正 Gram 增量与 retained-cactus 传递
+claim: NV12–23：有限原自由零场铁磁图精确消去仅共享两端的 interior，对全部标记留在保留图内的任意 finite even-native 向量，完整与压缩 covariance 之差为非负向量的有限 Gram 和；所有有限乘积及非负系数多项式同向比较。NV26–31 允许精确连续压缩；若最终压缩图是 cactus，pair-versus-even covariance 非负，并给 disjoint nonseparator 的严格正有限族。未证明一般 even-versus-even baseline 或全部数组 association。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-native-vector/native-vector-two-terminal-refinement.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch33-native-vector/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-two-terminal-signed-refinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-native-vector/native-vector-two-terminal-refinement.md
+  note: NV 来源及§2–3 采用 TT 的精确两端原边缘/conditional kernel 合同，向全部保留 even 向量扩展。
+- type: use
+  target_id: u336-complete-cycle-baseline
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-native-vector/native-vector-two-terminal-refinement.md
+  note: NV §8 采用 CM 完整环系数作为 cactus block 输入。
+- type: use
+  target_id: u336-articulation-baseline
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-native-vector/native-vector-two-terminal-refinement.md
+  note: NV §8 采用 BG-B 抽象单顶点拼接，以原完整环输入得到所有 finite cactus。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

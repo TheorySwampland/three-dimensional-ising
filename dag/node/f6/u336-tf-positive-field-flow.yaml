@@ -1,0 +1,26 @@
+id: u336-tf-positive-field-flow
+kind: conclusion
+title: 真实正场 current 倾斜给归一化磁化率精确流
+claim: TF3–5、TF24–28：以完整 deleted-field normalizer 平方倾斜原零场 sourced/vacuum component law，正场 endpoint 权为实际 truncated covariance row。原 cubic 0<β≤β_c 每紧正场区间都有 −∂_h log[χ/(1−M²)]=2𝒟≥0 及准确积分式。次临界可从零积分，critical 零端预算发散但没有速率；不使用无限零场χ作概率规范。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-tilted-current-flow.md#5-the-original-cubic-flow-at-and-below-criticality
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch22-review-tilted-current-flow.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-hc-critical-normalizer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-tilted-current-flow.md
+  note: TF2、§4 使用 HC 的局域 cavity ratio 与正场 suppression 处理无限体积。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-tilted-current-flow.md
+  note: §1、§2 明确采用 CL17 one-pin likelihood 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

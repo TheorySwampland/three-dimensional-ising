@@ -1,0 +1,21 @@
+id: u333-b-whole-pool-four-sign
+kind: conclusion
+title: Four-sign averaging and the absolute whole-pool response bound
+claim: Fix both integer currents, both pairs of marks, the actual record, every color and every augmentation component. Put $a_C=W_C$, $b_C=W_{C\cap E}$, $d=\sum_Cq_Ca_C^2/V$ and $a_\star=\sup_Ca_C^2/V$. WPV7 states $F_{\mathscr A}=E_\epsilon[M_1M_2M_{E,1}M_{E,2}\mid\mathscr A]=(\sum q_Ca_C^2)(\sum q_Cb_C^2)+(\sum a_Cb_C)^2+(\sum q_Ca_Cb_C)^2-2\sum a_C^2b_C^2$. Its last three terms equal $4\sum_{C<D,q_C=q_D}a_Cb_Ca_Db_D\ge0$. WPV9 gives $|F_{\mathscr A}|\le VW_E^2(|d|+2a_\star)$ and $|\mathcal J|\le E_{\bar P}[Z(|d|+2a_\star)]$, integrating the same $j$ and retaining its correlations with the complete currents and marks.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#3-four-independent-sign-averages-with-the-full-field-fixed
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whole-pool-response-and-colored-fk-variance.md#1-完整结论与独立身份
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/whole-pool-response-and-original-colored-variance/author/sources/cfk-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md#3-four-independent-sign-averages-with-the-full-field-fixed
+  note: 原完整 current-to-spin 核的条件独立公平第一符号。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

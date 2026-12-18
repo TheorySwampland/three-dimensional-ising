@@ -1,0 +1,21 @@
+id: base-iic-source-parity-obstruction
+kind: conclusion
+title: Sourced IIC parity is affine rather than even
+claim: |-
+  [Hansen–Klausen, arXiv:2607.07616v1, Theorem 1.1](https://arxiv.org/abs/2607.07616v1) concerns ordinary sourceless double currents. Its proof uses uniform even-subgraph flow parity; see Lemma 2.4 and the proof of the theorem in the [archived source](../input/arxiv/2607.07616v1/source/main3.tex). It does not establish one-endedness for the sourced IIC pair.
+
+  The precise obstruction is visible in finite volume. Given a total integer current \(N=n+m\), label its edge copies and color them red or blue. Conditional on \(N\), assignments are uniform subject to the red source set \(S\). For every edge with \(N_e\ge1\), the sum of \(\binom{N_e}{j}\) over either parity of \(j\) is \(2^{N_e-1}\). Hence the red parity graph is uniform on the affine set of support subgraphs with source set \(S\), rather than on the even subgraphs when \(S\ne\emptyset\).
+
+  For two sources \(S=\{u,x\}\), take a cycle consisting of two internally disjoint \(u\)-to-\(x\) paths and an inner box containing \(u\) but not \(x\). The two affine subgraphs are the two paths; their channel-flow vectors are \((1,0)\) and \((0,1)\), equally likely. The even subgraphs instead are the empty graph and the full cycle, with vectors \((0,0)\) and \((1,1)\). Thus exchanging path colors cannot create a both-even sector in the sourced setting. This is an exact finite conditional-coloring countercheck. No unique conditional uniform-subgraph law on an entire infinite IIC support is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#interpretation-and-countercheck
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#verification
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

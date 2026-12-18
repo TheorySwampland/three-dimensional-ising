@@ -1,0 +1,23 @@
+id: u338-response-weighted-predictable-truncation
+kind: conclusion
+title: A predictable relative truncation under the response weight
+claim: After the variance cutoff, if R_R=E T_R>0, the actual response-weighted law has Ê exp(λT_R/(RV))≤(1−λ)^{−2} for 0≤λ<1 (RT23). A second predictable cutoff at past accumulated response uRV retains a sample sum T_{R,u}≤(u+1)RV and loses at most min{1,4e^{−u/2}}R_R (RT26–27). Taking u=2log(4/ε) changes the specified marked-stage, prefix and history response laws by at most ε in TV (RT29–30). This requires no positive lower bound on R_R/V, but does not remove the first cutoff’s relative denominator or control arbitrary rare original-history events.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md#5-intensity-under-its-own-response-weight
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md#6-a-second-predictable-cutoff-with-relative-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md#7-relation-to-a-positive-feedback-target
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-response-weighted-tightness-batch-17.md
+relation_list:
+- type: use
+  target_id: u338-random-prefix-response-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md#5-intensity-under-its-own-response-weight
+  note: Uses RT19 with its actual first-response-moment factor.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

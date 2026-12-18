@@ -1,0 +1,29 @@
+id: u3310-critical-source-completion
+kind: conclusion
+title: Critical source completion without a normalization premise
+claim: For the original three-dimensional zero-field nearest-neighbor critical free parity law, the EX exploration terminates almost surely for every fixed finite even source set, counting every queried zero edge. The terminal history masses sum to one, and G_Bq_{B,6|Q_R|}≤Σ_{y∈B}μ^+_{Q_{R−1},β_c}(σ_y)→0. This uses the finite FK–parity coupling and established critical zero spontaneous magnetization, with no M0 or normalization premise, but supplies no query moment or moving-source rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-source-complete-exterior-record
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md
+  note: HC17采用EX相同算法/全部零查询并补付原无限图完成。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md#2-from-the-critical-spin-theorem-to-finite-fk-clusters
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md
+  note: 原稿明确采用已建立的临界自发磁化消失，并记录有限FK传递。
+- type: refer
+  target_id: u3310-sampled-history-query-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md
+  note: 定性完成去掉M0；旧定量尾保留不同前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

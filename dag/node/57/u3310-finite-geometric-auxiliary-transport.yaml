@@ -1,0 +1,25 @@
+id: u3310-finite-geometric-auxiliary-transport
+kind: conclusion
+title: Finite geometric auxiliary transport with scalar conformal weight
+claim: For fixed compact smooth v, fixed candidate Δ and bounded times, an explicit finite linear flow and positive normalized RN density implement the scalar test-density action U. If b_a²a⁻³ is uniformly bounded, its original-spin characteristic response is the density response plus O(|b_a|a⁻¹ᐟ²+b_a²a⁻³), without (M). A two-segment construction handles every finite-admissible SCT tuple; the conformal density response is not shown to vanish. The slow-source flow satisfies P_{a,s}f_a=(U_s^Δf)_a+a²g_{a,s}, with g uniformly Schwartz on bounded times. Its field transport error is C|b_a|a⁻¹ᐟ², including the time supremum inside each fixed finite Lᵖ norm. Comparing the auxiliary field to the physical geometric field additionally costs C|b_a|a⁻³ᐟ².
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/finite-conformal-transport.md
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-finite-conformal-transport.md
+relation_list:
+- type: use
+  target_id: u3310-auxiliary-action-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/finite-conformal-transport.md
+  note: FT22采用AC20真正有限条件作用量。
+- type: refer
+  target_id: u3310-full-strain-conformal-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/finite-conformal-transport.md
+  note: 共用CW修正NN stencil；此稿独立支付有限时间稳定。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

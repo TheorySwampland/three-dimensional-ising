@@ -1,0 +1,26 @@
+id: astra-l-quadratic-log-density-endpoint
+kind: conclusion
+title: Quadratic energy at the logarithmic density endpoint
+claim: Using the deterministic source ceiling A_R and ℓ_R=log[8(1+A_R)], QEC9 gives {E(X⁴|H|⁴)}^(1/4)≤17K_4ℓ_R for H=d,r_*. For B_2,R=||j||_2<∞, QEC11 gives E_j(α)≤17²(1+2√2)²K_4²α²B_2,Rℓ_R². The logarithmic cost remains explicit; this does not give a uniform bound from bounded B_2,R alone or a small-defect conclusion for arbitrary j. For the same observer-measurable pool gate, the identical quadratic logarithmic cost applies to the tail with ||j1_{X>L}||₂ in place of ||j||₂. The finite-cap attachment bound √(Λκ_f) may be substituted, but does not remove the logarithm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-pool-energy-with-logarithmic-density-cost.md#2-paying-the-endpoint-by-the-deterministic-source-ceiling
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-pool-energy-with-logarithmic-density-cost.md#3-exact-gate-restriction-and-the-remaining-actual-density-cost
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p70-quadratic-pool-energy-with-logarithmic-density-cost.md
+relation_list:
+- type: use
+  target_id: astra-l-finite-density-whole-pool-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-pool-energy-with-logarithmic-density-cost.md#2-paying-the-endpoint-by-the-deterministic-source-ceiling
+  note: QEC4 采用 LQE9–10 的完整预测能量接口与密度极限。
+- type: use
+  target_id: astra-l-linear-cost-whole-pool-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-pool-energy-with-logarithmic-density-cost.md#2-paying-the-endpoint-by-the-deterministic-source-ceiling
+  note: QEC5 采用 LAC4 的全实尺度原池四阶矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

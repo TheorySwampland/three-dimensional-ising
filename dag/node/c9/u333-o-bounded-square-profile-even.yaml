@@ -1,0 +1,21 @@
+id: u333-o-bounded-square-profile-even
+kind: conclusion
+title: Even-source BSC bound for a bounded squared profile
+claim: For an original finite zero-field pair-ferromagnet with a nonnegative source and copied profile $0\le u_i\le1$, $\sum_i u_i^2\le K_0<\infty$, set $k=1296$, $\kappa=\pi e/2$, and, for $K_0>0$, $\tau_*=\min\{1,(72\kappa)^{-2},(\sqrt2k\kappa^2K_0)^{-1}\}$. For $0\le\tau\le\tau_*$, BS19a gives $J_e(\xi_I)\le20k^2\kappa^4K_0\tau^2\sum_{i\in I}u_i^2s_{x_i}^2$. If $K_0=0$ the observation is pure noise. This even upper bound needs no covariance-operator normalization; its constant and time interval retain their dependence on $K_0$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bulk-small-dose-and-source-adapted-bsc.md#5-paying-the-even-budget-with-each-windows-own-coefficient
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bulk-small-dose-and-source-adapted-bsc.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-physical-quotient-small-squared-dose.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bulk-small-dose-and-source-adapted-bsc.md#5-paying-the-even-budget-with-each-windows-own-coefficient
+  note: BS19a 是 QAB 与真实 garbling 的有界平方 profile 推论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

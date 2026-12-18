@@ -1,0 +1,26 @@
+id: u332-e-residual-covariance-conditional-variance-equivalence
+kind: conclusion
+title: The residual-covariance budget is equivalent to conditional cost-variance control
+claim: Under the actual critical Schwartz self-source law, Λ_α≤C_fχ_R and EM≤C_fχ_R pay E_(α,T)Λ_αμ_(α,T)≤C_fχ_R². Consequently sup_R E_(α,T)ℜ_(α,T)⁺/χ_R²<∞ if and only if sup_R E_(α,T)Var(A_*|α,T)/χ_R²<∞, over all sufficiently large real R or a fixed deterministic scale sequence. Both estimates remain unproved. RC15 does not eliminate the separate fluctuations of E[M|α].
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/residual-covariance-and-cost-fluctuations.md#5-actual-scale-budget-consequence-and-its-remaining-gap
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-residual-covariance-and-cost-fluctuations.md
+  note: Complete RC review passes the equivalence, without claiming either budget.
+relation_list:
+- type: use
+  target_id: u332-e-residual-covariance-predictable-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/residual-covariance-and-cost-fluctuations.md#5-actual-scale-budget-consequence-and-its-remaining-gap
+  note: RC15 averages the finite two-sided variance comparison with the actual α,T conditioning.
+- type: use
+  target_id: u332-e-schwartz-self-source-matching-mean
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/residual-covariance-and-cost-fluctuations.md#5-actual-scale-budget-consequence-and-its-remaining-gap
+  note: RC14 explicitly uses SX’s common norm and actual mass first-mean bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,72 @@
+id: base-gibbs-contact-splitting
+kind: conclusion
+title: Independent Gibbs contact splitting
+claim: |-
+  Let \(\mu=\mu_{\beta_c}^{\mathrm f}\) be the state in the problem. Along a sequence \(N_j\to\infty\), write
+
+  \[
+  X_j(f)=b_j\sum_{x\in\mathbb Z^3}f(x/N_j)\sigma_x,
+  \qquad b_j>0,
+  \tag{1}
+  \]
+
+  and suppose \(X_j\Rightarrow X\) in the strong dual \(\mathcal S'(\mathbb R^3)\). The scale \(N_j\) need not be an integer. For the susceptibility-normalized or fixed-positive-test-normalized tangents of this unit, the compactness theorem and arbitrary covariance theorem supply convergence of every mixed Schwartz moment and the full covariance measure
+
+  \[
+  C(f,g)=c\int f(x)g(x)\,dx
+  +\iint f(x)C_0(x-y)g(y)\,dx\,dy,
+  \qquad c\ge0,\quad C_0\ge0,\quad C_0\in L^1_{\rm loc}.
+  \tag{2}
+  \]
+
+  The same proof applies to any convergent normalization for which (2) holds and the uniform Schwartz moment bounds below are available. The argument does not use radiality of \(C_0\).
+
+  There exist real random tempered distributions \(W_c,Y\), independent of one another, such that
+
+  \[
+  \boxed{
+  X\ \stackrel{\rm law}=\ W_c+Y,
+  \qquad
+  \mathbb E[W_c(f)W_c(g)]=c\int fg,
+  \qquad W_c\text{ is centered Gaussian}.
+  }
+  \tag{3}
+  \]
+
+  The law of \(Y\) is unique. If \(s_n\) denotes the regular moment density from the contact decomposition, with \(s_0=1\) and odd orders zero, then
+
+  \[
+  \boxed{
+  \mathbb E\prod_{i=1}^nY(f_i)
+  =\int s_n(x_1,\ldots,x_n)\prod_{i=1}^nf_i(x_i)\,dx_1\cdots dx_n
+  }
+  \tag{4}
+  \]
+
+  for every real Schwartz tuple. Thus the covariance kernel \(C_0\) is positive semidefinite as a consequence of the construction. The actual residual field law inherits positive association and polynomial reflection positivity, as well as every translation and orthogonal symmetry inherited by the full field X. It realizes the regular hierarchy’s ordinary stochastic positivity. This law-level decomposition does not require FK cluster capture and does not exclude a positive contact coefficient.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md#statement-and-input
+- research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md#regular-moment-and-inherited-property
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-one-test-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md#statement-and-input
+  note: 统一矩界及实际随机分布紧性。
+- type: use
+  target_id: base-reflected-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md#statement-and-input
+  note: 网格胞元预测平方和的反射筛选。
+- type: use
+  target_id: base-gaussian-moment-contact-contraction
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gibbs-contact-splitting.md#statement-and-input
+  note: 比较部分 Gaussian 配对以识别正则矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

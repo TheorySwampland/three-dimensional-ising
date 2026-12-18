@@ -1,0 +1,16 @@
+id: u3310-rare-prefix-variance-loss-obstruction
+kind: conclusion
+title: A rare open prefix defeats statewise transfer of original variance bounds
+claim: For a finite NN cycle C_(2N) at fixed β>0 with source w_x=N^−1/2, the original variance is bounded and the unconditioned central-edge deletion loss after deleting an opposite edge is O_β(N⁻1). Conditioning all other path edges open gives a lower quotient loss d_j=2tN and an outside-feedback summand proportional to N. Its actual upper prefix probability is t^(2N−2)(1+t²)/(1+t^(2N)); the weighted contribution tends to zero. Original unconditioned bounds therefore cannot be used statewise after rare wiring. This is a finite-graph obstruction, not an original critical Gaussian-source counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#82-rare-prefix-wiring-can-make-a-conditional-loss-large
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

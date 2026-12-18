@@ -1,0 +1,26 @@
+id: u338-original-history-no-loss-sum-rule
+kind: conclusion
+title: Original history average without an exponential history moment
+claim: Keep the original critical source-pair/proper-history probability nu_w fixed while j varies, including all zero queries, the unchanged source normalizer V and the genuine empty diagonal history. Its K_h is finite almost surely; more generally any probability on finite K is allowed. For Fbar_w(j)=E_nu F_{K_h}(j) and gbar_w(j)=E_nu g_{K_h}(j), Fbar_w belongs to AC[0,beta_c], Fbar_w(s)=D+2 integral_0^s gbar_w(j) dj, and integral_0^{beta_c} gbar_w(j) dj=[Fbar_w(beta_c)-D]/2 <=(V-D)/2. Neither E|K_h| nor E exp(c|K_h|) is required. For every real N>0 the identity holds separately for w_N=g_N/A_N with g_N(x)=exp(-|x|^2/N^2) and the actual critical variance A_N^2=g_N^T G_beta_c g_N; no power-law replacement or limit in N is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#7-original-history-average-without-an-exponential-history-moment
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-53.md#检查与证据
+  note: The author check includes the original history limit order and removal of the exponential history constant before averaging.
+relation_list:
+- type: use
+  target_id: u338-no-loss-retained-interpolation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#7-original-history-average-without-an-exponential-history-moment
+  note: First apply NL13 to every fixed finite history, then apply Tonelli and the uniform endpoint bound.
+- type: use
+  target_id: u338-original-history-synchronous-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/no-loss-retained-interpolation-batch-53.md#7-original-history-average-without-an-exponential-history-moment
+  note: The original critical source-pair/proper-history completion contract, including its normalizer, all zero queries and empty diagonal history, is adopted through SI52.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

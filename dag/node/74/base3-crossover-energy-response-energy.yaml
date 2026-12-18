@@ -1,0 +1,26 @@
+id: base3-crossover-energy-response-energy
+kind: conclusion
+title: Unconditional subquartic energy variance on the cooling path
+claim: If A_c=0, the critical bubble sum B_N^(2)=∑_{|z|≤CN}G_c(z)² is o(N), and sup_{0≤θ≤1}Var_{Q_θ}(E_B)≤CN³B_N^(2)=o(N⁴). Combining this with the positive-amplitude alternative yields, without selecting A_c, sup_{0≤θ≤θ₀}N^{−4}Var_{Q_θ}(E_B)→0 for each fixed θ₀<1. Both full-spin relative entropies and TV vanish uniformly for 0≤θ≤T/N² at every fixed T. Assume A_c>0 and keep Q_θ∝e^(−θE_B)μ with every edge meeting the buffered cube and the original critical envelope deficit D_N^env. If θ_NN²[N^(−1/2)+(D_N^env)^(1/8)]→0, then sup_(0≤θ≤θ_N){D_KL(μ‖Q_θ)+D_KL(Q_θ‖μ)}→0, and the corresponding TV distances vanish. In the stated capture interval, the entropy sum is at most Cθ²[N³+N⁴(D_N^env)^(1/4)]. Every actual self-adjoint heat-bath spectral projection/contraction also gives a vanishing full L² norm for θ_N times the filtered centered energy in this sufficient window. The actual crossover θ_N* is not proved to lie in it. On A_c>0, the separate uniform cooled-path bound is C[N³+N⁴(D_N^env)^(1/8)] for each fixed θ₀<1; the stronger displayed entropy window uses the stated capture-range estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#zero-classical-amplitude-and-the-unconditional-consequence
+- research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#full-spin-entropy-in-the-stronger-window
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md#marked-edge-dispersion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#dispersion-with-an-unknown-envelope-potential
+  note: 将既有 Gram 分散推广到实际改变的背景。
+- type: use
+  target_id: base3-native-momentum-response-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#zero-classical-amplitude-and-the-unconditional-consequence
+  note: Ac=0 时用原 bubble=o(N)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md#thermal-response-without-a-potential-lower-bound
+  note: 有限 NB2 取消 source potential。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

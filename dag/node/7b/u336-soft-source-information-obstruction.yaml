@@ -1,0 +1,22 @@
+id: u336-soft-source-information-obstruction
+kind: conclusion
+title: 对称和信息上界不足以支付公共偶模
+claim: 显式独立符号块模型有单调密度 f、翻转密度 g、所有固定历史的条件正关联、E f^k≤(2k−1)!!，两侧真实熵和平方查询偏置预算均有统一正下界；但 δ=1−Efg=1/n→0、Var f→1。故这些通用前提既不推出正互响应，也不推出 Var f≤Cδ。构造是抽象乘积源，不是 Ising 条件二次源。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/soft-source-information-boundary.md#statement
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/soft-source-information-review.md
+  note: The review covers only the stated product-model construction.
+relation_list:
+- type: refer
+  target_id: u336-hidden-mark-source-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/soft-source-information-boundary.md#relation-to-the-ising-target
+  note: 作为信息上界使用边界；并非依赖该 Ising 结果的反例证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

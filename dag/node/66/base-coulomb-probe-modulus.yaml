@@ -1,0 +1,89 @@
+id: base-coulomb-probe-modulus
+kind: conclusion
+title: Explicit Coulomb probe modulus
+claim: |-
+  Let \(X\) be any susceptibility-normalized Ising tangent, with covariance measure
+
+  \[
+  C=c\delta_0+C_0(x)\,dx,\qquad C([-1,1]^3)=1.
+  \]
+
+  Fix \(\lambda>1\), and put
+
+  \[
+  D=1-\frac{C([-\lambda,\lambda]^3)}{\lambda^2},
+  \qquad
+  J(D)=\log\log(e^e/D),\qquad 0<D<1.
+  \tag{1}
+  \]
+
+  Let \(\mathsf G\) be the normalized Coulomb Gaussian field with covariance
+
+  \[
+  C_{\mathsf G}(x)=\frac1{I_Q|x|},
+  \qquad I_Q=\int_{[-1,1]^3}|z|^{-1}\,dz.
+  \]
+
+  There are constants depending only on the fixed probes and \(\lambda\), not on the tangent, such that
+
+  \[
+  \boxed{
+  \eta_X(H)\le A_{H,\lambda}J(D)^{-2}.
+  }
+  \tag{2}
+  \]
+
+  If \(H\) has compact support, the stronger bound \(A_{H,\lambda}J(D)^{-3}\) holds. Define either right side to be zero at \(D=0\), where the earlier endpoint theorem already identifies \(X=\mathsf G\) in law.
+
+  For each fixed finite list of real Schwartz functions \(f_1,\ldots,f_n\),
+
+  \[
+  \boxed{
+  \left|
+  \mathbb E\prod_{i=1}^nX(f_i)
+  -\mathbb E\prod_{i=1}^n\mathsf G(f_i)
+  \right|
+  \le A_{f_1,\ldots,f_n,\lambda}J(D)^{-2}.
+  }
+  \tag{3}
+  \]
+
+  The exponent is again three when all probes are compactly supported. Odd moments vanish identically. The covariance itself has the stronger \(O(D)\) bound.
+
+  For a fixed vector of \(k\) real Schwartz probes, write \(X_f=(X(f_1),\ldots,X(f_k))\) and \(\mathsf G_f=(\mathsf G(f_1),\ldots,\mathsf G(f_k))\). For every fixed \(\sigma>0\), with an independent standard Gaussian vector \(Z\in\mathbb R^k\), there are \(A,\theta>0\) such that
+
+  \[
+  \boxed{
+  \left\|\mathcal L(X_f+\sigma Z)
+  -\mathcal L(\mathsf G_f+\sigma Z)\right\|_{\mathrm{TV}}
+  \le A\,J(D)^{-2\theta}.
+  }
+  \tag{4}
+  \]
+
+  The exponent becomes \(3\theta\) for compact probes. No uniformity as \(k\to\infty\) or \(\sigma\downarrow0\) is asserted.
+
+  There is also an explicit bound for the unsmoothed vector law. If \(d_{\mathrm{BL}}\) denotes the metric obtained by testing real functions bounded by one with Lipschitz constant at most one, then
+
+  \[
+  d_{\mathrm{BL}}(\mathcal L(X_f),\mathcal L(\mathsf G_f))
+  \le A[\log(eJ(D))]^{-1/4}.
+  \tag{4a}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-probe-modulus.md#statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-probe-modulus.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/quantitative-coulomb-rigidity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-probe-modulus.md#analytic-continuation-with-explicit-geometry
+  note: 跟踪分离 Coulomb 估计的解析延拓常数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

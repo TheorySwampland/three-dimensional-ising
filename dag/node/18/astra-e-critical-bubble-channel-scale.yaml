@@ -1,0 +1,23 @@
+id: astra-e-critical-bubble-channel-scale
+kind: conclusion
+title: The critical finite-window overlap norm diverges
+claim: For the infinite critical free-state marginal on the N-cube, C_N=(G_c(x−y)²) and B_N=||C_N|| satisfy B_N≥(1/8)Σ_{||z||∞≤floor(N/2)}G_c(z)²→∞. The cited bubble lower bound gives B_N≥c√log N for large N, while the inherited upper bound is B_N≤CN. These lower bounds concern the infinite-state marginal, not the free Ising model whose boundary is the same observation cube. At Gaussian strength s=α/B_N, the stated complete-information bracket uses binary squared reliabilities α/(B_N+α) and α/(B_N−3α), for B_N>4α. Both are asymptotic to α/B_N, without a dimension-accumulated local approximation. The displayed O_α((log N)^(−1/2)) rate concerns normalized channel parameters, not the information difference, and does not prove B_N≍N.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-binary-channel-scales.md#2-the-finite-window-rayleigh-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-binary-channel-scales.md#3-exact-inverse-bubble-bracketing-with-no-dimension-error-sum
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-binary-channel-scales.md
+  note: Finite geometry and rational channel algebra; the bubble bound is an adopted theorem.
+relation_list:
+- type: use
+  target_id: astra-e-gaussian-binary-information-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-binary-channel-scales.md#3-exact-inverse-bubble-bracketing-with-no-dimension-error-sum
+  note: §3 exact inverse-bubble channel comparison 使用已证 full-information order。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

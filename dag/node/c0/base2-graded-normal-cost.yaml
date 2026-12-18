@@ -1,0 +1,84 @@
+id: base2-graded-normal-cost
+kind: conclusion
+title: Normal-innovation cost
+claim: |-
+  For \(m\ne0\), coordinate MMS monotonicity and translation and reflection invariance give
+
+  \[
+  D_m(r):=G((0,r))-G((m,r))\ge0,
+  \qquad
+  D_m(0)\ge d_0:=1-G(e_1)>0.
+  \tag{5}
+  \]
+
+  The strict inequality follows from finite energy at finite \(\beta_c\). The exact variance identity is
+
+  \[
+  \mathbb E|\Psi_a^m(g)-\Psi_a^0(g)|^2
+  =2c^2a^{4-p}\sum_{z,w}g(az)g(aw)D_m(z-w).
+  \tag{6}
+  \]
+
+  \[
+  \boxed{\quad
+  \mathbb E|\Psi_a^m(g)-\Psi_a^0(g)|^2
+  \ge c^2d_0\|g\|_2^2 a^\zeta.
+  \quad}
+  \tag{7}
+  \]
+
+  For the trace-subtracted normal-innovation cost
+
+  \[
+  \mathcal E_a(g;V)
+  :=a\sum_{1\le|m|\le M_a}V_{a,m}
+       \mathbb E|\Psi_a^m(g)-\Psi_a^0(g)|^2,
+  \]
+
+  equation (7) gives the actual lower bound
+
+  \[
+  \boxed{\qquad
+  \mathcal E_a(g;V)\ge d_0\|g\|_2^2
+               \sum_{1\le|m|\le M_a}s_{a,m}.
+  \qquad}
+  \tag{8}
+  \]
+
+  Thus a bounded cost of this particular kind cannot coexist with diverging precision on even one noncentral microscopic layer. This is an energy diagnostic for the proposed trace-subtraction argument, not an identification of either sigma-field or an information divergence. A directly observed central plane would contribute zero to this cost; (8) intentionally makes no assertion about that plane.
+
+  The adopted trace theorem also gives the upper bound \(C_g|am|^\zeta\) for (6). For the power grade
+
+  \[
+  V_{a,m}=\alpha(a+|am|)^{-q},\qquad
+  s_{a,m}=\alpha c^2a^{\kappa-q}(1+|m|)^{-q},
+  \qquad \alpha>0,\ q\ge0,
+  \tag{9}
+  \]
+
+  this upper bound implies, when \(q<\kappa\),
+
+  \[
+  \mathcal E_a(g;V)
+  \le C_{g,q}\alpha a^{\kappa-q}
+               \sum_{m=1}^{M_a}m^{\zeta-q}
+  \le C_{g,q}\alpha\epsilon^{\kappa-q}.
+  \tag{10}
+  \]
+
+  The condition is exactly integrability of \(t^{\zeta-q}\) at zero. At \(q=\kappa\), the same upper estimate instead contains \(1+\log(\epsilon/a)\), while (8) gives a positive multiple of \(\alpha\) from the first layer alone. These facts do not prove that the actual cost diverges with mesh at this endpoint. For \(q>\kappa\), (8) does prove divergence as \(a\downarrow0\) at fixed \(\alpha\), since \(s_{a,1}=\alpha c^2 2^{-q}a^{\kappa-q}\).
+
+  There is a sharper conditional endpoint statement: along an actual mesh sequence with all compact-smooth bulk second moments converging to the unit Riesz kernel, the q=κ cost has liminf +∞ at every fixed α>0. The continuum layer increment satisfies v(t)~4π||g||₂²t^(2−p)/(2−p), and Fatou’s lemma yields this divergence. No Gaussian-law premise or logarithmic-in-mesh lower rate is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/graded-layer-record.md#normal-innovation-cost
+- research/critical-3d-ising-conformal-limit-2/msg/graded-layer-record.md#conditional-endpoint-cost
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/graded-layer-record-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

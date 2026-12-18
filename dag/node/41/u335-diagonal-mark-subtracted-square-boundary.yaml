@@ -1,0 +1,23 @@
+id: u335-diagonal-mark-subtracted-square-boundary
+kind: conclusion
+title: The diagonal-mark derivative identity leaves a subtracted square
+claim: 'For the genuine diagonal mark b_C=B_C(i,i)=1_(i∈C), any real vector v and V_v=Σ_u v_uσ_u, PS9 expresses E[1_(i∈C)vᵀB_Cv] as −{G_ki κ4(σ_a,σ_i,V_v,V_v)+G_ai κ4(σ_k,σ_i,V_v,V_v)}/(2G_ak)−E[(B_Cv)_i²]. This is not a sum-of-squares proof: the displayed square is subtracted. Discarding it would give the wrong direction for the desired lower bound; a switching or multi-current proof must still pay this comparison or prove PS3 by another mechanism.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#5-a-derivative-identity-leaves-an-explicit-unpaid-square-subtraction
+topic_list:
+- current
+verification:
+  status: no_check
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#5-a-derivative-identity-leaves-an-explicit-unpaid-square-subtraction
+  note: PS8 explicitly adopts the old finite RP8 identity before summing observation coordinates.
+- type: rule_out
+  target_id: u335-pinning-schur-loewner-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#5-a-derivative-identity-leaves-an-explicit-unpaid-square-subtraction
+  note: Rules out obtaining the desired lower bound by dropping the negative E[(B_Cv)_i²] term in PS9 and calling the remaining expression a sum-of-squares proof.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

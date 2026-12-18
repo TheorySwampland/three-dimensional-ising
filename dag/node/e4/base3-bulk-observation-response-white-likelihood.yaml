@@ -1,0 +1,21 @@
+id: base3-bulk-observation-response-white-likelihood
+kind: conclusion
+title: Native likelihood convergence on common white noise
+claim: For the complete record Y_{N,x}=√θ σ_x/N+ξ_x in a fixed bounded box, on A_c>0 and at fixed 0≤θ<‖C_D‖^(−1), the actual normalized source-tilted density L_N^t converges in common-white L² to L^t, uniformly on compact magnetic parameter sets. The complete regularized determinant and trace correction are retained. On A_c=0, L_N^t→1 for every fixed finite θ. White L² convergence is not asserted at or above the nonzero-covariance threshold.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/bulk-observation-response.md#native-likelihood-convergence
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/bulk-observation-response.md#native-likelihood-convergence
+  note: 采用原全实尺度经典 Gaussian 场及矩收敛
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/replica-overlap-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/bulk-observation-response.md#native-likelihood-convergence
+  note: 采用独立副本乘积极限和对角预算
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

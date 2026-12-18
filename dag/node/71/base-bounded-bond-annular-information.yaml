@@ -1,0 +1,21 @@
+id: base-bounded-bond-annular-information
+kind: conclusion
+title: 有界键扰动的可数含噪环域信息界
+claim: 原临界自由态、固定穿孔紧支光滑探针和正 Gaussian 噪声，任意位置有限键改动总绝对量≤固定 L：若 G≤C(1+|x|)^{-2Δ}，1/2<Δ<1，则双向相对熵均≤C_L ε_Δ(a)，ε 依 Δ 小于、等于、大于 3/4 分别为 a^{2Δ}、a^{3/2}log(1/a)、a^{3-2Δ}。对整个向外可数环域序列成立；使用共同实际方差规范时无条件为 O(a^{1/3})。不比较 Kelvin 图。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/annular-bond-information.md#statement
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/annular-bond-information.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md#normalization-consequence
+  evidence_location: research/critical-3d-ising-conformal-limit/work/annular-bond-information.md#variance-normalized-corollary
+  note: 实际方差版本采用 b(q)≤Cq^{13/6}。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

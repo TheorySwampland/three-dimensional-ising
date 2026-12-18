@@ -1,0 +1,48 @@
+id: base-strict-annular-growth
+kind: conclusion
+title: Strict pointwise and annular susceptibility growth
+claim: |-
+  Put
+
+  \[
+  G(x)=\langle\sigma_0\sigma_x\rangle_{\beta_c}^{\mathrm f},\qquad
+  q(n)=G(ne_1),\qquad
+  \chi_N=\sum_{|x|_\infty\leq N}G(x),\qquad
+  H_N=\sum_{k=0}^N(k+2)q(k).
+  \]
+
+  Under these established exact-model inputs,
+
+  \[
+  \boxed{
+  N\sqrt{\chi_N}\,q(N)\longrightarrow\infty,
+  \qquad
+  \frac{(\chi_{2N}-\chi_N)\sqrt{\chi_N}}{N^2}
+  \longrightarrow\infty.
+  }
+  \tag{6}
+  \]
+
+  In particular, (1) holds and \((\chi_{2N}-\chi_N)/N\to\infty\). These statements concern all sufficiently large scales, with no claimed divergence rate. In particular, |x|∞²G(x)→∞ uniformly in direction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/annular-growth-refinement.md#input-and-statement
+- research/critical-3d-ising-conformal-limit/work/annular-growth-refinement.md#annulus-and-direction
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/annular-growth-refinement.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md#refined-interpolation
+  evidence_location: research/critical-3d-ising-conformal-limit/work/annular-growth-refinement.md#input-and-statement
+  note: 采用 H_N 插值和滑动尺度 IR 界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/annular-growth-refinement.md#input-and-statement
+  note: 采用 MMS 壳层比较和固定倍数倍增。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

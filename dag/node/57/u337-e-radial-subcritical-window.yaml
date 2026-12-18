@@ -1,0 +1,29 @@
+id: u337-e-radial-subcritical-window
+kind: conclusion
+title: Uniform actual subcritical radial control and phase-boundary convergence
+claim: For the zero-exterior radial field GW6 at fixed 0≤β<β_c, set d_{β,t}=36β²/(t+6β) and L_{β,t}=1/t+((t+6β)/t)χ_β/(1−d_{β,t}χ_β). If d_{β,t}χ_β<1, every finite H, real vector b supported in H, and complex z satisfy |E exp(zΣb_xφ_x)|≤exp(L_{β,t}|z|²Σb_x²/2); the homogeneous-field pressure bound implies m_sp(t,β)=0. The boundary β_sp(t) tends to β_c as all positive real t→∞. No exponent or rate for χ_β as β↑β_c is inserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md#1-statements-and-conventions
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-gaussian-wells.md
+relation_list:
+- type: use
+  target_id: u337-e-gaussian-bernoulli-wells
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md#1-statements-and-conventions
+  note: 采用 Wells 上包络并精确积分比较 Gaussian。
+- type: use
+  target_id: u337-e-radial-bernoulli-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md#1-statements-and-conventions
+  note: 相界 limsup 来自 RP8。
+- type: use
+  target_id: u337-e-radial-thermodynamic-state
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md#1-statements-and-conventions
+  note: 采用 RP pressure 与磁化构造。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,74 @@
+id: base-coulomb-reveal-collapse
+kind: conclusion
+title: Coulomb reveal-response collapse on the quadratic selector
+claim: |-
+  The [quadratic selector](euclidean-tangent-field.md#the-quadratic-upper-growth-branch) under the hypothesis
+  \(\limsup\log\chi_N/\log N=2\) has an inner envelope with exponents increasing to two and a fixed outer exponent \(\beta>2\). Fix \(a\in(3/2,2)\). At all sufficiently large selected scales,
+
+  \[
+  \frac{\chi_r}{\chi_N}\le(r/N)^a\quad(1\le r\le N),
+  \qquad
+  \chi_{2N}\le2^\beta\chi_N,
+  \qquad
+  \chi_N\ge\chi_1N^a.
+  \tag{23}
+  \]
+
+  The shells between \(N\) and \(2N\) satisfy the same bound by the outer doubling estimate and MMS. The diagonal term is absorbed using the last inequality in (23). Conversely, Cauchy–Schwarz on the radius-\(N\) cube gives \(B_N\ge\chi_N^2/(2N+1)^3\). Therefore on the actual selector,
+
+  \[
+  \boxed{\quad
+  c\frac{\chi_N^2}{N^3}\le B_N
+  \le C_a\frac{\chi_N^2}{N^3},
+  \qquad B_N\longrightarrow\infty.
+  \quad}
+  \tag{25}
+  \]
+
+  Thus (21) would produce a fixed positive fourth defect along that selector. But the established selector theorem gives a Coulomb Gaussian tangent, with moment convergence, so \(-\kappa_4(M_N)\to0\) after the prescribed extraction. Combining (19), (20), and (25) gives the following necessary behavior, for every fixed \(0<\alpha\le1\):
+
+  \[
+  \boxed{\quad
+  \int_0^\alpha
+  \frac{R_N(t/B_N)}{R_N(0)}\,dt
+  \longrightarrow0.
+  \quad}
+  \tag{26}
+  \]
+
+  The integrand is nonnegative, equals one at zero, and has derivative there bounded below by \(-C_{\beta_c}\) in the rescaled variable. There is no contradiction from the first derivative alone. More precisely, put \(r_N(t)=R_N(t/B_N)/R_N(0)\). Since these are polynomials, (26) forces
+
+  \[
+  \boxed{\quad
+  \min_{0\le t\le\alpha}r_N''(t)\longrightarrow-\infty
+  \qquad\text{for every fixed }0<\alpha\le1.
+  \quad}
+  \tag{27}
+  \]
+
+  Otherwise some subsequence would have \(r_N''\ge-K\) on one such interval. Taylor's formula and (17) would give \(r_N(t)\ge1-C_{\beta_c}t-Kt^2/2\), bounded below by \(1/2\) on a fixed initial interval, contradicting (26). Thus a uniform lower bound on the rescaled second derivative would already exclude the quadratic branch. Neither that bound nor a uniform continuation of the initial-slope control is proved here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#the-actual-quadratic-selector-and-a-collapse-constraint
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#the-actual-quadratic-selector-and-a-collapse-constraint
+  note: 采用二次增长分支的实际选择序列及 Gaussian 矩收敛。
+- type: use
+  target_id: base-overlap-reveal-integral
+  evidence_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#the-actual-quadratic-selector-and-a-collapse-constraint
+  note: 采用非负积分下界和初始斜率界。
+- type: assume
+  target_id: base-overlap-reveal-integral
+  evidence_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md#the-actual-quadratic-selector-and-a-collapse-constraint
+  note: 处于原稿指定的二次增长选择分支。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,36 @@
+id: u336-source-thermal-decomposition
+kind: conclusion
+title: The S6 input bounds the negative connected source tensor
+claim: Under S6, (TD16) bounds −R_J without assuming a sign for R. Comparison with the oriented-chain tensor gives −R_J≤2S_J and (L_J)_−≤2S_J, since P_J≥0. Consequently S6 implies ‖L_−‖_HS²≤2304A. The negative part is entrywise, rather than the negative spectral part of a matrix flattening. This estimate does not control the squared norm of positive entries and does not close the next connected-derivative bound. The decomposition L=P+R also has P>=0, ||P||²_HS<=576A and ||R_+||_HS<=||L||_HS<=||R_+||_HS+48sqrt(A) (TD11,TD20). The later finite clock adoption CKI10 supplies the formerly additional premise R<=0, yielding the full initial bounds ||L||²_HS<=2304A and V_m^(4)(0)<=2496A (CKI12–13). The historical TD check and this later source adoption are distinct; these remain initial-derivative statements.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md#6-what-the-verified-s6-input-proves
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-clock-source-audit.md#3-consequences-for-this-units-exact-source
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/shlosman-ursell-sign-intake.md#5-interface-to-the-thermal-decomposition-and-remaining-gap
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/thermal-decomposition-manuscript-review.md
+  note: The full TD1–19 review and the later targeted TD20 review have separate scope; S6 has a separate source review.
+relation_list:
+- type: use
+  target_id: u336-connected-observation-hierarchy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md
+  note: TD19 使用 CH14 的第四导数公式。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md
+  note: TD18–19 的 M4 是此历史稿尚未建立的单独前提。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-clock-source-audit.md#3-consequences-for-this-units-exact-source
+  note: B12 CKI10–13 后续采用有限 clock 四阶比较，补足 M4 并得到完整初始2304/2496常数；不是B09自身或其旧review证明输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/shlosman-ursell-sign-intake.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md#6-what-the-verified-s6-input-proves
+  note: TD17采用已经独立核对的 Sylvester 六阶非负符号 S6；不采用未取得的 Shlosman 原证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u3310-thin-upward-defect
+kind: conclusion
+title: Thin upward defects under distinct mesh hypotheses
+claim: With a pure-power bump premise on every sufficiently small real mesh, the resulting G(x,y)≤C(1+‖x−y‖∞)⁻²Δ permits sufficiently small fixed upward strength on endpoint sets of growth dimension α<2Δ. With only the original mesh premise, the established infrared bound permits O(a⁻¹) coordinate-line edges with strength δ_a≤c/log(2+a⁻¹), giving W₂(H*)=O(a^{Δ−1/2}/√log(2+a⁻¹)). This does not fill unsampled meshes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response.md#7-when-a-macroscopic-one-dimensional-upward-defect-is-allowed
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-upward-resolvent-field-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response.md
+  note: 使用SU25/27同一resolvent预算。
+- type: use
+  target_id: bump-bubble-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response.md
+  note: 固定强度版本明确用bubble-from-spin-normalization定理4.1的full-mesh pointwise加强。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

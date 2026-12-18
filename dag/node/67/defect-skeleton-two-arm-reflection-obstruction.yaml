@@ -1,0 +1,22 @@
+id: defect-skeleton-two-arm-reflection-obstruction
+kind: conclusion
+title: Two active skeleton arms do not yield a square-root reflection screen
+claim: In a reflected finite graph, connect one leaf of a four-arm source star to the reflection-fixed vertex by two internally disjoint length-L paths, and reflect the construction. At fixed positive coupling K, let t=(tanh K)^r, x=(tanh K)^L, h*=(2x²+x⁴)/(1+x²)² and g=2x/(1+x²). Then Q_left=2t⁴, Q_split=2t⁶g⁴, H₄,sk=Q_left h*, and H₄,sk²/(Q_left Q_split)=[(2+x²)/(4t)]²→∞. The excursion uses two edge-disjoint active residue arms, so absence of source-free skeleton bridges does not supply a uniform reflection constant. The cycle coupling has zero derivative of the original left deficit despite positive skeleton contact. This is a finite reflected-graph obstruction, not a full critical-lattice counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow.md#two-arm-reflection-limitation
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow-review.md
+  note: The research-lead actual-file audit covers the coupling, cycle estimates and two-arm reflection calibration, in addition to the separately reviewed spatial screen.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow.md#two-arm-reflection-limitation
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/four-charge-flow.md#two-arm-reflection-limitation
+  note: Obtaining a graph-uniform square-root skeleton hitting bound solely from two active arms or the absence of source-free skeleton bridges.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

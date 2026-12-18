@@ -1,0 +1,22 @@
+id: u335-nl-three-pin-deletion-representation
+kind: conclusion
+title: 三针平方能量的原删除响应表示
+claim: 有限零场 free Ising 的非负源 X、F_k=E[Xσ_k]>0，以原 source-plus-vacuum 完整分量律 𝒬_(X,k) 抽 C，则 E_𝒬 B_C(i,j)=−κ₄(X,σ_k,σ_i,σ_j)/(2F_k)，允许全部物理标签重复。TE 的平方能量由 NL7 表示为这个原删除响应平均的平方。固定尺度先取自由外盒极限得到 NL8；该平均极限本身不宣称完整非局部分量 law 收敛。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link.md#2-混合四阶恒等式与两个因子二
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-15.md#6-独立复核实际计算与错误记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link-review.md
+relation_list:
+- type: use
+  target_id: u335-nw-two-visit-square-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link.md#2-混合四阶恒等式与两个因子二
+  note: NL4 明确采用 NW18 并作原非负源极化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

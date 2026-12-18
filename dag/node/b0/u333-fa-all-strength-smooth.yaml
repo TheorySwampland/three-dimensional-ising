@@ -1,0 +1,25 @@
+id: u333-fa-all-strength-smooth
+kind: conclusion
+title: All-strength finite smooth record sufficiency
+claim: Use the actual critical free Ising state and a subsequence of the same SQ list with δ_R→0. Let r=r₀1_Ω be the fixed bounded nonnegative Lipschitz profile on an intersection of finitely many open affine halfspaces, with positive Gaussian mass. For bounded Lipschitz target profiles φ_a satisfying φ_a=0 γ₃-almost everywhere on {r=0}, there is a fixed countable family h_j∈C_c^∞ such that, for both original Gaussian and erasure experiments, lim_{J→∞} lim_{ε↓0} limsup_R sup_{α>0} sup_{F∈BL₁}[P_Y(F)−P_{Z^{J}+εξ_J}(F)]=0 (UE6). The family is independent of R,α,F. This is an unnormalized posterior-energy loss in the displayed limit order. The high-strength reconstruction part itself has no Binder premise; the stated full theorem retains its same-SQ collapse hypothesis. It does not extend to a full-strength density comparison, a dependent retained mask or targets outside the profile support.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md#1-original-laws-and-precise-conclusion
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-smooth-record-energy.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md#1-original-laws-and-precise-conclusion
+  note: bulk 情形的 SA 有界强度充分性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md#1-original-laws-and-precise-conclusion
+  note: RP8 固定有界剖面的有界强度完整记录结论；不使用 retained-mask 扩展。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,18 @@
+id: astra-e-harmonic-cut-positive-expansion
+kind: conclusion
+title: Harmonic cut intervals give an exact positive connection expansion
+claim: Fix a finite graph with forced base B, marked vertices and independent optional probabilities 0≤p_e<1. Contract every B component and choose positive auxiliary resistances fixed by the base. For disconnected marked components S,T and nonempty inserted interface set F, let d_F=[min_Tv^F−max_Sv^F]_+ and W_k=Σ_|F|=k d_F∏_{e∈F}p_e/(1−p_e). If θ is connection probability and θ₀ is base connection probability, θ−θ₀=Σ_{k≥1}E[1_disW_k]. Each term equals the connected expectation of the harmonic-level interval with cut size k. A frozen random base is allowed; arbitrary support-dependent metric changes are not.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#3-exact-expansion-and-every-finite-truncation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#2-the-disconnected-side-functional
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#6-evidence
+  note: Independent connected level-cut and disconnected insertion calculations use rational Dirichlet/access solves and verify each cut cardinality. Checks include forced cycles, parallel edges, hidden components and zero-probability edges; the 4096-support cubic cell is conditional Bernoulli, while a separate physical-source calculation compares direct fourth moments.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: defect-paid-sparse-cluster-sector
+kind: conclusion
+title: The actual critical sparse signed sector
+claim: |-
+  For the full sparse-defect sector \(b(S)+c(S)\le(|S|-1)/4096\), the paid envelope is \(F_\gamma(L)=2^{15}\theta^L/(1-\theta)\), \(\theta=99/100\). With the original first-pair separation at least \(L\), \(|D_{\gamma,c}|\le F_\gamma(L)/q_{12,c}\) and \(|D_{\gamma,c}|/\delta_c\le4q_{34,c}F_\gamma(L)/\bar c_c\). In the original scale geometry the absolute bound is \(CR^2\theta^{\rho R}\). The additional relative bound \(CR^5\theta^{\rho R}\) requires source-scale separation of the original second pair. Exhaustion is taken at fixed original sources before \(R\) grows.
+
+  If a class A selects complete first-cluster sets independently of the last two marks and sup_xΣ_(S∈A,x∈S)b_G(S)≤F for the envelope in (17), then |D_A|≤F/q₁₂. There is no source-tuple count or additional inverse partner normalizer; the last two marks are averaged with their original weights. For the actual critical sparse class the relative estimate is |D_(γ,c)|/δ_c≤4q_(34,c)F_γ(L)/c̄_c when c̄_c>0. The bound is not asserted for arbitrary partner-mark-dependent selections.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/cluster-rung-compensation.md#actual-critical-sparse-sector
+- research/critical-3d-ising-conformal-limit-defect/work/cluster-rung-compensation.md#paid-cluster-sector
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cluster-rung-compensation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-defect-cluster-sum.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cluster-rung-compensation.md
+  note: 采用已支付 domain envelope Fγ。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cluster-rung-compensation.md
+  note: whole-cluster 临界 passage 消除边界触碰。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

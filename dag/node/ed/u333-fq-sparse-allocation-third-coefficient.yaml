@@ -1,0 +1,17 @@
+id: u333-fq-sparse-allocation-third-coefficient
+kind: conclusion
+title: A source-normalized third coefficient for sparse allocation revelation
+claim: For two original replicas of a finite free zero-field ferromagnet with sup_xΣ_yJ_xy≤B, nonnegative source X and q_i=σ_iτ_i, let m=E[X²/V|q], s_i=F_i²/V,c_ij=G_ij². Choose finite I and u_i≥0 with D_uc_ID_u≤Id, a_i=u_i²,A=Σ_i a_i s_i². Reveal q_i independently with probability t a_i and retain the full record. Its exact posterior variance is E(t)=t²L_er+t³T₃+O_I(t⁴), where T₃=Σ_(i<j<k)a_i a_j a_k(V_ijk−V_ij−V_ik−V_jk). With g*=tanh B,η=(1−g*)/2,d*=1−g*⁴, the new bound is −4A/d*²≤T₃≤A/(η³d*²), alongside the credited 0≤L_er≤2A/d* (TR6–TR7). Constants depend only on B, not source, window or trace. Fixed-R critical exhaustion and full-Gaussian restoration retain any admissible final u, including u_i²=s_i/(cs)_i. No uniform fourth remainder is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/third-order-sparse-revelation-budget.md#1-complete-setup-and-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-third-order-sparse-revelation-budget.md
+  note: The nonauthor review passes the frozen TR theorem; prefreeze receipt of formulas and a source pointer are disclosed, with no contribution to the derivation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

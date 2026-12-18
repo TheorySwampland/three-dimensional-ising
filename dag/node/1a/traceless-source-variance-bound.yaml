@@ -1,0 +1,37 @@
+id: traceless-source-variance-bound
+kind: conclusion
+title: 无迹应变源的普通方差界
+claim: |-
+  对原稿 D8 的候选 $Q^0$，按 D9–D10 完整对称收缩定义准确中心化的 $T^0(E)$：对角源位于顶点且逐点无迹，非对角源位于相应 plaquette 中心。任意有限支撑源有 $\mathbb E|T^0(E)|^2\le C\|E\|_{\ell^2}^2$，该范数中非对角项计两次。仅对原稿指定的 $e^a[h]-e(v_h)$，由此得到普通 $L^2(\mu_c)$ 中的 $O(\sqrt a)$ 替换误差。
+
+  与归一化场乘积配对仍需相应矩界；这里没有新增 OS Dirichlet 范数界，也未确定该候选的连续应力归一化。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md#4-实际候选的完整-traceless-signed-方差
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md#5-离散应变误差现在无条件为-osqrt-a
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-diagonal-shear-variance.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md#4-实际候选的完整-traceless-signed-方差
+  note: 本稿 D2。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-estimate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md#4-实际候选的完整-traceless-signed-方差
+  note: 普通方差 S3。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/loop-action-response.md#4-真实能量切向量给出一个明确的双线性剪切候选
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md#4-实际候选的完整-traceless-signed-方差
+  note: 指定应变的替换误差另用 L18、L20。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md#4-实际候选的完整-traceless-signed-方差
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md#4-实际候选的完整-traceless-signed-方差
+  note: 仅混合应用需要外部变量的 L² 矩界；原替换误差不依赖单 bump 或 bubble。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

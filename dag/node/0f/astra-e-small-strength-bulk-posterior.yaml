@@ -1,0 +1,21 @@
+id: astra-e-small-strength-bulk-posterior
+kind: conclusion
+title: Full dilute-spin posterior transfer in the small-strength window
+claim: Assume χ_N→∞, χ_N/N³→0, strong L² convergence of the covariance kernels including diagonal cells, and vanishing fourth defect of a nonnegative envelope covering the observation region and source. For an independent Bernoulli mask with p_Nχ_N→α>0 and α||K||<1, the complete transcript posterior is asymptotically linear, its conditional variance converges to v_α, and its conditional law approaches N(m_N,v_α) in expected bounded-Lipschitz distance. The finite-covariance predictor and typical-mask versions are included.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-pin-posterior-chaos.md#1-setting-and-the-precise-conclusion
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-pin-posterior-chaos.md
+relation_list:
+- type: refer
+  target_id: astra-e-all-strength-gaussian-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-pin-posterior-chaos.md#1-setting-and-the-precise-conclusion
+  note: 后稿在其前提下给任意固定强度 Gaussian 及 erasure 后验；不据此混同两种 entropy。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

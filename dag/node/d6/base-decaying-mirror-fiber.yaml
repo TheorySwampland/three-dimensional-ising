@@ -1,0 +1,38 @@
+id: base-decaying-mirror-fiber
+kind: conclusion
+title: A decaying mirror fiber has no contact term
+claim: |-
+  Let \(f\in C_0(\mathbb R)\) be even and nonnegative. Write \(h=\mathcal F^{-1}f\), with Fourier convention
+
+  \[
+  h(t)=\int e^{iqt}f(q)\,\frac{dq}{2\pi}
+  \]
+
+  understood distributionally. Assume that \(h(t+u)\) defines a positive quadratic form on \(C_c^\infty(0,\infty)\). Then there is a positive measure \(\rho\) on \((0,\infty)\) such that
+
+  \[
+  f(q)=\int_{(0,\infty)}\frac{d\rho(r)}{q^2+r},
+  \qquad
+  \int\frac{d\rho(r)}r=f(0).
+  \tag{1}
+  \]
+
+  In particular, no polynomial subtraction or distribution supported at \(t=0\) remains. A specified power rate is unnecessary for this one-dimensional statement. The continuous-density scalar mirror radiality theorem consequently extends from 1/2<s<1 to 0<s<1, provided the actual continuous spectral density and its power bound are retained. The extension does not supply a density for an arbitrary composite covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#a-decaying-fiber-has-no-contact-term
+- research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#scalar-mirror-extension
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/mirror-radiality.md#analytic-theorem
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-mirror-route.md#a-decaying-fiber-has-no-contact-term
+  note: 扩展原镜面定理的纤维输入；不是反向采用扩展结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

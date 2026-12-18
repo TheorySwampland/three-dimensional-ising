@@ -1,0 +1,25 @@
+id: u335-tp-general-tree-budget
+kind: conclusion
+title: A complete actual posterior budget on every adapted finite tree
+claim: On any finite zero-field ferromagnetic tree with q_xF_x≤w_x and nonnegative w,q, every deterministic subordinate source 0≤a≤w satisfies E T_q(h(Y(u));a)≤(1+6√u)²T_q(0;w) for all finite u≥0. The constant is independent of graph size, depth, degrees, couplings, weights and rates. The source variance V_w remains the denominator and no spectral restriction is required for the tensor theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tree-path-source-payment.md#1-exact-finite-model-and-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-tree-path-source-payment.md
+relation_list:
+- type: use
+  target_id: u335-tm-median-source-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tree-path-source-payment.md#2-the-median-identities-used-from-tm-with-their-exact-range
+  note: TP明确采用TM6–12的全重复标签中点与源腿公式。
+- type: close
+  target_id: u335-tm-general-tree-budget-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tree-path-source-payment.md#1-exact-finite-model-and-statement
+  note: TP页首明确声明闭合每个有限铁磁树上非负适配源的完整实际输出四阶预算；仅关闭此实际平均范围，不关闭一般逐场、原3D或固定强度格点缺口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

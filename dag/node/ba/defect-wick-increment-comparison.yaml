@@ -1,0 +1,25 @@
+id: defect-wick-increment-comparison
+kind: conclusion
+title: Coefficient-one Wick comparison for every even increment
+claim: Let \(H\) be a finite free zero-field graph with ordered nonnegative pair couplings \(0\le J^0\le J^1\), and let \(A\) be a labeled observed list of even length, allowing repeated physical vertices. With \(D_J=W_J-G_J\), \(0\le D_{J^0}(A)\le D_{J^1}(A)\) and \(0\le\Delta G(A)\le\Delta W(A)\le\sum_{\{i,j\}\subset A}\Delta g(i,j)W_{J^1}(A\setminus\{i,j\})\). Pairs are unordered distinct index positions and need not be interaction edges. The assertion concerns actual normalized endpoint measures and their observed marginals. Canonical passage fixes the observed list and retains \(0\le J^0\le J^1\le\beta_c\); random-domain averaging retains products of conditional propagators.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md#finite-model-and-labeled-moment
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/wick-increment-comparison-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md#finite-model-and-labeled-moment
+  note: 唯一 clock 输入为规范 character 比较及 exact two-replica representation。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md#finite-model-and-labeled-moment
+  note: 固定有限列表的 canonical passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

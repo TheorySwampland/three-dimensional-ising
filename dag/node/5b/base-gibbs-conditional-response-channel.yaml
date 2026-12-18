@@ -1,0 +1,44 @@
+id: base-gibbs-conditional-response-channel
+kind: conclusion
+title: The conditional Gaussian response channel
+claim: |-
+  Fix real Schwartz probes \(\mathbf f=(f_1,\ldots,f_r)\), put
+
+  \[
+  Q_{ab}=c\int f_af_b,
+  \qquad
+  (P_QF)(y)=\mathbb E_G F(y+G),
+  \quad G\sim N(0,Q),
+  \tag{7}
+  \]
+
+  and allow \(Q\) to be singular. Then, for every bounded continuous \(F:\mathbb R^r\to\mathbb R\), every polynomial \(F\), and every \(1\le p<\infty\),
+
+  \[
+  \boxed{
+  \left\|
+  \mathbb E[F(X_j(\mathbf f))\mid\mathcal G_j]
+  -(P_QF)(Y_j(\mathbf f))
+  \right\|_{L^p(\mu)}\longrightarrow0.
+  }
+  \tag{8}
+  \]
+
+  Here and below \(X_j(\mathbf f)\) denotes the finite vector of evaluations. The assertion is about the actual grid predictor, rather than a new conditioning operation imposed on the limiting field \(X\). The same convergence identifies both nonlinear risks: Var(E[F(X_j)|G_j])→Var((P_QF)(Y)), and E Var(F(X_j)|G_j)→E Var_G(F(Y+G)). For linear probes these are C₀(f,f) and c||f||₂²; for nonlinear probes the complete residual law remains in the formula.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#conditional-gaussian-channel
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#review
+relation_list:
+- type: use
+  target_id: base-gibbs-contact-splitting
+  evidence_location: research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md#conditional-gaussian-channel
+  note: 采用网格条件特征函数极限与统一指数矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

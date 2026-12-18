@@ -1,0 +1,18 @@
+id: base2-gap-posterior-optimizer-update
+kind: question
+title: Positive optimizer-update term in posterior restart
+claim: Recomputing posterior resolvent weights adds a positive optimizer-update term; a useful restart must control that term or use a geometry-sensitive annealed residual estimate. The variance-standardized comparison applies after finite native site records, including signed fields and pins, but compares two linear prediction energies on a finite patch and supplies no lower bound in terms of the remaining nonlinear variance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#next-investigation
+- research/critical-3d-ising-conformal-limit-2/output/status.md#current-investigation
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: base2-conditioned-linear-mask-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#next-investigation
+  note: 'Next investigation, paragraph 6: the conditional linear comparison supplies neither the optimizer-update bound nor a lower bound from remaining nonlinear variance.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

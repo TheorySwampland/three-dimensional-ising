@@ -1,0 +1,31 @@
+id: u333-b-thermal-ratio-physical-floor
+kind: conclusion
+title: A fixed nearest-neighbor constant removes the additional thermal-noise condition
+claim: At the original nearest-neighbor critical state, for $\tau_c>0$ set $d_c=|D_c|/\sqrt{2\tau_c}$ and $A_*=1+2C_*$. FEP18–20 give $v\ge d_c^2/A_*$, $v_{\rm spin}\ge d_c^4/[A_*^2(1-\delta)]$, $v-a\ge(d_c-\sqrt a)_+^2/A_*$ and $v_{\rm spin}-a\ge(d_c-\sqrt a)_+^4/[A_*^2(1-\delta-a)]$, with the stated zero branches. The physical $H$ responses are at least $d_c^2/A_*$ and $(d_c-\sqrt a)_+^2/A_*$, and the corresponding total variations are at least $d_c^4/(16A_*^2)$ and $(d_c-\sqrt a)_+^4/(24A_*^2)$. These bounds do not assume $Q_c$ is asymptotically smaller than $\tau_c$. A positive thermal ratio suffices for physical-density separation; its positivity is not proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#4-closing-the-additional-thermal-noise-condition
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#6-original-critical-construction-and-real-scale-conclusions
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-energy-coercivity-and-original-physical-source-projection.md#1-what-is-established-and-the-scope-of-this-vote
+relation_list:
+- type: use
+  target_id: u333-b-finite-energy-coin-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#4-closing-the-additional-thermal-noise-condition
+- type: use
+  target_id: u333-b-colored-physical-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#4-closing-the-additional-thermal-noise-condition
+- type: use
+  target_id: u333-b-thermal-colored-variance-witness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#4-closing-the-additional-thermal-noise-condition
+- type: assume
+  target_id: u333-gap-positive-thermal-ratio
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md#6-original-critical-construction-and-real-scale-conclusions
+  note: FEP26 的正热比率需要在同一指定实尺度族上成立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

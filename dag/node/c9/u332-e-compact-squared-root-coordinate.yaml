@@ -1,0 +1,19 @@
+id: u332-e-compact-squared-root-coordinate
+kind: conclusion
+title: Compact squared root masses characterize scalar convergence
+claim: For actual variance-one nonnegative-source Ising laws, write p_j=2/(V rho_j²), ordered decreasingly, and retain escaped mass g=1−Σp_j in M_p(z)=exp(gz²/2)Π_j(1+p_jz²/2). Scalar weak convergence, locally uniform entire-mgf convergence, coordinatewise convergence of every p_j, weak convergence of ν_p=gδ_0+Σ_jp_jδ_(p_j), and ℓ¹ convergence of the squared masses are equivalent, with every scalar moment converging. For J≥1 the finite-root Gaussian-tail approximation has error at most |z|⁴exp(|z|²/2)/(32J); |M_p−M_q|≤|z|⁴exp(|z|²/2)Σ|p_j²−q_j²|/8 and W₁(ν_p,ν_q)≤Σ|p_j²−q_j²|. Abstract parameters are not all claimed to be probability mgfs, and the Gaussian factor is not automatically an independent summand.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md#2-scalar-product-and-compact-spectral-coordinates
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lee-yang-coordinates.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lee-yang-addenda.md
+  - research/critical-3d-ising-conformal-limit-2/msg/normalization-shape-adoption-review.md#scalar-coordinate-and-response
+  note: The recorded reviews cover the scalar equivalences, the sharp tail constant, squared-mass topology and global entire comparison; the two original scope corrections were incorporated. Checks squared-coordinate compactification, finite-root/tail comparison and quadratic response budget; actual low-root convergence remains unproved.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

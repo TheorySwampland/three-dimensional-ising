@@ -1,0 +1,27 @@
+id: u3310-deterministic-native-certificate-vanishing
+kind: conclusion
+title: The entire nonnegative deterministic completion certificate vanishes
+claim: For the original critical full Gaussian source, set F_R=G*w_R, V_R=w_RᵀGw_R, λ_R=F_R(0), r_R=F_R²/V_R, K=G² and H=2G²/(1+G), entrywise. The supremum over all deterministic h≥0 of (h·r_R)²/[(Kh)ᵀH(Kh)] is ≤Cλ_R²/(R³B_R³)→0, B_R=Σ_xe^(−|x|²/(4R²))G(x)², with no exponent hypothesis and including finite bubble. Infinite denominators give zero. Under the additional literal Coulomb comparability G≍(1+|x|)⁻¹, every nonzero such h has infinite whole-space denominator. These are limits of this certificate class, not upper bounds on true native capacity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md#1-what-is-proved-and-what-remains-open
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md#2-all-nonnegative-deterministic-completion-tests-vanish
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md#3-a-sharper-whole-space-failure-on-the-literal-coulomb-branch
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch22-native-capacity-review.md
+relation_list:
+- type: use
+  target_id: u3310-native-deterministic-convolution-floor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md#1-what-is-proved-and-what-remains-open
+  note: NCO4 is the adopted NSR19 lower certificate; NCO5 bounds its entire deterministic test class.
+- type: use
+  target_id: u336-global-diagonal-observation-optimum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md#21-the-credited-full-observer-inequality
+  note: NCO explicitly adopts the no-extra-trace VO14/GO5 full-observer bound, then composes its own Gaussian midpoint comparison; no new observer theorem is claimed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

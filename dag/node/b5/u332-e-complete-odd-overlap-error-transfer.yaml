@@ -1,0 +1,18 @@
+id: u332-e-complete-odd-overlap-error-transfer
+kind: conclusion
+title: The complete odd Taylor overlap law has a uniform normalized error transfer
+claim: Under the same actual overlap law, ρ_z^odd=E[X sinh(zX)|η]/M′(z) is a probability for every z>0, with all repeated source occurrences and factorials retained. For 0<z≤Z and ε=EνF, Eν_z^odd F≤min(1,inf_(p≥2 integer)4√2 p e^(pZ²) ε^(1−1/p))≤min(1,C_Z ε log(e/ε)e^(2Z√log(e/ε))), C_Z=12√2 e^(1+2Z²). At each fixed source ρ_z^odd→ρ₂ in every finite Lp as z↓0. The true one-replica overlap tilt obeys ∂z Eν_z^tilt F=(M′/M)(Eν_z^odd F−Eν_z^tilt F), with M′/M≤z e^(z²/2). These are overlap expectations, not arbitrary current-score identities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-weighted-overlap-boundary.md#4-complete-positive-odd-taylor-weight
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-weighted-overlap-boundary.md#5-exact-relation-to-the-actual-real-tilt-overlap
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-nineteenth-batch-root.md
+  note: Root reconstructs the independently authored source-weighting manuscript in §§4–5, preserving the overlap law, original normalizers and the boundary criterion’s limited scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: base-root-defect-score-potential
+kind: conclusion
+title: 四阶亏损完整根簇记录的得分与势比较
+claim: 非负加权四源连通记录测度总质量 U_J/2；完整根簇外部均无源。线性减弱的 logU 导数为条件记录下 2D_s(C)−Σ_{e⊂C}q_e(n_e+m_e)/J_e(s) 的均值。保留负占用项后似然由正协方差势控制，进而 U_L/U_K≤E_{Q_K^E}exp(2𝒱_K(C;q))；所需条件指数矩未证。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-exploration-likelihood.md#exact-linear-path-score
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-exploration-likelihood.md#remaining-estimate-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md#positive-current-sum
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-exploration-likelihood.md#the-root-component-defect-measure
+  note: 采用正加权源 current 测度。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-boundary-comparison.md#a-deletion-upper-bound
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-exploration-likelihood.md#a-component-potential-bound
+  note: 用于已探索组件的正势上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

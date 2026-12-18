@@ -1,0 +1,25 @@
+id: u332-l-source-conditioned-regional-odd-void
+kind: conclusion
+title: Source insertion preserves an explicit deterministic-region odd-intensity lower bound
+claim: In the same fixed-source law, p_z^B=sinh b_z cosh b_z G_b(B△{z})/G_b(B)−sinh²b_z≥p_z^∅=sinh b_z cosh b_z[m_b(z)−tanh b_z]≥0 (ROH10–ROH11). Hence P_B(N_S=0)≤exp(−½Σ_Sp_z^∅). Fixed β,h>0 and finite B,S admit actual infinite local odd marginals, retaining this bound. If h≤1 and m_β(h)≥2h, P_B(N_S=0)≤exp(−|S|hm_β(h)/4). At original β_R(s),h_R=u/√C_R the paid activity lower bound gives P_B(N_(S_KR)=0)≤exp[−K³u²/(4C_W(1+s+u²/3))] on the all-real tail (ROH17). This improves the preceding polynomial void estimate and allows fixed source conditioning; it is neither full-process stochastic domination nor a random-component hit theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md#3-factorization-of-the-count-and-exponential-void-control
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md#4-fixed-parameter-infinite-local-marginals-and-the-original-deterministic-box
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-regional-odd-source-count-and-single-color-hit.md
+relation_list:
+- type: use
+  target_id: u332-l-regional-source-odd-count-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md#3-factorization-of-the-count-and-exponential-void-control
+- type: use
+  target_id: u332-l-homogeneous-odd-mark-local-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md#4-fixed-parameter-infinite-local-marginals-and-the-original-deterministic-box
+  note: Uses the preceding original activity premise; the exponential count theorem supplies the stronger bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: base3-boundary-response-actual-exterior
+kind: conclusion
+title: Actual exterior comparison
+claim: In a finite zero-field ferromagnetic graph, take disjoint interiors with no connecting edges and allow a nonnegative source on their exterior S. For X=M/√V, Y=E[X|F_S] and B=V^(−1)Σ_i〈M_i²〉ᶠ_{D_i}, E[e^(t(X−Y))|F_S]≤e^(Bt²/2) and log Ee^(tX)≤log Ee^(tY)+Bt²/2 for every real t. Exterior source spins are retained in Y and the conditional interior fields are the actual signed fields. For δ=(3−EX⁴)/2 and t>0, the original Lee–Yang bound gives δ≥12t^(−4)[(1−B)t²/2−log E e^(tY)]. Also Var Y≥1−B. A positive certificate requires control of the finite-strength exponential response, beyond a second-moment estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/boundary-response.md#actual-exterior-comparison
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/current-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-response.md#actual-exterior-comparison
+  note: 采用 Lee–Yang 亏损下界
+- type: use
+  target_location: https://arxiv.org/html/2107.09243v3
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-response.md#actual-exterior-comparison
+  note: 采用任意 signed 边界场下的自由内部 covariance 上界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

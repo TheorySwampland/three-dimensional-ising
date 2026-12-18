@@ -1,0 +1,22 @@
+id: u337-cc-induced-matching-likelihood-cost
+kind: conclusion
+title: Induced plane matchings have a quadratic likelihood cost
+claim: In the original infinite critical state, let M be a finite induced matching of nearest-neighbor plane edges, N=|M|, and W_M the sum of their spin products. For fixed s₀>0 and |s|≤s₀, 1+χ²(π_s||π)=Ee^(2sW_M)/(Ee^(sW_M))²≥exp(c₀Ns²), c₀=sech²(6β_c+2s₀). For N_a≈a⁻², the candidate s_a=λa^(2−2Δ), λ≠0, has divergent cost when Δ>1/2. No matching upper bound at s_a=O(a), or actual defect exponent, is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#9-a-physical-perturbation-interface-and-its-ultraviolet-cost
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-cumulant.md
+  note: Corrected author v2, Proposition CC-C and CC41–CC42.
+relation_list:
+- type: rule_out
+  target_id: u337-cc-finite-tilt-fluctuation-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#9-a-physical-perturbation-interface-and-its-ultraviolet-cost
+  note: Rules out the proposed bounded-χ² transport through a positive-density induced matching at s_a=λa^(2−2Δ); deterministic centering cannot remove its cost.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

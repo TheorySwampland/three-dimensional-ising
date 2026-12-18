@@ -1,0 +1,46 @@
+id: base-iic-end-dichotomy
+kind: conclusion
+title: Adjacent-root avoidance forces a two-ended common-root union
+claim: |-
+  For \(e=\{u,w\}\), the reviewed Palm identity is
+
+  \[
+  \mathbb E^{u\infty}[n_eF(n-\mathbf1_e)]
+  =K\mathbb E^{w\infty}[F(n)]
+  \tag{5}
+  \]
+
+  for every bounded measurable \(F\), with a zero integrand when \(n_e=0\). Its common-root specialization is
+
+  \[
+  K\theta(w,u)
+  =P^{u\infty,u\infty}
+   \bigl(n_e=1,m_e=0,
+         w\not\leftrightarrow u\text{ in }N-\mathbf1_e\bigr).
+  \tag{6}
+  \]
+
+  Both components separated by the edge on the right are infinite. The second current keeps \(u\) connected to infinity, and under the Palm deletion measure the first has IIC root \(w\). Therefore positive adjacent-root avoidance implies a positive-probability two-ended common-root union. Tail triviality forces \(k=2\). Under the actual critical two-sided power hypothesis 1<p≤3/2, exactly one common end-number alternative holds for every pair of original current IICs: union coalescence into one end, or two total ends almost surely. In the latter alternative the common-root union has a unique two-ended infinite component. This alternative is equivalent to positive adjacent-root avoidance; the argument does not select the actual three-dimensional branch and adds no sourceless current.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#avoidance-gives-two-ends
+- research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#two-ends-give-avoidance
+- research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#end-dichotomy-for-original-current-iics
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#verification
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/original-iic-mass.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#avoidance-gives-two-ends
+  note: 采用全可测 Palm 恒等式。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#avoidance-gives-two-ends
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-end-dichotomy.md#avoidance-gives-two-ends
+  note: 双侧两点幂律 (H)，以及原稿所列 Panis IIC、backbone 与 mixing 输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

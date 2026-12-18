@@ -1,0 +1,24 @@
+id: u333-fq-summable-marked-critical-laplace
+kind: conclusion
+title: Original marked-current Laplace laws in the critical deleted state
+claim: For a summable nonnegative marked observable h on finite holes, use its original two-current law ν_h,F, with finitely many physical marks per tuple and summable deterministic tuple coefficients. Let U be the union of complete positive components carrying those marks and M_g(U)=Σ_(z∈U)g_z. Then P_t^g h(F)=h(F)E_ν exp(−tM_g(U)) and (−L_g1)…(−L_gk)h(F)=h(F)E_ν∏_jM_gj(U) (ID3,ID11), with zero h read undivided. Taylor error at degree m is at most h(F)(t‖g‖₁)^(m+1)/(m+1)!. The actual infinite V,D,F_z,q_z,V² have the indicated marked laws; products such as F_zq_z are not products of independent Laplace laws. The rate-norm bound gives no susceptibility-normalized second moment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md#5-summable-marked-observables-and-the-original-laplace-law
+topic_list:
+- dynamic
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-summable-critical-current-deletion.md
+relation_list:
+- type: use
+  target_id: u333-fq-summable-critical-deletion-process
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md#5-summable-marked-observables-and-the-original-laplace-law
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deletion-semigroup-marked-laplace.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md#8-scope-provenance-and-unresolved-research
+  note: The finite marked semigroup and original-law interpretation are credited to DS.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

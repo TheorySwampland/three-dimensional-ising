@@ -1,0 +1,25 @@
+id: base-plane-channel-prediction-coefficient
+kind: conclusion
+title: 有限片低密度预测首项与整个平面 Gaussian 通道
+claim: 非负紧支体探针、固定有界平面片 D，真实中等采样预测在概率意义下夹于 Q_{τ,D}=〈v,(K_D+τ^{-1}I)^{-1}v〉与 τ||v||²；先格点极限再 τ↓0 得首项 τ||v||²。整个平面 Gaussian 通道有式(25)精确谱积分，非零总积分探针具有 τlog(1/τ) 增强；不据此识别完整微观有限密度预测。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/coulomb-sampling-channel.md#prediction-on-a-bounded-patch
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/coulomb-sampling-channel.md#review
+relation_list:
+- type: use
+  target_id: base-ordered-reveal-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-sampling-channel.md#prediction-on-a-bounded-patch
+  note: 匹配揭示上界。
+- type: use
+  target_id: base-intermediate-plane-sampling
+  evidence_location: research/critical-3d-ising-conformal-limit/work/coulomb-sampling-channel.md#prediction-on-a-bounded-patch
+  note: 有限线性预测下界及随机掩码收敛。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

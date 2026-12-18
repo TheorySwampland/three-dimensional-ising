@@ -1,0 +1,29 @@
+id: u3310-sct-pair-center-expansion
+kind: conclusion
+title: Recentring the SCT shell isolates odd center moments
+claim: At the actual midpoint of each external spin pair, the SCT coefficient is replaced exactly by its even part; since the strain is odd, only odd powers of the midpoint displacement remain. The leading coefficient is O(1) and the next is O(R⁻²). Integer translations factor each retained term into a source-pair center moment and a relative-displacement kernel. The corrected-minus-continuous recentered shell has L² norm ≤C|p||d|√a R⁻¹ᐟ²; its leading derivative retains a nonzero annular strain. The source-weighted signed shell response remains unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-center-response.md
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-sct-center-response.md
+relation_list:
+- type: use
+  target_id: u3310-surrounding-shell-phase-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-center-response.md
+  note: SR12、SR18采用SH真实壳系数及stencil误差。
+- type: use
+  target_id: traceless-source-variance-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-center-response.md
+  note: SR17–18使用D11实际ordinary无迹方差。
+- type: assume
+  target_id: u3310-gap-even-shell-source-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-center-response.md#6-a-precise-even-shell-criterion-and-the-order-of-limits
+  note: SR29的实际source-weighted偶壳响应预算仍为未证充分前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

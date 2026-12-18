@@ -1,0 +1,54 @@
+id: base-constant-amplitude-criterion
+kind: conclusion
+title: Constant-amplitude criterion
+claim: |-
+  Suppose the variance-normalized law converges fully. For the only possible matching power \(a^\kappa\), the target-type field equals
+
+  \[
+  c a^\kappa\sum_x\sigma_x f(ax)
+  =\frac{c}{\ell(1/a)}X_a(f).
+  \tag{16}
+  \]
+
+  It has a full nonzero finite limiting law if and only if
+
+  \[
+  \ell(L)\longrightarrow\ell_\infty\in(0,\infty).
+  \tag{17}
+  \]
+
+  A concrete stronger estimate would remove it. Fix \(\lambda>1\), set \(a_n=\lambda^{-n}\), and define the measurable scale error
+
+  \[
+  e_n=\log r_{a_n}(\lambda)-\kappa\log\lambda.
+  \]
+
+  Then
+
+  \[
+  \log\ell(\lambda^n)=\log\ell(1)-\sum_{j=0}^{n-1}e_j.
+  \tag{18}
+  \]
+
+  Uniform slow variation on \([1,\lambda]\) shows that (17) is equivalent to convergence of the scalar series \(\sum_j e_j\) to a finite real number. Absolute summability is a useful sufficient condition; for example \(|e_n|\le Cn^{-1-\epsilon}\) would suffice. Mere \(e_n\to0\), which is all regular variation gives, does not suffice. This identifies a quantitative normalization estimate beyond proving a fixed limiting shape.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/normalization-flow.md#constant-amplitude-obstruction
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/normalization-flow.md#research-consequence
+relation_list:
+- type: use
+  target_id: base-normalization-two-ratio-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit/work/normalization-flow.md#constant-amplitude-obstruction
+  note: 本稿正则变化与矩传递。
+- type: assume
+  target_id: base-normalization-two-ratio-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit/work/normalization-flow.md#constant-amplitude-obstruction
+  note: 方差归一化场律完整收敛；有限正振幅条件未证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

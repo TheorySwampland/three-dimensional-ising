@@ -1,0 +1,27 @@
+id: u338-moving-zero-phase-stability
+kind: conclusion
+title: Moving-tail root-measure stability across lattice centers
+claim: Weight the normalized inverse-square roots by their zero-field variance contributions to obtain the probability measure Π_{L,c} on [0,K]. Then sup_{c,c′} W₁(Π_{L,c},Π_{L,c′}) ≤ C/[L sqrt(log L)] for L ≥ 2, with the same bound against the deterministic center average. The estimate includes variance mass that may escape toward normalized zero and concerns bare roots of order Γ_L². It does not prove convergence as the physical scale changes. For every a>0, uniformly over real centers and indices with max(λ_j(L,c),λ_j(L,c′))≥a, |λ_j(L,c)−λ_j(L,c′)|≤C_a/[L√log L] at sufficiently large real L (ZT33). Roots are ordered with multiplicity; no simplicity, separation or individual-root derivative is assumed. The statement concerns the bare moving tail after multiplication by Γ_L². Uniformly over real centers, |log(λ₁(L,c)/λ₁(L,c′))|≤C(log L)^{3/2}/L (ZT36), also for first zero heights with half the constant. Consequently the physical first-zero cocycle changes by at most the sum of its endpoint phase errors (ZT44), summable along geometric scales; consistent signed phase corrections telescope. Fixed-phase physical evolution remains uncontrolled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/moving-zero-tail-batch-08.md#4-a-complete-critical-window-root-measure-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/moving-zero-tail-batch-08.md#theorem-zt4-root-by-root-phase-stability-allowing-multiplicities
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/moving-zero-tail-batch-08.md#theorem-zt5-relative-first-zero-center-error
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-moving-zero-tail-batch-08.md
+relation_list:
+- type: use
+  target_id: u338-bounded-source-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/moving-zero-tail-batch-08.md#1-model-adopted-inputs-and-the-source-correction
+  note: 仅首零点相对界采用支持/方差根下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md#1-original-source-and-adopted-antecedent
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/moving-zero-tail-batch-08.md#1-model-adopted-inputs-and-the-source-correction
+  note: 采用既有根测度约定与中心均匀方差预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u335-b30-sharper-relative-cutoff
+kind: conclusion
+title: 重复切片支付两种完整后验预算的相对观测尾
+claim: B30.14 保留 CM 的 moving-source 源变化和记录变化，以原完整初始张量下界把两种预算平方根的相对误差界改为 83WQ³√W_tail/√(W₅ℬ_R)。指定立方体 L₃₀=⌈2R√(24log(2+R)+2log(C₃₀/η))⌉ 使误差一致≤η，将旧对数系数27改为24，阶仍为 R√log R。complete-budget 与这一 cube-family 的等价问法保留，未知预算和 PF 任意有限窗口 supremum 仍未支付。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-30.md#6-新短证明-b用重复切片支付已有观测尾预算
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-30.md#8-原始缺口与下一步
+relation_list:
+- type: use
+  target_id: u335-cm-relative-observation-cutoff
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-30.md#6-新短证明-b用重复切片支付已有观测尾预算
+  note: 由CM20/23实际moving-source与fixed-source张量尾误差重算。
+- type: use
+  target_id: u335-sl-repeated-slice-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-30.md#6-新短证明-b用重复切片支付已有观测尾预算
+  note: B30.14用SL完整重复slice初始张量下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,79 @@
+id: base2-thermal-noisy-reconstruction
+kind: conclusion
+title: Critical energy recovery from noisy observations
+claim: |-
+  Let \(P_c\) be the actual infinite-volume free critical Ising state on \(\mathbb Z^3\). Assume only
+  \[
+   G_c(z)\le C(1+|z|)^{-p},
+   \qquad 1<p<\frac32,
+   \qquad \chi_N=N^{3-p}.
+   \tag{5}
+  \]
+  For a signed profile \(|b_{N,e}|\le B\), supported on bonds with endpoints in one fixed macroscopic box \(I_N\), define the original critically centered energy
+  \[
+   E_N(b)=\frac1{\chi_N}\sum_{e=uv}b_{N,e}
+                   [\sigma_u\sigma_v-G_c(u-v)].
+   \tag{6}
+  \]
+  Use the complete record on \(I_N\) with common precision
+  \[
+   s_N=\frac{\alpha}{\chi_N},\qquad
+   Y_{N,i}=\sqrt{s_N}\,\sigma_i+\xi_i.
+   \tag{7}
+  \]
+  All selected energy endpoints are observed. The profile may depend on \(N\) and need not be smooth.
+
+  Thus (4) proves the quantitative bound
+  \[
+   \boxed{\quad
+   E_c\operatorname{Var}_c(E_N(b)\mid Y_N)
+   \le\frac{12}{\alpha\chi_N}\sum_e b_{N,e}^2
+   \le C\frac{N^p}{\alpha}.
+   \quad}
+   \tag{8}
+  \]
+  The first inequality is finite and remains valid for every \(\alpha>0\). The second constant depends only on the common profile bound and support box. The critical power assumption enters the later uniform exponential estimates; the algebraic comparison itself uses only the displayed normalization.
+
+  In particular, choose
+  \[
+   \alpha_N=N^pL_N,\qquad
+   L_N\longrightarrow\infty,\qquad
+   L_N=o(N^{3-2p}).
+   \tag{9}
+  \]
+  Then the residual energy variance is \(O(L_N^{-1})\), while each spin is observed with precision
+  \[
+   s_N=N^{2p-3}L_N\longrightarrow0.
+   \tag{10}
+  \]
+  For example \(L_N=\log(2+N)\) is permitted. Thus recovery does not require reliable decoding of individual spins.
+
+  At every allowed ferromagnetic thermal parameter, the full-minus-output Fisher information obeys the same energy-variance bound. Uniform exponential energy moments then allow one profile/parameter-independent critical posterior kernel to reconstruct the joint record and full spin marginal with TV error at most C|λ|√(N^p/α), on the stated small signed and fixed weakening intervals. Decaying m>3 profiles use finite records plus a tail error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction.md#critical-energy-recovery
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction.md#thermal-fisher-information
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction.md#complete-thermal-reconstruction
+- research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction.md#decaying-profile
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction-review.md
+relation_list:
+- type: use
+  target_id: base2-posterior-fkg-recovery
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction.md#critical-energy-recovery
+  note: 原式 (4) 给度数六的式 (8)、(11)。
+- type: use
+  target_id: base2-thermal-grid-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction.md#complete-thermal-reconstruction
+  note: 采用式 (12) 的一般指数似然投影估计，改在自旋/记录联合空间。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/thermal-noise-reconstruction.md#complete-thermal-reconstruction
+  note: 采用原能量指数矩与 m>3 随机尾估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

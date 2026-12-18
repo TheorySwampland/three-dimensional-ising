@@ -1,0 +1,25 @@
+id: u335-contact-slow-atom-criterion
+kind: conclusion
+title: 实际慢谱原子与偶键 Gaussian 化判据
+claim: 同稿实际 heat-bath 谱极限 ν 满足 κ−τ(T)=∫e^(−2Tλ)ν(dλ)，q∞=ν({0})。原场平方 UI 等价于慢残余平方 UI；若 q∞=0 则原偶键场全尺度 Gaussian law、二阶矩收敛和平方 UI 闭合。该原子未排除，q∞>0 也不证明残余非 Gaussian 或 UI 失败，高阶原矩另需控制。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#8-剩余慢场与二阶-ui-的准确缺口
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-law-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#62-完整实尺度的确定慢对角
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#8-剩余慢场与二阶-ui-的准确缺口
+  note: 采用原配置精确分拆及 Gaussian 减项平方 UI。
+- type: assume
+  target_id: u335-gap-slow-spectral-zero-atom
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#8-剩余慢场与二阶-ui-的准确缺口
+  note: 实际谱测度无零原子为 Gaussian 化的额外条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

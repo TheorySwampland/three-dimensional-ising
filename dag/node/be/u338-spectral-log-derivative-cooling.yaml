@@ -1,0 +1,26 @@
+id: u338-spectral-log-derivative-cooling
+kind: conclusion
+title: Every fixed spectral logarithmic derivative survives cooling
+claim: Set β_N=β_c−h_N, λ_N=N^{−2}, ε_N=h_NS_c(N^{−2})→0 and ζ_N=ε_N^{1/8}+S_c(N^{−2})^{−1}. For every fixed n≥1, the actual spectral moments differ by at most C_nζ_N[1+log(1/ζ_N)]^{2n}; for every fixed k≥1 the same bound with exponent 2k controls D^k log S_{β_N}(λ_N)−D^k log S_c(λ_N), D=λ∂_λ (SJ14–15). Every differentiation holds the endpoint temperature fixed. The extra temperature-response term of a varying schedule (SJ20) is not controlled, and no limiting critical shape or amplitude is selected.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-jet-transfer-batch-15.md#3-a-paid-transfer-at-every-fixed-derivative-order
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-jet-transfer-batch-15.md#4-what-is-not-transferred-for-free
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spectral-jet-transfer-batch-15.md
+relation_list:
+- type: use
+  target_id: u338-stieltjes-fixed-moment-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-jet-transfer-batch-15.md#3-a-paid-transfer-at-every-fixed-derivative-order
+  note: Theorem 2 applies Theorem 1 to the actual probability transforms.
+- type: use
+  target_id: u338-canonical-axis-cooling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-jet-transfer-batch-15.md#3-a-paid-transfer-at-every-fixed-derivative-order
+  note: SJ16 explicitly adopts AX21 on q∈[1,2].
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

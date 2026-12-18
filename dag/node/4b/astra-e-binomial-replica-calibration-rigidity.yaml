@@ -1,0 +1,22 @@
+id: astra-e-binomial-replica-calibration-rigidity
+kind: conclusion
+title: The full squared identity makes the parity-supported binomial calibration rigid
+claim: For n independent unit fair spins, the genuine squared remainder identity is E f_remainder(z)²=cosh(z)^(2n−2). Any probability mixture of symmetric candidate laws supported on {−r,−r+2,…,r}, r=n−1, satisfying this identity consists almost surely of the r-spin fair binomial law. The support/parity restriction is essential; no arbitrary-weight classification is asserted. The already excluded coefficient-reset process instead has squared average one at s0=π√n/2 where the genuine right side is zero.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md#5-a-rigid-calibration-and-the-inadmissible-reset
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md#7-verification-and-scope
+  note: Source reports full Laurent coefficient comparisons between independent spin laws and an unchanged untruncated current oracle, exact gcd/leading-derivative checks and signed imaginary phases. Exploratory floating LP is explicitly excluded from theorem evidence; no independent review is claimed.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md#5-a-rigid-calibration-and-the-inadmissible-reset
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md#5-a-rigid-calibration-and-the-inadmissible-reset
+  note: Excludes the already rejected coefficient-reset process as a genuine deletion kernel via its all-frequency square identity; it does not prove an improved horizon.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

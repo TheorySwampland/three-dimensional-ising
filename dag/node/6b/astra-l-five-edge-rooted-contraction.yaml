@@ -1,0 +1,26 @@
+id: astra-l-five-edge-rooted-contraction
+kind: conclusion
+title: Five-edge rooted cumulant contraction
+claim: For a finite connected tensor contraction multigraph with exactly five internal edges, two degree-one external leaves labelled σ_k and X, and positive even internal degrees with at most one external leaf per internal vertex, FEC12 gives 0≤T(G)≤(∏_a c_deg(a))vᵀA⁴f. The constants are c_2=1, c_4=2, c_6=18, c_8=296 and c_10=8768. The contraction estimate gives 0≤Δ⁴Φ_k(0)≤73368F_k and expected complete fourth deletion jet at most 73368 under the original root and pair laws. This historical result alone did not pay the opposite signed remainder needed for the fifth occupation moment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/five-edge-rooted-cumulant-contraction.md#3-five-edge-contraction-graphs
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/five-edge-rooted-cumulant-contraction.md#5-what-has-been-paid-in-the-original-current-identity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p69-five-edge-rooted-cumulant-contraction.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-matching-sixth-ursell-and-initial-fourth-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/five-edge-rooted-cumulant-contraction.md#3-five-edge-contraction-graphs
+  note: FEC8 与两 sixth 顶点步骤明确采用 FM6 的直接三复制 fixed-matching 常数，未采用更强 clock 版本。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-fourth-moment.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/five-edge-rooted-cumulant-contraction.md#3-five-edge-contraction-graphs
+  note: FEC7、§3.1 明确采用 QFM 的第四顶点 splitting 与连通 parity 结构。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

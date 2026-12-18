@@ -1,0 +1,22 @@
+id: u333-fq-local-dilution-row-certificate
+kind: conclusion
+title: Explicit response-to-row optimization gives an original Binder certificate
+claim: On a finite zero-field ferromagnet retain four nonnegative sources with pairwise disjoint supports, D=−κ(M₁,M₂,M₃,M₄), and the original WD1 coefficients a_e=(K_e/2)[F₁(u)F₂(u)+F₁(v)F₂(v)]Cov(M₃M₄,σ_uσ_v). Let s=(b+bᵀ)/2 be the stated nonnegative propagator-cost matrix and r_e=Σ_fs_ef. Define Ψ(a,r)=a²/(2r) for0≤a≤2r,r>0;2a−2r for a≥2r,r>0; and2a for r=0. Then D≥Σ_eΨ(a_e,r_e), dominating the fully optimized uniform-dilution certificate (WD6–WD8). For w≥Σ_iw_i, δ_w≥12V_w^−2Σ_eΨ(a_e,r_e) (WD9). No PSD or inverse of s is assumed; deterministic lower a and upper r replacements remain valid. Fixed finite sources/windows pass through free exhaustion before scaling.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-dilution-local-budget.md#3-explicit-local-optimization-with-no-inverse-matrix-assumption
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weighted-dilution-local-budget.md
+  note: The review’s source-unit correction and later CA1 priority clarification are incorporated in the adopted author text; WD3 is not assigned new priority.
+relation_list:
+- type: use
+  target_id: defect-weighted-dilution-rounding
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-dilution-local-budget.md#2-independent-nonuniform-dilution
+  note: WD3 is credited reuse of the earlier stronger endpoint-maximum variable-amplitude inequality; the separable row optimization is new.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

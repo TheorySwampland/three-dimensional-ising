@@ -1,0 +1,21 @@
+id: astra-e-colored-fragment-all-moment-error
+kind: conclusion
+title: Every fixed mixed moment has an almost-linear capture error
+claim: Let A_j=(2j−1)!! and Θ_k(e)=inf_{p≥k}A_p^((k−1)/(p−1))e^((p−k)/(p−1)), Θ_k(0)=0. For 2k probes |h_j,i|≤B_jw_i, choosing either replica in each factor, the normalized original/reconstructed mixed-moment difference is at most (∏B_j)kA_kΘ_k(ε). At k=1 it is at most (∏B_j)ε; odd degrees vanish. For fixed k≥2, Θ_k(e)≤exp(1)e[2(k+1)(1+log(1/e))]^(k−1). All ordered tuples and repeated labels are retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#3-all-mixed-moments-an-almost-linear-error-in-epsilon
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#6-evidence-and-sources
+  note: Exact integer colored-geometry and independent replica/Bernoulli constructions, inheritance couplings on selected partitions, and sign/parity sums verify finite mixed moments with repeated sites and tau factors; finite Holder checks do not certify all-order or infinite-volume claims.
+relation_list:
+- type: use
+  target_id: astra-e-colored-fk-source-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md#3-all-mixed-moments-an-almost-linear-error-in-epsilon
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

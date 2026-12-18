@@ -1,0 +1,25 @@
+id: u337-e-vanishing-row-tilt-obstruction
+kind: conclusion
+title: Vanishing row-norm critical tilt and separation of standardized laws
+claim: For d∈{3,4}, the critical free Ising Gaussian source w_N(x)=e^(−|x|²/(2N²)) defines the tilted law dν_N/dμ_d∝e^{M_N²/(2v_N)}. Its added ferromagnetic interaction ΔJ_{xy}=w_N(x)w_N(y)/v_N has row norm ≤W_N/v_N→0 along all real N→∞, while the changed-law standardized deficit is at least 12/25. Along any sequence with original deficit D_N→0, liminf W_2(P_N,Q_N)≥3/(25√15) and liminf||P_N−Q_N||_TV≥12/21875. This separation is unconditional along positive integer scales in d=4 and conditional in d=3.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/row-norm-tilt.md#1-statement-in-the-original-critical-states
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-row-norm-tilt.md
+relation_list:
+- type: use
+  target_id: u337-e-critical-tilt-floor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/row-norm-tilt.md#1-statement-in-the-original-critical-states
+  note: 使用 LYS5 及完整 ℓ¹ 源通过。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md#2-a-smoothed-susceptibility-has-bounded-logarithmic-increments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/row-norm-tilt.md#1-statement-in-the-original-critical-states
+  note: 采用 Gaussian 方差/权重卷积以付 row norm。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u334-double-current-bernoulli-support
+kind: conclusion
+title: Independent Bernoulli support in an arbitrary double current
+claim: On a finite graph, for any product of two random-current measures with admissible fixed source sets, supp(n₁+n₂) has the law η₁∪η₂∪B_q, where η_i are the parity subgraphs and B_q is independent Bernoulli bond percolation with q_e=tanh²K_e, independent of both parities. This gives path lower bounds; combining the source-cluster seed with two-point GKS yields D≥max{G_ab²,G_cd²}, which need not stay positive at fixed macroscopic pair ratio.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-fusion.md#5-general-path-bound-from-double-current-parity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-fusion.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-fusion.md#5-general-path-bound-from-double-current-parity
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

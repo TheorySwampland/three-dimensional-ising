@@ -1,0 +1,22 @@
+id: defect-source-transport-annulus-ceiling
+kind: conclusion
+title: Full-correlator source transport alone cannot force superlinear annulus mass
+claim: For the same separated annulus, h_R(z)=max_{x∈S_R}G(z,x) obeys every exact two-sided GKS source-transport inequality h_R(y)≥G(y,z)h_R(z), has source normalizer ∑w₁,Rh_R=W_R, and satisfies F_Rh_R≤W_R. It retains the radial convolution, endpoint-spread and covariance constraints, yet ∑_{z∈Ω_R}F_R(z)h_R(z)/W_R≤CR. The eliminated source-transport certificate itself has the same linear ceiling. This is a witness for the listed scalar constraints, not an upper bound on the actual three-probe deficit profile or actual conditional occupation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/radial-shell-occupation.md#explicit-transport-witness
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/radial-shell-occupation-review.md
+  note: Passed path count, scalar witness, source normalization, product certificate and finite-box limit scope.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/radial-shell-occupation.md#what-the-shifted-seed-transfers-directly
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/radial-shell-occupation.md#explicit-transport-witness
+  note: Deriving a superlinear exterior shifted-seed lower bound from nonnegativity, the exact normalizer, GKS source transport, radial convolution and existing covariance estimates alone.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

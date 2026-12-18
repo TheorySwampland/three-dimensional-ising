@@ -1,0 +1,21 @@
+id: base3-angular-posterior-quadratic
+kind: conclusion
+title: Quadratic information growth from one fixed defect
+claim: 'Assume the compactified Riesz-covariance candidate has full-law Euclidean and scale covariance, and fix ε>0. Exactly one alternative holds: I_L=0 for every L if the law is conformally invariant; otherwise I_L≥cL² for all sufficiently large L. Thus liminf_{L→∞}L^(−2)limsup_{a→0}I_{a,L}=0 suffices for conformity. No ergodicity or OS assumption is needed; the required subquadratic bound remains unproved for the target model.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#a-quadratic-lower-bound-from-one-fixed-defect
+topic_list:
+- conformal
+relation_list:
+- type: use
+  target_id: base3-conformal-rigidity-information
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#a-quadratic-lower-bound-from-one-fixed-defect
+  note: 加强前稿仅零或发散的判据。
+- type: use
+  target_id: base3-spherical-ward-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#a-quadratic-lower-bound-from-one-fixed-defect
+  note: 采用单个固定 annular Ward witness，使用 dilation amplification。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

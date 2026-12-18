@@ -1,0 +1,24 @@
+id: u338-two-temperature-field-coupling
+kind: conclusion
+title: One envelope couples all dominated signed sources across temperatures
+claim: On a finite free graph with zero external field and coupling arrays 0 ≤ J_e^- ≤ J_e^+ < ∞, the source-dependent color coupling has the exact two Ising marginals. Its error kernel within each coarse FK cluster is positive semidefinite and entrywise nonnegative. A single nonnegative envelope r yields E|Σ_xw_x(σ_x^+−σ_x^−)|² ≤ V_+(r)−V_−(r) simultaneously for every |w| ≤ r. The envelope magnetization is a martingale and attains equality in this cost. The same coupling gives the Hilbert-valued inequality when ||v_x|| ≤ r_x. For 0≤β_-≤β_+≤β_c and one nonnegative ℓ¹ envelope r, a subsequential finite-free-box coupling has exactly the prescribed infinite Ising marginals and simultaneously preserves the scalar/Hilbert error bounds for every array dominated by r. Uniform absolute series passage also preserves the envelope magnetization martingale. No new subsequence is needed per probe and no assumption about infinite critical FK cluster size enters; general signed fields are not claimed to form a martingale. The original two-temperature coupling satisfies E||Phihat_N^+−Phihat_N^-||_{E₅}²≤Cmin(1,√(hχ_floor N)), hence quadratic Wasserstein distance ≤Cmin(1,(hχ_floor N)^{1/4}) (TC20–21). E₅ embeds continuously into strong S′. Both marginals retain the same critical Gaussian normalizer, and all fixed Schwartz moments transfer as h_Nχ_N→0. This compares true fields without asserting convergence of either one. Keep one actual cooled temperature fixed on L=Ne^t, 0≤t≤T. The same coupling and common envelope control the complete C^k path in E_{k+6}, with squared norm error O_{k,T}(min(1,√(hχ_N))) (TC24–26). It also transfers all fixed joint field/velocity moments and compact-complex generating functions with fixed derivatives. No temperature derivative or between-physical-scale contraction is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-field-coupling-batch-13.md#2-a-positive-error-kernel-and-the-envelope-martingale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-field-coupling-batch-13.md#3-passage-to-the-prescribed-infinite-free-states
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-field-coupling-batch-13.md#5-a-whole-field-wasserstein-estimate-in-a-strong-distribution-norm
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-field-coupling-batch-13.md#6-the-same-spin-coupling-controls-a-whole-dilation-interval
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-thermal-field-coupling-batch-13.md
+relation_list:
+- type: use
+  target_id: u338-actual-susceptibility-cooling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-field-coupling-batch-13.md#4-the-actual-homogeneous-cooling-estimate-used-in-the-composition
+  note: 仅组合的尺度消失结论调用 HC 实际方差损失。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

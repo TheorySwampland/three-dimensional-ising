@@ -1,0 +1,22 @@
+id: astra-e-squared-noise-sharpness
+kind: conclusion
+title: Squared bond opening is depth-uniformly optimal
+claim: For a homogeneous path of length L and tangent t∈(0,1), observe only endpoint overlaps with target (X₀+X_L)². Any independent homogeneous bond comparator with a prefactor bounded uniformly in L must use opening probability p(t)≥t². The exact matched two-pin information satisfies K=(1+g²)J, g=t^L. The smaller reliability from full edge observation cannot be substituted into partial-vertex comparisons.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#2-squared-edge-opening-probabilities-are-depth-uniformly-optimal
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md
+  note: Finite exact checks; the all-length conclusion uses the displayed formulas.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#2-squared-edge-opening-probabilities-are-depth-uniformly-optimal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/noise-percolation-sharpness.md#2-squared-edge-opening-probabilities-are-depth-uniformly-optimal
+  note: Rules out any depth-uniform independent homogeneous bond comparator with p(t)<t² and bounded prefactor for partial endpoint observations, including substitution of the smaller full-edge-observation reliability.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

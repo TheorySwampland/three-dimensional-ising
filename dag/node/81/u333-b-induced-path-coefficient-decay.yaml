@@ -1,0 +1,25 @@
+id: u333-b-induced-path-coefficient-decay
+kind: conclusion
+title: Long induced path roots contribute a vanishing original whole-pool coefficient
+claim: For the analytic path sector of the unchanged original whole-pool coefficient and every stipulated deterministic pool gate, including no gate, BPT27 gives $|\mathcal J_{\ge h}^{\Lambda,\mathrm{path}}|\le2BW^3S_h(\rho_*)/(\lambda V)$. With the exact Gaussian source and all real $R\ge1$, choose fixed $A>6/|\log\rho_*|$ and $h_R=\lceil A\log(2+R)\rceil$. Then $|\mathcal J_{R,\ge h_R}^{\Lambda_R,\mathrm{path}}|=O(BR^6(h_R+1)^2\rho_*^{h_R})\to0$ for fixed $B$ (BPT29). A varying $B_R$ remains in the displayed product; normalized decay requires the actual positive mass and a uniform conclusion needs $m_R\ge m_0>0$. The latent path indicator supplies no new observer information and is not declared admissible for parity padding.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#9-the-absolute-contribution-to-the-original-whole-pool-coefficient
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/bpt/reviewer/complete-independent-review.md#1-verdict-and-exact-object
+relation_list:
+- type: use
+  target_id: u333-b-induced-path-root-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#9-the-absolute-contribution-to-the-original-whole-pool-coefficient
+  note: BPT27 uses the original path probability BPT25.
+- type: rule_out
+  target_id: u333-b-joint-surviving-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#10-what-is-new-what-is-inherited-and-what-is-still-missing
+  note: Roots whose entire induced lattice graph is a path of at least the BPT29 logarithmic threshold cannot carry a nondecaying whole-pool coefficient at fixed B; branching trees and cyclic roots are not excluded.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

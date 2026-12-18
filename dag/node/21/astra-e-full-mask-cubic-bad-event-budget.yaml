@@ -1,0 +1,21 @@
+id: astra-e-full-mask-cubic-bad-event-budget
+kind: conclusion
+title: The entire bad mask has o(α³) probability at every small strength
+claim: For the prescribed critical free law, w_x=exp(−|x|²/(2N²)), W_N=Σw_x, λ_N=Σw_xG(x), and independent mask π_x=(αw_x/λ_N)/(1+αw_x/λ_N). Retain W_N≤CN³, λ_N≥cN^(4/3), G*w≤λ_N, G(x)≤K/(1+||x||∞) and off-diagonal G≤1−η. For the full selected-row event G_q0 with q₀=1−η/2 and L=⌈N^(1/12)⌉, P(G_q0^c)≤Cα³ε_N, where ε_N=W_NL⁶/λ_N³+(W_NL²/λ_N)exp(−cL)≤C[N^(−1/2)+N^(11/6)exp(−cN^(1/12))]→0. The estimate holds uniformly for every 0<α≤α₀ and every finite window using the original covariance and mask; empty masks are good.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md#3-the-full-bad-mask-probability-has-cubic-strength
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-full-mask-far-row-factorial-budget.md
+  note: Independent non-author review passes FB1–FB14 on the matching frozen manuscript, with the original mask, hypotheses and ordered limits. It does not approve removal of the separate good-mask α²N/λ term or a complete nonlinear-posterior bound.
+relation_list:
+- type: use
+  target_id: astra-e-full-mask-far-row-factorial-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md#3-the-full-bad-mask-probability-has-cubic-strength
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

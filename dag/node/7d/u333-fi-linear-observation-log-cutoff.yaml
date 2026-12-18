@@ -1,0 +1,25 @@
+id: u333-fi-linear-observation-log-cutoff
+kind: conclusion
+title: The logarithmic observation cutoff for the complete microscopic linear predictor
+claim: For the complete nonlinear energy $D_{a,N}$ and retained response integral $I_{a,N}(T)$, the uniform finite-box estimate is $0\le D_{a,N}-I_{a,N}(T)\le C_f(a^{p-2}e^{-T/8}+1/T)$. For fixed $\varepsilon>0$, taking $T_a=8(2-p+\varepsilon)\log(1/a)$ gives a tail at most $C_{f,\varepsilon}(a^\varepsilon+1/\log(1/a))\to0$, uniformly in every sufficiently large finite box at fixed $a$. This supplies a cutoff for the exact growing-support optimal regression coefficients. The statement uses limits of finite integrals and does not exchange the time integral with the outer-volume limit. The bound assumes only the original critical two-point power upper bound with $1<p<2$ for a fixed smooth bulk source separated from the plane. LCF2 pays the tail by the $\ell^2$ norm of the complete regression coefficients, which may grow with the outer box.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md#3-the-logarithmic-cutoff-and-its-limit-order
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-prediction-observation-cutoff.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md#source-record
+  note: 有限观察恒等式与单点指数时间尾。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-prediction-observation-cutoff.md#source-record
+  note: LP10 的 covariance coercivity 与完整外盒能量通行。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,35 @@
+id: u337-h2-field-only-wired
+kind: conclusion
+title: The H2 field-only wired exponent
+claim: Under H2, or the stated two-point envelope, in the strict window 9/14<Delta<3/4, the field-only theorem yields a_R<=C_Delta R^(-p_Delta), p_Delta=(14Delta-9)/(4Delta), for every real R>=1. This strictly improves the exponent of RWB037 but is weaker than the already established boundary-magnetization exponent (14Delta-9)/(5-4Delta). No positive power for Delta<=9/14 or endpoint statement at Delta=3/4 is claimed by this corollary.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md#7-the-h2-application-and-the-stronger-existing-conditional-rate
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-field-driven-wired-boundary-rate.md
+relation_list:
+- type: use
+  target_id: u337-field-only-wired-rate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md#7-the-h2-application-and-the-stronger-existing-conditional-rate
+  note: 代入 CWR 的磁化指数，不用其易感率结论。
+- type: use
+  target_id: u337-m-conditional-wired-rate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md#7-the-h2-application-and-the-stronger-existing-conditional-rate
+  note: 采用 CWR021 §§4–5 的原磁场幂指数。
+- type: refer
+  target_id: u337-wired-h2-renormalized
+  note: 显式比较自身先前条件率。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md
+  note: FWB38–39 明确给原 unit 更强同前提率及不同额外长度输入。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/field-driven-wired-boundary-rate.md#7-the-h2-application-and-the-stronger-existing-conditional-rate
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

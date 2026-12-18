@@ -1,0 +1,50 @@
+id: base2-cooled-block-inverse-bubble
+kind: conclusion
+title: One-level limit
+claim: |-
+  Let \(X_A\) have the probability density
+
+  \[
+  \nu_A(dx)=\frac{e^{-x^4/12-Ax^2/2}}{\int_{\mathbb R}e^{-y^4/12-Ay^2/2}\,dy}\,dx,
+  \qquad
+  q_A=\mathbb E X_A^2,\qquad
+  k_A=\frac{3q_A^2-\mathbb E X_A^4}{2}.
+  \tag{4}
+  \]
+
+  For a fixed base \(H\) satisfying (1), and fixed \(A\ge0\), the quantities of \(T_{n,A}(H)\) obey
+
+  \[
+  \begin{aligned}
+  \frac{V_n}{n^{3/2}}&\longrightarrow\frac{q_AV^2}{\sqrt\kappa},\\
+  \frac{\kappa_n}{n^3}&\longrightarrow\frac{k_AV^4}{\kappa},\\
+  B_n&\longrightarrow B+\frac{q_A^2V^4}{m^3\kappa}.
+  \end{aligned}
+  \tag{5}
+  \]
+
+  Consequently
+
+  \[
+  \boxed{\lim_{n\to\infty}R\bigl(T_{n,A}(H)\bigr)
+  =a_A R(H)+b_A,\qquad
+  a_A=\frac{k_A}{q_A^4},\qquad b_A=\frac{k_A}{q_A^2}.}
+  \tag{6}
+  \]
+
+  If \(k_A>0\), then \(\kappa_n>0\) for every sufficiently large \(n\), so such a finite output can be used as the next base. All limits in (5)–(6) keep the entire base block and \(A\) fixed.
+
+  The cooling limit and successive finite-block construction make the original inverse-bubble ratio κ/[fᵀ(G∘G)^(−1)f] approach 1/3 in actual finite vertex-transitive ferromagnets with uniform positive source. Consequently no universal coefficient strictly greater than 1/3 can hold over that class. This does not prove a universal coefficient 1/3 and gives neither a bounded-degree nor a cubic-lattice counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md#one-level-limit
+- research/critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md#cooling-limit-and-coefficient-one-third
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

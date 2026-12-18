@@ -1,0 +1,72 @@
+id: base-exact-source-background-likelihood
+kind: conclusion
+title: Exact component background and likelihood
+claim: |-
+  Conditional on \(C\), the two outside currents are independent sourceless currents on \(H\setminus C\), independent of the internal source geometry. Under fair coloring, the internal geometry is invisible: there is one fair color on all of \(C\), together with the original overlap field of the deleted graph on its complement.
+
+  For a baseline comparison, sample two sourceless currents on \(H\), and independently choose a root with probability
+  \(\alpha_x=w_xF_x/v\). Let \(C\) be its component. Denote this augmented baseline law by \(\mathbb P\). It satisfies
+
+  \[
+  \mathbb P(C)
+  =\frac{Z_{H\setminus C}^2}{Z_H^2}\,
+  \mathcal K_C^\varnothing\,\alpha(C),
+  \qquad \alpha(C)=\frac1v\sum_{x\in C}w_xF_x.
+  \tag{24}
+  \]
+
+  The added root does not change the unmarked overlap law. The source and baseline component laws have likelihood ratio
+
+  \[
+  \boxed{\quad
+  \mathcal L_w(C)=
+  \frac{\sum_{x,y\in C}w_xw_y\mathcal K_C^{xy}}
+  {\mathcal K_C^\varnothing\sum_{x\in C}w_xF_x},
+  \qquad \mathbb E_{\mathbb P}\mathcal L_w(C)=1.
+  \quad}
+  \tag{25}
+  \]
+
+  Fix an observed vertex set \(D_0\subset V(H)\), a noise level \(t>0\), and independent standard Gaussian variables \(Z_z\). Given \(C\), both baseline and even source observations use the same kernel
+
+  \[
+  Y_z=\sqrt t\left[\varepsilon\mathbf1_{\{z\in C\}}
+  +\rho_z^{H\setminus C}\mathbf1_{\{z\notin C\}}\right]+Z_z,
+  \qquad z\in D_0,
+  \tag{26}
+  \]
+
+  where \(\varepsilon\) is fair and independent, and \(\rho^{H\setminus C}\) is the overlap of two independent Ising replicas in the deleted graph. For \(\mathbb Q^\pm\), replace \(\varepsilon\) by \(\pm1\). The mixture over \(C\) differs between (23) and (24); the conditional kernel does not.
+
+  Let \(E=(M^2+M'^2)/2\), and let \(P_Y\) be the baseline observation law. The normalized even source density consequently has the two exact representations
+
+  \[
+  \boxed{\quad
+  r_E(Y)=\mathbb E[E/v\mid Y]
+  =\mathbb E_{\mathbb P}[\mathcal L_w(C)\mid Y],
+  \qquad
+  \frac{\operatorname{Var}\mathbb E[E\mid Y]}{v^2}
+  =\|r_E-1\|_{L^2(P_Y)}^2.
+  \quad}
+  \tag{27}
+  \]
+
+  This comparison preserves the full microscopic observation. It assumes no independent insertion, monotone component coupling, or limiting sufficiency assertion. In the exact two-replica source mixture, E=(M²+M′²)/2, v=EM² and r_E=E[E/v|Y] satisfy E r_E³≤6. A discarded source-component event of Q-mass δ has output density 0≤b≤r_E with ||b||₁=δ, hence ||b||²₂≤√(6δ). On the selected scales, a logarithmic potential cutoff L(τ) makes δ=O(τ^{12}); the retained centered mixture then approximates √Var(E[E|Y])/v in L² norm within O(τ³), uniformly in the stated source and free-subgraph scope. No smallness of the retained mixture is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#exact-component-background
+- research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#actual-source-truncation
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#scope-and-review
+relation_list:
+- type: use
+  target_id: base-selected-source-green-potential
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-occupation.md#actual-source-truncation
+  note: 用指数尾选择势截断。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

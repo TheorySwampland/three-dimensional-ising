@@ -1,0 +1,21 @@
+id: astra-e-local-bond-response-collapse-bound
+kind: conclusion
+title: A vanishing fourth defect suppresses the original local bond efficiency
+claim: Set Q_*=16k_*²BA. Optimizing the repaired finite bound at p=min{1,ℰ/Q_*} gives D₄≥D_site+ℰ²/Q_* when ℰ≤Q_* and D_site+2ℰ−Q_* otherwise (18). For R_src=A/(BV²), γ=ℰ/(k_*A)∈[0,2], an interior optimizer gives D₄/V²≥D_site/V²+γ²R_src/16. In the stated fixed-amplitude selected regime with B_N→∞, a δ_N=D₄/(2V²)→0 sequence with R_src,N bounded below must have γ_N≤√(32δ_N/R_src,N)→0 (19–20). This is an original-law energy-response constraint with source coefficients fixed under differentiation, not evaluation of a continuum energy insertion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-bond-response.md#5-optimization-derandomization-and-the-remaining-critical-premise
+topic_list:
+- thermal
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-sparse-bonds.md
+relation_list:
+- type: use
+  target_id: astra-e-repaired-sparse-bond-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-bond-response.md#5-optimization-derandomization-and-the-remaining-critical-premise
+  note: The displayed optimization and selected-scale consequence use the same finite constant16 inequality.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

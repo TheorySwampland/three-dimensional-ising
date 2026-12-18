@@ -1,0 +1,24 @@
+id: u332-specified-pendant-family-tail
+kind: conclusion
+title: A uniform geometric tail for a specified two-pendant-arm family
+claim: 'Let (H_j) be a finite or countable family of distinct translation orbits of admissible cores. For each core and each L, specify at most one admissible pair of arms, producing S_(j,L). For every integer ell>=1, PAT7 gives Q{[C_0] in {[S_(j,L)]: j, L>=ell}} <= min(1,C_*q_c^(2ell)/(1-q_c^2)), uniformly for 0<beta<beta_c. Output orbits need not be distinct. A single prescribed length L_j>=ell per core has the sharper bound C_*q_c^(2ell); arbitrary attachment choices require their actual multiplicity. No implication from small theta_S to membership in this family is proved, so this is not a general theta lower-tail estimate or an annealed maximum-row bound.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pendant-arm-orbit-probability-bound.md#4-summing-a-specified-family-with-its-multiplicity-exposed
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pendant-arm-orbit-probability-bound.md#5-what-is-and-is-not-learned
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pendant-arm-orbit-probability-bound.md#complete-actual-independent-report
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pendant-arm-orbit-probability-bound.md#actual-author-reception
+  note: The complete conditional independent review covers PAT7, countable summation, multiplicity restrictions and the single-length example, conditional on the stated RRT143/ARM143 premises; it adds no independent vote on those premises.
+relation_list:
+- type: use
+  target_id: u332-pendant-arm-orbit-probability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pendant-arm-orbit-probability-bound.md#4-summing-a-specified-family-with-its-multiplicity-exposed
+  note: PAT7 sums the uniform orbit-probability bound, using sum_j p_beta([H_j])<=1 and the geometric sum over L>=ell.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

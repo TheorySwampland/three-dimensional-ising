@@ -1,0 +1,19 @@
+id: u332-l-bounded-amplitude-finite-drift-nonconvergence
+kind: conclusion
+title: Bounded pure amplitude and finite drift energy still need not give amplitude convergence
+claim: The scratch construction fixes 1<p<3/2 and 0<ε<1/2 and produces a stationary cubic-symmetric lattice Gaussian covariance with G(0)=1, positive massive nearest-neighbor Green mixture, the stated coordinate/diagonal covariance reflection positivities, infrared upper envelope and G(x) comparable to (1+|x|)^(−p). Its completely monotone axial interpolation Q has P(t)=−d_t log Q(e^t)→p, ∫|P−p|²dt<∞ and ∫|P′|dt<∞, but A(t)=e^(pt)Q(e^t) has liminf A=A₀(1−ε)<A₀(1+ε)=limsup A. A bounded slowly varying correction gives the unique normalized Riesz limit; no constant-times-power normalization gives a nonzero full limit. This is a covariance-level diagnostic, not an Ising Gibbs-state counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch85-normalization-attempt.md#statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch85-normalization-attempt.md#assessment
+topic_list:
+- obstruction
+verification:
+  status: no_check
+  note: Complete scratch candidate derivation explicitly not independently reviewed; it is retained only as the stated stronger normalization diagnostic.
+relation_list:
+- type: refer
+  target_id: u332-e-massive-green-ratio-boundary
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

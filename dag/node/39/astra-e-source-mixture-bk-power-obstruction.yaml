@@ -1,0 +1,22 @@
+id: astra-e-source-mixture-bk-power-obstruction
+kind: conclusion
+title: The conditional cut tail cannot use the globally averaged defect power
+claim: For a homogeneous square with tanh K=1/3 and unit source, δ₀=503/800 and the physical two-optional-path sector is r₁,₀=99/102400. For n disjoint copies with the same summed source, δ=δ₀/n and r₁=r₁,₀/n; at n=409, r₁>δ². This exact bounded-degree fixed-coupling source mixture rejects replacing the conditional shared-base moment by δ^(m+1). It does not refute conditional BK or a special connected critical estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#5-rigorous-tail-certificates-conditional-on-the-frozen-base
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#verification-and-scope
+  note: Independent connected-cut/disconnected-insertion enumeration, integer max-flow, harmonic solves and bridge lists verify the cut identities. Nine physical models compare source-parity, total-current and spin cumulants. Conditional BK is an attributed theorem, not certified by these finite examples.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#5-rigorous-tail-certificates-conditional-on-the-frozen-base
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/optimal-cut-allocation.md#5-rigorous-tail-certificates-conditional-on-the-frozen-base
+  note: Replacing E[1_A≠D θ_B^(m+1)] by the power of the global physical source-averaged meeting probability.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

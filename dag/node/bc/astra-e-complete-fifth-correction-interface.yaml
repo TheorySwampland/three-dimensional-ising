@@ -1,0 +1,33 @@
+id: astra-e-complete-fifth-correction-interface
+kind: conclusion
+title: The complete fifth-layer budget retains the correlated cubic correction
+claim: Let C₅=E[1_good||H₃₅ᵀS₃^(−1)r₃||²]. The actual response satisfies R₅≤2B_direct+2C₅, where B_direct is the FS17 right side. The complete degree-five improvement over degree three is at most Cα³ε_NV_X+2c^(−5)(B_direct+C₅), charging bad masks once. Moreover the maskwise correction is at most ||S₃^(−1/2)H₃₅||op² times the actual cubic gain. These factors are correlated; separate expectations cannot be multiplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#6-the-exact-remaining-correction-and-a-sufficient-fifth-layer-interface
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-residual-six-point-budget.md#10-final-scope-decision
+  note: FS1–FS24 at frozen SHA256 61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0, matching current bytes; finite normal ordering, signed-source contraction, complete-mask bookkeeping, and direct-term budget.
+relation_list:
+- type: use
+  target_id: astra-e-direct-fifth-six-point-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#6-the-exact-remaining-correction-and-a-sufficient-fifth-layer-interface
+- type: use
+  target_id: u333-fa-all-degree-schur
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#6-the-exact-remaining-correction-and-a-sufficient-fifth-layer-interface
+  note: DS supplies the complete fifth-degree Schur lower bound.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#6-the-exact-remaining-correction-and-a-sufficient-fifth-layer-interface
+  note: FB pays the complete bad-mask contribution once.
+- type: use
+  target_id: astra-e-full-mask-residual-tail-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#6-the-exact-remaining-correction-and-a-sufficient-fifth-layer-interface
+  note: The source retains the AB6 complete forced-mask convention.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u339-exact-source-conditioning-noise
+kind: conclusion
+title: 精确单源条件化可保留微观热浴噪声
+claim: 任意固定ψ≥0光滑紧支，对几乎每个固定α，f=ψe^(α·u)在全部整数及一个余零实尺度集合中把所有正权自旋编码进M_N。于是原热浴B_N=-LM_N、C_N=E[B_N|M_N]的最优线性L²残差≈s_DΣw²，指定规范L¹和L²误差≈√χ_N→∞。这限制未平滑精确回归，不下界距Gaussian的Wasserstein距离；有限分辨率另需支付源值间距。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/local-source-drift.md#result-and-change-of-direction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-local-source-drift.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/local-source-drift.md#1-original-state-normalization-and-inherited-score-facts
+  note: 采用已有DLR得分协方差、强制性与指数矩，不重新登记为本unit新结果。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

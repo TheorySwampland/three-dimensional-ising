@@ -1,0 +1,25 @@
+id: u338-field-weighted-cut-pressure
+kind: conclusion
+title: Quantitative pressure limit with a varying source strength
+claim: For g_{L,c}(x) = exp(−|x−c|²/L²), define p_{L,c}(u) = p_full(u g_{L,c}) and P(u) = ∫φ(u exp(−|y|²))dy. For fixed sufficiently large R, real L ≥ 2, integer 1 ≤ r ≤ L and every u > 0, |L⁻³p_{L,c}(u)−P(u)| ≤ C_R[β_c M(u)²/r+uM(u)r/L]+C uM(u)exp(−R²/16). Constants are independent of u,L,r and are uniform over a fixed bounded set of centers. For a finite free ferromagnet and h≥0, 0≤p_{K¹}(h)−p_{K⁰}(h)≤∑_{xy}(K¹−K⁰)_{xy}m_{K¹,h}(x)m_{K¹,h}(y) whenever K⁰≤K¹ (FW4). Moreover m_{K,h}≤G_K*h (FW5). The estimate passes to the specified free state and actual box boundaries. It does not cover arbitrary signed conditioned fields. For every positive function u(L) with χ_eff(u(L))/L→0, χ_eff=M(u)/u, the original Gaussian-source pressure satisfies L^{-3}p_{L,c}(u(L))/P(u(L))→1 along all real L, uniformly over bounded centers (FW16–18). No continuity or monotonicity of u(L) is required. For example u=L^{-α}, 0<α<1, lies in the window; the proof keeps a mesoscopic r between χ_eff and L. The actual Gaussian source obeys χ_eff(u)≥[V_{L,c}/S_{L,c}]e^{-u²V_{L,c}/2} (FW24). Thus uniformly for 0<θ≤T, χ_eff(θ/Γ_L)≥c_Tχ_floor L and χ_eff(θ/Γ_L)/L≥c_TL^{1/3} (FW25–26). No sublinear r can satisfy the local-pressure scale separation there. This is a proved obstruction to that joint window, not merely an unverified premise. Cut all interblock edges at spacing r and use the product of the zero-field free block laws. For 0<θ≤T, p_r^blocks(θg/Γ_L)/p_full(θg/Γ_L)≤C_Tχ_r/χ_floor L (FW31), while p_full≥log(1+cθ²). Therefore whenever that ratio tends to zero, fixed nonzero θ has a positive limiting cutting loss. In particular r=o(L^{2/3}) suffices; r≤L^{2/3−δ} gives ratio O_T(L^{-2δ}). The operation changes the spin law. For the actual uniform-field free-volume pressure φ and magnetization M, every integer r≥1 obeys 0≤φ(u)−r^{−3}p^f_{B_r}(u)≤3β_cM(u)²/r. The uniform-field limit is not a summable-source tilt.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/field-weighted-cut-batch-06.md#4-a-relative-pressure-limit-for-joint-lu
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/field-weighted-cut-batch-06.md#1-the-finite-graph-edge-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/field-weighted-cut-batch-06.md#5-what-the-edge-budget-pays-for-a-normalized-gaussian
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/field-weighted-cut-batch-06.md#6-independent-free-blocks-really-lose-the-critical-pressure
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/field-weighted-cut-batch-06.md#3-uniform-field-magnetization-and-a-weighted-surface-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-field-weighted-cut-batch-06.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md#4-fixed-strength-thermodynamic-identification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/field-weighted-cut-batch-06.md#7-sources-checked-scope-and-remaining-input
+  note: 采用同一均匀场压力 φ 的既有固定裸强度热力学构造。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

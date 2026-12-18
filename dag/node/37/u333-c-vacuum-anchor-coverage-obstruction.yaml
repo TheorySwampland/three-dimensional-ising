@@ -1,0 +1,22 @@
+id: u333-c-vacuum-anchor-coverage-obstruction
+kind: conclusion
+title: A cubic theta graph forbids general vacuum-anchor coverage transfer
+claim: Use the nine edges of the three specified length-three paths from 000 to 111 in the unit cube, all with the same finite coupling $J>0$. Let $\Phi$ be the increasing event that at least two complete paths occur in the actual two-current union, and put $z=(\tanh J)^6$. Then $P_{00}(\Phi)-P_{0,uv}(\Phi)=2z(1-z)^3/[(1+3z)^2(3+z)]>0$ (MC21). For the three source-change certificates with $A=uv,D=\varnothing$, coverage K is one, so the general factor $K E_D\Phi$ also fails. Ordered all-zero-edge probabilities still hold (MC22) and do not determine support stochastic order. This is not a counterexample to source-forcing coverage, an infinite cubic-Q average, or reachability as a selected later NS history.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/joint-coverage-of-source-change-certificates.md#5-two-exact-finite-checks-without-a-mathematical-program
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-joint-coverage-of-source-change-certificates.md
+  note: Complete review passes the separately frozen MC-v2 after three mandatory precision/scope corrections to MC-v1; all are resolved. This is one continued review, not a zero-correction v1 PASS.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/joint-coverage-of-source-change-certificates.md#2-joint-coverage-and-a-two-certificate-improvement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/joint-coverage-of-source-change-certificates.md#5-two-exact-finite-checks-without-a-mathematical-program
+  note: Replacing the anchor-event correlation in a general increasing-event source-change comparison by the certificate union probability alone, or setting SC’s factor to one via a general union-support stochastic order.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

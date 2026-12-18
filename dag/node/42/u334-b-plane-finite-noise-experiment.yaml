@@ -1,0 +1,22 @@
+id: u334-b-plane-finite-noise-experiment
+kind: conclusion
+title: Original finite plane tests have identical noise covariance
+claim: For finitely many real tests g_a∈C_c^∞(Ω), the actual Gaussian and inverse-probability erasure estimators PC15 have centered errors conditional on all spins with exactly the same covariance D_R,α^{ab}=τ_R/(αR²)Σ_zg_a(z/R)g_b(z/R)/ζ(z/R). On the already chosen bulk-law subsequence, each original channel at fixed α>0 satisfies (Φ_R,T_R,T̂_R)⇒(Φ,T,T+Z), where Z∼N(0,τ_ζM_g/α) is independent of the entire limiting bulk and trace fields. No Gaussianity of Φ or T is assumed. After adding an independent epsilon N′ with fixed epsilon>0 at each scale, PC21 gives convergence of finite-record posterior energies for fixed globally Lipschitz macroscopic targets on the already chosen bulk-law subsequence at fixed alpha>0. The limit has noise covariance tau_zeta M_g/alpha+epsilon²I, independent of the bulk and trace. This is not a theorem for the unsmoothed erasure statistic or complete-record sufficiency.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md#4-original-finite-plane-tests-have-identical-noise-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md#5-what-finite-test-posterior-energies-actually-converge
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-channel-trace-recovery-batch15.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md#4-original-finite-plane-tests-have-identical-noise-covariance
+  note: 原稿在所指陈述或其输入段明确采用该来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

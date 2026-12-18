@@ -1,0 +1,23 @@
+id: astra-e-binary-posterior-dissipation
+kind: conclusion
+title: Exact dissipation of complete binary posterior information
+claim: For an arbitrary finite sign vector X, a centered square-integrable target H, and independent binary noise of common mean √q, let f_q=E[H|U_q] and I_H(q)=E_{p_q}f_q². With arithmetic-conductance form E_q(f)=(1/4)Σ_iE_{p_q}[f(U_q^i)−f(U_q)]², qI_H′(q)=E_q(f_q) for every 0<q<1. No Ising or sign-symmetry hypothesis is required. The arithmetic and heat-bath forms satisfy E_HB≤E_q≤(1−q)^(−1)E_HB. For a nonnegative actual Ising source, if 0<α<τ<B and the complete even gap is at least γ>1 on [α/B,τ/B], then D₄/V²≥2αr/(1+α)−4(α/τ)^γ. This conditional implication does not establish the original critical gap or a positive source ratio.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-spectral-flow.md#1-complete-binary-noise-flow
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-spectral-flow.md#2-relation-to-the-heat-bath-form
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-spectral-flow.md#3-a-binary-even-gap-criterion-for-the-actual-source-information
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-spectral-flow.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-ising-source-reduction.md#3-a-required-remainder-beyond-bounded-pair-features
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/binary-spectral-flow.md#3-a-binary-even-gap-criterion-for-the-actual-source-information
+  note: §3 临界条件结论使用完整信息第四亏损不等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

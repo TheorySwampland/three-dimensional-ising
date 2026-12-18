@@ -1,0 +1,22 @@
+id: u338-pinned-prefix-quadratic-budget
+kind: conclusion
+title: Positive pins bound actual prefix variance and early feedback
+claim: For a nonnegative original source, let V=E X², F_max=sup_u E[σ_uX] and n_eff=V/F_max². Every compatible adaptive FK prefix of j edge observations satisfies B_j/V≤1+4j²/n_eff (PB2). For the actual outside experiment, E_ψ∑_{j<m}q_j≤4m²F_max², uniformly in deleted K, rule and independent seed (PB3). In the original critical Gaussian normalization n_eff,N≥cN for every real N≥4, so m_N=o(√n_eff,N) captures vanishing early expected response (PB33). These are outside FK queries after K is fixed, not parity-history length.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md#0-result-and-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md#8-necessary-observation-depth-and-the-remaining-positive-mass-gap
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-pinned-prefix-budget-batch-18.md
+relation_list:
+- type: use
+  target_id: u338-actual-prefix-exponential-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md#9-sources-deduplication-and-mathematical-formation
+  note: PB adopts PT’s original product law, actual prefix kernels, fixed-K future identity and genuine infinite-state passage.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

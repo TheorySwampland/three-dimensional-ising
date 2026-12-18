@@ -1,0 +1,21 @@
+id: defect-spatial-score-concentration-infinite-density
+kind: conclusion
+title: 有限逆平方预算的整个空间 Gibbs 密度与所有矩
+claim: 若空间逆平方预算 Q(d)<∞，中心化无限能量 score 的有限截断在 L² 收敛且有所有实指数矩；若新旧耦合都临界支配，实际 canonical 端点密度为 exp(X_d)/Eexp(X_d)，所有实幂矩和每个有限正阶的双向 Rényi 有限。只是充分条件，不分类 S<∞=Q 的未决区域。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md#infinite-spatial-score-and-likelihood
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/spatial-score-concentration-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md#infinite-spatial-score-and-likelihood
+  note: 采用有限 support Gibbs tilt 到实际端点律的 TV 识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-coefficient-tail-saturation-boundary
+kind: conclusion
+title: 系数尾优化与完整饱和预算常数可比
+claim: CTS22–29：连通正基线图、有限插边且 tanh h_e≥t_0>0、非负 ℓ¹ 源下，两种 PPS 部分饱和上预算的最优值分别介于 q_0U 与 U、t_0U 与 U，q_0=t_0/(1+t_0)。断开图若可行标签空间有大小≤k 的生成元，常数变为 q_k=t_0^k/(1+t_0^k)、t_0^k，源须在同一确定基线分量。只比较指定上预算，不给实际补偿下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coefficient-tail-saturation-obstruction.md#5-uniform-comparison-with-complete-saturation
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-coefficient-tail-saturation-obstruction.md
+relation_list:
+- type: use
+  target_id: u3310-partial-parity-saturation-finite-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coefficient-tail-saturation-obstruction.md#5-uniform-comparison-with-complete-saturation
+  note: CTS §2/§10 保留 PPS 两种真实部分饱和预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

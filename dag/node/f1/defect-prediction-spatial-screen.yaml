@@ -1,0 +1,29 @@
+id: defect-prediction-spatial-screen
+kind: conclusion
+title: Window and entropy bound for the original stopping law
+claim: For the original four-profile critical stopping-record law ζ₀, put ℬ_R(W)=∑e∈W min{1,[m_R(1+d_R(e))]⁻¹}. The mean vacuum deletion loss and optimized prediction cost satisfy Eζ₀ ℳ_W(0,F)≤Eζ₀ min{𝔠_W^pred(U),ℐ_W(U)}≤Cℬ_R(W) and Eζ₀ 𝔠_W^pred(U)≤Cℬ_R(W); all these means also have the bound m_*|W|. For tangent cooling on the same finite window, δ₀≥[(L(τ)+𝒦(τ))/τ−Cℬ_R(W)]₊ for every finite τ>0. The source profiles, normalization, record law, and charged exploration rule stay fixed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-screen.md#window-and-entropy
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/boundary-prediction-screen-review.md
+relation_list:
+- type: use
+  target_id: base-reflected-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-screen.md
+  note: 原稿§Nonlinear prediction screen 明确采用无 white-tangent 前提的反射 spin screen。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md#spatial-bond-response
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-screen.md
+  note: 原稿 connected-core average 采用原分量点占用界。
+- type: use
+  target_id: defect-nonlinear-deletion-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-screen.md#window-and-entropy
+  note: 改进的优化预测费用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

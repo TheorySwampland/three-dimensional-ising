@@ -1,0 +1,25 @@
+id: base3-boundary-bulk-response-correction
+kind: conclusion
+title: Gaussian bulk decomposition of a free tangent
+claim: On A_c>0, every classical free-half-space covariance tangent is Gaussian with C_f=C_D+R, R positive semidefinite. For compact K inside the half-space, Tr_{L²(K)}R≤(A_c/2)∫_K dx/x₁. It admits Xᶠ=X_D+Z in law, with independent Dirichlet Gaussian field X_D and centered Gaussian Z∈L²_loc. The tangent need not be unique and R=0 remains unproved. On A_c=0 the fields vanish at this normalization.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/boundary-bulk-response.md#gaussian-bulk-decomposition
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: base3-boundary-bulk-response-image
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-bulk-response.md#gaussian-bulk-decomposition
+  note: 采用有符号像比较
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-bulk-response.md#gaussian-bulk-decomposition
+  note: 采用完整空间经典协方差极限
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md#relation-to-the-deletion-weighted-source
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/boundary-bulk-response.md#gaussian-bulk-decomposition
+  note: 采用自由场 raw Wick domination
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

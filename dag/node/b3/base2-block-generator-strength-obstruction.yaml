@@ -1,0 +1,26 @@
+id: base2-block-generator-strength-obstruction
+kind: conclusion
+title: The worst-output block-generator majorant retains a positive source scale
+claim: For any irreducible finite plane block heat-bath generator with positive fixed rates and a fixed observed set, C_Q,*=ess sup_Y C_Q(π_Y)=sup_h C_Q(π_h) is finite and at least C_Q(π₀), independently of positive precisions. With κ_*=max_{λ_Q>0}||S_Q^(1/2)G^Q S_Q^(1/2)||, C_Q,* E D_Q^(π_Y)(F)≥e^(−κ_*)Var_(π₀)(F). Under the stated critical upper envelope 1/2<Δ<1 and a positive reflected source-variance limit c_f, generators fixed independently of the output may vary between strengths; if their maximum physical block diameter has limsup at most ℓ(α), the mesh-limit majorant is at least c_f exp[−Cαℓ(α)^(2−2Δ)]. Vanishing along increasing strengths therefore requires ℓ(α)/α^(−1/(2−2Δ)) to grow without bound. This bounds a proposed Poincaré majorant, not the actual saturation error, and does not cover output-dependent generators or the correlated averaged gap–energy product.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/collective-boundary-response.md#general-fixed-rate-block-generator
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/collective-boundary-review.md#checked-argument
+  note: The existing review explicitly covers (1)–(21), the field-uniform product-gap comparison and the strength-dependent (21).
+relation_list:
+- type: use
+  target_id: base2-shrinking-block-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/collective-boundary-response.md#general-fixed-rate-block-generator
+  note: Uses the exact annealed block-energy comparison (12).
+- type: refer
+  target_id: base2-worst-output-gap-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/collective-boundary-response.md#general-fixed-rate-block-generator
+  note: Extends the one-site fixed-rate obstruction to arbitrary irreducible overlapping block rules and an explicit strength-dependent necessary scale.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

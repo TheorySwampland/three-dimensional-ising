@@ -1,0 +1,44 @@
+id: base2-plane-budget-prediction
+kind: conclusion
+title: The plane cannot carry useful bounded-budget records
+claim: |-
+  Take \(I_a\) to be any finite subset of the entire lattice plane \(\{x_1=0\}\), with arbitrary nonnegative precisions. For (3), compact support separated from the plane and (2) give uniformly in \(i=(0,z)\)
+
+  \[
+  F_{a,i}
+  =c\,a^{3-\Delta}\sum_x|f(ax)|G(x,i)
+  \le C_f a^\Delta(1+|az|)^{-2\Delta}.
+  \tag{8}
+  \]
+
+  The last Riemann-sum bound is uniform for \(0<a\le1\); its integrability requires only \(8\Delta>2\). Applying (6), and enlarging the last sum to the whole plane, proves
+
+  \[
+  \boxed{\quad
+  \mathcal I(U_a;Y_a)\le C_f a^{2\Delta-1}\sqrt{B_a}.
+  \quad}
+  \tag{10}
+  \]
+
+  Thus \(B_a=o(a^{2-4\Delta})\), in particular \(\sup_a B_a<\infty\), implies \(\mathcal I(U_a;Y_a)\to0\) whenever \(\Delta>1/2\). More generally, if \(\liminf_a\mathcal I(U_a;Y_a)\ge\varepsilon>0\), then eventually
+
+  \[
+  B_a\ge c_f\varepsilon^2 a^{2-4\Delta}.
+  \tag{11}
+  \]
+
+  The set \(I_a\) may occupy a fixed patch, may grow in macroscopic diameter, or may have nonuniform sparse weights. A bounded global Hilbert–Schmidt design cannot avoid (10) by moving its precision to a larger portion of the plane. The use of a signed bulk test causes no difficulty because its absolute coefficient envelope was retained throughout. The conditional model here is the actual critical free state, subject only to the stated covariance upper bound; this is not a finite-cell replacement model.
+
+  The underlying finite-channel statement is explained variance at most Σ_i s_iF_i²≤√B(Σ_iF_i⁴)^(1/2), with B=Σ_(i,j)s_is_jG(i,j)² and the original absolute source envelope. The symbol I(U;Y) here denotes the source prediction quantity, not an asserted Shannon-information identity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md#the-plane-cannot-carry-useful-bounded-budget-records
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/boundary-information-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

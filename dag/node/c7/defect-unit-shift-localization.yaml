@@ -1,0 +1,27 @@
+id: defect-unit-shift-localization
+kind: conclusion
+title: Unit-strength shape localization at polynomial distance
+claim: In the straight critical twist, flip two blocks of L consecutive rungs, one on each side of the complete slab, at minimum distance D. With η=2K_IR²β_c²L²/D² and δ=exp(η)−1, TV≤√(2δ), affinity deficit≤δ, and symmetric entropy≤16β_cL coth(2β_cL)δ, uniformly in slab thickness. Thus TV and affinity converge for D/L→∞, while both entropies vanish for D/L^(3/2)→∞. For one block, χ²≤δ and forward entropy≤η.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/unit-shift-localization.md#statement
+- research/critical-3d-ising-conformal-limit-defect/msg/unit-transfer-localization.md#actual-separation-input
+- research/critical-3d-ising-conformal-limit-defect/msg/unit-transfer-localization.md#reciprocal-source-limitation
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/unit-normalized-covariance-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/unit-shift-localization.md#statement
+  note: 沿允许插值控制连接 log partition ratio。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/slab-shape-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/unit-shift-localization.md#statement
+  note: 采用物理边界投影，保留原规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

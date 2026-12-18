@@ -1,0 +1,44 @@
+id: base-whole-cluster-contact-shape-criterion
+kind: conclusion
+title: Whole-cluster selection by covariance
+claim: |-
+  Let \(\mathcal A_j(\omega)\) be any measurable selection of whole FK clusters, determined by the geometry. Define its signed field \(A_j\), complementary field \(B_j\), and weighted conditional covariance by
+
+  \[
+  A_j(f)=\sum_{C\in\mathcal A_j}\varepsilon_C\mu_{j,C}(f),
+  \qquad B_j=X_j-A_j,
+  \qquad
+  \mathsf Q_j^{\mathcal A,w}
+  =\sum_{C\in\mathcal A_j}\nu_{j,C}^{\otimes2}.
+  \tag{11}
+  \]
+
+  Suppose their annealed covariance satisfies
+
+  \[
+  \boxed{
+  \mathbb E\mathsf Q_j^{\mathcal A,w}\longrightarrow D_w
+  \quad\text{weakly as finite measures}.
+  }
+  \tag{12}
+  \]
+
+  Then \(A_j\) converges to white noise \(W_c\), stably with respect to the whole FK geometry and every complementary cluster sign. Consequently \(X=W_c+Y\) in law, with \(W_c\) independent of \(Y\). The residual covariance is \(C_0\), and its moments are exactly the regular hierarchy \(s_n\,dx\). No further conditional concentration or Lindeberg hypothesis is needed. Along a susceptibility-normalized FK field sequence, fix a strictly positive Schwartz weight w and write a_C for weighted cluster mass, d_C(s) for its pair mass at distance ≤s, and q_C(r)=1−d_C(r)/a_C². The condition lim_{s↓0}limsup_j EΣ_Cq_C(r)d_C(s)=0 for every r>0 is equivalent to existence of whole-cluster selections whose annealed weighted covariance converges to the contact measure D_w. The same selection works for every other strictly positive Schwartz weight. Diameter capture implies this condition, which only requires concentration of most weighted mass; it is not necessary for an abstract independent field decomposition.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md#selection-by-covariance
+- research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md#a-criterion-for-the-mass-distribution-inside-a-cluster
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md#remaining-gap-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/fk-contact-splitting.md#residual-field-and-moment
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md#selection-by-covariance
+  note: 沿用紧性和剩余矩识别。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-parity-moment-transport-obstruction
+kind: conclusion
+title: 实际 parity vacuum 上的源矩-to-collar 比较律障碍
+claim: 在原 critical 四-replica parity vacuum 和原 source posterior weights 上，构造 positive comparison law，保留所有 nonnegative Walsh excess、source-pair floors、exact latent quartet moment、vacuum conditional lift，likelihood 为1±CR⁻²、KL≤CR⁻⁴，却每个 nearest-neighbor excess 为零，且 source supports 外整个 parity marginal 精确等于 vacuum。cooled baseline 也成立（critical polynomial lower anchors 不外推）。该 law 非 actual Gram source，故只否定由列出的 moment/entropy consequences 推 collar transfer。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/parity-moment-transport-obstruction.md#original-mixture-and-entropy
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-source-transport-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/parity-moment-transport-obstruction.md#original-mixture-and-entropy
+  note: 采用 actual source normalization 与源 posterior weights，比较 law 不冒充 actual Gram source。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

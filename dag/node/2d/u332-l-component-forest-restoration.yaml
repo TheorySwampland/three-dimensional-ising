@@ -1,0 +1,25 @@
+id: u332-l-component-forest-restoration
+kind: conclusion
+title: 真实补图分量森林的联合恢复公式
+claim: 有限零场图中，每个不同删去中心保留两条通向不同原补图分量的 cut edges，若分量多重图为森林，则积分中心后的完整规范化为 1，各原分量边际不变，跨分量协方差由唯一分量路径精确因式分解。非负源的完整外部方差增益等于 CFR8 所有路径和并下界实际外部响应；固定有限洞与 ℓ¹ 源可传至原次临界自由态。四边圈反例排除去掉森林条件后的无分母加和。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-exterior-restoration.md#2-normalization-and-unchanged-component-marginals
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-exterior-restoration.md#3-exact-covariance-along-the-unique-component-path
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-exterior-restoration.md#4-complete-exterior-variance-gain-and-its-additive-subscore
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-exterior-restoration.md#5-a-finite-four-cycle-shows-why-the-forest-condition-cannot-be-erased
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-exterior-restoration.md#6-fixed-finite-holes-and-complete-summable-sources
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-component-forest-exterior-restoration.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-exterior-restoration.md#2-normalization-and-unchanged-component-marginals
+  note: 采用 CS 的实际 GKS 比较与固定洞 cut-endpoint 分量稳定机制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u335-thc-distinct-sector-obstruction
+kind: conclusion
+title: The whole distinct three-leaf sector remains negative after permutation
+claim: On uniform K₂,n with n≥3 and at least three positive leaf rates, the fully distinct three-leaf sector of the original cubic defect has a strictly negative hub–hub entry after all six permutations are included. This also occurs with a full positive adapted source/rate choice. Repeated slots quantitatively dominate that sector in the full K; covariance-matrix PSD and the full cubic-six bound are not contradicted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-two-hub-cubic-six.md#7-a-precise-obstruction-and-the-remaining-general-problem
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-uniform-two-hub-cubic-six.md
+relation_list:
+- type: rule_out
+  target_id: u335-rsc-general-rate-deletion-kernel-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-two-hub-cubic-six.md#7-a-precise-obstruction-and-the-remaining-general-problem
+  note: 只排除完整互异扇区自身的逐项非负核表示；TH4已付此图族总K，不反驳一般总K目标。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

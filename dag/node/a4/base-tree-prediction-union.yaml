@@ -1,0 +1,17 @@
+id: base-tree-prediction-union
+kind: conclusion
+title: Tree prediction bound for a union of disjoint sets
+claim: For a finite zero-field ferromagnetic tree with finite nonnegative couplings, target spin σ_o and arbitrary disjoint A,B⊂V\{o}, P_o(A∪B)≤P_o(A)+P_o(B)−P_o(A)P_o(B). More precisely, the actual joint channel is a garbling of the auxiliary product that samples the two output blocks independently conditional on σ_o. The actual blocks need not be conditionally independent given the target. The inequality extends to overlapping observation blocks by removing repeated observations and using monotonicity. Iteration gives P_o(∪_jA_j)≤1−∏_j(1−P_o(A_j))≤Σ_jP_o(A_j). The proof remains a single-target finite-tree result.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/tree-boundary-prediction.md#statement
+- research/critical-3d-ising-conformal-limit/work/tree-boundary-prediction.md#scope
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/tree-boundary-prediction.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

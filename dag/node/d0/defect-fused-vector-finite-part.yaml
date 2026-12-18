@@ -1,0 +1,30 @@
+id: defect-fused-vector-finite-part
+kind: conclusion
+title: The common subsequential fused-replica finite part
+claim: |-
+  Along a native spectral subsequence \(k_a\to k\), the quadratic finite part converges for every real Schwartz \(f\) to \(\mathcal R_k(f)=2\int_0^\infty k(r)^2[r^2\|f'\|_2^2-\|f(\cdot+r)-f\|_2^2],dr\ge0\). Polarization gives all mixed forms. For compact tests separated by a positive gap, the actual separated covariance limit has kernel \(2k(|x-y|)^2\). That conclusion retains the separated-support hypothesis; a touching-support finite-part extension is not asserted.
+
+  Full-mesh convergence of R_a(f) for every real Schwartz f is equivalent to existence of κ=lim_(n→∞)n²C(n). When the limit exists, R_κ(f)=(πκ²/3)∫|ξ|³|f̂(ξ)|²dξ/(2π). Neither existence nor positivity of the actual κ is established. The nonnegative renormalized covariance is not itself a subtraction operation on random variables, and no law limit for a^(−1)Y_a is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md#common-subsequential-finite-part
+- research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md#full-limit-criterion-and-homogeneous-kernel
+- research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md#scope-and-review
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/fused-vector-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/vector-noncontact-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md
+  note: 采用native positive Laplace interpolation与共同谱子序列。
+- type: use
+  target_id: defect-fused-vector-replica-channel
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/fused-vector-response.md
+  note: 使用真实replica covariance平方及M₂有限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

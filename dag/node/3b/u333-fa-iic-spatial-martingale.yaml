@@ -1,0 +1,26 @@
+id: u333-fa-iic-spatial-martingale
+kind: conclusion
+title: Exact exterior TV and L² decay of the IIC source likelihood
+claim: Let d(W)=TV(μ_w∞^out,W,μ_u∞^out,W). Under μ_u∞, E|H_W|=2d(W), EH_W²=χ²(μ_w∞^out,W‖μ_u∞^out,W), and EH_W²≤(t⁻¹−t)d(W) ((26)–(27)). Both divergences equal those between the finite boundary-parity laws because the full exterior density depends only on T_W. The qualitative exterior comparison gives d(Λ_R)→0 and ‖H_ΛR‖₂→0. It proves zero tail projection for this bounded source likelihood and supplies no explicit rate in R. H_W is the exterior conditional expectation of the bounded one-edge parity score and has mean zero. Along nested exhausting windows it is a reverse martingale; its orthogonal annular differences have total squared norm EH_{W₀}², equal to (1−t)²/t for the stated minimal root window. The finite-source pre-source increments have zero mean, leaving the source response in the terminal boundary rather than producing a spatial first-order rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#5-exact-exterior-tv-and-l2-decay
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-parity-source-martingale.md
+  note: 覆盖完整 595 行；审者参与冻结前条件 law、L² 常数、TV 及曲面构造检查。
+relation_list:
+- type: use
+  target_id: u333-fa-boundary-source-likelihood
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#5-exact-exterior-tv-and-l2-decay
+  note: 同一确定边界比值及全外部条件式。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-parity-source-martingale.md#5-exact-exterior-tv-and-l2-decay
+  note: 式22 采用既有任意固定奇源数的局域 IIC 收敛与根比值→1。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

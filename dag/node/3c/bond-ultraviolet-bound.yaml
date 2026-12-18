@@ -1,0 +1,22 @@
+id: bond-ultraviolet-bound
+kind: conclusion
+title: 最近邻键源的紫外障碍
+claim: |-
+  在 $\mathbb Z^3$ 零场单位耦合最近邻 Gibbs 态中，固定有限 $\beta$，对实系数有限支撑键源 $S=\sum_e c_e\sigma_{e_-}\sigma_{e_+}$，有 $\operatorname{Var}S\ge\operatorname{sech}^4(6\beta)\sum_e c_e^2$，常数与体积、格距无关。若一族系数一致有界且平方和趋于无穷，则任意确定性中心化后的该族均不紧。
+
+  这限制原始键随机变量，不排除接触重整化的 Schwinger 插入或非局部、逐尺度投影。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ward-bridge.md#2-最近邻键的严格紫外障碍
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-first-batch.md#bond-fluctuation-and-non-tightness
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-contact.md#1-a-finite-bipartite-estimate-with-arbitrary-signed-coefficients
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-bond-contact.md#1-the-finite-bipartite-variance-bound
+  note: The added reconstruction and review cover only the critical-coupling finite free cubic-subgraph variance bound with arbitrary signed edge coefficients. They do not cover the existing record’s all-temperature scope or its non-tightness conclusion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u333-fa-fixed-odd-complete-mask-binder
+kind: conclusion
+title: Every fixed odd polynomial degree has the original-mask Binder budget
+claim: For the original critical free state, complete Gaussian source X and independent rational mask π_x=(αw_x/λ)/(1+αw_x/λ), let P_(d,B) project onto all raw spin polynomials of degree≤d on the complete observed set, allowing arbitrary mask-adaptive coefficients. For every fixed m≥2, on the same SQ tail and every 0<α≤α₀, 0≤E_B[‖P_(2m−1,B)X‖²−‖P_(1,B)X‖²]/(α³V)≤C_m[δ_R^(1/(m+1))+R⁻¹] (FO3). Arbitrarily vanishing positive strength schedules are included. Degree-dependent constants and exponents give no exchange of degree and scale limits; the stronger special cubic/quintic estimates are separate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#1-objects-and-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#8-limits-attribution-and-the-remaining-original-gap
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-odd-degree-binder-budget.md
+relation_list:
+- type: use
+  target_id: u333-fa-absolute-positive-source-cumulant-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#7-complete-original-mask-regression-and-the-appell-schur-induction
+- type: use
+  target_id: u333-fq-sq-complete-cubic-binder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md#8-limits-attribution-and-the-remaining-original-gap
+  note: FO26 and the induction use the published SB original-mask cubic base; this is the SQ result, not the strict-susceptibility-record BCU theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

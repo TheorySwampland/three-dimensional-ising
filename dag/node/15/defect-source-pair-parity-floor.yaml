@@ -1,0 +1,61 @@
+id: defect-source-pair-parity-floor
+kind: conclusion
+title: Source-pair floor
+claim: |-
+  The unchanged positive source parity law has a polynomial total excess of parity correlations between the first and second original source supports. The proof retains the full prescribed source mixture and uses only the exact clock algebra, GKS, and the standing critical propagator bounds. This is a source-pinned moment bound. It does not yet transfer that excess to a nearest-neighbor bond in the source-excluding collar.
+
+  Keep the original profiles, normalization, and notation of [Parity control of the original thermal response](parity-response-control.md). Write
+
+  \[
+  S_{i,R}=\{x:f_i(x/R)>0\},\qquad
+  \rho_{i,R}(x)=\frac{f_i(x/R)}{\sum_yf_i(y/R)},\qquad
+  \omega_R(\boldsymbol x)=\prod_{i=1}^4\rho_{i,R}(x_i).
+  \tag{S1}
+  \]
+
+  All source sets are finite and disjoint, with \(|S_{i,R}|\le CR^3\). Their mutual distances are of order \(R\), and their union has diameter at most \(CR\). For the actual critical source and vacuum parity laws, define the far-pair excess
+
+  \[
+  \Delta_R(a,b)=\mathbb E_{\mu_R}p_ap_b-G_c(a,b)^4\ge0.
+  \tag{S2}
+  \]
+
+  Then, for all sufficiently large \(R\),
+
+  \[
+  \boxed{
+  \sum_{a\in S_{1,R}}\sum_{b\in S_{2,R}}\Delta_R(a,b)\ge cR^{-4},
+  \qquad
+  \max_{a\in S_{1,R},\ b\in S_{2,R}}\Delta_R(a,b)\ge cR^{-10}.}
+  \tag{S3}
+  \]
+
+  The inverse-propagator weighting gives the stronger scale-independent statement
+
+  \[
+  \boxed{
+  \sum_{a\in S_{1,R},\,b\in S_{2,R}}
+  \frac{\Delta_R(a,b)}{G_c(a,b)^2}
+  \ge1-\tanh^2(6\beta_c)>0.}
+  \tag{S3a}
+  \]
+
+  The unweighted sum in (S3) is a choice of probe observable. The source law \(\mu_R\) still contains all four original independent smearing weights. No source profile, thermal window, or staircase is changed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md#source-pair-floor
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-parity-intake-and-ordinary-site-gap.md#3-what-the-thermalparity-response-actually-proves
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-source-transport-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md#source-pair-floor
+  note: 使用 actual source parity law 与 Walsh excess identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

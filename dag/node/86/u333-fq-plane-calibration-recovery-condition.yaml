@@ -1,0 +1,25 @@
+id: u333-fq-plane-calibration-recovery-condition
+kind: conclusion
+title: Natural plane calibration and the remaining hard-recovery estimate
+claim: On the fixed SQ list, let λ_R^pl,G be the full Gaussian-weight plane operator norm and q_R,i=w_R(i)/λ_R^pl,G (PD16). Then λ_R^pl,G≍λ_R/R, q_R*≤CR^−1/2 and Σ_i∈P q_R,i≍R³/λ_R (PD17); its height in bulk profile units is of order R. For normalized half-space BL targets with uniformly bounded positive envelopes, lim_(M→∞) limsup_(R→∞,R∈𝓡) 𝓓_R(M)=0 (PD19?) suffices for scale-first hard recovery but is not proved. PD20–PD21 bound deletion loss from above and do not make the remaining cross covariance small.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md#4-natural-plane-calibration-and-the-actual-remaining-rate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacancy-influence-and-covariance-concentration.md#7-remaining-mean-screen-obligation
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-reflection-plane-erasure-deletion-bound.md
+relation_list:
+- type: use
+  target_id: u333-fq-plane-deletion-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md#4-natural-plane-calibration-and-the-actual-remaining-rate
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/reflection-plane-erasure-deletion-bound.md#4-natural-plane-calibration-and-the-actual-remaining-rate
+  note: 采用 QT 同一 SQ trace/plane norm。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

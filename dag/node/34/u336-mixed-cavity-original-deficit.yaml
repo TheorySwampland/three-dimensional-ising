@@ -1,0 +1,31 @@
+id: u336-mixed-cavity-original-deficit
+kind: conclusion
+title: Free-hole mixed cavity response is bounded by the original fourth deficit
+claim: In the original critical cubic model, keep full Gaussian variance V_R and deficit δ_R. For any finite removed set K and nonnegative finitely supported hole source T, let Q=〈T²〉_H and r=〈M_HT〉_H/√(V_RQ). The actual normalized tilted mean satisfies 0≤sr−mhat_H(s)≤s³δ_R^(1/4)/3 and 0≤r−mhat_H′(s)≤s²δ_R^(1/4), s≥0 (MC7), uniformly in K,T,R. At the physical cut the Q_H(K)^(3/2) factor remains; Q is not bounded and spin pinning is not identified with complete-current conditioning.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch41-mixed-cavity-check.json
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p89-peer336-mixed-cavity-response.md
+  note: '作者审计及有限模型校准。 Complete independent mathematical PASS for MC1–22; no mathematical correction. External author reception was pending when the review was written and does not weaken the verdict. Only B41/MC clauses in this record. Later B42 material, if present, retains its separate evidence. N1 is a primary-access/version qualification: operative DSS v3 corollary was inspected after exact v2 endpoints failed; no proof repair or absent theorem premise.'
+relation_list:
+- type: use
+  target_id: u336-fourth-cumulant-holder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+  note: MC15以MC2支付三个mixed fourth-source bounds。
+- type: use
+  target_id: u336-marked-stieltjes-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+  note: MC §6将all-amplitude marked mean/derivative估计在t=s/√Q代入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md
+  note: MC14、§7使用raw fourth order把hole deficit界到原full Gaussian deficit。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

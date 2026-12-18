@@ -1,0 +1,50 @@
+id: base-reflected-two-point-gaussian-obstruction
+kind: conclusion
+title: Reflected inequality limitation
+claim: |-
+  The reflected-current theorem gives, with \(R_n\) reflection in \(x_1=n\), a lower bound of the form
+  \[
+  \beta_c\sum_{\substack{x,y\in\Lambda_n\\y\sim x}}
+  [G(0,x)-G(0,R_nx)]G(y,R_ny)\ge c>0.
+  \tag{14}
+  \]
+  In Duminil-Copin-Panis, equations (2.25)-(2.28), the proof initially retains a correlation in the complement of a random reflected cluster. Griffiths monotonicity then replaces that correlation by its full-domain value. The resulting bound (14) contains only two-point quantities; the deleted-domain information has been discarded.
+
+  The insufficiency of the resulting inequality can be tested explicitly. Let \(H=-\Delta_{\mathrm{lat}}\) on \(\mathbb Z^3\), let
+  \[
+  \tfrac12<\Delta\le\tfrac34,\qquad
+  \alpha=(3-2\Delta)/2\in[3/4,1),\qquad
+  K_\alpha(x)=\frac{H^{-\alpha}(0,x)}{H^{-\alpha}(0,0)}.
+  \]
+  The denominator is finite because \(2\alpha<3\). This is a Gaussian covariance, and it is reflection positive: use the positive resolvent mixture
+  \[
+  H^{-\alpha}=\frac{\sin\pi\alpha}{\pi}
+  \int_0^\infty s^{-\alpha}(H+s)^{-1}\,ds.
+  \]
+
+  uniformly over nonzero lattice directions as \(|x|\to\infty\). After division by \(H^{-\alpha}(0,0)\), this proves
+  \[
+  K_\alpha(x)=c_\alpha|x|^{-2\Delta}(1+o(1)),
+  \]
+  with uniform error in direction.
+
+  Every other summand is nonnegative, so
+  \[
+  \sum_{\substack{x,y\in\Lambda_n\\y\sim x}}
+  [K_\alpha(x)-K_\alpha(R_nx)]K_\alpha(y-R_ny)
+  \ge c_\Delta n^{3-4\Delta}\ge c_\Delta.
+  \tag{15}
+  \]
+  Multiplication by any fixed positive \(\beta_c\) only changes the constant. The centered Gaussian field with this covariance has identically zero fourth cumulants. Thus the critical two-point inequality (14), even together with reflection positivity and a power law in the allowed range, does not imply non-Gaussianity. This example does not satisfy the hypotheses of the full nearest-neighbor Ising theorem and makes no claim about its near-critical conclusions. Its purpose is to identify information that a successful use of the reflected-current proof must retain beyond its stated two-point consequence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#reflected-inequality-limitation
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-lower-bound.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

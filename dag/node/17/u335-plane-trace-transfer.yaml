@@ -1,0 +1,21 @@
+id: u335-plane-trace-transfer
+kind: conclusion
+title: 平面迹与薄层的联合转移
+claim: 固定 1/2<Δ<1 并假定 G(x)≤C_G(1+|x|∞)^(−2Δ)。平面场 Ψ_a^m(g)=ca^(2−Δ)Σ_zσ_(m,z)g(az) 满足 E|Ψ_a^m(g)−Ψ_a^0(g)|²≤C_g|am|^(2−2Δ)，且 limsup_{a→0}E|Ψ_a^0(g)−Φ_a(ρ_ε⊗g)|²≤C_gε^(2−2Δ)。沿任何已有体场 law 收敛序列，无需再取子列即有体场与平面迹的强 S′ 联合 law 及全部固定混合矩收敛；迹由体场的薄层 L² 极限给出。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md#1-前提与结论
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-plane-trace.md
+relation_list:
+- type: assume
+  target_id: u337-critical-two-point-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md#1-前提与结论
+  note: 原三维最近邻零场临界自由态、所有格点的 (P)；原文固定 1/2<Δ<1 并明确 α=2Δ∈(1,2)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

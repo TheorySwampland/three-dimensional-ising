@@ -1,0 +1,17 @@
+id: defect-hellinger-likelihood-entropy-conversion
+kind: conclusion
+title: Hellinger error and a conditional likelihood lower bound control both entropies
+claim: Let R=dQ/dP>0, E_PR=1 and h=E_P(√R−1)². Suppose E_PR²≤e^A and −logR≤B−θℓ almost surely, with A,B≥0 and ℓ∈L²(P). Put J=θ²E_Pℓ² and C*=8log2−3. For 0<h≤1/(4e), D(Q||P)≤C*h+4h[A+log(1/(4h))]. For every h≥0, D(P||Q)≤(C*+4B)h+2√(Jh). Both vanish at h=0; ℓ need not be centered. In particular h,J≤ε≤1/(4e) give forward entropy at most ε[3+4A+4log(1/(4ε))] and reverse entropy at most ε(5+4B). The likelihood lower bound is required only for the reverse direction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/finite-strength-entropy-review.md#usable-lemma
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/finite-strength-entropy-review.md#review-scope
+  note: The recorded review covers entropy integrability, constants, zero-tail limits and the canonical application; a separate calculation checks the sharp pointwise constant and both tail inequalities.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

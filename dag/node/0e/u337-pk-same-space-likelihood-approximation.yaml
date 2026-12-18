@@ -1,0 +1,22 @@
+id: u337-pk-same-space-likelihood-approximation
+kind: conclusion
+title: 同一原平面空间的 likelihood 近似
+claim: 在原 H2＋G 分支、固定有限离面源族及固定 K_T 下，实际条件均值 m_a=E[U_a|B] 满足 Eπ sup_{u∈K_T}|Λ_a,u−exp(uᵀm_a−uᵀCu/2)|ᵖ→0，对每个有限 p≥1 成立。不声称原平面空间上存在固定 G，使 m_a 几乎处处或 L² 收敛到 G。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#7-同一原概率空间上的-likelihood-近似
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
+  note: 冻结 v1，PK2、PK35–PK36。
+relation_list:
+- type: use
+  target_id: u337-pk-likelihood-process-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#7-同一原概率空间上的-likelihood-近似
+  note: PK35–PK36 使用 PK1 的 C¹ 过程极限与 PK31 高矩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

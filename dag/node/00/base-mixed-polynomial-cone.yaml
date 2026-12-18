@@ -1,0 +1,25 @@
+id: base-mixed-polynomial-cone
+kind: conclusion
+title: A polynomial cluster shares the common linear kernel
+claim: For any A in the polynomial OS Hilbert space, its linear projection has a common representation F_A(t,r)=∫e^(−tE+ip·r)g_A dρ with ||g_A||₂≤||A||OS. It extends holomorphically to Re z₀>|Im z⊥| and satisfies the covariance bound (9) and simultaneous positive-kernel interpolation constraint (12). The residual polynomial Gram matrix in (13a) is positive semidefinite.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/polynomial-mirror-compatibility.md#a-polynomial-cluster-shares-this-kernel
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/polynomial-mirror-compatibility.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/polynomial-mirror-compatibility.md#a-polynomial-cluster-shares-this-kernel
+  note: 采用径向协方差的正质量表示。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/polynomial-mirror-compatibility.md#a-polynomial-cluster-shares-this-kernel
+  note: 采用分离解析代表。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

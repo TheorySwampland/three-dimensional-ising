@@ -1,0 +1,29 @@
+id: u333-fa-adaptive-local-quantile
+kind: conclusion
+title: Quantiles of the true adaptive cost and residual count
+claim: For the unchanged nonnegative Schwartz self-source, LQ24 supplies Q̂_R(M_f,R≥u_fχ_R)≥p_f for every sufficiently large real R. AQ16 gives Q̃_R(M_f,R≥u_fχ_R, A_f,R>(p_fu_f/2)χ_R, N_act,R>(p_fu_f/(2C_f))√χ_R)≥p_f/2. This holds for any deterministic ambient seed order chosen in advance, with constants independent of that order. The count concerns distinct components in the actual edge-deleted vacuum remainder; it does not assert macroscopic diameter or an upper bound on E[A_f,R²]/χ_R². AQ17–AQ20 further give, in any fixed positive-core cube, at least cχ_R vertices incident to total-current odd edges with fixed positive probability, jointly with χ_R-order upper and lower mass/cost bounds. These total-odd vertices are not the first original color’s native set; the components need not themselves lie in that cube or have macroscopic diameter.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-quantiles-and-local-total-parity.md#5-quantiles-of-the-true-adaptive-cost-and-residual-count
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-bubble-quantiles-and-local-total-parity.md
+relation_list:
+- type: use
+  target_id: u333-fa-predictable-cost-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-quantiles-and-local-total-parity.md#5-quantiles-of-the-true-adaptive-cost-and-residual-count
+  note: AQ5 把 LQ 质量分位数转为费用分位数。
+- type: use
+  target_id: u333-fa-global-root-bubble
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-quantiles-and-local-total-parity.md#5-quantiles-of-the-true-adaptive-cost-and-residual-count
+  note: AQ14 把费用下界转为残余组件数下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-quantiles-and-local-total-parity.md#5-quantiles-of-the-true-adaptive-cost-and-residual-count
+  note: LQ24 的同源质量分位数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

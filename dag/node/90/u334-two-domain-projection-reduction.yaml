@@ -1,0 +1,21 @@
+id: u334-two-domain-projection-reduction
+kind: conclusion
+title: 双域条件投影的格点非高斯充分条件
+claim: 有限无场铁磁最近邻图上，两域 D₀,D₁ 之间无边，中心化自旋对 A、B 分别支持在两域内，则 E[AB]=E[(P_D₀A)(P_D₁B)]。若四个跨对两点均≥cg(R)，且两投影 L² 范数≤Cω(r/R)g(R)、ω(t)→0，则 −U₄/g(R)²≥2c²−C²ω(r/R)²。分别平滑两自旋保留初始幅度 ||F_r||∞≤2m(r/k)²；从偶收缩推出所需估计仍须 m(r/k)²≤C₁g(r)、g(r)/g(R)≤C₂(R/r)^q 及 p>q。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/planar-method.md#3-一个完全格点化的非高斯充分条件
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-planar-method.md
+relation_list:
+- type: assume
+  target_id: u334-gap-two-domain-even-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/planar-method.md#3-一个完全格点化的非高斯充分条件
+  note: 实际两点下界、条件偶投影的额外消失以及所用幅度比较仍未在三维目标模型建立。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

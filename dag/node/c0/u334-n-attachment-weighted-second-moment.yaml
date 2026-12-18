@@ -1,0 +1,18 @@
+id: u334-n-attachment-weighted-second-moment
+kind: conclusion
+title: The original attachment density has a weighted second-moment budget
+claim: Use the original completed Gaussian pair-prior/current probability P and the pre-color density j_F=Σ_{k<ν}h_k^+ a_k t_k F_k, retaining the supported-loss convention and 0≤t_k≤1. If F_k²≤f(z_k), set Y_f=Σh_k^+a_k²t_kf(z_k), κ_f=E_PY_f and Z_0=1_A min{ξ,Λ}. Then j_F²≤Z_0Y_f, E_P(j_F²/Z_0)≤κ_f and ||j_F||₂²≤Λκ_f, with zero quotients interpreted on the stated null branch. For 1≤q≤2, ||j_F||_q≤m_F^(2/q−1)(Λκ_f)^(1−1/q). An initial sector Z_0≤B replaces Λ by B without conditioning P; normalized densities still require their actual positive mass.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/attachment-density-second-moment-and-certificate-cost.md#2-samplewise-second-moment-with-its-initial-mass-weight
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-current-moment-and-all-real-quadratic-prediction.md#3-the-actual-uncut-attachment-density-and-its-cost
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-attachment-density-second-moment-and-certificate-cost.md
+  note: AD2-v1, AD2.1–16 and the original-law, initial-sector and normalization boundaries.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

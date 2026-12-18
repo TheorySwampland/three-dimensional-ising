@@ -1,0 +1,25 @@
+id: defect-admissible-slab-amplitude
+kind: conclusion
+title: Larger admissible amplitude on the physical slab
+claim: In the canonical straight critical twist state, tilt the centered finite rung score B_N=2βc∑k=−Nᴺ(α_qk−μ₀α_qk) by amplitude θ, and observe all physical spins in |z|≤h<N. With the stated V_N,h comparable to h+log(2N), 1−𝒜(P_N,h,θ,P₀,h)≤θ²V_N,h and TV≤θ√(2V_N,h) for 0≤θ≤1. The explicit directed entropy bounds (6)–(7) imply that both entropies vanish if Nθ_N⁴[h_N+log(2N)]→0; affinity and total variation converge under θ_N²[h_N+log(2N)]→0. These sufficient conditions do not include a fixed positive change on a diverging segment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/finite-amplitude-slab-response.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/admissible-slab-path-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/finite-amplitude-slab-response.md
+  note: admissible整路径variance envelope。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/slab-shape-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/finite-amplitude-slab-response.md
+  note: 使用物理slab反射/外边界结构。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

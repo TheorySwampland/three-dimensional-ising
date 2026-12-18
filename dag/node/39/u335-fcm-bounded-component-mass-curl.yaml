@@ -1,0 +1,22 @@
+id: u335-fcm-bounded-component-mass-curl
+kind: conclusion
+title: Mass–curl payment for bounded connected components
+claim: For a finite graph with equal positive full source weights and original global rates q_i=w_i/max F, let n_* be the largest positive-coupling connected-component size and ρ≤1 the full covariance norm. MC9 holds for 0≤tρ≤[4(n_*+1)]⁻¹; L(t) is nonincreasing and L(t)≤1 for 0≤tρ≤(3n_*+4)⁻¹. The bounds are independent of the number of components and retain the original Gram weights, but the interval shrinks with connected-component size and does not pay the moving fourth tensor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-cycle-mass-curl-payment.md#6-exact-block-restriction-and-stability-under-disjoint-replication
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-finite-cycle-mass-curl-payment.md
+  note: FCM1–FCM12; bounded-component finite class
+relation_list:
+- type: refer
+  target_id: u335-mc-mass-curl-sign-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-cycle-mass-curl-payment.md#6-exact-block-restriction-and-stability-under-disjoint-replication
+  note: Pays MC9 only on the bounded-positive-component equal-source class; does not close the general gap.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

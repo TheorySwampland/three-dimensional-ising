@@ -1,0 +1,21 @@
+id: u3310-reversible-spin-drift
+kind: conclusion
+title: The reversible drift has a small complete field path
+claim: All positive single-site rates with the same sitewise initial density score have an explicit reversible-compensation form. Its original-law weak smooth-cylinder drift is O(b_a²a⁻⁴). Started from the original critical law, the reversible compensation alone has mean-square maximal slow-field displacement O(Tb_a²a⁻⁴), including deterministic time-dependent reversible rates, without a critical moment premise or spectral gap. The changed-law estimate remains separate. The full rate is c_x=(1−σ_xt_x)(k_x−σ_xq_x)/2 with flip-invariant k_x≥|q_x|. The maximal field-displacement estimate is at most 10V_a(f,T), with V_a the accumulated reversible field energy. The two-state example (SD37) has different finite-time means for different k despite the same initial score, so that score does not determine the finite flow.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md
+topic_list:
+- dynamic
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-spin-drift-response.md
+relation_list:
+- type: use
+  target_id: u3310-positive-spin-score-process
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md
+  note: 分析SS25已有正过程的可逆补偿。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u3310-actual-ri-trajectory-macroscopic-loss-gap
+kind: question
+title: 真实成功 RI 轨迹损失积分的宏观正下界
+claim: 令成功轨迹型为 T_D，u=θ/R，J_R(D,ω*) 为删除该轨迹有限盒内迹造成的真实完整方差损失。尚未证明 liminf_(R→∞) E[1_{L_D≤ε₀V_R} e^(−λ_R)(u/V_R)∫_(T_D)J_R(D,ω*)ν(dω*)]>0。第一阶段大损失分支已有响应下界，在其概率有明确正下界的尺度上可用；全尺度结论仍需对所有充分大实数 R 控制两个分支的合计。小损失分支不能以成功型强度或预增量 leading 标记替代；四点抵消和单轨迹内的实际图更新仍须控制。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/continuation-after-batch-55.md#最强已支付事件与真正缺口
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#4-进展的准确边界
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/isolated-ri-trajectory-leading-witness.md#5-an-exact-single-trajectory-integral-for-actual-full-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/isolated-ri-trajectory-leading-witness.md#6-what-is-new-what-remains-unpaid-and-overlap-control
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md#60-第五十四批已付单轨迹见证与未付真实损失积分
+topic_list:
+- response
+relation_list:
+- type: refer
+  target_id: u3310-isolated-ri-trajectory-leading-event
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/continuation-after-batch-55.md#最强已支付事件与真正缺口
+- type: refer
+  target_id: u3310-isolated-ri-trajectory-loss-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/continuation-after-batch-55.md#最强已支付事件与真正缺口
+- type: refer
+  target_id: u3310-whole-cut-fk-severing-capacity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/continuation-after-batch-55.md#可用的另外两条精确接口
+- type: refer
+  target_id: u3310-thermal-response-loss-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/continuation-after-batch-55.md#可用的另外两条精确接口
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

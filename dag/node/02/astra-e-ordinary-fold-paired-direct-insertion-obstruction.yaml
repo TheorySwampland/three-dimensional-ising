@@ -1,0 +1,23 @@
+id: astra-e-ordinary-fold-paired-direct-insertion-obstruction
+kind: conclusion
+title: A true ordinary-fold line has positive paired covariance and zero direct energy
+claim: Take the induced free line {−L,…,L+1}, uniform β>0, reflected about1/2. Its allocation chain has initial mean t=tanhβ, transition correlation ρ=t², m_j=tρ^j and cβ=tanh(2β). For 0≤a<b<c<d≤L, F_ab=cβ^(b−a)1_[a,b]plus and G_cd=cβ^(d−c)1_[c,d]minus satisfy −Cov(F_ab,G_cd)=(1/4)t^((b−a)+(d−c)+2(c−b))(1+m_a)(1−m_b)>0. Yet their complete simultaneous single-site insertion energy and retained connector energy are zero for every deterministic order, since the pivot intervals are disjoint. This is a paired reverse-comparison obstruction, not an all-pair or smooth critical-box counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-direct-insertion-obstruction.md#2-four-distinct-sources-and-their-exact-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-direct-insertion-obstruction.md#3-every-deterministic-direct-insertion-energy-vanishes
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ordinary-fold-direct-insertion-obstruction.md
+  note: Independent nonauthor review passes the matching DI1–DI12 finite-line calculation and its paired-only scope. The author uses exact finite tree algebra and no numerical tests; arbitrary separated point sources are retained.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-direct-insertion-obstruction.md#scope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-direct-insertion-obstruction.md#scope
+  note: A graph-uniform paired reverse comparison from full allocation covariance to direct insertion or retained connector energy, even after optimizing deterministic orders or separating the four point sources.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

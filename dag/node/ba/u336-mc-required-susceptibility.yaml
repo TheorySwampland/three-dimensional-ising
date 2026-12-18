@@ -1,0 +1,25 @@
+id: u336-mc-required-susceptibility
+kind: conclusion
+title: An all-scale susceptibility condition forced by the fixed response bound
+claim: For fixed θ, u_R(θ)≥c_θ W_R^(3/2)/C_R≥c′_θ R^(3/2)/χ(R) on every sufficiently large real scale (MC15). Consequently MR23 would imply C_R≥cW_R^(3/2) and χ(R)≥c′R^(3/2) on every sufficiently large real scale (MC16). Any sequence with χ(R_j)/R_j^(3/2)→0 would rule out this fixed homogeneous-response separation along that sequence. Nothing here asserts that such a sequence exists for the Ising model, or that MC16 would suffice for MR23.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md#3-an-all-scale-condition-already-forced-by-mr23
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch16-review-magnetic-crossover.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-mc-crossover-radius
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md
+  note: §3 将经典小场下界代入 MC8 精确交叉等式。
+- type: refer
+  target_id: u336-mr-fixed-binder-condition
+  note: 本条限制 MR23 的假设，不否定其条件结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

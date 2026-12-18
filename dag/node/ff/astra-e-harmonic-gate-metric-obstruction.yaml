@@ -1,0 +1,25 @@
+id: astra-e-harmonic-gate-metric-obstruction
+kind: conclusion
+title: One admissible auxiliary metric makes every fixed-order comparator vanish
+claim: Add an optional gate of fixed probability q∈(0,1) before m parallel bank edges of probability p, with bank resistances one and deterministic gate resistance m^(−2). For K~Binomial(m,p), θ_m=qP(K≥1)→q and captured mass U_J,m=qE[1_K≥1 K/(m²+K)+1_1≤K≤J m²/(m²+K)]≤q/m+qP(1≤K≤J)→0 for every fixed J. Since 1−θ_m≥1−q, c_J and c_J/(1+c_J) vanish. Gate resistance one instead makes first order asymptotically sharp. This is a metric-sensitive conditional example, not failure of every metric or the critical source average.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#2-a-metric-sensitive-example-where-the-actual-truncated-bound-does-vanish
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#3-consequence-for-the-present-research-choice
+  note: Exact binomial sums verify the parallel-bank and gate identities, including rational m-dependent resistance; limiting claims use the written bounds, not numerical extrapolation. The experiments are conditional networks/parities, not full source-averaged critical counterexamples.
+relation_list:
+- type: use
+  target_id: astra-e-harmonic-cut-positive-expansion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#2-a-metric-sensitive-example-where-the-actual-truncated-bound-does-vanish
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#2-a-metric-sensitive-example-where-the-actual-truncated-bound-does-vanish
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-finite-order-audit.md#2-a-metric-sensitive-example-where-the-actual-truncated-bound-does-vanish
+  note: Claiming that an arbitrary admissible base-measurable auxiliary metric yields a uniform fixed-order connection comparator; optimized metrics are not ruled out.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

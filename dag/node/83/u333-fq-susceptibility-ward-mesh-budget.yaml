@@ -1,0 +1,23 @@
+id: u333-fq-susceptibility-ward-mesh-budget
+kind: conclusion
+title: Susceptibility growth improves the lattice Ward mesh error
+claim: Along the same already convergent tangent sequence, substitution of d_n=o(a_n^(13/6)) into the existing single-generator and contact error O(d_n/a_n+d_n²/a_n³+d_n³/a_n³) gives o(a_n^(7/6)) (10). The Boolean commutator correction is o(a_n^(4/3))+o(a_n^(3/2)) (11). The full commutator characteristic trace differs from iE[X_n(T_[w,v]g)e^(iX_n(g))] by o(a_n^(7/6)). No rate is asserted for its subsequent passage to the limiting field, and this mesh error does not make the order-one dilation or special-conformal response vanish.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-tangent-budget.md#3-substitution-in-the-already-proved-ward-bounds
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-tangent-budget.md
+relation_list:
+- type: use
+  target_id: u333-fq-susceptibility-tangent-normalizer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-tangent-budget.md#3-substitution-in-the-already-proved-ward-bounds
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/characteristic-ward-tangents.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-tangent-budget.md#3-substitution-in-the-already-proved-ward-bounds
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

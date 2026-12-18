@@ -1,0 +1,28 @@
+id: u337-m-fold-energy-interface
+kind: conclusion
+title: 统一折叠支配将迫使原能量协方差可和
+claim: 在 U(C) 条件下，原有限支撑实键权 a 的能量 U_a 满足 Var U_a≤C K_IR(1−g)Σa_e²，且原临界三取向能量 covariance susceptibility χ_epsilon≤3C K_IR(1−g)<∞，并得到大块方差密度极限。使用有限环面 IR 界及原态唯一性；不证明 U(C) 或原能量 susceptibility 的有界/发散，后者有界也不反推 U(C)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#6-what-uniform-fold-domination-would-require-of-energy
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#7-the-energy-covariance-summability-consequence-and-its-limit-order
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-folded-quadratic-energy-interface.md
+relation_list:
+- type: use
+  target_id: u337-m-fold-quadratic-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#6-what-uniform-fold-domination-would-require-of-energy
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#5-the-finite-torus-infrared-estimate-on-finite-edge-sources
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#6-what-uniform-fold-domination-would-require-of-energy
+  note: FQE25 的有限边梯度 IR 界。
+- type: assume
+  target_id: u337-uniform-signed-fold-domination-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-quadratic-energy-interface.md#1-the-question-and-the-necessary-interface
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

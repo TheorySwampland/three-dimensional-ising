@@ -1,0 +1,21 @@
+id: u337-e-fk-higher-moment-ceiling
+kind: conclusion
+title: Strict ceilings for higher FK conditional-variance moments
+claim: For each fixed k≥2, put b_k=(2k−1)!!. The original Gaussian source satisfies EY_N^(2k)≤b_k(1−D_N/3). Its FK statistics satisfy ES₂^k≤b_k(1−D_N/3)−k r_1,N^k and EΣ_CW_C^(2k)≤b_k(1−D_N/3)−(k+1)r_1,N^k. Together with CC5, these give a fixed δ_k>0 such that both quantities are at most b_k−δ_k at every sufficiently large real scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md#7-a-higher-moment-consequence
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/cluster-compensation-review.md
+relation_list:
+- type: use
+  target_id: u337-e-fk-sign-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md#7-a-higher-moment-consequence
+  note: 以 CC5 支付严格缺口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

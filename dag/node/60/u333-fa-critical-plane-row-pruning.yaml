@@ -1,0 +1,25 @@
+id: u333-fa-critical-plane-row-pruning
+kind: conclusion
+title: Unconditional critical-plane pruning preserves posterior and fixed record moments
+claim: In the original critical free state, fix nonzero ρ∈C_c^∞(R²), ρ≥0, and λ_N=‖ρ_N^{1/2}K_Nρ_N^{1/2}‖ with K_N(z,w)=G∞(0,z−w). For independent π_N,z≤αρ_N,z/λ_N at sufficiently small fixed α, retain the q=1/2 original-row set. CR25 gives E|M_B−M_T|²≤C_ρα²ε_N Var(X_abs), ε_N=log(2+N)/λ_N→0, uniformly in containing free boxes and all sufficiently large real N. Every retained mask contracts with one-spin probabilities in [1/4,3/4]. For fixed record coefficients |a_N,z|≤A√λ_N/N, CR26–30 preserve every fixed finite L^r and polynomial moment using the same coefficients. No power-law or field-limit premise is needed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#6-unconditional-critical-application-of-row-pruning
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#5-actual-critical-plane-and-the-observation-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#7-all-fixed-record-moments-survive
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#8-volume-passage-source-attribution-and-remaining-degree-gap
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-covariance-row-pruning.md
+  note: CR1–CR30 v2; CR8 additional pins are restricted to T.
+relation_list:
+- type: use
+  target_id: u333-fa-finite-covariance-row-pruning
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#6-unconditional-critical-application-of-row-pruning
+  note: CR7–CR13 supply the retained marginal and posterior budget with the actual critical row estimates.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

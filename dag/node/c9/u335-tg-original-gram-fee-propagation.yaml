@@ -1,0 +1,25 @@
+id: u335-tg-original-gram-fee-propagation
+kind: conclusion
+title: All-time original Gram likelihood and fee propagation
+claim: On the proved edge/triangle-block class, keep the original component law, fixed deletion matrices, same actual output and pair normalizer N_CD(t). For every finite t≥0, L(t)=E_Π₀N_CD(t)≤1, and E_Π₀[N_CD(t)Φ_k(C,D)]≤E_Π₀Φ_k(C,D) whenever Φ≥0 and g_k(C,D)Φ is separately increasing. This propagates the stated DC fees under adaptation, but neither componentwise N_CD≤1 nor monotonicity in time nor moving-Hessian control is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/triangle-block-current-domination.md#11-actual-common-output-likelihood-and-positive-time-fees
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-triangle-block-current-domination.md
+  note: TG37–TG46
+relation_list:
+- type: use
+  target_id: u335-tg-triangle-block-component-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/triangle-block-current-domination.md#11-actual-common-output-likelihood-and-positive-time-fees
+- type: use
+  target_id: u335-dc-gram-covariance-fee
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/triangle-block-current-domination.md#11-actual-common-output-likelihood-and-positive-time-fees
+  note: TG42–TG45 explicitly propagate the existing DC zero-field fees under their conditions.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

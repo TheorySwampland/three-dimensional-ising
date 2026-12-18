@@ -1,0 +1,22 @@
+id: defect-overlap-safe-flip-response
+kind: conclusion
+title: An exact contact term for overlapping full-flip masks
+claim: For arbitrary finite masks A,C in a finite critically dominated signed background, the multiplicative interpolation κ_e(s,t)=κ_e(1−2s)^{1_A(e)}(1−2t)^{1_C(e)} realizes the two flips and their symmetric difference while |κ_e(s,t)|≤β_c. Its exact mixed derivative is Cov(U_s,U_t)+4∑_{e∈A∩C}κ_e⟨O_e⟩. The four-corner logarithm is bounded in absolute value by 4β_c|A∩C| plus 4β_c² times the two endpoint Green-product sums over A×C. This includes coincident endpoints and asserts no covariance sign.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-adjacent-response.md#safe-interpolation-for-overlapping-masks
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-mixed-response.md#mixed-shape-derivative
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/ribbon-geometric-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-adjacent-response.md#safe-interpolation-for-overlapping-masks
+  note: The source applies the signed energy-product theorem uniformly along the multiplicative interpolation.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

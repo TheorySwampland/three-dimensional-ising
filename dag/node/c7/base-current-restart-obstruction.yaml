@@ -1,0 +1,51 @@
+id: base-current-restart-obstruction
+kind: conclusion
+title: One query defeats uniform restart
+claim: |-
+  Fix any finite coupling \(\beta>0\), including \(\beta=\beta_c(\mathbb Z^3)\), and write \(\tau=\tanh\beta\), \(K_\tau=(1+\tau)/(1-\tau)\). Let the graph be a simple cycle with \(L\) vertices and \(L\) edges, each of coupling \(\beta\), and set \(f\equiv1\). Arbitrarily long such cycles are nearest-neighbor subgraphs of \(\mathbb Z^3\); this statement uses the cycle graph, rather than the full surrounding lattice.
+
+  For two vertices at cyclic distance \(d\),
+
+  \[
+  G(d)=\frac{\tau^d+\tau^{L-d}}{1+\tau^L},\qquad
+  F_x=K_\tau\frac{1-\tau^L}{1+\tau^L}\le K_\tau.
+  \tag{8}
+  \]
+
+  Start with two sourceless currents. Choose one edge \(e=\{u,v\}\), query both counts, and observe the record
+
+  \[
+  n_e=1,\qquad m_e=0.
+  \]
+
+  After deleting the queried edge, the remaining graph is a path from \(u\) to \(v\). The residual sources are \(uv\) in the first current and empty in the second. Every edge of that path must have odd first-current count. Thus the first current alone connects all \(L\) vertices. Only \(u,v\) were exposed by the query, but the weighted mass among the other vertices is now deterministically at least
+
+  \[
+  \sum_{x\ne u,v}a_x\mathbf1_{\{x\in C_u^0\}}
+  \ge\frac{L-2}{K_\tau}.
+  \tag{9}
+
+  The observation has strictly positive probability. In the current normalization,
+
+  \[
+  Z_{C_L}^{\varnothing}=(\cosh\beta)^L(1+\tau^L),\qquad
+  P^{\varnothing,\varnothing}(n_e=1,m_e=0)
+  =\frac{\beta\tau^{L-1}}{\cosh^2\beta\,(1+\tau^L)^2}.
+  \tag{10}
+  \]
+
+  This record also occurs within the weighted four-source connection-conditioned law \(Q^{\mathcal E}\) of the visitation note. First condition on the source-label tuple \((u,u,u,u)\), which has positive probability because \(f_u=1\). Its parity sources are empty, the connection event is automatic, and the conditional current law is precisely \(P^{\varnothing,\varnothing}\). The subsequent one-edge record gives (9).
+
+  Consequently there is no graph-uniform bound for the conditional first moment, factorial moments, or a positive exponential moment of the remaining normalized occupation that holds for every admissible source tuple and count record. This is an obstruction to that particular source-stable restart hypothesis. The record in (10) is exponentially rare in \(L\), so the argument neither contradicts (2) nor disproves an unconditional exponential bound under \(Q^{\mathcal E}\). A valid iteration could still charge the rarity of records or retain their residual source partition ratios.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-occupation-restart.md#one-query-defeats-uniform-restart
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-occupation-restart.md#verification
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u335-fnc-covariance-discrepancy
+kind: conclusion
+title: The actual positive-time covariance discrepancy
+claim: For finite ferromagnetic Ising with positive source M, independent hard geometry and q_iF_i≤ρb_i, the native/background posterior difference has drift β_t with Eβ_t²≤ρ²J(t) and J′(t)=𝓑(t)−2E[Z_tβ_t]. Consequently ∫₀ᵀe^(2ρt)𝓑(t)dt≤e^(2ρT)J(T)−J(0). For the original same-SQ small-dose experiment this normalized integral vanishes on the stipulated δ_R→0 branch using the adopted actual-likelihood budget.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md#3-exact-positive-time-covariance-discrepancy
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-17.md#2-主稿与复核
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-fixed-dose-native-collapse.md
+relation_list:
+- type: use
+  target_id: u333-fa-small-dose-native-gain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md#3-exact-positive-time-covariance-discrepancy
+  note: FNC16 inserts κ_R(T) from the explicitly adopted FNC8–10/DX22 small-dose native-gain estimate into the original covariance-discrepancy integral.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

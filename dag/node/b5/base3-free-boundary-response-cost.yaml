@@ -1,0 +1,18 @@
+id: base3-free-boundary-response-cost
+kind: conclusion
+title: Exponential separation of boundary laws
+claim: For λ≥max{24β,32log8} and nonempty S, ||q^S−ν^S||TV≥1−2e^{−|S|/16}. For finite separators with |S|→∞, the bounded statistic 1_{A_S} has L²(ν)-norm tending to zero but expectation under q tending to one. Hence ordinary L²(ν) approximation alone cannot imply approximation after the exact free-boundary change of law. For sufficiently large fixed λ, c_λ|S|≤D(q^S‖ν^S)≤(λ/2+6β)|S| with c_λ=λ/2−6β−√(2λ/π)>0, and ||dq/dν||₂²≥exp(c_λ|S|). These exact full-normalizer costs accompany the recorded exponential TV separation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/free-boundary-response.md#exponential-separation-of-boundary-laws
+- research/critical-3d-ising-conformal-limit-3/work/free-boundary-response.md#entropy-cost
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: base3-free-boundary-response-deletion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/free-boundary-response.md#exponential-separation-of-boundary-laws
+  note: 准确删域后的条件 Gaussian 均值与原均值分离
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

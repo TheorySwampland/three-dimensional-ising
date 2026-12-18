@@ -1,0 +1,21 @@
+id: u332-l-gap-degree-two-raw-recursion-cross-residue
+kind: question
+title: Degree-two attachment leaves a mixed-anchor raw-recursion residue without a sign
+claim: After adding x through old vertices u,v with positive couplings, use the true old marginal with effective ferromagnetic coupling λ=arctanh(tanh J₁ tanh J₂) and conditional mean ασ_u+βσ_v. For odd B with u,v∉B and probe x,b, the old raw covariance property pays the diagonal slacks, while the full new slack retains {1−(α+β)²}D₀+2αβU_uv (DX4–DX7). Here D₀=Σ_i∈B G(i,b)G(B∖i)−G(B△b) and U_uv=Σ_i E[(1−σ_uσ_v)σ_iσ_b]G(B∖i)−E[(1−σ_uσ_v)σ_Bσ_b]. Its nonnegativity is a sufficient, unproved condition; the coefficient ratio is 2/(e^(4λ)−1). No closure under degree-two attachment, edge subdivision, theta extension or general series-parallel construction is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/two-boundary-formation/degree-two-extension-cross-residue-formation.md#2-exact-full-residue-when-x-is-in-both-slots
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/two-boundary-formation/degree-two-extension-cross-residue-formation.md#3-the-mixed-term-in-the-no-anchor-source-case
+topic_list:
+- current
+verification:
+  status: no_check
+  note: Separate post-TB exploratory note, with the old strong raw property as an explicit hypothesis and no new graph theorem or independent review.
+relation_list:
+- type: refer
+  target_id: u332-l-two-cycle-block-raw-recursion
+- type: refer
+  target_id: u332-l-three-boundary-projection-coefficient-obstruction
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: u332-l-positive-clock-laplace-order
+kind: conclusion
+title: Positive-clock order for normalized finite Laplace transforms
+claim: 'Theorem 1: on a common finite vertex set with 0≤J_e^0≤J_e^1<∞ and 0≤f_i^0≤f_i^1, in zero-field free spin states, define B_(J,f)(t)=t²V_(J,f)/2−log L_(J,f)(t). For every real t, 0≤B_(J^0,f^0)(t)≤B_(J^1,f^1)(t), and 0≤log L_(J^1,f^1)(t)−log L_(J^0,f^0)(t)≤t²(V_(J^1,f^1)−V_(J^0,f^0))/2 (CP2). For fixed f, 0≤∂_(J_e)log L_(J,f)(t)≤t²∂_(J_e)V_(J,f)/2, with right derivative at zero (CP3). Source repetitions and endpoint coincidences are included, without restriction on source count, cycles or coupling magnitude. For every deterministic complete vertex hole, exp(−t²Δ_C)≤(L_D/L_H)²≤1. With a fixed nonnegative ℓ¹ source the result passes to a locally finite countable graph''s free state, including infinite holes. It does not assert termwise higher-cumulant or Lee–Yang-zero monotonicity.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#1-ordered-finite-endpoint-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#3-an-elementary-positive-integral
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#4-proof-of-the-ordered-theorem-and-the-genuine-full-hole
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#5-fixed-summable-sources-and-arbitrary-fixed-infinite-holes
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-clock-positive-integral-scalar-deletion-bound.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#1-ordered-finite-endpoint-theorem
+  note: 采用有限 normalized clock integer-character 比较；保留两个配分规范。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/clock-positive-integral-scalar-deletion-bound.md#1-ordered-finite-endpoint-theorem
+  note: 仅采用 MR Lemma 2.1 实正源 Lee–Yang/Hadamard 乘积及其证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

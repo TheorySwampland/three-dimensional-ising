@@ -1,0 +1,21 @@
+id: u332-e-gaussian-radius-positive-moments
+kind: conclusion
+title: Uniform exponential and positive moments of the Gaussian displacement radius
+claim: For π_N(z)=G(z)e^{−|z|²/(4N²)}/H_N and X_N=|z|²/(4N²), sup_{N>0}E_{π_N}e^{θX_N}≤(1−θ)⁻³ᐟ² for 0<θ<1. Under Gaussian variance regular variation with α>1, every fixed r>0 satisfies E X_N^r→Γ(α/2+r)/Γ(α/2); the same positive-moment limits hold for the actual pair displacement law. Consequently ∂log N logH_N→α and (1/2)∂log N logV_N→(3+α)/2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-positive-moments.md#1-statement
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-radius-positive-moments.md
+relation_list:
+- type: use
+  target_id: u332-e-gaussian-rv-radius-restriction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-positive-moments.md#1-statement
+  note: 采用GM的同一径向Gamma分布识别；新增正矩一致可积性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

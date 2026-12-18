@@ -1,0 +1,25 @@
+id: u3310-fractional-native-capacity-criterion
+kind: conclusion
+title: A matched fractional response loss forces native capacity
+claim: Keep the original critical Ising Gaussian source and native marked odd-edge component law Q_R. Assume G(x)≤C₀(1+|x|)⁻p, λ_R≥aR^{3−p}, and A_R^(p)(α/R^p)≤θ<1 for one fixed α and all sufficiently large real R. The exact confinement bound E_QR exp[−u cap_{g_s}(S)]≤A_R^(p)(u), positive-charge energy comparison and native containment give Q_R{c_R(S)≥c}≥η>0. None of the Ising power, amplitude or obstacle-loss premises is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fractional-obstacle-calibration.md#73-the-conditional-positive-amplitude
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch25-fractional-obstacle-review.md
+relation_list:
+- type: use
+  target_id: u3310-fractional-obstacle-walk-calibration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fractional-obstacle-calibration.md#73-the-conditional-positive-amplitude
+  note: FOC2–5 supply the calibrated independent probe and its confinement scale.
+- type: use
+  target_id: u3310-native-deterministic-domain-confinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fractional-obstacle-calibration.md#71-confinement-under-an-independent-probe
+  note: FOC5 uses the unchanged original-law deterministic-domain confinement statement NCO22.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

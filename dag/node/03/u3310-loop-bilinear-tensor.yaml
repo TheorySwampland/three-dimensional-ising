@@ -1,0 +1,25 @@
+id: u3310-loop-bilinear-tensor
+kind: conclusion
+title: 真实能量切向量的双线性剪切候选
+claim: 正反 plaquette 真实耦合路径的线性切向量给出明确有界双线性张量 Q⁰（L17）。对相容的真实位置离散对称应变 eᵃ[h]，迹逐点为零，并有 D_a(h)+T_a⁰(eᵃ[h])=0 逐配置成立。完整密度比减去对数密度比是实际响应留下的非线性余项。 在统一场矩条件下，Ward 配对为 −⟨N_aF_a⟩+O(a²+b_a²a⁻³+√a)；N_a 的宏观混合消失仍须证明。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/loop-action-response.md#4-真实能量切向量给出一个明确的双线性剪切候选
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-loop-action-response.md
+relation_list:
+- type: use
+  target_id: u3310-plaquette-advection-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/loop-action-response.md
+  note: L25使用前批E26的源响应。
+- type: use
+  target_id: traceless-source-variance-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/loop-action-response.md
+  note: L21a和L25采用D12的无条件应变替换。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

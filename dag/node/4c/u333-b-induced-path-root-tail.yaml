@@ -1,0 +1,25 @@
+id: u333-b-induced-path-root-tail
+kind: conclusion
+title: The entire induced raw path-root sector has an exponential probability tail
+claim: At the actual critical free nearest-neighbor lattice with the original full Gaussian source, let $\mathcal P_{\ge h}$ mean that the entire induced graph $G[K]$ is a path of at least an integer $h\ge1$ edges. Put $\tau=\tanh\beta_c$, $\rho_J=\sqrt{21}\tau(1-\tau^2)^4$ and $\rho_*=(\sqrt{21}/3)(8/9)^4<1$. For $L\ge1$, BPT23–25 give $P(G[K]\text{ is a path of }L\text{ edges})\le2(L+1)^2\rho_J^L\sum_zw_z^2/V\le2(L+1)^2\rho_*^L$, $P(\mathcal P_{\ge h})\le2S_h(\rho_*)$ and $E[j1_{\mathcal P_{\ge h}}]\le2BS_h(\rho_*)$, where $S_h(\rho)=\sum_{L\ge h}(L+1)^2\rho^L=O_\rho((h+1)^2\rho^h)$. This concerns the entire induced root graph, not a path inside a larger root, the exploration trace or an augmented quotient path.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#8-an-exponential-tail-for-induced-path-roots-in-the-full-lattice
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/bpt/reviewer/complete-independent-review.md#1-verdict-and-exact-object
+relation_list:
+- type: use
+  target_id: u333-b-tree-root-generating-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#8-an-exponential-tail-for-induced-path-roots-in-the-full-lattice
+  note: BPT21 combines the exact tree atom BPT17 with the lattice path geometry.
+- type: use
+  target_id: u333-b-incident-zero-probability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#8-an-exponential-tail-for-induced-path-roots-in-the-full-lattice
+  note: BPT21 retains BPT19’s full incident-edge zero cost.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u339-gap-original-moving-signed-tensor
+kind: question
+title: 原移动协方差、有符号张量与补sector累计
+claim: 原移动协方差/有符号张量、3+1及4+0补sector与cross均未闭合。两条新结果分别减少局部改权和初始归一化的费用，尚未控制原全张量有符号演化；保留根/源求和、两个完整整数current及外部因子、一次g、完整T_0、共同实际p^−3及ZZ/ZY/YZ/YY合并核。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-49.md#6-下一段真实缺口
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-49.md#1-原题与本批位置
+topic_list:
+- response
+relation_list:
+- type: refer
+  target_id: u339-local-prior-output-density-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-49.md#6-下一段真实缺口
+  note: GPL控制非负局部先验密度，不直接表示四项有符号源/端点张量。
+- type: refer
+  target_id: u339-homogeneous-single-bridge-balanced-payment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-49.md#6-下一段真实缺口
+  note: 有限balanced-sector界保留3+1、4+0补sector及cross。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: astra-e-all-strength-target-cubic
+kind: conclusion
+title: The original-target complete cubic budget at every small strength
+claim: In the original infinite critical free state, retain the Gaussian-weighted independent bulk mask and the complete raw degree≤3 projection. For the Gaussian target or any fixed nonzero nonnegative compact smooth f, 0≤Δ^f_{N,α}/(α³V_{f,N})≤C_f(δ_{f,N}^{8/13}+N^(−1/2)) for sufficiently large strict record indices of χ_n/n^(4/3) and every 0<α≤α₀. There is no lower restriction on α; the scale statement remains on that record set.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md#1-objects-and-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-all-strength-original-target-cubic-budget.md
+  note: UB1–UB12; original observation law, record set, and order of limits.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md#1-objects-and-statement
+  note: §4 采用已发布 FB factorial bad-mask 预算，移除强度下限。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md#2-exact-existing-inputs-and-the-target-comparison
+  note: UB5–UB6 明确采用 3.3.3 的 BCU 空间/回归结果，保留其 record 前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

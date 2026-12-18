@@ -1,0 +1,22 @@
+id: u333-fa-all-degree-schur
+kind: conclusion
+title: 所有允许 pins 下的全次数最高层 Schur 下界
+claim: 令 H=(V,E) 为有限简单图，最大度不超过 D，0≤J_e≤J_*<∞，原外场为零；可预先固定任意集合 P₀ 的任意自旋符号。对任意确定观测集 B⊂V∖P₀、整数 1≤d≤|B|、任意实系数 b_S 和任意次数不超过 d−1 的原始自旋多项式 L，令 F=L(σ_B)+Σ_{|S|=d}b_Sσ_S。取任意 0<θ<1，c=θ(1−θ)^D exp(−2DJ_*)，则 E_μF²≥c^dΣ_{|S|=d}b_S²（DS3）。同一个 c 对 d 与 |B| 一致，所有低次数系数均任意。 DS13 给出全部低次数空间的完整 Schur 补下界 S_d≽c^dI；DS14 给出逐层投影能量预算，目标不必为正线性源，但不证明统一次数尾。对固定有限 B、固定 d、固定有限原 pinnings，自由箱穷尽时 DS13–14 合法；常数不依赖箱。仍需实际响应的可和阶数预算或处理所有低次交叉项的 Jackson 型不等式。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md#1-实际模型目标不等式与已有来源
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/d8e193-all-degree-schur-intake-and-budget.md#2-what-ds-actually-proves-and-why-its-proof-works
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-degree-top-schur.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/top-degree-coercivity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md#1-实际模型目标不等式与已有来源
+  note: 明确采用 TC5–TC10 随机条件小块与最高总次数投影机制，保留 occupied-block 大小改进常数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

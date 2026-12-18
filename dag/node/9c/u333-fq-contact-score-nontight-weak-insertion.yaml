@@ -1,0 +1,24 @@
+id: u333-fq-contact-score-nontight-weak-insertion
+kind: conclusion
+title: Contact-normalized scores are non-tight while their smooth insertion survives
+claim: For nonzero real Schwartz f, the physical contact score S_a,i(f)=Z_a,i(f)/(2a^(5/2)) obeys P(|S_a,i(f)|≤M)→0 for every finite M (17). This is non-tightness, not merely divergent variance. For Φ_a(g)=c a^(3−Δ)Σg(ax)σ_x,1/2<Δ<1, and the stated uniform spin-smear moments, compact smooth f,g_j satisfy E[Z_a,i(f)∏_jΦ_a(g_j)]=2a^(5/2){Σ_jE[Φ_a(−∂_i(fg_j))∏_(ℓ≠j)Φ_a(g_ℓ)]+O(a^(2−Δ)+a^(3−2Δ))} (19). Moment convergence identifies the derivative limit inside braces, without forcing it to vanish. Leading white-noise independence therefore does not remove the amplified Ward insertion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vector-contact-white-noise.md#6-non-tight-contact-normalization-and-the-surviving-weak-response
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-vector-contact-white-noise.md
+relation_list:
+- type: use
+  target_id: u333-fq-translation-score-vector-white-noise
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vector-contact-white-noise.md#6-non-tight-contact-normalization-and-the-surviving-weak-response
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boolean-ward-consistency.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vector-contact-white-noise.md#6-non-tight-contact-normalization-and-the-surviving-weak-response
+  note: The smooth spin-smear moment premise and finite Boolean product-remainder input are retained.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: astra-e-plane-baseline-lower-bound-gaussian-comparison
+kind: conclusion
+title: The original baseline lower bound lies below the Gaussian derivative
+claim: For τ=aT and K=max_iΣ_jG_ij≥1, the credited actual posterior derivative lower bound aA_F[1−K(1−e^−τ)]_+² is at most aA_F/(1+Kτ)²≤aFᵀ(I+τG)^−2F=L_G′(T). The comparison integrates on every fixed finite interval. It bounds the stated lower estimate, not P′ or P from above, and retains zero-source/zero-rate cases.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-baseline-resolvent-comparison.md#3-the-actual-baseline-derivative-lower-bound-is-covered-pointwise
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-baseline-resolvent-comparison.md#5-refresh-the-newer-all-baseline-and-complete-plane-results
+  note: The B1–B10 algebra was independently reconstructed by a delegated reader and checked by the coordinator. The refresh distinguishes the old unchanged prefix from the newly appended all-baseline and complete-plane results; no actual posterior upper bound is checked.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

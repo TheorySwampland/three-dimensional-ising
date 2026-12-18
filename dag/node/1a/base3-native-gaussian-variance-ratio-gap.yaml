@@ -1,0 +1,21 @@
+id: base3-native-gaussian-variance-ratio-gap
+kind: question
+title: Convergence of the two original Gaussian variance ratios
+claim: For V(N)=E[Σ_xexp(−|x/N|²/2)σ_x]² in the original critical free state, prove convergence of V(2N)/V(N) and V(3N)/V(N) along all real N→∞. The established criterion makes these two limits equivalent to convergence of every Gaussian-normalized Schwartz covariance. Neither ratio convergence is proved; it would still leave finite pure-power amplitude and full field-law uniqueness as separate requirements.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/scaling-route.md#route-boundary
+topic_list:
+- moment
+relation_list:
+- type: refer
+  target_id: base3-scaling-route-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/scaling-route.md#route-boundary
+  note: Related proved criterion or differently scoped existing obligation; this link does not assert closure or identical hypotheses.
+- type: refer
+  target_id: base2-gap-normalization-slope-cauchy
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/scaling-route.md#route-boundary
+  note: Related proved criterion or differently scoped existing obligation; this link does not assert closure or identical hypotheses.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

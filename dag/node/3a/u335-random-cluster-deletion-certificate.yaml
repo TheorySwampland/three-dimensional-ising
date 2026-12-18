@@ -1,0 +1,25 @@
+id: u335-random-cluster-deletion-certificate
+kind: conclusion
+title: 完整真实源簇删除的四点充分证书
+claim: 令两条独立真实 sourced currents 的源分别为互异的 ab、cd，源簇为 C₁、C₂；R_cd(S)=G_cd^(G\S)/G_cd^G，S 含 c 或 d 时取零。则 q_true≥P(C₁∩C₂≠∅)≥E_G^ab[1−R_cd(C₁)]。若按四个分离宏观正探针的源对分布取样后，该删域量有正 liminf，则在二阶、四阶矩收敛及两个非零交叉协方差下足以证明非 Gaussian；此宏观下界 (7.3) 未证。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-current-occupancy.md#71-一个不固定单簇维数的删域证书
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-single-current-occupancy.md
+relation_list:
+- type: use
+  target_id: u335-single-current-deletion-hit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-current-occupancy.md#71-一个不固定单簇维数的删域证书
+  note: 条件于第一条完整真实源簇应用删域命中下界。
+- type: use
+  target_id: u335-current-weighted-four-point
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-current-occupancy.md#71-一个不固定单簇维数的删域证书
+  note: 采用真实涂抹四阶连接判据。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

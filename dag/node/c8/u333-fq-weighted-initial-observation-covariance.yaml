@@ -1,0 +1,17 @@
+id: u333-fq-weighted-initial-observation-covariance
+kind: conclusion
+title: An admissible initial observation has a coefficient-one weighted covariance budget
+claim: Let μ be a finite zero-field pair-Ising ferromagnet. An admissible initial observation O preserves μ marginally and yields the same pair model with real single-site fields and signed hard pins conditionally; arbitrary multi-spin conditioning is excluded. With m_i=E[σ_i|O],r_i=Em_i²,R_ij=Em_im_j, G_ijmax{r_i,r_j}≤R_ij≤G_ij (NI2). For deterministic w≥0, F=Gw,V_w>0 and P_w(O)=E|E[X_w|O]|², Σ_iw_iF_ir_i≤P_w(O)≤V_w (NI3). If F_i≤λ andπ_i≤αw_i/λ, then Σ_iπ_i(F_i²/V_w)r_i≤αP_w(O)/V_w (NI6). There is no small-strength, separation or Dobrushin premise; already pinned sites may have r_i=1.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-native-initial-magnetization.md#ni1-finite-local-observations-and-the-weighted-covariance-theorem
+source_label: NI1
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weighted-native-initial-magnetization.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

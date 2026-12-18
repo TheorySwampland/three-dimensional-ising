@@ -1,0 +1,48 @@
+id: base2-offcritical-susceptibility
+kind: conclusion
+title: Offcritical susceptibility bound
+claim: |-
+  Use the nearest-neighbor zero-field ferromagnetic Ising model on \(\mathbb Z^3\), with coupling \(\beta\) on each unordered edge and its infinite-volume free state. Write
+  \[
+  G_\beta(x)=\langle\sigma_0\sigma_x\rangle_\beta,\qquad
+  \chi_\beta=\sum_xG_\beta(x),\qquad
+  B_\beta=\sum_xG_\beta(x)^2.
+  \]
+  Assume, for some fixed \(1<p\le3/2\),
+  \[
+  G_{\beta_c}(x)\le C(1+|x|)^{-p},
+  \qquad
+  \sum_xG_{\beta_c}(x)=\infty.
+  \tag{1}
+  \]
+  The exploration's two-sided pure power \(G_{\beta_c}(x)\asymp(1+|x|)^{-p}\) implies both conditions.
+
+  For sufficiently small \(\delta>0\),
+  \[
+  \boxed{
+  \chi_{\beta_c-\delta}\le
+  \begin{cases}
+  C\delta^{-(3-p)/p},&1<p<3/2,\\
+  C\delta^{-1}\log(1/\delta),&p=3/2.
+  \end{cases}}
+  \tag{2}
+  \]
+
+  The underlying original-state differential inequality is βB_βχ_β′≥χ_β(χ_β−B_β), with bubble and susceptibility evaluated at the same instantaneous subcritical β. Its integration gives the displayed conditional bounds and does not prove the critical power envelope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md#assumption-and-conclusion
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass-review.md
+relation_list:
+- type: use
+  target_id: base2-finite-four-spin-response
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md#instantaneous-susceptibility-inequality
+  note: 采用 source-scope review 的重复标记收缩。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

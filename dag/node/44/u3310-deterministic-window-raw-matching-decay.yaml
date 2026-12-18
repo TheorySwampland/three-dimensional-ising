@@ -1,0 +1,23 @@
+id: u3310-deterministic-window-raw-matching-decay
+kind: conclusion
+title: Every deterministic ordinary-walk window has a vanishing averaged raw certificate
+claim: Assume the original full Gaussian variance satisfies V_R≥a₀R^(6−q) for fixed 1≤q<4/3 and every sufficiently large real R. For actual ordinary obstacles at α/R, max_(A=Q,B)sup_(N≥1)E_O C(O^(α/R)∩A_N;w_R)/V_R→0. C is exactly the original unweighted vacuum/fresh-deleted-FK minimum matching over all odd clusters, including zero-mass clusters. The supremum is outside expectation and covers deterministic centered cube/ball radii only. The theorem neither pays its variance premise nor bounds actual retained loss, adaptive windows, arbitrary shapes or general matching functionals.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/random-window-matching-decay.md#1-actual-object-conditional-hypothesis-and-precise-optimization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/random-window-matching-decay.md#6-uniform-optimization-over-the-three-deterministic-window-ranges
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/random-window-matching-decay.md#7-what-this-excludes-and-what-it-leaves-unpaid
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch32-random-window-matching-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-obstacle-raw-matching-decay
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/random-window-matching-decay.md#1-actual-object-conditional-hypothesis-and-precise-optimization
+  note: RWM3 adopts the MCD4–5 envelope for this exact source and product law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: astra-e-bounded-degree-overlap-covariance-inflation
+kind: conclusion
+title: Bounded-degree ferromagnets can inflate overlap covariance under finite fields
+claim: Let J_c=(1/2)log(1+√2) and K=atanh√tanh(J_c/2). Edge-subdivided L×L square tori at this fixed uniform coupling have maximum degree four, no original fixed spins and B_L=||G∘G||≤16. A nonnegative overlap field H_L=2log L+4K on original backbone vertices and zero on midpoints yields ||C_hL||≥c log L−O(1), using critical doubled-backbone energy fluctuations. These are finite tori, not free critical cubic boxes; the fields do not shrink.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#1-result-and-conventions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#4-critical-energy-fluctuations-and-a-finite-field
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#7-checks-and-evidence
+  note: Exact finite-spin enumeration checks subdivision marginals, pinned overlap/energy covariance, finite fields and leaf identities. The square-torus logarithmic energy asymptotic is an explicitly cited external input; exploratory floating optimizations are excluded from proof evidence.
+relation_list:
+- type: use
+  target_id: astra-e-subdivision-overlap-energy-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#4-critical-energy-fluctuations-and-a-finite-field
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#6-consequence-for-the-research-route
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md#6-consequence-for-the-research-route
+  note: Deriving a uniform fixed-factor all-tilt overlap covariance bound from finite pair-ferromagnetism alone.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

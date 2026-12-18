@@ -1,0 +1,22 @@
+id: u3310-ordinary-walk-obstacle-gaussian-scale
+kind: conclusion
+title: The same full Gaussian walk variance has order R⁵min(1,α⁻²)
+claim: For every real R≥1 and α>0, the ordinary obstacle-killed walk variance W_R(α/R)=E w_Rᵀg_(D^(α/R))w_R is ≤CR⁵min{1,α⁻²}. The matching lower bound cR⁵min{1,α⁻²} holds for 0<α≤R. Both endpoints retain the unchanged full Gaussian and the walk keeps ambient diagonal six. At arbitrary u>0 there are bounds cR³e^(−u/γ)≤W_R(u)≤CR³u⁻²e^(−u/(2γ)), so the polynomial lower claim cannot extend to all α>R. No sharp large-u exponential asymptotic or actual Ising domination is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#1-the-proved-estimate-and-the-ising-condition-it-does-not-supply
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#4-the-full-gaussian-quadratic-form-and-its-matching-lower-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#43-matching-lower-bound-and-the-large-intensity-boundary
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch23-walk-obstacle-review.md
+relation_list:
+- type: use
+  target_id: u3310-ordinary-obstacle-walk-row-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md#41-exact-annealed-path-formula-and-the-row-sum
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-entropy-weak-limit-posterior-obstruction
+kind: conclusion
+title: Zero record entropy and weak joint convergence do not ensure posterior sufficiency
+claim: For z∈[0,2π], x∈{±1}, joint density(1+xε sin(nz))/(4π),0<ε<1, the record z is exactly uniform and has zero entropy relative to uniform. The joint law converges weakly to independent fair x and uniform z, yet E[x|z]=ε sin(nz) and E|E[x|z]|²=ε²/2 for all n. This non-Ising example forbids inferring complete posterior sufficiency from likelihood UI and weak convergence alone; it does not refute the earlier conditional Ising posterior theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-transcript-entropy.md#5-the-posterior-and-phase-gaps-are-not-silently-closed
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-transcript-entropy.md
+relation_list:
+- type: rule_out
+  target_id: astra-e-gap-transcript-conditional-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-transcript-entropy.md#5-the-posterior-and-phase-gaps-are-not-silently-closed
+  note: Rules out using record-law entropy UI plus weak joint convergence alone to exhaust fine posterior information.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

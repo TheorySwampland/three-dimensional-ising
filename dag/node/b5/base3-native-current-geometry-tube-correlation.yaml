@@ -1,0 +1,21 @@
+id: base3-native-current-geometry-tube-correlation
+kind: conclusion
+title: Critical correlation inside a monotone tube
+claim: For lattice endpoints a,b, fix any coordinate-monotone nearest-neighbor path γ of length n=|a−b|₁. For integer r≥0, the actual free Ising correlation on its induced radius-r ℓ∞ tube satisfies G_{T(γ,r)}(a,b)≤C(1+n)^{−1}exp[−cn/(r+1)²], with model-dependent constants uniform in the path, endpoints and radius.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#critical-correlation-inside-a-monotone-tube
+topic_list:
+- current
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md#5-mark-adapted-monotone-tube-geometry
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#critical-correlation-inside-a-monotone-tube
+  note: 采用 monotone-tube height section 几何
+- type: use
+  target_location: https://arxiv.org/pdf/1502.03050v3
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md#critical-correlation-inside-a-monotone-tube
+  note: 采用 Lemma2.7 证明中的 finite-volume modified Simon inequality
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

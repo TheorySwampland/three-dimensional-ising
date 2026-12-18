@@ -1,0 +1,30 @@
+id: u337-hg-source-weighted-aperture-stability
+kind: conclusion
+title: H2 下的源依赖孔损失与非线性余量比较
+claim: 在 H2 下，固定实离面紧支光滑源，令 T_{a,p}(A)=Σ_{z∈A}(1+|az|)^(−p)。有限或无限确定孔满足 ρ(A)<1 时，Cap_{a,f}(A)≤C_f a^(2Δ+1)T_{a,4Δ}(A)/(1−ρ(A))。对 N_a=M_a−L_a，另采用 LS decoder 误差 ε_a→0，有 ||(I−Q_A)N_a||₂≤ε_a+C_f[ a^(Δ+1/2)T_{a,4Δ}^{1/2}+a^(2−Δ)T_{a,8−4Δ}^{1/2}]/√(1−ρ(A))，不为 ε_a 添加速率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#6-h2-下的源依赖估计与非线性余量
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG24–HG27；H2 与无速率 decoder 接口。
+relation_list:
+- type: use
+  target_id: u337-hg-infinite-aperture-continuity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#6-h2-下的源依赖估计与非线性余量
+  note: HG24–HG25 使用 HG17/HG22。
+- type: use
+  target_id: u337-e-plane-average-influence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#6-h2-下的源依赖估计与非线性余量
+  note: HG5/HG24 采用 SI 原态平均单孔增益。
+- type: use
+  target_id: u337-e-optimal-microscopic-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#6-h2-下的源依赖估计与非线性余量
+  note: N_a 部分明确采用 HG6 的 LS decoder L² 近似。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

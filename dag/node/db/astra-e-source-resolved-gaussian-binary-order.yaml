@@ -1,0 +1,21 @@
+id: astra-e-source-resolved-gaussian-binary-order
+kind: conclusion
+title: Gaussian and binary contrast are ordered entrywise in four source labels
+claim: For Gaussian overlap observations Y_i=√s_i X_i+Z_i, set q_−(s)=E tanh²(s+√sZ) and q_+(s)=(e^(4s)−1)/(e^(4s)+3). Coordinate replacement gives0≤K_Bq−≤K_Gaussian≤K_Bq+≤D₄/2 entrywise, and likewise for the three-pairing symmetrization (8). B_q uses squared reliability, not flip probability. The order follows from the positive local contrast factor and is not a Blackwell-equivalence claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#3-entrywise-gaussianbinary-channel-order
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-resolved-response.md
+relation_list:
+- type: use
+  target_id: astra-e-source-resolved-positive-contrast
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#3-entrywise-gaussianbinary-channel-order
+  note: Multiplies the scalar channel bracket by the nonnegative local contrast factor.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

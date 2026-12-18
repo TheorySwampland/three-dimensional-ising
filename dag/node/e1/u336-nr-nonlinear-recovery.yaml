@@ -1,0 +1,22 @@
+id: u336-nr-nonlinear-recovery
+kind: conclusion
+title: 真实非线性 plus-box 响应在固定尺度准确恢复亏损
+claim: NR6、§6–7：保持完整 Gaussian 源和原 C_R，逐盒极限的实际非线性 plus-box 响应下降至 M_R(h)，对有限半径与正场的 reciprocal-response 下证书上确界等于δ_R。有限自由域若先补全缺失图，极限一般不是原域响应；保留原缺边的 native 子域族才恢复原域亏损。仅固定尺度定性恢复，不给统一正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch18-nonlinear-domain-response.md#6-the-actual-nonlinear-full-source-plus-box-family
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch18-review-nonlinear-domain.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-mr-all-amplitude
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch18-nonlinear-domain-response.md
+  note: §6 使用 Lee–Yang 的 reciprocal Jensen deficit 证书。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

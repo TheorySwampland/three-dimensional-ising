@@ -1,0 +1,26 @@
+id: u338-susceptibility-volume-field-collapse
+kind: conclusion
+title: The susceptibility-volume field vanishes inside the comparison window
+claim: With B_{β,N}²=N³χ(β), define Ψ_{β,N}=B_{β,N}^{−1}∑σ_xδ_{x/N}. In the actual window ε_N=h_NC_N→0, E‖Ψ_{β_c−h_N,N}‖_{E₅}²≤Cε_N, hence Ψ⇒0 in strong S′ and every fixed mixed Schwartz moment of positive degree tends to zero (OE15–17). At fixed subcritical β, the Gaussian-source variance divided by N³χ(β) instead tends to ∫φ²>0 (OE18). That fixed-temperature calibration is not uniform in this triangular window, while the original critical-variance normalization retains its second moment (OE19).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-observation-escape-batch-14.md#4-the-susceptibility-volume-field-vanishes-in-the-window
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-observation-escape-batch-14.md#5-the-two-orders-of-limits-at-second-order
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-thermal-observation-escape-batch-14.md
+relation_list:
+- type: use
+  target_id: u338-observation-window-endpoint-escape
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-observation-escape-batch-14.md#4-the-susceptibility-volume-field-vanishes-in-the-window
+  note: Uses the actual susceptibility/window comparison.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-observation-escape-batch-14.md#5-the-two-orders-of-limits-at-second-order
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-observation-escape-batch-14.md#5-the-two-orders-of-limits-at-second-order
+  note: Substituting a fixed-subcritical large-volume asymptotic into the HC/TC comparison window without paying observation-scale near-critical information.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

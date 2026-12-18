@@ -1,0 +1,16 @@
+id: u334-n5-fixed-padding-plaquette-toggle-cost
+kind: conclusion
+title: Fixing integer padding destroys a uniform plaquette-toggle cost
+claim: On one square with first counts (1,0,2m,0), second current zero and source {u,v}, the fixed-padding boundary-preserving toggle gives (0,1,2m+1,1), attaches the outside component, and has exact probability ratio J²/(2m+1)→0. Every atom has positive finite-J current probability. Therefore holding magnitudes fixed does not justify a padding-uniform t² attachment cost. This example does not satisfy the protected-core guard and does not contradict the legitimate full-count cell heat bath, which marginalizes or resamples its magnitudes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/next-batch-integer-current-plaquette-attachment.md#5-why-holding-cell-padding-fixed-is-a-different-experiment
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-next-batch-integer-current-plaquette-attachment.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

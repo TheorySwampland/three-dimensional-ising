@@ -1,0 +1,23 @@
+id: u332-e-source-edge-exact-poisson-error
+kind: conclusion
+title: The finite-source edge law has an exact Poisson total-variation error
+claim: For a root-incident edge e={0,v} in the actual critical source current P^(0x), its pgf is cosh(β_c(z−1))+r_x(v)sinh(β_c(z−1)), with r_x(v)=G(x−v)/G(x). Its total-variation distance from Poisson(β_c) equals sinh β_c cosh β_c |r_x(v)−1|. Thus the one-edge marginal converges to that Poisson law as |x|→∞. This finite-source formula and exact error do not assert independence of incident edges, whose total source parity remains odd.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#5-the-source-edge-poisson-law-with-an-exact-error
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-local-odd-field-projection.md
+  - research/critical-3d-ising-conformal-limit-2/msg/local-odd-field-adoption-review.md#additional-conclusion
+  note: The recorded review covers the marked-edge pgf and exact total-variation coefficient. Explicit additional conclusions are the exact source-edge Poisson TV error, finite positive-bond amplitude and logarithmic translation window. They match the existing peer records.
+relation_list:
+- type: refer
+  target_id: u333-fq-iic-edge-palm
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md#5-the-source-edge-poisson-law-with-an-exact-error
+  note: That existing record includes the limiting IIC marginal and Palm deletion shift; this record retains the finite-source exact error.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

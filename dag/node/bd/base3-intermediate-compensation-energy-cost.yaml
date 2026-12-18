@@ -1,0 +1,18 @@
+id: base3-intermediate-compensation-energy-cost
+kind: conclusion
+title: Native residual energy variance
+claim: For each fixed M<∞, uniformly over real large N, 0≤θ≤1 and 0≤tq_N≤M, inf_{k∈R}Var_{P_{t,θ}}(E_B−kX²)≥c_{f,M}N³. The statement uses finite-energy conditional kernels of pairs where the source is strictly positive and requires no spatial mixing, source-free collar, or remote test region. For tq_N≤M and 0≤θ≤1, both full-law relative entropies and both relative entropies of the spin marginal on the positive-source region are at least c_{f,M}N³θ²/2; their affinities are at most exp(−c_{f,M}N³θ²/8). This does not lower-bound the aggregate X marginal information.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/intermediate-compensation.md#native-residual-energy-variance
+- research/critical-3d-ising-conformal-limit-3/work/intermediate-compensation.md#entropy-overlap-and-the-source-projection
+topic_list:
+- information
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/metric-source-projection.md#an-explicit-bounded-local-probe-detects-each-original-coupling
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/intermediate-compensation.md#native-residual-energy-variance
+  note: 采用 MP25–MP26 的逆条件密度 parity 系数提取，并新增实际 collective coupling 控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

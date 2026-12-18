@@ -1,0 +1,25 @@
+id: u336-cf-cycle-coefficient-two-failure
+kind: conclusion
+title: 正源实际 cycle 反驳一般系数二补偿
+claim: CF5、CF26–30：256-cycle、tanh J=31/32、全顶点单位正源的精确有理证书给 E+D₀>2K；任意固定圆周长≥8 的充分细正源离散族同样失败。失败在小参数扰动及保 transmission 的源外细分下保持。仅反驳一般有限 cycle 保留系数二，不否定 bare-cycle 系数二、unicycle 系数三或原临界 cubic 问题。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-cycle-retained-margin-counterexample.md#1-the-exact-finite-statement-being-disproved
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch16-review-cycle-retained-margin.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-cb-physical-source-cone
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-cycle-retained-margin-counterexample.md
+  note: CF §6–7 验证反例确实属于原非负物理源锥并采用其细分表达。
+- type: refer
+  target_id: u336-cb-cycle-unicycle-budget
+  note: 反例尊重旧 bare-cycle 与 unicycle 已证界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-colored-fragment-escape-budget
+kind: conclusion
+title: Missed colored variance is a source-weighted escape budget
+claim: For the same fixed source supported in B, ε_B=v^(−1)Σ_{i,j}w_iw_j P(i↔j in full colored FK but not using only edges inside B). Repeated indices contribute zero. With original-temperature plus-boundary magnetization m_B^+, ε_B≤min{1,(2||w||₁/v)Σ_iw_i m_B^+(i)}. This controls the missing second-moment fraction, not δ itself, and does not provide a growing-source fixed-dilation estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#4-deterministic-finite-buffers-in-the-specified-critical-state
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#6-evidence-sources-and-research-decision
+  note: Exact integer colored-FK and independent replica/Bernoulli calculations verify moments, integer-k bounds through k=8, posterior brackets, refinements and boundary/calibration examples. Finite tests do not certify critical disintegration or growing-scale capture.
+relation_list:
+- type: use
+  target_id: astra-e-colored-fk-source-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fk-fragment-variance-brackets.md#4-deterministic-finite-buffers-in-the-specified-critical-state
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

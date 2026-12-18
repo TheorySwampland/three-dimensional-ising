@@ -1,0 +1,55 @@
+id: base-current-nongaussian-criterion
+kind: conclusion
+title: Weighted current-connection criterion for non-Gaussianity
+claim: |-
+  Fix \(0\le f\in C_c^\infty(\mathbb R^3)\), \(f\ne0\), and put
+  \[
+  A_a=c\,a^{3-\Delta},\qquad
+  Z_a(f)=\sum_{x,y}f(ax)f(ay)G(x,y),\qquad
+  V_a(f)=A_a^2Z_a(f).
+  \]
+  Define a probability on ordered pairs of lattice sites by
+  \[
+  \nu_{a,f}(x,y)=\frac{f(ax)f(ay)G(x,y)}{Z_a(f)}.
+  \]
+  Draw two independent endpoint pairs from \(\nu_{a,f}\), and average the limiting connection probability:
+  \[
+  \overline p_a(f)
+  =\sum_{x_1,\ldots,x_4}
+  \nu_{a,f}(x_1,x_2)\nu_{a,f}(x_3,x_4)
+  p(x_1,x_2,x_3,x_4).
+  \tag{3}
+  \]
+  Multiplying (1) by the four test weights and summing gives the exact identity
+  \[
+  \kappa_4(\Phi_a(f))
+  :=\mathbb E\Phi_a(f)^4-3[\mathbb E\Phi_a(f)^2]^2
+  =-2V_a(f)^2\overline p_a(f).
+  \tag{4}
+  \]
+
+  **Conditional proposition.** Suppose the law and moment convergence requested in the problem hold along a sequence \(a\downarrow0\), with \(V_a(f)\to V(f)>0\). Then
+  \[
+  \liminf_{a\downarrow0}\overline p_a(f)>0
+  \quad\Longleftrightarrow\quad
+  \kappa_4(\Phi(f))<0.
+  \tag{5}
+  \]
+  In fact the limit of \(\overline p_a(f)\) exists, because both moment terms and the denominator in (4) converge. A positive lower bound \(\varepsilon\) gives
+  \[
+  \kappa_4(\Phi(f))\le-2\varepsilon V(f)^2<0,
+  \]
+  which directly establishes the problem's one-real-test-function definition of non-Gaussianity. This reduction needs neither conformal covariance nor a pointwise four-point scaling limit.
+
+  If every nonnegative compactly supported smooth test has zero limiting fourth cumulant, (7) gives all Gaussian moments for each such test. For a signed compactly supported smooth \(f\), choose a nonnegative compactly supported smooth \(h\ge|f|\). The absolute value of each integrated Wick defect for \(f\) is bounded by the corresponding defect bound for \(h\), because the kernels on the right of (6) are nonnegative. Thus every signed compact test also has Gaussian moments. The Gaussian moment problem is determinate. Finally, approximation of a Schwartz test by compactly supported smooth tests and almost-sure continuity of the limiting tempered distribution extend Gaussianity to every Schwartz test. Consequently, under the target moment convergence, some nonnegative compact test must have a strictly negative fourth cumulant whenever the field is non-Gaussian.
+
+  This last conclusion uses special Ising inequalities. A general non-Gaussian random variable can have zero fourth cumulant. For four fixed mutually disjoint macroscopic balls and nonnegative nonzero probes supported in them, assume a uniform positive lower bound ε on the unaugmented double-current connection probability and positive limiting mixed covariances V₁₂,V₃₄. Then the limiting mixed fourth cumulant is at most −2εV₁₂V₃₄<0, and the sum of the four probes is a nonnegative non-Gaussian witness. This is a stronger sufficient target than the averaged criterion and is not established for the critical model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md#weighted-connection-criterion
+- research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md#separated-source-criterion
+topic_list:
+- current
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u332-e-raw-gaussian-fourth-contraction
+kind: conclusion
+title: Exact center-averaged raw fourth-defect contraction
+claim: Let W_N(a)=∑xN⁻³e^{−|x−a|²/(2N²)}σ_x and 𝒜_N^av=∫_[0,1]³−κ₄(W_N(a))da. Then ∂_t𝒜_N^av≤0. For an independent uniform center U, however, −κ₄(W_N(U))=𝒜_N^av−3Var_U(EW_N(U)²); the variance correction cannot be dropped in an exact monotonicity claim for the phase-mixture cumulant.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-signed-energy.md#7-exact-center-averaged-raw-contraction-with-the-mixture-correction-retained
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-signed-energy-root.md
+relation_list:
+- type: use
+  target_id: u332-e-gaussian-signed-gradient-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-signed-energy.md#7-exact-center-averaged-raw-contraction-with-the-mixture-correction-retained
+  note: 使用同一signed-gradient第四累积量非正性；原稿§7保留非零Wick交叉项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

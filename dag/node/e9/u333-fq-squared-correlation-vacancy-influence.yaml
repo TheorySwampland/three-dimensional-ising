@@ -1,0 +1,22 @@
+id: u333-fq-squared-correlation-vacancy-influence
+kind: conclusion
+title: Actual vacancy-flag influence is bounded by squared spin correlation
+claim: For a finite original cubic free graph with arbitrary background holes A, let ρ_i(A) be its normalized single-hole partition ratio. For distinct i,j outside A,0≤logρ_i(A∪j)−logρ_i(A)≤C_βG(i,j)², C_β=6β_c/tanhβ_c, with G the original full critical covariance (DV7). Fixed-hole free limits preserve the bound. The actual annealed mask conditional p_i(A)=αq_iρ_i(A)/(1+αq_iρ_i(A)) therefore has influence c_ij≤C_βαq_iG(i,j)² (DV8), uniformly over all background flag patterns. The activity belongs to the receiving site i. These statements concern the true annealed vacancy law and hold at every fixed finite dose; no small Binder defect or twin restriction is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacancy-influence-and-covariance-concentration.md#2-a-square-bound-on-the-actual-two-hole-cavity-interaction
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-vacancy-influence-and-covariance-concentration.md
+  note: The independent review retains DV23’s distinction between an all-real-scale shell bound and decay only on the selected SQ list.
+relation_list:
+- type: use
+  target_id: u333-fa-cavity-dose-calibration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/vacancy-influence-and-covariance-concentration.md#sources-bounded-duplication-check-and-roles
+  note: CA supplies the exact cavity normalization and all-label one-site DSS comparison; the squared two-hole influence is new.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

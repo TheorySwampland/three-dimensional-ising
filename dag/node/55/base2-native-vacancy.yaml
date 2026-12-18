@@ -1,0 +1,32 @@
+id: base2-native-vacancy
+kind: conclusion
+title: Exact vacancy identity
+claim: |-
+  Let `eta_0` have the sourceless parity law on H, with weights in (1). For a deterministic vertex set A, let `S_A(eta_0)` be the union of all components of `eta_0` that touch A, including isolated vertices of A.
+
+  **Proposition 1.** The original single-source component obeys
+
+  \[
+  \boxed{
+  Q_w^{\mathrm{odd}}(C\cap A=\varnothing)
+   =\mathbb E_H^{\mathrm{even}}
+   \frac{V_{H\setminus S_A(\eta_0)}(w)}{V_H(w)}.
+  }
+  \tag{2}
+  \]
+
+  The even parity graph on the right is sampled independently under its original sourceless law. No auxiliary positive-even current decoration is inserted into C.
+
+  Since S_A contains A, the identity gives the deterministic deletion-loss lower bound Q_w^odd(C∩A≠∅)≥1−V_(H\A)(w)/V_H(w). Isolated vertices and repeated marked sources remain included.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#exact-vacancy-identity
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-capacity-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

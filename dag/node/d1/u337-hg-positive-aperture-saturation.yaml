@@ -1,0 +1,17 @@
+id: u337-hg-positive-aperture-saturation
+kind: conclusion
+title: 正场孔势的递减增量与精确两孔饱和
+claim: 在原零场自由半空间给孔口邻点加正场 β_c，以固定非负离面源包络加权得到 V(A)。有限 A⊆B、z∉B 时，0≤V(B∪{z})−V(B)≤V(A∪{z})−V(A)，故 V 单调、次模、次可加。对不同 z,w，V({z,w})=[V({z})+V({w})]/[1+tanh²β_c S_H(w−z)]。固定大小配对覆盖只改善常数，不能改变面积上界的网格幂次。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/hole-geometry.md#2-真正正孔势的饱和成立的部分与它的限度
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-hole-geometry.md
+  note: HG v1，HG8–HG10；非负场势，不是 signed 钉场 covariance 单调性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

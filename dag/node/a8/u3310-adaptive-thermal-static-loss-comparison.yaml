@@ -1,0 +1,24 @@
+id: u3310-adaptive-thermal-static-loss-comparison
+kind: conclusion
+title: 实际逐删热预算与最终保留源响应定量比较
+claim: 按固定格点枚举逐删实际 cut，令 H_i 为此前删点后的原图，z_i=w1_(H_i−v_i)，δ_i、τ_i 为同一适应源的真实删点响应和星热导数。对非负可和 w，B=Σ1_(v_i∈cut)δ_i、Θ=Σ1_(v_i∈cut)τ_i 满足 L_βB≤Θ≤U_βB≤U_βV_w。普通 RI 的 p_u=1−e^(−u/γ) 给最终保留源响应 d_E 的夹逼 U_β⁻¹EΘ−2p_uV_w≤E d_E≤L_β⁻¹EΘ+2p_uV_w。无穷枚举通过 ORM 一致域误差识别真实终域；没有背景热响应单调性或已付宏观正比例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp7-实际逐删图和适应源
+source_label: TP7
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch46-star-thermal-ri-positive-budget-review.md
+relation_list:
+- type: use
+  target_id: u3310-star-thermal-deletion-comparability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp7-实际逐删图和适应源
+- type: use
+  target_id: u3310-critical-uniform-induced-domain-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/star-thermal-ri-positive-budget.md#tp7-实际逐删图和适应源
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

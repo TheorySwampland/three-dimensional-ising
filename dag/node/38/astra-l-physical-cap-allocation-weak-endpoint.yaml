@@ -1,0 +1,22 @@
+id: astra-l-physical-cap-allocation-weak-endpoint
+kind: conclusion
+title: The actual completed density has a weak L3/2 bound
+claim: For the same completed density, CWE13 gives E[j_F1_{j_F>B}]≤min{m,B_JB^−1/2} and P(j_F>B)≤min{1,m/B,B_JB^−3/2}. Equivalently its weak L^(3/2) norm is at most (2√2D_τ)^(2/3)Λλ_R^(1/3). For 0<α<1/2, E[j_F^(1+α)]≤m^(1−2α)B_J^(2α)/(1−2α). This is a weak endpoint bound, with the actual mass retained. The actual pointed allocation also has the weak tail C_F(a>A)≤min{m,D_τΛ√λ_RA^(−1/2)}, retaining the original complete query clock, cap and carrier.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-cap-endpoint-tails-and-truncated-square-costs.md#3-the-actual-completed-density-has-a-weak-32-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-cap-endpoint-tails-and-truncated-square-costs.md#2-the-full-space-weak-allocation-endpoint
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p85-original-cap-endpoint-tails-and-truncated-square-costs.md
+relation_list:
+- type: use
+  target_id: astra-l-attachment-prefix-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-cap-endpoint-tails-and-truncated-square-costs.md#3-the-actual-completed-density-has-a-weak-32-bound
+  note: CWE4 使用 APT 的合法 pre-answer score 投影，然后才插入 completed density 尾事件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,16 @@
+id: u333-c-natural-sampler-physical-response-gap
+kind: question
+title: A vanishing physical response for the same natural-input sampler
+claim: For the unchanged original objective $I_R=\mathfrak L_R(b)$ with its actual retained mask, normalized auxiliary-disconnection score and optional original far-ball score, NWA21 gives $|I_R-\widehat I_R|\le m_R$. The displayed $\widehat I_R$ still contains $E_{P_R}[(1-f_R)\sum_jd_jb_j]$. An actual bound $\widehat I_R=o(1)$ for this same functional and kernel is still required; weighted approximation alone does not provide it. The sampler calls the target current probabilities and supplies no new estimate of that physical response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md#6-the-exact-remaining-physical-estimate
+topic_list:
+- current
+relation_list:
+- type: refer
+  target_id: u333-c-completed-loss-natural-input-error
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-input-approximation-and-original-completed-loss.md#6-the-exact-remaining-physical-estimate
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

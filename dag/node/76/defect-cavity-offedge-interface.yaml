@@ -1,0 +1,21 @@
+id: defect-cavity-offedge-interface
+kind: conclusion
+title: off-edge 补偿的协方差差及基线矩阵运输接口
+claim: 原 full/deleted 正背景的 energy 协方差差绝对值≤两交叉 propagator 乘积差 Γ，不断言该协方差差有符号。有限 W 上原 pair loss D(u,F)≤exp(a_cuGA)D(0,F)exp(a_cuAG) 逐项成立，给 CV26–27 trace 预算；原 staircase 的粗界 exp(CuR²) 不提供消失费用。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md#baseline-transport-boundary
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cavity-retained-compensation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-energy-response.md#clock-proof
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md
+  note: CV22 采用 clock identity 和正 character 单调性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

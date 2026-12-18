@@ -1,0 +1,58 @@
+id: base-conditional-first-zero-growth
+kind: conclusion
+title: Quantitative zero consequence under two-sided covariance scaling
+claim: |-
+  Suppose now that the exact Riesz asymptotic is assumed, so a fixed compact smooth nonnegative test \(f\not\equiv0\) has
+
+  \[
+  S_N=\sum_x f(x/N)\sigma_x,\qquad
+  V_N=\mathbb E S_N^2\asymp N^{6-2\Delta}.
+  \]
+
+  Let \(R_N\) be the nearest positive imaginary zero distance of the mgf of \(X_N=S_N/\sqrt{V_N}\). The letters \(R_N\) in this section denote a zero distance, not a lattice radius. The Lee–Yang note proves
+
+  For \(9/14<\Delta<3/4\), its response criterion and (1) imply
+
+  \[
+  R_N\leq CN^{e(\Delta)},\qquad
+  -\kappa_4(X_N)\geq cN^{-4e(\Delta)},
+  \tag{15}
+  \]
+
+  where
+
+  \[
+  e(\Delta)=\frac{\Delta-q(3-\Delta)}{1-q}
+  =8\Delta-15+\frac{27}{4\Delta}>0.
+  \]
+
+  Hence
+
+  \[
+  R_N\leq C(\log N)^{3/2},\qquad
+  -\kappa_4(X_N)\geq c(\log N)^{-6}.
+  \tag{16}
+  \]
+
+  These bounds permit the fourth cumulant to vanish. They quantify the remaining gap but do not prove a non-Gaussian limit, including at the endpoint. The logarithmic bound R_N≤C(log N)^(3/2), −κ₄≥c(log N)^(−6) is specifically the endpoint Δ=3/4 statement; it is not a consequence for every Δ in the preceding open interval.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#quantitative-zero-consequence-under-two-sided-covariance-scaling
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/lee-yang-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#quantitative-zero-consequence-under-two-sided-covariance-scaling
+  note: 采用零点乘积与实场响应准则。
+- type: use
+  target_id: base-conditional-boundary-magnetization
+  evidence_location: research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#quantitative-zero-consequence-under-two-sided-covariance-scaling
+  note: 采用本稿条件性磁响应上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

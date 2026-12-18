@@ -1,0 +1,22 @@
+id: u332-l-original-hellinger-occupation-quantile
+kind: conclusion
+title: A quadratic occupation quantile under original P
+claim: For HLE’s common lower-likelihood stop and any predictable query class J, set E_J=Σ_(k<νε)1_J h_k. Under ||ξ||_Lp(P_U)≤B_p, 1<p<2 and r_p=1−1/p, d=H_A^ε(J) satisfies d≤2Γ(A)κ+B_p P(A∩{E_J>κ})^r_p for every κ>0 (HLE28). This is an original-P probability estimate for a score measurable from the actual stopped current record, with no finite expected query-count assumption. The additional mean bound E_P[1_AξE_J]≤ε⁻¹ᐟ²Γ(A) is a ξP mean, not an unweighted P mean. Conditional triangular discrimination T_k obeys T_k/4≤h_k≤T_k/2; no unstandardized Σ(p_k−q_k)² floor follows without controlling answer probabilities away from zero and one.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/late-source-hellinger-energy.md#5-a-quadratic-occupation-quantile-under-original-p
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-late-source-hellinger-energy.md
+  note: Accepted v2 after correcting the statement about simultaneous upper and lower crossings.
+relation_list:
+- type: use
+  target_id: u332-l-lower-likelihood-affinity-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/late-source-hellinger-energy.md#5-a-quadratic-occupation-quantile-under-original-p
+  note: Uses the lower-barrier alive affinity density and its stopped Lp estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

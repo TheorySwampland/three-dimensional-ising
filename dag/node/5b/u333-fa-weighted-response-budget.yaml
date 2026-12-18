@@ -1,0 +1,29 @@
+id: u333-fa-weighted-response-budget
+kind: conclusion
+title: An inverse-factorial weighted full-response budget
+claim: On every original full-good mask with q=q₀<1 and g₀=1−q₀, AP gives S_k,B≼u_kI, u_k=k!g₀^{−k}; its refinement ũ_k=k!g₀^{−(k−1)}(1+q₀) is also allowed. For the optimally eliminated responses, RDI11 gives Σ_{k≥1}R_k/u_k≤E_B[1_G(B)‖g_B‖²]≤min{1,α}V_X. The forced representation retains its full forced indicator and projection. These dimension- and scale-independent bounds have inverse-factorial weights, not the growing c^{−k} weights required for a small tail. Actual Jackson and fixed macroscopic-test sufficiency remain unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-mask-degree-response-intake.md#rdi11-additional-ap-consequence-a-weighted-full-response-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-appell-quintic-and-degree-response.md#7-di-and-rdi11-retain-the-genuine-all-degree-gap
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/c70-appell-quintic-intake/intake.md#6-all-degree-response-genuine-finite-progress-and-the-obstruction-that-remains
+source_label: RDI11
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-appell-quintic-and-degree-response.md
+  note: RDI11 为审稿者新增组合；采用说明记录协调者另行核对该组合。
+relation_list:
+- type: use
+  target_id: u333-fa-appell-layer-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-mask-degree-response-intake.md#rdi11-additional-ap-consequence-a-weighted-full-response-budget
+  note: AP 的完整最高系数 Schur 上界，非 Appell=orthogonal layer 误认。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-mask-degree-response-intake.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-mask-degree-response-intake.md#rdi11-additional-ap-consequence-a-weighted-full-response-budget
+  note: DI6保留完整原强制mask响应。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

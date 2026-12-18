@@ -1,0 +1,28 @@
+id: u336-sq-arbitrary-exterior
+kind: conclusion
+title: uniform square 对任意 ferromagnetic exterior 的 native 自由基准界
+claim: SQ3、SQ24–25：uniform四cycle内部固定、任意有限非负零场exterior可接全四顶点，实际two-replica domain的native doubled-coupling非负源方差均值≥原free square方差一半。原critical固定plaquette可经局域极限采用，并控全native到square的annealed loss；不证任意intermediate exterior单调、growing cube或signed matrix order。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-square-exterior-baseline.md#1-result-arbitrary-exterior-with-the-free-square-as-baseline
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch28-review-square-exterior.md
+relation_list:
+- type: use
+  target_id: u336-ad-negative-square-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-square-exterior-baseline.md
+  note: §3 采用 AD 的symmetrized opposite/adjacent kernel，进一步计算真实squared exterior weight。
+- type: use
+  target_id: u336-gs-gaussian-spatial-reveal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-square-exterior-baseline.md
+  note: SQ25 的完整native conditional variance解释另用 GS；SQ3纯有限定理不需GS。
+- type: refer
+  target_id: u336-ad-forest-two-terminal
+  note: 推广uniform square的baseline比较到任意四端exterior；未推广其intermediate单调性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

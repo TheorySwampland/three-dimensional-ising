@@ -1,0 +1,23 @@
+id: defect-positive-cavity-endpoint-transport
+kind: conclusion
+title: Positive cavity ratio and exact critical-endpoint transport
+claim: For a finite free zero-field ferromagnet, four fixed nonnegative sources with Q=−κ₄>0, and m positively coupled window edges cooled by tanh J_e↦z tanh J_e, Q(J(z))=P(z)/H(z)² with nonnegative-coefficient polynomials of degrees at most 2m and m; H is source-free. For their normalized degree laws Y,X, put L(τ)=log(Q₀/Q_τ), δ_W=EY−2EX and B_W(τ)=log E exp[−τ(X−EX)]. Then L(τ)=τδ_W+2B_W(τ)−B_P(τ) and δ_W≥[L(τ)−2B_W(τ)]₊/τ. No source-rarity factor occurs. A four-cycle attains equality for every τ, so the coefficient two and full vacuum correction cannot generally be reduced.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#exact-endpoint-transport
+- research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#positive-cavity-polynomial
+- research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#curvature-calibration
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#positive-cavity-polynomial
+  note: The retained positive clock representation supplies the coefficient-positive numerator.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

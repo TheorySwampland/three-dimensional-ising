@@ -1,0 +1,27 @@
+id: astra-l-all-real-initial-guarded-likelihood-tail
+kind: conclusion
+title: Initial and stopped likelihood tails at real scales
+claim: For the actual stopped maximum Z_*^σ, IGT15–17 give E[Z_σexp{θ(Z_*^σ/K)^(1/d)}]≤C_1 and E[Z_σ^p]≤C_p,dK^(p−1), for (K,d)=(C_*R²λ_R/ρ_0,3) or (C_*R⁴/ρ_0,2). For ξ_R itself, IGT18 gives H_R(u)≤C_1min{exp[−θ(u/(C_*R²λ_R))^(1/3)],exp[−θ√(u/(C_*R⁴))]}. These moving-threshold bounds retain the crossing overshoot. The stopped proper first-source likelihood requires the actual covariance guard G_{H_σ}(x,y)/G(x,y)≥ρ₀ and retains source mass c_R∈[1,3]. For the initial ξ_R one may take ρ₀=1. The two tail scales must retain their respective exponents; no fixed-threshold uniform integrability or future proper-law kernel is added.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-initial-and-guarded-likelihood-tails.md#4-true-initial-and-stopped-tails-including-the-whole-observed-maximum
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-initial-and-guarded-likelihood-tails.md#1-original-law-and-inherited-contracts
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-initial-and-guarded-likelihood-tails.md#6-paid-large-overshoots-of-that-same-observation
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p81-original-initial-and-guarded-likelihood-tails.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-initial-and-guarded-likelihood-tails.md#4-true-initial-and-stopped-tails-including-the-whole-observed-maximum
+  note: IGT6–8 明确采用 GI 原 stopped density、marked ceiling 和初始 marginal 合同。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/received/p81/75f82c49e6631a16ab084631f202283ceb12099d-SPL-main.md.txt
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-initial-and-guarded-likelihood-tails.md#4-true-initial-and-stopped-tails-including-the-whole-observed-maximum
+  note: IGT4–5 明确采用 SPL 原 homogeneous critical 的协方差下界与 Gaussian scale 比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

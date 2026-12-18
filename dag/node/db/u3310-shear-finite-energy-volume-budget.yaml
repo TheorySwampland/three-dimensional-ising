@@ -1,0 +1,21 @@
+id: u3310-shear-finite-energy-volume-budget
+kind: conclusion
+title: Finite energy makes the shear source map legal but pays no critical decay
+claim: For the original SSH boxes, ε_L=[τ/(1+τ)]^|E_(2L)| gives K_(L,2L)(B′,A)≥ε_L, η_(L,2L)≤1−ε_L and c_L(V,x)≤exp(4β|E_L|)/ε_L, uniformly in source dimension and Gram eigenvalues at fixed L. Since |E_L|≍L³, this is a volume-exponential source cost and Σ_jε_(2^jL₀)<∞. The resulting guaranteed dyadic contraction envelope has a positive limiting product and supplies no polynomial decay. This does not assert that the actual angular norms cannot contract faster.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#what-finite-energy-actually-supplies
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch21-stress-source-review.md
+  note: Final PASS binds the revised freeze with its complete exterior collar; SSH29 remains an explicit unproved premise.
+relation_list:
+- type: use
+  target_id: u3310-shear-annular-adjoint-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#what-finite-energy-actually-supplies
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: base3-thermal-matrix-response-area-obstruction
+kind: conclusion
+title: Area obstruction and exact Ising benchmark
+claim: For A independent vertical Ising chains with zero tangential coupling, the normalized mode has J_A=1−r², score variance A(1−r²), r′=1−r², and E_πf⁴≤3. The finite-cylinder score Cauchy–Schwarz bound loses exactly the area A despite this fourth-moment bound. Projection onto the linear energy-response sector has squared norm (1−r²)/A and recovers r′² exactly. This is an anisotropic benchmark, not the homogeneous three-dimensional target or a counterexample to its conjectured conclusion; a bound on the total fourth moment alone does not give the required projection estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#area-obstruction-and-exact-ising-benchmark
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: base3-thermal-matrix-response-score
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#area-obstruction-and-exact-ising-benchmark
+  note: 对照真实 finite-cylinder inequality。
+- type: rule_out
+  target_id: base3-odd-thermal-matrix-element-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/thermal-matrix-response.md#area-obstruction-and-exact-ising-benchmark
+  note: The raw score Cauchy–Schwarz route cannot remove the transverse area merely from a bound on the normalized odd mode’s total fourth moment. The independent-chain benchmark still loses exactly A with E f⁴≤3; the result does not rule out the homogeneous target or a separate energy-sector projection estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

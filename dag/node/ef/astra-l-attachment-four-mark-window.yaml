@@ -1,0 +1,26 @@
+id: astra-l-attachment-four-mark-window
+kind: conclusion
+title: Attachment fees near the original target marks
+claim: For target cubes of radius ρ, define D_R^tar=24e^(3/2)c_Lq_*(R)λ_ρ. ATW13 bounds the actual attachment fee whose origin lies within ρ of {x,y} by min{M_H,ΛD_R^tar,2B_p(R)(D_R^tar)^r_p}. On a specified H/IP-H family with 0<δ_R≤1/2, δ_R→0 and the original logarithmic L_R, ρ_R=⌊δ_R^−b⌋ with 0<b<1/2 makes this fee o(1), uniformly over admitted finite caps. On the same stipulated H/IP-H collapse family, ATW18–19 simultaneously remove generating-mark neighborhoods of radius δ_R^(−b_src), b_src<1/3, and target neighborhoods of radius δ_R^(−b_tar), b_tar<1/2, with vanishing error. The remaining intermediate window and any positive mass are still unpaid.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-fees-near-four-marks.md#4-original-target-neighbourhoods-and-the-three-dimensional-scale-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-fees-near-four-marks.md#5-the-exact-p6028-kernel-outside-all-four-mark-neighbourhoods
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p74-actual-attachment-fees-near-four-marks.md
+relation_list:
+- type: use
+  target_id: astra-l-attachment-prefix-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-fees-near-four-marks.md#4-original-target-neighbourhoods-and-the-three-dimensional-scale-bound
+  note: ATW18 使用 APT13 的同初始 Lp 前缀尾。
+- type: use
+  target_id: astra-l-query-origin-attachment-spread
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-fees-near-four-marks.md#4-original-target-neighbourhoods-and-the-three-dimensional-scale-bound
+  note: ATW 前置采用 QOL 的 charged-origin 累积。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

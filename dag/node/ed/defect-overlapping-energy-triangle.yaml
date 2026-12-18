@@ -1,0 +1,21 @@
+id: defect-overlapping-energy-triangle
+kind: conclusion
+title: Overlapping energy probes satisfy the signed Gaussian triangle bound
+claim: On an arbitrary finite free zero-field signed Ising graph, three energy probes satisfy the coefficient-one eight-contraction Gaussian triangle bound against any ferromagnetic reference J≥|κ| whenever two probes share an endpoint. For A=σ_aσ_b, B=σ_aσ_c and C=σ_dσ_e, the exact third cumulant is Cov(σ_bσ_c,C)−g_ab Cov(B,C)−g_ac Cov(A,C); signed energy and raw-spin domination bound its absolute value by H_J(bc,de)+G_J(a,b)H_J(ac,de)+G_J(a,c)H_J(ab,de), where H_J(uv,de)=G_J(u,d)G_J(v,e)+G_J(u,e)G_J(v,d). This is the full triangle sum minus the nonnegative term 2G_J(b,c)G_J(a,d)G_J(a,e). Hence a counterexample to the unrestricted signed triangle bound requires six distinct endpoint vertices. This does not resolve that six-terminal case.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/signed-spatial-third-response.md#signed-cycle-investigation
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/signed-spatial-third-response.md#signed-cycle-investigation
+  note: The source explicitly uses the normalized signed energy comparison and raw-spin domination in the overlapping-probe identity.
+- type: rule_out
+  target_id: defect-pointwise-signed-triangle-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/signed-spatial-third-response.md#signed-cycle-investigation
+  note: A counterexample to the general signed Gaussian triangle bound with overlapping probe endpoints; six distinct endpoints are necessary.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

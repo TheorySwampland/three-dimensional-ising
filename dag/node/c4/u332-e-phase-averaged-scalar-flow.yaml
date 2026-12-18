@@ -1,0 +1,21 @@
+id: u332-e-phase-averaged-scalar-flow
+kind: conclusion
+title: An exactly stationary phase-averaged scalar flow
+claim: 'Let an independent uniform phase A∈[0,1]³ shift the Gaussian center, and normalize by the phase-averaged variance. The resulting field X̄_N(a) is exactly stationary under continuous translations, and its MGF differs from the original M_N by at most C_Re^(−cN) on |z|≤R. The scalar equation is exact: ∂_tEφ(Ȳ_N)=c̄_NE[Ȳ_Nφ′(Ȳ_N)]−E[K̄_Nφ″(Ȳ_N)]. The two scalar families have the same subsequential limits and equivalent all-real-scale convergence. For the noised phase-averaged scalar law, the relative-entropy derivative still contains the covariance between the actual conditional energy and score curvature. No dissipation sign is proved, and the phase-mixture law is not asserted to have a Lee–Yang representation.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#7-center-averaging-gives-an-exactly-stationary-scalar-family
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-law-flow-independent.md
+relation_list:
+- type: use
+  target_id: u332-e-gaussian-heat-law-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-gradient-energy.md#7-center-averaging-gives-an-exactly-stationary-scalar-family
+  note: §7使用中心模指数抑制与真实variance alias界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

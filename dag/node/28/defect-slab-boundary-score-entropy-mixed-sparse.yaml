@@ -1,0 +1,21 @@
+id: defect-slab-boundary-score-entropy-mixed-sparse
+kind: conclusion
+title: 混合有限段的反向熵及稀疏观测等价
+claim: 实际有限段两端均匀律与中央任意 r 的混合律满足式(13)显式双向 log-density 预算；h=o(N) 时该预算为 o(N)，含单位幅度但未达对数界。还可选无限稀疏单位翻转，使完整 slab 互密度有界且熵任意小，同时完整 Gibbs 律由非平方可和行变化而互奇异。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/slab-boundary-score-entropy.md#actual-finite-segment-and-mixed-source
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/slab-boundary-score-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-coupling-equivalence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/slab-boundary-score-entropy.md#actual-finite-segment-and-mixed-source
+  note: 稀疏单位翻转的完整配置互奇异由行耦合分类。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

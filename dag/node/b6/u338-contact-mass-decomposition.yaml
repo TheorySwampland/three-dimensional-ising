@@ -1,0 +1,23 @@
+id: u338-contact-mass-decomposition
+kind: conclusion
+title: Exact contact-mass decomposition in the original FK law
+claim: Conditional total variance gives E Var(S_a|F_r) = E_φ Σ_{K⊂C_r} A_K(a)² + E Var(b_a|F_r), hence q_r ⪰ k_r. For a = 1 the contact mass splits as m_r = mfrak_r+g_r with g_r ≥ 0; the interior-cluster mass is evaluated in the original infinite-volume FK law. The geometry remainder is bounded by the boundary-hitting cluster variance, and the predictable variance is h_r−g_r. No entrywise nonnegativity of q_r−k_r is asserted. The original-FK interior mass has the exact root placement formula mfrak_r=E[|K(0)|∏_{i=1}³(1−(d_i(K)+1)/r)_+], and is increasing in every integer r. This gives a whole-cluster truncation lower bound on m_r. The contact mass is r^{−3} times the second derivative of the original-boundary expectation of the cell log partition function, with the boundary law held at zero field. It is distinct from the isolated free-cell susceptibility.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md#2-exact-variance-decomposition-and-native-lower-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md#3-exact-root-cluster-placement-and-a-localization-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md#4-native-conditional-susceptibility-versus-finite-cell-susceptibility
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-contact-mass-batch-03.md
+relation_list:
+- type: use
+  target_id: u338-contact-covariance-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md#1-original-measure-and-two-distinct-observations
+  note: 采用网格接触质量定义及自由态 FK 范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

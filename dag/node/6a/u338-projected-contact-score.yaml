@@ -1,0 +1,26 @@
+id: u338-projected-contact-score
+kind: conclusion
+title: Finite-query projection of the amplified contact insertion
+claim: For the optimized positive reference sampler with X,Z,T,Q = E₀[T|Z] defined in (LE26)–(LE28), 1/[1+(B²−1)/N] ≤ E₀Q² ≤ 2NC₃/(κb²A²M). For every real h ∈ C_b², |E₀[T h(Z)]−E₀h′(Z)| is bounded by C_ψ[N^(−1/2)+sqrt(χ_floor L/L³)]||h′||∞+(B/N+bC₃/A)||h″||∞. This is a weak identity for an actual finite-query record with no added continuous noise. If N/B_L²→t∈(0,∞) and X_L⇒X∞, the native scalar record tends to Z∞=X∞+t^{-1/2}G. Every subsequential joint limit with the projected contact insertion obeys E[Q∞|Z∞]=−p_t′(Z∞)/p_t(Z∞), whose Fisher norm lies in [t/(1+t),t] (LE40–43). Only the conditional mean is identified here; strong equality of Q∞ with the score requires the later QS argument.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-equation-batch-09.md#5-a-native-finite-query-projection-of-the-amplified-contact-insertion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-equation-batch-09.md#6-the-score-of-a-limiting-native-scalar-record
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-equation-batch-09.md
+relation_list:
+- type: use
+  target_id: u338-local-contact-query-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-equation-batch-09.md#5-a-native-finite-query-projection-of-the-amplified-contact-insertion
+  note: 采用真实原查询对 DLR 残差的投影预算。
+- type: use
+  target_id: u338-critical-query-noise-channel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-equation-batch-09.md#6-the-score-of-a-limiting-native-scalar-record
+  note: 明确采用 RQ29 的有限噪声极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

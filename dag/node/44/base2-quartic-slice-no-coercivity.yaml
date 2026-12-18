@@ -1,0 +1,43 @@
+id: base2-quartic-slice-no-coercivity
+kind: conclusion
+title: Quartic slice conditions imply no dimension-independent coercivity
+claim: |-
+  Let \(G\) be a positive definite correlation matrix, let \(T\) be a fully symmetric tensor of order four, and retain the identities and inequalities
+
+  \[
+  T_{abii}=G_{ai}G_{bi},\qquad
+  T_{ab,\cdot,\cdot}\succeq0\quad\text{for every }a,b,
+  \qquad T_{abcd}\ge0.
+  \tag{1}
+  \]
+
+  For a nonnegative vector \(w\), write
+
+  \[
+  F=Gw,\qquad f_i=F_i^2,\qquad C=G\circ G,
+  \qquad \kappa=T(w,w,w,w).
+  \tag{2}
+  \]
+
+  Even if \(G\) is the two-point matrix of an actual finite zero-field ferromagnetic Ising model, conditions (1) imply no bound
+
+  \[
+  \kappa\ge c\,f^{\mathsf T}C^{-1}f
+  \tag{3}
+  \]
+
+  with a positive constant \(c\) independent of dimension. The counterfamily also satisfies positivity of the formal moment matrix through degree two.
+
+  The tensor constructed below is not shown to arise from (4). In particular, this note neither disproves (3) for actual Ising tensors nor proves a lower bound for the physical fourth defect. Its conclusion is that the retained algebraic information cannot supply that bound by itself.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/quartic-slice-obstruction.md#statement
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/quartic-slice-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

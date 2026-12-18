@@ -1,0 +1,21 @@
+id: defect-physical-color-conditional-cost
+kind: conclusion
+title: allocation 条件 color 费用与不可删的 orientation 残差
+claim: 固定 field 中两个 allocation 条件只差有限 U 时 physical orientation kernels 的 Jeffreys≤4β|∂_HU|、affinity≥e^{−β|∂_HU|}。不同 fields 同一 observed allocation 的 orientation law 在实际 2×2×2 twist cube 中严格改变；因此不能删除该残差。有限 observation D 的真实 physical Jeffreys≤2Σ_D|Δh|+2logcosh(2β|∂_HD|)，其 boundary 成本不提供 complete-plane uniform 熵。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#conditional-color-estimate
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md#conditional-color-estimate
+  note: 仅同 field 条件 transport 应用既有 allocation coupling。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

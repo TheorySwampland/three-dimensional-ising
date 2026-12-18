@@ -1,0 +1,21 @@
+id: defect-sparse-observation-line-transfer-ray
+kind: conclusion
+title: 无限二次横向射线的双向 Rényi 与更快射线互密度
+claim: 观察 a_j=(ceil(Rj^p),0,0)，R≥2。p=2 时所有固定 α>1 的双向 Rényi≤C_α|t−s|²/R²，整个无限自旋记录互绝对连续；p>2 时 log 互密度绝对值≤|t−s|Λ_R,p，Λ=O_p(R^-1)。完整齐次 Gibbs 律不同参数仍互奇异，二次射线不声称 max-relative entropy。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/sparse-observation-line-transfer.md#infinite-quadratic-ray
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/sparse-observation-line-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-coupling-equivalence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-observation-line-transfer.md#infinite-quadratic-ray
+  note: 用于区分完整配置互奇异与稀疏观察等价。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

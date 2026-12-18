@@ -1,0 +1,60 @@
+id: base-signed-coupling-potential-information
+kind: conclusion
+title: Signed change under a positive-part condition
+claim: |-
+  There is also a finite-graph extension to \(J^1=J^0+\delta\ge0\), allowing either sign of \(\delta_e\). Set
+
+  \[
+  J^\vee=J^0+\delta^+,
+  \qquad L_\pm=\sum_e\delta_e^\pm,
+  \qquad F_\vee(u)=\sum_xW_xG_\vee(x,u),
+  \qquad S_\pm=\sum_{e=\{u,v\}}\delta_e^\pm F_\vee(u)F_\vee(v).
+  \tag{21}
+  \]
+
+  \[
+  \boxed{D(P_1\Vert P_0),\quad D(P_0\Vert P_1)
+  \le(\sqrt{S_+}+\sqrt{S_-})^2.}
+  \tag{22}
+  \]
+
+  The coefficient envelope \(W\) is still whitened as in (3), so no additional noise factor is missing in (21)–(22).
+
+  The stronger-model potentials can be bounded from the baseline when
+
+  \[
+  \eta=\sup_x\sum_{e=\{u,v\}}\delta_e^+
+  \{G_0(x,u)+G_0(x,v)\}<1.
+  \tag{23}
+  \]
+
+  \[
+  \|F_\vee\|_\infty
+  \le\frac{\|G_0W\|_\infty}{1-\eta},
+  \qquad
+  \boxed{
+  D(P_1\Vert P_0),\quad D(P_0\Vert P_1)
+  \le\frac{(\sqrt{L_+}+\sqrt{L_-})^2}{(1-\eta)^2}
+  \|G_0W\|_\infty^2.
+  }
+  \tag{25}
+  \]
+
+  This condition imposes no bound on \(L_-\). For annular observations, the uniform rates (16) and (20) extend with \(L_a\) replaced by \((\sqrt{L_+}+\sqrt{L_-})^2/(1-\eta)^2\). Condition (23) alone gives a supremum bound; the location-dependent weights in (16) and (20) are asserted directly for weakening, not for arbitrary signed changes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#signed-change-under-a-positive-part-condition
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#finite-vector-estimate
+  evidence_location: research/critical-3d-ising-conformal-limit/work/annular-weakening-information.md#signed-change-under-a-positive-part-condition
+  note: 经共同上模型耦合与 Gaussian 平滑。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

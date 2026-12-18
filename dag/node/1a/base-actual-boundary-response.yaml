@@ -1,0 +1,21 @@
+id: base-actual-boundary-response
+kind: conclusion
+title: 立方体真实边界响应与创新预测下界
+claim: 有限 β>0 的无限自由态，非负内部线性目标 M：每个外边界点的实际平均创新响应 I_b 与内邻点平均条件协方差 Q_b 双向可比；创新矩阵 K 正定且 K^{-1} 逐项非负，预测方差至少 IᵀK^{-1}I≥d_*²QᵀK^{-1}Q。K=D_vG_B^{-1}D_v+Cov(ζ)；后项不能由线性边界协方差直接删除。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/actual-boundary-response.md#leaf-comparison
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/actual-boundary-response.md#review
+relation_list:
+- type: use
+  target_id: base-boundary-innovation-lower-bound
+  evidence_location: research/critical-3d-ising-conformal-limit/work/actual-boundary-response.md#positive-innovation-score
+  note: 原文将边界创新估计优化为矩阵形式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

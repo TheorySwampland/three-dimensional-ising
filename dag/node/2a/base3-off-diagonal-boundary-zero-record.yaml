@@ -1,0 +1,21 @@
+id: base3-off-diagonal-boundary-zero-record
+kind: conclusion
+title: Complete-law and source comparison at zero exterior
+claim: Let Q_{N,λ}⁰ be the interior spin law obtained by setting the auxiliary exterior to zero and P_N the genuine free critical law in a cube of radius N. For fixed-dimensional sources whose absolute-coefficient envelopes have uniformly bounded variances, the same-source tilted complete spin laws have TV error O_T(N√log(eN)/λ²), tending to zero if λ_N²/[N√log(eN)]→∞. The same source-normalizer estimate holds after any fixed number of source derivatives. The observable and its normalization are unchanged. The zero auxiliary exterior is defined by finite-box density conditioning followed by outer exhaustion. In its Schur correction the leading λ^(−1) diagonal is a spin constant; the remaining incident off-diagonal mass is O(λ^(−2)). With r≤CN/λ² and H²≤CN²log(eN)/λ⁴, both KL divergences are at most H²/[4(1−r)²] for r<1, and both chi-squared divergences are at most exp{H²/[2(1−2r)²]}−1 for 2r<1.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/off-diagonal-boundary.md#complete-law-and-source-comparison
+topic_list:
+- boundary
+relation_list:
+- type: use
+  target_id: defect-signed-energy-product
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/off-diagonal-boundary.md#signed-energy-bound-with-the-complete-normalizer
+  note: 采用允许任意 pair probes 和 mixed-sign 的 signed energy product
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/off-diagonal-boundary.md#complete-law-and-source-comparison
+  note: 采用 determinant/normalizer concentration 预算
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

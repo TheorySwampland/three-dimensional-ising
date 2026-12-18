@@ -1,0 +1,21 @@
+id: u3310-exact-bond-decoration
+kind: conclusion
+title: Exact ferromagnetic bond subdivision
+claim: Replace each e₁ edge by a two-edge path with positive couplings satisfying tanh K₁ tanh K₂=tanh β_c. The marginal law on the original vertices is exactly the original nearest-neighbor free law, and the new spins are conditionally independent. Their conditional means are A_xσ_x+B_xσ_y with nonnegative coefficients given in (SD25). Along a differentiable constant-effective-coupling curve, every old-spin observable has exactly zero score response; the new normalized observable also includes the explicit normalization derivative. After the calibration ζ=τ/q at z=a(x+θe₁), the conditional mean is exactly (1−θ)σ_x+θσ_{x+e₁}; this convex mean is distinct from the unnormalized A/B mean.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md#5-an-exact-ferromagnetic-ising-realization-with-a-changed-graph
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-series-decoration.md
+relation_list:
+- type: use
+  target_id: u3310-local-averaging-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md
+  note: SD21–22用于真实装饰的同极限转移。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

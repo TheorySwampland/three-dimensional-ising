@@ -1,0 +1,22 @@
+id: astra-e-gaussian-bounded-insertion-tail-criterion
+kind: conclusion
+title: Gaussian bounded heat-sandwiched insertion requires an integrable time tail
+claim: In the Gaussian OS realization with temporal covariance C(s)=∫exp(−sE)dρ(E), the heat-sandwiched point field is bounded iff ∫₁∞C(s)ds<∞. Its soft coherent-state lower bound is governed by L=Σ_{k≥1}C(kt)=∫exp(−tE)/(1−exp(−tE))dρ(E). The three-dimensional Coulomb Gaussian C(s)=a/s has an unbounded canonical insertion. This defeats extending the earlier bounded-insertion lemma using only a Coulomb tail, not Euclidean invariance or the Ising scaling target.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md#6-why-this-is-not-the-missing-bounded-insertion-theorem
+topic_list:
+- field
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md#9-checks-and-limits-of-verification
+  note: Exact rational hafnians and row recursions, endpoint-decorated chains, two finite one-mode coherent constructions and the Fock upper-bound mechanism are checked. Floating coherent truncations are separately labeled diagnostics; functional-analytic conclusions rest on the written proof.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md#6-why-this-is-not-the-missing-bounded-insertion-theorem
+  note: Extending the bounded heat-sandwiched insertion construction from summable time rows to the Coulomb tail using fixed-vector logarithmic bounds alone.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

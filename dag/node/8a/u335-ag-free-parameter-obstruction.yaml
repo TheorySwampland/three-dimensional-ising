@@ -1,0 +1,22 @@
+id: u335-ag-free-parameter-obstruction
+kind: conclusion
+title: 免费事后选抽稀比例的对数发散
+claim: 真实双 vacuum 的 n 边路径合法纤维中，按最终接触深度最优选择 η(ω) 后，r⁻¹∫(R_(η(ω))−1)dμ=S_n=1+∑_(d=1)^(n−1)d^d/(d+1)^(d+1)=(1/e)log n+O(1)。故一般合法纤维不存在与路径长度无关的免费选择常数；此例不宣称原无限临界 Gaussian 混合的平均发散。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-depth-response.md#11-作者-v2-追加事后比例优化的损失可按-log-n-发散
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-15.md#6-独立复核实际计算与错误记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-depth-review.md
+relation_list:
+- type: rule_out
+  target_id: u335-ag-tree-message-remainder-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-depth-response.md#11-作者-v2-追加事后比例优化的损失可按-log-n-发散
+  note: 排除固定核预算后免费依最终记录选择抽稀比例 η 的路线；固定先验收费仍合法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

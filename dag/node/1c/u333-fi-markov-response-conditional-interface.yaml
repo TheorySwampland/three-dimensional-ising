@@ -1,0 +1,28 @@
+id: u333-fi-markov-response-conditional-interface
+kind: conclusion
+title: A two-point response condition implies the original strong approximation
+claim: Under (P), fix deterministic linear-predictor coefficients independently of $a,N$. If the truncated mixed-field two-point response integral GF24 vanishes in the order $N\to\infty$, $a\downarrow0$, $M\to\infty$, then GF23 gives a vanishing fixed-predictor defect and hence SG4b. On a hypothetical Gaussian subsequence every mesh limit is restricted to that same sequence. GF24 is a linear sufficient route; before a Gaussian hypothesis it need not be equivalent to approximation by nonlinear polynomials, and it is not asserted to follow from the available bounds. With the additional same-subsequence Gaussian bulk/trace full mixed-moment hypothesis, fixed coefficients from the Riesz Gram matrix identify the two limiting defects; vanishing of that interface is not proved. Under the P/R two-point premises alone, the fixed product packet retains at least $d_f/2$ response energy in $[\lambda_Ma^{2-p},T_a]$, so the linear criterion is not an established small quantity in that case.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#7-a-two-point-response-condition-for-the-original-strong-approximation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#72-a-positive-response-budget-from-two-point-data-alone
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-markov-gaussian-observation.md
+relation_list:
+- type: use
+  target_id: u333-fi-signed-response-integral
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#7-a-two-point-response-condition-for-the-original-strong-approximation
+- type: use
+  target_id: u333-fi-signed-response-time-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#7-a-two-point-response-condition-for-the-original-strong-approximation
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/markov-gaussian-observation.md#71-the-same-gaussian-subsequence-and-fixed-coefficients
+  note: 同一 Gaussian/trace 全矩与严格 Riesz regression 缺口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

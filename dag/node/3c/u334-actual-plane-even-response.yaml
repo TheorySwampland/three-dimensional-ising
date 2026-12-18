@@ -1,0 +1,27 @@
+id: u334-actual-plane-even-response
+kind: conclusion
+title: 三维临界自由态的整平面反射与二次衰减
+claim: 原三维临界自由态对坐标整平面 B，正半侧固定局部有界 F,G 满足 E[FθG]=E[E(F|σ_B)E(G|σ_B)]，非负有限块满足 Q≤r₁r₂+R²≤2r₁r₂。固定非零非负紧支光滑块形状、整数尺度 ℓ≥ℓ₀，中心到平面距离≥R≥C_fℓ 时，全尺度有 r_i/V_i≤Cℓ/R、Q/(V₁V₂)≤C(ℓ/R)²。整平面投影不能直接替代整个包围盒边界投影。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md#63-反射恒等式与二次界的无限体积版本
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/even-response-adoption-review.md#reflection-and-scale-consequence
+  note: Explicitly checks the actual whole-plane conditional-kernel interpretation, reflection identity and quadratic all-scale bound; no strict normalized deficit follows.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md#63-反射恒等式与二次界的无限体积版本
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md#63-反射恒等式与二次界的无限体积版本
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

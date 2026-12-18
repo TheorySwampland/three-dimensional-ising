@@ -1,0 +1,27 @@
+id: u332-l-visible-contact-exit
+kind: conclusion
+title: 首退出上界保留可见分量接触因子
+claim: 在有限自由铁磁图的有序 cavity 代表式中，完整分量 partition 比平方 r_H(C,W)² 可沿已探索 backbone 保留，得到 CCE15–20 的可见路径核上界。直接接触给 r²≤∏sech²j，连通 seed 子先父后排序因此严格减少旧未保留因子的有限上界；固定窗口以局域 spin 比 passage。不是原 current 支撑随机序或移动尺度平均小于一的定理。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-contact-weighted-exit.md#3-a-lower-bound-on-the-actual-discarded-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-contact-weighted-exit.md#5-a-first-exit-upper-bound-retaining-the-visible-factor
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-contact-weighted-exit.md#7-local-meaning-of-the-factor-in-the-infinite-free-state
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-component-contact-weighted-exit.md
+relation_list:
+- type: use
+  target_id: u332-l-ordered-seed-complete-cluster-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-contact-weighted-exit.md#3-a-lower-bound-on-the-actual-discarded-remainder
+  note: 采用 OCB12 的真实 cavity 分量代表式、cut-first backbone 与旧 flux。
+- type: use
+  target_id: u332-l-ordered-seed-cavity-first-exit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-contact-weighted-exit.md#3-a-lower-bound-on-the-actual-discarded-remainder
+  note: 采用 OCB12 的真实 cavity 分量代表式、cut-first backbone 与旧 flux。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

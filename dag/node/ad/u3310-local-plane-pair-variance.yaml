@@ -1,0 +1,21 @@
+id: u3310-local-plane-pair-variance
+kind: conclusion
+title: Fixed-range signed plane pairs have a genuine variance floor
+claim: For distinct unordered plane pairs of lattice range ≤r at the original β_c, aggregate duplicates and remove diagonal constants. Then Var_π(Σ_eα_eσ_iσ_j)≥e^(−24β_c)Σ_eα_e²/K_r, K_r=10[(2r+1)²−1], uniformly over finite support and all real signed coefficients. With T_e=2[F_U(i)F_V(j)+F_U(j)F_V(i)], the literal reflected-cylinder response divided by its actual standard deviation is ≤√K_r e^(12β_c)(Σ_eT_e²)^(1/2). The denominator is an ordinary plane variance, not an OS norm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md#1-the-concrete-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md#3-a-uniform-variance-lower-bound-for-signed-local-pair-sums
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch16-plane-bond-review.md
+relation_list:
+- type: use
+  target_id: u3310-plane-pair-signed-attachment-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md#1-the-concrete-result
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: defect-junction-connected-native-bridge
+kind: conclusion
+title: junction connected 层级与原生能量 covariance 公式
+claim: 有限强度 relocation 给全 connected multipoint 恒等式 (20)，从而每个 lag 的完整三阶对角和等于 −sΣ_jK_jK_{j+k}≤0，完整三阶 susceptibility 为 −4a²/s。原生 C_X(k) 为式 (26) 的 junction K、半对角三阶与二次乘积三项绝对收敛之和；完整对角的符号不控制半对角，未得 native vector 的逆平方 little-o。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md#an-exact-diagonal-third-response-sum
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/junction-ward-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md#an-exact-diagonal-third-response-sum
+  note: 使用已建立的绝对双重三阶可和性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/logarithmic-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md#an-exact-diagonal-third-response-sum
+  note: 使用该可和性的对数改进。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/junction-relocation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md#an-exact-diagonal-third-response-sum
+  note: 使用精确 relocation density。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

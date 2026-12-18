@@ -1,0 +1,54 @@
+id: base2-posterior-disagreement-law
+kind: conclusion
+title: Exact posterior disagreement geometry
+claim: |-
+  Let \(\mu\) be the zero-field Ising measure on a finite graph \(\Lambda\), with finite nonnegative pair couplings \(J_{uv}\). Write \(Z_H(J,h)\) for the partition function on the induced graph \(H\), with free boundary and fields \(h\). An empty induced graph has partition function one. For two independent replicas of the same posterior, put
+
+  \[
+  D=\{x:\sigma_x\ne\tau_x\},\qquad
+  \zeta_x=\frac{\sigma_x-\tau_x}{2},\qquad
+  \eta_x=\frac{\sigma_x+\tau_x}{2}.
+  \tag{1}
+  \]
+
+  The nonzero coordinates of \(\zeta\) are on \(D\), and those of \(\eta\) are on \(D^c\). The sum of the two Hamiltonians has no edge term between \(D\) and \(D^c\). At any fixed signed field \(h\), its restriction to \(D\) has couplings \(2J\) and zero field; its restriction to \(D^c\) has couplings \(2J\) and field \(2h\). Consequently
+
+  \[
+  \rho_h(D)
+  =\frac{Z_D(2J,0)Z_{D^c}(2J,2h)}{Z_\Lambda(J,h)^2},
+  \qquad
+  \mathcal L(\zeta_D\mid D,h)=\mu^f_{D,2J,0}.
+  \tag{2}
+  \]
+
+  If \(U=\sum_xw_x\sigma_x\) and \(V=\sum_yv_y\sigma_y\), the replica identity gives, at either fixed type of observation,
+
+  \[
+  \operatorname{Cov}(U,V\mid\text{record})
+  =2\,\mathbb E\left[
+  \sum_{x,y\in D}w_xv_yG^f_{D,2J}(x,y)
+  \,\middle|\,\text{record}\right].
+  \tag{4}
+  \]
+
+  Repeated sites remain in the sum, with \(G^f_{D,2J}(x,x)=1\). For nonnegative weights every summand is nonnegative. Equivalently, sample the free \(q=2\) FK model on \(D\), with edge probability \(1-e^{-4J_{uv}}\). The averaged covariance equals twice the weighted sum of connectivity probabilities in this disagreement FK graph, with the original coefficients \(w_xv_y\). Its graph shape must be sampled from (2) or (3).
+
+  Averaging over the actual reveal values retains an inverse conditional partition factor in the replica law; averaging over Gaussian outputs likewise retains Z_Λ(J,h)^(−1). These Bayesian factors prevent substitution of an independent centered random-field experiment or a forced-overlap law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-obstruction.md#exact-posterior-geometry
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-obstruction.md#bayesian-averaging
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/adaptive-overlap-defect-certificates.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-obstruction.md#exact-posterior-geometry
+  note: agreement/disagreement 旋转与双倍耦合自由律为继承输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

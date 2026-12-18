@@ -1,0 +1,24 @@
+id: astra-e-ordinary-fold-positive-source-decomposition
+kind: conclusion
+title: The same-source deficit has an exact nonnegative insertion/transport decomposition
+claim: In a finite ordinary spatial fold with uniform β, deg_H≤6 and 0≤h_i, h_i+βdeg_H(i)≤6β, keep one f≥0. Let X,Y be its reflected smears, D=−κ₄(X), D_ref=−κ(X,X,Y,Y), and F,H_- the increasing plus and negative-minus conditional second moments. Set λβ=tanh²(2β)/q₆ and κβ=1/[4cosh²(6β)], with q₆=((1+tanh(2β))^6+(1−tanh(2β))^6)/2. For one deterministic order, decompose each full reveal increment as d_i+e_i+r_i, where d_i=λβ E(C_i^f|past), e_i is discarded insertion and r_i conditional-distribution transport, all nonnegative. Then D=D_ref+8λβ²W_η+8E_η+8T_η, with W_η=ΣE[p(1−p)c_i⁺c_i⁻] and κβI_η≤W_η≤I_η/4. Summing physical pairings does not algebraically cancel E_η,T_η.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-all-pair-transport.md#2-exact-same-source-decomposition-before-any-inverse-estimate
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ordinary-fold-all-pair-transport.md
+  note: Independent review passes the matching final AP1–AP17 manuscript, including its corrected standing degree/rung bounds. The older candidate had broader introductory graph wording; only the final bounded-degree/rung scope is covered.
+relation_list:
+- type: use
+  target_id: astra-e-ordinary-fold-reveal-transport-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-all-pair-transport.md#2-exact-same-source-decomposition-before-any-inverse-estimate
+- type: use
+  target_id: astra-e-ordinary-fold-original-defect-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-all-pair-transport.md#2-exact-same-source-decomposition-before-any-inverse-estimate
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

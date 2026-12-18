@@ -1,0 +1,21 @@
+id: u332-l-same-profile-to-susceptibility-density
+kind: conclusion
+title: An explicit endpoint density gives only a lower requirement for the inverse-loss row
+claim: At fixed 0<β<β_c and nonnegative summable w with w₀>0 and w_y>0 on every positive G_β(0,y) channel, let Q be the actual profile pair-plus-vacuum law w_aw_bG_ab/V. The rooted susceptibility probability has density p=1_(a=0)V/[χw₀w_b] relative to Q (ND30). Thus J=λ_*⁻¹Σ_yG_β(0,y)E_0y[(Δ/C_*)^(-1/2)]=V/(λ_*w₀)E_Q[1_(a=0)/(w_b√r)], r=Δ/C_*. The old union mean and Hölder give J≥λ_*⁻¹√(2C_*w₀/K)[Σ_yw_y^(1/3)G_β(0,y)]^(3/2) (ND34). For LNR this is [Σ_yw_R(y)^(1/3)G_(βR)(0,y)]^(3/2)/[λ_R√(ε_RC_R)]. The inverse endpoint weight is unbounded for Gaussian w. Finite support would require a separate omitted-endpoint tail; no inverse upper transfer is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-averaged-component-deletion-loss.md#7-an-explicit-change-of-measure-for-the-original-inverse-loss-row
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-averaged-component-deletion-loss.md
+relation_list:
+- type: use
+  target_id: u332-l-source-averaged-native-bare-deletion-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-averaged-component-deletion-loss.md#7-an-explicit-change-of-measure-for-the-original-inverse-loss-row
+  note: Uses the credited union mean, not a new native-to-susceptibility transfer.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

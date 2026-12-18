@@ -1,0 +1,24 @@
+id: u333-o-erasure-lipschitz-target
+kind: conclusion
+title: Finite-dose comparison for targets with an ordered Lipschitz envelope
+claim: The finite comparison applies to a bounded target $F$ satisfying $|F(\tau)-F(\sigma)|\le L\{X_R(\tau)-X_R(\sigma)\}/\sqrt{V_R}$ for $\sigma\le\tau$. EGC13–18 apply with $A$ replaced by $L^2A_R/V_R$. Fixed-$R$ source tails pass finite Lipschitz functions of a fixed finite list of signed Gaussian-envelope probes; the MNP13–14 Gaussian-native upper bound transfers EGC25 to this class with the corresponding $L^2$ factors. The result concerns whole independent-mask experiments at fixed finite doses.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-erasure-gaussian-energy-and-native-comparison.md#8-target-extension-and-remaining-boundary
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-erasure-gaussian-energy-and-native-comparison.md
+relation_list:
+- type: use
+  target_id: u333-o-erasure-gaussian-same-dose
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-erasure-gaussian-energy-and-native-comparison.md#8-target-extension-and-remaining-boundary
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-native-natural-plane-process.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-erasure-gaussian-energy-and-native-comparison.md#8-target-extension-and-remaining-boundary
+  note: 采用其已付 Lipschitz 目标 Gaussian-native 上界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

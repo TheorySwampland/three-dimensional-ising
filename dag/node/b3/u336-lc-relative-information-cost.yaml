@@ -1,0 +1,30 @@
+id: u336-lc-relative-information-cost
+kind: conclusion
+title: 捕获原四阶亏损的可靠度与 trace 必要费用
+claim: LC15–22：任意强度原局域 overlap 通道若捕获固定比例 δ，则可靠度预算至少常数/m_R；B=o(m_R⁻¹) 时 J/δ→0。对 SOA 指定的强弱配对通道、统一 κ≤κ̄<1，固定 trace 同样只能捕获消失比例，必要 trace 满足 liminf J/log(m_R⁻¹)≥2(1−κ̄²)。适用于一致方差保留域；未声称一般信息阈值。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md#5-complete-odd-information-and-the-reliability-cost
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-relative-deficit-capture-review.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-lc-magnetization-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md
+  note: LC15 将原磁化亏损下界代入信息上界。
+- type: use
+  target_id: u336-fi-reliability-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md
+  note: LC14–17 明确采用 FI22。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/squared-source-complete-odd-allocation-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md
+  note: LC18–22采用冻结intake明确指向的SOA main：原spin covariance上的强弱通道完整posterior polynomial预算；跨簇尚保留target_source，未凭文件相似自动绑定ID。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

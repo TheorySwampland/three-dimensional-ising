@@ -1,0 +1,23 @@
+id: u332-e-spectral-mass-prediction-defect
+kind: conclusion
+title: Separated-plane prediction defect is an exact spectral mass covariance
+claim: For the actual NKO/PFI SQ kernel κ(x)=∫e^(ikx)F(k)dk with F(k)=∫ρ(dλ)/(|k|²+λ) and 0<∫(1+λ)⁻¹/²ρ(dλ)<∞, put aλ(p)=√(|p|²+λ), m(p)=π∫ρ(dλ)/aλ(p), and ωp(dλ)=πρ(dλ)/(m(p)aλ(p)). For finite signed sources μ,ν supported in one compact upper-half-space set separated from the plane, Aμ(p,λ)=∫e^(−x₁aλ(p))e^(ip·x∥)μ(dx). The reflected energy minus completed linear plane energy equals Re∫m(p)E_ωp[(Aμ−E_ωpAμ)overline(Aν−E_ωpAν)]dp; the reflected and linear terms are respectively the second spectral moment and product of first moments. All paired integrals converge absolutely, defect matrices are PSD, and the form is continuous for weak signed-measure limits with uniformly bounded total variation on that fixed separated compact set.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/spectral-mass-plane-prediction-rigidity.md#1-actual-inputs-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/spectral-mass-plane-prediction-rigidity.md#5-fixed-smooth-witnesses-and-the-exact-microscopic-interface
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-spectral-mass-plane-prediction-rigidity.md
+  note: Complete SMR1–SMR21 nonauthor PASS and final canonical binding, with reviewer’s TDC/HPS dependency authorship disclosed; no extra review vote for those inputs.
+relation_list:
+- type: use
+  target_id: u332-e-actual-radial-stieltjes-bulk-form
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/spectral-mass-plane-prediction-rigidity.md#1-actual-inputs-and-statement
+  note: SMR1 explicitly adopts TDC’s actual radial spectrum and the stronger plane integrability.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

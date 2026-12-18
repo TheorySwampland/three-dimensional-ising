@@ -1,0 +1,21 @@
+id: u338-upper-fk-bypass-response
+kind: conclusion
+title: The complete parity sum becomes an actual upper-FK response bound
+claim: For H=E∖K and any fixed retained path P:u→v, R_K(w)≥c_|P| E_{φ_E}[M_H(u)M_H(v);u↔v in E, u↮v in H] (FH11). All quantities are in one original full FK sample, while masses use its H-restriction. The ordered-block version FH12 keeps each actual intermediate upper law. If distinct x,y admit an H-path P, then ρ_K(x,y)≥c_|P|[ℓ_K(x,y)−ρ_K(x,y)], hence ρ_K≥c_|P|ℓ_K/(1+c_|P|) (FH13). Constants decay with path length and no path-free pair comparison is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-fk-cluster-response-batch-34.md#3-whole-set-and-restoration-lower-bounds
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-full-fk-cluster-response-batch-34.md
+relation_list:
+- type: use
+  target_id: u338-retained-bypass-parity-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-fk-cluster-response-batch-34.md#2-the-complete-parity-sum-becomes-one-upper-connection-event
+  note: FH5–10 integrate BP’s positive parity covariance certificate using the actual normalizer.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

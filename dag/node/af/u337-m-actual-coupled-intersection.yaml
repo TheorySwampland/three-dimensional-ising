@@ -1,0 +1,32 @@
+id: u337-m-actual-coupled-intersection
+kind: conclusion
+title: 实际双源子列极限的 (2,2) 强度分解与交会
+claim: H2、1/2<Delta<3/4 及 scalar delta_a→0（G 是充分条件）下，实际双源 mark law 的联合 (2,2) 矩测度沿所有实网格趋 M_-⊗M_+；任意实际 joint 子列极限具有这一分解，但不推出两个完整随机测度独立。此分解足以扩展紧支 L² 交会构造，给与独立比较相同的正质量概率、平均能量阈值 3−4Delta 和正质量事件上的交会维数下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#4-the-actual-joint-pair-intensity-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#5-a-coupled-version-of-the-continuous-intersection-construction
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-actual-marked-joint-limit.md
+relation_list:
+- type: use
+  target_id: u337-m-four-mark-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#4-the-actual-joint-pair-intensity-limit
+- type: use
+  target_id: u337-m-marked-intensity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#4-the-actual-joint-pair-intensity-limit
+- type: use
+  target_id: u337-m-compact-intersection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#5-a-coupled-version-of-the-continuous-intersection-construction
+  note: 沿用 MCI 分析构造；独立性在本稿由 (2,2) 因子化输入替换并重新论证。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md#3-h2-plus-the-gaussian-branch-pays-the-scalar-deficit
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

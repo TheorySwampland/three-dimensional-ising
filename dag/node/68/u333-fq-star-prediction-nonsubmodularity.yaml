@@ -1,0 +1,22 @@
+id: u333-fq-star-prediction-nonsubmodularity
+kind: conclusion
+title: 三叶星形原 Ising 预测能量不满足次模性
+claim: 有限自由零场星形图以0为中心、1、2、3为叶，取r=tanh J01、t=tanh J02=tanh J03及X=σ0。原条件预测能量P(S)=E(E[X|σS]²)的二阶差D=P123−P12−P13+P1，在u=r²、v=t²时等于2v²(1−u)²[(3−v)u−(1+v)]/[(1−uv)((1+v)²−4uv)]，故D>0当且仅当r²>(1+t²)/(3−t²)（ST7–ST8）。r=9/10、t=1/2给出D=141151/19203800>0的精确证书。该反例保留原条件二值法，但使用不等耦合；不反驳较弱的原vacuum命中比较，也不声称全临界立方格结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/star-prediction-nonsubmodularity.md#2-原条件二值-gain-与解析参数族
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-star-prediction-nonsubmodularity.md
+  note: 独立非作者复核通过ST1–ST13；精确16态检查仅适用于所列有限星形参数。
+relation_list:
+- type: refer
+  target_id: u333-fa-conditional-hit-comparison-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/star-prediction-nonsubmodularity.md#4-较弱的原-current-命中比较没有被否定
+  note: 反例否定次模性；ST13明确保留较弱的原vacuum命中比较，不能据此关闭CL8?。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

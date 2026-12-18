@@ -1,0 +1,23 @@
+id: u333-fa-retained-boundary-finite-record-gap
+kind: question
+title: The original retained-boundary finite-record condition CP17
+claim: For each bounded Lipschitz target f(A_n), original CP17 asks lim_{k→∞}lim_{ε↓0}limsup_n{E|E[f(A_n)|T_n]|²−E|E[f(A_n)|Z_n^(k)+εη]|²}=0. Each fixed finite coordinate must be a function of that same retained sparse record, have the declared joint weak limit with the target and generate the limiting record as k increases. Full bulk coordinates and a spin-linear posterior theorem do not establish this condition. Complete-boundary-to-sparse recovery is also a distinct term; retained measurability and the determining nonlinear target class cannot be omitted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md#ci1-exact-original-statement-and-current-source-version
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md#ci8-precise-remaining-distinctions
+source_label: CI1
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: u333-fa-bulk-finite-smooth-score-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md#ci8-precise-remaining-distinctions
+  note: Bulk linear coarsening does not supply retained measurability, separating-boundary recovery or the determining nonlinear target class.
+- type: refer
+  target_id: u332-e-conditional-projection-continuity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cp17-and-matched-posterior-interface.md#ci1-exact-original-statement-and-current-source-version
+  note: CP14/CP6 identify the required posterior-energy continuity; CI1 restates the concrete CP17 condition.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

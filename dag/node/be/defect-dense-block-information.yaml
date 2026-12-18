@@ -1,0 +1,30 @@
+id: defect-dense-block-information
+kind: conclusion
+title: Information on separated dense physical blocks
+claim: |-
+  For the actual canonical homogeneous softened-line family μ_θ, 0≤θ≤1, observe all physical spins in cubes V_j=(⌈Rj⁸⌉,0,0)+{−j,…,j}³, R≥8. With P_θ^R the full infinite observed law, β=βc, K=K_IR, c₀=1−tanh(6β), A_*=220480βK²/c₀ and C_*=52A_*², both directed Rényi divergences obey D_α(P_t^R‖P_s^R)≤αC_*|t−s|²/(2R²) for every α>1. The same bound holds for finite restrictions, and with α=1 for relative entropy. The full laws are mutually absolutely continuous, with likelihood and inverse-likelihood moments of every finite positive order; bounds hold at full strength and uniformly in the number and volume of blocks.
+
+  The separated-cube construction also permits radii floor(j^a) and center distances Rj^p for a≥0 and p>5a+5/2. If p>6a+3, the stronger unsquared reveal budget gives ||log(dP_t^R/dP_s^R)||_∞≤|t−s|L_(a,p)/R and bounded mutual densities. The main a=1,p=8 choice does not acquire bounded density merely from its square-summable budget. This remains a separated-block observation theorem, not dense-plane equivalence or a complete-slab reverse-entropy bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/dense-block-observation-transfer.md#a-concrete-observation
+- research/critical-3d-ising-conformal-limit-defect/work/dense-block-observation-transfer.md#bounded-density-under-stronger-separation
+- research/critical-3d-ising-conformal-limit-defect/work/dense-block-observation-transfer.md#scope-and-review
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/dense-block-observation-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/conditional-bernoulli-renyi-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-block-observation-transfer.md
+  note: 逆 reveal 次序应用实际 conditional Bernoulli score 预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-pattern-line-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-block-observation-transfer.md
+  note: 使用 homogeneous finite-pattern response 与 ghost pinning 接口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: base3-cyclic-response-conditioning
+kind: conclusion
+title: Finite conditioning theorem
+claim: For finite nonnegative zero-field Ising couplings, a nonnegative source M, distinct u,v, and E=σ_uσ_v, define g=EE, s=(1−g²)/2 and the actual normalized conditional variances V_± and fourth deficits K_±. With A=Cov(M²,E) and C=∂_{J_uv}(−κ₄(M)), K_+≥|K_−|, A=s(V_+−V_−), and C=6gA²/(1−g²)+s(K_+−K_−)≥6gA²/(1−g²). The antialigned conditional law need not be ferromagnetic.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#finite-conditioning-theorem
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md#setup
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/cyclic-response.md#finite-conditioning-theorem
+  note: 明确采用 equation (2) 的 normalized signed fourth-cumulant comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

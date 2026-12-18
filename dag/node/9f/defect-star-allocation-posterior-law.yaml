@@ -1,0 +1,14 @@
+id: defect-star-allocation-posterior-law
+kind: conclusion
+title: A star allocation certificate is exactly binary-channel posterior information
+claim: For a finite ferromagnetic star with nonnegative source M on leaves disjoint from pivot leaves, put a=∑_xw_x tanh J_0x and r_i=tanh²J_0i. The hub overlap R is uniform ±1 and, given R, pivot overlaps ξ_i are independent with P(ξ_i=y|R)=(1+Rr_i y)/2. Their posterior is m(ξ)=tanh(∑_iartanh(r_i)ξ_i), the even conditional numerator vanishes, and the full allocation-block certificate equals 2a⁴I_B with I_B=E m². For L_B=∑r_i²/(1−r_i²), L_B/(1+L_B)≤I_B≤1−∏(1−r_i²)≤min{1,∑r_i²}. If r_i=r_n→0 and nr_n²→λ∈(0,∞), I_n→E tanh²(λ+√λZ), with λ/(1+λ)≤I(λ)≤1−e^(−λ). The limit satisfies I(λ)∼λ as λ↓0 and I(λ)→1 as λ→∞. This is a same-source finite-star certificate; it does not drop an even correction in a general graph.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/tree-dense-allocation.md#exact-certificate
+- research/critical-3d-ising-conformal-limit-defect/msg/tree-dense-allocation.md#uniform-bound
+- research/critical-3d-ising-conformal-limit-defect/msg/tree-dense-allocation.md#equal-channel-limit
+topic_list:
+- defect
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

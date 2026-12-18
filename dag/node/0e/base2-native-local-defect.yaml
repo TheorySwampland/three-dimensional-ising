@@ -1,0 +1,48 @@
+id: base2-native-local-defect
+kind: conclusion
+title: Vanishing defect bound
+claim: |-
+  For the usual source \(w_{N,x}=f(x/N)\), with fixed nonzero nonnegative smooth \(f\) supported in \(\Lambda_1\), assume the two-sided critical power law. Put \(D=D_{LN}\), with the fixed \(L\) chosen above, and use the original infinite critical law. Then the local vertex mean \(L_D=\mathbb E_{Q_N}|C\cap D|\) is at least \(c m_N\). The source potential \(F_u=\sum_xw_{N,x}G(x,u)\) satisfies \(\sup_u F_u\le C N^{3-p}\), while \(V_N\ge cN^{6-p}\) and \(|D|\le C_LN^3\). For the entrywise squared covariance matrix on \(D\), its row sums bound its operator norm by
+
+  \[
+  B_D\le
+  \begin{cases}
+  C_LN^{3-2p},&1<p<3/2,\\
+  C_L(1+\log N),&p=3/2.
+  \end{cases}
+  \tag{7}
+  \]
+
+  Let \(\theta_N\) be the probability that two independent original native components meet, and put \(\delta_N=(3V_N^2-\mathbb E M_{w_N}^4)/(2V_N^2)\). The [native second-moment inequality](native-capacity.md#native-second-moment), applied directly to these infinite-law occupations, therefore gives
+
+  \[
+  \delta_N\ge\theta_N\ge
+  \frac{V_N^2L_D^4}{4|D|^2B_D\sum_{u\in D}F_u^4}
+  \ge
+  \begin{cases}
+  c_LN^{8p-12},&1<p<3/2,\\
+  c_L(1+\log N)^{-5},&p=3/2.
+  \end{cases}
+  \tag{8}
+  \]
+
+  For example, below the endpoint the numerator is at least a constant times \(N^{12+2p}\), while the denominator is at most a constant times \(N^{24-6p}\). This confirms the exponent \(8p-12\). The endpoint reproduces the earlier logarithmic bound by a separate localization argument. The power bound is stronger than an \(N^{-p}\) lower bound only when \(p>4/3\); it still tends to zero at every fixed \(p<3/2\). Equation (8) does not transfer a vanishing free-box bound through an additive error. It applies the second-moment inequality directly in the original infinite law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md#vanishing-defect-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass-review.md
+relation_list:
+- type: use
+  target_id: base2-native-local-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md#vanishing-defect-bound
+- type: use
+  target_id: base2-native-capacity-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md#vanishing-defect-bound
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

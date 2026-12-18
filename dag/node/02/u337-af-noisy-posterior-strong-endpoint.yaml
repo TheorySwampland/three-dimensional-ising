@@ -1,0 +1,22 @@
+id: u337-af-noisy-posterior-strong-endpoint
+kind: conclusion
+title: 原 pin 观测的真实 posterior 与强观测端点
+claim: 固定有限 K，在一次原态样本上取 Y_t=√tX+Z。后验为原模型的局部 signed 磁场 tilt；先抽真实观测再抽 r 个后验副本时，密度保留 p_t(y)^(r−1) 分母。t→∞ 的副本端点以一次原模式权重 μ(X=η) 混合条件 iid 样本。若 |U|≤M，||E[U|X]−E[U|Y_t]||²≤4M²|K|e^(−t/2)，noisy 最优线性超额 F_U(t)→||N_K||²。任意孔的恢复须先固定 pin 数取 t→∞，再穷竭，未交换网格极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#6-一条保留原-pin-权重的-gaussian-观测路径
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-aperture-four-source.md
+  note: AF v2，AF22–AF29；固定有限 pin 的强观测先于穷竭。
+relation_list:
+- type: use
+  target_id: u337-e-aperture-exact-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/aperture-four-source.md#6-一条保留原-pin-权重的-gaussian-观测路径
+  note: AF27 在原半空间条件乘积下识别软 pin 的孔响应端点。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

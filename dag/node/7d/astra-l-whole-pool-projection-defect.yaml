@@ -1,0 +1,21 @@
+id: astra-l-whole-pool-projection-defect
+kind: conclusion
+title: Whole-pool transport retains a nonnegative projection defect
+claim: For full source w and fixed actual H_β,D_β, define m_z=(G_Hw)_z and α_z=Σ_xw_xa_H^D(x,z) on D. FT9 gives 0<w_z≤α_z≤m_z≤(G_DDα)_z. The excess d_y is the nonnegative sum in FT10 of c_H(γ)w_x[G_H(z_γ,y)−G_(H−Fγ)(z_γ,y)], with each bracket the exact four-spin edge-response sum FT14. If s=Σα_zm_z and r=Σα_zd_z, then C_H(w,α)=s, V_H(α)=s+r and ⟨(M_w−M_α)σ_y⟩=−d_y. The block is a positive response majorant; it is a covariance projection exactly when d=0, equivalently r=0 for the full Gaussian.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md#3-full-source-transport-to-every-active-vertex
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md#4-the-defect-is-an-actual-sum-of-ising-edge-responses
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p41-first-arrival-and-source-flow.md
+relation_list:
+- type: use
+  target_id: astra-l-ising-first-arrival-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md#3-full-source-transport-to-every-active-vertex
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

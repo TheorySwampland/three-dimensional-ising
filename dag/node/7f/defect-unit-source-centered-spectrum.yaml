@@ -1,0 +1,22 @@
+id: defect-unit-source-centered-spectrum
+kind: conclusion
+title: A one-sided source has its own length-dependent centered spectrum
+claim: At finite free width, put u_L=P₁^Lχ and Π₀=|χ〉〈χ|. The positive measure ρ_L,W(E)=〈(I−Π₀)u_L,1_E(P₀)(I−Π₀)u_L〉 has mass H_2L,W−H_L,W² and Var(g_D,L)=∫λ^(2D−1)dρ_L,W. The one-sided physical marginal has exact χ² divergence H_L,W⁻²∫λ^(2D−1)dρ_L,W. Its integer moments are E_W(F_1,L F_(L+n+1),L)−H_L,W², so fixed-source convergence gives a unique positive limiting measure ρ_L in the actual critical state. This is neither the segment spectrum of χ under P₁ nor the local energy spectrum. No infinite-width operator representation or exact complete-plane χ² identity is asserted, and normalization retains the possibly small H_L,W² divisor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/unit-transfer-localization.md#centered-source-spectrum
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/unit-transfer-localization.md#reciprocal-source-limitation
+  note: The source records an independent audit of the original operator construction and finite-strip scope, followed by a separate revised-section review of the signed-product upgrade and stated entropy regimes.
+relation_list:
+- type: use
+  target_id: defect-unit-source-transfer-intertwiner
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/unit-transfer-localization.md#centered-source-spectrum
+  note: The centered spectral formula follows from the exact finite-strip physical-source intertwiner.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

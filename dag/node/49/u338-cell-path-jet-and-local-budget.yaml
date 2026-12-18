@@ -1,0 +1,27 @@
+id: u338-cell-path-jet-and-local-budget
+kind: conclusion
+title: One cell construction controls characteristic jets, mixed-moment jets and patch overlap
+claim: On a fixed physical-scale interval and fixed grid, every finite characteristic-flow derivative and mixed-moment time jet of the original path and colored cell Gaussian path differs by O(e_Rr), with bounded grid-measurable insertions held fixed during differentiation (CP18–19). A spatially local version reuses the same Gaussian site noises at all times and adds a positive covariance operator with trace O(q_Rr(r/R)²) (CP20–24). Overlapping patches using different grids differ in law by the sum of their approximation errors (CP25). The schedule r_j=floor(2^j/(1+j)^p), p>2/3, makes these errors summable over all large real scales (CP27), without differentiating the floored schedule or proving decay of the surviving response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#5-uniform-characteristic-and-mixed-moment-scale-derivatives
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#6-the-random-local-covariance-also-has-an-interval-version
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#7-cross-patch-consistency-and-a-summable-real-scale-response-error
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-cell-scale-path.md
+relation_list:
+- type: use
+  target_id: u338-cell-scale-path
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#5-uniform-characteristic-and-mixed-moment-scale-derivatives
+  note: CP18–19 apply the stable polynomial-growth path estimate CP17 to bounded time-jet evaluation.
+- type: use
+  target_id: u338-cell-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-scale-path-corollary.md#6-the-random-local-covariance-also-has-an-interval-version
+  note: Lifts the parent random row-mass covariance construction to the full trajectory space.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

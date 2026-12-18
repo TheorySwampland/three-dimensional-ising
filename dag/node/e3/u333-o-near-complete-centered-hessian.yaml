@@ -1,0 +1,24 @@
+id: u333-o-near-complete-centered-hessian
+kind: conclusion
+title: Near-complete deterministic observers inherit all-strength centered-Hessian collapse
+claim: Put $H_{t,I}=\operatorname{Var}(X\mid\mathcal O_I(t))-V$ and $P_{t,I}=E[(E[X\mid\mathcal O_I(t)])^2]$. On exactly the inherited UT/PAT SQ branch with original $\delta_R\to0$, every prescribed $\epsilon_R\to0$ satisfies $\sup_{I\ {\rm deterministic},\,r_I\le\epsilon_R,\,0\le t<\infty}E|(H_{t,I}+P_{t,I})/V|^2\to0$ (NC9), including countable I. Equivalently the raw even posterior is approximated by the centered square of its actual posterior mean (NC20). The quadratic term remains; it is not the square of a best linear predictor or a vanishing raw-even-energy theorem. Sets cannot depend on sampled geometry or outputs, and no new collapse branch is constructed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/near-complete-windows-and-centered-hessian.md#1-original-law-inherited-inputs-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/near-complete-windows-and-centered-hessian.md#6-retained-raw-even-term-geometry-and-boundaries
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-near-complete-windows-and-centered-hessian.md
+relation_list:
+- type: use
+  target_id: u333-o-partial-centered-hessian-bounds
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/near-complete-windows-and-centered-hessian.md#1-original-law-inherited-inputs-and-statement
+- type: use
+  target_id: u333-o-compact-strength-fourth-tensor
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/near-complete-windows-and-centered-hessian.md#1-original-law-inherited-inputs-and-statement
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

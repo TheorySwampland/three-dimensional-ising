@@ -1,0 +1,25 @@
+id: astra-e-conditional-charge-trace-exact-variance
+kind: conclusion
+title: The identified occupation law fixes the independent charge-trace variance
+claim: On the same Gaussian/Coulomb candidate branch, pair μ_f with a separately independent limiting Gaussian field Φ₀. Then E|Φ₀(μ_f)|²=(2/V)∫_(D²)u(x)C(x−y)²u(y)dxdy (18). For the unit-ball reference f₀=1_D this is10π²c³. One sufficiently small fixed positive smooth mollification, chosen before the scale limit, gives a valid halo-positive source with variance>9π²c³ (19). The trace is conditionally Gaussian given the charge and may be a Gaussian mixture; this does not establish non-Gaussianity of the original spin field.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-occupation-resolvent.md#6-a-sharper-charge-trace-consequence-and-its-exact-ball-constant
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-occupation-resolvent.md
+relation_list:
+- type: use
+  target_id: astra-e-conditional-occupation-resolvent-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-occupation-resolvent.md#6-a-sharper-charge-trace-consequence-and-its-exact-ball-constant
+  note: Uses the exact limiting second occupation moment; finite two-visit equality is not asserted.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-current-charge-trace.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-occupation-resolvent.md#6-a-sharper-charge-trace-consequence-and-its-exact-ball-constant
+  note: The restored source supplies the independent trace construction and cutoff control.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

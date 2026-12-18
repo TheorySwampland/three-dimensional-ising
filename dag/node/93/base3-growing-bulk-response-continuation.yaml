@@ -1,0 +1,17 @@
+id: base3-growing-bulk-response-continuation
+kind: conclusion
+title: Quantitative backward continuation
+claim: Let P_t be the standard Gaussian OU semigroup, φ_p=arccos|1−2/p| and β_p=π/φ_p. For 0<r<t_0, put ω_p(r,t_0)=(2/π)arcsin((r/t_0)^{β_p}). If F∈L^p(γ), ||F||p≤M and ||P_{t_0}F||p≤δ≤M, then ||P_rF||p≤M^{1−ω_p(r,t_0)}δ^{ω_p(r,t_0)}. For the actual finite-lattice white-density difference F_{N,ν,α}, the paid gradient estimate gives ||F||₁≤Cα√r+M[min{M,C₀d_N^(1/6)}/M]^{ω_{p_α}(r,t₀)} for 0<r<min{1,t₀}. All constants are independent of lattice scale, weakening and target strength.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/growing-bulk-response.md#quantitative-backward-continuation
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_location: https://arxiv.org/pdf/1609.03226
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/growing-bulk-response.md#quantitative-backward-continuation
+  note: 原稿采用 Proposition 5、41 的 OU holomorphic contraction sector
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

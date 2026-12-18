@@ -1,0 +1,22 @@
+id: defect-frustrated-trace-coefficient-obstruction
+kind: conclusion
+title: Frustrated three-terminal traces need not preserve pair-coefficient domination
+claim: An explicit frustrated three-terminal hidden trace has induced coefficient L₀₁^signed=(1/4)log(25/9), larger than the corresponding positive-reference coefficient L₀₁^+=(1/4)log(689/289). Therefore the balanced-component condition in the small-terminal trace theorem cannot be dropped merely because only three terminals are exposed, and coefficientwise pair domination cannot be iterated through arbitrary frustrated hidden regions. The example concerns eliminated coefficients and does not violate the actual energy covariance product bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#failure-of-unrestricted-triangle-coefficient-domination
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface-review.md
+  note: Independent algebra review covers the cavity and trace statements and obstructions. The symmetric-family review checked formulas, sign coverage, implementation and retained exact output, without independently regenerating coefficient lists.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#failure-of-unrestricted-triangle-coefficient-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/hidden-terminal-interface.md#failure-of-unrestricted-triangle-coefficient-domination
+  note: Removing the component gauge-ferromagnetic hypothesis and asserting absolute-reference domination for every induced pair coefficient.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

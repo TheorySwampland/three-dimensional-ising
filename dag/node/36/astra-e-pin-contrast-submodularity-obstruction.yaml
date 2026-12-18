@@ -1,0 +1,21 @@
+id: astra-e-pin-contrast-submodularity-obstruction
+kind: conclusion
+title: Exact overlap-pin contrast is not generally submodular
+claim: For the square0–1–2–3–0 with leaf3–4, all tanh K=2/3, source M=σ₃, S={0,2}, i=1,j=4, Δ(S∪{i,j})−Δ(S∪{i})−Δ(S∪{j})+Δ(S)=3286206113578937976217600000/16005188550336448541847871166757>0 (12). This graph embeds in a coordinate plane of Z³. The example excludes a general diminishing-return revelation proof even for a one-site source, not a weak-channel or infinite critical-state estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#5-two-cautions-with-exact-small-graphs
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-resolved-response.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#2-positivity-monotonicity-and-endpoint
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-resolved-contrast.md#5-two-cautions-with-exact-small-graphs
+  note: Positive local gains do not imply submodular gains after other observations.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u335-boundary-window-cost
+kind: conclusion
+title: 平面远端截断代价与首比特幂次
+claim: 固定纯幂上界下，原微观完整平面与物理窗 L 的条件均值均方差≤C a^(2Δ−2)L^(2−4Δ)。需随 a 发散的窗口才能由此得零误差，不等于固定宏观 cylinder 逼近。若同列已有 Riesz 二点，首个边界比特增益确为正常数乘 a^(2Δ)，不能统一改成更小阶。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md#52-可证明的远端截断以及极限次序
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-boundary-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/two-point-upgrade.md#7-稀疏子序列的局部版本
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md#52-可证明的远端截断以及极限次序
+  note: 首比特渐近使用同列分离二点升级。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

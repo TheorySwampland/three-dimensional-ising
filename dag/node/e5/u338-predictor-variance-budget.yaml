@@ -1,0 +1,32 @@
+id: u338-predictor-variance-budget
+kind: conclusion
+title: A joint exponential constraint for the predictor and variance budget
+claim: For the unit-variance nonnegative compact reference source in the prescribed critical state, condition on the spacing-r grid, 2 ≤ r ≤ floor L. For the actual predictor P and remaining variance budget D = 1−Q, E exp(tP−t²D/2) ≤ exp(λ|t|³) for every real t. This is a joint expectation bound and does not assert a conditional Gaussian moment generating function for P given D. For every a > 0, the positive cubic-damped kernel K_{λ,a} defined in (CQ11) satisfies E K_{λ,a}(P,D) ≤ 1. Here λ = (2/3)Σ_C a_C^(3/2) ≤ C(χ_r/χ_floor L)^(3/2)(r/L)^(3/2). For the actual unit-reference predictor P and deficit D=1−Q, the joint real-source inequality gives P(|P|≥s,D≤δ)≤2inf_{t≥0}exp(−ts+δt²/2+λt³), hence ≤2exp[−min{s²/δ,s^(3/2)/√λ}/4] with limiting zero-parameter conventions (CQ13–14). Consequently E[|P|^p1_{D≤δ}]≤C_p(δ^(p/2)+λ^(p/3)); in particular E[P²1_{Q≥1−δ}]≤C(δ+(χ_r/χ_floor L)(r/L)) (CQ15–16). This controls a shrinking neighborhood of the variance ceiling, not covariance self-averaging. With the actual conditional cumulant sums T₃,T₄, κ₄(X)=E[P⁴−6P²D+3D²]+4E(PT₃)+ET₄, and E[P⁴−6P²D+3D²]≤Cq^(3/2)(r/L)^(3/2) (CQ20–22). For r=o(L), any joint limit (P*,D*) satisfies 0≤D*≤1, EP*²=ED*, spin-flip symmetry and E exp(tP*−t²D*/2)≤1 for all real t (CQ23–24). Its exact Gaussian-integral bound forces P*=0 on D*=0 and the signed fourth inequality persists. The corresponding scalar field law is P*+√(1−D*)Z with independent standard Z (CQ25–28), without identifying a unique joint law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#3-a-native-joint-exponential-constraint
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#4-near-the-variance-budget-boundary-the-predictor-is-small
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#5-a-signed-mixed-fourth-budget-in-the-original-state
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#6-necessary-structure-of-a-subsequential-joint-limit
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-conditional-covariance-batch-03.md
+relation_list:
+- type: use
+  target_id: u338-cell-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#1-exact-model-input-and-source-boundary
+  note: 采用条件协方差界及非负源配对界。
+- type: use
+  target_id: u338-all-real-cell-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#1-exact-model-input-and-source-boundary
+  note: 采用全实条件压力三阶余项。
+- type: use
+  target_id: u338-cell-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#6-necessary-structure-of-a-subsequential-joint-limit
+  note: CQ28 adopts the cell replacement to identify the scalar subsequential law while retaining its random covariance.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

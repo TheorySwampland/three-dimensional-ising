@@ -1,0 +1,60 @@
+id: base2-decoration-lower
+kind: conclusion
+title: Lower capacity with the deleted domain retained
+claim: |-
+  Return to a fixed native record with \(D=H\setminus S\), and take \(u\in D\). Let \(K_u\) be the component of \(u\) in the positive support of \((n_D+m_H)|_D\). All paths defining \(K_u\) stay inside \(D\). Define the mixed kernel
+
+  \[
+   \mathsf K(x,y)=G_D(x,y)G_H(x,y),\qquad x,y\in D.
+   \tag{10}
+  \]
+
+  **Mixed-domain switching.** For every \(x\in D\),
+
+  \[
+   \mathbb P(x\in K_u)=\mathsf K(u,x).
+   \tag{11}
+  \]
+
+  For a vertex set \(L\subset D\), write \(b_S(L)\) for the number of original graph edges from \(L\) to \(S\). In the uniform-coupling case \(K_e=\beta>0\), independence in (2) yields the genuine conditional lower bound
+
+  \[
+   \boxed{
+   \mathbb P(u\in\mathcal A\mid r)
+   \ge\mathbb E\left[1-\operatorname{sech}(\beta)^{b_S(K_u)}\right].
+   }
+   \tag{13}
+  \]
+
+  Let \(B=\{x\in D:x\sim S\}\), and put \(p_0=1-\operatorname{sech}\beta\). At each \(x\in B\), select one edge from \(x\) to \(S\). The selected edges are distinct, even when several outside vertices share an inside neighbor. Their first-current positive-support indicators \(I_x\) are independent Bernoulli variables with probability \(p_0\), independent of \(K_u\). Using every crossing edge at \(x\) would instead give probability \(1-(1-p_0)^{d_S(x)}\ge p_0\); selecting one avoids any multiplicity issue.
+
+  For \(h\ge0\) supported on \(B\), fixed given the native record and independent of the exterior samples, set \(Y=\sum_xh_x1_{\{x\in K_u\}}I_x\). Then
+
+  \[
+   \boxed{
+   \mathbb P(u\in\mathcal A\mid r)
+   \ge p_0\sup_{\substack{h\ge0\\\operatorname{supp}h\subset B}}
+   \frac{\left(\sum_xh_x\mathsf K(u,x)\right)^2}
+        {\sum_{x,y}h_xh_y\mathsf K(x,y)}.
+   }
+   \tag{14}
+  \]
+
+  The quotient is zero for \(h=0\); a zero numerator contributes zero. For nonzero \(h\ge0\), the denominator is positive because of its diagonal. The kernel is positive semidefinite by the Schur product theorem, although that fact is not needed for the displayed second-moment argument. For \(u\in S\), the attachment probability is one and no deleted-domain formula is needed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#lower-capacity-with-the-deleted-domain-retained
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#original-law-and-conditional-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md#lower-capacity-with-the-deleted-domain-retained
+  note: 只采用同稿 Original law and conditional factorization 的精确条件律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

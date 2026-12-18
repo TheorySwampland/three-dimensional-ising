@@ -1,0 +1,21 @@
+id: u335-record-scale-prediction-residual
+kind: conclusion
+title: 实际记录尺度上的严格预测残差
+claim: 实际临界模型可取 R_j→∞ 的记录尺度，使镜像块相关除以块方差 ρ_Rj≥c_q>0。若 H_j,N 从空记录开始，至多合规自适应查询 k_j=o(R_j) 个平面自旋，则完整平面条件均值 M_Rj,N 满足 liminf_j liminf_N E|M_Rj,N−E[X_Rj,N⁺|H_j,N]|²≥c_q。只在所选记录尺度成立，不排除汇总 O(R_j²) 个自旋的固定平滑宏观预测器。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md#32-实际记录尺度上的严格预测残差
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-boundary-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md#3-无固定幂假设的实际临界-nr-界
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md#32-实际记录尺度上的严格预测残差
+  note: 采用查询 n/R 预算及实际临界 Simon/MMS。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

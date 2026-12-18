@@ -1,0 +1,24 @@
+id: astra-e-balanced-square-articulation-closure
+kind: conclusion
+title: Arbitrarily many balanced square blocks glue without comparison loss
+claim: When zero-field blocks meet only at single articulations and their incidence graph is a tree, independent positive four-color block partitions glue to a global representation. Therefore every tree of balanced-square and edge blocks has the same coefficient-one all-prior/all-target comparison with no size or depth prefactor. Active at-most-three-terminal replacements are allowed under their stated hypothesis; edge-sharing cubic plaquettes are outside this block class.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#5-gluing-an-unbounded-number-of-cyclic-blocks-without-loss
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#7-checks-provenance-and-the-unsolved-estimate
+  note: Exact original three-replica color/moment tables, rational all-target PSD information kernels and partial masks, plus an independently checked two-square articulation example.
+relation_list:
+- type: use
+  target_id: astra-e-balanced-square-positive-partition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#5-gluing-an-unbounded-number-of-cyclic-blocks-without-loss
+- type: use
+  target_id: astra-e-three-replica-four-color-partition-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/partition-dilation-balanced-squares.md#5-gluing-an-unbounded-number-of-cyclic-blocks-without-loss
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

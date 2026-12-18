@@ -1,0 +1,17 @@
+id: u333-fa-biased-binary-mmse-obstruction
+kind: conclusion
+title: 偏置二值后验不能统一乘无偏 MMSE 残余
+claim: 对均值为 m 的二值输入，v_s(m)=EVar(σ|√s σ+N)≤k(s)=v_s(0)，且 k(s)=e^(−s/2)E sech(√sN)≤e^(−s/2)min{1,√[π/(2s)]}、k(s)≤(1+s)⁻¹（HG6）。但固定 s>0 时 v_s(m)/(1−m²)→1 当 |m|→1（HG7），因此不能使用 v_s(m)≤(1−m²)k(s)，也不能把未知偏置背景的每个 hard increment 统一乘小于一的无偏残余因子。这是标量 channel 障碍，不是原临界模型恢复失败的反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-versus-gaussian-exterior-energy.md#2-精确补揭恒等式与标量残余
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-hard-versus-gaussian-exterior-energy.md
+  note: 独立非作者完整复核覆盖 HG1–HG20；root 冻结前的 Riccati 重算与 patch/whole-boundary 范围建议属于作者侧参与，不另计独立复核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

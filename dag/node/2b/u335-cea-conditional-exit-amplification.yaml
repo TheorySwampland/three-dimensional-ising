@@ -1,0 +1,25 @@
+id: u335-cea-conditional-exit-amplification
+kind: conclusion
+title: Conditional original-Gram exit amplification on finite trees
+claim: For every fixed t>0 and finite L≥0 there is a finite connected tree with all edge couplings and rates strictly positive, source w≡1, qF≤w, 0<ρ≤3/4 and 0<M_C+M_D≤1/3, and a supported original record U=(k,C,C,i,j) with a positive ordered Gram label, such that both E[K_t1_{σ≤t}|U]>L and E[K_t e_U(O_t)1_{σ≤t}|U]>L. The same genuine bounded two-port potential and the MCS p=2 stop retain E[K_(v∧σ)²|U]≤1 and the STPL stopped-loss bound. The possibly rare record is conditioned upon; no divergence of the original Π₀ average or lattice counterexample is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-conditional-exit-amplification.md#1-precise-statement-and-unchanged-objects
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-conditional-exit-amplification.md
+relation_list:
+- type: rule_out
+  target_id: u335-original-gram-likelihood-weighted-exit-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-conditional-exit-amplification.md#7-actual-exit-costs-and-the-scope-of-the-obstruction
+  note: Excludes a closing estimate uniform in every supported record based only on the stated stopped bounds and uniform constants. It does not refute an original Gram-averaged payment using record rarity.
+- type: rule_out
+  target_id: u335-stpl-unstopped-loss-exit-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-conditional-exit-amplification.md#7-actual-exit-costs-and-the-scope-of-the-obstruction
+  note: Excludes a uniform conditional loss-exit bound from stopped L² and the existing bounded-potential/gradient/generator fees; the original averaged target remains open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

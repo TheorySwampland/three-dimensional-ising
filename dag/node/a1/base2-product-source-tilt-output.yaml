@@ -1,0 +1,54 @@
+id: base2-product-source-tilt-output
+kind: conclusion
+title: Unchanged-channel source tilt
+claim: |-
+  For one normalized source \(X\) as in (6), put \(\alpha=\operatorname{Var}\mathbb E[X\mid Y]\in[0,1]\). Tilt the spin prior by \(e^{tX}\), and retain exactly the same channel (1). Let \(\mathbb P_Y^t\) and \(\mathbb P_Y\) denote the tilted and original output laws. Bayes' formula gives the exact identity
+
+  \[
+  \frac{d\mathbb P_Y^t}{d\mathbb P_Y}
+  =\frac{\mathbb E[e^{tX}\mid Y]}{\mathbb E e^{tX}},
+  \qquad
+  \chi^2(\mathbb P_Y^t\Vert\mathbb P_Y)
+  =\frac{\operatorname{Var}\mathbb E[e^{tX}\mid Y]}
+  {(\mathbb E e^{tX})^2}.
+  \tag{17}
+  \]
+
+  \[
+  \boxed{\quad
+  \sup_{|t|\le T}\chi^2(\mathbb P_Y^t\Vert\mathbb P_Y)
+  \le
+  \alpha\left[
+  T e^{2T\sqrt{\log(1/\alpha)}}
+  +2\sqrt2\,e^{2T^2}
+  \right]^2.
+  \quad}
+  \tag{20}
+  \]
+
+  In particular this is \(O_{T,\zeta}(\alpha^{1-\zeta})\) for every fixed \(0<\zeta<1\). At \(\alpha=0\), use (19) with \(K\to\infty\): the divergence is exactly zero for every finite \(t\), and the right side of (20) is defined as its zero limit. The assertion compares actual output laws and requires no limiting source distribution.
+
+  A vector version is useful. For \(X\) as in (6), \(\|t\|_1\le T\), and \(0<\varepsilon\le1\), apply (8) to \(e^{t\cdot T_Kx}\). Its coordinate constants are \(|t_j|e^{TK}\), so its prediction norm is at most \(Te^{TK}\sqrt\varepsilon\). The tail bound in (18) becomes
+
+  For this step, \(|t\cdot X|\le\sum_j|t_j||X_j|\), and convexity gives
+  \(\mathbb E e^{4\sum_j|t_j||X_j|}\le2e^{8T^2}\); combine it with \(\mathbb P(\max_j|X_j|>K)\le2ke^{-K^2/2}\). Thus (20) holds with \(\alpha\) replaced by \(\varepsilon\) and \(2\sqrt2\) by \(2\sqrt{2k}\), uniformly for \(\|t\|_1\le T\), for the prior tilt \(e^{t\cdot X}\). At \(\varepsilon=0\) the output laws agree exactly. For \(\varepsilon>1\), conditional Jensen and the same exponential bound give the harmless uniform estimate \(\chi^2\le2e^{2T^2}\).
+
+  For fixed-dimensional U dominated coefficientwise by a positive M with E M²≤C, let ρ=Var E[M|Y]. For 0<ρ≤1 and every fixed T<∞, 0<ζ<1, sup_(||t||₁≤T)χ²(P_Y^(t·U)||P_Y)=O_(C,k,T,ζ)(ρ^(1−ζ)) with the channel unchanged. At ρ=0 the output laws agree exactly; C=0 makes all sources vanish. Low prediction of only a signed source cannot replace the positive-envelope hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#unchanged-channel-source-tilt
+- research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#general-positive-envelope
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence-review.md
+relation_list:
+- type: use
+  target_id: base2-product-record-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-source-independence.md#unchanged-channel-source-tilt
+  note: 以 clipped exponential 的 Lipschitz 包络界控制输出密度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u333-fa-three-port-susceptibility-local-bound
+kind: conclusion
+title: The susceptibility refinement composes with the actual three-port exterior budget
+claim: For k=3 in FI1–FI5’s actual critical free-current setup, take separated regular annuli r≤R_j≤M/2, r≥6n, remote ports outside Λ_D, D≥C₀M and CκMD^(−κ) small, 0<κ<1/3. Choose connected cube buffers2R_j<s_j≤D/2; let e_j be the original pair-current exterior TV including crossing edges and w_j=2(L−j)/L². FI7 gives local first-current TV to rooted IIC at most Cκ[(Σw_je_j)^(1/2)+(MD^(−κ))^(1/2)+(Σw_js_j²(D−s_j)^(−κ))^(1/2)+L^(−1/2)+L⁻¹(M³D^(−κ)/χ_M)^(1/2)+n²/r+n²D^(−κ)]+η₁(n,⌊r/2⌋). It faithfully composes the peer’s χ_M correction with the original three-port annealing; no exterior term or buffer area is removed. Sources and buffers are fixed for critical passage before exterior TV is used. A growing-window conclusion needs compatible decay of the displayed terms and the pair-window remainder.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-b465-source-normalization.md#3-combining-the-refinement-with-the-actual-three-port-annealing
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-b465-source-interfaces.md
+  note: Complete review explicitly covers final FI1–FI15; current input is exactly its frozen24125-byte SHA256053f6c62… object. The reviewer’s earlier antecedent participation and the collaboration’s targeted checks remain disclosed; no additional ancestor-review vote is claimed.
+relation_list:
+- type: use
+  target_id: u333-fq-three-port-generic-buffer-deficit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-b465-source-normalization.md#3-combining-the-refinement-with-the-actual-three-port-annealing
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-concurrent-odd-source-deficit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-refresh-b465-source-normalization.md#3-combining-the-refinement-with-the-actual-three-port-annealing
+  note: FI4/FI5 explicitly credit the original peer susceptibility and source-count refinement; its direct extraction is reserved to332 review ownership.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

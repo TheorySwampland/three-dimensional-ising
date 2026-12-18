@@ -1,0 +1,25 @@
+id: base-normalization-two-ratio-criterion
+kind: conclusion
+title: 两个无理对数比的方差尺度极限给正则变化
+claim: 采用原稿正径向 bump 的方差归一化。尺度 2 与 3（或任意对数比无理的两个尺度）的标量方差比若均收敛，归一化 b(a)=a^κℓ(1/a) 正则变化，9/4≤κ≤5/2；完整协方差唯一还给 G(x) 与 |x|^(−2Δ)ℓ(|x|)^−2 可比、η=2Δ−1∈[0,1/2]。这些是条件结论，不建立极限或严格排除端点。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/normalization-flow.md#ratio-limit-and-regular-variation
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/normalization-flow.md#research-consequence
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/normalization-flow.md#ratio-limit-and-regular-variation
+  note: 统一矩界与紧性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/normalization-flow.md#ratio-limit-and-regular-variation
+  note: 实际格点易感性尺度界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

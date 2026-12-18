@@ -1,0 +1,29 @@
+id: u332-l-fk-majorant-quantile-obstruction
+kind: conclusion
+title: No bounded positive quantile for the full-space FK boundary majorant
+claim: The deterministic full-space Lebowitz majorant in FBR17 cannot pay the bounded-cost quantile of the actual boundary completion cost L_T. On the original SQ scales, that majorant tends to infinity in probability under the same finite-free root-mass FK law, and every positive fractional moment diverges. The conclusion survives restriction to any event of probability bounded below, including a putative separated-cluster sector. This is an obstruction to the particular upper-bound method, not divergence of actual L_T or failure of root confinement. Quantitatively, at T=cR on SQ, the original mass-biased law satisfies P(J_T≤M)≤C_cMR⁴/λ_R³=O_c(MR^(−1/2)) and E e^(−αJ_T)≤C_cα^(−1)R⁴/λ_R³. The v3 statement retains the positive-root-set support correction and the Laplace improvement without an extra logarithm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-boundary-majorant-quantile-obstruction.md#result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-boundary-majorant-quantile-obstruction.md#quantile-and-moment-obstruction-in-the-unchanged-free-bias
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-boundary-majorant-quantile-obstruction.md#pointwise-lower-bound-on-the-majorant
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-boundary-majorant-quantile-obstruction.md#authorship-and-revision-record
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fk-boundary-majorant-quantile-obstruction.md
+  note: 'Review covers v3: the actual-cost domain is restricted to positive-probability root-set support, and v3 strengthens the Laplace rate.'
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-boundary-majorant-quantile-obstruction.md#result
+  note: 采用 FBR14–26 的实际 cost、偏置与 covariance prefactor。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-boundary-majorant-quantile-obstruction.md#result
+  note: 采用 IM13–18 在既有 SQ envelope 上的原全格指数下界，不移给削弱图。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u337-m-physical-lift
+kind: conclusion
+title: Physical lift and uniqueness of the disagreement DLR law
+claim: Use the all-domain canonical zero-field free q and agreement kernels for each membership set D, and lift ν(dD) through their product by the inverse physical fold. For every ν satisfying all membership DLR equations νΓ_B=ν, the lifted law is a Gibbs state of the original zero-field unit-nearest-neighbor Ising specification at β_c. In the prescribed critical model, G(Γ)={ρ}. The physical lift uses finite β and the free-kernel insertion properties; the membership uniqueness corollary needs the original critical input.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-physical-lift.md#1-fixed-objects-and-the-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-boundary-mixing.md#7-fixed-supports-and-the-short-membership-uniqueness-consequence
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-physical-lift.md
+relation_list:
+- type: use
+  target_id: u337-physical-membership-specification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-physical-lift.md#1-fixed-objects-and-the-statement
+  note: DS 的全确定域 canonical 核、局部插入、规范一致性与实际 rho 的 DLR 性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-boundary-exhaustion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-physical-lift.md#6-the-old-physical-uniqueness-input-closes-the-converse
+  note: FE4/ADS 临界 plus 磁化连续性只用于临界唯一性推论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

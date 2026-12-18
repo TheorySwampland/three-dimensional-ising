@@ -1,0 +1,24 @@
+id: u333-fa-fixed-mark-conditioning-cost
+kind: conclusion
+title: Fixed physical marks retain a small-probability conditioning cost
+claim: For two joint experiments that retain the marks and assign the same positive probability π to a mark event, the total-variation distance after conditioning is bounded only by the original joint TV divided by π through this argument. For an original nonnegative pair source supported at distinct u,r with positive weights, π_ne=2w_u w_r G(u−r)/(w_u²+w_r²+2w_u w_rG(u−r))≤G(u−r)/(1+G(u−r)). Thus extracting a distinct fixed-label experiment can introduce an inverse-correlation factor into a source-averaged error certificate. The deleted-domain auxiliary mark law also retains its own G_D,V_D. This is a scope diagnostic for source-averaged transfer, not a lower bound on actual conditional TV or a counterexample to the native-hole theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-defect-hole-793310d-review.md#4-why-this-does-not-replace-the-present-local-coupling
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-defect-hole-793310d-review.md#4-why-this-does-not-replace-the-present-local-coupling
+  note: Original consequence/diagnostic stated in this adoption or source-audit note. Its author-side argument has no separately identified complete independent review; review of inherited peer inputs is not promoted to a review of this added statement.
+relation_list:
+- type: refer
+  target_id: astra-e-native-hole-mixed-record-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-defect-hole-793310d-review.md#4-why-this-does-not-replace-the-present-local-coupling
+- type: refer
+  target_id: astra-e-native-hole-exterior-neutrality
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-defect-hole-793310d-review.md#4-why-this-does-not-replace-the-present-local-coupling
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

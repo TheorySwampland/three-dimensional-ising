@@ -1,0 +1,21 @@
+id: defect-strict-junction-contraction
+kind: conclusion
+title: Uniform strict contraction at a finite-cylinder junction
+claim: For a finite transverse free graph W⊂Z² containing a bond e, all transverse couplings in [−β_c,β_c] and all vertical couplings +β_c, let S_k=B^(1/2)D_kB^(1/2) and Λ_W(k) be its Perron eigenvalue. The normalized endpoint average satisfies 0≤(S_(−β)/Λ_W(−β)+S_(+β)/Λ_W(+β))/2≤q_*I, with the explicit q_*<1 depending only on β_c. Equal endpoint pressures and reflection symmetry are not required; no infinite-width operator is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/strict-junction-contraction.md#theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/strict-junction-contraction-canonical-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/softened-pressure-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/strict-junction-contraction.md#theorem
+  note: 采用物理 susceptibility 的 Perron 导数接口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

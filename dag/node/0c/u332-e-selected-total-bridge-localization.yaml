@@ -1,0 +1,22 @@
+id: u332-e-selected-total-bridge-localization
+kind: conclusion
+title: A selected one-edge parity score reduces exactly to a total-support bridge test
+claim: For q_e(n₁)=t on even sourced parity and t⁻¹ on odd, conditional on the actual selected integer total T its mean ψ_e is t if T_e=0, t^(1−2(T_e mod2)) if e is a bridge of the simple positive support, and (t+t⁻¹)/2 otherwise. For any original-total test J, E[(q_e−c)J]=E[(ψ_e−c)J]. Window localization changes ψ_e by exactly (t⁻¹−t)/2 on the event that an alternative full-support path exists but no such path stays in the window. The expectation error is at most ||J||∞ times that coefficient and the actual biased detour probability; the centered covariance error has twice the coefficient. Multiplication by the native surplus mass cancels W_f/M_f without inverse Binder loss. Fixed-law detour convergence gives no growing-scale rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/total-fiber-capped-interaction.md#6-a-one-edge-score-becomes-a-bridge-observable
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-total-fiber-capped-interaction.md
+  note: Complete TF1–TF26 review, including added TF19a–c/TF21a–d, passes the final version; the sole final correction changes ADC’s citation label from Theorem to Lemma A.1.
+relation_list:
+- type: use
+  target_id: u332-e-selected-surplus-total-fiber-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/total-fiber-capped-interaction.md#6-a-one-edge-score-becomes-a-bridge-observable
+  note: TF14 averages sourced parity through the actual even-color cycle-space kernel.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

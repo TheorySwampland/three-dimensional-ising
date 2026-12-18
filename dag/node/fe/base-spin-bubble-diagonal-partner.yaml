@@ -1,0 +1,49 @@
+id: base-spin-bubble-diagonal-partner
+kind: conclusion
+title: Spin bubble as a diagonal-partner sector
+claim: |-
+  The same marked law identifies where the spin bubble enters. Write \(B_\beta=\sum_xG_\beta(x)^2\). Independence of the sampled partners gives
+
+  \[
+  \widehat\mu_{\beta,0}(X=Y)=\frac{B_\beta}{\chi_\beta^2}.
+  \tag{19}
+  \]
+
+  Summing over \(x\) proves
+
+  \[
+  \boxed{
+  \mathbb E_{\widehat\mu_{\beta,0}}
+   [1_{\{X=Y\}}f(W)]
+  =\frac1{\chi_\beta^2}
+   \mathbb E_\beta^{\emptyset,\emptyset}[|C_0|f(W)].}
+  \tag{20}
+  \]
+
+  Here \(C_0\) is the ordinary double-sourceless root component on the right. The identities first hold in finite volume. Subcritical finiteness and \(\mathbb E^{\emptyset,\emptyset}|C_0|=B_\beta<\infty\) give equality of finite support measures in infinite volume and its extension to bounded measurable \(f\). Applying (20) with the reciprocal root-component size gives
+
+  \[
+  \boxed{
+  \mathbb E_{\widehat\mu_{\beta,0}}
+   [|C|^{-1}\mid X=Y]=\frac1{B_\beta}.}
+  \tag{21}
+  \]
+
+  Under (H), monotone convergence gives \(B_\beta\to\infty\) as \(\beta\uparrow\beta_c\). Yet this sector has probability at most \(1/\chi_\beta\to0\), because \(0\le G_\beta\le1\) gives \(B_\beta\le\chi_\beta\). It contributes no \(X\)-to-\(Y\) separating bridges, since the marks coincide. Thus the spin bubble is encoded by an exact rare diagonal-partner sector, whereas (17) measures marked-bridge density. The current identities above do not bound that sector using a positive critical bridge density. This is a specific missing estimate, not a converse to the standard finite-bubble implication.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#spin-bubble-as-a-diagonal-sector
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#verification
+relation_list:
+- type: use
+  target_id: base-marked-bridge-susceptibility
+  evidence_location: research/critical-3d-ising-conformal-limit/work/iic-mass-transport.md#spin-bubble-as-a-diagonal-sector
+  note: 采用同一带标记搭档律与 normalization。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

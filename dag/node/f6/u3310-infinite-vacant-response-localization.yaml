@@ -1,0 +1,22 @@
+id: u3310-infinite-vacant-response-localization
+kind: conclusion
+title: Actual response localizes to the union of infinite vacant components
+claim: For deterministic nonnegative summable w, retain the original variance V and d_w=‖w‖₂²/V. If w_∞ restricts w to the union of all infinite vacant components, then 0≤Δ_w−L_w^∞≤ε_w(u), where ε_w=(2−d_w)q−(1−d_w)q² and q is nonmembership in that union. Also −2u/γ≤I_w/V−L_w^∞≤ε_w. At u=α/R these errors are O(R⁻¹), uniformly in the source family, so all three quantities have the same all-real-R liminf and limsup. Vacant-component uniqueness is unnecessary.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#3-positive-association-in-the-actual-finite-poisson-trace
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#4-actual-retained-response-and-fixed-source-physical-limits
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch41-infinite-component-response-localization-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-cavity-first-order-intensity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#4-actual-retained-response-and-fixed-source-physical-limits
+  note: ICRL15 uses the adopted FCR low-intensity expansion for q and f.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

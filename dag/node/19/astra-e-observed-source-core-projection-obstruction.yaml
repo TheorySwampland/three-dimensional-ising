@@ -1,0 +1,22 @@
+id: astra-e-observed-source-core-projection-obstruction
+kind: conclusion
+title: An observed source-bearing branch cannot be replaced by its core projection
+claim: On the path0–1–2 at tanh couplings1/2, take M=σ1+σ2 and observe ρ1,ρ2. Its explained square variance is3/5. Projecting M onto core{0} gives(3/4)σ0, whose square is constant and would falsely predict zero information. The branch output is not conditionally independent of the target given core overlap because that branch carries source. This refutes iterating the source-free attachment rule by moving arbitrary sources into a smaller core.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weighted-star-tree-attachments.md#guard-against-an-invalid-source-projection
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weighted-star-tree-attachments.md#5-verification-and-provenance
+  note: Source reports independent two-replica target tables and edge-overlap path products, weighted information/root-channel inequalities and exact rational PSD compression. Finite spectral tests use a stronger Rayleigh lower RHS, not rounded eigenvalues; all-size claims are written and self-reviewed.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weighted-star-tree-attachments.md#guard-against-an-invalid-source-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/weighted-star-tree-attachments.md#guard-against-an-invalid-source-projection
+  note: Excludes projecting a source-bearing observed branch into a smaller core and treating its output as target-independent noise.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

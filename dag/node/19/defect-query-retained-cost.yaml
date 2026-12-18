@@ -1,0 +1,21 @@
+id: defect-query-retained-cost
+kind: conclusion
+title: 原阶梯的保留成本与整体修正下界
+claim: 原四源临界记录和原热 collar 上，确定性交叉权衡 B+N/(2r+1)^2≥r，退款系数下界给整体修正逐路径至少 cR；内带与原阶梯给平均保留损失至少 c log R/τ_R。未比较其与实际熵项的比例，也未决定补偿证书符号。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/query-retained-cost.md#original-staircase-and-whole-correction
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/retained-plaquette-cost-floor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/query-retained-cost.md#original-staircase-and-whole-correction
+  note: 式(3)采用局域 plaquette 下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/query-retained-cost.md#original-staircase-and-whole-correction
+  note: 采用保留边观察者及原熵恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

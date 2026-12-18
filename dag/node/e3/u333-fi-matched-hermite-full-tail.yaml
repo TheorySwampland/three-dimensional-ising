@@ -1,0 +1,26 @@
+id: u333-fi-matched-hermite-full-tail
+kind: conclusion
+title: An exponential matched Hermite tail for the full numerator
+claim: For $\kappa\le\alpha_0\le1/64$, exact Hermite orthogonality gives $\sum_{n\ge0}3^n\|r_{1,n}\|_{\rm HS}^2/n!\le C\alpha V$. Hypercontractivity gives $\|r_1-\Pi_{\le d}r_1\|_3^2\le C\alpha V(2/3)^{d+1}$, and the weaker matched likelihood's inverse third moment yields $\int|r_1-\Pi_{\le d}r_1|^2/\nu_1\,d\gamma\le C\alpha V(2/3)^{d+1}$. This is a full numerator estimate on the matched reference, uses no coefficientwise positivity of normal-ordered tensors, and includes the necessary $L^3$ step before Hölder.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp7-exponential-matched-hermite-tail-without-a-labelled-upper-inequality
+source_label: MP7
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md
+relation_list:
+- type: use
+  target_id: u333-fi-matched-likelihood-countable
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp3-matched-positive-and-inverse-likelihood-moments
+  note: 同一 matched positive/inverse likelihood 预算在正文重证。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp5-coupling-a-stronger-original-channel-to-the-weaker-one
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp7-exponential-matched-hermite-tail-without-a-labelled-upper-inequality
+  note: 真实较强/较弱通道的精确 residual 耦合。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

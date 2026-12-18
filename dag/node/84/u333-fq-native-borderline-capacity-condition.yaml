@@ -1,0 +1,28 @@
+id: u333-fq-native-borderline-capacity-condition
+kind: conclusion
+title: A sufficient native borderline-energy condition for positive fourth deficit
+claim: On the same SQ scales, suppose the marked odd-edge component S of the single sourced current supports, with probability at least a>0, a probability measure ν_N on S∩[−MN,MN]³ with I_(3/2),N(ν_N)≤C, for fixed M,C,a (OE19). Then its native weighted capacity exceeds cV_N on that event, and δ_N≥(4V_N)⁻¹ E_Qnative Cap_G(F_N;S) implies a positive fourth-deficit lower bound (OE20). This is a sufficient missing estimate, not a proved native property; the augmented-law energies strictly below 3/2 do not supply it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md#6-actual-current-limits-and-the-precise-physical-threshold
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-record-scale-occupied-energy.md
+relation_list:
+- type: use
+  target_id: u333-fq-sq-occupied-riesz
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md#6-actual-current-limits-and-the-precise-physical-threshold
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md#6-actual-current-limits-and-the-precise-physical-threshold
+  note: 沿用原生容量—亏损下界。
+- type: assume
+  target_id: u333-gap-native-borderline-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/record-scale-occupied-energy.md#6-actual-current-limits-and-the-precise-physical-threshold
+  note: OE19 的原生边界阶能量与正概率仍是前提。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

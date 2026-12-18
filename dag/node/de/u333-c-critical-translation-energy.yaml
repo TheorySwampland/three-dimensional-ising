@@ -1,0 +1,25 @@
+id: u333-c-critical-translation-energy
+kind: conclusion
+title: A critical translation-energy estimate
+claim: The critical free covariance satisfies $\mathcal E_{\rm tr}(x):=\sum_y[G(y-x)-G(y)]^2\le C_{\rm tr}|x|_2$ for $x\ne0$, and $\mathcal E_{\rm tr}(0)=0$ (BI13). This controls the translation difference, not the unshifted critical $\ell^2$ norm; the procedure does not square a possibly singular critical Fourier measure. For the Gaussian bubble $b_R$, this gives $h_R(x)/b_R\ge(1-\sqrt{C|x|/b_R})_+$. The ratio tends to one for fixed roots and whenever $|x_R|=o(b_R)$; the existing Hardy lower bound supplies the sufficient range $o(\log R)$, without paying general displacements of order $R$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#3-a-legitimate-critical-translation-energy-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#4-fixed-roots-and-growing-roots-on-the-gaussian-observation-scale
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-independent-iic-intersections-and-bubble-growth.md
+relation_list:
+- type: use
+  target_id: u333-c-iic-bubble-diagram-payment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#4-fixed-roots-and-growing-roots-on-the-gaussian-observation-scale
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/independent-iic-intersections-and-bubble-growth.md#4-fixed-roots-and-growing-roots-on-the-gaussian-observation-scale
+  note: 旧 H2 仅用于具体 logarithmic 移动根范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

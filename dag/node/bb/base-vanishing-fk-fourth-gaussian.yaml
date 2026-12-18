@@ -1,0 +1,44 @@
+id: base-vanishing-fk-fourth-gaussian
+kind: conclusion
+title: Regular-covariance bounds and a vanishing fourth-mass criterion
+claim: |-
+  For a nonnegative compact smooth \(h\), put
+
+  \[
+  V_0(h)=\iint h(x)C_0(x-y)h(y)\,dx\,dy.
+  \]
+
+  Equations (14) and (17), applied along every further extracted subsequence, imply
+
+  \[
+  \boxed{\quad
+  \limsup_j\mathbb E_{\phi}R_j(h)
+  \le s_4(h^{\otimes4})
+  \le3V_0(h)^2,
+  \qquad
+  \limsup_j\operatorname{Var}_{\phi}Q_j(h,h)
+  \le2V_0(h)^2.
+  \quad}
+  \tag{19}
+  \]
+
+  The middle inequality is the regular Wick upper bound; the variance estimate uses (6). In particular the contact variance \(c\int h^2\) does not appear in either right side. Under a pure-white covariance tangent \(C_0=0\), these estimates recover vanishing fourth cluster mass and conditional-covariance concentration. The already proved conditional white-noise theorem has the corresponding Gaussian conditional limit.
+
+  More generally, if \(\mathbb E R_j(h)\to0\) for every nonnegative compact smooth \(h\), then the entire tangent is Gaussian and its conditional finite-dimensional laws for compact probes given FK geometry converge in probability to that same Gaussian law. Indeed (6) gives deterministic limiting covariance for every nonnegative probe. Polarization using \(h\pm f\ge0\) handles signed probes. The fourth cluster mass bounds the largest cluster coefficient, and the conditional cosine product converges to the Gaussian characteristic function exactly as in the conditional-white proof. Compact probes determine the tempered-distribution law, so the identified tangent is a Gaussian random distribution. This implication does not require a white covariance. Its converse is not claimed: an annealed Gaussian fourth moment alone imposes the equality in (5), not the separate vanishing of its two terms.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-bound-using-only-the-regular-covariance
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#remaining-estimate-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/fk-conditional-white-noise.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-fourth-defect.md#a-bound-using-only-the-regular-covariance
+  note: 沿用条件余弦积和最大簇系数控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

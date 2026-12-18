@@ -1,0 +1,21 @@
+id: defect-halfspace-tube-certificate
+kind: conclusion
+title: 真实 signed tube 排除任何统一 free-layer prefactor
+claim: 对 actual straight-twist signed rung pattern 沿 longitudinal 延长的 tube，exact magnetic spin channel 非零 overlap，rate ρ_T>isolated ladder ρ_L（1<e^{2β}<5/2，包含 actual β_c）。因此 L_T(n)/G_L(n) 指数发散，任何 finite constant 的 uniform finite-domain free-layer domination 都失败；不判定先取 transverse thermodynamic limit 的完整 half-space 比较。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/halfspace-tube-certificate.md#consequence-and-scope
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/halfspace-tube-certificate.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/halfspace-gain.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/halfspace-tube-certificate.md#consequence-and-scope
+  note: 保留同 exact cube/rung geometry，并由 tube spectral rate 加强 prefactor obstruction。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

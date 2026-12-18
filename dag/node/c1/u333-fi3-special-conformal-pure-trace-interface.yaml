@@ -1,0 +1,22 @@
+id: u333-fi3-special-conformal-pure-trace-interface
+kind: conclusion
+title: 特殊共形 leading 应变为纯迹
+claim: 对 v_b(x)=2(b·x)x−|x|²b，(∂_i(v_b)_j+∂_j(v_b)_i)/2=2(b·x)δ_ij（A6）。其 leading 对称应变为纯迹，而方向键协方差的投影 P 控制无迹部分；不能在 Σ_i h_iK_i 中省去 (Σ_i h_i)(Σ_jK_j)/3 后套用该界。这个接口不匹配不声称已把完整 Ising Ward 余项唯一分解为连续应力张量，亦未证明真正有符号 Ward 消失。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md#62-特殊共形与迹部分
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md
+  note: 开头明确记录主研究会话独立复算 §6 的特殊共形纯迹判断。
+relation_list:
+- type: rule_out
+  target_id: base2-gap-signed-ward-cancellation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-peer-anisotropic-contact.md#62-特殊共形与迹部分
+  note: 排除略去标量迹项后直接以无迹方向键协方差界支付完整特殊共形 Ward 余项的路线；不排除分别处理迹项或其他有符号方法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-vector-energy-bound
+kind: conclusion
+title: 实际向量的精确 contact 与局域逆传递控制
+claim: 实际向量点态仅取四轴 (±v,0),(0,±v)，各概率1/4，C(0)=v²/2。正纵向谱满足∫λ^-1 dρ≤K4C(0)，无 λ=0 atom，C(0)/K4≤C(1)≤(1−δ)C(0)，C(n)≥C(0)K4^-n；局域 Dirichlet 有正底线但不是全 transfer Poincaré 界，不给小能量质量下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/vector-energy-bound.md#result
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-energy-bound.md#result
+  note: 采用实际向量与 square symmetry。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-energy-bound.md#result
+  note: 采用正 transfer 谱。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

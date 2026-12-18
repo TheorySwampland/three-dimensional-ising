@@ -1,0 +1,53 @@
+id: base2-interface-product-tv
+kind: conclusion
+title: Total variation from a product law
+claim: |-
+  \[
+  H=5\beta+1,
+  \qquad
+  d_\beta=\frac{\sinh\beta}{2e^{\beta+2H}},
+  \qquad
+  \rho_\beta=
+  \sqrt{\frac{1+\sqrt{1-4d_\beta^2}}2}<1.
+  \tag{13e}
+  \]
+
+  For every record covered by the previous section, write \(\pi_Y=\mu(\sigma_W\in\cdot\mid Y)\). Then, with total variation normalized to lie in \([0,1]\),
+
+  \[
+  \boxed{
+  \inf_{Q_L,Q_R}
+  \operatorname{TV}(\pi_Y,Q_L\otimes Q_R)
+  \ge 1-\rho_\beta^{(m-B(Y))_+}.
+  }
+  \tag{13f}
+  \]
+
+  The infimum includes arbitrary probability laws on the two window configurations, and these laws may depend on the record.
+
+  In particular, for \(0<\eta<1\),
+
+  \[
+  \mathbb P\!\left(
+  \inf_{Q_L,Q_R}\operatorname{TV}(\pi_Y,Q_L\otimes Q_R)
+  \ge1-\rho_\beta^{(1-\eta)m}\right)
+  \ge1-\frac{\mathbb E B(Y)}{\eta m}.
+  \tag{13i}
+  \]
+
+  Thus the infimum tends to one in probability whenever the matching-endpoint budget is \(o(m)\), in particular for bounded natural profiles with \(\alpha_N=o(N^{3-p})\). The conclusion applies to the native infinite Gibbs state through the same finite-window DLR argument. It concerns microscopic window laws; coarse source observables may discard this dependence.
+
+  For the finite-box cut-bond Gibbs reference ν and v_β=sech²(6β), the same manuscript gives D(μ||ν)≥mβ²v_β/2. With the same Gaussian channel on both priors, E_(Y~μK)D(μ(·|Y)||ν(·|Y))=D(μ||ν)−D(μK||νK)≥mβ²v_β/2−Σ_i s_i. This specific cut-Gibbs comparison is distinct from arbitrary left/right product references.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/entropy-interface-bound.md#total-variation-from-a-product-law
+- research/critical-3d-ising-conformal-limit-2/msg/entropy-interface-bound.md#comparison-with-a-cut-gibbs-law
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/entropy-interface-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-vacuum-cavity-variance-budget
+kind: conclusion
+title: Exact vacuum-degree variance and the spatial shell budget
+claim: For the positive cavity subset law, p_e(u)=a_e(u)[G_e(u)−t_e(u)] and Var(X_u)=∑_ep_e(1−p_e)+∑_{e≠f}a_ea_f Cov(E_e,E_f), with ordered off-diagonal pairs. In a critically dominated positive cubic background this is bounded by V_W=|W|/4+2a_c²K_IR²∑_{e≠f}(1+d(e,f))^{-2}, uniformly for u≥0. Consequently δ_W≥[L(τ)−τ²V_W]₊/τ. A diameter-O(R), O(R³)-edge shell has V_W≤CR⁴ and B_W(τ)≤CR⁴τ²/2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#vacuum-variance
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#vacuum-variance
+  note: The source applies the energy-product envelope in the positive weakened background before summing response-edge positions.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

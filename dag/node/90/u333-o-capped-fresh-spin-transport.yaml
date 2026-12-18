@@ -1,0 +1,24 @@
+id: u333-o-capped-fresh-spin-transport
+kind: conclusion
+title: Fresh-spin transport and decorrelation under the original completion cap
+claim: For $m_g>0$, sample the entire record and mismatch index under $\mathfrak F_g/m_g$ and use the credited coupling at its original terminal graph $H_\tau$. For a finite fixed probe family $|f_i|\le A_iw$, put $A_*^2=\sum_iA_i^2$ and $Y=(M_{f_i}/\sqrt V)_i$. CD17 gives $W_2^2(\mathcal L_{\mathfrak F_g/m_g}(Y^{\rm fresh}_{H_\tau}),\mathcal L_G(Y))\le A_*^2\min\{1,\Lambda\delta/m_g\}$. For every bounded full-record score $Z$ and Lipschitz vector functional $\Phi$, CD18 bounds the decorrelation error by $\|Z\|_\infty\operatorname{Lip}(\Phi)A_*\sqrt{\min\{1,\Lambda\delta/m_g\}}$. Full-record restrictions use their own nonzero masses. The credited source-adapted FK coupling has the upper original spin marginal independent of the completed record. The lower spin is freshly sampled on H_τ, not the original spin conditioned on selected currents; a positive completed mass still requires its separate premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md#4-a-credited-fresh-spin-consequence-at-the-full-original-terminal-graph
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md
+relation_list:
+- type: use
+  target_id: u333-o-completed-mismatch-density-cap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md#4-a-credited-fresh-spin-consequence-at-the-full-original-terminal-graph
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md#4-a-credited-fresh-spin-consequence-at-the-full-original-terminal-graph
+  note: MC/QVL 的已有源适配新鲜自旋耦合；本稿新增实际完成cap所给的费用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

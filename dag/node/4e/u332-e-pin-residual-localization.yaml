@@ -1,0 +1,22 @@
+id: u332-e-pin-residual-localization
+kind: conclusion
+title: Summable fixed and moderately growing pin separations
+claim: Let R_N^{≤L} be the positive two-pin residual restricted to 0<|a−b|∞≤L. Then R_N^{≤L}≤C((1+L)/N)³, and ∫∞[R_N^{≤N^α}/B_N]dN/N<∞ for every 0≤α<3/4. The long-time averages of the normalized residual are unchanged after removing these separations. The adaptive radius L_N=N(B_N/[log(2+N)]^{1+δ})¹ᐟ³ also has an integrable normalized contribution for every δ>0. The outer pin tail is at most Ce^(−cR²)B_N and d_N≤CB_N. A fixed large container retains sufficient long-time budget, but retaining the whole budget modulo an integrable error uses the stated container growing like √log log N. No limiting two-pin law is constructed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-pinning-residual.md#6-fixed-and-moderately-growing-pin-separations-are-also-summable
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-pinning-residual.md#positive-source-hölder-inequality
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pinning-and-inverse-covariance.md
+relation_list:
+- type: use
+  target_id: u332-e-two-pin-positive-residual
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-pinning-residual.md#6-fixed-and-moderately-growing-pin-separations-are-also-summable
+  note: AP43–45与AT10作用同一正残差分解。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,86 @@
+id: base-parity-holder-comparison
+kind: conclusion
+title: A stronger parity Hölder comparison
+claim: |-
+  Let \(0<L_e\leq K_e\) on the changed edges, and leave other edges fixed. Put
+
+  \[
+  \lambda_e=\log\frac{\tanh K_e}{\tanh L_e},\qquad
+  \tau_e(t)=\tau_e(0)e^{-t\lambda_e},\qquad
+  K_e(t)=\operatorname{arctanh}\tau_e(t).
+  \tag{6}
+  \]
+
+  Unchanged zero edges can be omitted. Under the common uniform support variables,
+
+  \[
+  \mathcal E_{\tau(1)}\subseteq\mathcal E_{\tau(0)}.
+  \]
+
+  Consequently, for \(q>1\), \(\alpha=1-1/q\),
+
+  \[
+  \begin{aligned}
+  \widehat I(\tau(1))
+  &\leq
+  \int\mathbf1_{\mathcal E_{\tau(0)}}
+  \exp\!\left[-\sum_e\lambda_e(\eta_e+\zeta_e)\right]\,d\nu_{\tau(0)}\\
+  &\leq
+  \widehat I(\tau(0))^\alpha
+  \widehat{\mathcal A}(\tau(q))^{1/q}.
+  \end{aligned}
+  \tag{7}
+  \]
+
+  The first inequality uses the connection event's monotonicity in the conditional support noise. The second is Hölder, applied only to the parity likelihood.
+
+  At the same exponent \(q\), this bound is no larger than the original full-current Hölder bound with the same source information. Indeed, for the full unnormalized current likelihood \(R=\prod_e(L_e/K_e)^{n_e+m_e}\),
+
+  If all defects are normalized by the fixed upper-coupling variance, \(u_J=U_J/\chi_K^2\), then GKS gives
+
+  \[
+  \boxed{u_L\leq2^{1/q}u_K^{1-1/q}
+  \exp\!\left(
+  2\left[(1-1/q)\Psi(0)+\Psi(q)/q-\Psi(1)\right]
+  \right),\quad
+  \Psi(t)=\log\widehat Z_{\tau(t)}^\varnothing.
+  }
+  \tag{8}
+  \]
+
+  Here \(\chi_{K(q)}\leq\chi_K\) removes the remaining source-variance factor exactly as in the original Hölder argument. In contrast with that argument, the partition function in (8) is the parity partition function \(\widehat Z\), not the full current \(Z\).
+
+  Retaining the source variance gives the more precise certificate
+
+  \[
+  p_L\leq
+  \exp\!\left[
+  -(1-1/q)\ell+\frac{B(q)}q-B(1)
+  \right],
+  \qquad
+  \ell=-\log p_K,\quad
+  B(t)=\log\frac{\widehat{\mathcal A}(\tau(t))}
+  {\widehat{\mathcal A}(\tau(0))}.
+  \tag{9}
+  \]
+
+  The parity source mass is a positive finite exponential sum, so it is jointly log-convex in the logarithmic decrements.
+
+  This reduction removes real noise. On a tree with fixed source pairs, each parity vector is uniquely determined by its sources. All remaining randomness of the union support is the Bernoulli noise in (3), whose monotone coupling gives increasing connection probability with the couplings. Together with increasing two-point source factors, this proves monotonicity of the negative four-point Ursell function on a tree. Summing with nonnegative weights gives \(U_L\leq U_K\) there. No such tree conclusion is asserted for the cubic graph.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#a-stronger-hölder-comparison
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-holder-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/parity-holder-transfer.md#a-stronger-hölder-comparison
+  note: 原全电流 Hölder 比较作为对照及源方差取消。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

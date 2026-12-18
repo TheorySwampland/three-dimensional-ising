@@ -1,0 +1,25 @@
+id: u336-reflected-current-domain-retention
+kind: conclusion
+title: 同一反射 current 域保留源、磁化率与 bubble
+claim: 原临界真空 current 的六方向共域 S_n（方向不独立）满足 SD5 的原两源规范恒等式。n≥8、1≤r≤n/4 时同域磁化率和 bubble 的平均损失≤Cr/n；完整 Gaussian 原方差在 n≥8R 时损失≤CR/n，并有同时内层尺度保留。SD33/34 的同域边界响应预算只是充分条件，未建立；若原通量/bubble退化则边界响应/保留bubble依概率趋零。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-spatial-current-domain.md#1-result-and-the-unchanged-physical-law
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-spatial-current-domain-review.md
+relation_list:
+- type: use
+  target_id: u336-global-diagonal-observation-optimum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-spatial-current-domain.md
+  note: SD12–13 使用既定源相对空间尾与 Gaussian 方差比较。
+- type: use
+  target_id: u336-reflected-flux-growth-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-spatial-current-domain.md
+  note: SD33 充分结论使用 RF 的通量/增长接口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u332-e-clustered-set-signed-prediction-upper
+kind: conclusion
+title: Clustered observed sites have a power-free signed-energy upper bound
+claim: In the actual critical state with full Gaussian source, for S⊂Λ_r∪P, |P|≤m, 1≤r≤R/(4√3) and 2≤R≤N, L_N(S)/V_N≤C(χ_N/N³)[m+R³/χ_R+r⁷/R⁴]. The auxiliary Gaussian is matched by c_R=F_N(0)/F_R(0). The bound controls the complete optimal signed linear predictor, without assuming a power exponent, inverse-positivity, or subadditivity of signed capacity. It gives no corresponding upper bound for the nonlinear conditional predictor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md#5-a-clustered-set-upper-bound-for-the-full-signed-energy
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-signed-native-energy-geometric-obstruction.md
+  note: SE review passes the original MMS/sliding-input spatial bound and finite/full-source order, with no power assumption for SE2.
+relation_list:
+- type: use
+  target_id: u332-e-finite-energy-signed-source-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-native-energy-geometric-obstruction.md#5-a-clustered-set-upper-bound-for-the-full-signed-energy
+  note: SE17 uses the auxiliary-source Hilbert projection upper bound with a center-matched Gaussian.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

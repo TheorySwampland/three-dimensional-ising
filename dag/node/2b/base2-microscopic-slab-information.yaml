@@ -1,0 +1,56 @@
+id: base2-microscopic-slab-information
+kind: conclusion
+title: Finite information bound
+claim: |-
+  Let \(\mu_\Lambda\) be a finite zero-field Ising ferromagnet, with finite couplings satisfying \(\sum_{j:ij\in E}J_{ij}\le J_*\). Write \(G_\Lambda(x,i)=\mathbb E_{\mu_\Lambda}[\sigma_x\sigma_i]\), and set
+
+  \[
+  q_* =\frac{1-\tanh J_*}{2},\qquad
+  p_*=1-q_*,\qquad v_*=\operatorname{sech}^2J_*.
+  \tag{1}
+  \]
+
+  Let \(A,T,I\subset\Lambda\), with \(A\ne\varnothing\) and \(A\cap T=\varnothing\), and condition on any exact pin value \(\sigma_T=t\). Observe
+
+  \[
+  Y_i=\sqrt{s_i}\sigma_i+Z_i,\qquad i\in I,\quad s_i\ge0,
+  \tag{2}
+  \]
+
+  with independent standard Gaussian noises. Put \(m=|A|\), and use natural logarithms for entropy and mutual information. Then
+
+  \[
+  \boxed{
+  I(\sigma_A;Y\mid\sigma_T=t)
+  \le \frac1{v_*}
+  \sum_{x\in A}\sum_{i\in I\setminus T}
+  s_iG_\Lambda(x,i)^2.}
+  \tag{3}
+  \]
+
+  The bound is uniform in the pin values and in the number of pins. Outputs at pinned sites can be discarded because, given those pins, they are independent noise with known means.
+
+  If the per-spin budget ε tends to zero while |A| grows, every decoder for the entire microscopic block has success probability tending to zero. If |A|ε→0, its full posterior stays near the prior in averaged TV. For the natural critical slab, the stated power bounds make the per-spin budget vanish at every fixed strength, uniformly over the allowed pins. These conclusions do not preclude prediction of a collective source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/microscopic-channel-information.md#finite-information-bound
+- research/critical-3d-ising-conformal-limit-2/msg/microscopic-channel-information.md#entropy-and-decoding-consequence
+- research/critical-3d-ising-conformal-limit-2/msg/microscopic-channel-information.md#natural-critical-slab-scale
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/microscopic-channel-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/slab-channel-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/microscopic-channel-information.md#finite-information-bound
+  note: 沿用有限能量、signed-field covariance 与实际 scalar channel 输入
+- type: rule_out
+  target_id: base2-gap-collective-plane-recovery
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#next-investigation
+  note: 'Next investigation, paragraph 4: exact reconstruction of a growing microscopic block at fixed natural strength cannot supply the collective plane recovery estimate; the missing collective estimate must retain the actual observation fields.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

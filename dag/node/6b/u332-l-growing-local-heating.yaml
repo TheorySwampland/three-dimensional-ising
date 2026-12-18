@@ -1,0 +1,23 @@
+id: u332-l-growing-local-heating
+kind: conclusion
+title: An explicit growing local-heating window
+claim: Adopt the critical energy-collapse and infrared inputs for bounded profiles on translated cubes of scale R. With common envelope v_R=max{Var_(μ_c)E_R,R^(−1)}→0, define ℓ_R=log(B*/v_R), h_R=(θ/κ)log ℓ_R and U_R(t)=B*exp{−ℓ_Re^(−κt)} (GLH4), where 0<θ<1 and B*,κ depend only on the profile class. Then h_R→∞ and h_R=O(log log R). Theorem GLH gives forward χ²≤exp{2s²U_R(2s)}−1→0 for nonnegative profiles and 0≤s≤h_R/2; actual heated variance is at most U_R(t) for t≤h_R. For signed profiles both χ² directions, entropies and full-configuration TV vanish uniformly for |s|≤h_R/4. All fixed likelihood orders in both directions require |s_R|=o(h_R).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md#1-original-model-common-envelope-and-theorem
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md#4-explicit-continuation-and-return-to-the-original-center
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md#5-cooling-signed-profiles-and-parameter-budgets
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-local-energy-heating-window.md
+  note: Review adopts the stated critical energy/infrared inputs and retains the separate direction and moment-order parameter budgets.
+relation_list:
+- type: use
+  target_id: u332-l-local-heating-continuation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md#1-original-model-common-envelope-and-theorem
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

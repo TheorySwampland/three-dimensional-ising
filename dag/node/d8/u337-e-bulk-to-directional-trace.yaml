@@ -1,0 +1,21 @@
+id: u337-e-bulk-to-directional-trace
+kind: conclusion
+title: H2 推出原格点离对角与平面 covariance 收敛
+claim: 在固定 c>0、1/2<Δ<1 的全实网格 bulk 两点 Riesz 极限 H2 下，c²a^(−2Δ)G(x) 在离零紧集局部一致趋|ax|^(−2Δ)。原坐标平面迹 c a^(2−Δ)Σh(az)σ_(n_a,z) 的 plane-plane/bulk-plane 与所有实 Schwartz covariance 收敛；normal smoothing 的 limsup L²误差平方 O(ε^(2−2Δ))，不提供同时 ε(a) 的网格率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md#4-bulk-covariance-convergence-identifies-the-off-diagonal-lattice-kernel
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-boundary-screening.md
+relation_list:
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md#4-bulk-covariance-convergence-identifies-the-off-diagonal-lattice-kernel
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

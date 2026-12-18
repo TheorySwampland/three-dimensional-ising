@@ -1,0 +1,25 @@
+id: defect-neutral-array-binding-pressure
+kind: conclusion
+title: Exhaustion-independent binding pressure for a neutral ribbon array
+claim: For locally finite periodic neutral line-pair tracks with collar separation δ_ij≥2(R_i+R_j)+2, let T(I) be their actual finite-group pressure and B(I)=∑_{i∈I}t_i−T(I). The Green-product kernel K_ij of (6) satisfies K_ij≤C_*b_ib_j/(1+δ_ij). If K=∑_{i<j}K_ij<∞, then B(I) increases to B_∞∈[0,K], independently of exhaustion, with tail at most ∑_{ {i,j}⊄I}K_ij. The normalized finite-length and number-of-pairs limits commute, also along simultaneous exhaustions; raw-cell versions require the stronger (14c). For identical pairs at L2^jw, the tail is at most 4K₀(n+1)/(s2^n). No absolute pressure for the infinite array is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-neutral-array.md#infinite-binding-counterterm
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/ribbon-neutral-array-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-transverse-curvature.md#uniform-line-sum
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-neutral-array.md#uniform-interaction-kernel
+  note: The phase-uniform line sum supplies the displayed pair kernel bound.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-neutral-array.md#physical-array-and-pressure
+  note: The finite disjoint packet theorem supplies each finite-group pressure.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

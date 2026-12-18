@@ -1,0 +1,24 @@
+id: u335-fixed-mark-pinning-schur-reduction
+kind: conclusion
+title: Exact Schur-complement characterization of a genuine fixed-B marked matrix
+claim: For a finite zero-field ferromagnetic Ising graph with finite couplings and a nonzero pure endpoint channel Q_ak, let S={a,k}, T=V\S, b_C=B_C(i,j)≥0 and m=E_(Q_ak)b_C. If m=0 the marked matrix is exactly zero. If m>0, μ_b=b_CQ_ak/m gives E_(Q_ak)[b_CB_C]⪰0 iff E_(μ_b)(G_(V\C))_TT⪯G_TT−G_TS G_SS^−1 G_ST. For one or two physical pins the right side equals E Cov(σ_T|σ_S). Pure-channel positivity suffices to restore the complete original full-source average; a pure-channel failure need not survive an arbitrary fixed source mixture.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#2-exact-schur-complement-characterization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#3-the-right-side-is-an-actual-pinned-conditional-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#1-disintegrate-the-original-full-source-without-changing-it
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md
+  note: Coauthor check covers the one/two-pin conditional-mean argument PS4–PS5.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/exploratory-81/slp-fixed-b-local-psd-pinning-schur-reduction.md#5-a-derivative-identity-leaves-an-explicit-unpaid-square-subtraction
+  note: The source explicitly adopts the original source decomposition and RP1/RP8, read through section 4.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

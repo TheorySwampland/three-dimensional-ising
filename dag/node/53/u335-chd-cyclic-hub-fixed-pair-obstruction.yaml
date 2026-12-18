@@ -1,0 +1,22 @@
+id: u335-chd-cyclic-hub-fixed-pair-obstruction
+kind: conclusion
+title: Cyclic hub deletion defeats componentwise mass payment
+claim: Take a hub with N ordinary leaves and one triangle, all J=atanh(1/2), full source w_i=1 and q_N=6/(3N+14). Deleting C={0} gives M_C=q_N→0 while τ_C→1/4 and ρ_N→1/2. At each fixed 0<t<1/4, its actual same-pair likelihood mass tends to a value >1 and its normalized self-score tends to γ_t>0. Thus componentwise τ_C≤KρM_C, fixed-pair score≤K(t)M_C and exp[b(t)(M_C+M_D)] likelihood payment fail. Yet its original Gram atom has probability ≤(64/81)(9/16)^N and vanishing weighted contribution. The hub degree grows; no original-average or cubic-lattice counterexample follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cyclic-hub-deletion-obstruction.md#1-precise-statements-and-original-quantities
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cyclic-hub-deletion-obstruction.md
+  note: CHD1–CHD20; fixed-pair obstruction and actual rare-atom scope
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cyclic-hub-deletion-obstruction.md#1-precise-statements-and-original-quantities
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cyclic-hub-deletion-obstruction.md#1-precise-statements-and-original-quantities
+  note: Rules out the displayed graph-uniform componentwise deletion-mass and fixed-pair likelihood/self-score payments; the original average is not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

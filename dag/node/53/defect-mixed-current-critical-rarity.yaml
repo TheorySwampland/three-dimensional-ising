@@ -1,0 +1,23 @@
+id: defect-mixed-current-critical-rarity
+kind: conclusion
+title: The unchanged mixed four-source event has an R⁻³ rarity floor
+claim: After the free-box limit at fixed source scale R, the original positive source-label/current mixture has event probability p(K₀)=𝔇(0)/[2C₁₂(0)C₃₄(0)]. The source-star contraction gives 𝔇(0)≥2m₁₂C₃₄(0), where m₁₂=min_{z:w₃,R(z)>0}F₁(z)F₂(z)≥cb_R²R², while C₁₂(0)≤Cb_R²R⁵. Hence p(K₀)≥cR⁻³ and −log p(K₀)≤3log R+C. The common field normalization cancels, including b_R=c₀R^(Δ−3), without assuming a scaling limit or critical exponent.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/thermal-response-budget.md#exact-mixed-current-mass
+- research/critical-3d-ising-conformal-limit-defect/msg/thermal-response-budget.md#critical-rarity-budget
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/thermal-response-budget.md
+  note: The final scope paragraph records an independent child check of the complete draft, the sharper 3 log R budget and the pivotal lemma, with a separate coordinating check of the latter.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/collective-response-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/thermal-response-budget.md#critical-rarity-budget
+  note: The source explicitly retains the exact source-star contraction before canceling C₃₄.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

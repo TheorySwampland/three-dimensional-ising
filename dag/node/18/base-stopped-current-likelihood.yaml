@@ -1,0 +1,64 @@
+id: base-stopped-current-likelihood
+kind: conclusion
+title: A general stopped record
+claim: |-
+  Work on a finite free graph \(\mathcal G=(V,E)\), with zero field. Write
+
+  \[
+  w_J(n)=\prod_{e\in E}\frac{J_e^{n_e}}{n_e!},
+  \qquad
+  Z_{J,H}^{A}=\sum_{\substack{n\text{ on }H\\\partial n=A}}w_J(n).
+  \]
+
+  The notation \(H\) may specify an edge-deleted graph on the original vertex set. Omit \(A\) for the empty source set. Fix feasible even source sets \(A_0,B_0\), and sample independent currents with those sources.
+
+  Consider a deterministic adaptive procedure that reveals both current counts on successive edges. Its next query and its stopping decision depend only on the counts already revealed. A terminal record \(r\) includes its query history, the revealed edge set \(F\), and the restricted currents \(n_F,m_F\). Define
+
+  \[
+  A_r=A_0\triangle\partial n_F,\qquad
+  B_r=B_0\triangle\partial m_F,\qquad
+  H_r=(V,E\setminus F).
+  \]
+
+  For every valid terminal record,
+
+  \[
+  \boxed{
+  \mathbb P_J^{A_0,B_0}(r)=
+  \frac{w_J(n_F)w_J(m_F)
+  Z_{J,H_r}^{A_r}Z_{J,H_r}^{B_r}}
+  {Z_{J,V}^{A_0}Z_{J,V}^{B_0}}.
+  }
+  \tag{1}
+  \]
+
+  Let \(K\ge L\ge0\), with \(L_e>0\) on every changed edge; unchanged zero edges are allowed. The exact likelihood of the stopped record is
+
+  \[
+  \boxed{
+  \frac{\mathbb P_L^{A_0,B_0}(r)}
+  {\mathbb P_K^{A_0,B_0}(r)}
+  =
+  \prod_{e\in F:\,K_e>0}
+  \left(\frac{L_e}{K_e}\right)^{n_e+m_e}
+  \frac{Z_{L,H_r}^{A_r}Z_{L,H_r}^{B_r}}
+  {Z_{K,H_r}^{A_r}Z_{K,H_r}^{B_r}}
+  \frac{Z_{K,V}^{A_0}Z_{K,V}^{B_0}}
+  {Z_{L,V}^{A_0}Z_{L,V}^{B_0}}.
+  }
+  \tag{2}
+  \]
+
+  An unchanged zero edge contributes one. Positivity of the changed lower couplings keeps the feasible supports the same. Records retaining only parity or union support are obtained by summing compatible count records; that operation does not justify dropping the residual partition factors.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-exploration-likelihood.md#a-general-stopped-record
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-exploration-likelihood.md#remaining-estimate-and-review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

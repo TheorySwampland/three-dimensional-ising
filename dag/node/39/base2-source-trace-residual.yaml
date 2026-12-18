@@ -1,0 +1,56 @@
+id: base2-source-trace-residual
+kind: conclusion
+title: Conditional trace residual
+claim: |-
+  The theorem now discharges the fixed-strength posterior premise left open in [the boundary-information saturation calculation](boundary-information.md#the-additional-saturation-gap), within \(1<p<4/3\). Retain that note's reflected sources and its diagonal sequence of symmetric finite free boxes. Let \(M_a\) be the conditional mean of the positive-side source given the entire microscopic separating plane, and let \(Y_{a,R,\alpha}\) observe its patch \(D_R\). The exact locality identity there is
+
+  \[
+  \mathbb E\operatorname{Var}(M_a\mid Y_{a,R,\alpha})
+  =C_a-\mathbb E\bigl(\mathbb E[U_a\mid Y_{a,R,\alpha}]\bigr)^2,
+  \]
+
+  \[
+  \boxed{
+  \lim_{a\downarrow0}\mathbb E\operatorname{Var}(M_a\mid Y_{a,R,\alpha})
+  =C_{\mathrm{ref}}-q_{R,\alpha}.}
+  \tag{16}
+  \]
+
+  For the product test \(f(t,z)=\eta(t)g(z)\), with nonzero \(\eta\ge0\) smooth and supported at positive distance from the plane and nonzero real smooth compactly supported \(g\), the Gaussian trace calculation in that note gives
+
+  \[
+  C_{\mathrm{ref}}-
+  \|\mathbb E[\Phi(f)\mid\mathcal T]\|_2^2=r_f>0,
+  \]
+
+  where \(\mathcal T\) is the full continuum plane trace sigma-field. Strictness follows there from the nondegenerate positive Laplace spectral mixture in the normal direction. Monotone Gaussian projection as \(R,\alpha\to\infty\), in either iterated order, consequently yields the now conditional native identity
+
+  \[
+  \boxed{
+  \inf_{R,\alpha}\lim_{a\downarrow0}
+  \mathbb E\operatorname{Var}(M_a\mid Y_{a,R,\alpha})=r_f>0.}
+  \tag{17}
+  \]
+
+  This is not a contradiction by itself. A separately proved uniform microscopic saturation estimate making the left side zero would still be needed to exclude the Gaussian branch. Recovery of every microscopic plane spin at fixed mesh, followed by increasing strength, does not supply that order of limits. No infinite-half-space conditional-independence assertion is added to the finite-box construction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#conditional-trace-residual
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/source-filtering-review.md#conditional-trace-residual
+relation_list:
+- type: use
+  target_id: base2-source-plane-linear-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#conditional-trace-residual
+  note: 式 (14) 支付固定 R,α 的完整非线性预测项。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/boundary-information.md#the-additional-saturation-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/source-filtering-anchor.md#conditional-trace-residual
+  note: 采用有限盒局部性恒等式及 Gaussian trace 的正残余计算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

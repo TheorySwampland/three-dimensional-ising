@@ -1,0 +1,22 @@
+id: u332-l-logarithmic-certificate-lower-requirement
+kind: conclusion
+title: The logarithmic certificate retains a fixed-amplitude floor and an inverse-loss requirement
+claim: For each fixed u, B_R^log(s,u)≥[u⁻¹∫₀ᵘe^(−v²)dv]D_R(s) (LNR11); hence on EFNT’s stated A_c>0 branch it still diverges at fixed s,u. No positive coefficient uniform in unbounded u is asserted. The actual homogeneous lower response is q_R(s,u)≥1/(1+s+δ_Ru²/3), so whenever u≥2 and εu⁴/6≤T, J_R(s)≥(2e^(−T)/√π)u/(1+s+δ_Ru²/3) (LNR13). If εu⁴≤1 and δ_Ru²≤1 this gives J_R≥2e^(−1/6)u/[√π(s+4/3)] (LNR14). On a fixed-s family with positive ε,δ_R→0, the finite admissible u=min{ε⁻¹ᐟ⁴,δ_R⁻¹ᐟ²} therefore forces divergence at that rate. These are lower requirements, not the missing upper estimate on the original row.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md#5-compatibility-with-the-actual-critical-magnetic-lower-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md#4-what-a-fourth-error-budget-actually-buys
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-log-normalizer-inverse-deletion-loss.md
+relation_list:
+- type: use
+  target_id: u332-l-original-logarithmic-magnetic-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md#5-compatibility-with-the-actual-critical-magnetic-lower-response
+  note: Combines the paid LNR9 upper certificate with the retained actual homogeneous lower response.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

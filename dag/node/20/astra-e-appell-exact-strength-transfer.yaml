@@ -1,0 +1,32 @@
+id: astra-e-appell-exact-strength-transfer
+kind: conclusion
+title: Exact countable-mask strength transfer for the fifth correction
+claim: For the original countable independent mask π_x(a)=ar_x/(1+ar_x), L_N=Σr_x<∞, and every nonnegative mask functional F, E_aF=(Z_b/Z_a)E_b[(a/b)^|B|F] and Z_b/Z_a≤e^((b−a)L_N) for 0<a<b. The good-mask fifth correction obeys C₅^f(N,a)≤K₅e^((b−a)L_N)(a/b)⁵E_b[1_good Δ_B^f]. With b=a+L_N^(−1), AS20 and AS21 give separate susceptibility-record and axial-regular budgets; vanishing strengths require the displayed schedule condition. On every original good mask satisfying AS6, the fifth correction satisfies ||h_{5,B}||²≤120(1−q)^(−5)Δ_B, with all Gram matrices, Appell coefficients and projections taken in the same spin law. This is a bound on the correction vector, not an identification of the complete fifth-degree projection gain.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/appell-synthesis-and-fifth-correction-current.md#5-exact-countable-mask-tilt-and-the-improved-original-budgets
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#3-exact-strength-change-retains-all-correlations
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/appell-synthesis-and-fifth-correction-current.md#4-the-actual-cubicfifth-correction-loses-no-factor-b2
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-appell-synthesis-and-fifth-correction-current.md
+  note: AS1–AS21.
+relation_list:
+- type: use
+  target_id: astra-e-all-strength-target-cubic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/appell-synthesis-and-fifth-correction-current.md#5-exact-countable-mask-tilt-and-the-improved-original-budgets
+  note: AS20 采用 UB11 原目标三次预算。
+- type: use
+  target_id: astra-e-bulk-cubic-axial-record-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/appell-synthesis-and-fifth-correction-current.md#5-exact-countable-mask-tilt-and-the-improved-original-budgets
+  note: AS21 采用 BR5，保持单独 H-regular 尺度。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/appell-synthesis-and-fifth-correction-current.md#4-the-actual-cubicfifth-correction-loses-no-factor-b2
+  note: FI4 已给同 mask H35 界；此处是采用重建，不另声称首次结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

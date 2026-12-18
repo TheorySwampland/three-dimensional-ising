@@ -1,0 +1,52 @@
+id: base-riesz-trace-screening-obstruction
+kind: conclusion
+title: Riesz fields fail surface-trace screening
+claim: |-
+  Write a point as \((t,z)\in\mathbb R\times\mathbb R^2\), set \(\alpha=3/2-\Delta\in(1/2,1)\), and use the Fourier convention \(\widehat f(p)=\int e^{-ipx}f(x)\,dx\). The covariance spectrum is
+  \[
+  \widehat C(p)=A_\Delta|p|^{-2\alpha},\qquad
+  A_\Delta=2^{3-2\Delta}\pi^{3/2}
+  \frac{\Gamma(3/2-\Delta)}{\Gamma(\Delta)}>0.
+  \]
+
+  Normal mollification therefore defines a surface trace in \(L^2\), with
+  \[
+  \mathbb E[T(h)T(g)]
+  =\iint h(z)g(w)|z-w|^{-2\Delta}\,dz\,dw.
+  \tag{9}
+  \]
+
+  Gaussian projection onto all trace variables has transverse multiplier \(Q_q(t)/Q_q(0)\). The residual covariance between heights \(t>0\) and \(-u<0\) thus has transverse spectrum
+  \[
+  R_q(t,u)=Q_q(t+u)-\frac{Q_q(t)Q_q(u)}{Q_q(0)}.
+  \tag{10}
+  \]
+  Normalize the positive measure in (8) at \(t=0\) to a probability \(\mu_q\). It has a positive density on \((q,\infty)\). Then
+  \[
+  R_q(t,u)
+  =Q_q(0)\operatorname{Cov}_{\mu_q}(e^{-rt},e^{-ru})>0.
+  \tag{11}
+  \]
+
+  Choose real \(0\ne h\in C_c^\infty(\mathbb R^2)\) and \(0\le\rho\in C_c^\infty((0,\infty))\), \(\rho\ne0\), and set \(f_+(t,z)=\rho(t)h(z)\). These are genuine bulk test functions, supported a positive distance from the plane. Equations (10)-(11) give
+  \[
+  \operatorname{Cov}(\Phi(f_+),\Phi(\theta f_+)\mid\mathcal T)
+  =\int\frac{d^2k}{(2\pi)^2}|\widehat h(k)|^2
+  \int_0^\infty\!\int_0^\infty\rho(t)\rho(u)R_{|k|}(t,u)\,dt\,du>0.
+  \tag{12}
+  \]
+  The frequency \(k=0\) is negligible; its neighboring singularity is integrable by (9). This contradicts (7) if (5) holds.
+
+  At the excluded endpoint \(\Delta=1/2\), the massless GFF instead has \(Q_q(t)\) proportional to \(e^{-q|t|}/q\); (10) vanishes. Thus the calculation distinguishes the ordinary GFF from the Gaussian candidates in the problem's exponent interval. It proves failure of screening by the surface trace only. It does not identify the trace sigma-field with an arbitrarily defined, potentially larger, boundary germ, and no unrestricted Gaussian Markov characterization is being invoked.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#riesz-field-fails-trace-screening
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

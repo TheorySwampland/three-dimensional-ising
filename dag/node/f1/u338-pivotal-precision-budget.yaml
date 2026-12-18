@@ -1,0 +1,27 @@
+id: u338-pivotal-precision-budget
+kind: conclusion
+title: Boundary precision bound for the geometry covariance
+claim: For the actual conditional covariance Q^τ, interior-cluster matrix K^τ and boundary diagonal D^τ, (K^τ)⁻¹−(Q^τ)⁻¹ ⪰ D^τ. Equivalently K^τ ⪯ ((Q^τ)⁻¹+D^τ)⁻¹ and J^τ ⪰ Q^τ−((Q^τ)⁻¹+D^τ)⁻¹. Every boundary-crossing edge contributes. No sign is assumed for individual off-diagonal precision entries. The resulting source bound is expressed through the actual conditional boundary response and does not yet lower-bound that response at critical scale. At each actual fixed boundary, exact cross-covariance identities give 0≼B≼K−KQ^{-1}K, hence B≼K and B≼Q/4 (PM5–8). For singular compressed source vectors use Q† on its stated range (PM9). In a scalar direction, b_a≤k_aj_a/(k_a+j_a) (PM10). The same nonlinear inequality holds for separately constructed annealed matrices; inversion is not exchanged with expectation. With G_C the original finite covariance and T_C its Schur complement after linear prediction from the finite outer boundary, bar Q≼T_C≼G_C and bar K≼(T_C^{-1}+D_r)^{-1}≼(G_C^{-1}+D_r)^{-1} (PM27–29). The resulting escaped-cluster variance lower bound includes predictor variance plus geometry remainder (PM30). These are upper bounds on internal covariance and do not furnish the missing contact-mass lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pivotal-mass-response-batch-05.md#4-boundary-precision-and-its-resolvent-form
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pivotal-mass-response-batch-05.md#2-the-color--coin-compensation-matrix
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pivotal-mass-response-batch-05.md#6-a-comparison-with-the-original-two-point-matrix
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-pivotal-mass-response-batch-05.md
+relation_list:
+- type: use
+  target_id: u338-contact-mass-decomposition
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pivotal-mass-response-batch-05.md#1-the-two-conditional-observations
+  note: 采用两种条件观察及 Q=K+J。
+- type: use
+  target_id: u338-boundary-geometry-pivotal-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pivotal-mass-response-batch-05.md#1-the-two-conditional-observations
+  note: 采用 K、B、H 双正分解。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

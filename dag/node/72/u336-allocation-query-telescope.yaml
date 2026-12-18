@@ -1,0 +1,24 @@
+id: u336-allocation-query-telescope
+kind: conclusion
+title: Nonnegative deficit telescope for allocation reveal
+claim: Choose each unknown allocation vertex from the previous allocation transcript and an optional independent observed policy seed, without revealing marks or FK edges. For the finite full reveal, (15) gives δ=E_μ Σ_t p_t(1−p_t)u_td_t=E_A Σ_t α_t^A d_t. The entropy chain rule ends at the soft density f. For uniform cubic coupling, (17) gives κ_β D(μ_A‖μ)≤J_A^single≤D(μ_A‖μ)/2≤log(3−δ)/2. There is no proved positive lower bound on this budget at macroscopic scale. For each fixed finite smearing, the actual critical law also has the infinite complete-allocation identities and the entropy chain (16)–(17), without an expected query-count hypothesis. This is an infinite allocation scan, not an almost-surely finite cluster-certification stop.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#allocation-reveal
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-bridge-review.md
+relation_list:
+- type: use
+  target_id: u336-hidden-mark-source-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#allocation-reveal
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md#source-ledger
+  note: 采用固定历史 FKG、Bayes 漂移和有限能量熵比较；不采用旧连接认证终端熵。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

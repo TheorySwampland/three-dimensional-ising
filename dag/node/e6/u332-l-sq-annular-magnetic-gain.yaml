@@ -1,0 +1,25 @@
+id: u332-l-sq-annular-magnetic-gain
+kind: conclusion
+title: A strict annular magnetic threshold on the prescribed SQ list
+claim: For the original full Gaussian, retain the already prescribed SQ list S with its fixed quasirecord constant. There is fixed p₀>0 such that T_S=2^(3/2)[1+p₀(e^(1/4)−1)]>2^(3/2) (SAG2). Theorem A states that every subsequence of this same list with δ_R→0 satisfies liminf E_R(u)≥T_S for each fixed u≥2 (SAG3). An eventual bound E_R(u)≤M<T_S on all remaining radii of S therefore yields a positive eventual Binder floor on that list. It supplies no floor between SQ radii and proves no upper bound on the actual E_R.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-width-annular-gain.md#1-original-quantities-and-the-two-distinct-conclusions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-width-annular-gain.md#4-strict-threshold-on-the-unchanged-sq-branch
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-width-annular-gain.md
+relation_list:
+- type: use
+  target_id: u332-l-gaussian-width-threshold
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-width-annular-gain.md#1-original-quantities-and-the-two-distinct-conclusions
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-continuum-operator-compactness.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-width-annular-gain.md#1-original-quantities-and-the-two-distinct-conclusions
+  note: 采用原 SQ 列表与 quasirecord envelope；不是新选有利子序列。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

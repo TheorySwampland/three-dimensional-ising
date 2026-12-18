@@ -1,0 +1,22 @@
+id: u334-n5-three-port-boundary-order-reversal
+kind: conclusion
+title: One boundary flip reverses conditional pair and product ordering
+claim: The explicit five-spin, seven-edge zero-field pair ferromagnet with e^(2J) weights XY=3,XU=4,XV=2,XW=3,YU=4,YV=4,YW=6 has three boundary ports U,V,W. Changing (+,−,−) to (+,+,−) raises H=E[XY|B] by 18/445 but lowers Y_B=E[X|B]E[Y|B] by 65862/4950625; moreover |ΔH|>|ΔY_B|. This rules out arbitrary-boundary co-ordering and pointwise unit-increment domination as proofs of the averaged variance inequality. Under the exact original boundary marginal the variance difference remains negative, −70678970184160247271870464/3000117649821545918682609375, so the averaged inequality is not refuted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/multiport-order-calibration.md#2-a-single-boundary-flip-gives-opposite-changes
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-multiport-order-calibration.md
+  note: Recorded complete nonauthor review reconstructed the seven-edge weights and reran the unchanged Fraction checker over 32 physical configurations/eight boundary states, with byte-identical output.
+relation_list:
+- type: refer
+  target_id: u334-plus-boundary-loss-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/multiport-order-calibration.md#2-a-single-boundary-flip-gives-opposite-changes
+  note: The new finite three-port calibration defeats two pointwise extension routes; it preserves the averaged variance question and earlier all-positive loss bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

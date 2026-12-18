@@ -1,0 +1,21 @@
+id: u336-fc-square-root-sharpness
+kind: conclusion
+title: A finite boundary for variance-only certificate recovery
+claim: For the exact ordered finite Ising family with N=2n⁴ independent bath spins, one distinguished spin, the unchanged positive source in CB1 and m added disjoint bath edges of coupling atanh(1/2), C=1, δ∼n⁻², ε∼n⁻¹ and ε/√δ→1. Nevertheless sup_{h>0}F₁(M̂;h)≤15/N and sup_{h>0}F₁(M̂;h)/δ≤15/(2n²)→0 (CB12). This controls every positive field. It concerns the general ordered-comparison class, not the particular exterior-sign compression or critical cubic Gaussian source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-certificate-sharpness.md#2-exact-model
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch20-review-finite-certificate.md
+  note: 完整非作者复核覆盖最终 FC/CB 正文及 FC 术语、field-grid/passage 修订；复核者此前听取过公式与不同路线讨论，非 blind review。
+relation_list:
+- type: refer
+  target_id: u336-fc-quadratic-certificate
+  note: 本例校准 FC 的 ε=o(√δ) 范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

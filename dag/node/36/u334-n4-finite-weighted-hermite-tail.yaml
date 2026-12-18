@@ -1,0 +1,18 @@
+id: u334-n4-finite-weighted-hermite-tail
+kind: conclusion
+title: Amplifying the same Gaussian channel pays the complete higher Hermite tail
+claim: For a finite zero-field pair ferromagnet, nonnegative linear target X of variance V and finite Gaussian record Y=√Sσ+Z, retain the original optimal linear coefficient b and residual h_S=n_S−ℓ_S b·y. Assume ‖A‖≤α and ‖A‖_HS²≤α²H, A=√SG√S, with 0<η<1/4 and 0<α<η/3. At auxiliary precision S′=(η/α)S, the exact OU preimage is g=n′−√c(b·y)ℓ′+(c−1)b·∇ℓ′/√c, c=η/α; b stays the weak-channel coefficient. The entire odd tail above degree three satisfies ∫|h_S−H₃h_S|²/ℓ_S dγ≤C_ηα⁵V exp{η²H/(1−2η)²+α²H[J(α)+1]}, C_η=3⁶(2+η²)/[(1−2η)η⁴], J(u)=[−log(1−u)−u]/u². This retains the inverse likelihood and all coordinates, with no dimension/trace factor or Binder-smallness premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-complete-posterior-tail.md#pt5-noise-l4-与完整逆-likelihood-权重
+source_label: PT5
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-posterior-cubic-reduction.md
+  note: Recorded complete PASS binds PT v2 at SHA-256 897338f6180e05566198d0f8c1f1d87aef77983eaea5ba6f89c43b0af699addc. Its v2 change is attribution only; the same review's PC correction is separate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

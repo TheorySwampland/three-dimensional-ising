@@ -1,0 +1,21 @@
+id: u332-e-free-boundary-relative-summability
+kind: conclusion
+title: Relative boundary summability under regular variation
+claim: If V_N=N^{3+α}L(N) with α<2 and positive slowly varying L, the relative boundary response is at most C_{A,Z}[N⁻¹+N^{−(2−α)}{L(N)+L(√N)²}], which is integrable against dN/N. Under a fixed finite nonzero Gaussian amplitude and Δ_σ>1/2, the bound becomes C_{A,Z}[N⁻¹+N^{−(2Δ_σ−1)}]. More generally, ∫∞a_N dN/N<∞ suffices.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/free-boundary-source-response.md#5-what-fixed-power-or-regular-variation-would-supply
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: u332-e-free-boundary-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/free-boundary-source-response.md#5-what-fixed-power-or-regular-variation-would-supply
+  note: BD21采用BD17的平方根窗预算。
+- type: assume
+  target_id: u332-gap-relative-boundary-log-integrability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/free-boundary-source-response.md#5-what-fixed-power-or-regular-variation-would-supply
+  note: 实际variance growth或a_N对数可积条件未证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u3310-projected-process-freezing
+kind: conclusion
+title: The projected positive process can freeze completely
+claim: For the minimal projected SS rates, Σ_xc_x≤Cε_λa⁻⁴. For any initial spin law, the probability of a jump before fixed T, and the TV distance from the corresponding constant path, are at most CTε_λa⁻⁴. The parameter choices AP25 and AP1 make this tend to zero. The first Gaussian source contraction remains in the complete auxiliary response, so freezing this projected process does not prove physical Ward cancellation. Explicitly ε_λ=√(λ/(2π))e^{−λ/2}. Both λ(a)=λ_*+a⁻² and λ(a)=λ_*+γlog(1/a) with γ>8 suffice; the threshold 8 is sufficient for the total-activity estimate and is not claimed optimal.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-parameter-response.md#6-the-projected-positive-process-can-freeze-completely
+topic_list:
+- dynamic
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-auxiliary-parameter-response.md
+relation_list:
+- type: use
+  target_id: u3310-positive-spin-score-process
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-parameter-response.md
+  note: 使用SS25相同最小速率，并重新证明λ一致稀有误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

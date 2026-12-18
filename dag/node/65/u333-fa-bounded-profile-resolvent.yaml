@@ -1,0 +1,29 @@
+id: u333-fa-bounded-profile-resolvent
+kind: conclusion
+title: Bounded-profile output and occupation resolvents
+claim: Keep the original critical free Ising state, full Gaussian-source normalization, original ordered-pair-plus-vacuum component law and prescribed SQ list. For deterministic arrays 0≤D≤MI, let M_D(C)=Σ_{i∈C}q_id_i, Δ_R(D) be normalized nonlinear prediction gain, and E_R(D) the damped likelihood excess. On any specified same-SQ branch with δ_R→0, FP5 gives sup_D[Δ_R(D)+E_R(D)]→0 and sup_D W₂(Law_QR(M_D),Law(Λ_R,DE₀))→0, with Λ_R,D the source-weighted spectral law of K^{1/2}DK^{1/2}. The exact identity is H_R(D)−L_R(D)=Δ_R(D)+E_R(D)≥0. The arrays may depend on R but not on sampled data; existence of such a branch is not asserted. FP27 retains the norm-homogeneous bounds ||D||⁻³Δ_R(D)→0 and ||D||⁻²E_R(D)→0 for the prediction gain and actual damped likelihood excess, uniformly over 0<||D||≤M for each fixed M. FP30 gives vanishing added prediction from the independent original marked-odd native record on the same branch. Fixed positive natural-plane strength requires a profile of size Θ(αR) in these bulk units and is outside every fixed multiplier ceiling.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-output-and-occupation-resolvents.md#1-original-model-experiment-and-theorem
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-profile-output-and-occupation-resolvents.md
+relation_list:
+- type: use
+  target_id: u333-fa-actual-output-chi-square
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-output-and-occupation-resolvents.md#1-original-model-experiment-and-theorem
+  note: DX 的两真实输出比较被重新推广到非交换对角 profile。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-output-and-occupation-resolvents.md#1-original-model-experiment-and-theorem
+  note: ID 完整原组件律和固定 R 有限孔洞 passage。
+- type: use
+  target_id: u333-o-uniform-cubic-gaussian-envelope-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-output-and-occupation-resolvents.md#1-original-model-experiment-and-theorem
+  note: SHF 的目标/缺失坐标与小强度预测估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

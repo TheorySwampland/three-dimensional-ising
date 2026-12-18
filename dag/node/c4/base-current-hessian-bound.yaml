@@ -1,0 +1,80 @@
+id: base-current-hessian-bound
+kind: conclusion
+title: Current Hessian bound
+claim: |-
+  Define the eight-term chain sum
+
+  \[
+  \begin{aligned}
+  \mathcal P_{e,f}(x,y)=
+  \sum_{\substack{(a,b)\in\operatorname{or}(e)\\
+  (c,d)\in\operatorname{or}(f)}}
+  \bigl[
+  G(x,a)G(b,c)G(d,y)
+  +G(x,c)G(d,a)G(b,y)
+  \bigr].
+  \end{aligned}
+  \]
+
+  Summing (7) and (9) over the two orientations of \(e\) proves
+
+  \[
+  \boxed{
+  \partial_{K_f}\partial_{K_e}G(x,y)
+  \le\mathcal P_{e,f}(x,y).
+  }
+  \tag{11}
+  \]
+
+  For \(x=y\), the left side is zero, so this case also holds. The proof allows all other coincidences among marked labels. Nonnegative couplings, including zero, follow by continuity of finite-volume spin moments and their coupling derivatives.
+
+  The same-edge identity is sharper and supplies a useful sign:
+
+  \[
+  \boxed{
+  \partial_{K_e}^2G(x,y)
+  =-2G(a,b)R_e(x,y)\le0.
+  }
+  \tag{12}
+  \]
+
+  For a nonnegative finite spin weight, put
+
+  \[
+  M=\sum_x f_x\sigma_x,\qquad
+  \chi_f=\mathbb E[M^2],\qquad
+  F_u=\mathbb E[M\sigma_u].
+  \]
+
+  Let \(F_e=\max_{u\in e}F_u\), and set \(S_{e,f}=\sum_{u\in e,v\in f}G(u,v)\). Summing (11) against \(f_xf_y\) gives the more precise weighted form
+
+  \[
+  \boxed{
+  \begin{aligned}
+  \partial_{K_f}\partial_{K_e}\chi_f
+  &\le
+  2\sum_{\substack{a\in e\\c\in f}}
+  F_aF_c\,G(e\setminus\{a\},f\setminus\{c\})\\
+  &\le2F_eF_fS_{e,f}.
+  \end{aligned}
+  }
+  \tag{13}
+  \]
+
+  In the first line the two singleton sets denote their remaining endpoints. In particular, if \(F_u\le M_0\) over the relevant endpoints, the bound is \(2M_0^2S_{e,f}\). At every weakened coupling configuration \(0\le K'\le K\), Griffiths monotonicity bounds its profiles and correlations by those at \(K\), so the same base-model right side controls the entire lower rectangle. The exact diagonal remains nonpositive there.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-hessian-bound.md#hessian-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sparse-bond-response.md#2-a-four-chain-bound-for-the-coupling-hessian
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-hessian-bound.md#scope-and-review
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cjn-free-response-repair.md#2-differentiate-a-component-identity-not-an-inequality
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cjn-free-response-repair.md#5-reproduction-and-scope
+  note: The added CJN-free reconstruction covers the finite eight-chain Hessian bound, repeated labels, zero couplings by continuity, the weighted source contraction, and the same-edge negative derivative. Its recorded finite enumerations corroborate those identities; they do not certify fourth-cumulant monotonicity or a critical fourth-defect lower bound. The added reconstruction records no independent-agent review.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

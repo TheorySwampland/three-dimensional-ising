@@ -1,0 +1,25 @@
+id: u3310-outside-prefix-two-sample-mass-certificate
+kind: conclusion
+title: Two conditional FK samples give a finite outside-response certificate
+claim: Given an actual upper outside prefix, let α_j be the product of the two distinct endpoint cluster source masses averaged in a fresh K-and-current-edge-deleted lower graph. Let χ_(j,L) be the upper outside probability that the two classes can be joined using at most L deleted K-edge copies. Then R_K≥t^(L+1)J_(K,L)/(1+t), J_(K,L)=Σ_jE_ψ[χ_(j,L)α_j]≤(1+t)V_X/t^(L+1). The samples in each product are conditionally independent and use different genuine laws. Averaging over the original source-pair histories gives the same finite budget and a Binder lower certificate; no positive macroscopic lower bound is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#5-a-conditional-fk-source-mass-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#7-actual-history-averages-and-the-unproved-macroscopic-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md
+relation_list:
+- type: use
+  target_id: u3310-outside-prefix-positive-response-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#5-a-conditional-fk-source-mass-certificate
+- type: use
+  target_id: u3310-history-restoration-source-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#5-a-conditional-fk-source-mass-certificate
+  note: MH18 adopts the actual one-edge restoration identity in the lower prefix quotient.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

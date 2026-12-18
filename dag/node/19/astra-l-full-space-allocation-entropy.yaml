@@ -1,0 +1,27 @@
+id: astra-l-full-space-allocation-entropy
+kind: conclusion
+title: Full actual allocation logarithmic cost
+claim: For every original completed pre-color score 0≤F_k≤1, the full allocation logarithmic fee L_F=EΣh_k^+a_kt_kF_k log_+a_k satisfies 0≤L_F≤B_u,R(A). AEL16 gives L_F≤c_A log λ_R+(m_A/u)log(2C_*R²λ_R)+C_u=O_u(1+log R). The estimate is uniform over admitted finite physical caps and bounded original future scores; it does not construct an infinite-cap process. The actual completed density satisfies E[j_Flog(1+j_F)]≤1+I_A+B_{u,R}=O(log R). The input pays E[1_Aξlog(1+τ)] and needs neither allocation-square finiteness nor a new selected scale family; this is a growing entropy budget, not a uniform density norm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-space-actual-allocation-logarithmic-cost.md#3-full-actual-allocation-logarithmic-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-space-actual-allocation-logarithmic-cost.md#4-entropy-of-the-genuine-full-completion-density
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-space-actual-allocation-logarithmic-cost.md#5-paid-scope-and-remaining-original-obstruction
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p82-full-space-actual-allocation-logarithmic-cost.md
+relation_list:
+- type: use
+  target_id: astra-l-attachment-prefix-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-space-actual-allocation-logarithmic-cost.md#3-full-actual-allocation-logarithmic-cost
+  note: AEL7 采用 APT 的任意非负 pre-answer score 投影。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-initial-and-guarded-likelihood-tails.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-space-actual-allocation-logarithmic-cost.md#3-full-actual-allocation-logarithmic-cost
+  note: AEL10 采用 IGT21 在 σ=0 的初始熵界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

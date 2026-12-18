@@ -1,0 +1,22 @@
+id: defect-opposite-endpoint-density
+kind: conclusion
+title: 实际有限segment端点的双向密度与Rényi预算
+claim: 原有限segment实际端点s,t∈[0,1]，d=|t−s|且η_N(d)=8βb h_Nd<1时，两向D₂≤8β²b²q²(2N+1)d²/[1−η_N(d)]²，任何有限或无限spin观察亦成立。η≤1/4时完整物理律Dα=αd²Var_s(B_N)/2+Oα(Nd³)，1<α≤2；观察只继承上界，不是observed Fisher展开。含饱和endpoint，无需定义超出admissible区间的无限增强态。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md#density-source-and-constant
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-parity-intake-and-ordinary-site-gap.md#4-endpoint-transport-and-the-newer-information-theorem
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/endpoint-density-susceptibility-transfer-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-line-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md
+  note: 有限outward comparison及weighted third-derivative输入；物理端点始终admissible。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

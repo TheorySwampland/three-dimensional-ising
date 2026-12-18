@@ -1,0 +1,29 @@
+id: u338-additive-cavity-history-collapse
+kind: conclusion
+title: The additive one-edge geometry vanishes under original averaging
+claim: For AG’s actual all-K-deleted quantities, E_νA_{K_h}(w)≤12F_*² and E_νB_{K_h}(w)≤120F_*² (BH18). With the unchanged variance-one Gaussian source and every real N≥4, E_{ν_N}A_{K_h}(w_N)≤12/n_eff,N≤12/(c_eff N)→0 (BH21). This rules out the uniform positive average proposed in AG at its earlier freeze. It is an upper bound on the lower certificate, not on the true outside response R_K.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#3-the-additive-one-edge-quantity-cannot-have-macroscopic-mass
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-block-history-obstruction-batch-26.md
+relation_list:
+- type: use
+  target_id: u338-finite-shift-history-mass-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#3-the-additive-one-edge-quantity-cannot-have-macroscopic-mass
+  note: BH18 applies BH12 with total shift weight 12.
+- type: use
+  target_id: u338-pinned-prefix-quadratic-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#3-the-additive-one-edge-quantity-cannot-have-macroscopic-mass
+  note: BH20 explicitly uses PB25–31’s original Gaussian n_eff,N≥c_eff N.
+- type: rule_out
+  target_id: u338-additive-cavity-positive-average-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-block-response-and-history-obstruction-batch-26.md#3-the-additive-one-edge-quantity-cannot-have-macroscopic-mass
+  note: Obtaining macroscopic response by a positive uniform original Gaussian history average of AG’s A_K; BH21 proves that precise average tends to zero.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

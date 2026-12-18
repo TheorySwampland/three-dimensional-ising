@@ -1,0 +1,25 @@
+id: u332-l-monotone-saturated-loss-remainder
+kind: conclusion
+title: The monotone magnetic bound retains an explicit saturated loss remainder
+claim: In M1’s original finite measure, let J=ν(r⁻¹ᐟ²) and T=ν(exp(−3r²/(2ε))) for ε>0, with T=0 at ε=0. The all-finite-amplitude bound is q_R(s,u)≤min{D,√(π/2)J/u+T} (M11). For 0<η≤1, T≤ν(r<η)+D exp(−3η²/(2ε)), and T≤(ε/(6e))¹ᐟ⁴J (M12–M14). Raw fourth-order comparison gives ε≤δ_R=K_c(w_R)/(2C_R²), not monotonicity of variance-standardized deficits. For 0<δ_R≤1/4, the paid lower response at u=δ_R⁻¹ᐟ² forces (s+4/3)⁻¹≤√(π/2)√δ_R J+T (M16). Neither right-hand term is proved small; eliminating T using only J still retains the fourth-root error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#4-an-inverse-loss-term-and-the-explicit-saturated-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#5-the-credited-fourth-order-comparison-pays-epsilon--delta
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-monotone-magnetic-loss-envelope.md
+relation_list:
+- type: use
+  target_id: u332-l-monotone-full-loss-magnetic-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#4-an-inverse-loss-term-and-the-explicit-saturated-remainder
+- type: use
+  target_id: u332-l-logarithmic-certificate-lower-requirement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md#5-the-credited-fourth-order-comparison-pays-epsilon--delta
+  note: Uses the already paid original magnetic lower response; no new Binder floor.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

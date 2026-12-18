@@ -1,0 +1,29 @@
+id: u335-heatbath-contact-split
+kind: conclusion
+title: 同一原配置空间上的慢时间分拆
+claim: 实际 heat-bath 半群 P_t 的固定时间 innovation 沿全部实 N→∞ 收敛为强 S′ Gaussian 白噪声，全部有限 Schwartz 混合矩也收敛。可选确定、充分慢、趋于无穷的整数时间 T_N≤log(2+N)，在同一原配置空间上定义 R_N=P_(T_N)F_N、D_N=(I−P_(T_N))F_N，F_N=R_N+D_N；D_N 收敛为强度 τ∞>0 的白噪声且每个测试的平方 UI，沿 R_N 的每个 law 子列与残余独立。对任一预先给定的 N³λ_N²→0 磁化规范，可进一步放慢 T_N 使白噪声独立于每个已有磁化联合 law 极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#1-既有成果输入与新结论
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-law-response.md
+relation_list:
+- type: use
+  target_id: u335-symmetric-contact-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#1-既有成果输入与新结论
+  note: 采用实际 HQ 预极限二阶接触。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#1-既有成果输入与新结论
+  note: 原稿 §1 明确采用固定周期投影输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/block-normalized-contact-noise.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md#1-既有成果输入与新结论
+  note: 一般 N³λ_N²→0 联合规范归属与接口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

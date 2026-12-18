@@ -1,0 +1,23 @@
+id: u333-fi-matched-fisher-hessian
+kind: conclusion
+title: 协方差匹配 Gaussian 的 Fisher 三角迹与 Hessian 界
+claim: 有限零场 pair-Ising 的完整 diagonal Gaussian 记录，$A=\sqrt S G\sqrt S$、$C=I+A$、$\kappa=\|A\|<1$。相对实际协方差参考 $Q=N(0,C)$ 的 score 精确减去完整线性预测，得 $0\le J(p\Vert Q)\le\operatorname{Tr}(A^3(I+A)^{-1})$；whitened log-likelihood 的 Hessian 位于 $[-\kappa I,\kappa I]$。不声称 field covariance 在 Loewner 意义低于零场 covariance。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md#3-the-cancellation-of-the-quadratic-covariance-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md#4-a-uniform-operator-bound-for-the-relative-hessian
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp2-finite-channels-and-the-matched-score-identity
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-moment-budget.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md#10-source-and-participation-audit
+  note: 采用原 DSS finite source audit 与 Gaussian filtering，去掉二次 covariance cost。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

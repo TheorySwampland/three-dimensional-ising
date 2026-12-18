@@ -1,0 +1,25 @@
+id: local-spin-projection
+kind: conclusion
+title: 固定局域可观测量投影到自旋场
+claim: 取原稿指定的非负紧支光滑测试 $\psi$，以 $b_N=[\mathbb E(\sum_x\sigma_x\psi(x/N))^2]^{-1/2}$ 归一化。任意固定局域实函数 $O$ 在中心化并减去 $\ell(O)\sigma$ 后，其涂抹残差沿实尺度 $N\to\infty$ 在每个有限 $L^p$、固定混合矩中趋零，作为强 $\mathcal S'$ 随机元素依分布趋零。这里 $\ell(O)=\lim_{|x|\to\infty}\langle O_{\rm odd}\sigma_x\rangle/G(x)$；支持必须固定，结论不建立 $b_N$ 的纯幂渐近或自旋场极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-and-all-local-projection.md#5-projection-theorem-for-every-fixed-local-spin-function
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-even-local-fields-full-sequence.md#verdict
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-and-all-local-projection.md#5-projection-theorem-for-every-fixed-local-spin-function
+  note: 奇局域量的相关比极限与投影；原文式 (4.3) 定义系数。
+- type: use
+  target_id: u332-e-even-local-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-and-all-local-projection.md#5-projection-theorem-for-every-fixed-local-spin-function
+  note: 原稿 §§2–4 的中心化偶局域量估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

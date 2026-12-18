@@ -1,0 +1,21 @@
+id: u3310-plane-pair-row-covariance-gram
+kind: conclusion
+title: The ordinary pair Gram retains the actual row covariance
+claim: For arbitrary finite plane pairs in the same NN Gibbs specification, let W=σᵀAσ/2 with symmetric zero-diagonal A and G_S=Eσσᵀ on its endpoints. Then Var W≥(v_β/4)tr(AGA), hence Γ_E≽(v_β/4)H_E≽(v_β²/4)I, where H has diagonal 2, shared-endpoint entry G(j,k), and zero for disjoint pairs. For the complete pair sum, Var(M_S²)≥v_β[(n−2)E M_S²+n], retaining the actual plane susceptibility. This is an ordinary covariance comparison, not positivity of the fourth-deficit matrix or a Gaussian covariance product.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-nonlocal-response.md#2-the-actual-pair-gram-retains-the-full-row-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-nonlocal-response.md#3-a-dense-observable-detects-the-improvement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch19-nonlocal-plane-review.md
+relation_list:
+- type: use
+  target_id: u3310-plane-polynomial-derivative-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-nonlocal-response.md#2-the-actual-pair-gram-retains-the-full-row-covariance
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

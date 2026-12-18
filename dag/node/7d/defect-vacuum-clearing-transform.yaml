@@ -1,0 +1,25 @@
+id: defect-vacuum-clearing-transform
+kind: conclusion
+title: Exact vacuum-clearing identity
+claim: |-
+  In a finite free zero-field ferromagnetic Ising graph, keep four nonnegative source weights and let Q_D be their mixed fourth deficit on the induced set D with coefficients unchanged. Fix a deterministic mark set B, sample two independent sourceless currents, let S(B) be the union of their components meeting B, including isolated marked vertices, and put D(B)=G∖S(B). Then E_G^(∅,∅) Q_D(B)=Q_G ν_w,G(K∩B=∅), where ν_w,G is the original collision-conditioned component-set law. The undivided identity remains valid when Q_G=0.
+
+  The exact singleton identity is Q_G−E_G^(00)Q_(G∖C_z)=2T_z^G, and the two-hub identity is T_zw^G=T_w^G−E_G^(00)T_w^(G∖C_z), with zero mass if w is deleted. They retain the original four-source weights and do not allow an arbitrary extra event in the two-hit identity. For a finite source-disjoint set of independent exponential marks, E Q_(D_t)=Q_G E_νe^(−tL_λ(K)); in finite volume, (−1)^m q_G^(m)(t)=Q_GE_ν[L_λ(K)^m e^(−tL_λ(K))]≥0.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md#exact-clearing-identity
+- research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md#independent-marks-and-contact-transform
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/collision-clearing-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-localization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md
+  note: 采用 fixed-pivot occupation mass 标准化。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

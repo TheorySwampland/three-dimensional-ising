@@ -1,0 +1,24 @@
+id: u333-fi-schur-conditional-scaling
+kind: conclusion
+title: 条件均值的 Schur 余量只乘法向谱平方
+claim: 沿用共同支配测度 $\tau=\operatorname{tr}M$，条件均值矩阵密度为 $\lambda^2$ 乘以原矩阵，且 $d\mu_*^m=\lambda^2d\mu_*$，包括辅助块 $D$ 奇异及 $\lambda=0$。对任意 Borel 窗口 $W\subset\{\lambda\ge1/2\}$，$\frac14\mu_*(W)\le\mu_*^m(W)\le\mu_*(W)$，但两边目前都没有已证正下界。这个构造不会改善低能 primitive 质量预算、有限键源逼近误差或 raw OS 上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-innovation-schur-gap.md#4-schur-余量没有被这一步改善
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-innovation-schur-gap.md
+relation_list:
+- type: use
+  target_id: u333-fi-ordinary-innovation-os-null
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-innovation-schur-gap.md#4-schur-余量没有被这一步改善
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-bond-gram-residual.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-innovation-schur-gap.md#4-schur-余量没有被这一步改善
+  note: 采用共同支配测度下的广义逆 Schur 定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

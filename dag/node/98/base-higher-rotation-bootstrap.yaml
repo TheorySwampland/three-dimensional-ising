@@ -1,0 +1,36 @@
+id: base-higher-rotation-bootstrap
+kind: conclusion
+title: Higher-order rotation from bounded point insertion and radial covariance
+claim: |-
+  Use the hypotheses and conclusions of the bounded point insertion theorem, with covariance continuous away from zero and
+
+  \[
+  0\le C(x)\le A|x|^{-p},
+  \qquad x\ne0,\qquad 1<p<2.
+  \tag{1}
+  \]
+
+  Assume also that \(S_2(x,y)=C(x-y)\) is rotationally invariant. For the actual Ising tangents under consideration, this is already provided by the covariance radiality theorem; for a hypothetical nonzero full pure-power limit it follows from mirror radiality. All statements below concern that same field and its full polynomial OS spaces.
+
+  Then every moment distribution, every separated \(S_n\), and the random-distribution law are rotationally invariant. Together with the inherited translation and reflection symmetries, this supplies full Euclidean invariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#statement-and-retained-input
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#statement-and-retained-input
+  note: 使用同一 OS 空间的热夹心点算子和 round tube。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md#statement-and-retained-input
+  note: 已有切线的协方差径向性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

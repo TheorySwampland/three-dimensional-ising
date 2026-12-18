@@ -1,0 +1,24 @@
+id: astra-e-iic-fixed-list-global-membership-tv
+kind: conclusion
+title: Every fixed finite list of global membership indicators converges in TV
+claim: For fixed finite target set F, global membership vectors under Q^(xp,0) converge in total variation to those under Q^(x∞,0) as |p|→∞. For a box containing F, their TV distance is at most η_p,F(R)+Σ_{y∈F}(c_p^xy+G(x,y))e_xy(R)≤η_p,F(R)+2Σe_xy(R), where η is the local-vector TV error. First let p escape at fixed R,F, then R→∞. No growing target list or full-component/full-current TV convergence is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md#5-every-fixed-finite-target-list
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-iic-fixed-target-localization.md
+  note: Independent review of the matching manuscript passes IF1–IF17, including finite source-event normalization, free-box order, regular-remote-point identification, fixed-list TV and the optional reflected rate; finite checker results have a separate role.
+relation_list:
+- type: use
+  target_id: astra-e-finite-partner-fixed-target-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md#5-every-fixed-finite-target-list
+- type: use
+  target_id: astra-e-iic-vacuum-fixed-target-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md#5-every-fixed-finite-target-list
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

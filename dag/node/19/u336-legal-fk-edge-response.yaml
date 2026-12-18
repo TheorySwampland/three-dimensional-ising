@@ -1,0 +1,29 @@
+id: u336-legal-fk-edge-response
+kind: conclusion
+title: Legal FK edge histories and exact source responses
+claim: Fix the full allocation q and a policy using only q, revealed edge states and an independent seed. Each positive-probability history deletes closed pins and contracts open pins, leaving a free FK ferromagnet on the quotient with nonnegative aggregated source. For an unqueried eligible edge e=uv, (ER5) gives b_e−a_e=p_e Cov_h(M²,s_us_v)/(2C_h)=(p_e/2)∂_{L_e}log C_h≥0, and tanh L_e≤a_e≤b_e≤p_e<1. Equations (ER7) account for both child branches and their likelihood normalizer. This is not the derivative of the original unconditioned deficit. When all other FK edges are known and the endpoints lie in distinct closed-edge components A,B, opening the last edge adds Delta=2W_AW_B to the numerator (ER8). The actual source KL chain equals D(rho B||B)−D(m mu||mu), and bounds the summed squared edge biases above by half that entropy difference (ER9–10).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md#2-a-legal-edge-prefix-is-a-contracted-ferromagnet
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md#3-the-last-edge-charge-calculation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md#4-the-actual-edge-information-budget
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-edge-response-review.md
+relation_list:
+- type: use
+  target_id: u336-hidden-mark-current-fk-output
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md#1-fixed-inputs-original-source-and-observed-record
+- type: use
+  target_id: u336-fk-conditional-edge-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md#4-the-actual-edge-information-budget
+- type: use
+  target_id: u336-fk-conditional-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-edge-response.md#7-identifying-the-actual-critical-conditional-fk-kernel
+  note: 实际临界版本采用本稿同结论的独立核证明；FG 仅为同一结果的主导航来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

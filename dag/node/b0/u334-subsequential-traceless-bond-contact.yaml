@@ -1,0 +1,18 @@
+id: u334-subsequential-traceless-bond-contact
+kind: conclusion
+title: Every covariance subsequence has a positive traceless bond contact
+claim: In the original critical free state, put $B_i(x)=\sigma_x\sigma_{x+e_i}$, $\Pi=I-\mathbf1\mathbf1^T/3$, and $b=\Pi B$. For the outgoing cell-average fields $Y_L(f)=L^{-3/2}\sum_x\bar f_L(x)^Tb(x)$, every weak-operator covariance subsequential limit has $K_{ij}(z)=\kappa\Pi_{ij}\delta_0(z)$ with $\operatorname{sech}^4(6\beta_c)\le\kappa\le C$. A directional difference has self-contact coefficient $2\kappa$. This statement classifies every covariance subsequence; it does not show that $\kappa$ is independent of subsequence or establish a Gaussian bond-field law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-contact.md#3-the-entire-matrix-is-a-contact
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-contact.md#2-exact-normalization-for-the-original-outgoing-bonds
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-bond-contact.md#3-recovering-the-full-contact-matrix-and-its-constant
+  note: The review covers the finite variance lower bound, weak-operator passage, and contact-matrix normalization. It takes the self-difference contact and native directional symmetries from bond-reflection §6 as inputs and does not re-audit that section’s cone/analytic-continuation proof.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

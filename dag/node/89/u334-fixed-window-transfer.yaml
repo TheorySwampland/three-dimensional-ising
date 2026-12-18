@@ -1,0 +1,29 @@
+id: u334-fixed-window-transfer
+kind: conclusion
+title: 保留初始幅度的固定长度窗口定理
+claim: 固定 b≥2，令 κ_k=λ_kg_k/g_{k+1}、B_{k,n}=∏_{j=k}^{k+n−1}κ_j。若初始投影 ||P_k^{z_i}A_{i,k}||₂≤C_i g_k、跨 Wick W_{k,n}≥wg_{k+n}²，并有固定 n、η>0 使 C₀C₁B_{k,n}²≤(1−η)w 对所有充分大 k 成立，则固定比例 b^{-n} 上 −U₄/W≥η。更直接的充分条件是实际最终条件二阶矩满足 √(Q₀Q₁)≤(1−η)W；两个加权近对也有同一版本。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/annulus-transfer.md#3-固定长度窗口定理
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-annulus-transfer.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/planar-method.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/annulus-transfer.md#3-固定长度窗口定理
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-normalization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/annulus-transfer.md#3-固定长度窗口定理
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: assume
+  target_id: u334-gap-fixed-window-threshold
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/annulus-transfer.md#3-固定长度窗口定理
+  note: 原稿 I、W 及统一固定窗口阈值 F；均非已证三维严格尺度输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

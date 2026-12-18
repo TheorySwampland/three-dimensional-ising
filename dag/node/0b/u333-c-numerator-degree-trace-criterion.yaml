@@ -1,0 +1,21 @@
+id: u333-c-numerator-degree-trace-criterion
+kind: conclusion
+title: A numerator initial segment and a sufficient physical trace tail
+claim: On the original NDT fixed-strength schedule and unchanged SQ, at $K_R=\lfloor\log R/(2\log\log R)\rfloor$, PTA14 pays the numerator initial segments $\mathcal N_d^{\le K_R}\le R^{-1+o(1)}$ and $\mathcal N_{m-1}^{\le K_R}\le R^{-2+o(1)}$. This cutoff concerns the reference numerator, not MQ’s posterior polynomial degree. For its actual reliability trace $T_R=\sum_i\bar e_i$, when $K+1\ge T_R>0$, the remaining numerator tail is at most $Eh^2[eT_R/(K+1)]^{K+1}$ (PTA16). Thus the additional condition $T_R=o(\log R/\log\log R)$, or a ratio $T_R/K_R$ bounded strictly below 1/e, suffices to close that route. The accepted SQ trace bound alone does not imply the condition.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-source-numerator-and-high-degree-tail.md#4-the-known-initial-segment-is-longer-than-the-posterior-degree-threshold
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-source-numerator-and-high-degree-tail.md#5-one-verifiable-trace-criterion-and-why-sq-does-not-yet-pay-it
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-posterior-source-numerator-and-high-degree-tail.md
+relation_list:
+- type: use
+  target_id: u333-c-source-fourth-moment-posterior-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-source-numerator-and-high-degree-tail.md#4-the-known-initial-segment-is-longer-than-the-posterior-degree-threshold
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

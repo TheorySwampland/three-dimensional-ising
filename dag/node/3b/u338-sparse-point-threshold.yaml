@@ -1,0 +1,21 @@
+id: u338-sparse-point-threshold
+kind: conclusion
+title: Sparse-point reconstruction threshold on all real scales
+claim: For a fixed nonzero real Schwartz probe and the original normalizer, point reconstruction has L^q error at most C sqrt(r³/χ_floor L), uniformly in grid phase. If r = o(L), its variance is comparable to r³L³/Γ_L² and to r³/χ_floor L. Thus this concrete same-sample reconstruction has vanishing mean-square error exactly when r³/χ_floor L → 0 in the sublinear-spacing regime. The bound χ_n ≥ cn^(4/3) gives the sufficient range r = o(L^(4/9)).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/sparse-point-reconstruction-batch-07.md#5-all-real-scale-threshold-for-a-fixed-schwartz-probe
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-sparse-point-reconstruction-batch-07.md
+relation_list:
+- type: use
+  target_id: u338-harmonic-grid-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/sparse-point-reconstruction-batch-07.md#1-a-gaussian-bound-for-a-finitely-supported-edge-flow
+  note: 明确采用 HG 的原态 Gaussian domination 与 Laplacian 约定。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

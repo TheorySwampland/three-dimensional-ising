@@ -1,0 +1,79 @@
+id: base2-plane-ridge-innovation
+kind: conclusion
+title: Adapted ridge innovation and the finite-horizon mean loss gap
+claim: |-
+  For \(\eta>0\), on the full zero-extended plane coordinate space, put
+  \[
+  Q_\eta=K+\eta I,\qquad
+  \beta_\eta=Q_\eta^{-1}f,\qquad
+  r_\eta=v-f^{\mathsf T}Q_\eta^{-1}f.
+  \]
+  Use the new-minus-old jump convention of (45), and freeze \(\beta_\eta\) before each rooted query. Quadratic completion gives
+  \[
+  \boxed{
+  \begin{aligned}
+  \zeta_\eta&=\Delta f-\Delta K\beta_\eta
+              =f'-(K'+\eta I)\beta_\eta,\\
+  J_\eta&=\zeta_\eta^{\mathsf T}(K'+\eta I)^{-1}\zeta_\eta\ge0,\\
+  r'_\eta-r_\eta
+  &=\Delta v-2\beta_\eta^{\mathsf T}\Delta f
+    +\beta_\eta^{\mathsf T}\Delta K\beta_\eta-J_\eta.
+  \end{aligned}}
+  \tag{51}
+  \]
+  On a newly deleted coordinate, \(\zeta_\eta=-\eta\beta_\eta\). Its contribution \(\eta|\beta_\eta|^2\) is included in \(J_\eta\); the ridge innovation is not set to zero there.
+
+  Here \(\Delta f_t^p=\Delta K_t p/\sqrt{aV_p}\) and \(aV_p\le CR^2\). Thus the statement is a pathwise inequality, independent of whether \(b_t\) is deterministic. For a fixed \(0<\eta\le1\), use (55), \((K_t+\eta I)^{-1}\preceq\eta^{-1}I\), (32)--(33), and the sharper trace comparison (53) to obtain
+  \[
+  \boxed{
+  E\sum_{t>0}J_{\eta,t}
+  \le C\left[
+  \eta^{-1}\delta_R^{1/6}
+  +\eta^{-7}\delta_R^{1/42}
+  \right].
+  }
+  \tag{57}
+  \]
+  For example, \(\eta=\delta_R^{1/588}\) makes this expected all-strength ridge energy \(O(\delta_R^{1/84})\). This controls the regularized innovation; it is not yet the unregularized quantity in (47).
+
+  For an exact finite-horizon identity, fix a deterministic \(T>0\) and choose
+  \(\eta(t)=(T-t)^{-1}\) on \(0\le t<T\). Then \(\eta'=\eta^2\), so the drift in (52) vanishes. At time zero,
+  \(r_{1/T,0}=1-f_0^{\mathsf T}(K_0+T^{-1}I)^{-1}f_0=1-q_R(T)\).
+  As \(t\uparrow T\), the subtracted quadratic form tends to zero, so \(r_{\eta(t),t}\to v_T\). There is almost surely no arrival exactly at deterministic \(T\). The finite graph has finitely many jumps, and the regression coefficients remain bounded, tending to zero at the endpoint. Taking expectations in (52) therefore gives
+  \[
+  \boxed{
+  E\ell_T-q_R(T)
+  =E\sum_{0<t<T}
+  \bigl(\Delta f_t-\Delta K_t\beta_{\eta(t),t-}\bigr)^{\mathsf T}
+  (K_t+(T-t)^{-1}I)^{-1}
+  \bigl(\Delta f_t-\Delta K_t\beta_{\eta(t),t-}\bigr)
+  \ge0.
+  }
+  \tag{58}
+  \]
+  The inverse is again evaluated after the query. This identity concerns the actual complete-component clearing process.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#adapted-ridge-supplement-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-schur-leakage-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  note: quadratic completion 的 regularized version。
+- type: use
+  target_id: base2-plane-all-strength-profile
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  note: 使用全强度 bulk/plane bracket。
+- type: use
+  target_id: base2-plane-trace-defect-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#adapted-ridge-and-mean-prediction-gap-2026-10-08
+  note: 式 (53) 强化 plane bracket 指数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

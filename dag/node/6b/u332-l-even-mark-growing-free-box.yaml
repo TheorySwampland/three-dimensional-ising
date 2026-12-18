@@ -1,0 +1,29 @@
+id: u332-l-even-mark-growing-free-box
+kind: conclusion
+title: Even-mark native records in simultaneously growing upper-coupling free boxes
+claim: Using ES and HF at their declared critical-energy ancestry, the genuine free-box record satisfies TV(Q_(R,δ,w1_D)^(m),Q_(c,w)^(m))≤e_(c,w)^(m)(R)+2α_(R,δ)^(m) (EN24), and its normalized 2m-th moment lies between 1−e_(c,w)^(m)(R) and 1+K_mε_(R,δ) (EN25). With H(N)=inf_(r≥N)h(r), u_N=max{1,s_N}=o(H(N)), δ_N=s_N/N² and R_N=ceil[N(H(N)/u_N)^(1/4)], every fixed m has complete-record TV→0 and moment ratio→1 (EN27–28). This is uniform for nonzero nonnegative sources supported in Λ_N and holds for fixed nonnegative Schwartz profiles with their full tails. The fixed-m constants do not cover growing mark counts.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-native-component-localization.md#5-the-actual-upper-coupling-free-boxes-supplied-by-es-and-hf
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-native-component-localization.md#one-simultaneous-schedule-at-the-box-scale
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-even-source-component-localization.md
+relation_list:
+- type: use
+  target_id: u332-l-even-mark-native-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-native-component-localization.md#5-the-actual-upper-coupling-free-boxes-supplied-by-es-and-hf
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-even-source-current-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-native-component-localization.md#5-the-actual-upper-coupling-free-boxes-supplied-by-es-and-hf
+  note: 采用 ES 全 integer-current transport 与 source moment 规范。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-native-component-localization.md#5-the-actual-upper-coupling-free-boxes-supplied-by-es-and-hf
+  note: 采用 HF27 的同一 box-scale 调度与 GLH window。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u3310-annulus-two-crossing-source-bound
+kind: conclusion
+title: Two crossing connections control the centered even source
+claim: For even m,n≥2, sources bounded in absolute value by one compact envelope ρ satisfy |Cov(∏Φ_a(h_i)∘θ,∏Φ_a(k_j))|≤mn(m+n−3)!! C_{a,θ}(ρ)²V_a(ρ)^{(m+n−4)/2}. In particular ‖∏_{i=1}^nΦ_a(h_i)−μ∏_{i=1}^nΦ_a(h_i)‖_θ≤n√((2n−3)!!)C_{a,θ}(ρ)V_a(ρ)^{(n−2)/2}. Repeated labels are allowed. The even characteristic source can be summed on the source side before pairing with the stress.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#2-finite-allocation-forces-two-cross-plane-connections
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response-review.md
+relation_list:
+- type: use
+  target_id: spin-moment-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md#2-finite-allocation-forces-two-cross-plane-connections
+  note: AN6 explicitly uses the finite pairing inequality M13 after the two selected crossings.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

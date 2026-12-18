@@ -1,0 +1,24 @@
+id: astra-e-qualified-energy-gaussian-conditional-mean
+kind: conclusion
+title: The qualified response bound makes limiting bare energy conditionally centered
+claim: For actual finite free nearest-neighbor graphs, use M_N=(N³χ_N)^(−1/2)Σf(i/N)σ_i with fixed positive plateau f on the observation buffer, original V_N bounded above/below and D₄,N=3V_N²−EM_N⁴. On the selected actual bonds assume degree≤Δ_*, K_e≥a₀>0, |D_N|≤C_DN³, u_i=χ_N^(−1)Σ_jG_ijf(j/N)∈[u_−,u_+], and ||(G_ij²)_D_N||≤C_Bχ_N²/N³ with that norm→∞. Assume additionally D₄,N→0 and joint local spin/source convergence with all smooth moments to a centered Gaussian field Φ. Under the qualified response estimate, every joint subsequential bare-energy limit obeys E[E(b)|σ(Φ|_O,Φ(f))]=0. The argument extends positive-source Fourier tests using Gaussian exponential moments of the limit. This is zero conditional mean, not independence or a quantitative finite signed-source bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#3-conditional-mean-zero-given-an-assumed-gaussian-spin-tangent
+topic_list:
+- thermal
+verification:
+  status: open_issue
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#1-scales-and-an-audited-finite-input
+  note: The author explicitly derives the response bound from sparse-bond inequality (4) with its CJN Ursell-monotonicity input. That input retains the previously recorded unresolved qualification; finite replay of the archived checker is not a repair. Independent variance and Wick-construction statements are recorded separately.
+relation_list:
+- type: use
+  target_id: astra-e-qualified-bare-energy-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#3-conditional-mean-zero-given-an-assumed-gaussian-spin-tangent
+- type: use
+  target_id: astra-e-bare-energy-variance-tightness
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/microscopic-energy-and-wick-square.md#3-conditional-mean-zero-given-an-assumed-gaussian-spin-tangent
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

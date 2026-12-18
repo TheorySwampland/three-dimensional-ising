@@ -1,0 +1,27 @@
+id: astra-e-selected-plane-original-defect-posterior-bound
+kind: conclusion
+title: Original fourth defect controls the complete selected-plane posterior excess
+claim: For fixed nonzero smooth w_N=f(·/N)≥0 and original variance V_N, reveal each plane spin independently with probability 1−exp[−t(N/χ_N)ϑ(z/N)], retaining the entire mask and every revealed spin. On any admissible 1<α<2 sequence, γ=(α−1)/2, the ordered finite-box clearing excess and sup_(0≤t≤T)[P_N(t)−L_N^G(t)]/V_N are at most C_T[δ_N^(γ²/(4+γ))+N^(−γ²)]. Here L^G≤L^fix≤L^mask≤P for the same actual covariance, so both nonlinear prediction advantages obey the bound. At unconditional α=7/5 this is C_T[δ_N^(1/105)+N^(−1/25)]. It is an expected risk bound, not record TV or posterior-process convergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-plane-nonlinearity-bound.md#1-model-scales-and-the-statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-selected-plane-nonlinearity-bound.md
+  note: Matching author SHA256 c6e7d19a10a71efc4ead0ddd3a8bf91b6b0c57af17092baf346e32d07ccb4c9d is independently reviewed for SP1–44, including selector, signed all-state envelope, source/slab budget and ordered posterior passage. The peer §9 check is targeted and is not a complete review of that separate manuscript.
+relation_list:
+- type: use
+  target_id: astra-e-critical-admissible-plane-scale-selector
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-plane-nonlinearity-bound.md#1-model-scales-and-the-statement
+- type: use
+  target_id: astra-e-selected-plane-bounded-strength-resolvent-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-plane-nonlinearity-bound.md#4-a-deterministic-signed-envelope-for-every-bounded-strength-interval
+- type: refer
+  target_id: base2-plane-ridge-innovation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-plane-nonlinearity-bound.md#9-current-main-comparison
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

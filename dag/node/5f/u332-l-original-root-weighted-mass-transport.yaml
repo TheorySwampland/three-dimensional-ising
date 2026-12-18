@@ -1,0 +1,25 @@
+id: u332-l-original-root-weighted-mass-transport
+kind: conclusion
+title: The original component law has a weighted mass-transport identity
+claim: For any nonnegative translation-covariant f(S,u,v), E_QΣ_(v∈S)[r_S(v)/r_S(0)]f(S,0,v)=E_QΣ_(u∈S)f(S,u,0), with equality in [0,∞] (RRT9). The factors are the connected internal source-row weights of RRT1. In particular, for a_S(p)=Σ_(v∈S)G_S(p,v), κ_S=max_pa_S(p), and B=Σ_zg_β(z)², the paid occupation law and induced GKS imply E_Qa_S(0)≤B and stationarity gives E_Q[Σ_pr_S(p)a_S(p)/R_S]≤B. Thus only E_Q(θ_Sκ_S)≤B is obtained, with θ_S=Σ_pr_S(p)a_S(p)/(R_Sκ_S)∈(0,1]; no bound on E_Qκ_S follows without controlling θ_S.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-root-bias-and-rerooting.md#4-what-rerooting-actually-preserves
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-root-bias-and-rerooting.md#5-the-remaining-susceptibility-obstruction-is-explicit
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-component-root-bias-and-rerooting.md
+relation_list:
+- type: use
+  target_id: u332-l-original-component-rerooting-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-root-bias-and-rerooting.md#4-what-rerooting-actually-preserves
+- type: use
+  target_id: u332-l-original-endpoint-occupation-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-root-bias-and-rerooting.md#5-the-remaining-susceptibility-obstruction-is-explicit
+  note: Uses OC8’s previously paid one-visit identity, also retained in OT8.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

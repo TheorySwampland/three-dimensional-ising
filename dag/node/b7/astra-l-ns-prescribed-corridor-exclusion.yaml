@@ -1,0 +1,32 @@
+id: astra-l-ns-prescribed-corridor-exclusion
+kind: conclusion
+title: Original-law exclusion of prescribed corridors
+claim: For at most M_L prescribed pairs of coordinate-monotone paths and radius-r tubes, TG22 gives confinement probability conditioned on the original macro marks at most min{1,M_Lm_R^−2e^(−2b_r(L))}, where b_r(L)=(4/5)Le^(−6βc(8r+1)²). With a vanishing-defect branch, the single-core union bound in TG25 adds the explicit near-core cost δ_L/(p_0p^(9r)). Under TG23 and TG26 these probabilities vanish for the prescribed small-entropy families; arbitrary random tubes are not covered. The underlying restricted-correlation theorem gives G_Tube(a,b)≤exp[−|a−b|₁exp(−6β_c(8r+1)²)] for every prescribed coordinate-monotone radius-r tube, before the selected-family application.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md#6-original-law-corridor-exclusion-and-the-near-core-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md#1-original-law-and-the-finite-cut-endpoint
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md#2-exact-confinement-of-exposed-physical-cores
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md#5-mark-adapted-monotone-tube-geometry
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-source-domain-confinement.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-hard-cut-exposed-confinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md#6-original-law-corridor-exclusion-and-the-near-core-cost
+  note: TG22 使用 TG13 的原 marks 围限概率。
+- type: use
+  target_id: astra-l-ns-active-pool-defect-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md#6-original-law-corridor-exclusion-and-the-near-core-cost
+  note: TG24–25 采用 AB5 的真实 near-core 费用。
+- type: use
+  target_id: astra-l-ns-macro-endpoint-residual-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md#6-original-law-corridor-exclusion-and-the-near-core-cost
+  note: 同 regular 族的 m_R 与 p0 来自 NC3–6。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

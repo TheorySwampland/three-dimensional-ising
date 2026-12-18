@@ -1,0 +1,26 @@
+id: astra-l-original-ns-same-score-joint
+kind: conclusion
+title: 原 NS 两侧同一 score 的同时下界
+claim: 对同一个单 shadow 可测 0≤f(β)≤1，令 ε_k=min{1,k(k−1)δ/2}、p_pad=tanh²β，m=E_qsh f、b=E_qsh f²；score 可读取该侧实际单删图，但不可读取另一侧。EJ19 在原 two-pair NS law 给每个 k≥2：E[1_Far f(β_−)f(β_+)]≥[k(m−ε_k)_+²−b]/(k−1)−p_pad⁻²δ。另有 EJ20b 的 m²−3δ^(1/3)−p_pad⁻²δ 一致界。因此若 p_pad≥p_*>0、δ_n→0、liminf m_n≥m_*>0，则双侧期望 liminf≥m_*²。changing scores 允许；正单侧 mean 是前提，共同残图的能量保留不是此结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md#7-原始-ns-的-same-score-下界
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p21-stopping-interfaces.md
+  note: EJ19–EJ21 及已修正的有限 k／优化 k 范围。
+relation_list:
+- type: use
+  target_id: astra-l-exchangeable-same-score-packing
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md#7-原始-ns-的-same-score-下界
+  note: EJ19 采用 decorated ν₂ 上的同一 score packing 下界。
+- type: use
+  target_id: astra-l-original-ns-shadow-interleaving
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md#7-原始-ns-的-same-score-下界
+  note: EJ-B 的双向 trace 关系支付 shadow-not-Far 的原 NS 费用。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

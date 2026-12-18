@@ -1,0 +1,30 @@
+id: u336-rare-high-load-exclusion
+kind: conclusion
+title: 正 coalescence 不能集中于消失原质量的 high-load 事件
+claim: OHT5–11 利用已付root/pool及full colored-field矩，给C_R(A)²≤(B√240/p)E[jX1_A]和≤(B√22560/p²)E[j1_A]。结合OCP低load消失，若同族C有正liminf，则a_R>L_R（δL_R²→0）必须有正jX质量、j质量和普通原概率liminf；若这些load分布tight则coalescence和OWC score消失。只为条件必要/排除定理，未证明tightness或正floor；OHT11保留真实cut-spin energy。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch40-high-load-tail/checkpoint-01-rare-high-load-exclusion.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch40-high-load-tail/independent-review.md
+  note: OHT1–11及law clarification；不覆盖另存OHT12–20 continuation。
+relation_list:
+- type: use
+  target_id: u336-same-color-boundary-load
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch40-high-load-tail/checkpoint-01-rare-high-load-exclusion.md
+  note: OHT2、OHT7采用OCP低boundary-load贡献上界，不把该旧界记作新结果。
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch40-high-load-tail/checkpoint-01-rare-high-load-exclusion.md
+  note: OHT3–6采用GRM pool二/四阶及CMU原field factorial矩，之后才以Hölder保留依赖。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch40-high-load-tail/checkpoint-01-rare-high-load-exclusion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch40-high-load-tail/checkpoint-01-rare-high-load-exclusion.md
+  note: Carrying a positive coalescence floor solely on high-load events of vanishing original jX mass, j mass or ordinary probability.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

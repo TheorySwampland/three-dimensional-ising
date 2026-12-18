@@ -1,0 +1,29 @@
+id: u336-marked-source-complete-posterior-budget
+kind: conclusion
+title: 标记原源的完整 Gaussian 后验预算
+claim: 有限原零场铁磁模型、直接 allocation Gaussian 或指定物理 quotient 信道，PS3 强弱精度域、复制自旋协方差 K 范数 κ<1 下，PS6 用原 A_e 与显式 κ、Tr K² 行列式费用控制真实完整偶后验方差及逆密度。GA 配置中 PS23 给正时间界，PS24 给 δ≥A/(40000√Xi)，Xi=Tr(D_uGD_u)²；不能仅凭 overlap 范数去掉费用。固定临界源和可数观察按原费用条件延拓。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-marked-source-budget.md#1-original-source-two-permitted-channels-and-theorem
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-posterior-marked-source-budget-review.md
+relation_list:
+- type: use
+  target_id: u336-gaussian-allocation-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-marked-source-budget.md
+  note: PS24 使用 GA 奇线性投影及原后验 FKG。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/physical-quotient-negative-moment-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-marked-source-budget.md#2-checking-the-real-denominator-bridge-for-direct-gaussian-allocation
+  note: PS7–10 明确采用 QNB8/13–16 的 moving-reference 正负指数及 signed-target 范数机制，并为直接 allocation 信道重构。
+- type: use
+  target_id: u336-directional-allocation-laplace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-marked-source-budget.md#3-exact-source-coefficients-and-the-marked-all-degree-comparison
+  note: PS12–13 明确采用 DL7–10 的全形式标签原源系数比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

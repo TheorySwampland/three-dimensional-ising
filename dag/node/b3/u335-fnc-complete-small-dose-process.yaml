@@ -1,0 +1,26 @@
+id: u335-fnc-complete-small-dose-process
+kind: conclusion
+title: The complete native posterior process on a small time interval
+claim: For the original same-SQ native/Gaussian experiment and T≤t*, the added posterior process for Lipschitz positive-envelope targets satisfies E sup_(t≤T)|Z_F(t)|²≤L_F²(15+24T+3T²)κ_R(T). On the stipulated δ_R→0 branch, complete scalar posterior laws, every fixed moment, finite signed Gaussian-envelope vectors and the specified compact countable coordinate law converge uniformly in time in the stated expected Wasserstein metrics. This retains the Gaussian background and is not microscopic record TV.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md#4-the-npr-contraction-in-the-same-gaussian-background
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-17.md#2-主稿与复核
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-fixed-dose-native-collapse.md
+relation_list:
+- type: use
+  target_id: u335-fnc-covariance-discrepancy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md#4-the-npr-contraction-in-the-same-gaussian-background
+  note: FNC19 保留真实 drift，并采用 FNC14–20。
+- type: use
+  target_id: u333-fa-small-dose-native-gain
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md#4-the-npr-contraction-in-the-same-gaussian-background
+  note: FNC §4 explicitly identifies FNC9 as the new small parameter and inserts the FNC8 gain bound in the complete-process estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

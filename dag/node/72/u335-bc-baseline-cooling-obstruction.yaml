@@ -1,0 +1,22 @@
+id: u335-bc-baseline-cooling-obstruction
+kind: conclusion
+title: Baseline stopping-law deletion can increase during cooling
+claim: On the explicit eight-vertex induced cubic graph with equal finite J>0, four distinct leaf sources and the original four-source stopping law frozen at its baseline, cooling a source-free three-edge window gives D̄′(0)=3t⁵/(1+t⁴)²>0 and D̄(u)>D̄(0) for every u>0, t=tanh J. This excludes coefficient-one contraction of the baseline-law two-point deletion average, even at J=β_c on this finite graph; it does not address the full critical lattice or every squared loss.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/baseline-cooling-nonmonotonicity.md#3-cooling-with-the-record-law-frozen-at-its-baseline
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-17.md#2-主稿与复核
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-baseline-cooling-nonmonotonicity.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/baseline-cooling-nonmonotonicity.md#4-exact-finite-calibration-and-scope
+  note: CV25 baseline stopping-law transport 的系数一 contraction 捷径；只针对两点删除平均，不否定全部平方损失或 integrated Γ。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

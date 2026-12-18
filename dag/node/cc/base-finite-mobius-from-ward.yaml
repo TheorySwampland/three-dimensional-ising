@@ -1,0 +1,30 @@
+id: base-finite-mobius-from-ward
+kind: conclusion
+title: Finite Möbius lemma
+claim: |-
+  **Statement.** Fix \(n\ge1\) and real \(\Delta\). Suppose \(S_n\) is smooth on the space of ordered distinct points of \(\mathbb R^3\), is invariant under translations and orthogonal transformations including reflections, and satisfies dilation covariance with weight \(\Delta\) at each insertion. Suppose also that, for every \(b\in\mathbb R^3\),
+
+  \[
+  \sum_{i=1}^n
+  \left[
+  \bigl(2(b\cdot x_i)x_i-|x_i|^2b\bigr)\cdot\nabla_i
+  +2\Delta(b\cdot x_i)
+  \right]S_n(x_1,\ldots,x_n)=0.
+  \tag{W}
+  \]
+
+  Then the exact Möbius covariance and finite-domain quantifier in the problem hold for \(S_n\).
+
+  This proof is independent of the physics papers above. It establishes no Ward identity for the lattice limit. It identifies the remaining conformal task as proving (W), after the smoothness and similarity requirements have been established, rather than controlling a separate extension across infinity or defining inversion on every Schwartz test function.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/conformal-bridge.md#finite-möbius-lemma
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/conformal-bridge.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

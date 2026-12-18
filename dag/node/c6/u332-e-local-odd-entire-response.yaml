@@ -1,0 +1,24 @@
+id: u332-e-local-odd-entire-response
+kind: conclusion
+title: Fixed-local projection transfers every fixed geometric and entire source jet
+claim: Fix a local odd observable F, compact smooth test list, and the positive-probe variance normalization $b(t)=V(t)^{-1/2}$ at $t=\log N$. Every fixed geometric derivative of the residual $R_t^F(g)=W_t^F(g)-L(F)U_t(g)$ tends to zero in each finite $L^p$ (2.1). For all fixed derivative orders, the difference between $E\exp(\sum z_iW_t^F(g_i))$ and $E\exp(L(F)\sum z_iU_t(g_i))$ tends to zero locally uniformly in complex z, including those geometric and source derivatives (3.1). The microscopic observable remains fixed; no growing-support rate or integrable scale error follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#2-projection-survives-every-fixed-geometric-derivative
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#3-entire-source-response-comparison-including-own-normalization
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-iic-lee-yang-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/block-shape-adoption-review.md#fixed-observable-source-response
+  note: Explicitly adopts every fixed geometric derivative, entire-source comparison and own-variance normalization for fixed local odd observables.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-odd-field-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/iic-lee-yang-response-bridge.md#1-inputs-and-normalization
+  note: The source explicitly adopts the fixed-local odd projection theorem, with support and coefficients fixed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

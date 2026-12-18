@@ -1,0 +1,29 @@
+id: u332-l-radial-field-shift-sandwich
+kind: conclusion
+title: 原临界径向磁化的有限场位移夹逼
+claim: 在原 β_c、q=t+6β_c 的 logarithmic radial thermodynamic state，有限 heat-bath 比较将新增耦合行和支付成同量场移位，得到 RFM10 的两侧 Ising 磁化夹逼。th→∞ 时径向/原磁化相对差趋零；径向自发分支≤s_t m_c(D_t^+)→0，但有限 t 可正。t_R/√C_R→∞ 时原 Gaussian 同规范固定幅度 margin 与径向 margin 等价，二者均未证。体积极限须先在固定 t,h 进行。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-positive-field-comparison.md#3-a-finite-coupling-to-field-inequality
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-positive-field-comparison.md#4-critical-thermodynamic-magnetization-sandwich
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-positive-field-comparison.md#6-the-spontaneous-branch-at-the-original-critical-coupling
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-positive-field-comparison.md#7-same-normalization-matched-amplitude-interface
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-critical-radial-positive-field-comparison.md
+  note: Review covers corrected v2; the v1 introduction’s limit order was corrected while the mathematical formulas and conditions remained unchanged.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-phase.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-positive-field-comparison.md#3-a-finite-coupling-to-field-inequality
+  note: 采用 RP 的实际 thermodynamic radial state 与 Wells 下比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/critical-radial-positive-field-comparison.md#3-a-finite-coupling-to-field-inequality
+  note: 采用 GW 完整 Gaussian–Bernoulli 上比较，保留 Gaussian 噪声与新增 interaction row。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u3310-plaquette-shear-spectral
+kind: conclusion
+title: 实际 plaquette 剪切的有符号方差与两方向 Dirichlet 界
+claim: 原三维临界自由态的 Q=σ_xσ_(x+e1+e2)−σ_(x+e1)σ_(x+e2) 对任意有限实/复 profile 有 Var Q(h)≤C‖h‖₂²；其普通谱 F 减去仅依赖第三频率的 κ 后由两个方向梯度控制（S3–5）。在所有自旋端点严格位于 e1 或 e2 反射正半侧时，OS范数平方≤C D12(h)，保留任意外态真实范数；本稿尚未覆盖第三法向。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-estimate.md#1-真实候选结论和来源范围
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shear-source-foundation.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-estimate.md
+  note: §1明确采用两次普通协方差切片方法并重做本剪切量。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-estimate.md
+  note: §1采用§§3–6正转移尾矩、Poisson和双alias。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

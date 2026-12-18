@@ -1,0 +1,30 @@
+id: u333-fq-sq-binder-vanishing-floor
+kind: conclusion
+title: 同 SQ 两种原生容量证书组合的亏损下界
+claim: SMC5/22–23在原full Gaussian与同SQ列给δ_R≥c max{1/(a_R⁴D_R³),a_R/[√R(1+log(1+a_R))]}≥c′R^(−2/5)[log(2+R)]^(−7/5)。它是趋零的lower bound，不是正极限floor，也未证明SQ与任意Gaussianizing列相交。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md#6-binder-comparison-and-combination-with-the-old-path-certificate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-positive-component-capacity.md#5-evaluation-on-the-unchanged-sq-and-the-optimized-floor
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-21.md#5-当前同行成果的只读增量与路线选择
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-same-sq-native-mass-and-capacity.md
+relation_list:
+- type: use
+  target_id: u333-fq-sq-native-mass-capacity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md#6-binder-comparison-and-combination-with-the-old-path-certificate
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md#6-binder-comparison-and-combination-with-the-old-path-certificate
+  note: 真实fresh spin预测上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md#6-binder-comparison-and-combination-with-the-old-path-certificate
+  note: 已发表同SQ radial-path证书。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

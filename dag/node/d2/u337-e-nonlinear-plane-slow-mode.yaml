@@ -1,0 +1,34 @@
+id: u337-e-nonlinear-plane-slow-mode
+kind: conclusion
+title: 原平面非线性预测余量属于慢谱
+claim: H2 下原平面边缘 law 的单点速率一 heat-bath，N_a=M_a−最优线性预测有 ||N_a||²→R_Δ(f)>0、Dirichlet 能量→0；γ=min(2Δ−1,2−2Δ)>0，t_a=o(a^(−γ)) 时相关保持全部 R_Δ(f)。不要求 LS36 的未知误差率；奇、线性正交子空间无统一正 Rayleigh gap，未声称该子空间半群不变。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/nonlinear-channel.md#定理-nc4能量谱尾与记忆
+source_label: NC4
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-nonlinear-channel.md
+relation_list:
+- type: use
+  target_id: u337-e-plane-average-influence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/nonlinear-channel.md#定理-nc4能量谱尾与记忆
+  note: 采用 SI 完整平均影响平方和。
+- type: use
+  target_id: u337-e-optimal-microscopic-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/nonlinear-channel.md#定理-nc4能量谱尾与记忆
+  note: 采用 LS36 的 L² decoder 接近，只有定性率。
+- type: use
+  target_id: u337-e-macroscopic-nonlinear-plane
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/nonlinear-channel.md#定理-nc4能量谱尾与记忆
+  note: 采用 LS39 正余量。
+- type: assume
+  target_id: u337-h2-fixed-power-covariance-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/nonlinear-channel.md#定理-nc4能量谱尾与记忆
+  note: Only the stated H2-dependent consequence uses this assumption; any unconditional finite identity retains its stated scope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u3310-far-pair-retained-stress-gap
+kind: question
+title: The remaining far-pair retained stress bound is unproved
+claim: 'Under GT10, prove CS33 for the selected legitimate cutoff: limsup_{a↓0}Σ_γN_far^γ(s_{a,R};H_rec^ε)≤C_{f,g}|p|R^κ, κ<2Δ, with one constant for all sufficiently large fixed R. This pays the full two-field signed SCT shell. The uniform-source-family version separately requires limsup_a sup_K with common constants. For the selected cutoff CS29 makes this equivalent to the original-frame GT27-form estimate; neither version is proved.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#7-complete-signed-source-response-after-the-pair-removal
+topic_list:
+- ward
+relation_list:
+- type: refer
+  target_id: u3310-retained-stress-close-pair-removal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#7-complete-signed-source-response-after-the-pair-removal
+  note: CS29 and CS31–33 retain the complete profiles and natural mesh-first order.
+- type: refer
+  target_id: u3310-retained-gram-sct-bound-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#7-complete-signed-source-response-after-the-pair-removal
+  note: CS29 identifies the corresponding original-frame GT27-form estimate for its selected cutoff; the differently specified cutoff criteria are retained separately.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

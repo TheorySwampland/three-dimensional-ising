@@ -1,0 +1,17 @@
+id: defect-softened-seam-finite-exponential-budget
+kind: conclusion
+title: A finite-length exponential bound is uniform through both softened endpoints
+claim: For the actual homogeneous softened seam t∈[0,1], write Z_N,t=N^(−1/2)∑_(k=1)^N(X_k−m_t), K=K_IR, A=1+2π²K²/3, b_E=8K√(π²/3−1), and r_N=8K(2H_N−1)/√N. Whenever |λ|r_N<1, log μ_t exp(λZ_N,t)≤Aλ²+b_E²λ²/[2(1−λ²r_N²)], uniformly over the complete closed parameter interval. The endpoint patch uses stochastic order and the accepted determinant input, so both signs of λ remain controlled even for parameters approaching an endpoint faster than N^(−1/2). This is a finite-length energy estimate and does not identify intermediate seams as geometric translations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/softened-energy-fluctuation.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/softened-energy-fluctuation.md#verification-and-boundary
+  note: The recorded independent reviewer checked all 29 equations, both endpoint-patch signs, block constants and uniform exponential integrability.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

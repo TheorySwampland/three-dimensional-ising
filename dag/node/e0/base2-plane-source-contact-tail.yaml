@@ -1,0 +1,48 @@
+id: base2-plane-source-contact-tail
+kind: conclusion
+title: Plane-source contact lower tail
+claim: |-
+  The variance bound has an exact current-contact interpretation. More generally, let \(g\ge0\) be any nonzero source supported on the finite queried set \(\Pi\), and let \(V_g=C_H(g,g)>0\). Define its original current law by
+  \[
+  Q_g=\sum_{x,y\in\Pi}\frac{g_xg_yG_H(x,y)}{V_g}\,P_H^{xy,0},
+  \qquad
+  M_\Pi=|C_x\cap\Pi|,
+  \qquad
+  c_g=\frac{\sum_xg_x^2}{aV_g}.
+  \]
+  Zero-weight pairs are omitted. When \(x=y\), the parity source set is empty, both currents are sourceless, and \(x\) remains the marked root whose component is counted. Thus \(M_\Pi\ge1\) under this law. The [clearing identity, (1)--(3)](plane-vacuum-clearing.md#finite-clearing-identity), including the diagonal component-avoidance identity, and (66) yield
+  \[
+  \boxed{
+  \begin{aligned}
+  E_{Q_g}e^{-taM_\Pi}
+  &=\frac{E[V_g(A_t)]}{V_g}
+  \le\frac{c_g}{c_g+t},\\
+  Q_g(aM_\Pi\le\varepsilon)
+  &\le\frac{e c_g\varepsilon}{1+c_g\varepsilon},\\
+  E_{Q_g}(aM_\Pi)^{-r}
+  &\le\Gamma(1-r)c_g^r\qquad(0<r<1).
+  \end{aligned}}
+  \tag{69}
+  \]
+  The second line uses \(t=\varepsilon^{-1}\). For the third, integrate the first against \(t^{r-1}/\Gamma(r)\) on \((0,\infty)\); Tonelli and the beta integral apply to these nonnegative integrands. For \(g=p\) on the selected plane patch, \(c_g\asymp1\), so the lower-tail bound is \(C\varepsilon\), uniformly in the selected radius, and every displayed fractional reciprocal moment is uniformly bounded. No small-defect assumption is needed. The endpoint \(r=1\) is not included. This is the plane-source ordered-pair law, not a single-root vacuum law, a bulk-source law, or a law biased by bulk contacts.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#plane-source-tail-and-vanishing-ridge-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-rooted-profile-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08
+  note: 式 (66) 用 K drift 的 Riccati estimate。
+- type: use
+  target_id: base-current-clearing-gram
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#plane-source-tail-and-vanishing-ridge-2026-10-08
+  note: 采用 clearing identity 将 surviving source variance 转为 contact Laplace。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

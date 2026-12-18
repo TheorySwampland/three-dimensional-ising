@@ -1,0 +1,26 @@
+id: u332-l-original-susceptibility-fifth-occupation
+kind: conclusion
+title: The original susceptibility endpoint law has a uniform fifth occupation moment
+claim: 'For every 0<β<β_c, let χ=χ_β and let Q_Λ choose endpoint y with G_Λ(0,y)/χ_Λ(0), then sample independent actual currents (∅,0△y). For the complete positive-count root component N_Λ=|C_Λ|, E_(Q_Λ)(N_Λ/χ)⁵≤C₅, where C₅=(73368+259·10¹²)/16 (OF11). The constant-source application of the accepted finite F5 theorem uses w_i=1 and rates q_i=1/χ: χ_Λ(i)≤χ verifies q_iF_i≤w_i and ||G_Λ/χ||op≤1, while its true endpoint normalizer stays χ_Λ(0). Fixed-β joint endpoint/component total variation and bounded truncation give E_(Q_β)(N/χ)⁵≤C₅, uniformly in β and root (OF15). No infinite homogeneous spin source is introduced. This gives a fifth-moment upper bound, not convergence of the finite fifth moments; original ν=D_χQ restores the factor D_χ.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-fifth-occupation-moment.md#2-the-accepted-finite-input-and-its-constant-source-application
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-fifth-occupation-moment.md#3-actual-mixture-convergence-then-the-unbounded-fifth-moment
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-susceptibility-row-fifth-occupation-moment.md
+relation_list:
+- type: use
+  target_id: astra-l-fourth-tensor-order-fifth-current-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-fifth-occupation-moment.md#2-the-accepted-finite-input-and-its-constant-source-application
+  note: Applies F514 under all its finite source-adaptation and operator hypotheses; no new fifth-trace calculation.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-fifth-occupation-moment.md#3-actual-mixture-convergence-then-the-unbounded-fifth-moment
+  note: Uses its fixed-endpoint complete-component convergence, then the actual endpoint mixture.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

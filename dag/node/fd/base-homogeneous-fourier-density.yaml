@@ -1,0 +1,54 @@
+id: base-homogeneous-fourier-density
+kind: conclusion
+title: The Fourier density of a Lipschitz homogeneous covariance
+claim: |-
+  Let \(1<p<2\), put \(q=3-p\in(1,2)\), and let \(h:S^2\to\mathbb R\) be even and Lipschitz. Define the locally integrable tempered function
+
+  \[
+  C(x)=|x|^{-p}h(x/|x|),\qquad x\ne0.
+  \]
+
+  Use the Fourier convention \(\widehat C(k)=\int e^{-ik\cdot x}C(x)\,dx\), interpreted distributionally. For a unit vector \(\xi\), choose an orthonormal frame \(e_1,e_2\) of \(\xi^\perp\), and define
+
+  \[
+  A_\xi(t)=\int_0^{2\pi}
+  h\left(t\xi+\sqrt{1-t^2}(e_1\cos\varphi+e_2\sin\varphi)\right)\,d\varphi,
+  \qquad -1\leq t\leq1.
+  \tag{1}
+  \]
+
+  This quantity is independent of the frame. Then \(\widehat C\) is the locally integrable density
+
+  \[
+  \boxed{
+  \begin{aligned}
+  F(k)&=\Gamma(q)\cos(\pi q/2)|k|^{-q}\,
+  \mathcal A(k/|k|),\qquad k\ne0,\\
+  \mathcal A(\xi)&=
+  \int_{-1}^1 |t|^{-q}[A_\xi(t)-A_\xi(0)]\,dt
+  +\frac{2A_\xi(0)}{1-q}.
+  \end{aligned}}
+  \tag{2}
+  \]
+
+  The integral in (2) is absolutely convergent. The function \(F\) is continuous off zero, homogeneous of degree \(-q=p-3\), and satisfies
+
+  \[
+  |F(k)|\leq C_p\bigl(\|h\|_\infty+\operatorname{Lip}(h)\bigr)|k|^{p-3}.
+  \tag{3}
+  \]
+
+  If \(C\) is a positive-definite covariance distribution, then \(F(k)\geq0\) for every \(k\ne0\). The conclusion is about an actual density, with no additional spectral measure supported at the origin. Assume the exact critical fields c a^{3−Δ}Σσ_xf(ax), 1/2<Δ<1, have a nonzero full-limit covariance for every real Schwartz pair. Then p=2Δ gives G(x)≤C(1+|x|)^{−p}; the rescaled interpolants converge locally uniformly away from zero to a nonnegative locally Lipschitz homogeneous kernel C of degree −p, with no contact term. Its Fourier transform is an actual continuous nonnegative density off zero, homogeneous of degree p−3 and bounded by A|k|^{p−3}. No isotropy is assumed in this deduction; bubble divergence separately forces p≤3/2. A generic subsequential variance-normalized profile is not asserted homogeneous.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/homogeneous-spectral-density.md#fourier-statement
+- research/critical-3d-ising-conformal-limit/work/homogeneous-spectral-density.md#application-to-a-full-ising-covariance-limit
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/homogeneous-spectral-density.md#scope-and-review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

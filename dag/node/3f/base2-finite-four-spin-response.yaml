@@ -1,0 +1,41 @@
+id: base2-finite-four-spin-response
+kind: conclusion
+title: Finite four-spin inequality
+claim: |-
+  For the usual fourth Ursell function
+
+  \[
+  U_4(a,b,c,d)=\langle\sigma_a\sigma_b\sigma_c\sigma_d\rangle
+  -G_{ab}G_{cd}-G_{ac}G_{bd}-G_{ad}G_{bc},
+  \]
+
+  the finite response inequality is
+
+  \[
+  \boxed{
+  \begin{aligned}
+  0\le -U_4(a,b,c,d)\le{}&
+  G_{ab}(G_{ac}G_{ad}+G_{bc}G_{bd})\\
+  &+\sum_{\{u,v\}\in E}K_{uv}
+  (G_{cu}G_{du}+G_{cv}G_{dv})
+  \operatorname{Cov}(\sigma_a\sigma_b,\sigma_u\sigma_v).
+  \end{aligned}}
+  \tag{3}
+  \]
+
+  The coefficient of the symmetric unordered-edge sum is exactly one. An expression retaining just one arbitrarily designated endpoint of each unordered edge is not this inequality.
+
+  The statement holds on arbitrary finite free zero-field pair ferromagnets with finite nonnegative couplings, including repeated source positions. The local reconstruction keeps both entering orientations of every unordered edge, and its repeated-label source contraction is included. No torus-only global theorem is silently substituted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response.md#finite-four-spin-inequality
+- research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md#precise-statement
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-weighted-response-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: u335-gl-forest-gram-fee
+kind: conclusion
+title: Forests pay the shared Gram likelihood and initial fees at all strengths
+claim: On finite forests, the original Gram law satisfies E_Π₀[R_C²R_D²]≤1 at every real field. With qF≤w, the full DC retained fees remain bounded by 14, 28 and 36 after this shared-likelihood weight and after actual output averaging. The discounted Gram score integral is between zero and min(1,4t). These bounds concern initial increasing marks and a score integral; they do not pay the moving RP5 Hessian or extend to cyclic graphs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-likelihood-forest-payment.md#4-paid-joint-gram-and-score-costs-on-forests
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-likelihood-forest-payment.md
+relation_list:
+- type: use
+  target_id: u335-gl-forest-mark-domination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-likelihood-forest-payment.md#4-paid-joint-gram-and-score-costs-on-forests
+  note: GL19–21先在两组件依次应用GL18，保持Gram平方。
+- type: use
+  target_id: u335-dc-gram-covariance-fee
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-likelihood-forest-payment.md#4-paid-joint-gram-and-score-costs-on-forests
+  note: GL21在共享似然权重后传播DC5–7既有正费用。
+- type: use
+  target_id: u335-gl-joint-score-interface
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-likelihood-forest-payment.md#4-paid-joint-gram-and-score-costs-on-forests
+  note: GL22组合GL8–9与GL19支付折扣score积分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

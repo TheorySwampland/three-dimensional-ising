@@ -1,0 +1,29 @@
+id: defect-vanishing-thermal-shell
+kind: conclusion
+title: Vanishing thermal shell with fixed four-source loss
+claim: Fix four nonzero nonnegative smooth profiles with pairwise disjoint supports and unchanged normalization b_R. There is a bounded physical neighborhood avoiding all supports, with edge window |W_R|≤CR³, such that cooling its couplings to βc−s gives 0<Q_R(s)/Q_R(0)≤min{1,CR⁸e^(−γR𝔪(s))}. A deterministic nonincreasing staircase s_R↓0 gives Q_R(s_R)/Q_R(0)≤CR⁻⁴. The integrated relative response is at least 4log R−log C, and some t_R∈(0,s_R) has ℛ_R(t_R)/Q_R(0)≥(1−CR⁻⁴)/s_R→∞. No explicit power law for s_R or placement of this large response at the critical endpoint is provided; this is a relative response theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  note: clock四阶亏损coupling单调性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-localization.md#statement
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  note: source-star normalization取消原四权重。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+  note: 固定有限window的critical local tilt passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

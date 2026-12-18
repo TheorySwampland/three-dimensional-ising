@@ -1,0 +1,23 @@
+id: base-path-overlap-information
+kind: conclusion
+title: 自由路径与树上测地探针的绝对 overlap 信息界
+claim: 有限自由铁磁路径的任意非负探针及观测集，独立 Bernoulli 密度 s 满足 sbD<1 时，Var(E[M²|记录])≤8s²bD RD(0)/(1−s²bD²)，bD=BD−1。单顶点附任意铁磁分量且观测留在主路径时不变；有限树上探针限于一条测地线、观测可遍全树时，式(32)以 BD 替代 bD。不覆盖任意分支探针或连接不同主路径顶点的圈。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#the-absolute-estimate
+- research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#a-component-attached-at-one-vertex
+- research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#a-geodesic-probe-with-observations-throughout-a-tree
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/overlap-path-information.md#the-absolute-estimate
+  note: 偶信息与源似然的规范。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,30 @@
+id: base2-native-two-visit-obstruction
+kind: conclusion
+title: The two-site difference has a sign obstruction
+claim: |-
+  For vertices u,v, let `S_u,S_v` be their components in the same even parity graph. Applying (2) to the two singleton sets and their union gives the exact formula
+
+  \[
+  Q_w^{\mathrm{odd}}(u,v\in C)
+   =\mathbb E_H^{\mathrm{even}}
+   \frac{V_H-V_{H\setminus S_u}-V_{H\setminus S_v}
+               +V_{H\setminus(S_u\cup S_v)}}{V_H}.
+  \tag{4a}
+  \]
+
+  Its integrand need not be nonnegative. On a four-cycle with uniform `t=tanh K>0`, place unit source weights at opposite vertices a,b and query the other two vertices u,v. In the empty even parity configuration, `S_u={u}`, `S_v={v}`. The correlations of a,b in the full graph, either single-deleted graph, and the double-deleted graph are respectively `2t^2/(1+t^4)`, `t^2`, and zero. Thus the numerator in (4a) equals `-4t^6/(1+t^4)<0`. The only other even configuration is the full cycle, of weight `t^4`, where the numerator equals `V_H`. Averaging gives the positive answer `2t^4/[(1+t^4)V_H]`, also obtained by direct sourced-parity enumeration. Therefore the vacancy identity does not supply a pointwise positive mixed-deletion integrand or a submodularity argument for a sharper two-visit bound.
+
+  On a homogeneous path 0,…,L with fixed t=tanh K∈(0,1), source weights w₀=w_L=1 and zero elsewhere, distinct interior u,v satisfy q_u=q_v=q_uv=t^L/(1+t^L). Thus no graph-uniform constant can give q_uv≤C G_H(u,v)√(q_uq_v). This sparse-source path example does not exclude a sharper estimate with diffuse-source or critical cubic assumptions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#the-two-site-difference-has-a-sign-obstruction
+- research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#native-second-moment
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-capacity-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

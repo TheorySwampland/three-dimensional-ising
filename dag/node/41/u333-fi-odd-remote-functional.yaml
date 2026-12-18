@@ -1,0 +1,25 @@
+id: u333-fi-odd-remote-functional
+kind: conclusion
+title: A common remote-source response for every fixed local spin-odd observable
+claim: For a real fixed local spin-odd observable $F$, a common fixed anchor $x$ and every fixed odd $k$, the supremum over $|P|=k$ outside $\Lambda_m$ of $|\langle F\sigma_P\rangle_{\beta_c}^{\rm f}/\langle\sigma_x\sigma_P\rangle_{\beta_c}^{\rm f}-\ell(F)|$ tends to zero. This is an unconditional statement about the actual critical lattice. The functional is real linear, has $\ell(\sigma_z)=1$, and is translation invariant and invariant under the cubic lattice symmetries. It is a normalized remote-source response, not a probability state; its value on an odd linear combination may be positive, negative or zero. For odd monomials, (35a) gives $0<g_{A\triangle\{z\}}\le\ell(A)\le\sum_{a\in A}g_{A\setminus\{a\}}\le|A|$. For an even number of fixed local odd observables whose translated centers become mutually separated, (37a) gives the normalized correlation limit $\prod_j\ell(F_j)$, uniformly over that geometry, including a zero factor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#8-every-fixed-local-spin-odd-observable
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#theorem-4-uniform-odd-cluster-response
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-odd-cluster-source-channel.md
+relation_list:
+- type: use
+  target_id: u333-fi-odd-colored-iic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#theorem-4-uniform-odd-cluster-response
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-derivative-matching.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md#theorem-4-uniform-odd-cluster-response
+  note: 单远端源系数是已存在对象；本稿加强至任意固定奇数远源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

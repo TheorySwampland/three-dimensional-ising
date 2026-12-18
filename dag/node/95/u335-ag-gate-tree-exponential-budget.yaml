@@ -1,0 +1,22 @@
+id: u335-ag-gate-tree-exponential-budget
+kind: conclusion
+title: 固定抽稀核下的门束树指数预算
+claim: 固定 η∈(0,1)，将最终目标分量内全部奇边分量收缩。门束的准确开门概率为 1−(1−η)^m，根树连通成本 Λ_η 为其负对数之和。对最终记录内优化的成本 L_η=min_τ{T_all−T_τ+Λ_η(τ)/[2(1−η)]}，原未归一接受律满足 ∫{exp[2(1−η)(T_all−L_η)]−1}dμ≤r−r_η。树优化不改物理 law 或抽稀核；剩余树成本与全部 AD 消息仍在 AG19 的余项内。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-depth-response.md#4-内部门束根树与不受裸深度限制的接触
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-15.md#6-独立复核实际计算与错误记录
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-depth-review.md
+relation_list:
+- type: use
+  target_id: u335-nr-reserve-exponential-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-depth-response.md#3-一个固定抽稀核下的确定指数下界
+  note: 固定核的原 NR/AG5 指数 identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

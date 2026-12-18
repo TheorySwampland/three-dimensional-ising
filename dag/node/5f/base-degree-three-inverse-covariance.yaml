@@ -1,0 +1,47 @@
+id: base-degree-three-inverse-covariance
+kind: conclusion
+title: Degree-three diagnostic
+claim: |-
+  The first obstruction beyond the linear conditional mean can be stated exactly on an actual pairwise Ising graph. Let \(x\) have three neighbors \(n_1,n_2,n_3\), with positive couplings \(J_1,J_2,J_3\). Its conditional mean has the form
+
+  \[
+  m_x=\sum_{i=1}^3a_i\sigma_{n_i}-\gamma\sigma_{n_1}\sigma_{n_2}\sigma_{n_3},
+  \qquad \gamma>0,\quad a_i>\gamma.
+  \tag{26}
+  \]
+
+  Define the full one-leg fourth-cumulant vector and the conditional residual variance by
+
+  \[
+  T=-Q\,U_4(\mathord\cdot,n_1,n_2,n_3),\qquad
+  R=\mathbb E[1-m_x^2]>0.
+  \]
+
+  Conditional orthogonality and the definition of \(U_4\) in the three-source equivalence give the exact row identity
+
+  \[
+  \boxed{R Q_{x\mathord\cdot}
+  =e_x^{\mathsf T}
+  -\sum_{i=1}^3\bigl(a_i-\gamma G_{n_jn_k}\bigr)e_{n_i}^{\mathsf T}
+  -\gamma T^{\mathsf T},\qquad \{j,k\}=\{1,2,3\}\setminus\{i\}.}
+  \tag{28}
+  \]
+
+  Since \(a_i-\gamma G_{n_jn_k}\geq a_i-\gamma>0\), nonnegativity of this particular vector \(T\) would force every off-diagonal entry of the row \(Q_{x\mathord\cdot}\) to be nonpositive. Outside \(\{x,n_1,n_2,n_3\}\), the relation is exactly \(RQ_{xy}=-\gamma T_y\). This is an implication and an outside-neighborhood identity, not a converse for the whole row and not a proof of either general sign property. It explains why the proposed general one-leg inequality already entails nontrivial inverse-covariance information when the conditional mean ceases to be linear.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md#degree-three-diagnostic
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md#normalization-scope
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md#three-site-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md#degree-three-diagnostic
+  note: 使用单腿四阶累积量定义和条件正交。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u337-e-fk-spatial-rank
+kind: conclusion
+title: 普通 FK 空间条件协方差的多方向谱下界
+claim: 非负方差一 m≥80 探针，Σ_i<jρ_ij≤m/8 时，以概率≥3/4 条件 Gram Q 满足 trQ≥m/2、trQ²≤32m，至少 m/512 个本征值≥1/4；任何几何可测秩 k≤m/512 线性色压缩条件误差≥m/4。原临界态可在实 N≥Am、m=ℓ³、ℓ≥5 构造正 Gaussian 探针，和的 envelope K_m≤Cm⁴；不适用非线性编码或单标量秩。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md#1-result-and-distinction-from-a-cluster-count
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/spatial-compensation-review.md
+relation_list:
+- type: use
+  target_id: u337-e-fk-sign-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md#1-result-and-distinction-from-a-cluster-count
+  note: 空间 probe construction 采用既有 Gaussian packing 比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

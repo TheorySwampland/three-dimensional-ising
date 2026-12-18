@@ -1,0 +1,17 @@
+id: defect-torus-response-lower-bound-adoption
+kind: conclusion
+title: The torus response bound retains its volume normalization
+claim: 'The source audit adopts the Liu–Panis–Slade bound for nearest-neighbor Ising on T_r=(Z/rZ)^d, d≥1, r≥3, β>0: with I_r=∑_(x,y,z)|U₄(0,x,y,z)|, χ_r=∑_xG_r(0,x), B_r=∑_xG_r(0,x)² and χ′_r=∂_βχ_r, I_r≥(128d²)⁻¹min{βχ_r²χ′_r,(χ′_r)²/B_r}. The normalized uniform-magnetization interaction is g_r=I_r/(r^dχ_r²); in d=3 its lower bound is (1152)⁻¹min{βχ′_r/r³,(χ′_r/χ_r)²/(r³B_r)}. This is a finite periodic whole-torus theorem. The audit supplies no positive three-dimensional critical lower limit, torus-to-infinite-free comparison, or lower bound restricted to four separated smooth supports.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/bulk-nongaussian-literature.md#response-lower-bound-on-a-torus
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/bulk-nongaussian-literature.md#search-and-review
+  note: An independent source scan checked the published torus theorem’s statement and scope; the volume normalization is recorded as an algebraic check, not a new probabilistic lower estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

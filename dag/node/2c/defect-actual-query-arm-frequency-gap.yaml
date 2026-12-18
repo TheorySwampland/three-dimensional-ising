@@ -1,0 +1,26 @@
+id: defect-actual-query-arm-frequency-gap
+kind: question
+title: A lower arm-frequency estimate under the actual squared-bias law
+claim: The arm comparison specifies a sufficient contact-frequency target under the actual squared-bias law. The query-time measure \(\Pi\) weights by \(\alpha_t^2/\mathcal J\), assigns no mass to \(\alpha_t=0\), and yields \(\delta=(\mathcal J/q_{34})\mathbb E_\Pi(d_t/\alpha_t)\). The needed lower bound of order \(q_{34}/\log R\) for this particular average remains unproved. Spatial self-bias spread does not supply the required arm-frequency lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/endpoint-positive-exploration-integration-review.md#positive-exploration-certificate
+- research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+topic_list:
+- defect
+relation_list:
+- type: refer
+  target_id: defect-legal-query-arm-response
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+  note: 'Next estimate, paragraph 4: the source uses this result to delimit the remaining estimate.'
+- type: refer
+  target_id: defect-source-cluster-exploration-drift-information-sector
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/endpoint-positive-exploration-integration-review.md#positive-exploration-certificate
+  note: The review explicitly records the missing lower bound of order q34/log R for the squared-bias partner-response average.
+- type: refer
+  target_id: defect-source-query-spatial-spread
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/output/status.md#next-estimate
+  note: 'Next estimate, paragraph 4: the source uses this result to delimit the remaining estimate.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u337-pf-decoder-orthogonal-distance-gap
+kind: question
+title: A positive decoder-orthogonal channel distance
+claim: For the specified fixed positive bulk source and three separated positive probe blocks, prove liminf_{a↓0}D_a>0, where D_a=||(I−proj_{A_aZ_a})A_aN_a||_L²(ν_a). PF33 would then give the AF16 positive floor. The positive full-plane norm of N_a and the Bessel upper bound do not provide this lower bound; the trace contribution must remain controlled.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-014.md#5-证据如何改变后续投入
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: u337-pf-separated-reconstruction-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+  note: PF33 identifies this explicit sufficient distance target.
+- type: refer
+  target_id: u337-pf-trace-bulk-four-source-difference
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pin-frame.md#4-a-sufficient-original-model-reconstruction-mechanism
+  note: PF30 identifies the original densities whose cancellation must be controlled.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

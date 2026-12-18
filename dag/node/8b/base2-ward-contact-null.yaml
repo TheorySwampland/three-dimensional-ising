@@ -1,0 +1,63 @@
+id: base2-ward-contact-null
+kind: conclusion
+title: Field-change score is contact-null
+claim: |-
+  The Ward note defines, for a finite matrix \(M\),
+  \[
+   W_M=(M\phi)\cdot(C\phi-\tanh\phi)-\operatorname{tr}M,
+   \qquad EW_M=0,
+  \]
+  and proves
+  \[
+   E[W_MF]=E[(M\phi)\cdot\nabla_\phi F].
+   \tag{15}
+  \]
+  Thus
+  \[
+   \boxed{
+   E[W_MF]=0
+   \quad\text{if the }\phi\text{-support of }F
+   \text{ misses every nonzero row of }M.
+   }
+   \tag{16}
+  \]
+  This exact statement first holds for smooth cylinders and extends by \(L^2\) approximation when appropriate. For a physical spin cylinder \(F(\sigma)\) with disjoint support, apply (16) to \(\mathcal IF\); joint conditioning gives \(E[W_MF(\sigma)]=0\) as well.
+
+  Equation (16) does not set the finite-mesh reflected norm of the untruncated \(W_M\) to zero. Its reflected copy still contains the nonlocal kernel \(C\). To make a genuine positive-half vector, suppose that all nonzero rows and columns of \(M_a\) lie in a set \(U_a\) satisfying the size and gap requirements of (9), and that
+  \[
+   \sup_x\sum_y|(M_a)_{xy}|\le Ca^{-1}.
+   \tag{17}
+  \]
+
+  \[
+   \boxed{
+   0\le\|V_a^+\|_{\mathrm{OS}}^2
+   =E[(\Theta V_a^+)(V_a^+-W_{M_a})]
+   \le Ca^{-8}q^{g_a}\longrightarrow0.
+   }
+   \tag{19}
+  \]
+  This is a contact-null limit after explicit localization, with its mesh polynomial retained. It is not an exact finite-mesh nullity assertion for the quasi-local raw score.
+
+  The field-change Ward score therefore cannot itself supply the nonzero bounded functional required by the stress certificate on separated physical pair states. A nontrivial stress insertion would have to be extracted before the conserved-divergence/contact combination is taken. Equation (19) does not exclude such an extraction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#field-change-score-is-contact-null
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-ward.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/auxiliary-reflection-response.md#field-change-score-is-contact-null
+  note: 采用完整 Ward 得分与积分分部
+- type: rule_out
+  target_id: base2-gap-plane-tensor-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#next-investigation
+  note: 'Next investigation, final paragraph: the localized field-change score is a vanishing vector in the plane reflection space, so its exact integration-by-parts identity alone cannot supply the required nonzero witness.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

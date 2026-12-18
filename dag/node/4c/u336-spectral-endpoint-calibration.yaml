@@ -1,0 +1,21 @@
+id: u336-spectral-endpoint-calibration
+kind: conclusion
+title: Reflection-positive endpoint covariance and bounded-spin calibration
+claim: The normalized discrete fractional Green covariance with Fourier density λ(k)^(−3/4) is strictly positive definite, entrywise positive, translation invariant, cubic symmetric and coordinate site/bond reflection positive. It satisfies the specified MMS, Fourier and infrared bounds, with K(x)=A|x|^(−3/2)+O(|x|^(−7/2)), χ_K(R) comparable to R^(3/2), B_K(R) comparable to log(2+R), and F_n(K) comparable to one. A stationary associated bounded-spin extension has full finite-configuration support and the stated corresponding orders. Neither construction is identified with a nearest-neighbor Ising Gibbs law, the full GKS hierarchy or switching structure.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-spectral-endpoint.md#1-statement-and-scope
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-spatial-spectral-endpoint-review.md
+relation_list:
+- type: refer
+  target_id: u336-reflected-flux-growth-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-spectral-endpoint.md
+  note: 采用 RF2 的同一有向内部边通量作校准，而非证明实际 Ising 条件失败。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

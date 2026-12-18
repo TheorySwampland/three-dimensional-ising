@@ -1,0 +1,21 @@
+id: defect-weighted-whole-plane-transport
+kind: conclusion
+title: One coupling of the complete physical plane
+claim: For the homogeneous endpoint laws, let \(\Omega(v)=\tfrac12\sum_{a,b}\min(v_a,v_b)[M_{\mathbf1}(a,b)-M_{\mathbf0}(a,b)]\). If \(\Omega(v)<\infty\), one coupling of the full physical-plane laws satisfies \(\mathbb E d_v\le\Omega(v)\), preserving ordered plane allocations while coupling all physical orientations. The same construction applies to ordered selected-row profiles. For \(v_{\zeta,p}(r,x)=e^{-\zeta r}[1+\log(1+|x|)]^{-p}\), \(\zeta>0,p>1\), total weight is infinite but the expected weighted disagreement is finite; each fixed-depth strip has discrepancy count \(o((\log L)^p)\) almost surely and in mean. This is not a claim of an infinite Gibbs likelihood.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md#one-coupling-of-the-complete-plane
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/weighted-whole-plane-transport-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md#one-coupling-of-the-complete-plane
+  note: 沿用真实 physical color majority/root 与 cross-pair telescope。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

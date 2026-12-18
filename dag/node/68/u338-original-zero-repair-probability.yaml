@@ -1,0 +1,26 @@
+id: u338-original-zero-repair-probability
+kind: conclusion
+title: The actual Gaussian zero-global-repair atom has order Γ_N⁻¹
+claim: For a source positive on V(K), the true independent q_K⊗φ_H experiment has zero global repair probability at most exp[−λ₀b(K)], λ₀=(1−p)⁵[t⁴/(1+t⁴)]/27 (FI14–15). For the original variance-normalized Gaussian and unchanged history/vacuum/fresh-FK law J_N, d₋/Γ_N≤J_N(G_N=0)≤min{1,C/Γ_N} for the stated fixed positive constants (FI23). Thus strict positive cost has probability tending to one and the zero atom is O(N^(−4/3)) at all real scales (FI24). This gives no fixed positive cost threshold or positive normalized mean; source masks with zeros do not inherit the claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#7-sharp-order-of-the-actual-zero-global-cost-probability
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#4-actual-q-weighted-parity-and-zero-cost-probabilities
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-fresh-parity-rank-and-tail-calibration-batch-47.md
+relation_list:
+- type: use
+  target_id: u338-fresh-parity-rank-lower-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#7-sharp-order-of-the-actual-zero-global-cost-probability
+  note: Averages FI14 using the finite-K exponential rank estimate and the original interface tail.
+- type: use
+  target_id: u338-fresh-parity-rank-zero-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fresh-parity-rank-and-tail-calibration-batch-47.md#7-sharp-order-of-the-actual-zero-global-cost-probability
+  note: Uses QF45’s zero-cost equivalence, valid for the strictly positive original Gaussian.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

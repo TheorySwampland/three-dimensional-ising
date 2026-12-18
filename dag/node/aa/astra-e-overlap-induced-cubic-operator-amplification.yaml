@@ -1,0 +1,25 @@
+id: astra-e-overlap-induced-cubic-operator-amplification
+kind: conclusion
+title: The strict amplification has an explicit finite induced cubic realization
+claim: The source constructs an induced cubic nearest-neighbor graph with 129520 vertices, 130260 edges and 40 observed terminals. Weak edges have tanh J=9/400, strong edges have finite coupling 131140, and only the terminals receive tanh h=4/25. Contracting its strong forest yields K₄₀; the analytic error bound gives ||C_h^cubic||−||C₀^cubic||>11/1000. This is a free nonuniform finite graph, not a homogeneous critical box.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#2-an-explicit-induced-cubic-graph-with-the-same-strict-failure
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#4-verification-and-evidence
+  note: Exact integer occupancy sums, independent small spin-pair enumeration, complete induced cubic graph/forest/contraction checks and analytic bounded-error transfer; floating searches supply no certificate.
+relation_list:
+- type: use
+  target_id: astra-e-overlap-sharp-operator-amplification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#2-an-explicit-induced-cubic-graph-with-the-same-strict-failure
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#3-what-this-does-and-does-not-rule-out
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-operator-amplification.md#2-an-explicit-induced-cubic-graph-with-the-same-strict-failure
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u332-l-fk-completion-laplace-interface
+kind: conclusion
+title: 原 FK 根质量 confinement 的补全 Laplace 接口
+claim: 原临界自由态上，实际补全成本 L_A(K) 为直接 K 到外界边费加 genuine coupling interpolation 的非负相关差积分。对每个实 R、T≥16R，继承 BS 得 δ_{R,T}≤CR/T；原无限根质量 confinement 恰为 (1−δ)E_{ν_free}e^{−L_T}。同一固定外比的正有界成本分位数足够，而小 covariance loss 本身不支付该 Laplace 因子。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md#5-the-actual-boundary-response-cost
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md#7-what-the-published-bs-proof-pays-for-every-real-radius
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md#8-the-actual-free-mass-bias-and-its-unpaid-laplace-factor
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fk-root-mass-boundary-remainder.md
+relation_list:
+- type: use
+  target_id: u332-l-fk-root-boundary-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md#5-the-actual-boundary-response-cost
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/boundary-scale.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md#5-the-actual-boundary-response-cost
+  note: 采用 BS11、16–17 真实 free-boundary reflected-image 与全尺度 susceptibility 界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

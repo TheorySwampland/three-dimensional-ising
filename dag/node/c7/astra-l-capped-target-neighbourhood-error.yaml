@@ -1,0 +1,27 @@
+id: astra-l-capped-target-neighbourhood-error
+kind: conclusion
+title: The completed cap pays the target-neighbourhood error
+claim: Pull CD’s original completed density cap back to the full generating-current sample. For the unchanged test-disconnection mean I_R and its restriction I_R^far(L), CGN8 gives 0≤I_R−I_R^far(L)≤min{M_R,Λb_R(L)}, where b_R(L)=min{1,2(2L+3)³q_*}≤min{1,16(2L+3)³δ_R}. At the existing radius L_δ=⌊γlog(1/δ_R)/(12|log t|)⌋, γ=α+θ/2>0 and Λ_R=δ_R^−θ, 0<θ<1, CGN9 gives error O(δ_R^(1−θ)log³(1/δ_R))=o(1). This upper error needs neither H nor IP-H. The inherited positive lower comparison retains its separate original H/IP-H and positive n_A premises.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-capped-target-neighbourhood-error.md#3-apply-the-cap-to-the-unchanged-target-neighbourhood-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-capped-target-neighbourhood-error.md#4-the-existing-radius-gives-a-vanishing-error-without-ip-h
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p47-capped-localization-and-source-hit.md
+  note: CGN1–CGN11 only; no theorem from the separate QP review subject is imported.
+relation_list:
+- type: use
+  target_id: u333-o-completed-mismatch-density-cap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-capped-target-neighbourhood-error.md#2-pull-back-the-completed-cap-before-using-a-full-current-event
+  note: CGN applies CD9–11 to full-current measurable future scores.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-capped-target-neighbourhood-error.md#3-apply-the-cap-to-the-unchanged-target-neighbourhood-error
+  note: GN8–9 supplies the original target-neighbourhood probability.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

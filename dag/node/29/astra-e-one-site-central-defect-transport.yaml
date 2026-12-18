@@ -1,0 +1,21 @@
+id: astra-e-one-site-central-defect-transport
+kind: conclusion
+title: Exact one-site magnetic transport retains central cumulants
+claim: Add a field h at one site x to the original zero-field state and put s=tanh²h. Then D_{he_x}=D−4sF_xD_x+6s²F_x⁴ and Var_{he_x}M=V−sF_x². With L(s)=(1−s)(1−3s) for s≤2/3 and L(s)=−1/3 thereafter, L(s)D≤D_{he_x}≤D and |D_{he_x}|≤D. The one-spin example makes the first lower bound sharp and prevents extending guaranteed nonnegative D_h beyond s=1/3. D_h is the negative central fourth cumulant.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md#5-exact-and-sharp-one-site-magnetic-transport
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md#8-verification-and-source-boundary
+  note: Finite exact fixed-pair slices, source contractions, hidden pins, ghost-spin matrix GHS, central one-site cumulants, and magnetic Wasserstein budgets; signed-field, pair-flattening, and iteration failures are explicit controls.
+relation_list:
+- type: use
+  target_id: astra-e-hidden-pin-fourth-defect-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md#5-exact-and-sharp-one-site-magnetic-transport
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

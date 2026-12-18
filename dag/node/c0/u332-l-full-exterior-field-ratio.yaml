@@ -1,0 +1,23 @@
+id: u332-l-full-exterior-field-ratio
+kind: conclusion
+title: 完整与外部场规范比的方差损失上界
+claim: 有限零场铁磁图、非负源 f 与上界 V_H(f)≤𝒱 下，若真实正场 b≥tf，在正确原/洞规范下外部比 D≤1−(t²/2)e^{−t²𝒱/2}d，完整比 R≤1−同系数·Δ；平方比可用 c₀=2−e^{-1} 的线性界。外部损失只计幸存对，完整损失还含所有触洞有序对，二者不能混同。固定次临界完整 positive current passage 保留全 Gaussian。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md#1-finite-conventions-and-two-different-deletion-losses
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md#3-a-positive-coefficient-estimate-without-the-activity-loss
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md#5-complete-component-convergence-at-fixed-subcritical-parameters
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-exterior-field-normalizer-loss-and-subcritical-response.md
+relation_list:
+- type: use
+  target_id: u332-l-zero-field-complete-component-field-ratio
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md#1-finite-conventions-and-two-different-deletion-losses
+  note: 采用 ZCC/HP/CL/NW 已有 actual complete-component identity 的来源；新稿不是缺失旧 EFN299 的字节恢复。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

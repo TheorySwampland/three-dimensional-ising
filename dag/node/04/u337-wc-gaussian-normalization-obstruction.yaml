@@ -1,0 +1,22 @@
+id: u337-wc-gaussian-normalization-obstruction
+kind: conclusion
+title: A Gaussian benchmark separates normalization from experiment convergence
+claim: For independent Gaussian coordinates with variances 1+λr_j, r_j=j^(−(1−Δ)), λ>0 and 1/2≤Δ<1, the affinity with unit-variance coordinates is Π_{j≤N}[2√(1+λr_j)/(2+λr_j)]^(1/2)→0, so finite-coordinate TV tends to one although both laws are Gaussian. The centered log-likelihood quadratic series has variance (1/2)Σ[λr_j/(1+λr_j)]² and is not L²-Cauchy. A deterministic determinant counterterm cannot change that variance or the normalized affinities. This is an auxiliary calculation, not an Ising spectral theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#a-precise-gaussian-normalization-benchmark
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC50–WC51; auxiliary Gaussian coordinate laws.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#10-contribution-to-the-original-task-and-remaining-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#a-precise-gaussian-normalization-benchmark
+  note: Rules out using a scalar vacuum normalization alone as a source-experiment convergence argument; it does not rule out an experiment with its appropriate limiting law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

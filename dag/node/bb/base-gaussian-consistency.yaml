@@ -1,0 +1,32 @@
+id: base-gaussian-consistency
+kind: conclusion
+title: Gaussian consistency of the Riesz covariance
+claim: |-
+  Fix any \(\Delta\in(1/2,1)\) and set \(\alpha=3/2-\Delta\in(1/2,1)\). Define
+
+  \[
+   Q_\Delta(f,g)=\iint\overline{f(x)}g(y)|x-y|^{-2\Delta}\,dx\,dy.
+  \]
+
+  With Fourier convention \(\widehat f(p)=\int e^{-ip\cdot x}f(x)\,dx\), the Riesz transform identity gives
+
+  \[
+   Q_\Delta(f,g)=\frac{A_\Delta}{(2\pi)^3}
+   \int\overline{\widehat f(p)}\widehat g(p)(p^2)^{-\alpha}\,dp,
+   \qquad
+   A_\Delta=2^{3-2\Delta}\pi^{3/2}
+   \frac{\Gamma(3/2-\Delta)}{\Gamma(\Delta)}>0.
+  \]
+
+  and Fourier transforming the Gaussian, then changing variables to \(|p|^2/(4t)\). The calculation holds distributionally, including at \(p=0\). The spectral density is locally integrable there because \(2\alpha<3\), and Schwartz decay controls infinity. Thus \(Q_\Delta\) is continuous and positive. Its Gaussian characteristic functional \(\exp[-Q_\Delta(f,f)/2]\) defines a centered real Gaussian random tempered distribution \(G_\Delta\). The centered Riesz Gaussian construction has polynomial reflection positivity, a fixed-Schwartz-seminorm factorial moment bound, polynomial clustering, smooth separated Wick kernels and the full requested finite-domain Möbius covariance. Thus all these continuum conditions at any 1/2<Δ<1 are compatible with a Gaussian law. The construction is not asserted to arise as the prescribed critical Ising limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/formulation-audit.md#gaussian-consistency-check
+- research/critical-3d-ising-conformal-limit/work/non-gaussian-route.md#gaussian-countercheck
+- research/critical-3d-ising-conformal-limit/work/formulation-audit.md#reflection-positivity
+- research/critical-3d-ising-conformal-limit/work/formulation-audit.md#moment-regularity-and-clustering
+topic_list:
+- obstruction
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

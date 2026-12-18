@@ -1,0 +1,17 @@
+id: astra-e-parity-cycle-orbit-common-edge-background
+kind: conclusion
+title: Source-preserving local cycle toggles force a common-edge background
+claim: For edge-disjoint simple cycles C_j and distinguished edges e_j, conditioning a sourced parity law on its cycle-toggle orbit gives independent coordinates with odd probabilities at least p_j=∏_(e∈C_j)tanh K_e/[1+∏_(e∈C_j)tanh K_e]. Two independently sourced parity laws therefore have common-edge count stochastically dominating independent Bernoulli(p_j²). On a homogeneous L-cube, m_L=L⌊L/2⌋² plaquettes give P(Z_L<πm_L/2)≤e^(−πm_L/8), π=(t⁴/(1+t⁴))², for every source and positive-weight endpoint pair. The edges need not belong to marked components.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/rooted-parity-corridors.md#2-why-counting-all-common-odd-edges-is-not-a-source-meeting-witness
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/rooted-parity-corridors.md#5-checks-provenance-and-self-review
+  note: Source reports exact spin/current/parity reconstruction, all optional configurations, source normalization, affine-cycle orbits and raw link-color fibers; all-size cubic bounds are written algebra. No independent-agent or formal certification, and the old bundled allocation theorem is not reaudited.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

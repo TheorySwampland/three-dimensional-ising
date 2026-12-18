@@ -1,0 +1,29 @@
+id: defect-positive-parity-source
+kind: conclusion
+title: A common positive parity kernel for the original source response
+claim: |-
+  The common parity of two independent vacuum clock copies is the product parity of four independent Ising replicas. On each finite-volume parity fiber, the Gram kernel gives \(0\le P_q,R_{q,e}\le1\). Averaging with the original four-source weights yields \(\bar c_R=\mathbb E_{\pi_J}P_R\), \(\operatorname{Cov}^{\mathrm{clk}}_J(f_q,g_e)=2\mathbb E_{\pi_J}R_{q,e}\), and \(\partial_{J_e}\log D_R=4\mathbb E_{\pi_J}R_{R,e}/\bar c_R\). The copies are generally dependent after conditioning; the Gram series is summed before division by its strictly positive fiber normalizer.
+
+  The positive parity tilt μ_(R,J)=(P_R/c̄_R)π_J retains the four prescribed profiles, every original source weight and the physical deficit. At the critical endpoint its source entropy is at most 6log R+C. Finite-window cooling has e^(−D_cm|u−v|)≤dμ_(R,u)/dμ_(R,v)≤e^(D_cm|u−v|), uniformly in outer volume; these bounds pass to the full parity sigma-field at fixed R,W,u. The cooled entropy still contains L_R(u)=log[D_R(0)/D_R(u)]. The thermal derivative (18) also retains E_μ[−∂_u log P_R], with no sign asserted for that conditional-kernel contribution.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md#common-parity-kernel
+- research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md#original-source
+- research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md#positive-source-law-and-entropy
+- research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md#finite-cooling-likelihood
+- research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md#thermal-energy-interface
+- research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md#critical-construction-and-review
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/charged-cut-parity-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md#four-source-normalization
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/charged-cut-parity-response.md
+  note: 关键熵上界采用原 c_R≥cR^{-6}。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u3310-retained-odd-cycle
+kind: conclusion
+title: 真实奇子格循环的完整源输运
+claim: 仅移动原奇自旋的步长二循环保留准确log-cosh RN作用。RT27–29按8a²归一化实现Ξ的无散度平流，特征误差O(b_a²a⁻³+|b_a|a⁻¹ᐟ²)，多项式需M；与原两色循环完整特征响应等价。RT31–32两缺陷给平坦源下Ψ真实O(|b_a|)变化，排除把非线性条件均值逐循环保守处理，未否定宏观抵消。 固定多项式版本的明确误差为 O(a²+b_a²a⁻³)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-transport-response.md#6-已支付该真实奇循环的全部特征源碰撞
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-retained-transport-response.md
+relation_list:
+- type: use
+  target_id: u3310-odd-field-linearization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-transport-response.md
+  note: RT27–30先经RT13/16把真实标量传到Ξ。
+- type: use
+  target_id: u3310-retained-ward-characteristic
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-transport-response.md
+  note: RT30采用RW25–26原响应比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

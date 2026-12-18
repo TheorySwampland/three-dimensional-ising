@@ -1,0 +1,26 @@
+id: u336-ee-complete-even-certificate
+kind: conclusion
+title: 完整偶后验与实际局域通道亏损证书
+claim: EE6–10、EE24–27：原 product overlap 观察在行和ρ<1、trace L<2(1−ρ²)log2 下，偶源平方后验方差≤K_e a A_e，完整 δ_Y=J−V_m 满足0≤δ_Y≤δ且 δ_Y/A_e=1+O(a)。ρ=1/4、L=1/8 时δ_Y≥3A_e/4，包括硬记录。结论依实际 posterior FKG；任意非局域压缩或 source-current history 不自动包含。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-even-posterior-certificate.md#2-original-experiment-and-explicit-constant
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch17-review-even-posterior.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-even-posterior-certificate.md
+  note: §6 明确采用实际 allocation source 的相反单调性、lattice condition 与 deficit identity。
+- type: use
+  target_id: u336-ho-separated-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-even-posterior-certificate.md
+  note: §3–5 保留 HO 的原观察多项式与匹配级数，扩张能量界行和范围而不扩张 HO 函数误差范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

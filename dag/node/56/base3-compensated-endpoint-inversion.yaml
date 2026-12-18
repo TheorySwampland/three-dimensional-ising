@@ -1,0 +1,22 @@
+id: base3-compensated-endpoint-inversion
+kind: conclusion
+title: The limitation of endpoint inversion
+claim: At complete cooling, r_ind=2Σ_xw_x⁴/V₀² and b=q. Endpoint inversion gives D₀≥q⁴D_*√((3−D_*)/3), but that lower-bound expression is at most r_ind√((3−d_ind)/3)≤r_ind. It never improves the diagonal floor D₀≥r_ind. The surviving improved statement is intermediate-time transfer, with Gaussian preservation up to t_N=o(D_{N,0}^(−1/4)); full cooling takes order q_N^(−1). For the original critical source, limsup χ_N/N^(3/2)≥c>0 and limsup g_N≥c_f>0. Consequently the changed fully cooled endpoint has a positive deficit floor along some unbounded scale sequence. This is neither an all-scale endpoint floor nor an original-law deficit floor.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#what-endpoint-inversion-actually-proves
+- research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#which-endpoint-regime-is-known-for-the-original-critical-source
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: base3-compensated-endpoint-polynomial
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#what-endpoint-inversion-actually-proves
+  note: 将 scalar invariant 应用于独立基底。
+- type: use
+  target_id: base3-compensated-endpoint-profile
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/compensated-endpoint.md#what-endpoint-inversion-actually-proves
+  note: 使用端点分类与实际 g_N 的 limsup 信息。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u333-fa-fixed-coupling-likelihood-inflation
+kind: conclusion
+title: 固定耦合梳形图上的单分量指数似然放大
+claim: 在 n=2m 个 backbone 点各接一个 leaf 的有限 free 梳形图，固定 J_p,J_l>0、最大度3，取 C 为 backbone、A 为全部 leaves，ρ=tanh J_p·tanh²J_l。CL22 给 E[(r_C^A)²]/a_C²=1+χ²(μ_A^{∖C}‖μ_A)≥(1−ρ²)^{−m}；完整 leaf erasure 输出的因子也有 CL24 的乘积下界。CL25 将它实现为固定 β_c 的有限 cubic 诱导图。它排除逐分量大小无关常数替代；并非总体 CL8?、原完整临界无限态或预测损失正下界的反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md#5-固定耦合最大度-3-的指数似然放大
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-current-likelihood-and-erasure-budget.md
+relation_list:
+- type: rule_out
+  target_id: u333-fa-conditional-hit-comparison-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md#5-固定耦合最大度-3-的指数似然放大
+  note: Replacing each surviving component’s relative likelihood inflation by a graph-size-independent constant; aggregate CL8? is not refuted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

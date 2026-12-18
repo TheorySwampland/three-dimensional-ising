@@ -1,0 +1,26 @@
+id: u3310-isolated-ri-trajectory-loss-interface
+kind: conclusion
+title: 真实有限迹损失的单轨迹积分与两分支下界
+claim: 记 K_R(ω*) 为原 RI 轨迹的有限盒内迹，J_R(D,ω*)=V_D−V_(D−K_R(ω*))≥0。条件于整个过去，孤立成功轨迹事件上的损失满足 E[1_Eiso J_R|F_past]=e^(−λ_R)u∫_(T_D)J_R(D,ω*)ν(dω*)。原 level α/R 分成 θ=α/2 的两段，令 H={L_D≤ε₀V_R}，则 E d_fin/V_R≥ε₀P(H^c)+E[1_H e^(−λ_R)(u/V_R)∫_(T_D)J_Rν]−2(1−e^(−α/(γR)))。端点费用只在原未条件化总期望中控制；尚未证明单轨迹积分达到 V_R 量级。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#3-可用于真实损失的单轨迹积分
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#4-进展的准确边界
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/isolated-ri-trajectory-leading-witness.md#5-an-exact-single-trajectory-integral-for-actual-full-loss
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#4-进展的准确边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/continuation-after-batch-55.md#本次已发布的自然研究批次
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/isolated-ri-trajectory-leading-witness-independent-review.md
+  note: 第54批真实 full-loss 积分与两分支下界；没有宏观正下界。
+relation_list:
+- type: use
+  target_id: u3310-isolated-ri-trajectory-leading-event
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-54.md#3-可用于真实损失的单轨迹积分
+  note: 在 E_iso 上有限盒内迹包含于真实新增量，随后使用单点 Poisson 积分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

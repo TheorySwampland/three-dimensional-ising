@@ -1,0 +1,25 @@
+id: u337-m-smooth-intersection-realization
+kind: conclusion
+title: 独立光滑比较的交会保持三维样本支撑
+claim: 上述 heat 源测度取明确独立乘积、1/2<Delta<3/4 时，MCI 交会就是样本光滑密度乘积，质量每样本正有限、支撑维数 3、样本能量阈值 3；其完整一二阶交会强度匹配 MCI，平均能量阈值仍为 3−4Delta。随机除以质量不保留已算出的平均能量公式，也不提供实际物理 q/t 几何的独立解释。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#6-independent-sampling-and-identification-of-the-mci-intersection
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#7-the-intersections-sample-energies-and-exact-mean-threshold
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-marked-intensity-smooth-realization.md
+relation_list:
+- type: use
+  target_id: u337-m-smooth-intensity-realization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#6-independent-sampling-and-identification-of-the-mci-intersection
+- type: use
+  target_id: u337-m-compact-intersection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-intensity-smooth-realization.md#6-independent-sampling-and-identification-of-the-mci-intersection
+  note: 只调用 MCI11–23 一般分析引理，不调用 Ising 子列选择。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

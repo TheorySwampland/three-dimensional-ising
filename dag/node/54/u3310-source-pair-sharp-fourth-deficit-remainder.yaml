@@ -1,0 +1,22 @@
+id: u3310-source-pair-sharp-fourth-deficit-remainder
+kind: conclusion
+title: The source-pair fourth deficit with the sharp collision remainder
+claim: Under SP12 on the original mesh set A⊂(0,1/4], let q_a=a³/|b_a| and assume the one-bump second-moment bound M for the fixed nonnegative Schwartz bump ρ≥1 on [−2,2]³. For one nonnegative test g with W(g)<∞, set C_a=μ[Φ_a(g)²], δ_a(g)=3C_a²−μ[Φ_a(g)⁴], and use the original source-pair history probability ν_a when C_a>0. Then δ_a(g)=3C_a E_νa[C_a−μ_KH(Φ_a(g)²)]+ε_a, with 0≤ε_a≤48M³q_a²W(g)⁴+96M²a³W(g²)W(g)² (SP21). If C_a=0 every term is zero, without defining a normalized ν_a. No lower bound on C_a is needed for this unnormalized identity. The collision term retains W(g²)W(g)², separately from the later PV restatement using the coarser W(g)⁴ bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#5-physical-source-sums-and-the-integrated-hit-bound
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md
+  note: The SP v2 complete review covers SP21 with its sharp collision factor and zero-variance convention; the separate PV review is not an additional review of this sharper source bound.
+relation_list:
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#5-physical-source-sums-and-the-integrated-hit-bound
+  note: SP12 explicitly retains the original-mesh M0/DS1 bump premise as unproved.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: base-sparse-hole-response
+kind: conclusion
+title: Mixed finite-difference bound for sparse deletion
+claim: Let A⊂V\{x,y} be an independent vertex set, δ(D)=G_V(x,y)−G_(V\D)(x,y), and δ_u the single-hole deficit. For D⊂A, δ(D)≥Σ_(u∈D)δ_u−Σ_({u,v}⊂D)K_uv, where K_uv=144β²(tanh β)^(−4)G_V(u,v)[G_V(x,u)G_V(y,v)+G_V(x,v)G_V(y,u)]. No sign for the mixed finite difference is asserted. On a finite uniform-coupling free graph of maximum degree six, a genuine single-hole loss δ_u satisfies (β/6)Σ_(e∋u)R_e≤δ_u≤βe^(12β)Σ_(e∋u)R_e, where R_e=Cov(σ_xσ_y,σ_e) in the original graph. Bernoulli deletion of an independent vertex set therefore gives a first-order actual single-hole loss with the displayed second-order interaction correction; no fourth-cumulant coupling monotonicity is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#mixed-finite-difference
+- research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#full-domain-single-hole-response
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#remaining-response-and-fk-event
+relation_list:
+- type: use
+  target_id: base-current-hessian-bound
+  evidence_location: research/critical-3d-ising-conformal-limit/work/sparse-deletion.md#mixed-finite-difference
+  note: 采用八链 mixed Hessian 上界及非正同边导数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

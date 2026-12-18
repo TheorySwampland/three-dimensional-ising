@@ -1,0 +1,51 @@
+id: base-off-diagonal-full-limit-criterion
+kind: conclusion
+title: Off-diagonal convergence implies the full smeared limit
+claim: |-
+  Here is a concrete sufficient condition that also removes the contact-term issue. Suppose there are \(\Delta\in(1/2,1)\), \(c>0\), and \(C<\infty\) such that
+
+  \[
+  G(x)\le C(1+|x|)^{-2\Delta}\quad(x\in\mathbb Z^3),
+  \tag{15}
+  \]
+
+  and, for each \(n\) and every tuple of distinct continuum points,
+
+  \[
+  c^n a^{-n\Delta}\mathbb E\prod_{j=1}^n
+  \sigma_{\lfloor z_j/a\rfloor}\longrightarrow S_n(z_1,\ldots,z_n).
+  \tag{16}
+  \]
+
+  The floor is coordinatewise. Require \(S_2(z,w)=|z-w|^{-2\Delta}\). These are hypotheses, not established properties of the three-dimensional model. In particular, (15) uses the same unknown exponent as the intended normalization; a weaker upper bound with another exponent is not a substitute.
+
+  The case \(n=2\) bounds \(\mathbb E\Phi_a(\psi)^2\), so the compactness theorem applies with \(b_a=c a^{3-\Delta}\). All moments now have unique limits; determinacy proves full \(\mathcal S'\) convergence and every moment clause in the problem. The normalized power covariance and association give clustering by the preceding argument.
+
+  If the functions in (16) are additionally smooth off the diagonal and obey the problem's Möbius identities, those pointwise requirements are satisfied as stated, on precisely the allowed finite-image domains. Rotation invariance of these functions extends to their distributions by (17)–(19), providing the missing Euclidean axiom. Smoothness and Möbius identities do not follow merely from the dominated-convergence argument.
+
+  For non-Gaussianity, a sufficient additional condition is a real Schwartz \(f\) with
+
+  \[
+  \int S_4(\mathbf z)\prod_{j=1}^4f(z_j)\,d\mathbf z
+  -3\left[\iint |z-w|^{-2\Delta}f(z)f(w)\,dz\,dw\right]^2\ne0.
+  \tag{20}
+  \]
+
+  Moment convergence makes (20) the fourth cumulant of \(\Phi(f)\), so it proves the exact non-Gaussian criterion requested. Nonzero variance alone proves only that the field is nontrivial.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/compactness-route.md#off-diagonal-convergence-route
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/compactness-route.md#status-and-verification-boundary
+relation_list:
+- type: use
+  target_id: base-one-test-compactness
+  evidence_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md#off-diagonal-convergence-route
+  note: 由二阶界得紧性，再用全矩唯一性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

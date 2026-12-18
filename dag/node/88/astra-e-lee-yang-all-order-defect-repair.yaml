@@ -1,0 +1,18 @@
+id: astra-e-lee-yang-all-order-defect-repair
+kind: conclusion
+title: Lee–Yang factorization gives the repaired all-order fourth-defect bound
+claim: For a bounded symmetric real X with entire MGF having only imaginary zeros, let v=EX² and d=3v²−EX⁴. Then 0⪯exp(vz²/2)−Ee^(zX)⪯(d/24)z⁴exp(vz²/2) coefficientwise, and 0≤(2k−1)!!v^k−EX^(2k)≤binom(2k,4)(2k−5)!!d v^(k−2) for k≥2. For complex z the MGF error is ≤(d/24)|z|⁴exp(v|z|²/2), with sharp leading constant 1/24. Nonnegative finite Ising sources satisfy the hypotheses; an allowed nonnegative Gaussian factor also preserves the bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md#2-positive-source-lemma
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md
+  - research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md#adopted-consequence
+  note: The endpoint-tightness exact checker retains both failing tenth-moment witnesses and checks the replacement source inequalities. The correction concerns the inspected literal v4 all-order formula; earlier switching/low-order checks did not validate that import. The bounded complete adoption audit covers the three pinned endpoint manuscripts and the repaired all-order input. Conditional endpoint envelope, arbitrary scalar normalization and covariance-convergence limitations are retained.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

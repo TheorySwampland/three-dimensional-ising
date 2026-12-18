@@ -1,0 +1,17 @@
+id: u338-interior-predictor-covariance-control-gap
+kind: question
+title: The joint predictor record needs Ising-specific control away from the ceiling
+claim: Obtain genuinely Ising-specific control of the joint predictor/variance record away from the conditional-variance ceiling, such as quantitative covariance fluctuation control, a signed physical-scale response estimate, or a contraction selecting one joint law. CQ16, CQ21 and CQ25 constrain the boundary but leave a substantial interior region of random D; original Lebowitz cannot be applied directly to residuals after nonlinear prediction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#8-initial-attempt-remaining-native-estimate-and-verification
+topic_list:
+- field
+relation_list:
+- type: refer
+  target_id: u338-predictor-variance-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/conditional-covariance-batch-03.md#8-initial-attempt-remaining-native-estimate-and-verification
+  note: The new bound pays the ceiling neighborhood but does not control the remaining interior joint record.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

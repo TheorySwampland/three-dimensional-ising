@@ -1,0 +1,21 @@
+id: u332-e-pointwise-bad-field-escort-cost
+kind: conclusion
+title: The explicit bad fields have a small genuine escort probability
+claim: In the PG triangle example at fixed t>0, use actual channel Y=√(t/2)(σ_x,σ_y)+Z, field h=√(t/2)Y, D=p_A/p_H and ν=D²p_H/E_(p_H)D². The exact prior comparison gives 1/2≤D≤2, 1≤Ξ≤2 and ν≤4p_H. For E_(J,ε)={|h_x−J|≤ε,|h_y+J|≤ε}, PG8 gives ν(E_(J,ε))≤min{1,4exp[−(2/t)(J−ε−t/2)_+²]}. Thus the finite pointwise counterexample does not establish failure of an escort-averaged covariance-loss or likelihood-square bound; neither such averaged bound nor its counterexample is proved here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pointwise-field-covariance-obstruction.md#4-the-fields-in-pg4-are-not-typical-under-the-actual-likelihood-tilt
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-escort-covariance-and-pointwise-obstruction.md
+  note: PG-specific §§11–15 verdict and §16 final bound verdict, not just the opening EH verdict; PG1–PG8 pointwise counterexample and genuine escort cost remain narrowly scoped.
+relation_list:
+- type: use
+  target_id: u332-e-pointwise-field-deletion-loss-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pointwise-field-covariance-obstruction.md#4-the-fields-in-pg4-are-not-typical-under-the-actual-likelihood-tilt
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

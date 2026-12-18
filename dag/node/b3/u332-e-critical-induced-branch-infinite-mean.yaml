@@ -1,0 +1,23 @@
+id: u332-e-critical-induced-branch-infinite-mean
+kind: conclusion
+title: The full induced branch count has infinite mean at each fixed width
+claim: For every fixed real Gaussian width N≥1 in the actual critical one-step sourced-plus-vacuum law, E|K|=V_N⁻¹Σ_zF_N(z)²=∞ by the retained critical bubble divergence and w_N(0)=1. The low-induced-branch activity class has finite E[|K|;A], and b>ε|K| off that class, so E b(K)=∞ even though K and b are almost surely finite. This is a fixed-width extended-expectation statement, not a conclusion about scale tightness, a finite mean comparable to S_N, or accepted dense-pair interaction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-count.md#61-the-complete-critical-branch-count-has-infinite-mean
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-supplement.md#4-unconditional-bubble-input-and-the-actual-infinite-first-moment
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-component-branch-count.md
+  note: BN review accepts the stated primary bubble input and infinite-law Tonelli consequence; it does not infer convergence of finite-box means.
+relation_list:
+- type: use
+  target_id: u332-e-induced-branch-scale-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-count.md#61-the-complete-critical-branch-count-has-infinite-mean
+  note: The activity exception controls the finite part while the original occupation identity and retained bubble divergence force the full mean to infinity.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

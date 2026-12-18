@@ -1,0 +1,20 @@
+id: u334-n4-all-source-charge-potential-occupation
+kind: conclusion
+title: The original transverse occupation is bounded by its actual charge potentials
+claim: At each true nonbridge prefix, let S′=S\{u,v}, W_C=Σ_{x∈C}w_x, h_s=Σ_xw_xG_D(s,x), and k_s=Σ_xw_xK_sx=h_s−A_sh_u−B_sh_v≥0. The local all-target transverse cost obeys A^⊥≤2t(a+b)W_CΣ_{s∈S′}k_s/(a+tb)². Summing under the unchanged original μ gives the same bound for 𝔚 after multiplying by 1/V and summing queries; the right side may be infinite. The source-potential sum also has the finite Schur-energy bound √(1_S′ᵀK1_S′)√(wᵀKw). These are fixed-prefix comparisons with full Gaussian restoration and nonnegative horizon sums. They remove the local two-source/incident-source restriction but do not pay the source denominator or changing charge-potential occupation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/general-source-conditional-residual-batch25.md#6-original-ns-occupation-and-the-lb-band
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-general-source-conditional-residual-batch25.md
+relation_list:
+- type: use
+  target_id: u334-n4-conditional-spin-schur-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/general-source-conditional-residual-batch25.md#6-original-ns-occupation-and-the-lb-band
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

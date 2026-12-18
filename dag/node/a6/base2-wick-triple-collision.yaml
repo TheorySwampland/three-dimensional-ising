@@ -1,0 +1,61 @@
+id: base2-wick-triple-collision
+kind: conclusion
+title: Triple-collision bound for covariance-Wick tensors
+claim: |-
+  Let \(Q_{a,i}\) be disjoint full lattice squares of side \(a\). Let their observed union \(D_a\) lie in a fixed bounded patch \(D\subset\mathbb R^2\), and extend every step kernel by zero to \(D\). This convention retains full cell area \(a^2\), including at the boundary. Consider the native diagonal readout
+
+  \[
+  X_{a,i}=b_{a,i}\sigma_i,\qquad b_{a,i}\ge0,
+  \qquad K_a=\mathbb E X_aX_a^{\mathsf T}.
+  \tag{1}
+  \]
+
+  The spins are the zero-field marginal of a pair ferromagnet, with hidden spins retained. Identify the coordinate basis with \(a^{-1}\mathbf1_{Q_{a,i}}\) in \(L^2(D)\). Assume the resulting covariance step kernel satisfies
+
+  \[
+  0\le k_a(z,w)\le C(|z-w|+a)^{-p},
+  \qquad 1<p<\frac43.
+  \tag{2}
+  \]
+
+  Define the **unwhitened** covariance-Wick tensors by
+
+  \[
+  \mathbb E\exp\{v\cdot X_a-\tfrac12v^{\mathsf T}K_av\}
+  =\sum_{n\ge0}\frac1{n!}\mathcal T_{a,n}:v^{\otimes n}.
+  \tag{3}
+  \]
+
+  Their step kernels \(t_{a,n}\in L^2(D^n)\) have value \(a^{-n}(\mathcal T_{a,n})_{i_1\cdots i_n}\) on a product of cells. This identification is isometric, so \(\|t_{a,n}\|_2=\|\mathcal T_{a,n}\|_F\).
+
+  For \(n\ge3\), let \(E_{n,\varepsilon}\subset D^n\) be the configurations having three distinct **label positions** whose spatial diameter is at most \(\varepsilon\). Repeated physical sites are allowed. Then, for each fixed \(n\),
+
+  \[
+  \boxed{\quad
+  \sup_{0<a\le\varepsilon}\int_{E_{n,\varepsilon}}
+  |t_{a,n}|^2\le C_n\varepsilon^{4-3p},
+  \qquad 0<\varepsilon\le\varepsilon_0.
+  \quad}
+  \tag{4}
+  \]
+
+  The constants depend on the envelope, patch, degree, and the matched likelihood theorem, but not on the mesh or the collision location. An original observation strength included in \(b_{a,i}\) is held fixed throughout. In particular, triple collisions cannot carry a nonvanishing absolute amount of fixed-degree squared tensor mass.
+
+  If \(U_a\) is any unchanged source with \(\sup_a\mathbb E|U_a|^4<\infty\), define \(\mathcal T^U_{a,n}\) by inserting \(U_a\) inside the expectation in (3). The same estimate (4) holds for its step kernel, with a constant also depending on the fourth-moment bound. This assertion concerns the raw marked covariance-Wick coefficient, not the corrected source-posterior coefficient.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md#statement
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/wick-cycle-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/wick-hessian-control.md#uniform-coefficient-bound-from-the-matched-theorem
+  note: 采用统一 matched L^q 与原对角幅度变换；由本稿式 (7)–(16) 定位。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

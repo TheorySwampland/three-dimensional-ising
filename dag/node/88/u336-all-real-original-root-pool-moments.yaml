@@ -1,0 +1,25 @@
+id: u336-all-real-original-root-pool-moments
+kind: conclusion
+title: All-real Gaussian root and original-pool moments
+claim: For the prescribed critical original law and full Gaussian source, the normalized complete-root mass and original pool mass X_R=W_E/λ_R have uniformly bounded fixed moments over every real R≥1. For 0≤η<π/√2, E cosh(η√(W_K/λ_R)) and E cosh(η√(p_DX_R)) are at most B(η), giving exp(−c√L) pool tails (GRM13–16). For fixed 0≤θ<1 and finite b,c≥0, sup_R E[ξ_R^θX_R^bρ_R^c]<∞ with the tail GRM18. The θ=1 endpoint and linear exponential moments are not asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-moments/all-real-original-root-and-pool-moments.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch36-all-real-moments/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-moments/all-real-original-root-and-pool-moments.md
+  note: GRM §1、§3 明确采用 OM2/OM18 有限 occupation 常数与 series；只采用原审阅接受的 r≥2 repeated-spin 范围。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch36-all-real-moments/all-real-original-root-and-pool-moments.md
+  note: GRM12 采用 CMU13 真正未选择 padding；GRM17 使用 CMU2原likelihood一阶和CMU5 field marginal/factorial budget。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

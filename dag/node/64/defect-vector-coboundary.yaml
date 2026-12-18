@@ -1,0 +1,21 @@
+id: defect-vector-coboundary
+kind: conclusion
+title: 实际向量非路径 coboundary 与有限换线控制
+claim: 实际向量正 covariance 和 C(0)>0 排除任意 G∈L² 的 pathwise V=(I−纵向unitary shift)G；不排除 Markov/transfer Poisson 解。兼容有限条带的单次换线给变换后源 Ug=H(I−U)χ，具有统一 preimage≤1，其核是实际段比二阶差而非向量 covariance。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/vector-coboundary.md#two-longitudinal-operators
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-shift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-coboundary.md#two-longitudinal-operators
+  note: 采用兼容条带换线 involution 与实际段比。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-energy-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/vector-coboundary.md#two-longitudinal-operators
+  note: 采用 contact C(0)>0。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

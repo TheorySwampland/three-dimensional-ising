@@ -1,0 +1,21 @@
+id: u335-scalar-contact-density
+kind: conclusion
+title: Riesz 二点分布下的标量核密度
+claim: 设实际场沿指定索引范围在 S′ 依分布收敛，二点分布核为 |x−y|^(−α)，0<α<3。则每个偶数阶核有非负局部可积代表，几乎处处满足 S₂ₙ≤Σ_π∏_{i,j∈π}|xᵢ−xⱼ|^(−α)。所有有限阶标量核没有额外碰撞对角测度质量，局部属于 Lᵖ（1≤p<3/α），离对角局部本质有界；这些结论不排除混合应力插入的 Ward delta 接触。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md#1-结论及边界
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-scalar-contact.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-neighbor-moment.md#1-来源及核查结论
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md#1-结论及边界
+  note: 采用已有 law 到全矩/完整 Schwartz 核桥接。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

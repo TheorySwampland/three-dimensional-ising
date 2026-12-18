@@ -1,0 +1,48 @@
+id: base2-plane-adjacent-contact-comparison
+kind: conclusion
+title: Adjacent-plane contact comparison
+claim: |-
+  Let \(H=I_1\times I_2\times I_3\subset\mathbb Z^3\) be a finite rectangular box, with nearest-neighbor edges, free boundary, and the same finite coupling \(\beta>0\) on every edge. Let \(j,j+1\in I_1\), and put
+  \[
+  \Pi_j^H=\{j\}\times I_2\times I_3,\qquad
+  \mathcal E_j=\{\{(j,u),(j+1,u)\}:u\in I_2\times I_3\}.
+  \]
+  Thus \(\mathcal E_j\) is a complete matching between the two entire box slices. This requirement excludes unmatched lateral boundary vertices. For distinct \(x,y\in H\), sample the original pair \(P_H^{xy,0}\), let \(C_x\) be its complete positive-support component, and set \(M_i^H=|C_x\cap\Pi_i^H|\).
+
+  **Finite comparison.** Define
+  \[
+  q=\tanh^2\beta,\qquad
+  \alpha=\frac{q}{2+q},\qquad
+  c_q=-\frac q2\log2-\log(1-q/2)>0.
+  \]
+  For every integer \(n\ge1\),
+  \[
+  \boxed{
+  \begin{aligned}
+  P_H^{xy,0}(M_{j+1}^H\ge n,\ M_j^H\le\alpha M_{j+1}^H)
+  &\le e^{-c_q(1-\alpha)n},\\
+  P_H^{xy,0}(M_j^H\ge n,\ M_{j+1}^H\le\alpha M_j^H)
+  &\le e^{-c_q(1-\alpha)n}.
+  \end{aligned}}
+  \tag{37}
+  \]
+  The constants do not depend on the box, its aspect ratio, the source positions, or the height \(j\). The planes need not separate the two sources.
+
+  Fixed-radius free exhaustion passes the comparison to the original critical infinite-current law. With γ=c_q(1−α), iterating over d layers gives the stated bound d exp(−γα^(d−1)n). Because its retained contact factor decays as α^d, this does not control a normalized lower tail across a macroscopic slab.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#adjacent-plane-contact-comparison
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md#adjacent-plane-comparison-supplement-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-whole-contact-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#adjacent-plane-contact-comparison
+  note: 无限律通过 complete-count convergence 与分量定位传递有限式 (37)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

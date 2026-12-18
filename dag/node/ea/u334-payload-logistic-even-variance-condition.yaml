@@ -1,0 +1,22 @@
+id: u334-payload-logistic-even-variance-condition
+kind: conclusion
+title: 原 aligned logistic 的偶方差充分条件
+claim: 固定两份原零场 ferromagnetic Ising replicas 的 allocation 法、非零非负 source 及其原方差 C，m=E(X²/C|q)、d=E(XX′/C|q)、δ=Ed²−Var(m)。对 A>0、原 operator 条件 D_u(G∘G)D_u≤I 下的 aligned T，令 v=ET²≤1、bθ=E[d tanh(θT)]。有 bθ²≤θ²min{A,v[δ+Var(m)]}；v[δ+Var(m)]≤9δ（特别是 Var(m)≤8δ）足以支付 θ=1/3 的两种输出 covariance bθ²−δ≤0，结合原下界得 δ≥4A/81。没有证明该条件对原临界 macroscopic Gaussian source 一致成立。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/logistic-source-covariance-batch23/special-covariance-preservation-scope.md#1-已保存结论与真实未决量词
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/logistic-source-covariance-batch23/review-special-covariance-stage1.md#8-final-package-binding-and-verdict
+  note: Complete nonauthor PASS for LC1–11, the preservation/screen-scope supplement and final attribution/zero-signal addendum. Static screen inspection was not an independent rerun; general weak-channel sign remains open.
+relation_list:
+- type: use
+  target_id: u336-bounded-logistic-source-signal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/logistic-source-covariance-batch23/special-covariance-preservation-scope.md#1-已保存结论与真实未决量词
+  note: Uses the credited original aligned lower signal to turn a paid covariance sign into the stated δ≥cA consequence; no new review of LD is counted.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

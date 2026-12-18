@@ -1,0 +1,48 @@
+id: base2-bayesian-two-pin-replica-obstruction
+kind: conclusion
+title: Native failure of the ferromagnetic replica comparison
+claim: |-
+  Choose two distinct nonadjacent pins \(A=\{i,j\}\), and put \(g=G(i,j)\). Spin-flip symmetry gives
+
+  \[
+  \mu_A(b_i,b_j)=\frac14(1+g b_ib_j).
+  \tag{8}
+  \]
+
+  For a connected positive-coupling graph, \(0<g<1\). In (5), fix every spin of both replicas outside \(A\). The shared pin values \(b_i,b_j\) then have conditional log weight
+
+  \[
+  \text{constant}+L_i b_i+L_j b_j
+  -\operatorname{arctanh}(g)b_ib_j.
+  \tag{9}
+  \]
+
+  Nonadjacency ensures that the original two replica energies contribute only the displayed linear fields at these two sites. The last term comes exactly from the Bayesian denominator. If \(f\) is this positive conditional weight, then
+
+  \[
+  \frac{f(+,+)f(-,-)}{f(+,-)f(-,+)}
+  =e^{-4\operatorname{arctanh}(g)}<1.
+  \tag{10}
+  \]
+
+  This violates the conditional FKG lattice condition. In particular the actual Bayesian replica law cannot be represented by simply adding ferromagnetic agreement-locking interactions to the original doubled-spin graph. This obstruction occurs for nonadjacent sites in the native critical cubic model itself; no change of graph model or source normalization is required.
+
+  The separate forced-overlap comparison also fails in the stated direction: with g=G(i,j), a=G(x,i), b=G(x,j), the actual-minus-forced disagreement difference is g(a−gb)(b−ga)/[(1−g²)(1+g²)]≥0. For i=−e₁,j=e₁,x=0 it is strictly positive in the prescribed critical cubic state and survives infinite-volume passage.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-obstruction.md#native-failure-of-the-ferromagnetic-replica-comparison
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-obstruction.md#native-failure-of-the-forced-overlap-upper-comparison
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-review.md
+relation_list:
+- type: use
+  target_id: base2-posterior-disagreement-law
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/posterior-disagreement-obstruction.md#native-failure-of-the-ferromagnetic-replica-comparison
+  note: 保留 Bayesian pin 边缘分母。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

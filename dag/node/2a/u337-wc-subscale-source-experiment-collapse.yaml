@@ -1,0 +1,26 @@
+id: u337-wc-subscale-source-experiment-collapse
+kind: conclusion
+title: No macroscopic source information below the natural observation scale
+claim: Under E_Δ and the original fixed pure-power normalization, put λ_a=t_a/(c²a^(2−2Δ)). For any deterministic observed subsets, including the complete plane, the posterior prediction variance is ≤C_fλ_a. The TV diameter over every fixed compact parameter set of finitely many real Schwartz source tilts is ≤C√λ_a. Therefore λ_a→0 collapses the whole source experiment and the zero-source prediction energy. No Gaussian bulk branch or restriction t_a|K_a|≤1 is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#6-natural-scale-information-consequence
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-weak-channel.md
+  note: Author v3, WC29–WC31; fixed finite Schwartz source family, arbitrary growing observation sets.
+relation_list:
+- type: use
+  target_id: u337-wc-full-observation-information-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#6-natural-scale-information-consequence
+  note: WC30–WC31 apply WC3–WC4 and their finite-family version.
+- type: use
+  target_id: u337-wc-schwartz-attachment-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md#6-natural-scale-information-consequence
+  note: WC7 supplies the complete-plane attachment square sum.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,28 @@
+id: base-cubic-regression-gain
+kind: conclusion
+title: Finite cubic regression gain
+claim: |-
+  A finite-dimensional calculation identifies the missing uniformity in a fourth-cumulant argument. Let \((X,Y_1,\ldots,Y_m)\) be centered and jointly spin-flip symmetric, with nonsingular covariance \(C\) of \(Y\). Set \(\gamma=C^{-1}\operatorname{Cov}(Y,X)\), and let \(V_{ijk}\) be \(Y_iY_jY_k\) minus its orthogonal projection onto the linear span of \(Y\). Then
+  \[
+  q_{ijk}:=\mathbb E[(X-\gamma^{\mathsf T}Y)V_{ijk}]
+  =\kappa_4(X,Y_i,Y_j,Y_k)
+  -\sum_l\gamma_l\kappa_4(Y_l,Y_i,Y_j,Y_k).
+  \tag{12}
+  \]
+  Indeed, \(X-\gamma^{\mathsf T}Y\) is orthogonal to every \(Y_l\), so all pair products in its fourth-moment expansion vanish. With \(H=\mathbb E[VV^{\mathsf T}]\), the additional squared norm explained by these cubic variables is exactly \(q^{\mathsf T}H^+q\), where the pseudoinverse handles redundant cubics. For fixed dimension and a controlled inverse Gram matrix, vanishing fourth cumulants therefore control this regression gain.
+
+  The dimension cannot be suppressed. In the independent-cell example, use the \(N\) orthogonal boundary variables \(z(B_i)\), each of which is a cubic minus a linear projection. Their Gram matrix is \(\delta I_N\), while their covariance vector with \(X_N^+\) has every entry \(\delta/\sqrt N\). The explained squared norm is \(\delta\) for every \(N\), even though each individual entry tends to zero. Thus an increasing boundary family requires a summable bound over its modes, not only convergence of each fixed cumulant or a uniform spectral bound on its Gram matrix.
+
+  Ordinary cross-covariance tails do not see this nonlinear error either. Put the independent cells on a finite periodic array, keep \(X_N^+=N^{-1/2}\sum_i s_i^+\), and form each boundary species' discrete Fourier modes. Its covariance with \(X_N^+\) vanishes exactly at every nonzero frequency, since the cellwise cross-covariance is the same constant \(r\). The complete linear predictor uses only the zero-frequency boundary variables, but its squared residual is still \(\delta\). Frequency-tail control can approximate an already linear predictor; it cannot establish that the full conditional mean is linear.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/boundary-regression-obstruction.md#finite-cubic-regression
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/boundary-regression-obstruction.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u333-b-curie-weiss-colored-gap
+kind: conclusion
+title: Gaussian Curie–Weiss magnetization can retain maximal colored-FK variance
+claim: On the complete graph on $n$ vertices, give every edge coupling $J_n=(1-\varepsilon_n)/n$, initially with constant source $w=1$. Assume $\varepsilon_n\to0$, $n\varepsilon_n^2\to\infty$ and $n\varepsilon_n^3\to0$. Then $M_n/\sqrt{V_n}\Rightarrow N(0,1)$ with every fixed moment, $\delta_n\to0$, $\operatorname{Var}_{\mu_n}m_n\to0$, and $\operatorname{Var}_{\mathcal B_n}\rho_n\to1$ (GCV2). In fact $\rho_n$ converges in law and fixed moments to a mean-one exponential variable. Thus neither scalar Binder collapse nor coloring-only density collapse implies full colored-FK variance collapse on general finite ferromagnets. These graphs have growing degree and changing couplings; no original critical nearest-neighbor or fixed-mass IRM conclusion is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md#1-result-and-exact-boundary
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md#4-a-direct-gaussian-limit-for-the-physical-curieweiss-spins
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md#6-the-same-base-kernel-has-two-large-colored-components
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-curie-weiss-gaussian-field-and-colored-variance-gap.md#1-最终结论与审查对象
+relation_list:
+- type: use
+  target_id: u333-b-full-colored-field-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md#3-credited-two-replica-budgets
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md#6-the-same-base-kernel-has-two-large-colored-components
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md#6-the-same-base-kernel-has-two-large-colored-components
+  note: 采用该节明确列出的 Nachmias–Peres Theorem 2 第一断言；原稿已记录主来源和适用参数，导航未新查外部证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-latent-ising-complete-binary-gap
+kind: conclusion
+title: Actual latent Ising marginals have a complete binary gap from their zero-field covariance
+claim: For a zero-field pair ferromagnetic latent input or any observed marginal, let C be its observed zero-field covariance, Λ(q)=||diag(√q)Cdiag(√q)|| and q_*=max q_i<1. DSS supplies the punctured-field envelope, so if ε_q=Λ(q)/(1−√q_*)³<1 the complete binary full gap is ≥1−ε_q and inversion-even gap ≥2(1−ε_q). The full gap also allows a fixed background field with the zero-field envelope, while the even claim needs symmetry. For latent single spins arbitrary graph loops are allowed; C is not an unrelated squared spin covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/tree-binary-even-gap.md#1-primary-input-and-the-latent-ising-theorem
+topic_list:
+- information
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/tree-binary-even-gap.md#5-verification-and-audit
+  note: Source reports exact Fraction two-fiber and full/even Dirichlet PSD checks, independently reconstructed forest overlap laws and proper hidden-vertex marginals. All-depth constants are analytic; finite checks do not certify external DSS or a critical overlap envelope.
+relation_list:
+- type: use
+  target_id: astra-e-two-fiber-even-gap-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/tree-binary-even-gap.md#1-primary-input-and-the-latent-ising-theorem
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

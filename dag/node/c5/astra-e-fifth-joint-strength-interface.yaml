@@ -1,0 +1,22 @@
+id: astra-e-fifth-joint-strength-interface
+kind: conclusion
+title: Changing the full-mask strength preserves the joint fifth-correction cost
+claim: For independent countable mask odds αr_x with L=Σr_x<∞, keep the spin law, target, good-mask rule, and complete projections fixed. For 0<α<β, the fifth correction satisfies E_α[1_good||h₅||²]≤100K_{q₀}e^((β−α)L) α⁵/[β³(β−α)²] E_β[1_good Δ_B]. The complete mask dependence is retained before the deterministic cardinality bound; no product of separate expectations or forced-tuple optimizer substitution is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#3-exact-strength-change-retains-all-correlations
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-correction-joint-budget.md#1-exact-object-and-review-boundary
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-correction-joint-budget.md#5-what-the-bound-does-and-does-not-close-cj16-and-the-final-scope
+  note: CJ1–CJ16 at frozen SHA256 e45e60b7285b96cc9e9bba55af76e75de1e9ed0ea280d23aca0942fba3ea44c1, matching current source bytes; finite joint bound and selected-scale upper bound with explicit spatial losses.
+relation_list:
+- type: use
+  target_id: astra-e-fifth-joint-cardinality-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#3-exact-strength-change-retains-all-correlations
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

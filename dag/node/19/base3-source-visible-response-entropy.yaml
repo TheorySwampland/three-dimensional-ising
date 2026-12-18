@@ -1,0 +1,17 @@
+id: base3-source-visible-response-entropy
+kind: conclusion
+title: Global scalar likelihood calibration
+claim: For any variance-one symmetric positive-source Lee–Yang variable with deficit D and fixed Gaussian noise ε>0, put v=1+ε² and Y=(X+εG)/√v. Its standard-Gaussian density ratio satisfies r(y)=1−DH₄(y)/(24v²)+R(y), with ||R||L²(γ)≤A_εD^{3/2}, and χ²(L(Y)||γ)=D²/(24v⁴)+O_ε(D³). For two such laws, both directions of noisy-record KL equal (D_P−D_Q)²/(48v⁴)+O_ε((D_P+D_Q)³).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#global-scalar-likelihood-calibration
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/scalar-lee-yang-posterior-calibration.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/source-visible-response.md#global-scalar-likelihood-calibration
+  note: 继承 §§2–3 local Hermite mechanism；本稿补 global L²、tail 与 pair entropy。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

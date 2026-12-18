@@ -1,0 +1,39 @@
+id: base2-covariance-snapshot-noncompactness
+kind: conclusion
+title: Covariance constraints do not force spatial Hilbert–Schmidt compactness
+claim: |-
+  Even when the deterministic covariance converges strongly in both Schatten three and Hilbert–Schmidt norm, the following simultaneous constraints do not force spatial Hilbert–Schmidt compactness of the random covariance reduction \(\Delta=K-D\):
+
+  \[
+  D\succeq0,\qquad 0\le D(x,y)\le K(x,y),\qquad
+  M:=\mathbb E\Delta\succeq K^2(I+K)^{-1}\succeq0,
+  \]
+  \[
+  M(x,y)\le (K^2)(x,y),\qquad \|K\|<1.
+  \tag{1}
+  \]
+
+  Here \(\succeq\) denotes Loewner order; inequalities between kernel values are pointwise. In particular, \(\Delta\preceq K\), \(M\preceq K\), and the actual MMSE lower bound on \(M\) are all retained. The example below also has the uniformly bounded cubic envelope
+
+  \[
+  \mathbb E\Delta(x,y)^2
+  \le K(x,y)M(x,y)
+  \le K(x,y)(K^2)(x,y).
+  \tag{2}
+  \]
+
+  Its high spatial Hilbert–Schmidt tail nevertheless stays strictly positive. The posterior covariance profile of a fixed, exactly Gaussian source also has a nonvanishing spatial tail. The kernels admit a genuine conditional-covariance realization with Gaussian limits for every fixed finite family of smooth fields; the observation in that realization is not an additive independent Gaussian channel. Thus uniform integrability of this envelope cannot replace a spatial modulus, even with these additional positivity and mean constraints.
+
+  For each prescribed 0<q≤1/4, the construction has ‖K_n‖=q and a nonzero spatial tail; no tail bound uniform as q↓0 is asserted. It is a genuine conditional-covariance realization but supplies neither an Ising prior nor an independent additive-Gaussian observation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-compactness.md#finding
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/posterior-kernel-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

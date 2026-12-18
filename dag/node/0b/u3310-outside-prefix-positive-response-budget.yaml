@@ -1,0 +1,26 @@
+id: u3310-outside-prefix-positive-response-budget
+kind: conclusion
+title: The outside feedback is a positive prefix-weighted response sum
+claim: For nonnegative source mass S=Σ_C M(C)², R_K=ψS−φ⁻S equals Σ_j E_ψ[(G_j⁺−G_j⁻)d_j/(1+G_j⁻)], where d_j is the genuine one-edge variance loss in the lower prefix quotient. Thus Q_K^out/2≤R_K≤Q_K^out/(1+t) and Q_K^out≤2V_X. Fixed-source free exhaustion and averaging under the original source-pair history law preserve these bounds without a query-count moment. Prefix probabilities are retained; only conditional expected increments are nonnegative.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#4-a-positive-doobbayes-decomposition
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#6-passage-to-the-original-infinite-critical-free-state
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#7-actual-history-averages-and-the-unproved-macroscopic-estimate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md
+relation_list:
+- type: use
+  target_id: u3310-actual-outside-fk-prefix-kernels
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#4-a-positive-doobbayes-decomposition
+- type: use
+  target_id: u3310-history-independent-fk-fragmentation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md#1-the-original-experiment-and-the-response-being-decomposed
+  note: MH5 adopts the HV decomposition into clipping fragmentation and the outside marginal response.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

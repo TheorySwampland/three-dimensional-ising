@@ -1,0 +1,27 @@
+id: u333-fq-binder-dependent-growing-output-window
+kind: conclusion
+title: Complete matched outputs converge on a quantified growing strength window
+claim: On a declared same-SQ branch0<δ_R→0, put L_R=log(1/δ_R). The actual complete original Gaussian output and its exact covariance-matched Gaussian reference obey TV(p_α,R,Q_α,R)≤Cα^(3/2)/√(m+1)+exp[Cm²log(m+1)+(m/2)log(1+α)−L_R/(4(m+1))] (WF18). Hence m_R→∞, M_R≥1, M_R³=o(m_R) and m_R³log(m_R+1)=o(L_R) imply uniform convergence for0<α≤M_R (WF20). Choosing M_R=L_R^(1/12),m_R=⌊L_R^(3/10)⌋ gives CL_R^−1/40+exp(−cL_R^(7/10)) (WF22). Free volume, full source and countable record are completed at fixed R first. The rate is in the actual defect, not a proved schedule in R, and does not extend to arbitrary diverging strength or an informative hard background.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md#wf5-actual-countable-records-and-a-growing-strength-window
+source_label: WF5
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whitened-fisher-and-growing-strength.md
+relation_list:
+- type: use
+  target_id: u333-fq-all-precision-whitened-fisher
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md#wf4-finite-matched-moments-without-a-density-l2-assumption
+- type: use
+  target_id: u333-fq-explicit-sq-cumulant-degree-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md#wf4-finite-matched-moments-without-a-density-l2-assumption
+- type: use
+  target_id: u333-fa-fisher-moment-tv-lemma
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md#wf4-finite-matched-moments-without-a-density-l2-assumption
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,31 @@
+id: u332-e-all-scale-linear-equivalence
+kind: conclusion
+title: Matched experiments and the full mask-dependent linear optimum
+claim: For t_i=αρ_i/λ_N and π_i=t_i/(1+t_i), the Gaussian and complete reveal records have the same spin-conditional mean and covariance. Their complete linear energies obey 0≤Q^B−q^G≤C_ρα²ε_N (AL12), uniformly over every sufficiently large real N, admissible finite free outer box, and 0<α≤1. At fixed strength the error is o_α(N^{−1/3} log N) and integrable against dN/N. This compares the complete linear classes, including arbitrary mask-dependent coefficients. In the original plane-spectrum normalization, the explicit error is at most Cα²log(2+N)/λ_N, with the original full Gaussian source and variance retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#3-matched-experiments-and-the-full-mask-dependent-linear-optimum
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#1-sources-scope-and-the-original-magnetic-normalization
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#2-actual-plane-calibration-at-every-large-real-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md#6-the-complete-linear-baseline-and-selected-scales
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/all-scale-observation-adoption.md#4-完整线性比较与同时强度的独立核算
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-all-scale-linear-observation.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-mesoscopic-cubic-source.md#8-supplemental-independent-check-of-the-all-scale-adoption-note
+  note: 'Scoped review (research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-mesoscopic-cubic-source.md#8-supplemental-independent-check-of-the-all-scale-adoption-note): AI1–AI14 all-real source/adoption interfaces and finite two-step identity AI15 only. Original-source covariance-generated three-test score error C(α+ε/α+d/α²), α=N^(-1/6)√log(2+N), correct magnetic normalization and unnormalized entropy convention. No full sparse cubic theorem, finite-box susceptibility lower, fixed continuum test rate or AL32 heat comparison. Historical §5 chains only read for scope.'
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#3-matched-experiments-and-the-full-mask-dependent-linear-optimum
+  note: AL11 明确采用 SO7 的随机逆比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md#3-matched-experiments-and-the-full-mask-dependent-linear-optimum
+  note: AL1–5 采用真实全尺度 susceptibility 增长。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

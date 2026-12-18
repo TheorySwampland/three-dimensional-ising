@@ -1,0 +1,25 @@
+id: defect-line-shift
+kind: conclusion
+title: 单位格距有限线段平移的谱表示与端点和规则
+claim: 原 straight twist 将 N 个相邻 transverse bonds 翻转的真实比 H_N=∫_(0,1]λ^N dν，ν 概率、非点质量且谱支撑到 1；−log H_N=o(N)，q=H_1 有严格 0<q<1。端点 mixed response E_N>0 且 Σ_NE_N=−log q，另有式 (20)–(21) 负谱矩恒等式。ν 是 segment insertion 的谱，不是 centered vector 的谱；没有正无限 overlap。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-shift.md#geometry-and-statement
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/line-shift.md#review-and-dependency
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-shift.md#geometry-and-statement
+  note: 使用 signed canonical 唯一性与边界比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-spectral.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-shift.md#geometry-and-statement
+  note: 使用 strip convergence 和 transfer 构造。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

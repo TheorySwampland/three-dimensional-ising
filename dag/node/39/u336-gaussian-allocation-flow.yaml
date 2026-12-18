@@ -1,0 +1,26 @@
+id: u336-gaussian-allocation-flow
+kind: conclusion
+title: Exact Gaussian even-response equation
+claim: For a bounded observable F, define the posterior response b^F, covariance matrix R and centered source tensor H^F as in (GA11). Then db^F=H^F dW−Rb^F dt, V_F′=E‖b^F‖², and V_F″=E‖H^F‖_HS²−2E[(b^F)ᵀRb^F]. For the even observable m, b^m(0)=0 and V(t)≤∫₀ᵗ(t−s)E‖H^m(s)‖_HS² ds. These identities and the inequality hold at a fixed finite observation set; no unproved posterior bound is substituted. The actual filtering and source-relative-entropy identities GA6–10 accompany the even flow. The original deficit satisfies delta>=tA/(1+t)−integral_0^t(t−s)E||H^m(s)||²_HS ds (GA20), while the initial norm condition gives only ||H^m(0)||²_HS<=4A. The first-moment budgets E R_t<=M and E[m_t R_t^m]<=M+H_0^m retain the observed-source density and mean shift (GA27–29); they do not supply the required source-weighted second moments. These statements pass at fixed finite observation set and fixed critical finite or nonnegative summable source.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md#3-the-exact-even-response-equation
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/gaussian-allocation-observation-review.md
+  note: The complete GA1–26 review and the independent GA27–29 incremental review cover their respective formulas; the unproved positive-time budget is outside their scope.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md
+  note: 原完整 allocation 的源密度与 FKG 为输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md
+  note: GA28–29 用 FI11 的实际源投影保证源密度下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

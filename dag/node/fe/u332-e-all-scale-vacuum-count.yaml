@@ -1,0 +1,25 @@
+id: u332-e-all-scale-vacuum-count
+kind: conclusion
+title: All-scale vacuum-component count bounds
+claim: In the original homogeneous nearest-neighbor critical free Ising state on ℤ³, let Q_{w,R} sample the Gaussian physical source pair, its original sourced current and an independent original vacuum. If K_R counts the distinct vacuum positive components inside the complete marked union component, including isolated vertices, then Q_{w,R}(K_R≤N)≤min{1,8√(W_RNB_R/V_R)}≤min{1,C√(NB_R/λ_R)} and E K_R≥V_R/(32W_RB_R)≥cλ_R/B_R (BQC2). No deficit-zero, power-law, regular-variation or new subsequence hypothesis appears.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-bubble-queue-count.md#1-objects-and-result
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-all-scale-bubble-queue-count.md
+relation_list:
+- type: use
+  target_id: u332-e-vacuum-adaptive-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-bubble-queue-count.md#1-objects-and-result
+  note: 采用 VSA 的实际诱导域律与完整队列。
+- type: use
+  target_id: u332-e-gaussian-bubble-max
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-bubble-queue-count.md#1-objects-and-result
+  note: BQC7–9 使用精确 bubble 成本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

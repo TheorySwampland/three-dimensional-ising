@@ -1,0 +1,24 @@
+id: u333-fa-radial-heat-positive-amplitude-equivalence
+kind: conclusion
+title: A positive Binder tail is equivalent to one fixed positive heat gap
+claim: 'For the original Gaussian source, GHSC31 makes the primitive of j_N^rad differ from the integer-translation budget J_N(z) at one fixed z≠0 by bounded endpoint corrections and an integrable O_z(N⁻²) error. The following tail conditions are equivalent: inf δ_N>0; the primitive of j_N^rad, or of that J_N(z), is bounded below; h_N(t) has a positive uniform lower bound for one fixed t∈(0,1]; and the smaller bracket g_N(t₀) is uniformly positive for some fixed t₀∈(0,1] (GHSC31–32 and the stated equivalence). The assertion is existence of one time, not positivity at every prescribed time. None of these actual critical inputs is proved.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#51-the-real-tilt-budget-differs-only-by-controlled-endpoint-terms
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-heat-scale-bridge.md
+relation_list:
+- type: use
+  target_id: u333-fa-exact-gaussian-heat-defect-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#51-the-real-tilt-budget-differs-only-by-controlled-endpoint-terms
+- type: use
+  target_id: u333-fa-gaussian-logarithmic-defect-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#51-the-real-tilt-budget-differs-only-by-controlled-endpoint-terms
+  note: A5 and A12 supply the real-tilt deficit comparison and integrable lattice remainder.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

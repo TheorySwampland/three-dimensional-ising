@@ -1,0 +1,26 @@
+id: u336-cb-balanced-two-source
+kind: conclusion
+title: The retained margin for balanced two-source positions
+claim: Suppose a positive cycle source is supported on two distinct vertices a,b with nonnegative weights and equal products of edge tangents on the complementary arcs. Then E_I+D₀≤E+D₀≤2K on the original finite cycle, with arbitrary source-free observed vertices (CB43). A single-site source obeys this without balance. On a finite positive-edge cactus, if every effective cycle-block source is zero, supported on one vertex, or supported on two balanced vertices, then E_I+D₀≤2K and O(c_I,p_I/C)≤2δ−D₀/C² (CB44), with no factor depending on the number of cycles.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-cycle-source-cone-budget.md#7-the-retained-margin-for-two-balanced-source-positions
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-cycle-source-cone-budget-review.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-cb-physical-source-cone
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-cycle-source-cone-budget.md
+  note: §7 采用源外细分积分式及双源 span。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-cycle-source-cone-budget.md
+  note: §7.1 使用 CC 的精确 block 补偿加法。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

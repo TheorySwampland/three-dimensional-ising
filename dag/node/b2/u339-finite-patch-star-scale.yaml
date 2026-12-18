@@ -1,0 +1,25 @@
+id: u339-finite-patch-star-scale
+kind: conclusion
+title: The source-star certificate has exact order in a fixed patch
+claim: For fixed nonzero f≥0 in C_c^∞ and any fixed macroscopic critical free patch meeting a positive plateau, use its actual restricted source u_N and variance v_N. Both S(H_N,u_N)/v_N² and S(H_N,u_N)/V_N² are comparable to χ_{⌈N⌉}/N³ for all sufficiently large real N, hence are O_{f,L}(N^{−1}). This is the value of the source-star certificate, not an upper bound on the actual fourth deficit. The positive source-window thermal derivative still lacks the growing factor needed by a shrinking thermal window.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/patch-response.md#2-the-exact-order-of-this-certificate-in-an-actual-fixed-patch
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-patch-response.md
+relation_list:
+- type: use
+  target_id: u339-fixed-depth-zero-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/patch-response.md#2-the-exact-order-of-this-certificate-in-an-actual-fixed-patch
+  note: 原稿明确采用的前项或来源。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/collective-response-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/patch-response.md#11-the-finite-endpoint-derivative
+  note: 采用源星有限端点导数和重复标记收缩输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

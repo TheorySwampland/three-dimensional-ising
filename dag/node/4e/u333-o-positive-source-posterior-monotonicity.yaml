@@ -1,0 +1,16 @@
+id: u333-o-positive-source-posterior-monotonicity
+kind: conclusion
+title: Actual positive-source posterior means are monotone in Gaussian output coordinates
+claim: In a finite free zero-field ferromagnetic Ising model with actual Gaussian observations, conditioning on z adds real fields h_i=√(tq_i)z_i. For every nonnegative linear spin target Y=Σ_x c_xσ_x, RS2 states ∂_(z_i)E[Y|Z=z]=√(tq_i)Σ_x c_x Cov_h(σ_x,σ_i)≥0. The assertion passes to finite output/target marginals of the prescribed free state. It is monotonicity of the nonlinear conditional mean and gives no sign for least-squares coefficients involving nonmonotone linear residuals.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regression-sign-and-relative-mgf-checkpoint.md#2-what-actual-monotonicity-supplies
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-regression-sign-and-relative-mgf.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

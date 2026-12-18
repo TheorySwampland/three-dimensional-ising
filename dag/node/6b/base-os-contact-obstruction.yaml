@@ -1,0 +1,34 @@
+id: base-os-contact-obstruction
+kind: conclusion
+title: Off-diagonal OS analyticity does not exclude contact distributions
+claim: |-
+  Off-diagonal analyticity alone does not determine how \(S_n|_{\mathcal C_n}\) extends across coincidence sets. A direct counterexample is real Gaussian white noise \(W\) on \(\mathbb R^3\), with
+
+  \[
+  \mathbb E[W(f)W(g)]=\int f(x)g(x)\,dx.
+  \tag{7}
+  \]
+
+  Its law is Euclidean invariant. Wick's formula and Cauchy–Schwarz give (1) for a sufficiently large fixed \(N\), since \(\|f\|_2\le C_Np_N(f)\) when \(N>3/2\). Positive-half and negative-half white noises are independent. For every positive-half polynomial \(F\),
+
+  \[
+  \mathbb E[\overline{F(\theta W)}F(W)]
+  =|\mathbb EF(W)|^2\ge0.
+  \tag{8}
+  \]
+
+  Thus this example has all the inputs of the analyticity theorem. Its two-point distribution is \(\delta(x-y)\), and its higher even moments are sums of products of pairwise delta distributions. Their restrictions to \(\mathcal C_n\) are zero for \(n\ge1\), so their off-diagonal representatives are analytic. The nonzero contact distributions remain.
+
+  This is a logical counterexample to deriving contact exclusion from OS regularity and rotations, not a proposed Ising scaling limit with the requested exponent. For the actual candidate, [the two-point contact argument](symmetry-reduction.md#two-point-contact-term) and [correlation-measure domination](correlation-measure.md) address extension across coincidences. When those results identify the full covariance with a locally integrable Riesz kernel, domination also excludes higher-point contact measures. The present argument then improves the already existing off-diagonal densities to analytic functions once rotations are established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md#contact-distribution-check
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md#verification-record
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

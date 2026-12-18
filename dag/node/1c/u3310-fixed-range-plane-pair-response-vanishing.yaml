@@ -1,0 +1,25 @@
+id: u3310-fixed-range-plane-pair-response-vanishing
+kind: conclusion
+title: Fixed-range plane pair witnesses have vanishing normalized response
+claim: Assume the one-bump bound M on the original mesh set and q_a=a³/|b_a|. For fixed smooth signed bulk sources separated from the plane and all finite signed pair probes in one fixed physical plane patch with fixed microscopic range r, |Cov(A_(U_aV_a),W_a)|/√Var W_a≤CM²q_a²/a. At b_a=c a^(3−Δ), 1/2<Δ<1, this is O(a^(2Δ−1))→0, uniformly in coefficients and pair selection. The actual tangential tracefree tensor stencils belong to this class. No Gaussian premise or unsampled mesh is used, and the result does not control full plane predictor variance or three-dimensional retained stress.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md#1-the-concrete-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md#4-same-mesh-source-influence-and-the-scale-conclusion
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md#5-scope-relation-to-the-original-gram-and-remaining-direction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch16-plane-bond-review.md
+relation_list:
+- type: use
+  target_id: u3310-local-plane-pair-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md#4-same-mesh-source-influence-and-the-scale-conclusion
+- type: assume
+  target_id: u3310-gap-single-bump-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md#4-same-mesh-source-influence-and-the-scale-conclusion
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

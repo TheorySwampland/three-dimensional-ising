@@ -1,0 +1,86 @@
+id: base2-native-square-root-window
+kind: conclusion
+title: Square-root corollary under a two-sided power bound
+claim: |-
+  Added 2026-10-07. Impose the additional hypothesis
+  \[
+  c(1+|x-y|)^{-p}\le G_c(x,y)\le C(1+|x-y|)^{-p},
+  \qquad 1<p\le3/2.
+  \]
+  Retain the source, deterministic perturbation set, attenuation profile, and normalization conventions above. Define
+  \[
+  \widetilde d_N(f)=
+  \begin{cases}
+  \sqrt{\delta_N(f)},&1<p<3/2,\\
+  \sqrt{\delta_N(f)\log(2+N)},&p=3/2.
+  \end{cases}
+  \tag{19}
+  \]
+  The [native–augmented collision theorem](native-augmented-collision.md#square-root-native-mass), equation (15), gives
+  \[
+  E_{Q_N}|S\cap\Lambda_{LN}|
+  \le C_{f,L}\chi_N\widetilde d_N(f).
+  \tag{20}
+  \]
+  Its unit-box source support extends to every fixed compactly supported \(f\) by a fixed rescaling of \(N\); only constants change. The two-sided premise supplies the uniform lower source-potential bound used in that theorem. This corollary does not replace the earlier theorem under its weaker hypotheses (6)–(7).
+
+  \[
+  \boxed{
+  \max\left\{
+  1-\frac{V'_N(f)}{V_N(f)},\
+  \|Q'_N-Q_N\|_{\rm TV}
+  \right\}
+  \le C_{f,L}\varepsilon_N\chi_N\widetilde d_N(f).
+  }
+  \tag{21}
+  \]
+  The unconditional mass bound preceding (15) permits replacing \(\widetilde d_N\) by \(\min\{1,\widetilde d_N\}\). The actual free-state passage is unchanged: fix \(N,F_N\), exhaust the free outer volumes, and only then let \(N\) grow. The density bound (5), with \(m=\prod_{e\in F_N}s_e>0\), identifies the tight perturbed record limit without any lower bound on \(m\) uniform in \(N\). The record remains the marked native parity component.
+
+  Under the common normalization \(c_N^2V_N(f)\le C_f\), the inherited ordered FK coupling gives, for \(|g_j|\le A_jf\),
+  \[
+  E\sum_j|\Phi_N(g_j)-\Phi'_N(g_j)|^2
+  \le C_{(A_j)}c_N^2[V_N(f)-V'_N(f)]
+  \le C\varepsilon_N\chi_N\widetilde d_N(f).
+  \tag{22}
+  \]
+  Thus (13)–(14), including their field-law and mixed-moment conclusions, hold with \(\widetilde d_N\). The existing envelope and tightness requirements remain in force. Original cross-source records use the same density domination as before, with factor \(AB/\kappa\) and envelope defect \(\delta_N(f)\).
+
+  Writing \(A_N=\varepsilon_N\chi_N\), the strict-range sufficient condition improves to
+  \[
+  A_N\sqrt{\delta_N(f)}\longrightarrow0,
+  \qquad\text{equivalently}\qquad
+  \varepsilon_N=o\!\left(\chi_N^{-1}\delta_N(f)^{-1/2}\right).
+  \tag{23}
+  \]
+  On a Gaussian moment branch, a single sufficiently slowly diverging \(A_N\) works for a countable determining family of envelopes; the cap \(A_N\le\chi_N^{1/2}\) remains available. At the endpoint the condition is
+  \[
+  A_N\sqrt{\delta_N(f)\log(2+N)}\longrightarrow0.
+  \tag{24}
+  \]
+  Gaussian convergence alone still does not imply \(\delta_N(f)\log N\to0\), so it does not establish an expanding endpoint window. Additive compact penalties have the corresponding sufficient condition \(\lambda_N\chi_N\widetilde d_N(f)\to0\). This corollary was independently audited in the [dated review supplement](native-thermal-stability-review.md#square-root-supplement); it does not identify the actual thermal crossover.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#square-root-corollary-under-a-two-sided-power-bound
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability-review.md
+  note: Square-root supplement 覆盖新增 (19)–(24)，并保留早版较弱假设。
+relation_list:
+- type: use
+  target_id: base2-native-square-root-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#square-root-corollary-under-a-two-sided-power-bound
+- type: use
+  target_id: base2-native-attenuation-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#square-root-corollary-under-a-two-sided-power-bound
+- type: use
+  target_id: base-thermal-fk-martingale
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md#square-root-corollary-under-a-two-sided-power-bound
+- type: refer
+  target_id: base2-native-fourth-root-window
+  note: 后续加强增加两侧幂律假设。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

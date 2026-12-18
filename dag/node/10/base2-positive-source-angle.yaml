@@ -1,0 +1,50 @@
+id: base2-positive-source-angle
+kind: conclusion
+title: Positive-source angle
+claim: |-
+  There is a direct shape-comparison consequence of the covariance-metric bound (8). Along a path of nonnegative sources that is \(C^1\) in \(\ell^1\) and satisfies \(\mathbb E X_t^2=1\), write \(f_t'=r_tf_t\) where this score is defined. Differentiating the fourth cumulant gives \(\delta_t'=4\langle h_t,r_t\rangle_{\nu_t}\), with a positive sign. Therefore
+  \[
+  \boxed{
+  |\delta_t'|^2
+  \le8\delta_t(1-\delta_t)\,\mathbb E[(X_t')^2].
+  }
+  \tag{23}
+  \]
+
+  For two normalized nonnegative sources \(f,g\), put \(X=M_f\), \(Y=M_g\), \(c=\mathbb E XY\in[0,1]\), and \(\theta=\arccos c\). If \(\theta>0\), the source
+  \[
+  f_t=\frac{\sin((1-t)\theta)f+\sin(t\theta)g}{\sin\theta},
+  \qquad 0\le t\le1,
+  \]
+  is nonnegative, has unit spin variance, and satisfies \(\|X_t'\|_2=\theta\). Equation (23) and integration along this path give
+  \[
+  \boxed{
+  \left|\arcsin\sqrt{\delta_f}-\arcsin\sqrt{\delta_g}\right|
+  \le\sqrt2\,\arccos(\mathbb E XY).
+  }
+  \tag{24}
+  \]
+
+  In particular, \(\sqrt{\delta_g}\le\sqrt{\delta_f}+\sqrt2\,\theta\) and \(\theta^2\le(\pi^2/4)(1-c)\) imply
+  \[
+  \boxed{\delta_g\le2\delta_f+\pi^2(1-\mathbb E XY).}
+  \tag{25}
+  \]
+  This transfers a small fourth defect between nearby positive sources in the actual spin covariance metric. It does not show that the Gaussian-radius path has finite tail length in that metric.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md#positive-source-angle
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector-review.md
+relation_list:
+- type: use
+  target_id: base2-endpoint-schur
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/endpoint-schur-corrector.md#positive-source-angle
+  note: 采用 (8) 的协方差度量界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

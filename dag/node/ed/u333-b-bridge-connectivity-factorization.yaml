@@ -1,0 +1,21 @@
+id: u333-b-bridge-connectivity-factorization
+kind: conclusion
+title: Exact bridge factorization of the conditional root-connectivity reliability
+claim: In the original finite free zero-field two-prior experiment with nonnegative source and common coupling $J>0$, take a connected induced root graph $G[D]$; let $\mathsf B_D$ be its bridges, $b_D=|\mathsf B_D|$, and $d_D(a,b)$ the number of separating bridges between the generating marks. In every allowed internal parity pair, $\eta_2(e)=0$ and $\eta_1(e)=1_{\{e\text{ separates }a,b\}}$ on bridges. With $p=\tanh^2J$, BPT7 gives $r_D(\eta)=p^{b_D-d_D(a,b)}r_\circ(\eta)$, where $r_\circ=\prod_i r_{D_i}$ over bridge-deleted blocks. If $\delta_D=\sum_i(n_i(\eta)-1)$ counts the remaining forced-odd-component deficits, then $0\le\delta_D\le|D|-b_D-1$, $1\ge r_\circ\ge p^{\delta_D}$ and $n_D(\eta)-1=b_D-d_D(a,b)+\delta_D$. This separates factors before full-root conditioning; it asserts no post-conditioning independence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#3-exact-bridge-factorization
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/bpt/reviewer/complete-independent-review.md#1-verdict-and-exact-object
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/inverse-fee-parity-and-root-self-response/rpc/root-parity-connectivity-conditioning-of-selected-boundary-weights.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#2-the-credited-parity-formula
+  note: BPT4–5 adopt RPC’s factorial parity reference and exact connected conditional law.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

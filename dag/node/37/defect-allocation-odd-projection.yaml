@@ -1,0 +1,21 @@
+id: defect-allocation-odd-projection
+kind: conclusion
+title: Odd conditional projection with the even variance retained
+claim: For a finite zero-field ferromagnetic Ising model with finite couplings, a nonnegative source sum M and a disjoint pivot set B, let ξ_z=σ_zτ_z, Q=A/P=E[M(σ)M(τ)|ξ_B], and let P dν be the overlap law. With b_z=μ(Mσ_z)² and K_uv=μ(σ_uσ_v)², Eν[A²/P]≥bᵀK⁻¹b. This requires no smallness of P−1, the sum of pivot correlations, or their total squared sum. The resulting fourth-deficit bound retains the exact even conditional variance Eν[E²/P]; it is not an unconditional positive lower bound of the displayed odd term alone.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/allocation-dense-model.md#odd-conditional-projection
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/allocation-dense-model-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/allocation-collective-lower.md#exact-conditional-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/allocation-dense-model.md
+  note: 沿用完整 allocation 条件协方差公式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

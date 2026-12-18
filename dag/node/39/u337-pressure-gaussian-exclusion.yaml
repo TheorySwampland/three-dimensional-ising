@@ -1,0 +1,21 @@
+id: u337-pressure-gaussian-exclusion
+kind: conclusion
+title: A conditional magnetic-pressure exclusion of Gaussian scaling
+claim: The desired extra field estimate M(u)<=C u^(Delta/(3-Delta)) would give log mu exp(t Phi_a(f))<=C_f t^(3/(3-Delta)) for every fixed t>0 and nonzero nonnegative compact smooth f at sufficiently small mesh. A nondegenerate Gaussian limit would then require a positive quadratic function of t to satisfy that subquadratic bound, a contradiction. The extra field bound RWB34 is not proved by the wired-rate theorems; their feedback exponent does not pay this pressure obstruction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/renormalized-wired-boundary-rate.md#8-why-this-does-not-yet-pay-the-magnetic-pressure-obstruction
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-renormalized-wired-boundary-rate.md
+relation_list:
+- type: assume
+  target_id: u337-magnetic-pressure-upper-field-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/renormalized-wired-boundary-rate.md#8-why-this-does-not-yet-pay-the-magnetic-pressure-obstruction
+  note: 固定纯幂规范及未建立的磁化上界 RWB34；Gaussian 极限的正方差是假设反证对象。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

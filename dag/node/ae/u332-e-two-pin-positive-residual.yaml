@@ -1,0 +1,25 @@
+id: u332-e-two-pin-positive-residual
+kind: conclusion
+title: A positive two-pin residual decomposition
+claim: The actual Gaussian gradient response decomposes as d_N=−Cov(K_N,Y_N²)=P_N+R_N with P_N,R_N≥0. The complete endpoint Gram projection satisfies P_N≍χ_⌊N⌋/N³ and ∫∞(P_N/B_N)dN/N<∞; R_N is a positive average of opposite-pin minus aligned-pin conditional gradient variances. Hence ∂log N logB_N=4c_N−12R_N/B_N+ε_N with integrable ε_N, and the long-time averages of R_N/B_N remain between 1/6 and 49/144.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-pinning-residual.md#1-statement-and-notation
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pinning-and-inverse-covariance.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-pinning-residual.md#1-statement-and-notation
+  note: AP12使用已证明的两pin Schur分解与绝对场covariance比较。
+- type: use
+  target_id: u332-e-gradient-cumulative-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-pinning-residual.md#1-statement-and-notation
+  note: AP8采用已存在的normalized d/B长期均值范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

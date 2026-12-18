@@ -1,0 +1,24 @@
+id: u333-fi2-positive-current-leaf-mass-obstruction
+kind: conclusion
+title: The complete first-current leaf mass stays bounded on the old tree family
+claim: On the b-ary depthL tree withtanhJ=b^(−1/2), leaf sourcew=1_I and unchanged ordered endpoint weightsG_xy/V, the first-current complete positive componentT has E[|T∩I||x,y]≤2+2√((b−1)/b) in every endpoint sector. Its original mean tends to that constant withO_b(L^(−1)) error, whereas the full sourced-plus-vacuum mean isχ_L=1+((b−1)/b)L. Their leaf-mass ratio tends to zero. This refutes a graph-uniform original-source leaf-mass transfer, including bounded degree, but does not refute critical-cubic Gaussian-source or capacity-transfer claims.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-leaf-mass-on-the-old-tree-family.md#6-exact-original-law-mean-and-its-limit
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-leaf-mass-on-the-old-tree-family.md#5-a-uniform-bound-under-every-original-endpoint-sector
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-leaf-mass-on-the-old-tree-family.md#7-what-this-rules-out-and-what-it-leaves-open
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-positive-leaf-mass-and-capacity-interface.md
+  note: The paired PL/CI review approves this finite leaf-source theorem and retains the original endpoint normalization; it does not add ancestor votes.
+relation_list:
+- type: rule_out
+  target_id: u333-fq-single-positive-visit-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-leaf-mass-on-the-old-tree-family.md#7-what-this-rules-out-and-what-it-leaves-open
+  note: Excludes a graph-uniform constant transfer of the particular augmented leaf-occupation first moment to the complete first current. It leaves the actual critical-lattice target and other capacity strategies open.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

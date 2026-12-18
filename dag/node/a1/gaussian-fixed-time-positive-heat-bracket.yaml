@@ -1,0 +1,21 @@
+id: gaussian-fixed-time-positive-heat-bracket
+kind: question
+title: A positive fixed-time bracket for the full Gaussian source
+claim: For the original full Gaussian source and fixed localized heat observation, retain b_N^χ(t), F_N^χ(t) and the observation trace mass m_N of GH19–GH20. One fixed t∈(0,1] and a uniform strictly positive bracket m_N−C_χt−F_N^χ(t)/2 for all sufficiently large scales would suffice. The corresponding full-Gaussian linear certificate retains this original-source bracket and changes the squared bracket to its first power; it does not prove the missing strict positivity. The missing critical input is a lower bound, uniform in the upper real-scale endpoint, for ∫_(N₀)^R[E_(Π_N⁴)S_(4,N)−2E_(Π_N²)S_(2,N)]dN/N. Equivalently, at one fixed nonzero real tilt, the primitive of J_N(z)=λ_ND_N(z)/H_N(z)−N²Diss(|z|f_N)/H_N(z) must be bounded below. Integrability of its negative part is a stronger sufficient condition. Uniform endpoint tails and bounded logarithmic derivatives do not control this cumulative signed difference; even j_N→0 would not suffice. The source identifies this with a positive Binder liminf, not full field convergence or a fixed-power normalization.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-observation-heat-criterion.md#5-a-fixed-physical-heat-time-and-the-same-noncommuting-limits
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md#5-the-linear-heat-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#6-what-estimate-is-still-genuinely-missing
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-source-logarithmic-comparison.md#5-the-signed-budget-a-positive-binder-theorem-would-need
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#51-the-real-tilt-budget-differs-only-by-controlled-endpoint-terms
+topic_list:
+- response
+relation_list:
+- type: refer
+  target_id: u333-fa-radial-heat-positive-amplitude-equivalence
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md#51-the-real-tilt-budget-differs-only-by-controlled-endpoint-terms
+  note: The source proves the exact equivalence to the original lower signed primitive, with existence of one fixed time and all sufficiently large real scales retained.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

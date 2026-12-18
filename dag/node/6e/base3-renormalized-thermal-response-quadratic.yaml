@@ -1,0 +1,22 @@
+id: base3-renormalized-thermal-response-quadratic
+kind: conclusion
+title: The observed renormalized insertion is quadratic
+claim: Use the actual variance clock η=−log b through the reached endpoint b_* and the insertion E_η=(b/A)(E_B−E_ηE_B). For fixed ε>1 and Z=X+εG, its actual noisy posterior m_η is approximated by m_{G,η}(z)=b_η(z²−v_η)/(2v_η²), v_η=b_η+ε², with ∫₀^{η_*}||m_η−m_{G,η}||_{L²(Q_η^Z)}dη≤C_εD₀. The constant is independent of the reached positive endpoint, scale and microscopic clock speed; no Gaussian-limit premise is needed. For the actual quadratic projection Π₂m_η=b_η(Z²−v_η)/(2v_η²−Δ(η)), the genuine beyond-quadratic residual obeys ∫₀^{η_*}||m_η−Π₂m_η||₂dη≤C_εD₀. This uses orthogonal projection under the actual noisy law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/renormalized-thermal-response.md#the-observed-renormalized-insertion-is-quadratic
+- research/critical-3d-ising-conformal-limit-3/work/renormalized-thermal-response.md#exact-quadratic-projection-and-total-thermal-length
+topic_list:
+- response
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/renormalized-thermal-response.md#monotone-raw-remainder
+  note: 采用全阶 raw Wick remainder 的有序 coupling 比较。
+- type: use
+  target_id: base3-intermediate-compensation-local-return
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/renormalized-thermal-response.md#actual-variance-clock
+  note: 实际 crossover θN*→0。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

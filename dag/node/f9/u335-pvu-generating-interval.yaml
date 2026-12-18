@@ -1,0 +1,21 @@
+id: u335-pvu-generating-interval
+kind: conclusion
+title: A controlled generating interval stops strictly before full undamping
+claim: For γ=4(p−1)/(4p−1), 0≤z≤γ and r_z=p−(4p−1)z/4, the original generating scalar G_p(z,t) has G_p(z,t)^{r_z} as a true nonnegative supermartingale. VU23 pays its mass and (γ−z)-weighted damping insertion, and Σ_nγⁿΘ_n(t)≤1. Since γ<1 this does not pay Σ_nΘ_n; taking p→∞ changes every damping coefficient and cannot keep the same series fixed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#5-a-controlled-interval-of-generating-functions
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-positive-volterra-undamping.md
+relation_list:
+- type: use
+  target_id: u335-cpd-predictable-damped-supermartingale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#5-a-controlled-interval-of-generating-functions
+  note: VU19采用CP9同一pair-power drift并改阻尼权。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

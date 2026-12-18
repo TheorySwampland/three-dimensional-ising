@@ -1,0 +1,21 @@
+id: u332-e-vacuum-response-relative-integrability
+kind: conclusion
+title: Relative vacuum-response integrability under regular variation
+claim: Assume V_{λN}/V_N→λ^{3+α} for every fixed λ>0, with 3/2≤α<2 (GD22). Then ∫(T_N/B_N)dN/N<∞ (GD26), and for every fixed finite Z the two positive response masses in GD6, divided by the actual surplus mass D_N(z) or by z⁴B_N, have an integrable supremum over 0<z≤Z (GD28). Locally neighboring rooted total-connection response is bounded by C_{A,Z}[(NB_N)^{−1}+T_N/B_N] in L¹(dN/N) (GD29), without a sign claim for the individual response.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/direct-component-vacuum-response.md#6-relative-integrability-under-gaussian-regular-variation
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: u332-e-direct-vacuum-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/direct-component-vacuum-response.md#6-relative-integrability-under-gaussian-regular-variation
+  note: GD28 使用完整响应的卷积界 GD6。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radial-square-convolution.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/direct-component-vacuum-response.md#6-relative-integrability-under-gaussian-regular-variation
+  note: SC 提供保持真实 variance 的平方卷积估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

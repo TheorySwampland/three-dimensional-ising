@@ -1,0 +1,31 @@
+id: u333-fq-nonroot-source-hit
+kind: conclusion
+title: Quantitative nonroot-source hit bound
+claim: On a finite connected zero-field free ferromagnetic graph with positive couplings, let A_x={x}∪P for finite odd P, Q_A=μ₀⊗μ_A, and M_z=|P∩C_z|1_(x∉C_z) for z∉A_x. Then EM_z≤2Σ_{s,t⊂P}ω_st(A_x)q_z^st and P(M_z>0)≤Σω_stq_z^st (7), with ω_st=G_st g_(A_x∖{s,t})/f_x and q_z^st=G_zsG_zt/G_st. No pair containing x appears. In the actual critical state, if W=Λ_R contains x and P⊂Λ_Lᶜ, then EM_W≤C_κR² binom(k,2)(L−R)^−κ for 0<κ<1/3 (13), uniformly over port directions and mutual distances; P remains finite.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md#2-a-root-excluding-switching-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md#actual-critical-passage-and-rate
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-multiplicity-response.md
+  note: Cross-review of the combined argument with disclosed contributions to the wired exterior and port-partition refinement; not wholly independent of every construction.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md#1-setup-inputs-and-prior-qualitative-results
+  note: The quantitative input is the actual critical pair-bridge bound (6).
+- type: use
+  target_location: https://arxiv.org/html/2406.15243v1#S2.SS1
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md#1-setup-inputs-and-prior-qualitative-results
+  note: The manuscript adopts Lemma 2.3 and equation (2.4) for switching.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md#1-setup-inputs-and-prior-qualitative-results
+  note: The manuscript adopts finite-source free-current convergence and absence of infinite marked two-current components.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

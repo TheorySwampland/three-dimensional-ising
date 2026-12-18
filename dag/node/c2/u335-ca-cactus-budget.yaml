@@ -1,0 +1,21 @@
+id: u335-ca-cactus-budget
+kind: conclusion
+title: A uniform cactus budget under the observation-subtree condition
+claim: For a finite zero-field ferromagnetic cactus, require that every retained cycle block in the minimal block–vertex subtree spanning the observations has at most three physical ports. With nonnegative source/rates satisfying qF≤w, every deterministic 0≤a≤w has E T_(H,q)(h(Y(u));a)≤(1+6√u)²T_(H,q)(0;w) at all finite u≥0. The constant does not grow with cycle number or length; the source projection preserves the physical observation law and original normalization.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cactus-source-reduction.md#1-the-finite-model-and-the-observation-subtree
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cactus-source-reduction.md
+relation_list:
+- type: use
+  target_id: u335-tp-general-tree-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cactus-source-reduction.md#5-one-global-tree-theorem-with-the-original-normalization
+  note: CA在全局精确约化后只应用一次TP。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,20 @@
+id: u332-l-susceptibility-row-fk-current-mass-separation
+kind: conclusion
+title: The exact susceptibility endpoint row separates current and FK cardinalities
+claim: At fixed 0<β<β_c, choose y with G_β(0,y)/χ_β, then actual currents (0△y,∅), and augment only the sourced current by independent Bernoulli(1−e^(−β)) edges. Write A_β for its complete double-current root cardinality and S_β for the physical FK root cardinality. The FK marginal has density |K₀|/χ_β relative to ordinary φ_β; the current law has P(z∈C₀)=G_β(0,z) and EA_β=χ_β. With μ_β=m_c(1/χ_β), P(S_β≤Lχ_β)≤Lμ_β/tanh L, E√(χ_β/S_β)≤√(2μ_β), and P(A_β≥ηS_β)≤min{1,(1+coth1)√(μ_β/η)} (FM28–FM29). Thus A_β/S_β→0 along every β↑β_c, including the actual LNR schedule. These are cardinalities in the unchanged row; they do not bound its full induced-hole variance loss or inverse-loss row.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/physical-fk-source-mass-separation.md#6-the-exact-subcritical-endpoint-row-used-by-lnr
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-physical-fk-source-mass-separation.md
+relation_list:
+- type: use
+  target_id: u332-l-physical-fk-source-size-bias-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/physical-fk-source-mass-separation.md#6-the-exact-subcritical-endpoint-row-used-by-lnr
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

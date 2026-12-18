@@ -1,0 +1,21 @@
+id: defect-finite-segment-small-amplitude
+kind: conclusion
+title: Finite amplitude on a growing segment
+claim: |-
+  Let P_θ,N be the entire physical-plane marginal of the normalized tilt exp(θB_N) of the canonical straight state, with centered segment score B_N, I_N=E(E[B_N|𝒫]²) and L_N=16βcK_IR√(π²/3−1)√(2N+1). For a=|θ|L_N≤1/4 and u=|θ|√I_N, √χ²(P_θ,N|P₀)≤u+2a². The forward entropy is at most log[1+(u+2a²)²], reverse entropy at most 4θ²I_N+7θ⁴L_N⁴, affinity at least [1+(u+2a²)²]⁻¹ᐟ², and total variation at most (u+2a²)/2. Every measure is a full physical-spin slice law.
+
+  For |θ|L_N≤1/4, the sum of the two directed entropies satisfies J(P_(θ,N),P₀)≤6θ²I_N+15θ⁴L_N⁴. In particular θ_N=N^(−3/4) gives J=O(N^(−1)) and TV=O(N^(−1/2)), uniformly in the observed transverse plane size. At θ_N=t/L_N with fixed |t|≤1/4, the affinity has a positive lower limit but the estimate does not prove return to P₀ for fixed nonzero t. This is a shrinking physical coupling change, not a fractional geometric translation.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/finite-segment-amplitude.md#finite-amplitude-theorem
+- research/critical-3d-ising-conformal-limit-defect/work/finite-segment-amplitude.md#growing-segment-regime
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/finite-segment-amplitude.md
+  note: 采用完整physical-plane Fisher估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

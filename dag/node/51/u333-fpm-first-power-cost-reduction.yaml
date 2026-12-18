@@ -1,0 +1,29 @@
+id: u333-fpm-first-power-cost-reduction
+kind: conclusion
+title: Two exact sufficient reductions of the original first-power upper cost
+claim: For every original precolor density $0\le j\le\xi$, FPM20 gives $0\le\mathcal J_R(j)\le3E_{\bar P}[\xi X\rho]$ and $E[\xi X\rho]\le p^{-1}\sqrt{(2+2\mathfrak C_{2,R})(6+2\mathfrak F_{2,R})}\le p^{-1}\sqrt{(2+2\mathfrak T_{2,R})(12+24\mathfrak L_R)}$. The actual root and field kernels remain distinct from their stronger static majorants. The separate target-blind pair comparison gives $E[\xi X\rho]\le p^{-1}[\sqrt{12}+2(188\cdot120)^{1/4}\sqrt{\mathfrak L_R}]$ (FPM22). These are finite reductions at every real radius, retaining the original finite measure and all dependent factors; no extra $E\xi$ factor is inserted, and $\mathfrak L_R$ is not asserted necessary for the endpoint.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#6-actual-first-power-j-cost-and-a-single-source-pair-test
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-review/complete-independent-review.md#1-verdict-exact-subject-and-limits
+relation_list:
+- type: use
+  target_id: u333-fpm-weighted-root-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#6-actual-first-power-j-cost-and-a-single-source-pair-test
+  note: FPM20 adopts FPM13’s actual root-square cost and retained defect.
+- type: use
+  target_id: u333-fpm-first-power-field-marginal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#6-actual-first-power-j-cost-and-a-single-source-pair-test
+  note: FPM20 adopts FPM16/19’s actual field-square cost and static majorant.
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#6-actual-first-power-j-cost-and-a-single-source-pair-test
+  note: FPM22 uses the original all-real fourth pool moment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

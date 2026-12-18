@@ -1,0 +1,38 @@
+id: u333-b-low-cycle-pool-coefficient
+kind: conclusion
+title: Low-cycle roots contribute only a vanishing original whole-pool coefficient
+claim: For any event $A$ measured before physical colors, BLC23 gives $0\le\mathcal J_R(A)\le C_*B_RP_R(A)^{1/4}$, with $C_*=(\sqrt2/p)[3(15!!)]^{1/8}$ and $p=\tanh^2\beta_c$, retaining the original source-biased physical moments. For $\mathcal D=\{L_\square\le a_\square|K|\}$, BLC25 gives, for $h\ge16$, $0\le\mathcal J_R(\mathcal D)\le21B_Rh/\lambda_R+C_*B_RC_\vartheta^{1/4}e^{-c_\vartheta h/4}$. Its logarithmic cutoff yields $\mathcal J_R(\mathcal D)\le CB_R[1+\log(2+\lambda_R)]/\lambda_R\le C'B_R\log(2+R)R^{-4/3}$ at every real scale. This includes raw support trees and all roots with raw cycle rank at most $a_\square|K|$. It does not bound the full coefficient by a quantity tending to zero; normalized contributions retain $B_R/m_R$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#6-contribution-to-the-same-original-physical-coefficient
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#7-observer-normalization-and-the-necessary-remaining-geometry
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/blc/reviewer/complete-independent-review.md#1-裁决与严格采用范围
+relation_list:
+- type: use
+  target_id: u333-b-small-root-pool-coefficient
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#6-contribution-to-the-same-original-physical-coefficient
+  note: BLC25 uses the small-root bound BLC24.
+- type: use
+  target_id: u333-b-low-plaquette-root-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#6-contribution-to-the-same-original-physical-coefficient
+  note: BLC25 uses BLC13 on the large-root part of the same event.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#6-contribution-to-the-same-original-physical-coefficient
+  note: BLC21 keeps SSG3–4’s actual source-biased physical density in the moment transfer.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#6-contribution-to-the-same-original-physical-coefficient
+  note: BLC21 adopts PPD19/BCR16 for the original nominal pool norm.
+- type: rule_out
+  target_id: u333-b-joint-surviving-response-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-plaquette-abundance-and-the-original-pool-response.md#0-result-and-exact-boundary
+  note: Raw support trees or roots with insufficient local-cycle density cannot carry a nondecaying whole-pool coefficient at fixed bounded completion cost.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: u332-e-independent-vacancy-gaussianization
+kind: conclusion
+title: Independent vacancy fields have Gaussian Schwartz asymptotics on the same collapse branch
+claim: Use the original rational independent plane mask CG9, then fresh free spins in its complement, with the unchanged full-state normalization. On a hypothesized branch of the same prescribed CA/SQ scale list with $\delta_R\to0$, CG15 gives locally uniform entire-cylinder approximation by the centered Gaussian with the actual prelimit mean covariance $\bar C_{\alpha,R}$, uniformly over every fixed bounded dose interval. CG16 gives all fixed Schwartz mixed Wick asymptotics, including signed and noncompact tests. Every field-law subsequential limit at deterministic bounded doses is centered Gaussian, possibly degenerate. Neither existence of the branch nor convergence or operator identification of the averaged covariance is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/independent-vacancy-schwartz-gaussianization.md#6-averaging-the-actual-generating-functions-around-the-prelimit-mean-covariance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/independent-vacancy-schwartz-gaussianization.md#7-all-mixed-moments-and-finite-dimensional-limits
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/independent-vacancy-schwartz-gaussianization.md#8-tightness-as-tempered-distributions-and-identification-of-every-limit
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-independent-vacancy-schwartz-gaussianization.md
+relation_list:
+- type: use
+  target_id: u332-e-punctured-domain-schwartz-cumulant
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/independent-vacancy-schwartz-gaussianization.md#6-averaging-the-actual-generating-functions-around-the-prelimit-mean-covariance
+  note: CG15 first averages the uniform conditional cumulant/generating-function estimate.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cavity-calibrated-independent-vacancies.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/independent-vacancy-schwartz-gaussianization.md#5-the-ca-input-and-the-extension-from-gaussian-envelopes-to-all-schwartz-probes
+  note: CG10 explicitly adopts CA19 with its original independent mask and same-list collapse condition.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

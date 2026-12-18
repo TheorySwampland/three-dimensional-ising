@@ -1,0 +1,29 @@
+id: defect-source-containing-occupation
+kind: conclusion
+title: Source-containing occupation and product-certificate cap
+claim: Let Ω_R be a finite vertex set containing the complete positive support of at least one original smooth source, and let c_R be the mean occupation |K∩Ω_R| of the actual critical collision component. Then c_R≥c_εR^(−ε)χ_R≥c′_εR^(4/3−ε). Thus a bubble-sized upper divisor is excluded for this occupation, without a radial assumption or positive continuum deficit. If |Ω_R|≤CR³, the exact-divisor product certificate 𝒞_R=2L_R/c_R≤D_R satisfies 𝒞_R/V_*≤C_εR^(−1+ε). This bounds the product certificate, not the actual fourth deficit. Both conclusions require the full support inclusion and give no corresponding source-excluding-window estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/joint-endpoint-geometry.md#source-containing-occupation
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/joint-source-geometry-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/current-separator-clearing.md#local-covariance-loss-and-occupation
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/joint-endpoint-geometry.md
+  note: 使用strong localized seed。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/susceptibility-growth-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/joint-endpoint-geometry.md
+  note: 采用χ_R下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/packet-star-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/joint-endpoint-geometry.md
+  note: 采用positive-probe covariance estimate。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

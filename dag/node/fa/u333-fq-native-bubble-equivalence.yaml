@@ -1,0 +1,23 @@
+id: u333-fq-native-bubble-equivalence
+kind: conclusion
+title: Three equivalent native smallness conditions
+claim: For the actual covariance satisfying (2), B_N=o(N), χ_N=o(N²) and Nq(N)→0 are equivalent (23), with no infrared estimate or regular-variation assumption. If sup_a L_a<∞, any one makes every smear (5) vanish. Neither these equivalent statements nor the sufficient logarithmic improvement is proved for the critical model here. The ordinary Coulomb upper bound only yields B_N=O(N) and Var 𝓥_a(f)=O(L_a²), not vanishing for bounded nonzero L_a. Under the additional one-sided envelope $G(z)\le C(1+|z|_\infty)^{-2\Delta}$, $1/2<\Delta<1$, (27)–(28) give the displayed running-coefficient vanishing regimes. The $\Delta>3/4$ branch would make the full bubble finite and is therefore vacuous for the actual critical three-dimensional model; it is retained only as an algebraic shell estimate for other covariance inputs.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/running-bilinear-vector-bound.md#4-three-equivalent-native-smallness-conditions
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-dimensional-flux-input-budget.md#3-a-sufficient-input-that-already-works-for-ordinary-cubes
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-running-bilinear.md
+  - research/critical-3d-ising-conformal-limit-2/msg/running-bilinear-adoption-review.md#bound-and-premise
+  note: Explicitly checks the running-support bilinear budget, actual bubble/susceptibility/axis equivalence and Schwartz bound; the additional smallness premise stays unproved.
+relation_list:
+- type: use
+  target_id: u333-fq-running-bilinear-bubble
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/running-bilinear-vector-bound.md#5-power-envelope-consequences-and-running-coefficients
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,53 @@
+id: base2-adaptive-source-law
+kind: conclusion
+title: Finite source law
+claim: |-
+  Take a fixed vector \(U=(U_1,\ldots,U_k)\), with \(U_\ell=\sum_x b_{\ell,x}\sigma_x\), and choose
+
+  \[
+  w_x\ge\sum_{\ell=1}^k|b_{\ell,x}|,\qquad
+  \mathbb E_0 M^2\le C.
+  \tag{5}
+  \]
+
+  The quantitative law conclusion uses a zero-field original prior. Its signed source marginals have the common unconditional sub-Gaussian proxy \(C\), by positive-envelope moment comparison. No conditional GHS estimate is asserted after observing the baseline.
+
+  Let \(\nu_j=\mathcal L(U\mid\mathcal F_j)\). The compact-net proof in [product-record-stability](product-record-stability.md), equations (8)–(11), requires only (6) and common unconditional tails; it does not require that \(\mathcal F_n\) itself be a product record. It gives, for every fixed \(1\le r<\infty\),
+
+  \[
+  \boxed{\qquad
+  \mathbb E W_r(\nu_n,\nu_0)^r
+  \le\Omega_{k,r,C}(\rho_M)
+  \le\Omega_{k,r,C}(nA_*^2),
+  \qquad \Omega_{k,r,C}(u)\longrightarrow0\quad(u\downarrow0).
+  \qquad}
+  \tag{7}
+  \]
+
+  when \(C>0\); taking the infimum defines the same modulus. Both averaged posterior tails equal the corresponding prior tail. If \(C=0\), all sources vanish; if \(\rho_M=0\), the two conditional source laws agree almost surely.
+
+  The estimate is annealed over the original experiment, uniformly over allowed baselines and policies. Since the seed is independent, \(\nu_0=\mathcal L(U\mid Y)\). If the baseline is trivial, it is the prior law. No source marginal limit is required. Retaining only part of the final transcript, while keeping the baseline, preserves the upper bound in terms of the full transcript's \(\rho_M\), by conditional-expectation contraction and the same compact-net argument. It does not assert (3) with the smaller transcript's envelope variance.
+
+  With the actual critical block-variance normalization, the same theorem gives posterior stability for n_R=o(R) legal queries, uniformly in the outer free box, complete native baseline and policy. This is an integrated finite-source Wasserstein conclusion, not Shannon-information or microscopic total-variation independence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law.md#finite-source-law
+- research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law.md#actual-block-normalization
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/product-record-stability.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law.md#finite-source-law
+  note: 沿用条件源律的 Wasserstein 模
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/adaptive-record-law.md#finite-source-law
+  note: 采用式 (3.3)–(3.5) 的查询预算与块方差界
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

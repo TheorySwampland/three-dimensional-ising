@@ -1,0 +1,28 @@
+id: u333-c-iic-infinite-intersection-almost-sure
+kind: conclusion
+title: Almost-sure infinite intersection of independent IICs
+claim: 'For every fixed pair of roots $a,c$, the probability $\mathsf J^{a,c}(|C\cap C''|=\infty)$ is one: IT9 and IT12 put the probability in $\{0,1\}$, and IT13 gives positivity. Coincident roots are allowed, with the two IIC experiments still independent. For any sub-sigma-field $\mathcal H$, $E[1_A\mid\mathcal H]=1$ almost surely (IT14). This is not a resampling claim or a positive finite-radius conditional meeting bound uniform in histories. The original Gaussian root mixture therefore has global IIC reference probability one. The local truncation, finite-source comparison and augmentation costs in MI remain unpaid; the proof uses the union of surviving infinite branches as a raw-tail representative and assumes no one-endedness.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/unique-infinite-iic-component-and-almost-sure-intersections.md#5-upgrading-the-existing-positive-probability
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/unique-infinite-iic-component-and-almost-sure-intersections.md#4-a-tail-representative-that-does-not-select-an-end
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/unique-infinite-iic-component-and-almost-sure-intersections.md#6-the-original-gaussian-reference-and-the-remaining-scale-problem
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-unique-infinite-iic-component-and-almost-sure-intersections.md
+relation_list:
+- type: use
+  target_id: u333-c-iic-unique-infinite-component
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/unique-infinite-iic-component-and-almost-sure-intersections.md#4-a-tail-representative-that-does-not-select-an-end
+- type: use
+  target_id: u333-c-iic-product-spatial-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/unique-infinite-iic-component-and-almost-sure-intersections.md#5-upgrading-the-existing-positive-probability
+- type: use
+  target_id: u333-c-iic-infinite-intersection-positive
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/unique-infinite-iic-component-and-almost-sure-intersections.md#5-upgrading-the-existing-positive-probability
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

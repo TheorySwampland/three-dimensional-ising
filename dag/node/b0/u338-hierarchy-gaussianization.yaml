@@ -1,0 +1,27 @@
+id: u338-hierarchy-gaussianization
+kind: conclusion
+title: Uniform Gaussian replacement of a nested predictor hierarchy
+claim: In the prescribed critical free state, fix any divisibility chain 1 = r₀ | ⋯ | r_J = s and an absolutely summable Hilbert-valued spin source X. There is a conditionally Gaussian reverse martingale G_i given F_s such that P_sX+G_i matches all conditional first and second moments of the predictor record P_{r_i}X. For bounded C³ functionals of the hierarchy, the conditional error is at most C ||D³F||∞ Σ_C a_C^(3/2). Using the maximum norm over levels, the constant is independent of J, intermediate divisors, Hilbert dimension and revealed coarse grid. The colored hierarchy comparison retains bounded coarsest-grid insertions and every fixed mixed moment at selected levels, with error CS independent of the number of unused grid levels.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchy-gaussianization-batch-03.md#1-native-statement-and-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/nested-grid-path-batch-03.md
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchy-gaussianization-batch-03.md#5-physical-normalization-and-useful-corollaries
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-hierarchy-gaussianization-batch-03.md
+relation_list:
+- type: use
+  target_id: u338-grid-field-elimination
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchy-gaussianization-batch-03.md#2-coarse-cell-localization-of-the-entire-record
+  note: 采用粗胞条件独立。
+- type: use
+  target_id: u338-cell-gaussianization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/hierarchy-gaussianization-batch-03.md#2-coarse-cell-localization-of-the-entire-record
+  note: 采用条件 Hilbert 矩预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

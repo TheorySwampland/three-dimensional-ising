@@ -1,0 +1,18 @@
+id: u337-infinite-gaussian-boundary-realization
+kind: conclusion
+title: Finite Gaussian boundary rank and an infinite-state realization
+claim: For jointly centered Gaussian vectors U,V in R^N and B in R^m, conditional independence given B forces Cov(U,V)=Cov(U,B)Cov(B)^dagger Cov(B,V), of rank at most m. The strict Riesz cross-covariance rank therefore excludes such separation at N=m+1, with the stated spectral or finite-observable scope. An infinite isonormal boundary family indexed by L^2(nu_q), constructed from Gaussian white noise over rates, separates past and future and realizes covariance integral exp(-r|t-u|)nu_q(dr). This is a Gaussian reference construction.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/plane-rank.md#7-meaning-of-a-finite-gaussian-boundary-state
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/plane-projection-review.md
+  note: 独立解析检查覆盖投影常数、秩界、Gaussian 实现及 decoder 界方向；范围不包括原 Ising 无限体积边界充分性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

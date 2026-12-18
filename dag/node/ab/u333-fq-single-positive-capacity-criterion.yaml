@@ -1,0 +1,31 @@
+id: u333-fq-single-positive-capacity-criterion
+kind: conclusion
+title: Conditional occupation-capacity bounds for the single positive current
+claim: In the actual critical full-Gaussian experiment on the same SQ list as RC, put μ_i⁺=(w_i/λ)1_(i∈T∩B_R), m_R⁺=Σ_iμ_i⁺ and a_R⁺=Em_R⁺. The transferred upper two-visit bound gives E(m_R⁺)²≤2 and E I_α,R(μ⁺)≤K_α for 0<α<3/2. If a=a_R⁺>0, P{Cap_α(T∩B_R)≥a⁴R^α/(64K_α)}≥a²/16 (CI14). For the actual occupation energy ℬ_R⁺, (a_R⁺)²≤E Cap_R^F(T∩B_R)ℬ_R⁺≤(2δ_R−δ_R²)ℬ_R⁺≤(2δ_R−δ_R²)𝔅_R (CI17), with the credited bubble ceiling in CI16. Neither positive mass nor comparability of ℬ_R⁺ to the augmented bubble is established. The known endpoint contribution is of order 1/λ (CI10), which is not an upper bound on a_R⁺.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md#5-conditional-rc-consequences-with-all-losses-retained
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md#3-the-rc-occupation-measure-and-the-exact-step-that-does-not-transfer
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md#4-endpoint-inclusion-and-the-old-response-certificates
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: u333-fq-single-positive-attachment-capacity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md#5-conditional-rc-consequences-with-all-losses-retained
+  note: CI17 applies the existing PT upper budget to the actual occupation trial.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md#5-conditional-rc-consequences-with-all-losses-retained
+  note: CI13–CI14 adopt RC occupation and Riesz-energy mechanisms; lower first mass is not transferred.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md#5-conditional-rc-consequences-with-all-losses-retained
+  note: CI16 explicitly credits IB17 for the same-SQ bubble ceiling.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-positive-capacity-interface.md#5-conditional-rc-consequences-with-all-losses-retained
+  note: CI17 explicitly applies the existing NB arbitrary-observer mean/bubble mechanism.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

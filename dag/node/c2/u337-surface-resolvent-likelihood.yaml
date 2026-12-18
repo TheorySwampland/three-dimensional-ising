@@ -1,0 +1,25 @@
+id: u337-surface-resolvent-likelihood
+kind: conclusion
+title: 同一小平面强化的真实 χ² 上预算
+claim: SR-B：同一实际有限平面强化，若 2q_r<1，则 log(1+χ²(μ_{1,r}||μ))≤4S_P²||r||₂²/[(1−q_r)(1−2q_r)]；因密度只依平面，这也恰为平面边缘 χ²。固定正小 ℓ² 预算给有界费用，不声称 TV 或 χ² 趋零。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#7-a-likelihood-budget-from-the-same-surface-norm
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-surface-resolvent-window.md
+relation_list:
+- type: use
+  target_id: u337-surface-resolvent-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#7-a-likelihood-budget-from-the-same-surface-norm
+  note: 同一平面算子范数估计；源律不变。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#7-a-likelihood-budget-from-the-same-surface-norm
+  note: TSc23 的真实路径 Fisher/行列式似然界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

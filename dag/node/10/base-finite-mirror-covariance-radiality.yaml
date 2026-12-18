@@ -1,0 +1,59 @@
+id: base-finite-mirror-covariance-radiality
+kind: conclusion
+title: Finite-mirror covariance radiality
+claim: |-
+  Let
+
+  \[
+  C=c\delta_0+C_0(x)\,dx,\qquad c\ge0,
+  \tag{1}
+  \]
+
+  be a positive Radon measure on \(\mathbb R^3\), regarded as a tempered covariance distribution. Assume the following.
+
+  * \(C_0\) is nonnegative and locally integrable, with a continuous representative on \(\mathbb R^3\setminus\{0\}\).
+  * For some \(A<\infty\),
+      \[
+      C_0(x)\le A|x|^{-1}\qquad(|x|\ge1).
+      \tag{2}
+      \]
+  * The distribution is invariant under signed coordinate permutations and is reflection positive for the mirrors with normals
+      \[
+      \mathcal N=\{e_i\}
+      \cup\{(e_i\pm e_j)/\sqrt2:i<j\}.
+      \tag{3}
+      \]
+
+  Reflection positivity is tested with smooth compact functions supported strictly inside the corresponding open half-space. Positive definiteness of \(C\) may be included as a covariance hypothesis, but the proof derives positive definiteness of \(C_0\) directly from these assumptions.
+
+  Then both \(C_0\) and \(C\) are rotationally invariant. More precisely, with the Bochner convention
+
+  \[
+  C_0(x)=\int e^{ik\cdot x}\,d\gamma_0(k),
+  \]
+
+  one has
+
+  \[
+  \begin{gathered}
+  d\gamma_0(k)=F(k)\,dk,\qquad F\ge0,\\
+  F\text{ real analytic on }\mathbb R^3\setminus\{0\},\\
+  F(k)\le B(1+|k|^{-2}),\qquad
+  \lim_{R\to\infty}\sup_{|k|\ge R}F(k)=0,
+  \tag{4}
+  \end{gathered}
+  \]
+
+  and \(F\) is radial. No plane trace of \(C_0\), normal-fiber integrability of \(F\), homogeneous scaling, or power bound at the physical origin is assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md#analytic-statement
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md#review-record
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

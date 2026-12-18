@@ -1,0 +1,22 @@
+id: u3310-rooted-first-pair-recursion
+kind: conclusion
+title: The rooted first-pair recursion keeps avoidance and every queried edge
+claim: For a finite connected free NN graph at β>0 and distinct even source set B={x₁,…,x_(2n)}, use the actual fixed-order EX query rule. A history ending at x_j has weight t^L Z_(B\{x₁,x_j})(E\K)/Z_B(E), with K including zero answers. For the proper two-source law π_(x₁→x_j), G_B=Σ_(j≥2)G_(1j)E_π[1_{V_H∩(B\{x₁,x_j})=∅}G_(B\{x₁,x_j})^K]. No (1−t) factor is added for a zero answer. Fixed-source completion passes this recursion to the original critical free state; coincident endpoints use the single empty history only in the separately stated repeated-label formulas.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#1-a-rooted-first-pair-kernel-on-a-finite-nn-graph
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#2-infinite-free-limit-with-a-paid-history-tail
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-critical-source-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md#2-infinite-free-limit-with-a-paid-history-tail
+  note: SP uses the established HC proper fixed-source law before taking the source-mesh limit.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

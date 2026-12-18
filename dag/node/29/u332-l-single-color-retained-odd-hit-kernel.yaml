@@ -1,0 +1,20 @@
+id: u332-l-single-color-retained-odd-hit-kernel
+kind: conclusion
+title: Conditioning on the independent second color gives a valid odd-hit covariance kernel
+claim: In a finite graph at nonnegative field b, sample the actual physical currents R_b^∅ and R_b^(Bxy) independently, Bxy={x}△{y}. Let C_x² be x’s positive-support component in the second current and A₂=∂_E n²△Bxy. The complete switched covariance obeys Γ_b(x,y)≤G_b(x,y)E_(R_b^(Bxy))[1_(C_x²∩A₂=∅)exp{−Σ_(z∈C_x²)[2log cosh b_z+p_z^∅/2]}] (ROH21). The first-color vacuum void law is applied conditionally only on the independent second current. Both true source normalizers, positive even counts and the second-color source constraint remain. On the retained event y∈C_x². Conditioning instead on the two-color union, which depends on the first odd set, is not justified by this argument.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md#5-a-permissible-random-set-condition-on-the-independent-second-color
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-regional-odd-source-count-and-single-color-hit.md
+relation_list:
+- type: use
+  target_id: u332-l-source-conditioned-regional-odd-void
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md#5-a-permissible-random-set-condition-on-the-independent-second-color
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

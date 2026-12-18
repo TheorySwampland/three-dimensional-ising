@@ -1,0 +1,22 @@
+id: u335-pt-original-gram-mass-trace-moments
+kind: conclusion
+title: All joint mass and covariance-trace moments under the original Gram law
+claim: In the unchanged adapted finite model, E_Π₀[M_Cᵖτ_CᵐM_Dᵘτ_Dᵛ]≤F_(p,m)F_(u,v) for nonnegative integers, where n=p+2m, F_(0,0)=1 and F_(p,m)=D_n p!m!/[(n−1)!(p+m)] when n≥1. The stronger simultaneous polynomial bound is E_Π₀[W_n(M_C,τ_C)W_r(M_D,τ_D)]≤D_nD_r. The original Gram weight is paid once; C,D need not be independent and no fixed-root conditional version is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md#joint-mass-and-covariance-trace-moments-under-the-original-gram-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-deletion-tensor-hs-hierarchy.md#2-exact-labelled-extraction-of-every-higher-tensor-power
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-mass-trace-moments.md
+relation_list:
+- type: use
+  target_id: u335-pg-original-gram-all-joint-mass-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md#2-precisely-reused-pg-derivative-and-sign-inputs
+  note: PT extracts mixed powers and retained polynomials from PG’s already paid derivative; it retains DC’s low-order priority.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

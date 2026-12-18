@@ -1,0 +1,21 @@
+id: u335-oc4-sixth-fixed-matching-obstruction
+kind: conclusion
+title: An arbitrary sixth-cumulant fixed matching cannot be used
+claim: For two spins with G_ab=u∈(0,1), κ₆(a,a,a,b,b,b)=4u+12u³, whereas the matching pairing every a with a b gives u³. No universal finite multiplier of that chosen matching bounds the sixth cumulant as u→0. This excludes an unrestricted extension of the fourth-cumulant fixed-matching network lemma; it does not refute a joint estimate for OF17.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-occupation-fourth.md#8-precise-next-obstruction-and-unchanged-open-targets
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-current-occupation-fourth.md
+relation_list:
+- type: rule_out
+  target_id: u335-oc4-double-sixth-contraction-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-occupation-fourth.md#8-precise-next-obstruction-and-unchanged-open-targets
+  note: Rules out paying OF17 by silently allowing arbitrary sixth factors in the fourth fixed-matching lemma; other joint network estimates remain possible.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

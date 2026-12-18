@@ -1,0 +1,49 @@
+id: base2-slab-same-strength-error
+kind: conclusion
+title: Same-strength slab prediction-risk comparison
+claim: |-
+  For completeness, the inherited finite comparison also applies at the natural slab scale without importing its later inverse-susceptibility normalization theorem. Put \(p=2\Delta\), assume the native covariance envelope \(G(x,y)\le C(1+|x-y|)^{-p}\), and use erasure probability \(s_a\) itself, for sufficiently small mesh at fixed strength.
+
+  For a fixed real linear combination \(W=\sum_xw_x\sigma_x\) of the normalized bulk tests in (11), write \(F_i=\sum_x|w_x|G(x,i)\) and \(\mathcal I_W(\mathcal C)=\operatorname{Var}(\mathbb E[W\mid\mathcal C])\). Equations (2) and (13) of the inherited theorem give
+
+  \[
+  0\le\mathcal I_W(\mathcal E_{s_a})-\mathcal I_W(Y_{s_a})
+  \le
+  \sum_i s_aF_i^2\sum_{j\ne i}s_aG(i,j)^2
+  +\sum_i s_a^2F_i^2.
+  \tag{15}
+  \]
+
+  Source separation gives \(F_i\le C a^\Delta\) on the bounded observed slab, hence \(\sum_i s_aF_i^2\le C\). The three-dimensional bubble sum gives
+
+  \[
+  \sup_i\sum_{j\ne i}s_aG(i,j)^2\le C\,r_p(a),\qquad
+  r_p(a)=
+  \begin{cases}
+  a^p,&1<p<3/2,\\
+  a^{3/2}\log(2/a),&p=3/2,\\
+  a^{3-p},&3/2<p<2.
+  \end{cases}
+  \tag{16}
+  \]
+
+  The last term in (15) is \(O(a^{3-p})\), so the full same-strength prediction-risk difference is \(O(r_p(a))\) and tends to zero in all these analytic ranges. Constants may depend on the fixed slab, sources, and strength. Apply (15) to \(U+V\) and \(U-V\), using their absolute source envelopes. Polarization then shows that the averaged cross covariances for Gaussian observations and same-strength erasures differ by \(O(r_p(a))\) as well.
+
+  Consequently any established fixed-strength Gaussian-branch limit for these explained variances or averaged source cross covariances also transfers to complete erasure records. This does not identify the two posterior means on a common probability space, their raw likelihoods, or their record entropies. The exact lower-density inequality (10) is separate: it holds at every finite precision and does not require a vanishing comparison error.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/slab-channel-comparison.md#same-strength-consequence-of-the-inherited-theorem
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/slab-channel-review.md#inherited-finite-error-and-slab-rate
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-channel-universality.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/slab-channel-comparison.md#same-strength-consequence-of-the-inherited-theorem
+  note: 采用原 finite same-strength error 后作三维 bubble 求和。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

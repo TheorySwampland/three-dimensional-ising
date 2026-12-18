@@ -1,0 +1,21 @@
+id: u337-o-signed-fk-variance-covariance
+kind: conclusion
+title: Signed sources need not have positively correlated FK variances
+claim: On the same two-spin edge, the sources σ₁+σ₂ and σ₁−σ₂ have conditional variances 2(1+I) and 2(1−I), whose covariance is −4t(1−t)<0; for individually normalized sources the covariance is −t/(1+t). The positive-source FK covariance sign cannot be applied to arbitrary signed bases.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md#8-failure-record-and-remaining-relative-estimate
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/spatial-compensation-review.md
+  note: The complete review explicitly covers both exact failure examples.
+relation_list:
+- type: refer
+  target_id: u337-e-fk-common-variance-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md#8-failure-record-and-remaining-relative-estimate
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

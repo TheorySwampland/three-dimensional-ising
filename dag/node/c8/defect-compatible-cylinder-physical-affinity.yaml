@@ -1,0 +1,22 @@
+id: defect-compatible-cylinder-physical-affinity
+kind: conclusion
+title: The actual translated free-cylinder slices have polynomial physical affinity
+claim: For a finite transverse set W compatible with the exact unit-line-shift involution, free transverse boundary and positive critical longitudinal couplings, put A=|W|, L=⌈2K_IRA⌉ and M_W=K_IR²[H_(L−1)+28/9]. The bond-centered Perron vectors satisfy 〈χ₀,χ₁〉≥exp(−4β_c²M_W), with exact identity 〈χ₀,χ₁〉=cosh β_c〈ψ₀,ψ₁〉. Thus the full physical slice affinity is at least sech β_c exp(−4β_c²M_W)≥cA^(−4β_c²K_IR²). The compared laws are entire slices of two compatible finite free cylinders, not growing restrictions of infinite-width states. The estimate allows overlap to vanish with width and supplies no relative-entropy upper bound or infinite-width atom.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity-review.md
+  note: The independent full-file audit covers the free-cylinder separator, retained inverse-distance prefactor, weighted square sums, actual physical Perron normalization and scalar seam susceptibility.
+relation_list:
+- type: use
+  target_id: defect-free-cylinder-spin-cutoff
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md#a-separator-estimate-on-the-positive-cylinder
+  note: The endpoint interaction sum uses the retained cylinder spin cutoff and weighted square moment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

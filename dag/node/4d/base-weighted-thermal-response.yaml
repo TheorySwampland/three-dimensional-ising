@@ -1,0 +1,24 @@
+id: base-weighted-thermal-response
+kind: conclusion
+title: Finite-graph weighted thermal-response inequality
+claim: On a finite zero-field ferromagnetic graph, take a nonnegative spin sum M and positive energy weights q_e on edges with K_e>0. Put U=−κ₄(M), R=Cov(M²,H_q), m=min F_u>0, M₀=max F_u, λ=max(q_e/K_e), and Q=Σ_(e,d)q_eq_d(Σ_(u∈e,v∈d)G(u,v))². Then R²≤U[4(M₀/m)⁴Q+λR/m²]. Neither periodic boundary conditions nor translation invariance are assumed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#finite-graph-weighted-inequality
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#review
+relation_list:
+- type: use
+  target_id: base-current-hessian-bound
+  evidence_location: research/critical-3d-ising-conformal-limit/work/thermal-response-route.md#finite-graph-weighted-inequality
+  note: 采用独立修复的 Hessian 输入；不采用被审计的 CM4。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/thermal-stability.md
+  note: 后续无剖面比的加强。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

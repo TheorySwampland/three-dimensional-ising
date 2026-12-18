@@ -1,0 +1,29 @@
+id: astra-e-growing-source-augmented-overlap
+kind: conclusion
+title: Growing-source augmented overlap has an explicit bubble ratio and a selected reciprocal-log bound
+claim: In the prescribed infinite critical free state on Z³, use the full Gaussian source w_N(z)=exp(−|z|²/(2N²)) and a fixed nonempty macroscopic cube D_N of side comparable to N. With χ_N=Σ_{|z|∞≤N}G(z), B_R=Σ_{|z|∞≤R}G(z)² and J_D=|K∩K′∩D| for independent original sourced-plus-vacuum components, E J_DN≍_Dχ_N²/N³, E J_DN²≤C_Dχ_N²B_cDN/N³, and P(J_DN≥a_Dχ_N²/N³)≥b_Dχ_N²/(N³B_cDN) (AS6–7). The same statements hold for a fixed nonzero nonnegative compact smooth source with a sufficiently small observer in its positive core, applied to its own endpoint law. On AS8’s selected SQ scales R_j=floor(n_j/16), an observer of diameter≤2R_j gives probability≥b_D/log(2+R_j), with χ_Rj²/R_j³≥c but no asserted divergence (AS10). Common occupied-branch vertices obey the same scale bounds with changed constants. Fix N, cut off endpoints, exhaust free boxes and remove the cutoff before varying N. These are four-current overlap bounds; no physical two-current fourth-deficit lower bound or uniform positive probability is inferred.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#2-the-actual-critical-growing-source-consequence
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#3-what-the-selected-plane-contact-scales-do-and-do-not-add
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#5-physical-amplitude-and-source-record
+topic_list:
+- current
+verification:
+  status: no_check
+relation_list:
+- type: use
+  target_id: astra-e-source-cluster-bubble-collision
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#2-the-actual-critical-growing-source-consequence
+  note: AS6–7 apply AS1–3 to the unchanged complete-source law.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#2-the-actual-critical-growing-source-consequence
+  note: AS5 and the compact-source variant expressly use own MS4–MS8.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p15-AS-context.txt#3-what-the-selected-plane-contact-scales-do-and-do-not-add
+  note: AS8–10 use the selected past-scale envelope SQ9–SQ16, including its endpoint logarithm.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

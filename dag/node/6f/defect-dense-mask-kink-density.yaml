@@ -1,0 +1,25 @@
+id: defect-dense-mask-kink-density
+kind: conclusion
+title: Positive kink density under weighted masks
+claim: |-
+  Under the exact physical mask-spin law for actual full-strength row masks, let D_n count internal mask kinks, L=⌊n/2⌋ and p₀=sech²βc/2. Then D_n stochastically dominates Bin(L,p₀), and Q_n(D_n≤Lp₀/2)≤e^(−Lp₀/8). For matching-parity central occupancy |m|≤R√n, Q_n(D_n≤Lp₀/2 | M_n=m)≤C_R√n e^(−Lp₀/8) for sufficiently large n. Thus partition-weighted masks have linearly many actual kinks, also under a central occupancy constraint; the exterior sign field stays fixed and each finite mask closes.
+
+  With τ=−p(1/2) and ρ=τ−log coshβ, the strict midpoint pressure bound gives ρ>0 and |log A_n+ρn|≤2β²K²(H_n^harm+1). All central occupancy averages have that same exponential decay rate, retaining a possible O(log n) boundary correction. The full interval is the extreme occupancy m=n, outside the central theorem; neither finiteness nor divergence of its large-length self-cost is proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md#positive-kink-density
+- research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md#pressure-and-unresolved-boundary-term
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/dense-mask-normalization-review.md
+relation_list:
+- type: use
+  target_id: defect-dense-mask-local-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-mask-normalization.md#positive-kink-density
+  note: 使用 exact physical midpoint joint law。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: defect-ribbon-hessian-log-obstruction
+kind: conclusion
+title: Scalar Hessian bounds do not force one-logarithm tension
+claim: The deterministic cost F(x,y)=(x+y)[log²(e+xy/(x+y))−1], zero on the axes, is symmetric, nonnegative, increasing, separately concave and subadditive. It satisfies the stated area, perimeter, global log-squared growth, pure curvature, bounded mixed-corner and bounded fixed-width remainder estimates, yet lim_{N→∞}F(N,M)/N=log²(e+M)−1. Thus these scalar shape estimates alone do not force O(log M) strip tension. This is not an Ising model or a free energy on all mod-two cycles. A genuine bound |Δ_NΔ_MF|≤C/(M+1) for N≥M would be stronger and sufficient.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-hessian-obstruction.md#consequence-and-scope
+- research/critical-3d-ising-conformal-limit-defect/msg/ribbon-mixed-response.md#limit-of-the-hessian-mechanism
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/ribbon-geometric-response-review.md
+  note: Independent review of the adjacent-response and scalar-obstruction manuscripts; pressure/word conclusions have a separate review.
+relation_list:
+- type: rule_out
+  target_id: defect-generic-ribbon-one-log-tension-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/ribbon-hessian-obstruction.md#consequence-and-scope
+  note: Deducing one-logarithm strip tension solely from the listed scalar cost, pure-curvature and mixed-corner bounds.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

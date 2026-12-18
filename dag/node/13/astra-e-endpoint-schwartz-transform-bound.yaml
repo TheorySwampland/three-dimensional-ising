@@ -1,0 +1,27 @@
+id: astra-e-endpoint-schwartz-transform-bound
+kind: conclusion
+title: The repaired endpoint transform bound retains the actual covariance
+claim: Under the all-scale endpoint condition, let h_m(x)=(1+|x|∞)^(−m), integer m>3, p_m(f)=sup_x(1+|x|∞)^m|f(x)|, v_{N,m}=EX_N(h_m)², and d_{N,m}=3v_{N,m}²−EX_N(h_m)⁴. Then v_{N,m}≤C_m, d_{N,m}≤C_m(log N)^(−γ), and for every real Schwartz f and complex z, |Ee^{zX_N(f)}−e^{z²C_N(f,f)/2}|≤(d_{N,m}/24)p_m(f)⁴|z|⁴exp[p_m(f)²v_{N,m}|z|²/2]. The covariance remains the actual N-dependent covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md#3-quantitative-gaussian-approximation-on-all-of-schwartz-space
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md#6-review-scope-and-research-decision
+  - research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md#adopted-consequence
+  note: All-scale implication and finite Schwartz-envelope/Lee–Yang coefficient checks. Gaussian Sections 3–4 retain the prior separated four-point theorem and the repaired all-order source bound. The bounded complete adoption audit covers the three pinned endpoint manuscripts and the repaired all-order input. Conditional endpoint envelope, arbitrary scalar normalization and covariance-convergence limitations are retained.
+relation_list:
+- type: use
+  target_id: astra-e-bubble-marginal-gaussianity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md#3-quantitative-gaussian-approximation-on-all-of-schwartz-space
+  note: Only the prior separated-point four-point estimate is invoked here.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md#3-quantitative-gaussian-approximation-on-all-of-schwartz-space
+  note: The source explicitly uses the repaired Lee–Yang source coefficient bound, not literal ADC (6.44).
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

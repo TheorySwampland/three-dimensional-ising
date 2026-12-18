@@ -1,0 +1,25 @@
+id: base-kelvin-sphere-trace-reversal
+kind: conclusion
+title: 球面迹把 Kelvin 识别为径向时间反演
+claim: 在已有完整尺度协变 Riesz 场且 1/2<Δ<1 下，球面 L² 迹乘缩放权后形成对数半径平稳过程，Kelvin 恰为时间反演，全部角向观测和时间可恢复去原点场律。厚环域探针的反演还必须变换测试；平面 RP 不自动给球面多项式 RP。
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/kelvin-reversal-route.md#stationarity-pure-reversal-and-recovery
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/kelvin-reversal-route.md#review
+relation_list:
+- type: use
+  target_id: base-kelvin-law-dichotomy
+  evidence_location: research/critical-3d-ising-conformal-limit/work/kelvin-reversal-route.md#stationarity-pure-reversal-and-recovery
+  note: 保留其全律假设与 Kelvin pullback 约定。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit/work/kelvin-reversal-route.md#stationarity-pure-reversal-and-recovery
+  evidence_location: research/critical-3d-ising-conformal-limit/work/kelvin-reversal-route.md#stationarity-pure-reversal-and-recovery
+  note: 完整场律精确尺度协变及既有欧氏场范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

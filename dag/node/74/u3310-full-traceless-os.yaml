@@ -1,0 +1,29 @@
+id: u3310-full-traceless-os
+kind: conclusion
+title: 完整逐点无迹张量的原生坐标 OS 界
+claim: 实际距离二对的无迹对角向量𝓡具有连续矩阵谱F(0)=κ_RP，二次Dirichlet余项及κ_R≥sech⁴(6βc)/2>0（DO3–4）。完整端点严格正侧时，对角扇区在原生坐标site/bond和指定对角site面满足OS Dirichlet界；与已证off-diagonal合并为完整逐点无迹Q⁰的任一坐标面界DO24。对严格分离源的完整张量相位替换为O(|b_a|a⁻²)，不覆盖scalar trace、任意法向或raw O(1)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-os-response.md
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-diagonal-os-response.md
+relation_list:
+- type: use
+  target_id: traceless-source-variance-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-os-response.md
+  note: 采用D1–12原距离二pair与ordinary切片基础。
+- type: use
+  target_id: u3310-full-offdiagonal-os
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-os-response.md
+  note: DO24采用SB20，合并同一坐标OS空间。
+- type: use
+  target_id: u3310-odd-field-linearization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-os-response.md
+  note: DO26采用RT13场差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

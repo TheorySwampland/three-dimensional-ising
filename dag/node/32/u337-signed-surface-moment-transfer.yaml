@@ -1,0 +1,28 @@
+id: u337-signed-surface-moment-transfer
+kind: conclusion
+title: Signed finite surface perturbations transfer moments and transforms
+claim: For finite signed nearest-neighbor plane changes d=d^+-d^- with beta_c+d_e>=0, assume the original SR1 envelope, 2sqrt(2)S_P||d^+||_2<=q_0<1, and uniformly bounded ||d^-||_2. The signed law lies between the weakening and strengthening laws for each even spin-monomial moment, and the same fixed-moment and transform convergence follows. No signed-tilt chi-square upper bound is asserted. A nonzero macroscopic strengthening response must leave this sufficient small ell^2 window.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#8-signed-finite-perturbation-and-the-remaining-direction
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-surface-resolvent-window.md
+relation_list:
+- type: use
+  target_id: u337-plane-weakening-transform-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#8-signed-finite-perturbation-and-the-remaining-direction
+  note: 纯弱化端点。
+- type: use
+  target_id: u337-surface-resolvent-field-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#8-signed-finite-perturbation-and-the-remaining-direction
+  note: 纯强化端点。
+- type: assume
+  target_id: u337-critical-two-point-envelope-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-resolvent-window.md#8-signed-finite-perturbation-and-the-remaining-direction
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

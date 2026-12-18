@@ -1,0 +1,27 @@
+id: astra-e-count-only-transport-ceiling
+kind: conclusion
+title: A count-only transport relaxation vanishes at critical source scales
+claim: For deterministic nonnegative mass weights, let Z_a(K) be the occupied fraction. The relaxation using only Z_a(S)+Z_a(T)≤1 for disjoint components has d_mass≤2EZ_a≤2sup_xF_x²/V. For the original critical fixed smooth source, sufficiently late outer boxes satisfy sup_xF_x²/V≤C_fχ_N/N³≤C_f/N. Therefore this count-only relaxation cannot give an order-one lower bound; the full geometric certificate is not bounded by this conclusion. The abstract finite connected-set construction has one-point occupancy 2/m→0 and geometric certificate d=1, while its count-only relaxation is zero. It distinguishes the information retained by topology-sensitive witnesses; it is not an Ising current realization or a critical counterexample.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#5-the-original-critical-application-and-a-count-only-limitation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#6-exact-logical-boundary-and-next-test
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-contact-transport-certificate.md
+  note: Finite exact primal-dual checks.
+relation_list:
+- type: use
+  target_id: astra-e-bounded-contact-transport-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#5-the-original-critical-application-and-a-count-only-limitation
+  note: Hall dual 作用在只保留质量兼容性的 observation alphabet。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#5-the-original-critical-application-and-a-count-only-limitation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-transport-certificate.md#5-the-original-critical-application-and-a-count-only-limitation
+  note: Rules out obtaining an order-one critical fourth-defect lower certificate from the relaxation retaining only a deterministic weighted occupied fraction and the mass disjointness constraint. Geometric intersecting-family witnesses are not excluded.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

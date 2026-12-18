@@ -1,0 +1,25 @@
+id: u337-e-upward-box-field-transfer
+kind: conclusion
+title: 临界上侧增长自由盒与原无限场的全矩转移
+claim: 以同一原临界正 bump 方差 Γ_N 规范，β_c+δ_N 的真实自由盒场与原无限临界场之 bounded-Lipschitz、全部实 Schwartz 固定混合矩及复紧集整个变换误差由 δ_N(R_N+1)²+√(N/R_N) 控制。δ_N N²→0 时可显式取 R_N/N→∞ 使其趋零；固定纯幂应用另保留原稿 TW §6 的规范条件，不创建原场极限。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-window.md#4-原场与全部实-schwartz-混合矩
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-window.md
+relation_list:
+- type: use
+  target_id: u337-e-upward-free-box-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-window.md#4-原场与全部实-schwartz-混合矩
+  note: 采用 TG 的有限温度 likelihood 预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/joint-boundary-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-window.md#4-原场与全部实-schwartz-混合矩
+  note: TW §2 明确采用 JB 的原自由边界共同场耦合与 Schwartz 矩比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

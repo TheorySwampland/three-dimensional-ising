@@ -1,0 +1,24 @@
+id: u333-c-cumulative-bubble-response
+kind: conclusion
+title: The actual bubble and cumulative Gaussian response
+claim: In the same original critical free state, for all real $R\ge1$, put $b_R=\sum_xw_R(x)G(x)^2$, $f_R=\lambda_R^2/R^3$, $S_R=1+\int_1^Rf_s\,ds/s$, and $\theta_R=f_R/b_R$. Fixed positive constants satisfy $cS_R\le b_R\le CS_R$ (TDI3). Consequently $\int_r^R\theta_s\,ds/s$ is comparable to $\log(S_R/S_r)$, and $\int_1^R\theta_s\,ds/s\ge c\log\log(2+R)-C$ (TDI8–TDI10). This excludes an eventually integrable all-real theta envelope, but not small values on sparse scales, a profile of order $1/\log R$, or the permitted inverse-logarithmic H/SQ corridor. No new SQ list is selected.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bubble-scale-clock-and-defect-increments.md#2-the-actual-bubble-is-comparable-to-the-cumulative-gaussian-response
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bubble-scale-clock-and-defect-increments.md#1-original-objects-and-what-is-already-paid
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bubble-scale-clock-and-defect-increments.md#3-a-cumulative-theta-constraint-without-a-new-scale-selection
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bubble-scale-clock-and-defect-increments.md
+  note: The complete review passes the separately frozen v2 after correction of one missing addition operator in TDI16; it is not a zero-correction PASS for v1.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bubble-scale-clock-and-defect-increments.md#3-a-cumulative-theta-constraint-without-a-new-scale-selection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bubble-scale-clock-and-defect-increments.md#3-a-cumulative-theta-constraint-without-a-new-scale-selection
+  note: An eventually integrable all-real theta envelope, for example C/(log R)^(1+epsilon) with fixed epsilon>0. This does not exclude sparse small values or an inverse-logarithmic corridor.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u335-auxiliary-score-nontightness
+kind: conclusion
+title: Non-tightness of the specific quadratic auxiliary score
+claim: For the concrete Q_h in (5), fix an admissible b>6β and assume the nearest-neighbor derivatives |∂_hJ_e|≤L uniformly and put W=Σ_e(∂_hJ_e)². With C=B⁻¹, D=C^(1/2)B_hC^(1/2), and M=6L/(b−6β), the conditional bound is |E[exp(itQ_h)|σ]|≤det(I+t²D²)^(−1/4), and |E exp(itQ_h)|≤exp[−log(1+t²M²)W/(2M²(b+6β)²)]. If W→∞, these specific quadratic scores have no tight subsequence after any deterministic centering.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#direct-non-tightness-for-the-specific-quadratic-insertion
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-auxiliary-response.md
+relation_list:
+- type: use
+  target_id: bond-coupling-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#direct-non-tightness-for-the-specific-quadratic-insertion
+  note: 采用 Q_h 的精确 Gaussian 二次形式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

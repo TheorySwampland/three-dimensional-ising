@@ -1,0 +1,23 @@
+id: astra-e-fifth-joint-cardinality-bound
+kind: conclusion
+title: The fifth correction has a joint cubic-gain bound with a cardinality cost
+claim: For a finite free zero-field ferromagnet, a complete observed mask B with off-diagonal covariance row sum q<1, and an odd square-integrable target X, let Z₃=(P₃−P₁)X and h₅(S)=E[Z₃W₅(S)]. Then ||h₅||²≤K_q|B|²||Z₃||², where K_q=(63/4)(1+q)⁵+25(1+q)³q≤704. For |B|<5 the vector is empty. This is an upper cross-synthesis bound; a Schur lower bound is not substituted for it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#1-exact-object-and-the-two-conclusions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-correction-joint-budget.md#1-exact-object-and-review-boundary
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-correction-joint-budget.md#5-what-the-bound-does-and-does-not-close-cj16-and-the-final-scope
+  note: CJ1–CJ16 at frozen SHA256 e45e60b7285b96cc9e9bba55af76e75de1e9ed0ea280d23aca0942fba3ea44c1, matching current source bytes; finite joint bound and selected-scale upper bound with explicit spatial losses.
+relation_list:
+- type: use
+  target_id: astra-e-exact-fifth-cubic-residual
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md#1-exact-object-and-the-two-conclusions
+  note: CJ2 adopts the exact complete-mask FS feature/correction convention.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

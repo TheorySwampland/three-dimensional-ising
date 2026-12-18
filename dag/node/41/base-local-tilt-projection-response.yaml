@@ -1,0 +1,71 @@
+id: base-local-tilt-projection-response
+kind: conclusion
+title: Finite local perturbation
+claim: |-
+  For a real local odd observable \(O\), write \(\lambda_O\) for the projection coefficient in the local odd theorem. That theorem follows from Panis, arXiv:2406.15243v2, Theorems 2.5 and 3.1, using bounded parity insertions; the archived source fixes the version.
+
+  Choose a finite edge set \(D\), write \(b_e=\sigma_u\sigma_v\) for \(e=\{u,v\}\), and put
+  \[
+  R_\delta=\exp\!\left(\sum_{e\in D}\delta_e b_e\right),\qquad
+  \mathbb E_\delta F=\frac{\mathbb E[FR_\delta]}{\mathbb E R_\delta}.
+  \]
+  This is the exact state obtained by changing only those finitely many couplings: the identity in each sufficiently large free box passes to the prescribed infinite-volume limit, since the tilt is bounded and local. For ferromagnetic perturbations require \(\beta+\delta_e\ge0\). Since \(OR_\delta\) is again a fixed local odd function,
+  \[
+  \lim_{|x|\to\infty}
+  \frac{\mathbb E_\delta[O\sigma_x]}{G(x)}
+  =\frac{\lambda_{OR_\delta}}{\mathbb E R_\delta}.
+  \tag{9}
+  \]
+  Whenever the denominator below is nonzero, normalization by the perturbed anchored two-point function instead gives
+  \[
+  \lambda_\delta(O):=
+  \lim_{|x|\to\infty}
+  \frac{\mathbb E_\delta[O\sigma_x]}
+  {\mathbb E_\delta[\sigma_0\sigma_x]}
+  =\frac{\lambda_{OR_\delta}}{\lambda_{\sigma_0R_\delta}}.
+  \tag{10}
+  \]
+  In particular the denominator is nonzero in a neighborhood of \(\delta=0\), where its value is one. Arbitrary finite deletions cannot be included without this caveat: they might isolate \(0\).
+
+  The finite-spin functions have finite Walsh expansions with coefficients analytic in \(\delta\). The finitely many base correlation ratios, and the resulting derivatives of their linear combinations, converge uniformly on compact parameter sets. For (10), restrict further to compact sets where its limiting denominator stays away from zero. Differentiating at zero is therefore justified by finite-dimensional algebra, without assuming differentiability of an asymptotic along the homogeneous temperature path:
+  \[
+  \left.\partial_{\delta_e}
+  \frac{\lambda_{OR_\delta}}{\mathbb E R_\delta}\right|_0
+  =\lambda_{Ob_e}-G(v-u)\lambda_O,
+  \]
+  \[
+  \left.\partial_{\delta_e}\lambda_\delta(O)\right|_0
+  =\lambda_{Ob_e}-\lambda_O\lambda_{\sigma_0b_e}.
+  \tag{11}
+  \]
+  These are different derivatives. If the observable itself depends differentiably on \(\delta\), its own derivative contributes the additional term \(\lambda_{\partial_{\delta_e}O|_0}\), as it must for coupling-dependent conditional means or subtractions.
+
+  For a single edge \(e=\{0,u\}\), \(\lambda_{\sigma_0b_e}=\lambda_{\sigma_u}=1\), so the full formula is particularly simple:
+  \[
+  \lambda_\delta(O)=
+  \frac{\lambda_O+\tanh(\delta)\lambda_{Ob_e}}
+  {1+\tanh(\delta)},\qquad
+  \frac{d}{d\delta}\lambda_\delta(O)
+  =e^{-2\delta}(\lambda_{Ob_e}-\lambda_O).
+  \tag{12}
+  \]
+  For \(O=\sigma_0\) or \(O=\sigma_u\), this derivative vanishes. At the same time the derivative of the amplitude relative to the unperturbed \(G(x)\) equals \(1-G(u)>0\). Finite energy gives the strict inequality \(G(u)<1\). Thus a positive local endpoint response can represent a change of microscopic amplitude while the normalized local spin projection stays fixed.
+
+  Thus \(\partial_\delta\lambda_\delta(\sigma_r)|_0=D_r-[1-G(u)]\), which is strictly negative at all sufficiently distant fixed \(r\) whenever \(G(r)\to0\). These derivatives describe the amplitude around a finite defect; they do not differentiate the spatially homogeneous critical family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/composite-response.md#finite-local-perturbation
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/composite-response.md#review
+relation_list:
+- type: use
+  target_id: base-local-odd-correlation-projection
+  evidence_location: research/critical-3d-ising-conformal-limit/work/composite-response.md#finite-local-perturbation
+  note: 应用固定局域奇函数的相关比极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u332-l-ordered-terminal-block-negligibility
+kind: conclusion
+title: A growing terminal seed block has uniformly negligible weighted crossing cost
+claim: For connected U∋0 inside B_(t−1), integer t≥4, prune a rooted spanning tree to order its vertices. The terminal ℓ=min{k,|U|} seeds lie in B_(ℓ−1). In every finite outer graph, their actual ordered-cavity probability sum, retaining each squared partition ratio, equals the expected number of full crossing components meeting that terminal block (TSB3). If θ(s)=P_(∞,∞)^(∅,∅)(0↔Z³∖B_(s−1))↓0, its outer-volume limsup is ≤kθ(floor(t/2)) for 1≤k≤floor(t/4). Choosing k_*(t)=floor min{t/4,θ(floor(t/2))^(-1/2)} gives k_*→∞ and error ε_t=k_*θ(floor(t/2))≤√θ(floor(t/2))→0 uniformly over all such connected U (TSB7–TSB9). Only cylinder crossing bounds pass to infinity; no nonlocal component-count limit or arm rate is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#2-exact-finite-terminal-block-identity
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#3-a-rooted-ordering-and-the-original-arm-function
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#4-fixed-window-passage-and-the-weighted-tail-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#5-one-growing-block-uniformly-over-all-connected-seeds
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-terminal-seed-block-reduction.md
+relation_list:
+- type: use
+  target_id: u332-l-ordered-seed-complete-cluster-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/terminal-seed-block-reduction.md#2-exact-finite-terminal-block-identity
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

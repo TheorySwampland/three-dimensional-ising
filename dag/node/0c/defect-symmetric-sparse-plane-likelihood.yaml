@@ -1,0 +1,25 @@
+id: defect-symmetric-sparse-plane-likelihood
+kind: conclusion
+title: 反射稀疏源完整平面的双向高阶密度
+claim: 反射对称临界支配 signed 基线，在±a_j 作保持允许范围的相同增量；若 S_p=∑exp(8β(1−1/p)(j−1))a_j^(-2/p)<∞，实际完整物理平面律 P,Q 互绝对连续，双向中心化密度 Lp 范数有式(4)界，反向用定义测度 Q。a_j=D ceil(exp(j²)) 给每个固定 p≥2 的中心化 p 矩 O_p(D^-2) 和所有有限阶双向 Rényi O(D^-2)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/symmetric-sparse-plane-likelihood.md#physical-profile-and-statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/symmetric-sparse-plane-renyi-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/symmetric-sparse-plane-likelihood.md#physical-profile-and-statement
+  note: 一个反射 pair 的空间 quadratic likelihood 界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/symmetric-sparse-plane-likelihood.md#physical-profile-and-statement
+  note: canonical 局域稳定性识别两端实际律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

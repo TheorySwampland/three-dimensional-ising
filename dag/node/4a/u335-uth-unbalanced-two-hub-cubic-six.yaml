@@ -1,0 +1,31 @@
+id: u335-uth-unbalanced-two-hub-cubic-six
+kind: conclusion
+title: 不平衡两枢纽图的完整原三槽六界
+claim: 在严格K₂,n、n≥2上，每片叶两条边及不同叶的耦合均可不同，但须有限严格正。完整原K_kx(q)对所有物理根和全部有限q≥0逐项非负；完整非负源满足qF≤w时，每个F_k>0的原Q_k有 E[M³+3Mτ+2tr(AB²)]≤6[(GD_q)³F]_k/F_k≤6，包括q_k=0。循环比值仅在完整六项补偿中消去，不允许额外hub边、叶间边或一般core扩张，也不宣称裸六最优。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six.md#1-原模型结论与来源
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-unbalanced-two-hub-root-transfer-cubic-six.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-71.md#6-审核身份与发表状态
+  note: UT1–26完整有限范围PASS；报告记录最终读回和真实作者接收已完成。
+relation_list:
+- type: use
+  target_id: u335-uth-arbitrary-core-root-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six.md#5-循环比值六项补偿
+  note: UT25之后明确用UT11–12将其他物理根转至hub块。
+- type: use
+  target_id: u335-cdf-deletion-covariance-defect
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six.md#6-原完整源适配退化和最终边界
+  note: UT26复用CDF原全源恒等式。
+- type: refer
+  target_id: u335-bth-balanced-leaf-cubic-six
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six.md#1-原模型结论与来源
+  note: 原文区分BTH平衡耦合与本稿任意两边耦合扩展，不按同图名合并。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

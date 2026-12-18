@@ -1,0 +1,27 @@
+id: u3310-partial-saturation-full-obstacle-upper
+kind: conclusion
+title: The optimized partial budget bounds full ordinary-obstacle loss
+claim: For ordinary correlated obstacles at level u, let O_N=O^u∩J_N and z_N=w1_(O_N^c). With the optimized finite PPS budget, define B̄_w(u)=liminf_N E B_(K(O_N))(z_N)/V_w, taking finite minima before expectation and liminf after expectation. Then 0≤I_w(u)/V_w≤1−A_w(u)≤B̄_w(u)+2q(u), with q(u)=P(0 belongs to no infinite vacant component), and B̄_w≤the old CWC budget. The single source fee covers deleted endpoints and finite cavities together. Limits first fix the full source and intensity; no infinite all-open conditioning or response lower bound is constructed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#6-one-combined-source-charge-for-a-finite-vertex-obstacle
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#7-full-correlated-obstacle-and-the-actual-response-measure
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
+relation_list:
+- type: use
+  target_id: u3310-partial-parity-saturation-finite-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#6-one-combined-source-charge-for-a-finite-vertex-obstacle
+- type: use
+  target_id: u3310-critical-uniform-induced-domain-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#7-full-correlated-obstacle-and-the-actual-response-measure
+- type: use
+  target_id: u3310-obstacle-retained-response-measure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md#7-full-correlated-obstacle-and-the-actual-response-measure
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

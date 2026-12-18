@@ -1,0 +1,36 @@
+id: base2-axial-spectral-threshold
+kind: conclusion
+title: Spectral threshold equivalence
+claim: |-
+  The axial representation can first be written as \(q(n)=\int_{[0,1]}u^n\,d\rho(u)\), with \(\rho\) a probability measure. Push its restriction to \((0,1]\) forward by \(s=-\log u\). This gives (3) with total mass at most one; a possible atom at \(u=0\) is irrelevant for \(n\ge1\). The infrared bound makes \(\mu(\{0\})=0\). Since \(Q\) decreases and agrees with \(q\) at the positive integers, (1) is equivalent to \(Q(t)\sim At^{-p}\) for real \(t\to\infty\).
+
+  Its mass on \([0,1]\) is \(A/\Gamma(p+1)\), and its endpoints have zero mass. Hence \(t^pM(1/t)\to A/\Gamma(p+1)\), proving (4). Uniqueness here can be seen by exponentially damping two candidate measures and applying ordinary finite-measure Laplace uniqueness; no unproved regularity of \(M\) is used.
+
+  A genuine remainder estimate would remove the amplitude problem: if
+
+  \[
+  M(s)=Bs^p+O(s^{p+\omega}),\qquad B,\omega>0,
+  \tag{16}
+  \]
+
+  then (14) gives \(q(n)=B\Gamma(p+1)n^{-p}+O(n^{-p-\omega})\). This supplies the axial amplitude, but the radiality/compactness argument by itself supplies no quantitative rate for its angular error. No estimate of the form (16) has been obtained for this Ising spectral measure.
+
+  Explicitly, for the stated 1<p<2 and A>0, q(n)=∫exp(−ns)dμ(s)~A n^(−p) is equivalent to M(s)=μ([0,s])~A s^p/Γ(p+1). A zero transfer eigenvalue has no finite-energy image and does not contribute for n≥1. This identifies a needed threshold asymptotic, not a proved actual Ising asymptotic or an angular/higher-conformal rate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md#spectral-threshold-equivalence
+- research/critical-3d-ising-conformal-limit-2/msg/conformal-audit.md#transfer-spectrum-constant
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/conformal-audit.md#transfer-spectrum-constant
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md#provenance
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md#spectral-threshold-equivalence
+  note: 原稿采用 ADC §5 的正转移谱表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

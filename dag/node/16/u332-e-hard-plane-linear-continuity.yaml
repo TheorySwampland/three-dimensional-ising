@@ -1,0 +1,27 @@
+id: u332-e-hard-plane-linear-continuity
+kind: conclusion
+title: Complete hard-plane linear prediction is continuous on the SQ list
+claim: For the original full Gaussian source, let $E_R=\|\Pi_PX_R\|_2^2/V_R$ and $H_R^\infty=1-E_R$, where $\Pi_P$ projects onto the closed linear span of all plane spins. Along every actual NKO kernel subsequence of the prescribed SQ list, $E_R\to J/v$ and $H_R^\infty\to p_0(\kappa)\in(0,1)$ (HPC5). Consequently one qualitative $c>0$ gives $c\le H_R^\infty\le1-c$ on the whole late SQ list. Any $t_R\to\infty$ gives the same linear soft-to-hard limit, with the uniform ordered-limit statement HPC35. No defect-collapse assumption or nonlinear plane-posterior floor is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md#1-original-observable-and-the-precise-result
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md#7-lower-bound-hard-plane-continuity-and-a-uniform-sq-floor
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-hard-plane-linear-energy-continuity.md
+  note: The complete nonauthor review covers HPC1–HPC40; the disclosed author-side sanity check is not an additional independent review.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-continuum-operator-compactness.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md#1-original-observable-and-the-precise-result
+  note: The statement explicitly adopts NKO compactness on the prescribed SQ list.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-faithfulness-and-bulk-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md#1-original-observable-and-the-precise-result
+  note: HPC3–HPC4 explicitly adopt the true plane spectrum and strict continuum projection split from PFI.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

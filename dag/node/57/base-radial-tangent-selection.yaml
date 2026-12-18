@@ -1,0 +1,37 @@
+id: base-radial-tangent-selection
+kind: conclusion
+title: Selected radial tangent field
+claim: There are integers N_j→∞ such that the susceptibility-normalized fields have a subsequence converging in law in strong S′ with every mixed Schwartz moment. The covariance C is nonnegative, locally Lipschitz off zero and rotationally invariant, with ∫_[−1,1]³ C=1 and C(x)≤A|x|^(−3/2) for 0<|x|≤1, C(x)≤A|x|^(−1) for |x|≥1. There is no covariance distribution supported at zero; no pure-power normalization is asserted. The selected scales additionally satisfy χ_(N_j)≥cN_j^(3/2), only along the selected sequence. The limiting moments cluster, and the cube mass satisfies ∫_[-r,r]³C≤r^(3/2) for r≤1 and ≤r² for r≥1. Neither exponent is asserted to be the critical exponent.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md#statement
+- research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md#additional-scale-estimate
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md#scope-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md#statement
+  note: 采用易感性界、bubble 驱动的 limsup 及方差比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/two-point-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md#statement
+  note: 采用加性梯度界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/two-power-mirror.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md#statement
+  note: 采用双幂镜面径向性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/radial-tangent-field.md#statement
+  note: 采用场紧性、矩转移与聚类。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md
+  note: 后续另作选择取得完整欧氏不变场切线。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

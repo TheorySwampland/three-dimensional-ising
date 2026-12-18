@@ -1,0 +1,21 @@
+id: u333-fa-boolean-ward-algebra
+kind: conclusion
+title: The exact finite Boolean commutator correction
+claim: On a finite spin space, ∂_xF=[F(σ)−F(σ^x)]/(2σ_x) is the derivative of the unique multilinear representative. For L_AF=Σ_x(Aσ)_x∂_xF and commutator [L_A,L_B]=L_AL_B−L_BL_A, Proposition 1 gives [L_A,L_B]F=L_{BA−AB}F+E_A,BF, with E_A,BF=−2Σ_{x≠y}σ_x[(Aσ)_xB_yx−(Bσ)_xA_yx]∂_x∂_yF. The correction is generally nonzero on quadratic and higher observables. No positivity of the signed spin-flip coefficient is asserted. The adjoint identities (6)–(7) additionally give L_B*W_A−L_A*W_B=W_{BA−AB}+E_{A,B}*1. The Boolean operator is not a derivation, and the second-order correction cannot be removed using the ordinary differential product rule.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boolean-ward-consistency.md#1-finite-boolean-differential-calculus
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boolean-ward-consistency.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boolean-ward-consistency.md#1-finite-boolean-differential-calculus
+  note: 沿用原 signed spin-flip Ward 生成元和 local score 定义。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

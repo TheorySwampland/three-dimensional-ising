@@ -1,0 +1,24 @@
+id: u334-n2-gap-plane-mean-observability
+kind: question
+title: Identify the actual conditional mean from the macroscopic plane record
+claim: CGF leaves the original M_R=E(F_R|P_R) and its coupling to the macroscopic trace or prescribed noisy plane record unresolved. Gaussian conditional shape, deterministic covariance and weak joint convergence do not prove LR/PC28 observability or trace sufficiency. The remaining input must approximate this same actual mean in L² by the allowed original observation at the stipulated scale-first limit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-half-space-field-gaussian-shape-batch17.md#9-what-this-closes-and-what-remains-open
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md#8-what-is-closed-and-what-is-still-required
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: u334-n2-plane-channel-gaussian-mean-reduction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-half-space-field-gaussian-shape-batch17.md#9-what-this-closes-and-what-remains-open
+- type: refer
+  target_id: u334-n2-weak-record-mean-recovery-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-half-space-field-gaussian-shape-batch17.md#9-what-this-closes-and-what-remains-open
+- type: refer
+  target_id: u334-b-hard-to-trace-excess
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-half-space-field-gaussian-shape-batch17.md#9-what-this-closes-and-what-remains-open
+  note: The CGF source explicitly leaves LR and PC28 unresolved. PC28's exact hard-to-trace excess is an existing result, not the new conditional-mean observability estimate.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

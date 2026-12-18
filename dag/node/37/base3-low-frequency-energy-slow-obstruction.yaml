@@ -1,0 +1,22 @@
+id: base3-low-frequency-energy-slow-obstruction
+kind: conclusion
+title: An unobserved slow mode in the actual critical state
+claim: On A_c>0, observe finitely many fixed smooth classical bulk probes with independent nondegenerate Gaussian noise. A nonzero smooth face trace H_N can be chosen whose Gaussian limit is independent of those bulk probes, with variance v>0. Set F_N=H_N²−E H_N². For λ_N↓0 with Nλ_N→∞ and R_N=1_{K₀<λ_N}F_N, ||R_N−F_N||₂≤C(Nλ_N)^{−1/2}→0, Var R_N→2v²>0, and ||E[R_N|Z_N]||₂→0 in the unchanged critical law. On A_c>0 and for any fixed finite smooth bulk record with fixed nondegenerate Gaussian noise, the source's actual slow mode R_N may be multiplied by a sufficiently slow deterministic a_N→∞, a_N≤N^(1/4), to give U_N=a_NR_N. Then Var U_N→∞, P(|U_N|≤M)→0 for each finite M, ||E[U_N|Z_N]||₂→0, supp ν_(U_N)⊆[0,λ_N), and both ∫λ dν_(U_N) and ∫λ²dν_(U_N) tend to zero. It also remains o_(L²)(1) from the stated actual exterior-measurable even observable. These are original critical-law observables, but the construction is not asserted for E_B or the specific crossover-normalized energy.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md#an-unobserved-slow-mode-in-the-actual-critical-state
+- research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md#diverging-mass-with-vanishing-positive-spectral-moments
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md#the-trace-input-and-its-auxiliary-version
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md#an-unobserved-slow-mode-in-the-actual-critical-state
+  note: 继承联合 plane/bulk trace Gaussian 极限。
+- type: use
+  target_id: base3-low-frequency-energy-conditional-face
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md#an-unobserved-slow-mode-in-the-actual-critical-state
+  note: actual exterior 近似使用 conditional face proxy。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

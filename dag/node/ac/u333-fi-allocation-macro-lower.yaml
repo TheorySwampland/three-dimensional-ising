@@ -1,0 +1,32 @@
+id: u333-fi-allocation-macro-lower
+kind: conclusion
+title: A macroscopic lower bound for the actual common allocation mode
+claim: Set $D_R=1+\log_+(R^4/\lambda_R^2)$. On the actual H scales, the original two-spin-replica allocation law satisfies $\operatorname{Var}_{\mu_R}(m_R)\ge\operatorname{Var}_{\mu_R}(m_{A_R\cup B_R})\ge(c-C\delta_R)_+^2/(CD_R^2)$ for $R\in\mathcal H$, $R\ge R_0$. The underlying infinite spin law is unchanged with $R$, while the conditional source density and test coefficients depend on $R$. On any such sequence with $\delta_R\to0$, the bound is at least $c'/D_R^2$ for all sufficiently large members; existence of a vanishing-defect sequence is not proved. The source is the full original Gaussian, and $\mathcal H$ is one chosen family satisfying the IM envelope with one fixed constant; no independent scale lists are intersected and arbitrary real scales are not declared admissible.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/macroscopic-even-allocation-probe.md#5-paying-the-probe-variance-with-the-inherited-bubble-calculation
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-macroscopic-even-allocation-probe.md
+relation_list:
+- type: use
+  target_id: u333-fi-allocation-finite-quadratic-probe
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/macroscopic-even-allocation-probe.md#5-paying-the-probe-variance-with-the-inherited-bubble-calculation
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/macroscopic-even-allocation-probe.md#4-the-same-actual-hsq-scales-and-two-fixed-boxes
+  note: IM-H 原族 lower envelope，不交叉独立尺度选择器。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/macroscopic-even-allocation-probe.md#5-paying-the-probe-variance-with-the-inherited-bubble-calculation
+  note: IB17 先取较小 envelope 再求和的 bubble 计算。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-macroscopic-even-allocation-probe.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/macroscopic-even-allocation-probe.md#7-bounded-deduplication-and-authorship
+  note: 既有 WS/WA 强弱范围由完整审查后冻结比较记录。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

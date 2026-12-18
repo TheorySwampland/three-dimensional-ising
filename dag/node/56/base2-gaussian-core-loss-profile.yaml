@@ -1,0 +1,63 @@
+id: base2-gaussian-core-loss-profile
+kind: conclusion
+title: Gaussian source core loss profile
+claim: |-
+  Now work in the prescribed translation-invariant, spin-flip-symmetric critical free state on \(\mathbb Z^3\), with the actual Gaussian source
+  \[
+  w_N(x)=e^{-|x|^2/(2N^2)},\qquad N\ge1.
+  \]
+  Use \(D_N,U_N(x),V_N,F_N(x),m_N(x),\delta_N\) as above. The fourth-cumulant tensor \(\mathcal D(a,b,c,x)=-\kappa_4(\sigma_a,\sigma_b,\sigma_c,\sigma_x)\) is nonnegative and translation invariant. Translating all four labels by \(\pm z\) and adding their Gaussian weights gives
+
+  \[
+  \boxed{
+  w_N(x)U_N(x)\le\frac{D_N}{S_N},\qquad
+  S_N=\sum_{z\in\mathbb Z^3}e^{-2|z|^2/N^2}\asymp N^3.
+  }
+  \tag{13}
+  \]
+
+  \[
+  \boxed{\sup_{|x|_\infty\le LN}m_N(x)\le C_L\delta_N.}
+  \tag{14}
+  \]
+  No power law, limiting exponent, or normalization primitive is assumed.
+
+  Apply the finite theorem in genuine free outer boxes, with this fixed Gaussian source restricted to each box. Fixed-source moment convergence and deterministic Gaussian tails give convergence of \(V,D,F_x,U_x\). For each fixed \(N,L\), the observation core contains only finitely many vertices and its limiting \(F_x\) are positive. Therefore (8) and (14) give the precise critical statement
+  \[
+  \boxed{
+  \limsup_{H\uparrow\mathbb Z^3}
+  \sup_{|x|_\infty\le LN}
+  E_{Q_{w_N|H,H}}[\ell_H\mid x\in K]
+  \le C_L\delta_N.
+  }
+  \tag{15}
+  \]
+  The box contains the entire fixed core before the conditional expressions are used. Source scale may vary only after this exhaustion. No limiting complete-component law is needed for (15).
+
+  The theorem also bounds the quartic-versus-sourced-plus-vacuum one-point visit ratio. A fixed compact nonnegative smooth source has the analogous conditional-loss estimate on each fixed inner cube of a positive plateau, using the separate positive-source fourth-root norm comparison. Neither result is domination of the whole component-record law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#gaussian-source-core
+- research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#compact-source-plateau
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md#gaussian-core
+relation_list:
+- type: use
+  target_id: base2-visit-conditioned-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#gaussian-source-core
+  note: 将原端点 profile 界代入式 (8) 得访问损失式 (15)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-visitation-identity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#gaussian-source-core
+  note: 式 (15a) 的 quartic 单点比较另用原 quartic visitation。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md#compact-source-plateau
+  note: 只用于紧支正平台扩展，不用于 Gaussian 平移估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,27 @@
+id: astra-l-ns-terminal-fragment-budget
+kind: conclusion
+title: A spectral budget for terminal fragments
+claim: At each fixed real critical Gaussian scale, let λ_C be the largest eigenvalue of the actual residual covariance on a finite terminal component. FB13 gives E[Σ_C finite[1−(1−pα_C)min(1,λ_C/Θ_L)]ρ_G(C)+pα_C∞ρ_G(C_∞)]≤δ_L. Each final fragment is counted once, with b=1 for the infinite component. In particular finite fragments with λ_C≤(1−ε)Θ_L have mean original-source mass at most δ_L/ε; no positive finite-fragment mass is proved. Before the eigenvalue specialization, the exact common component account is δ≥EΣ_C[L_C+pα_Cv_C]/V. If v_C≤b_Cν_C, it gives EΣ_C[1−(1−pα_C)b_C]ρ_G(C)≤δ for disjoint terminal unions, without spending the same deficit twice.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-fragment-budget.md#3-intrinsic-spectral-and-geometric-choices-at-criticality
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-fragment-budget.md#1-original-law-and-component-account
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-fragment-budget.md#5-exact-first-separation-formula-and-the-obstruction-left-by-it
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p24-clock-fragment.md
+relation_list:
+- type: use
+  target_id: astra-l-ns-terminal-island-source-payment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-fragment-budget.md#3-intrinsic-spectral-and-geometric-choices-at-criticality
+  note: FB4–7 使用 FI 分量正交、孤立点 padding 及同 SP 预算。
+- type: use
+  target_id: astra-l-ns-residual-positive-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-fragment-budget.md#3-intrinsic-spectral-and-geometric-choices-at-criticality
+  note: FB5–6 采用 surviving-kernel 正输运。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

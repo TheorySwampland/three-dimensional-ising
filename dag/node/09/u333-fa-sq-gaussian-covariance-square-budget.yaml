@@ -1,0 +1,18 @@
+id: u333-fa-sq-gaussian-covariance-square-budget
+kind: conclusion
+title: The original SQ covariance-square budget keeps its endpoint logarithm
+claim: For w_R(x)=e^(−|x|²/(2R²)), W=Σw_R and λ=(G*w_R)(0), on exactly the original SQ radii, sup_iΣ_jw_jG_ij²≤C(λ²/W)(1+log R), including all centers and the diagonal (GLM9). With s_i=αw_i/λ, L_R=1+log R and rational π_i=s_i/(1+s_i), T=Σ_ijs_is_jG_ij²≤Cα²L_R and sup_iΣ_jπ_jG_ij²≤Cαmin{R/λ,λL_R/W}≤Cα√L_R/R (GLM10). The separate infrared square bound and the same-SQ envelope are retained; no new growth theorem for λ is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md#5-sharper-covariance-square-budget-on-the-original-sq-scales
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md
+  note: 'Scoped review (research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md): New complete independent review of EG1–EG16 and GLM1–GLM12 at the stated published versions. Frozen archive-to-publication transformations are explicitly only navigation/status changes. Upstream SQ/SB/GHSC/AL and DSS retain the stated bounded read depths; PT’s new OU tail is separate.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u336-fk-two-square-information
+kind: conclusion
+title: An additional two-square projection for the full FK density
+claim: Given the complete allocation-and-FK record, the replica spins on each FK component are ε_D and q_Dε_D with independent fair component signs. Consequently the same density satisfies ρ=E[(X²+Y²)/(2C)|O] in (FI3). This additional conditional projection supplies a smaller moment ceiling than the previous projection of X²/C. It is a direct statement about the complete observed record, rather than a transfer of a coloring-marginal bound to a finer observation. For finite graphs and the actual critical state at every fixed nonnegative summable source, E rho²<=2−delta, D(rho B||B)<=log(2−delta), E rho^k<=k! for integers k>=1, and E exp(lambda rho)<=(1−lambda)^(-1) for 0<=lambda<1 (FI4–7). The original source-average current escape bound has coefficient sqrt(2−delta) (FI8–9); the base FK tail remains the input, with no rate uniform in a growing source scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md#2-the-additional-conditional-projection
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md#3-second-moment-and-relative-entropy
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md#4-all-moments-and-the-exponential-ceiling
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md#5-the-improved-original-current-tail-transfer
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-source-information-sharpening-review.md
+relation_list:
+- type: use
+  target_id: u336-hidden-mark-current-fk-output
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md#1-the-original-source-and-the-observed-record
+- type: use
+  target_id: u336-summable-current-source-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md#6-fixed-source-critical-and-summable-passages
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,39 @@
+id: base2-mixed-sign-moment
+kind: conclusion
+title: Exact component-sign law
+claim: |-
+  Assign independent fair signs to all components in (1), and let \(q_x\) be the sign of the component containing \(x\). For every \(L\subseteq D\),
+
+  \[
+   \boxed{
+   \mathbb E\prod_{x\in L}q_x
+   =G_D(L)G_H(L).
+   }
+   \tag{3}
+  \]
+
+  Consequently the entire sign field has the law
+
+  \[
+   (q_x)_{x\in D}\ \overset{\rm law}=
+   (\sigma_x\tau_x)_{x\in D},
+   \tag{4}
+  \]
+
+  where \(\sigma\) is a zero-field Ising spin field on \(D\), \(\tau\) is an independent zero-field Ising spin field on \(H\), and only the restriction of \(\tau\) to \(D\) is used.
+
+  For nonnegative h, let X=Σ_xh_xq_x and Z be the h-mass of the rooted component. With A=Σ_xh_xG_D(u,x)G_H(u,x), A_H=Σ_xh_xG_H(u,x)² and B_H=Σ_(x,y)h_xh_yG_H(x,y)², E Z³≤9A_HB_H and E Z²≤3√(AA_HB_H). Put M_D=D_h^(1/2)G_DD_h^(1/2), M_H=D_h^(1/2)(G_H|_D)D_h^(1/2), B=Tr(M_DM_H). For t≥0 with t²B<1, E exp(tX)≤det(I−t²M_DM_H)^(−1/2)≤(1−t²B)^(−1/2) and E exp(tZ)≤2(1−t²B)^(−1/2). The rooted odd moments satisfy E Z^(2m+1)≤[(2m+1)!!]²A_HB_H^m, retaining repeated marks and zero-weight conventions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md#exact-component-sign-law
+- research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md#mixed-cubic-estimate
+- research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md#exponential-estimate
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

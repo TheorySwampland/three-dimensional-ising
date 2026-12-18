@@ -1,0 +1,23 @@
+id: u333-fa-random-path-endpoint-obstruction
+kind: conclusion
+title: Path averaging retains a source-endpoint support obstruction
+claim: Let π be any distribution on finite walks u→v, with u,v,r distinct, and mix the normalized tilts into L_π under μ=P_G^{ur}. Every such density is supported on the first-current event H={u↔v}, and μ(H)≤q_G=G_uvG_vr/G_ur. Uniformly over all mixtures, TV≥1−q_G, E_μL_π²≥q_G⁻¹ and D(ν_π‖μ)≥−log q_G (22). Under the separated two-point bounds (23), Δ>0, free exhaustion then a↓0 gives TV→1, a^(−2Δ)-order second-moment growth and entropy ≥2Δlog(1/a)−O(1). No path-length bound is needed; this does not decide the particular conformal connection covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md#5b-randomizing-the-path-does-not-remove-the-endpoint-support-obstruction
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-current-paths.md
+  - research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md#path-mixture-obstruction
+  note: Explicitly adopts the nonnegative path-mixture support obstruction, TV/second-moment/entropy lower bounds and separated-source limitation.
+relation_list:
+- type: rule_out
+  target_id: u333-fa-conformal-path-occupation-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md#5b-randomizing-the-path-does-not-remove-the-endpoint-support-obstruction
+  note: Removing the global support obstruction by averaging paths with the same moved endpoint.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

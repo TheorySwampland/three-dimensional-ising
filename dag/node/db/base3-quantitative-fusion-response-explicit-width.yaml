@@ -1,0 +1,27 @@
+id: base3-quantitative-fusion-response-explicit-width
+kind: conclusion
+title: Two explicit fusion widths from one fixed deficit
+claim: In the actual critical state, retain m_R(x)=R^{−3}∑_uρ((u−x)/R)σ_u and W_{N,R}=N^{−2}∑_xh(x/N)[m_R(x)²−E m_R(x)²], with fixed nonnegative smooth ρ,h and a single fixed positive envelope deficit d_N=−κ₄(Φ_N(g))→0. For L_N=log(1/d_N), E W_{N,R}²≤C[R/N+exp(C₀R)(N^{−1}+d_N^{1/7})]. At R_N^−=L_N/(14C₀), W tends to zero in L²; at R_N^+=N exp(−√L_N), it converges in law and every fixed moment to ⟨:𝒢_{A_c}²:,h⟩. On A_c>0, the same weighted fused fourth remainder tends respectively to the positive Gaussian quadratic variance V_h and to zero. Its block-pair weights are not the fourth tensor product of the original smooth source, so this is not a nonzero lower limit for the original normalized fourth deficit.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/quantitative-fusion-response.md#original-observable-and-one-fixed-deficit
+- research/critical-3d-ising-conformal-limit-3/work/quantitative-fusion-response.md#one-explicit-positive-width-for-every-fixed-order
+- research/critical-3d-ising-conformal-limit-3/work/quantitative-fusion-response.md#the-original-weighted-fourth-cancellation
+topic_list:
+- field
+relation_list:
+- type: use
+  target_id: base3-quantitative-fusion-response-thin-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/quantitative-fusion-response.md#quantitative-vanishing-at-the-logarithmic-width
+  note: 细管 exp(CR) 比较。
+- type: use
+  target_id: base3-native-energy-spectrum-variance-heat
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/quantitative-fusion-response.md#quantitative-vanishing-at-the-logarithmic-width
+  note: 原临界能量 row bound 保留同一 dN。
+- type: use
+  target_id: base3-classical-field-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/quantitative-fusion-response.md#original-observable-and-one-fixed-deficit
+  note: 全实尺度经典 covariance/场极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,23 @@
+id: u332-e-static-covariance-deletion-exponential-tail
+kind: conclusion
+title: Original-current static covariance deletion has exponential first-moment tails
+claim: For original source-pair-plus-vacuum complete-component deletion in the inherited Gaussian SQ family, keep full-lattice μ_R=w_R/W_R and bulk q_R=w_R/λ_R. For each finite observer I in a sufficiently large free outer box H, Γ=Σ_(i,j∈I)q_iq_j(G_H−G_(H\C))ij². The exact original-current mean inequality EΔ_C(i,j)≤F_H,iF_H,j/V_H, a deterministic weak-L² spatial envelope and its full-lattice normalization give E[Γ1_(Γ>x)]≤Ce^(−cx), uniformly in I,H after the R-dependent threshold. More generally the tail lemma only needs 0≤b≤L₀K, pointwise Eb≤M₀, ν(K>L)≤D₀L⁻² and Γ=∫b²dν, with no independence. The matrix difference need not be PSD; the law is not collision-conditioned or native-only.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md#1-the-finite-original-law-and-the-prescribed-critical-inputs
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md#2-the-elementary-tail-lemma
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-static-exponential-covariance-deletion-tails.md
+  note: Complete GE1–GE20 nonauthor PASS, bound to final canonical with no mathematical correction; static original-law and finite-first-time boundaries are explicit.
+relation_list:
+- type: use
+  target_id: u335-nw-two-visit-square-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md#1-the-finite-original-law-and-the-prescribed-critical-inputs
+  note: GE2 retains NW’s exact zero-field complete-component covariance response and uses GKS for its pointwise mean upper bound.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

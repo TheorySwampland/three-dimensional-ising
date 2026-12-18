@@ -1,0 +1,22 @@
+id: base3-spherical-all-order-response-gap
+kind: question
+title: An all-order bound for the complete native spherical response
+claim: Under the explicit global covariance envelope, selected-mesh law and mixed-moment convergence, and full-law Euclidean and scale covariance, the remaining task is W_a(h)=E[Ψ_a(Jh)e^{iΨ_a(h)}]→0 for every fixed real spherical polynomial h. Equivalently the full limiting hierarchy E[Ψ(Jh)Ψ(h)^(2k−1)]=0 is required for every k≥1. Covariance pays k=1; signed fourth cancellation alone does not pay k≥3. The complete Jh source and pole-tail convention remain. This is the spherical-source criterion, not a new claim of the limiting hypotheses.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/spherical-ward.md#first-nonautomatic-order
+- research/critical-3d-ising-conformal-limit-3/work/spherical-response.md#remaining-direction
+topic_list:
+- ward
+relation_list:
+- type: refer
+  target_id: base3-spherical-ward-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/spherical-ward.md#first-nonautomatic-order
+  note: Related proved criterion or differently scoped existing obligation; this link does not assert closure or identical hypotheses.
+- type: refer
+  target_id: base2-gap-signed-ward-cancellation
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/spherical-ward.md#first-nonautomatic-order
+  note: Related proved criterion or differently scoped existing obligation; this link does not assert closure or identical hypotheses.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

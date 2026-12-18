@@ -1,0 +1,22 @@
+id: u332-e-collision-second-moment-remainder
+kind: conclusion
+title: Exact collision second-moment remainder
+claim: 'For the original same-source collision law, D E_{Q̂}M_f²=P_f−R_f (SM10), where 0≤P_f≤20F_*²D (SM11). Thus R_f^−/D≤E_{Q̂}M_f²≤20F_*²+R_f^−/D (SM12): a uniform bound on E M_f²/F_*² is equivalent, up to the additive constant twenty, to one on R_f^−/(DF_*²). The sufficient premise R_f≥−KF_*²D gives E M_f²≤(20+K)F_*² (SM13), but has not been established for the critical cubic family. A positive conditional mass quantile obtained from this second-moment premise still carries the original collision probability D/(2V²) when returned to the unconditioned physical law.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md#3-exact-second-moment-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md#7-conditional-critical-consequence-and-order-of-limits
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-collision-mass-signed-remainder.md
+relation_list:
+- type: assume
+  target_id: u332-gap-collision-negative-remainder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md#3-exact-second-moment-remainder
+  note: SM22 是临界二阶矩/分位数应用的缺失负部预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u338-fk-scale-trajectory
+kind: conclusion
+title: FK Gaussian replacement on an entire real-scale interval
+claim: Fix b > 1, K ≥ 0 and finitely many real Schwartz probes, observing L = R exp(t), t ∈ [0,log b], on the same free Edwards–Sokal space with the same smooth reference normalization. Rank cluster trajectories once by their H^(K+1) norm, retain J colors and Gaussianize the rest. The full random covariance kernel and jets are preserved exactly. The trajectory-law error, characteristic-function error after up to K scale derivatives, and every fixed mixed-moment error are O(1/J), uniformly in R and time. No limiting exponent, amplitude or regular variation is assumed. For the variance-one reference trajectory, q=∑a_C², B=∑a_Ca′_C and E B=0. Exactly ∂_tφ=−u²Cov(B,∏cos(ua_C))−u E∑a′_C[sin(ua_C)−ua_C cos(ua_C)]∏_{D≠C}cos(ua_D) (FT29), valid at cosine zeros. The interval-selected finite head and its actual Gaussian covariance tail obey the analogous FT31 response with uniform O(1/J) error. The fourth-defect derivative is 12Cov(q,B)−8E∑a_C³a′_C, and finite-head omission has the same O(1/J) budget (FT32–35). Self-normalization removes only the mean covariance velocity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fk-transport-batch-02.md#1-result-and-provenance
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fk-transport-batch-02.md#7-an-exact-retained-nonlinear-scale-response
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-fk-transport-batch-02.md
+relation_list:
+- type: use
+  target_id: u338-joint-cluster-gaussian-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fk-transport-batch-02.md#1-result-and-provenance
+  note: 将有限向量替换扩展到 Hilbert 轨道。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

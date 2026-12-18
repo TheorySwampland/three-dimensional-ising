@@ -1,0 +1,29 @@
+id: u337-membership-almost-quasilocality
+kind: conclusion
+title: An averaged whole-cylinder continuity modulus
+claim: For fixed finite B, the whole-cylinder total-variation diameter omega_(B,R) is Borel and decreases with R. Its actual-law expectation is bounded by 2exp(24beta|B|) times the sum of original plus magnetizations at the q and t neighbor roots, tending to zero. Hence omega_(B,R)->0 in L^1(rho) and almost surely on one full set for all finite B. Together with the specification and non-nullness results, this gives almost quasilocality; the finite-cavity approximation has the same averaged bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#8-a-measurable-whole-cylinder-diameter-and-its-annealed-modulus
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-specification.md
+relation_list:
+- type: use
+  target_id: u337-physical-membership-specification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#8-a-measurable-whole-cylinder-diameter-and-its-annealed-modulus
+  note: 实际正 consistent 核及原 ρ 的 DLR 身份。
+- type: use
+  target_id: u337-folded-prefix-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#8-a-measurable-whole-cylinder-diameter-and-its-annealed-modulus
+  note: FE grand coupling 的 sign-振荡方法用于每个共同有限 cavity。
+- type: use
+  target_id: u337-agreement-sector-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#8-a-measurable-whole-cylinder-diameter-and-its-annealed-modulus
+  note: q/t 两项原 magnetization 平均界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

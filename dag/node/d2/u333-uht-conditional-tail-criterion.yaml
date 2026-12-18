@@ -1,0 +1,43 @@
+id: u333-uht-conditional-tail-criterion
+kind: conclusion
+title: Conditional vanishing criteria with the actual scaled tail costs
+claim: For deterministic ℓ_R≥0, put T_R={a_R>ℓ_R} and b_R=b₀ℓ_R²(1+log R)²/R. UHT21 bounds C_R(whole) by each of b_R+√A₁τ_R²μ_R(T_R)^(1/2), b_R+√A₂τ_R³ν_R(T_R)^(1/2), and b_R+√(3A₂)τ_R³(L_RP_R(T_R))^(1/4). Consequently, if ℓ_R²(1+log R)²/R→0 and at least one of τ_R⁴μ_R(T_R)→0, τ_R⁶ν_R(T_R)→0 or L_Rτ_R¹²P_R(T_R)→0 is established in the original law, then C_R(whole) and S_R(whole) tend to zero. No such tail rate is proved here. Ordinary fixed-threshold tightness alone does not supply these rates from the displayed inequalities; the paper does not claim a counterexample to a stronger uncapped theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#6-spread-and-conditional-vanishing-criteria
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/review/complete-independent-review.md#1-整篇裁决与范围
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author-acceptance/actual-author-response.md#decision-and-exact-objects
+  note: The single complete nonauthor review covers UHT1–22 and all unnumbered claims of UHT-v1; its PASS is limited to the stated uncapped mass/probability costs and conditional tail consequences. It does not establish any positive score or unpaid tail rate.
+relation_list:
+- type: use
+  target_id: u333-uht-weighted-mass-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#6-spread-and-conditional-vanishing-criteria
+  note: UHT21 combines the low-load term with the two UHT6 high-load mass estimates.
+- type: use
+  target_id: u333-uht-target-blind-probability-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#6-spread-and-conditional-vanishing-criteria
+  note: The third UHT21 bound uses UHT7 on the target-blind high-load event.
+- type: use
+  target_id: u333-uht-uncapped-spread-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#6-spread-and-conditional-vanishing-criteria
+  note: UHT20 transfers vanishing of C_R(whole) to S_R(whole).
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/author/uncapped-original-boundary-load.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#6-spread-and-conditional-vanishing-criteria
+  note: The low-load term is ULB7 as restated in UHT17.
+- type: assume
+  target_id: u333-uht-scaled-tail-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#6-spread-and-conditional-vanishing-criteria
+  note: At least one of the three UHT22 rates is required, together with the vanishing deterministic low-load term; none is established in UHT.
+- type: rule_out
+  target_id: u333-uht-scaled-tail-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/author/uncapped-high-load-mass-and-probability.md#6-spread-and-conditional-vanishing-criteria
+  note: The excluded route is obtaining the UHT22 scaled tail rates from these displayed inequalities and ordinary fixed-threshold tightness alone. The source expressly disclaims a counterexample to a stronger uncapped theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

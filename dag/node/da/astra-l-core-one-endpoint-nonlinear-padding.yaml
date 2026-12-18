@@ -1,0 +1,17 @@
+id: astra-l-core-one-endpoint-nonlinear-padding
+kind: conclusion
+title: Actual padding retains the core plus one endpoint’s full nonlinear prediction
+claim: On the original terminal record let A be the exposed core, C=A∪V(F), H the true remaining graph and η=t². Set P_β=P_H,w(A), Q_β=max_(z∈C)P_H,w(A∪{z}). The actual independent padding gives E_ξP_H,w(T_β,ξ)≥(1−η)P_β+ηQ_β. NQ5 therefore gives 0≤f_β=ℓ_β+(1−η)P_β/V+ηQ_β/V≤1 and E_μf_β≤δ. The endpoint is selected from the record before padding; no union bound or whole-active-pool nonlinear retention is asserted. Isolated observed spins keep their w_i² contributions, and active-only versions are bounded by Q_β.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-nonlinear-square-response.md#1-fixed-original-experiment-and-a-nonlinear-observer-that-padding-really-retains
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p42-terminal-square-response-and-transfer.md
+  note: 'P42 NQ1–6: full nonlinear prediction for the always-observed core and one endpoint only.'
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

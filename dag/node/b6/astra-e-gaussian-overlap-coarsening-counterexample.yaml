@@ -1,0 +1,25 @@
+id: astra-e-gaussian-overlap-coarsening-counterexample
+kind: conclusion
+title: A plaquette Gaussian coarsening actually violates the fourth-defect bound
+claim: On a four-cycle with tanh K=1/3 and unit source, the noiseless overlap sum C=Σρ_i gives 2(I_o(C)−I_e(C))−(−κ₄(M))=12288/18491>0. For the finite-noise scalar readout Y=5C+Z, Z standard Gaussian, the violation remains greater than 2214888476672/4966875109801>0. This is an explicit finite plaquette, not the infinite critical coupling, and refutes arbitrary Gaussian coarsening of the fourth-defect upper bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#6-a-finite-square-shows-that-coarsening-can-actually-invalidate-8
+topic_list:
+- prediction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#8-verification
+  note: Independent original two-replica and induced same-color Ising tables check posterior lattice/covariance signs, singular precision ranks, cubic edge/nonedge slack saturation, the sharp four-site readout and both plaquette counterexamples. The finite-noise violation uses a rigorous Gaussian tail and rational exponential bound.
+relation_list:
+- type: use
+  target_id: astra-e-overlap-observation-information-balance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#6-a-finite-square-shows-that-coarsening-can-actually-invalidate-8
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#6-a-finite-square-shows-that-coarsening-can-actually-invalidate-8
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-readout-admissibility.md#6-a-finite-square-shows-that-coarsening-can-actually-invalidate-8
+  note: Extending the fourth-defect upper inequality to arbitrary Gaussian coarsenings without its pairwise precision/conditional-sign condition.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

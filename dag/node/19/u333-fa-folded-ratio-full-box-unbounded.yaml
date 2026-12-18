@@ -1,0 +1,22 @@
+id: u333-fa-folded-ratio-full-box-unbounded
+kind: conclusion
+title: The folded partition ratio is unbounded even in full critical boxes
+claim: In the full three-dimensional nearest-neighbor bond-reflected box family at any fixed finite J>0, take C_L to be the whole positive half and use the exact mid-edge subdivision. Then Ξ_(C_L)≥(1+tanh⁴J)^[L(2L+1)] (24). These connected half-box records have positive folded vacuum and relevant source weight. Thus no pointwise constant uniform in record and volume can replace Ξ_C, also at J=β_c. This does not refute an averaged estimate or source-law uniform integrability; large-record probabilities may compensate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/folded-three-port-current-measures.md#7-no-uniform-bound-on-xi_c-even-in-full-critical-cubic-boxes
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-folded-three-port-current-measures.md
+  note: The complete root check covers (1)–(24), but root participated in component normalizers and central-domain recoloring during development; it is not an additional independent certification of those contributions.
+relation_list:
+- type: rule_out
+  target_id: u333-fa-three-port-weighted-current-passage-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/folded-three-port-current-measures.md#7-no-uniform-bound-on-xi_c-even-in-full-critical-cubic-boxes
+  note: Replacing the exact folded/native factor by a record- and volume-independent constant.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: u337-e-joint-bulk-plane-trace
+kind: conclusion
+title: Joint trace law and every fixed mixed moment
+claim: Under H2, additionally assume that Φ_a converges jointly on every finite collection of real Schwartz bulk tests to a real random distribution Φ. There are real plane variables T_r(h)=L²-lim_{ε↓0}Φ(f_{ε,r,h}), independent of the chosen nonnegative unit-mass normal mollifier. Every finite family of bulk and plane tests converges jointly over all real meshes, with every fixed mixed moment. If Φ is Gaussian, the joint family is Gaussian. This does not assert convergence of conditional expectations or of the microscopic observation algebra.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md#7-joint-trace-law-and-every-fixed-mixed-moment
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#9-固定光滑迹的联合极限与独立-gaussian-余量
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-boundary-screening.md
+relation_list:
+- type: use
+  target_id: u337-e-bulk-to-directional-trace
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md#7-joint-trace-law-and-every-fixed-mixed-moment
+  note: BS24 的有序平滑近似与正 envelope 矩界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

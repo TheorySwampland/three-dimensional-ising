@@ -1,0 +1,25 @@
+id: u336-wheel-elimination-certificate
+kind: conclusion
+title: 完整有限图的 wheel elimination 与保留权比较
+claim: WE8–22：若有限原铁磁图有合法消元序列，每步在当前effective graph的interior attachment≤3，最终保留五顶点wheel且无opposite rim边，则retained even-native向量有条件completely-positive covariance tower，AW的指定opposite-pair下界及strictness传至原全图。WE20–22允许retained-overlap可测非负对角权，covariance使用权平方，uncentered product用一次权；消去数据上的权另有未定号项。仅含wheel子图不保证该证书。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch37-wheel-embedding/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-native-three-terminal-refinement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md
+  note: WE4–12将TI完整三端trace及conditional Gram沿实际nested marginal组合。
+- type: use
+  target_id: u336-arbitrary-wheel-compensation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-wheel-embedding/wheel-embedding-and-overlap-gate.md
+  note: WE14–16采用已接受AW全八强度证书与实际原normalizer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

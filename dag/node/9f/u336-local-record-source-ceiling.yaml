@@ -1,0 +1,29 @@
+id: u336-local-record-source-ceiling
+kind: conclusion
+title: 同点全部记录任意处理后的加性源上限
+claim: 原直接 allocation Gaussian 或物理 quotient 的复制记录，先将同物理点全部记录联合处理，再取各点函数的闭线性张成；LR16 用原复制自旋算子 κ_e<1 得其奇投影能量≤s_I κ_e/(1−κ_e)，偶源投影为零。PS强弱域中实际临界完整 Gaussian 源该能量为 O(R⁻¹)，含可数完成；精确剩余项为真正跨点奇信息减偶方差，未给其上界或原 δ 上界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-local-record-ceiling.md#4-paying-the-grouped-space-with-the-original-copied-operator
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-local-record-ceiling-review.md
+relation_list:
+- type: use
+  target_id: u336-marked-source-complete-posterior-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-local-record-ceiling.md
+  note: LR21/25 仅在 PS 指定强弱精度和算子域内应用。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/physical-plane-allocation-coarsening.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-local-record-ceiling.md#2-the-retained-covariance-and-additive-identity
+  note: LR7–8 采用 PAI8–10 分别处理记录的最优加性投影；本条进一步处理同点联合记录。
+- type: use
+  target_id: u333-o-spin-operator-source-certificate-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-local-record-ceiling.md#2-the-retained-covariance-and-additive-identity
+  note: LR6 原样重构 SOC3 的源自旋协方差不等式，支撑算子费用上限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

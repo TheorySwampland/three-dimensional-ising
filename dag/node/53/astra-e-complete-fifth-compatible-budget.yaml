@@ -1,0 +1,32 @@
+id: astra-e-complete-fifth-compatible-budget
+kind: conclusion
+title: A complete degree-five budget with all sampling terms retained
+claim: For the original Gaussian-weighted full mask and the Gaussian or fixed nonnegative compact smooth target, along the BR axial-regular scale set the complete degree≤5 gain T₅ satisfies CQ8–CQ9 for every 0<a≤a₀/2, without a lower cutoff. In particular T₅/(a³V_f)≤C_f[a²+δ_f^{2/3}+N^(−1)+1/(aλ_N)]. The five direct sampling strata and one exceptional-mask cost are retained; vanishing as a→0 requires a compatible schedule. On a compatible axial-regular sequence with δ_f→0, the stated choice a=(δ_f^(2/3)+N^(−1))^(1/4) gives T₅=O(a⁵V_f) and T₅/(a³V_f)→0. The ordered fixed-a, scale, then a→0 limit is also stated; neither is an o(a⁵V_f) theorem or a full-posterior-tail bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/complete-fifth-compatible-strength-budget.md#3-all-strength-substitution-with-every-sampling-term-retained
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/complete-fifth-compatible-strength-budget.md#4-a-compatible-defect-dependent-strength-schedule
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/complete-fifth-compatible-strength-budget.md#5-fixed-strength-first-and-the-exact-role-of-the-tilt
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-complete-fifth-compatible-strength-budget.md
+  note: CQ1–CQ13; complete degree≤5 gain and selected scales.
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md#1-original-objects-and-the-new-scale-statement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/complete-fifth-compatible-strength-budget.md#3-all-strength-substitution-with-every-sampling-term-retained
+  note: BR17–18 的 Binder cubic 与 once-only exceptional cost。
+- type: use
+  target_id: astra-e-appell-exact-strength-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/complete-fifth-compatible-strength-budget.md#3-all-strength-substitution-with-every-sampling-term-retained
+  note: AS21 对 isolated fifth correction 的 strength transfer；原稿说明粗总预算/相容 schedule 不唯一依赖此 tilt。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/complete-fifth-compatible-strength-budget.md#3-all-strength-substitution-with-every-sampling-term-retained
+  note: FS17 保留五个 direct sampling 项。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

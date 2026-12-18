@@ -1,0 +1,21 @@
+id: astra-e-two-port-full-boolean-contact-closure
+kind: conclusion
+title: One extra two-port scalar closes full Boolean source-current contact
+claim: For a source-free-interior two-terminal block J, retain g_J and h_J, where h is the interior meeting probability of the u-component from one and v-component from another independent double-vacuum sample, each conditioned on u,v being disconnected. Replacing every coarse edge by disjoint such blocks with matching g preserves the original coarse spin/source law and projected current law, and full augmented contact is A_tilde=A_H+E_Q⊗Q[1_(S∩T=∅)(1−∏_(e∈E(S,T))(1−h_Je))]. For fixed g, changing one h changes A by exactly (h−h′)P(disjoint,e joins S,T); multiple changes obey the corresponding summed TV-type bound. This closes only the stated Boolean observable, not all interior four-current data.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#2-exact-substitution-with-arbitrary-source-bearing-exteriors
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#6-evidence-and-limits
+  note: Source reports induced-spin/current recurrence and independent five-state checks of looped constituent composition, full source-bearing substitutions, projected laws, collision products, the theta half-cap guard and exact finite-chain formulas. No count truncation; asymptotics are written, not fitted.
+relation_list:
+- type: use
+  target_id: astra-e-two-terminal-full-projected-current-closure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-port-contact-closure.md#1-a-two-sample-contact-parameter
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,16 @@
+id: base3-observed-nonquadratic-lower-bound-gap
+kind: question
+title: Observed nonquadratic lower bound after the noisy record
+claim: The full-spin energy/insertion overlap does not automatically supply an observed nonquadratic lower bound. For the actual noisy record Z, Cov(E,T)=Cov(E[E|Z],E[T|Z])+E Cov(E,T|Z), and the conditional term remains uncontrolled. Conditioning on a Gaussian source observation introduces the negative quadratic interaction −X²/(2ε²), so the positive FK completion argument cannot simply be applied to that posterior.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/connected-clock-response.md#connected-component-refinement-and-remaining-requirement
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: base3-connected-clock-component
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/connected-clock-response.md#connected-component-refinement-and-remaining-requirement
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

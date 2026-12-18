@@ -1,0 +1,23 @@
+id: astra-l-actual-detour-information-bound
+kind: conclusion
+title: An actual alternate path bounds the local information cost
+claim: For an answered nonbridge e, let ℓ_e be the shortest alternate-path length in H−e and b_t=log(1/t). AD14 bounds both first-answer odds between t^(ℓ_e+1) and t^(1−ℓ_e). AD17 gives d_k≤min{2ℓ_eb_t|Δp_k|,[(1+t^(ℓ_e+1))²/t^(ℓ_e+1)](Δp_k)²,log(1+t^(ℓ_e+1))+(ℓ_e+1)b_t}. After excluding articulation/off-component zero-cost steps, AD19 gives C_R≤J_R=E_PΣ_(k<T)(r_k/G_xy)I_kU_k, where U_k is that minimum. These are nonnegative extended-mean bounds; an ambient plaquette already cut by earlier queries cannot supply an alternate path.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-articulation-detour-information.md#4-a-paid-local-comparison-using-a-genuine-alternate-path
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-articulation-detour-information.md#5-the-actual-integrated-upper-functional-and-its-remaining-payment
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p27-predictable-information.md
+  note: The local detour estimates and original integrated upper functional.
+relation_list:
+- type: use
+  target_id: astra-l-articulation-source-information-cancellation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-articulation-detour-information.md#5-the-actual-integrated-upper-functional-and-its-remaining-payment
+  note: AD19 excludes precisely the proved zero-cost regions.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

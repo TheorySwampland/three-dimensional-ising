@@ -1,0 +1,74 @@
+id: base-multipin-current-obstruction
+kind: conclusion
+title: A homogeneous nearest-neighbor multipin counterexample
+claim: |-
+  Take the induced lattice graph whose vertices have the following coordinates in the plane \(x_3=0\):
+
+  | Vertex | First two coordinates |
+  | --- | --- |
+  | \(0\) | \((0,0)\) |
+  | \(1\) | \((1,0)\) |
+  | \(2\) | \((0,1)\) |
+  | \(3\) | \((0,4)\) |
+  | \(4\) | \((1,1)\) |
+  | \(5\) | \((0,2)\) |
+  | \(6\) | \((0,3)\) |
+
+  Its edge set, common coupling, root, pin set, and probe are
+
+  \[
+  \begin{gathered}
+  E=\{01,14,42,20,25,56,63\},\qquad
+  K=\frac12\log\frac{14}{9},\qquad \tanh K=\frac5{23},\\
+  z=3,\qquad S=\{0,1\},\qquad
+  M=500\sigma_1+2\sigma_2+\sigma_3.
+  \end{gathered}
+  \tag{4}
+  \]
+
+  Every coupling is positive and equal. The graph is a square joined to the root by a path of length three, with no other nearest-neighbor edges between the listed vertices. The pin at vertex \(0\) has zero probe weight, which is allowed.
+
+  Exact rational evaluation gives
+
+  \[
+  F_3=\frac{2567835661}{1706214911},
+  \tag{5}
+  \]
+
+  and the strict rational brackets
+
+  \[
+  \boxed{
+  \frac{6121059}{10^7}
+  <
+  \frac{d_3(\{0,1\})}{F_3^4/4}
+  <
+  \frac{6121060}{10^7}
+  <
+  \frac{6121146}{10^7}
+  <
+  \mathbb P(\{0,1\}\cap\mathcal I_3=\varnothing)
+  <
+  \frac{6121147}{10^7}.
+  }
+  \tag{6}
+  \]
+
+  Thus (3) fails. In decimal form, only for orientation, the compared quantities are approximately \(0.6121059692650218\) and \(0.6121146339083295\). The certificate uses the rational inequalities (6), not rounded arithmetic.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/overlap-multipin-obstruction.md#a-homogeneous-nearest-neighbor-counterexample
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/overlap-multipin-obstruction.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/overlap-multipin-obstruction.md#a-homogeneous-nearest-neighbor-counterexample
+  note: 被否定的多钉扎比较及正电流表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

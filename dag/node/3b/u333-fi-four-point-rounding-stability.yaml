@@ -1,0 +1,21 @@
+id: u333-fi-four-point-rounding-stability
+kind: conclusion
+title: Bounded rounding stability of the normalized four-point channel
+claim: In the same critical state, let $p=-U_4/(2G_{12}G_{34})$. For fixed $K<\infty$, distinct configurations with minimum pair separation tending to infinity and endpoint shifts $\|h_i\|_\infty\le K$ satisfy $|p(x_1+h_1,x_2+h_2;x_3+h_3,x_4+h_4)-p(x_1,x_2;x_3,x_4)|\to0$ uniformly. On compact separated continuum configurations, any subsequential limit using one bounded rounding agrees with another along the same meshes. Existence, uniqueness across different mesh subsequences, regularity of the limiting channel and general approaching lattice sequences are not established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/microscopic-rounding-stability.md#3-rounding-stability-of-the-normalized-four-point-channel
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-microscopic-rounding-stability.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/microscopic-rounding-stability.md#3-rounding-stability-of-the-normalized-four-point-channel
+  note: 原两 current 通道与 fixed-window source-change 输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

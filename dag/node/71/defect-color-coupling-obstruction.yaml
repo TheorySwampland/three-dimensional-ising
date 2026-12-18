@@ -1,0 +1,53 @@
+id: defect-color-coupling-obstruction
+kind: conclusion
+title: Obstruction to preserving physical pairs at unchanged allocations
+claim: |-
+  Use the folded half-space coordinates of [boundary-step-response.md](../work/boundary-step-response.md), and take the free induced three-vertex graph
+
+  \[
+  u=(0,0,0),\qquad v=(0,1,0),\qquad w=(1,1,0).
+  \]
+
+  Its only intralayer edges are \(uv\) and \(vw\). Give both edges coupling \(J=\beta>0\) in each layer, with spins \(\sigma,\tau\), and put
+
+  \[
+  h_u=\beta,\qquad h_v=h,\qquad h_w=0,
+  \qquad -\beta\le h\le\beta.
+  \tag{1}
+  \]
+
+  These are exactly the restrictions of the interpolating boundary-step fields: \(h=-\beta+2\beta t\), \(0\le t\le1\). The vertex \(w\) lies at depth one and therefore has no rung. There is no external field linear in either layer spin. The two endpoint models differ only by translating the restricted rung step by one site.
+
+  At a folded vertex the physical pair has four states. Put each allocation-minus state \((+,-),(-,+)\) below each allocation-plus state \((+,+),(-,-)\); states within either allocation class are incomparable unless equal. Use the product of these local partial orders on the three vertices.
+
+  If a coupling of two physical laws had \(\alpha^0_a\le\alpha^1_a\) at every site and preserved \((\sigma_a,\tau_a)\) whenever \(\alpha^0_a=\alpha^1_a\), it would be monotone for this physical partial order. In particular every increasing event would have nondecreasing probability as \(h\) increases.
+
+  Consider the increasing event
+
+  \[
+  E=\{(\sigma_u,\tau_u)=(+,+),\quad
+  (\sigma_w,\tau_w)=(-,-)\}.
+  \tag{3}
+  \]
+
+  Both prescribed pairs are maximal states; the center pair is unrestricted.
+
+  Thus the ordered allocation coupling does not admit the proposed physical lift on this graph. In any lift having ordered allocations, at least one physical pair must sometimes change even though its allocation has not changed.
+
+  This is a finite free induced subgraph of the prescribed folded half-space, with the actual restricted step profile and all coupling magnitudes at most \(\beta\). It excludes a universal physical coupling theorem based on allocation order and preservation of unchanged allocation sites. It does not exclude a coupling allowing additional physical changes, a relative-entropy comparison obtained by another mechanism, or a theorem proved specifically for the canonical infinite straight-step states. The example is not a rectangular folded box, so no failure restricted solely to rectangular boxes is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/color-coupling-obstruction.md#candidate-physical-order
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/color-coupling-obstruction.md#scope-and-review
+relation_list:
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md
+  note: 此独立 coupling obstruction 补充同 allocation 条件 orientation 残差的 cube 反例。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

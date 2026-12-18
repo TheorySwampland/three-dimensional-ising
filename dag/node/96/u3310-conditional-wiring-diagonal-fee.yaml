@@ -1,0 +1,25 @@
+id: u3310-conditional-wiring-diagonal-fee
+kind: conclusion
+title: The conditional FK comparison has a sharper diagonal-aware fee
+claim: The same finite conditional all-open/saturation budget W_w from CWC37 satisfies 0≤I_w(u)/V≤Δ_w(u)≤W_w(u)+ε_w(u), with ε_w=(2−d_w)q(u)−(1−d_w)q(u)²≤2q(u). The improvement keeps the whole source-discard term before averaging, including its negative quadratic part. The minimum remains inside expectation and the cutoff liminf outside; no infinite conditional all-open law or convergence of the conditional budgets is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#7-a-sharper-fee-for-the-existing-cwc37-budget
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch41-infinite-component-response-localization-review.md
+relation_list:
+- type: use
+  target_id: u3310-finite-fk-saturation-upper-increments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#7-a-sharper-fee-for-the-existing-cwc37-budget
+  note: ICRL27 uses the published one-deterministic-component CWC19 inequality.
+- type: use
+  target_id: u3310-infinite-vacant-response-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/infinite-component-response-localization.md#7-a-sharper-fee-for-the-existing-cwc37-budget
+  note: ICRL28–29 use the source-discard bound with its exact diagonal retained.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

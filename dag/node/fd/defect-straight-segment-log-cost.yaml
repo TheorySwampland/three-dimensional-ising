@@ -1,0 +1,83 @@
+id: defect-straight-segment-log-cost
+kind: conclusion
+title: Actual straight-line displacement
+claim: |-
+  Use the geometry and normalization of [line-shift.md](line-shift.md):
+
+  \[
+  e(k)=\{(1,0,k),(1,1,k)\},\qquad
+  Q(k)=e^{2\beta\sigma_{(1,0,k)}\sigma_{(1,1,k)}},
+  \qquad
+  H_N=\mu_\eta\prod_{k=1}^NQ(k).
+  \]
+
+  The original coupling on these bonds is \(-\beta\); the increment \(2\beta\) restores it to \(+\beta\). This moves the corresponding finite segment of the straight twist by one lattice spacing and creates two endpoint bends. It is an actual finite shape change.
+
+  The earlier line-shift theorem proves \(0<H_N\le1\) and
+
+  \[
+  \lim_{N\to\infty}N^{-1}\log H_N=0.
+  \tag{18}
+  \]
+
+  For this one-bond packet, (6) becomes
+
+  \[
+  A(r)=4\beta^2
+  \left[G_c(0,0,r)^2+G_c(0,1,r)^2\right]
+  \le\frac{b}{r^2},
+  \qquad
+  b=8\beta^2K_{\rm IR}^2.
+  \tag{19}
+  \]
+
+  Apply (13) with the zero pressure (18):
+
+  \[
+  0\le-\log H_N
+  \le Q_N
+  \le b\left[
+  \sum_{r=1}^N\frac1r
+  +N\sum_{r>N}\frac1{r^2}
+  \right]
+  \le b\left[\sum_{r=1}^N\frac1r+1\right].
+  \tag{20}
+  \]
+
+  There is a direct independent check using the exact endpoint geometry. In the background whose sites \(1,\ldots,N\) are already shifted, flip \(e(0)\) and \(e(N+1)\) to extend the two endpoints. Their mixed logarithmic response is
+
+  \[
+  \mathcal E_N=
+  \log\frac{H_{N+2}H_N}{H_{N+1}^2}.
+  \]
+
+  The same admissible two-parameter interpolation gives
+
+  \[
+  0<\mathcal E_N
+  \le4\beta^2
+  \left[G_c(0,0,N+1)^2+G_c(0,1,N+1)^2\right]
+  \le\frac{b}{(N+1)^2}.
+  \tag{21}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#actual-straight-line-displacement
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-shift.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#actual-straight-line-displacement
+  note: 使用原 straight segment 的 zero pressure、positive endpoint response 和 ratio→1。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/periodic-shape-cost.md#actual-straight-line-displacement
+  note: 使用两 endpoint 的实际 signed comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

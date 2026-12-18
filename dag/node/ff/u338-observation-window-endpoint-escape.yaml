@@ -1,0 +1,21 @@
+id: u338-observation-window-endpoint-escape
+kind: conclusion
+title: The actual susceptibility endpoint escapes the observation scale
+claim: In the original homogeneous free model, set C_N=∑_{‖x‖∞≤⌊N⌋}G_c(x), β=β_c−h≥β_*, and ε=hC_N. For the actual endpoint law P_β(X=x)=G_β(x)/χ(β), P_β(‖X‖∞≤RN)≤6K R²ε for N≥N₀,R≥1 (OE7). Its fixed-mass quantile obeys ξ_β(η)>√(η/(12K))N/√ε (OE9). If h_NC_N→0, then χ(β_c−h_N)/C_N→∞, ξ_β(η)/N→∞, and the endpoint mass in every fixed multiple of N vanishes (OE10); both spectral branches are covered.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-observation-escape-batch-14.md#3-actual-susceptibility-endpoint-and-correlation-quantile
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-thermal-observation-escape-batch-14.md
+relation_list:
+- type: use
+  target_id: u338-actual-susceptibility-cooling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-observation-escape-batch-14.md#1-state-and-adopted-input
+  note: Uses HC6,10–12 for the actual spectral scale and scalar susceptibility comparison.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: defect-clock-flow-screening-third-energy
+kind: conclusion
+title: Source-flow envelope for a third energy cumulant
+claim: In a finite positive-background model, fix probe pairs ab,cd and a positive response edge e=uv. With p_±=1_a+1_b±(1_c+1_d), |cum_J(σ_aσ_b,σ_cσ_d,σ_uσ_v)|≤2(coth J_e−G_e)∑_(p∈{p_−,p_+})c_pP_p(u,v∈K_p,r_e≠0). Coincident charges retain both terms. Dropping the spatial factors gives the two crossed propagator products. This is a positive-background refinement, not a signed third-cumulant theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/clock-flow-screening.md#third-energy-cumulant
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/clock-flow-screening-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/clock-flow-screening.md#third-energy-cumulant
+  note: 采用 covariance 的二 character 恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

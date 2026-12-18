@@ -1,0 +1,20 @@
+id: u333-b-local-coin-variance-witness
+kind: conclusion
+title: The local colored-field score has an exact independent coin-noise cost
+claim: For the original local score $T_c$ and physical energy sum $L_c$, put $N_c=T_c-L_c$ and $Q_c=\sum_ec_e^2(1-p_e)(1+g_e)^2/p_e$. LTS13–16 state $E[N_c\mid\mathscr S]=0$, $E_BN_c^2=4Q_c$, $\operatorname{Var}_BL_c=2\tau_c$, $\operatorname{Var}_BT_c=2\tau_c+4Q_c$, and $\operatorname{Cov}_B(\rho_w,T_c)=D_c$. Hence $v\ge D_c^2/(2\tau_c+4Q_c)$. Coefficients may have either sign; the zero witness is assigned quotient zero. This is an actual unselected complete-colored-output response and does not identify a selected Gaussian-pool coefficient.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#3-exact-local-coin-noise-and-the-complete-variance-witness
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-thermal-scores-and-the-original-colored-variance-gap.md
+relation_list:
+- type: use
+  target_id: u333-b-colored-local-thermal-score
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md#3-exact-local-coin-noise-and-the-complete-variance-witness
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

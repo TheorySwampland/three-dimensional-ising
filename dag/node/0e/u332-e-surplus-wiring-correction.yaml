@@ -1,0 +1,17 @@
+id: u332-e-surplus-wiring-correction
+kind: conclusion
+title: The signed cross-component correction from exterior wiring
+claim: For a finite window W, let C_j be the original components meeting W, with label counts c_j and marked sums A_j. Wiring W increases the unweighted surplus by 2∑_{j<k}c_jc_k (ES21), and the signed marked surplus by ∑_{j<k}(c_kA_j+c_jA_k) (ES22). Both terms have a plus sign. At a=q_N−k_N, the native connected-pair zero mean does not cancel this cross-component sum. The identities use the original model without independent components and do not prove a vanishing correction or convergent signed scale integral.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-taylor-surplus-radial-flow.md#7-what-exterior-wiring-adds-to-the-signed-expression
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: u332-e-even-taylor-surplus-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-taylor-surplus-radial-flow.md#7-what-exterior-wiring-adds-to-the-signed-expression
+  note: ES22 使用同一 ES12 marked surplus。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,43 @@
+id: base-generic-lattice-first-derivative
+kind: conclusion
+title: Generic lattice first derivative
+claim: |-
+  This refinement needs no power exponent, homogeneity, or full-family convergence. Take any sequence from the pointwise hierarchy theorem: \(a_j\downarrow0\), \(b_j>0\), and fields \(X_j(f)=b_j\sum_x\sigma_xf(a_jx)\) converging in law and all mixed moments. Write
+
+  \[
+  K_j(y)=\left(\frac{b_j}{a_j^3}\right)^n
+  \mathbb E\prod_{i=1}^n\sigma_{y_i/a_j}
+  \longrightarrow s_n(y)
+  \quad\text{locally uniformly on }\operatorname{Conf}_n.
+  \tag{21a}
+  \]
+
+  Call a configuration coordinate-generic when, for each coordinate \(\mu\), the numbers \(y_{1\mu},\ldots,y_{n\mu}\) are distinct. For every compact set \(K\) of such configurations,
+
+  \[
+  \boxed{
+  \sup_{y\in K\cap(a_j\mathbb Z^3)^n}
+  \left|D_{i\mu,a_j}K_j(y)-\partial_{i\mu}s_n(y)\right|
+  \longrightarrow0.
+  }
+  \tag{21b}
+  \]
+
+  The forward and backward first differences have the same limit. These are lattice differences, not classical derivatives of a floor extension. No rate of convergence to \(\partial_{i\mu}s_n\), nor a derivative assertion at a coordinate tie, is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-source-transport.md#generic-first-derivative
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-source-transport.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md#one-lattice-cut
+  evidence_location: research/critical-3d-ising-conformal-limit/work/current-source-transport.md#generic-first-derivative
+  note: 采用 site/bond 反射正的一切面谱插值与局部值收敛。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

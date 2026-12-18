@@ -1,0 +1,21 @@
+id: u334-n-allocation-normalization-decomposition
+kind: conclusion
+title: Allocation reveal has an additional posterior-normalization square
+claim: In the actual finite zero-field Ising hidden marked-component sign experiment, reveal allocations only, using a deterministic or admissibly adaptive finite tree. With the original unweighted history densities m_t=(f_t+g_t)/2, d_t=(f_t−g_t)/2 and r_t=d_t/m_t, the explained-sign increment satisfies i_t=[m_t(1−r_t²)/(m_t^+m_t^-)]c_t+E_t, where E_t=p_t(1−p_t)m_t(r_tΔd−Δm)²/(m_t^+m_t^-)≥0. Summing gives Θ_K^all=E_μΣ[m_t(1−r_t²)/(m_t^+m_t^-)]c_t+E_μΣE_t, while E_μΣc_t=δ_K≤δ. The second term is not the variance increment of m_t. Fixed-source finite-observation and countable-reveal passage retain the actual laws.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/allocation-reveal-recovery-batch21.md#2-two-budgets-on-exactly-the-same-reveal-tree
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-allocation-reveal-recovery-batch21.md
+relation_list:
+- type: use
+  target_id: u336-allocation-query-telescope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/allocation-reveal-recovery-batch21.md#2-two-budgets-on-exactly-the-same-reveal-tree
+  note: AR7–AR8 retain the peer simultaneous-response deficit telescope; AR13–AR14 add the information-normalization residual.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

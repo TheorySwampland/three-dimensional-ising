@@ -1,0 +1,82 @@
+id: defect-segment-moderate-amplitude
+kind: conclusion
+title: Complete-plane decoupling at moderate segment amplitude
+claim: |-
+  Retain the definitions of the canonical straight critical state, the centered energy source \(B_N\), its normalization \(L_N\), and the complete physical plane laws \(P_{\theta,N},P_0\) from [segment-slice-decoupling.md](segment-slice-decoupling.md). Explicitly,
+
+  \[
+  \kappa=\pi^2/3-1,\qquad
+  m=2N+1,\qquad
+  b_E=8K_{\rm IR}\sqrt\kappa,\qquad
+  L_N=2\beta b_E\sqrt m,
+  \tag{1}
+  \]
+
+  \[
+  B_N=2\beta\sum_{k=-N}^N
+  [\alpha_{q_k}-\mu_0(\alpha_{q_k})],
+  \qquad
+  \frac{d\mu_{\theta,N}}{d\mu_0}
+  =\frac{e^{\theta B_N}}{M_N(\theta)}.
+  \tag{2}
+  \]
+
+  Set
+
+  \[
+  \overline r_N=\frac{\log(2N)}{16\kappa(2N+1)},
+  \qquad
+  R_N=\log\frac1{\overline r_N}.
+  \tag{3}
+  \]
+
+  Thus \(R_N=\log N-\log\log N+O(1)\). Write \(d_N(t)\) and \(\mathcal A_N(t)\) for total variation and affinity between \(P_{t/L_N,N}\) and \(P_0\), with the entire physical spin plane observed.
+
+  **Theorem.** Fix \(0<c<1/2\). Uniformly over
+
+  \[
+  |t|\le c\sqrt{R_N},
+  \qquad\text{equivalently}\qquad
+  |\theta|\le\frac{c\sqrt{R_N}}{L_N},
+  \tag{4}
+  \]
+
+  one has
+
+  \[
+  d_N(t)\longrightarrow0,\qquad
+  \mathcal A_N(t)\longrightarrow1,
+  \tag{5}
+  \]
+
+  \[
+  \operatorname{Ent}(P_{t/L_N,N}\mid P_0)
+  +\operatorname{Ent}(P_0\mid P_{t/L_N,N})
+  \longrightarrow0.
+  \tag{6}
+  \]
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/segment-moderate-amplitude-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/segment-slice-decoupling.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md#statement
+  note: 采用实际平面、源与归一化定义。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md#statement
+  note: 行列式比较采用全阶矩界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-segment-amplitude.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/segment-moderate-amplitude.md#statement
+  note: 采用能量凸序。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

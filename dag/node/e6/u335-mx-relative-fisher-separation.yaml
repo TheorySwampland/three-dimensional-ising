@@ -1,0 +1,17 @@
+id: u335-mx-relative-fisher-separation
+kind: conclusion
+title: 未知预测方差下的相对 Fisher 分离
+claim: 任一已列真实混合倾斜、保留记录可测 A 与该层创新 I，令 J=ν(I|ℛ)、η_ν²=Var J/Var I。则 (1−η_ν)(a²Var A+b²Var I)≤Var(aA+bI)≤(1+η_ν)(a²Var A+b²Var I)。固定参数紧集内两层各有 η_ν→0、Var I→χ_j>0；允许 Var A 无界，因此原物理倾斜下 Var F_N=(1+o(1))(Var M_N+χ₁) 是相对式，不能改成绝对 o(1) 差。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-response.md#6-未知预测方差下仍成立的相对-fisher-分离
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-16.md#6-独立审查有限校准与保留的失败边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

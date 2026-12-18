@@ -1,0 +1,24 @@
+id: u333-fa-bounded-hard-domain-strength-window
+kind: conclusion
+title: 有界完整硬观察域的显式大精度窗口
+claim: 在同一 SQ 上，完整 I_R 位于固定 O(R) 容器，|B_R|≤CR²，且边界上 inf w_i r(i/R)≥a_*>0。对观察域外的固定有界目标 profiles，取 q_i=w_i r(i/R)/λ_R 与 B₀=Σ_a‖φ_a‖∞²，则 Δ_(αq)(F)≤min{B₀,CB₀(λ_R/R)k(a_*α/λ_R),CB₀λ_R²/(αR)}（HG17）。条件 a_*α_R/λ_R−2log(λ_R/R)→+∞ 保证此界趋零，足够大的 λ_Rlog R 量级可用（HG18），但不是必要阈值。固定 M 后先取 R→∞ 时该预算只留下平凡 B₀；不能由此获得尺度统一强度尾，或把完整无限 strip 改成一个 patch。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-versus-gaussian-exterior-energy.md#5-同-sq-的有界硬观察域可得什么强度窗口
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-hard-versus-gaussian-exterior-energy.md
+  note: 独立非作者完整复核覆盖 HG1–HG20；root 冻结前的 Riccati 重算与 patch/whole-boundary 范围建议属于作者侧参与，不另计独立复核。
+relation_list:
+- type: use
+  target_id: u333-fa-hard-gaussian-supplementary-reveal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-versus-gaussian-exterior-energy.md#5-同-sq-的有界硬观察域可得什么强度窗口
+- type: use
+  target_id: u333-fa-finite-hard-gaussian-riccati
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-versus-gaussian-exterior-energy.md#5-同-sq-的有界硬观察域可得什么强度窗口
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

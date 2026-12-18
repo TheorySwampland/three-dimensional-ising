@@ -1,0 +1,29 @@
+id: u333-fa-actual-gram-window
+kind: conclusion
+title: An exact necessary residual window
+claim: For finite actual bond sources satisfying ‖a_X−b_R‖_θ≤C_err/R and B(b_R)≤C_B R²/χ_R, GR21 gives Φ_P(ε_R)≤4C_err²R⁻² for X=P or N and Φ_J(ε_R)≤4C_err²R⁻² for X=J, with ε_R=c₀√χ_R/R. The corresponding unweighted Schur residual mass is at most Cχ_R²R⁻⁶. These are actual Gram inequalities with an unknown positive measure; they do not assert μ_*≠0 or that the approximation premise holds. For a finite translate filter of q alone, GR17–GR23 hold with μ_* replaced by the full μ_q. GR17–GR18 also give the underlying finite-bond-source approximation-error lower bounds through the low-frequency normal, joint and Poisson primitive Schur-residual integrals, in the same actual site-reflection OS space for q and the two scalar bond channels.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-bond-gram-residual.md#5-an-exact-necessary-residual-window
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-bond-gram-residual.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/even-sector-spectral-certificate.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-bond-gram-residual.md#5-an-exact-necessary-residual-window
+  note: ES 的真实正转移、原函数与系数预算。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/green-source-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-bond-gram-residual.md#5-an-exact-necessary-residual-window
+  note: GP 的 Poisson 原函数与 susceptibility 上界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-bond-gram-residual.md#5-an-exact-necessary-residual-window
+  note: 仅选定 SQ 半径上的 χ_R≥cR^(3/2)，不外推中间尺度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: auxiliary-variance-bound
+kind: conclusion
+title: Variance comparison
+claim: Any square-integrable auxiliary observable $\widetilde Q_h$ satisfying the pointwise conditional matching $\mathbb E[\widetilde Q_h\mid\sigma]=S_h$ has $\operatorname{Var}(\widetilde Q_h)\ge\operatorname{Var}(S_h)$. The bond bound, when specialized to homogeneous $\beta$, gives $\operatorname{Var}(Q_h)\ge\operatorname{sech}^4(6\beta)\sum_e(\partial_hJ_e)^2$. Formula (16) alone is not a non-tightness proof for arbitrary auxiliary observables.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#variance-comparison
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-auxiliary-response.md#4-方差下界的独立检查
+relation_list:
+- type: use
+  target_id: bond-coupling-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#variance-comparison
+  note: 原键得分的条件匹配。
+- type: use
+  target_id: bond-ultraviolet-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-response.md#variance-comparison
+  note: 仅定量方差下界；不紧性不自动传给任意辅助可观测量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

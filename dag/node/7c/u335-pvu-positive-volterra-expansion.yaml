@@ -1,0 +1,21 @@
+id: u335-pvu-positive-volterra-expansion
+kind: conclusion
+title: Exact positive Volterra undamping with a finite-model remainder
+claim: For the fixed original component record and one p>1, the conjugate semigroups S_tf=E_z[K(O_t)f(O_t)/K(z)] and T_tf=E_z[K(O_t)e^{−A_t}f(O_t)/K(z)] satisfy u=v+R u with R F=∫₀ᵗT_s[B F(t−s)]ds. The coefficients are q_n=E_z[(K_t/K(z))e^{−A_t}A_t^n/n!], and their positive sum is u. VU13 gives a factorial remainder uniform in time on each finite horizon and restart state within each fixed model; its B_* cost is not model uniform.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#3-a-positive-volterra-expansion-with-a-genuine-remainder-bound
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-positive-volterra-undamping.md
+relation_list:
+- type: use
+  target_id: u335-cpd-exact-undamping-correction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md#3-a-positive-volterra-expansion-with-a-genuine-remainder-bound
+  note: VU12是同一原path去阻尼恒等式的Markov/Volterra改写，保留未来比值。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

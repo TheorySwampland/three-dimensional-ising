@@ -1,0 +1,26 @@
+id: u337-cc-finite-tilt-fluctuation-interface
+kind: conclusion
+title: A bounded-likelihood plane tilt detects conditional fluctuations
+claim: For a finite plane tilt L_s=e^(sW)/Ee^(sW), the unchanged conditional covariance function satisfies |K_UV(s)−K_UV(0)|≤√Var_π(v_UV)·√E_π(L_s−1)². Thus a nonvanishing physical response under uniformly bounded chi-squared cost forces conditional covariance fluctuations; under H2+G every such response vanishes. This is a finite-change interface in the actual original law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#9-a-physical-perturbation-interface-and-its-ultraviolet-cost
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-conditional-cumulant.md
+  note: Corrected author v2, CC40.
+relation_list:
+- type: use
+  target_id: u337-cc-plane-bond-tilt-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#9-a-physical-perturbation-interface-and-its-ultraviolet-cost
+  note: CC40 uses the unchanged conditional covariance under CC17.
+- type: use
+  target_id: u337-pk-conditional-cumulant-concentration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#9-a-physical-perturbation-interface-and-its-ultraviolet-cost
+  note: The H2+G conclusion uses the stated conditional variance concentration.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

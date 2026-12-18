@@ -1,0 +1,21 @@
+id: u335-og-one-vertex-core-decomposition
+kind: conclusion
+title: 任意单点附着图块的核心精确分解
+claim: 对有限零场铁磁图H、L仅交于v且无跨块边，原完整三槽矩阵的核心块满足OG10：K^(H∨L)_(H,H)(q)=K^H(q_H+r_Le_v)加显式逐项非负且PSD的修正，其中r_L=Σ_(a∈L₀)q_a(G_av^L)²。此比较无需P(L)或源适配；修正中的q_c仍是原率。OG16另给跨块根的精确四项分解，各块率保持原q_v。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure.md#3-核心块精确公式与结论
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-one-vertex-gluing-original-cubic-closure.md
+relation_list:
+- type: use
+  target_id: u335-rsc-repeated-slot-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure.md#1-模型原对象与直接前提
+  note: OG4是一般图重复source同列正号的明确采用点。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

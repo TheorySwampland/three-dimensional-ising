@@ -1,0 +1,23 @@
+id: u336-bc-radius-certificate-cost
+kind: conclusion
+title: 全部公共半径仿射证书的 susceptibility 费用
+claim: BC2–5：对原全 Gaussian 源，任意整数边界半径 L 的仿射响应 Binder 下证书 D_R(L)≤Cχ(R)²R⁻³min{1,R/L}，包括逐场优化或混合半径。并证明 free center susceptibility κ_L≈χ(L)、保留半径 χ(L_R)≈χ(R)。仅上界这个下证书族，不上界真实亏损或非线性边界方法。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-boundary-certificate-cost.md#1-result-and-scope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch17-integration-reader-note.md#3-boundary-amplitude-and-the-common-certificate
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch17-review-boundary-certificate.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-mc-crossover-radius
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch17-boundary-certificate-cost.md
+  note: §1、§2、§5 采用 MC 的局域边界响应与 covariance-defined radius。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

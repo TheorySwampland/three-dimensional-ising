@@ -1,0 +1,21 @@
+id: u333-fi2-panis-vacuum-crossing-not-source-hit
+kind: conclusion
+title: A fixed-annulus crossing is not a remote-source-hit event
+claim: In the actual critical vacuum law, a prescribed count-two path with zero incident boundary has positive probability, so v₀(n,r)>0 for fixedn<r. As both source endpoints escape, μ_uy A(n,r)→v₀(n,r)>0 while Q^(∅,uy)(C_u∩Λ_r≠∅)→0. Consequently a full fixed-annulus crossing cannot be bounded by a fixed multiple of that remote-source-hit probability. This does not prevent decay when the outer annulus radius grows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/panis-annulus-rate-audit.md#3-why-the-vacuum-term-cannot-be-dropped
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-panis-annulus-rate-audit.md
+relation_list:
+- type: rule_out
+  target_id: u333-fi2-panis-vacuum-annulus-rate-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/panis-annulus-rate-audit.md#3-why-the-vacuum-term-cannot-be-dropped
+  note: Excludes erasing the vacuum remainder by replacing every crossing component with the distinguished source component.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

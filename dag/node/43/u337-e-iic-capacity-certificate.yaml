@@ -1,0 +1,21 @@
+id: u337-e-iic-capacity-certificate
+kind: conclusion
+title: IIC 命中与四颜色交会的有限集 capacity 证书
+claim: 原 IIC 两点上界给 IC28 kernel K(u,v)=G(u−v)/(1+G(u−v))(1/G(u)+1/G(v))，有限非空 S 有 P(C∩S≠∅)≥[min_νΣν_uν_vK(u,v)]^(−1)。两个固定根独立 source-plus-vacuum IIC 的加权交会另有 A_x(h)²/Q_x(h) 下界；只是二阶矩 capacity，不需 kernel 半正定或把 IIC 认作随机游走范围。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iic-capacity.md#5-a-concrete-capacity-lower-certificate
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-iic-capacity.md
+relation_list:
+- type: use
+  target_id: u337-e-iic-squared-deletion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iic-capacity.md#5-a-concrete-capacity-lower-certificate
+  note: 采用 IC3 和 one-point Palm identity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

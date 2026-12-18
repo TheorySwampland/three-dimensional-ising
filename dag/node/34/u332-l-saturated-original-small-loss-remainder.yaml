@@ -1,0 +1,21 @@
+id: u332-l-saturated-original-small-loss-remainder
+kind: conclusion
+title: An explicit bound on the actual saturated small-loss remainder
+claim: In the same original GT Gaussian/current row, ε=K_β(w_R)/(2C²)>0, k=F₀/C and Θ_R=Rk/e. For α>0, T_α=ν(exp(−αr²/ε))≤Ae²ε/(αλk²)+D exp(−αΘ_R²/ε) (GT14). In particular M9’s actual remainder obeys T_R(s)≤Ae²K/(3λF₀²)+D exp[−3R²F₀²/(e²K)] (GT15), with K=2εC². The bounds can be minimized with D. These are estimates on the original full-loss remainder; their two costs have not been proved small on an original small-critical-deficit family.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md#4-an-explicit-upper-bound-on-ms-actual-saturated-remainder
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-component-small-loss-and-finite-amplitude-hybrid.md
+relation_list:
+- type: use
+  target_id: u332-l-quadratic-original-small-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md#4-an-explicit-upper-bound-on-ms-actual-saturated-remainder
+  note: GT14 integrates the new quadratic event bound below its strict threshold.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

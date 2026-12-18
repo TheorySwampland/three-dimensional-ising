@@ -1,0 +1,21 @@
+id: u332-e-bridge-loss-monotonicity
+kind: conclusion
+title: 真正桥边上的平方方差损失单调性
+claim: 两个任意有限零场铁磁图仅由一个原图桥边相连，非负源保持原系数时，每个根的原双真空分量删除平方损失 Γ_z 是桥 tangent t 的至多三次非负系数多项式。因此增大桥耦合或经桥添加整图不能减小 Γ，源加权量超可加；可沿桥森林迭代。实现支撑中的桥不足以满足假设。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bridge-gamma-comparison.md#3-the-full-variance-loss-at-a-root-in-a
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-bridge-gamma-comparison.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bridge-gamma-comparison.md#3-the-full-variance-loss-at-a-root-in-a
+  note: BG3 明确采用 HP 单分量清除均值恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

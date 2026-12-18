@@ -1,0 +1,24 @@
+id: u332-e-occupied-full-joint-measure-tightness
+kind: conclusion
+title: Full and occupied measures have joint all-real tightness
+claim: For original Gaussian components, μ_N=χ_N⁻¹Σ_(z∈K)w_N(z)δ_(z/N) and ℓ_N=χ_N⁻¹Σ_(z∈K,degree_occ≥3)w_N(z)δ_(z/N) have jointly tight laws as finite measures against bounded continuous tests, using a uniform total second moment and Gaussian spatial tails. Every subsequential limit along real widths tending to infinity satisfies 0≤ℓ≤μ, μ(R³)>0 almost surely, and c∫g e^(−3|x|²/2)dx≤Eℓ(g)≤Eμ(g)≤C∫g e^(−|x|²/2)dx for nonnegative compact continuous g. This manuscript does not infer almost-sure positivity or diffuseness of ℓ from intensity alone; later WB/OE consequences on SQ are separate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md#6-an-optional-measure-compactness-consequence
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-occupied-source-components.md
+  note: Complete OL1–OL27 pass with incorporated large-width qualifier for the measure limit; older two-visit and parity representation priority is retained.
+relation_list:
+- type: use
+  target_id: u332-e-occupied-local-gaussian-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md#6-an-optional-measure-compactness-consequence
+- type: refer
+  target_id: u333-fi-occupied-sq-common-support-dimension
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupied-branch-local-mass.md#6-an-optional-measure-compactness-consequence
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

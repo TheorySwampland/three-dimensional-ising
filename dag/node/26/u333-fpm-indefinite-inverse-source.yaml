@@ -1,0 +1,21 @@
+id: u333-fpm-indefinite-inverse-source
+kind: conclusion
+title: The actual inverse-source insertion is not positive semidefinite
+claim: In the original critical nearest-neighbor model, for distinct physical $a,b$ the inverse-source insertion $S_{ab}=F_aF_b/G_{ab}$ has $\det S|_{\{a,b\}}=F_a^2F_b^2(1-G_{ab}^{-2})<0$ (FPM28), since $0<G_{ab}\le\tanh(6\beta_c)<1$. Positive Gaussian row and column factors preserve that sign. Thus the positive-semidefinite trace inequality used for the old unselected chain contraction cannot be applied to this entrywise-positive insertion. This excludes that justification for a constant first-power budget; it does not prove the desired scalar inequality false or prove that the static source sums diverge.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#8-what-the-old-spectral-argument-cannot-silently-supply
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-review/complete-independent-review.md#1-verdict-exact-subject-and-limits
+relation_list:
+- type: rule_out
+  target_id: u333-first-power-uniform-cost-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/ordinary-completion-and-original-first-power-costs/fpm-author/original-first-power-marked-kernels-and-j-cost.md#8-what-the-old-spectral-argument-cannot-silently-supply
+  note: Apply a positive-semidefinite trace contraction to the actual inverse-source insertion in FPM13 to obtain a scale-independent endpoint without additional input.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

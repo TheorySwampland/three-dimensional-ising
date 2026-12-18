@@ -1,0 +1,25 @@
+id: astra-e-common-source-unit-log-modulus-obstruction
+kind: conclusion
+title: The unit logarithmic modulus fails for an identical nonnegative source
+claim: For five parallel length-twelve paths at K=log 50, put equal unit source weight at the two ports. With g their correlation and h the multiplicative avoidance ratio, δ=(1+3g)/(2(1+g)) and 1−Θ_aa=h⁵(1−g)²/2; h<9/16 yields Θ_aa>δ(1−log δ). The true identical-source G-weighted prior is retained. This finite witness has defect close to one and does not refute a small-common-defect comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#4-a-common-nonnegative-source-counterexample
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#7-verification-and-maintenance-boundary
+  note: Independent full-current oracles verify the series/parallel formulas and small networks including pendant sources; exact rational certificates handle the six-cycle and block-evaluated common-source witness. Uniform envelopes use analytic induction.
+relation_list:
+- type: use
+  target_id: astra-e-two-terminal-parallel-current-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#4-a-common-nonnegative-source-counterexample
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#4-a-common-nonnegative-source-counterexample
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md#4-a-common-nonnegative-source-counterexample
+  note: Only the explicit stronger route described by this obstruction is excluded; no valid weaker result or open alternative is closed.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,16 @@
+id: defect-stopping-core-cost-dipole
+kind: conclusion
+title: Dipole decomposition and rank bound for deletion
+claim: For a deterministic sequential edge deletion F={e₁,…,e_k} at positive finite tangents, let H_j be the graph after j deletions, g_j=G_(H_j)(u_j,v_j), and λ_j=2t_ej g_j/(1+t_ej g_j). Then M_W(F)=∑λ_j[1_(e_j∈W)+D_W^(H_j)log g_j], with zero summand for a bridge. The auxiliary dipole response is bounded by its active-edge probabilities. Also 0≤∫₀^τM_W(u,F)du≤2r_F log(1+t_*), where r_F is the loss of ambient cycle rank; this alone does not control the endpoint mean.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md#a-dipole-decomposition-of-deletion
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/stopping-core-cost-review.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

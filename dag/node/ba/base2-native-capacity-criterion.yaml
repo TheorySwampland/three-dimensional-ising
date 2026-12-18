@@ -1,0 +1,76 @@
+id: base2-native-capacity-criterion
+kind: conclusion
+title: Native second moment
+claim: |-
+  Set `F_u=E_H[M_w sigma_u]` and let `q_uv=Q_w^odd(u,v in C)`. Couple a sourced current to an independent sourceless current. Its odd marked component is contained in the marked component of their union. The exact augmented one-visit identity and augmented two-visit inequality therefore give
+
+  \[
+  q_u\le\frac{F_u^2}{V_H},\qquad
+  q_{uv}\le\frac{2G_H(u,v)F_uF_v}{V_H}.
+  \tag{8}
+  \]
+
+  The second inequality includes repeated vertices; it need not be sharp on that diagonal. Its primary input is Aizenman–Duminil-Copin, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), Proposition A.3, equations (A.10)–(A.13). The inherited [source-cluster collision note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md) records the exact source smearing and the distinction between the two component laws. Only the upper bound is transferred to the native law here.
+
+  Draw two independent native components `C_1,C_2`, using the same source law, and put
+
+  \[
+  X_D=|C_1\cap C_2\cap D|,
+  \quad A_D^{\mathrm{odd}}=\sum_{u\in D}q_u^2,
+  \quad r_u=F_u^2,
+  \quad B_D=\|(G_H(u,v)^2)_{u,v\in D}\|_{\mathrm{op}}.
+  \]
+
+  Independence and (8) imply
+
+  \[
+  \mathbb EX_D=A_D^{\mathrm{odd}},\qquad
+  \mathbb EX_D^2=\sum_{u,v\in D}q_{uv}^2
+   \le\frac4{V_H^2}r^{\mathsf T}(G_H^2|_D)r
+   \le\frac{4B_D}{V_H^2}\sum_{u\in D}F_u^4.
+  \tag{9}
+  \]
+
+  Here `G_H^2|_D` denotes the entrywise square matrix, which is positive semidefinite by the independent-replica representation. If `A_D^odd>0`, the second-moment inequality gives the exact sufficient bound
+
+  \[
+  \boxed{
+  \theta_{\mathrm{odd,int}}
+   \ge P(X_D>0)
+   \ge\frac{V_H^2(A_D^{\mathrm{odd}})^2}
+   {4r^{\mathsf T}(G_H^2|_D)r}
+   \ge\frac{V_H^2 L_D^4}
+   {4|D|^2B_D\sum_{u\in D}F_u^4}.
+  }
+  \tag{10}
+  \]
+
+  The last step is Cauchy–Schwarz, `A_D^odd>=L_D^2/|D|`. If D is empty or the numerator vanishes, the lower bound is read as zero. Every native intersection supplies physical union meeting, so (10) is also a lower bound for the original normalized fourth defect
+
+  \[
+  \delta_w=\frac{3V_H^2-\mathbb E_HM_w^4}{2V_H^2}.
+  \]
+
+  For every nonnegative h supported on the finite query set D, put v_u=h_uF_u². Then θ_odd,int≥V_H²(Σ_u h_uq_u²)²/[4vᵀ(G_H∘G_H)|_D v], interpreted as zero when its numerator vanishes. The positive-capacity alternative needs the occupation lower bound only on a deterministic sparse set. Native good-site input remains missing; augmented occupation cannot substitute for it, and no unconstrained inverse-matrix formula follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#native-second-moment
+- research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#a-sparse-capacity-alternative
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-capacity-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#native-second-moment
+  note: 原稿 (8) 采用增广单访与双访上界。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#what-the-critical-estimate-would-require
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#what-the-critical-estimate-would-require
+  note: 正的临界结论仍要求 (12)–(14) 或稀疏好点容量假设。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

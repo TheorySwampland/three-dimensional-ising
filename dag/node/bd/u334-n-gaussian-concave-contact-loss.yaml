@@ -1,0 +1,21 @@
+id: u334-n-gaussian-concave-contact-loss
+kind: conclusion
+title: Uniform hit and concave-contact selection under the original Gaussian source
+claim: Require R=⌊N⌋ to lie in the deterministic selected sequence of the plane theorem, and set a_R=(R+1)/χ_R. Under the original full-source component law, Q_H(a_RM_R≥b)≥c on one finite-volume tail. Conditioning on independent plane marks with site probability 1−e^(−λa_R) gives density (1−e^(−λa_RM_R))/p_λ,H and sup_{λ>0}E_QHhit,λ ℓ_H≤Cδ_H. More generally, every nonzero nondecreasing concave f with f(0)=0 gives density f(M_R)/E f(M_R) and sup_f E_QHf ℓ_H≤Cδ_H. The same tail works for the whole class and its outer-box limsup is ≤Cδ_N; weights and strengths may depend on N,H.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-plane-selection.md#5-independent-mark-hit-conditioning-uniformly-in-strength
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-plane-selection.md
+relation_list:
+- type: use
+  target_id: u334-n-gaussian-contact-count-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-plane-selection.md#5-independent-mark-hit-conditioning-uniformly-in-strength
+  note: Uses GP3/GP8 count-loss budget and the separately retained GP12 selected-radius quantile.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

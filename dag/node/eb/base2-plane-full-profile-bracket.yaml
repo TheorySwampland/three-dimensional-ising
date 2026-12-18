@@ -1,0 +1,70 @@
+id: base2-plane-full-profile-bracket
+kind: conclusion
+title: Full profile on the selected scale
+claim: |-
+  Use the selected radii and the plane \(\Pi_R\) of [square-root plane contact](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md). Write
+  \[
+  h=h_R,\quad \chi_R\asymp R^3h,\quad
+  a=a_R=(R+1)/\chi_R\asymp(R^2h)^{-1}.
+  \]
+  Here \(h\ge cR^{-3/2}\), and the selected past-scale envelope and plane shell bounds apply, including the onsite term. Let \(w_R=f(\cdot/R)\) for any fixed nonzero nonnegative \(f\in C_c^\infty(\mathbb R^3)\). A fixed block source is also allowed by the same smooth-envelope and positive-bump comparison used in [plane clearing, (27)](plane-vacuum-clearing.md#contact-selection-and-bulk-variance-loss). No separation of this observing source from the plane is required.
+
+  The fixed-shape variance comparison, GKS, and [compact-source response bound](visited-deletion-loss.md#compact-source-plateau) give
+  \[
+  V\asymp R^6h,\qquad
+  \sup_{\Pi_R}F_H\le C R^3h,\qquad
+  \sup_{\Pi_R}U_H^{(3)}\le C D/R^3,\qquad
+  D=\mathcal D_H(w,w,w,w),
+  \tag{8}
+  \]
+  when interpreted first in the original state. Set \(\delta=D/(2V^2)\). Constants may depend on the fixed source shape.
+
+  \[
+  \boxed{
+  E\sum_{0<t\le T}\|\Delta f_t\|_2^2
+  \le CT\delta^{1/3},\qquad
+  E\sup_{t\le T}\|N_t\|_2^2\le CT\delta^{1/3}.
+  }
+  \tag{10}
+  \]
+  These are ordered finite-box bounds as specified below. They concern the full Euclidean profile on \(\Pi_R\).
+
+  Ordinary GKS and SQ13 also give
+  \[
+  \boxed{\|K_t\|_{\rm op}\le
+  \max_{y\in\Pi_R}\sum_{z\in\Pi_R}aG_H(y,z)\le L,}
+  \tag{11}
+  \]
+  where \(L\) is independent of \(R\), the revealed history, and the containing free box. The Schur estimate uses nonnegative entries. In addition, \(0\le f_t\le f_0\) entrywise and
+  \(\|f_0\|_\infty\le C/R\), \(\|f_0\|_2\le C\).
+
+  The actual single-record first-arrival clock satisfies dK_t=−K_t²dt+dM_t and df_t=−K_tf_tdt+dN_t, with K_t=aG_(A_t,ΠΠ) and f_t=√(a/V)F_(A_t)|_Π. Before the selected-scale estimate, its finite profile bracket is bounded by a²T Σ_(y,z)G(y,z)D(w,w,e_y,e_z)/V. Original source weights and the ordered fixed-radius free exhaustion are retained; no field limit or pure-power premise is used.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#full-profile-on-the-selected-scale
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md
+relation_list:
+- type: use
+  target_id: base2-plane-rooted-profile-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#coupled-clock-process
+  note: 原稿由 rooted identity 得 semimartingale equations (5) 与 finite bracket (6)。
+- type: use
+  target_id: base2-positive-source-universal-defect-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#full-profile-on-the-selected-scale
+  note: 用 δ≥ch≥cR^(−3/2) 支付 lattice cutoff。
+- type: use
+  target_id: base2-plane-contact-selected-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#full-profile-on-the-selected-scale
+  note: 采用固定源 compact response 与方差尺度。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#1-four-linear-holder-inequality-from-a-fixed-pair-hessian
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#positive-form-estimate
+  note: signed-direction fixed-pair PSD 得 (4)，不是仅 entrywise tensor positivity。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

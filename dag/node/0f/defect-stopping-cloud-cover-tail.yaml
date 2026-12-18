@@ -1,0 +1,17 @@
+id: defect-stopping-cloud-cover-tail
+kind: conclusion
+title: Cube-cover and area-sized tail bounds for the stopping cloud
+claim: Let H_{2,L}(A) be the minimum of ∑(r_j+1)² over cube covers of A with centers in A and 0≤r_j≤⌊L/4⌋. For L≥4, the conditional occupation beyond distance L is at most min{1,104K_*²H_{2,L}(A)/L²}, and the Hausdorff cloud tail is at most min{1,312K_*H_{2,L}(A)/L}. With M(A)=min{|A|,(diam∞A+1)²}, the actual critical tail is at most min{1,312K_*M(A)/L} for L≥2; its p-th moment is at most (312K_*)^pM(A)^p/(1−p), 0<p<1. A dense cube has cover cost of area order. This controls the cloud, not the core diameter or source-scale tightness.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/core-separator-bound.md#cube-cover-bound
+topic_list:
+- defect
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/core-separator-bound-review.md
+  note: Complete SB1–SB16a audit, including cover constants and fractional moments; the reviewer contributed the separator route.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

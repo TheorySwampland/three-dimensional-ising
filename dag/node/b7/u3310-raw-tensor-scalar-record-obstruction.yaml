@@ -1,0 +1,25 @@
+id: u3310-raw-tensor-scalar-record-obstruction
+kind: conclusion
+title: The original traceless tensor has a nonzero translation coinvariant
+claim: The original Q̃⁰ has nonzero translation coinvariants −β(e_{2e_i}−Σ_ke_{2e_k}/3)/2 on diagonal components and β(e_{e_i−e_j}−e_{e_i+e_j})/2 off diagonal. Therefore no finite scalar-record tensor representation from Section 2 exists. The quotient identifies translations, not rotations, and is not an OS Hilbert space; this algebraic obstruction supplies no nonzero Ward amplitude.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#3-the-original-stress-has-a-nonzero-translation-coinvariant
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-cubic-scalar-template-classification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#3-the-original-stress-has-a-nonzero-translation-coinvariant
+  note: Any template satisfying CS13 has zero coinvariant in every component.
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#2-scalar-records-genuine-centers-and-a-constructive-classification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/cubic-stress-response.md#3-the-original-stress-has-a-nonzero-translation-coinvariant
+  note: Eliminating the original local angular tensor by a finite identity built from the specified individually cubic-scalar records; growing supports, orientation multiplets and unbounded coefficients are outside this class.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

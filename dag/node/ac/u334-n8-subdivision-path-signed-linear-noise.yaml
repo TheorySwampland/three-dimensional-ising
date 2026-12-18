@@ -1,0 +1,17 @@
+id: u334-n8-subdivision-path-signed-linear-noise
+kind: conclusion
+title: An arbitrarily long physical path has finite signed linear internal information
+claim: For a private path with tangents t_j, T=∏t_j and two replicas q_v=σ_vτ_v, write the conditional internal mean as a_k²q_i+b_k²q_j+d_kR_ij, R_ij=σ_iτ_j+σ_jτ_i, d_k=a_kb_k. Under the isolated-path endpoint reference, the conditional-noise matrix is R=V−vddᵀ, v=2(1−T²)²/(1+T²), where V is the covariance after endpoint-q linear projection. If Q=dᵀV^(−1)d, then I_P=dᵀR^(−1)d=Q/(1−vQ), with Q=T²[(1+T²)²Σ_j(1−t_j²)/(1+t_j²)−(1−T⁴)]/(1−T²)⁴. For 0<T≤1/4, I_P≤4T²log(1/T), uniformly in length and unequal positive finite couplings. A length-one path has zero internal information.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subdivision-linear-noise-budget-batch25.md#3-exact-path-information-and-a-length-independent-bound
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-subdivision-linear-noise-budget-batch25.md
+  note: SN1–26's review is by audit_response. Root is explicitly an author contributor to the initiating construction/control-variate outline; the theorem retains core-supported sources and private finite paths.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

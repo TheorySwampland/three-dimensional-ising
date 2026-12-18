@@ -1,0 +1,30 @@
+id: u332-e-finite-tilt-endpoint-compression
+kind: conclusion
+title: The complete operator bound and its positive gap
+claim: For centered r, the complete pair-space compression satisfies (b_f(z)/2)‖Jr‖²_π−⟨Jr,T_zJr⟩_π≥b_f(z)(A_r−B_r)+2ℰ_z(r), with both terms on the right nonnegative. The coordinate form is J⁻¹T_zJ=(I+K₀)⁻¹Q₀A_z on L²₀(ν), in this order. For each fixed actual Gaussian source and z≠0, ‖T_z‖<b_f(z)/2; no scale-uniform improvement is asserted. For the full finite or stated ℓ¹ infinite source class, 0≤T_z≤b_f(z)I/2≤b_*(z)I/2<I/2 and the inverse norm is below two. Along the stated ℓ¹-differentiable variance-one positive-source path with score a_τ∈L²(ν_τ), the true drift is −z²⟨a_τ,A_z1⟩ and obeys FT24, with every Taylor order and repeated occurrence retained; no mesh-scale transfer or dissipation closure follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-endpoint-response.md#3-complete-operator-bound-and-its-exact-positive-gap
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-independent-derivation.md#5-exact-compression-convention-and-factor
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-endpoint-progress.md#23-端点算子与压缩的因子
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-endpoint-response.md#1-statement-and-exact-source
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-endpoint-response.md#5-the-complete-response-and-original-scale-derivative
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-endpoint-response.md#6-infinite-state-and-completed-domain-passage
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-finite-tilt-endpoint-response.md
+relation_list:
+- type: use
+  target_id: u332-e-finite-tilt-covariance-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-endpoint-response.md#3-complete-operator-bound-and-its-exact-positive-gap
+  note: FT15–17 使用中心方向 tilt covariance 下界。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-endpoint-response.md#3-complete-operator-bound-and-its-exact-positive-gap
+  note: FT2 使用非负场 Loewner 上界与另行 entrywise 比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

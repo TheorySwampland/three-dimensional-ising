@@ -1,0 +1,17 @@
+id: u332-e-associated-replica-convex-order
+kind: conclusion
+title: Independent replicas control every centered observable in convex order
+claim: For any finite associated spin measure μ and arbitrary real F with half coordinate oscillations bounded by a_i, put H=Σ_i a_iσ_i and take independent σ,τ∼μ. The supplement gives E_μΦ(F−E_μF)≤E_(μ⊗μ)Φ(H(σ)−H(τ)) for every finite convex Φ (7.1). Spin-flip symmetry is not needed for this replica step. In the zero-field Ising specialization, ordinary pairing gives E(F−EF)^(2m)≤(2m−1)!![2Var H]^m (7.2); the previously stated single-copy covariance estimate is sharper at second order. This is broader than only the centered MGF inequality.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lipschitz-moments-full-sequence.md#7-static-extension-for-arbitrary-centered-observables
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lipschitz-moments-source-audit.md#9-checked-supplement-a-replica-extension-for-general-centered-functions
+  note: The existing separate §9 source-audit excerpt checks the mixed replica order, conditional Jensen step and Ising pairing specialization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

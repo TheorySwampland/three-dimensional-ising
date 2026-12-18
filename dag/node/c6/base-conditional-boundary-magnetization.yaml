@@ -1,0 +1,59 @@
+id: base-conditional-boundary-magnetization
+kind: conclusion
+title: Conditional boundary magnetization bound
+claim: |-
+  Consider the specified nearest-neighbor Ising model on \(\mathbb Z^3\), and write
+
+  \[
+  G_\beta(x)=\langle\sigma_0\sigma_x\rangle^\mathrm f_{\beta,0},
+  \qquad
+  b(R)=\langle\sigma_0\rangle^+_{\Lambda_R,\beta_c,0},
+  \qquad \Lambda_R=[-R,R]^3\cap\mathbb Z^3.
+  \]
+
+  The bulk correlation belongs to the infinite-volume free state. The quantity \(b(R)\) belongs to a finite box with plus boundary conditions. Assume
+
+  \[
+  G_{\beta_c}(x)\leq C_0(1+|x|)^{-2\Delta},
+  \qquad \frac12<\Delta\leq\frac34.
+  \tag{H}
+  \]
+
+  For
+
+  \[
+  \frac9{14}<\Delta<\frac34,
+  \qquad q=q(\Delta):=\frac{14\Delta-9}{18\Delta-9},
+  \]
+
+  the following conditional bounds hold for sufficiently small \(h>0\) and all \(R\geq2\):
+
+  \[
+  m_c(h)\leq Ch^q,
+  \qquad
+  b(R)\leq C R^{-s},\qquad s=\frac{14\Delta-9}{5-4\Delta}.
+  \tag{1}
+  \]
+
+  Here \(m_c(h)=\langle\sigma_0\rangle_{\beta_c,h}\), with dimensionless homogeneous field entering the Gibbs weight as \(\exp(h\sum_x\sigma_x)\). At the endpoint \(\Delta=3/4\),
+
+  \[
+  m_c(h)\leq Ch^{1/3}\log(e/h),
+  \qquad
+  b(R)\leq C R^{-3/4}(\log R)^2.
+  \tag{2}
+  \]
+
+  For \(1/2<\Delta\leq9/14\), this chain proves the susceptibility and bubble bounds below but gives no positive boundary-decay exponent. None of (1)–(2) is asserted unconditionally for the actual three-dimensional critical model, since (H) with a specified exponent in this range has not been proved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#statement-and-scope
+topic_list:
+- lee-yang
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

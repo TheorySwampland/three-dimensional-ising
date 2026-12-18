@@ -1,0 +1,61 @@
+id: base-hyperbolic-boundary-law-equivalence
+kind: conclusion
+title: Boundary recovery and the law-level hyperbolic intertwiner
+claim: |-
+  For a real Schwartz function \(f\), integration in \(x\) defines the bulk smear in \(L^2\), and (5) gives
+
+  \[
+  z^{-\Delta}\int f(x)B(z,x)\,dx
+  =\Phi(P_{s,z}*f).
+  \tag{18}
+  \]
+
+  \[
+  \Phi(P_{s,z}*f)\longrightarrow\Phi(f)
+  \quad\text{in }L^2\quad(z\downarrow0).
+  \tag{20}
+  \]
+
+  Möbius transformations at the law level need their distributional domain specified. Initially take a compact smooth test \(f\) supported away from the pole of \(g\), and define
+
+  \[
+  \begin{aligned}
+  (T_g\Phi)(f)&=\Phi(U_gf),\\
+  (U_gf)(gu)&=\Omega_g(u)^{\Delta-3}f(u).
+  \end{aligned}
+  \tag{21}
+  \]
+
+  This is the test-function meaning of \((T_g\Phi)(u)=\Omega_g(u)^\Delta\Phi(gu)\). Its covariance is again (1). The punctured compact tests are dense in \(\mathcal H_Q\): cutting out a ball of radius \(\varepsilon\) around a fixed point costs \(O(\varepsilon^{6-2\Delta})\) in squared covariance norm for a bounded compact test, by rescaling the covariance integral. Ordinary large-radius cutoffs provide the other required approximations. Thus the isometry \(U_g\) extends uniquely to \(\mathcal H_Q\); the inverse Möbius map gives its inverse. This defines the unique covariance-continuous extension of (21), without assuming a direct pullback of every Schwartz function through the pole.
+
+  Equation (9) now gives the exact identity in \(\mathcal H_Q\)
+
+  \[
+  U_gK_X=K_{GX},
+  \qquad
+  B_X(T_g\Phi)=B_{GX}(\Phi).
+  \tag{22}
+  \]
+
+  One may verify the first equality by cutting off \(K_X\) at infinity and near the pole, applying (21), and using dominated convergence in the positive covariance integral. Both sides are therefore legitimate covariance-completion evaluations.
+
+  If the boundary law is invariant under all the transforms (21), including their covariance-continuous extensions, (22) immediately makes every finite-dimensional bulk law invariant under all hyperbolic isometries. Conversely suppose those finite-dimensional bulk laws are invariant. For each \(g\), (22) identifies the finite-dimensional bulk laws built from \(\Phi\) and \(T_g\Phi\). Mean-square Riemann approximation and the \(L^1\) bound used in (18) then identify their smeared bulk laws. Apply (20), jointly to any finite family of compact smooth tests, to obtain
+
+  \[
+  T_g\Phi\stackrel{\mathrm{law}}=\Phi.
+  \tag{23}
+  \]
+
+  The recovery argument applies to \(T_g\Phi\) because its covariance is still (1). Equality on punctured tests, followed by covariance-continuous cutoff limits, is an equivalent formulation. This is a full-field law statement, rather than a conclusion drawn from the radial covariance alone.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/hyperbolic-lift-obstruction.md#boundary-recovery-and-the-law-level-intertwiner
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/hyperbolic-lift-obstruction.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

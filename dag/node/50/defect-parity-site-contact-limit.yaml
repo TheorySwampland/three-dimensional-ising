@@ -1,0 +1,21 @@
+id: defect-parity-site-contact-limit
+kind: conclusion
+title: The critical vacuum parity-site white-noise limit
+claim: Take four independent samples from the homogeneous critical free state, put \(p_x=\prod_{j=1}^4\sigma_x^{(j)}\), and let \(B=\sum_zG(z)^4\in[1,\infty)\). Then \(\mathsf P_a(f)=a^{3/2}\sum_xp_xf(ax)\) converges along the full mesh family in \(\mathcal S'(\mathbb R^3)\) to white noise with covariance \(B\int fg\). Convergence holds in the specified separable Hermite Hilbert space embedded in the strong dual, with every mixed Schwartz moment and every finite positive moment of its norm. No subsequence, exponent identification, or asymptotic formula for the critical spin propagator is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/parity-site-contact-limit.md#statement
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/parity-site-contact-limit-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-distribution-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/parity-site-contact-limit.md#statement
+  note: 采用该稿已明确的 Hermite compactness 构造的三维 tensor 版本。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: base3-native-spectral-response
+kind: conclusion
+title: Whole susceptibility spectral-weight concentration
+claim: For the actual subcritical axis measure, define π_β(dt)=ν_β(dt)/(tχ_β)+(a_β/χ_β)δ_∞(dt), δ_β=β_c−β and K_β=P_β/(χ_β√δ_β)→0. For every fixed c>0, S_β(cδ_β)/χ_β≤2K_β/√[c(4−cδ_β)]→0 and π_β([cδ_β,∞])≤4K_β/√[c(4−cδ_β)]→0. Thus the entire susceptibility-weighted spectral probability concentrates on t=o(δ_β), without choosing the sign of A_c. Let P(X_β=x)=G_β(x)/χ_β, δ_β=β_c−β, and K_β=P_β/(χ_β√δ_β)→0 in the actual subcritical free model. For every coordinate j and fixed R>0, P(√δ_β |(X_β)_j|≤R)≤(2R+√δ_β)K_β→0. All three coordinates may be required simultaneously, without independence. Consequently √δ_β ξ_p(β)→∞ for every p>0, where ξ_p=(χ_β^(−1)Σ_x|x|₂^pG_β(x))^(1/p), and √δ_β ℓ_q(β)→∞ for every fixed q∈(0,1), with ℓ_q the Euclidean susceptibility quantile. No choice of A_c is required.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md#whole-spectral-weight-concentration
+- research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md#spatial-endpoint-escape
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-native-momentum-response-plane-ratio
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md#whole-spectral-weight-concentration
+  note: Ac=0 分支采用原 plane/bulk 比较。
+- type: use
+  target_id: base3-homogeneous-thermal-window
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md#plane-normalization
+  note: Ac>0 分支采用 εχβ→∞。
+- type: use
+  target_id: base3-native-scale-comparison-thermal-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md#plane-normalization
+  note: 原热导数给 εχβ≥1/6。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

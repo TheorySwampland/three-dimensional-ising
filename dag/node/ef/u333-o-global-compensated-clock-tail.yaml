@@ -1,0 +1,20 @@
+id: u333-o-global-compensated-clock-tail
+kind: conclusion
+title: Global compensated occupation has an explicit late-clock tail
+claim: For the full predictable origin clock $A_k=\sum_{j<k\wedge T}w(z_j)$, $0<s<1/2$ and $L\ge0$, KR11 gives $E_Q\sum_{k<T}K'_kw(z_k)1_{\{A_k\ge L\}}\le4\Delta W(1-2s)^{-3/2}\exp[-sL^2/(4\Delta^2V)]$. The minimum with $2\Delta W$ is valid. This is a $\sqrt V$-scale tail for compensated occupation, including a possible killing-query origin; it is not a terminal-separation probability, mass conservation, or uniform fixed-multiple-of-$\lambda_R$ tail.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fk-domination-of-compensated-native-occupation.md#4-an-explicit-late-clock-tail-from-the-existing-rooted-fk-moment-bound
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fk-domination-of-compensated-native-occupation.md
+relation_list:
+- type: use
+  target_id: u333-o-global-compensated-occupation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fk-domination-of-compensated-native-occupation.md#4-an-explicit-late-clock-tail-from-the-existing-rooted-fk-moment-bound
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

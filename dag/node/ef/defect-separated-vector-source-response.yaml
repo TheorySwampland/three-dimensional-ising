@@ -1,0 +1,25 @@
+id: defect-separated-vector-source-response
+kind: conclusion
+title: 可接触边界非重叠向量源的 nonlinear mixed 成本
+claim: 固定实向量 Schwartz f,g 的绝对 profile F·G逐点为零（闭支持可接触），ε_a log(e/a)→0 时，实际 source rectangle 上 mixed log partition 及一阶导数均 O(ε_a²)，contact 幅度 √a 时 O(a)。除 ε_a² 后在实参数局部预紧，极限轴上零、有界 mixed 分布导数；不证唯一、bilinear、正号或非零，也不控制复紧集。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/separated-vector-source-response.md#actual-mixed-partition-bound
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/separated-vector-source-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/finite-bundle-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/separated-vector-source-response.md#actual-mixed-partition-bound
+  note: 共同有限正参考与 covariance 比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/separated-vector-source-response.md#actual-mixed-partition-bound
+  note: 固定基线 normalization 和实际 ℓ¹ source Gibbs law。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

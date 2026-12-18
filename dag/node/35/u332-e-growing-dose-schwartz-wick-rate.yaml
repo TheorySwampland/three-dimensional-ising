@@ -1,0 +1,22 @@
+id: u332-e-growing-dose-schwartz-wick-rate
+kind: conclusion
+title: Fresh-spin mixtures have an explicit Schwartz Wick error over growing doses
+claim: On the same SQ branch additionally satisfying B_R=2δ_R→0, draw the actual rational mask and then fresh free spins in its complement, using original V_R. For any fixed signed Schwartz cylinder and compact complex z-set, the MGF error from the Gaussian with actual prelimit mean covariance is at most C[B_R+Mε_R], uniformly for 0≤α≤M. Every fixed mixed-moment error obeys the same bound, so it vanishes for any declared M_Rε_R→0. Odd moments vanish and the second moments match exactly. No collapse branch, mean covariance limit or joint spin process across doses is constructed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-dose-concentration-and-logarithmic-integral.md#6-a-quantitative-all-moment-consequence-on-a-gaussianizing-branch
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-dose-concentration-and-logarithmic-integral.md
+  note: The QD review confirms that only this all-moment consequence requires B_R→0, with the actual mask-then-fresh-spin law and original covariance normalization.
+relation_list:
+- type: use
+  target_id: u332-e-schwartz-growing-dose-concentration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-dose-concentration-and-logarithmic-integral.md#6-a-quantitative-all-moment-consequence-on-a-gaussianizing-branch
+  note: QD16–17 combine covariance concentration with the separately adopted mask-uniform conditional Gaussianization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

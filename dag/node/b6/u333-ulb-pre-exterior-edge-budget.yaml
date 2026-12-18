@@ -1,0 +1,25 @@
+id: u333-ulb-pre-exterior-edge-budget
+kind: conclusion
+title: A growing pre-exterior cut-edge budget has vanishing coalescence
+claim: For each complete root record choose $I_K\subseteq\partial_EK$ measurably before exposing the exterior, with $|I_K|\le m_R$ for a deterministic integer $m_R\ge0$. Retain the same full exterior augmentation and root color, but use only the genuine original boundary coins on $I_K$ to define $\mathfrak M_{K,I}$. For the allowed complete-record $j_R\le\xi_R$, ULB13 gives $0\le2V_R^{-1}E[j_RX_R\mathfrak M_{K,I}]\le(\eta^2/4)\kappa_R^2m_R(m_R-1)M_R\le C m_R(m_R-1)(1+\log R)^2/R$, where $M_R=E[\xi_RX_R]$. Thus $m_R=o(\sqrt R/(1+\log R))$ yields vanishing weighted sub-coalescence. Choosing edges after seeing exterior currents, colors, masses or favorable attachment outcomes is outside the statement; the full coefficient is not bounded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/author/uncapped-original-boundary-load.md#5-a-growing-pre-exterior-cut-edge-budget-also-vanishes
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/review/complete-independent-review.md#1-整篇裁决与准确范围
+relation_list:
+- type: use
+  target_id: u336-pre-exterior-cut-edge-coalescence-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/author/uncapped-original-boundary-load.md#5-a-growing-pre-exterior-cut-edge-budget-also-vanishes
+  note: ULB13 expressly adopts OCP19’s conditional pre-exterior cut-edge bound before its separate uncapped-weight and all-real-scale argument.
+- type: use
+  target_id: u333-spl-first-power-log-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/author/uncapped-original-boundary-load.md#2-exact-credited-inputs-and-the-all-real-cost
+  note: The actual first-power cost M_R is paid by SPL at order (1,0).
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

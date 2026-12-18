@@ -1,0 +1,29 @@
+id: defect-queried-edge-cost-refund
+kind: conclusion
+title: 完整 query loss 的正比例 floor 与 queried-edge refund
+claim: 原 complete stopping record 保留 queried zeros；baseline vacuum loss 精确分为 v_cN+retained loss。actual full loss 至少为原 S=(L+KL)/τ 的固定正比例，旧 prediction/screen upper certificates 另强制多付 (m_*−v_c)N，因此 full cost 不可忽略。保留 cooled integral 后 δ₀≥[S−E retained−ε_c(τ)EN]_+，ε_c≤C√τ；用 exact v_c cap 的 refined observer 合法支付 retained loss。未得剩余项相对 actual S 的有用上界或 bracket 符号。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md#entropy-floor-and-refund
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/queried-edge-cost-refund-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md#entropy-floor-and-refund
+  note: 使用 actual critical stopping score/entropy identity。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-deletion.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md#entropy-floor-and-refund
+  note: 使用旧 optimized prediction cost 并识别 queried-edge excess。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-prediction-screen.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md#entropy-floor-and-refund
+  note: 使用 clipped nonlinear screen cost。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: defect-source-core-pruning
+kind: conclusion
+title: 固定附着点的中性分枝控制
+claim: 原 charged residue skeleton 中，固定 attachment a 的无源 pendant 分枝具有真空 inclusion-moment 支配，单点占用≤G_c(a,z)²，半径尾≤C/L；在四个原采样源点的中性装饰宏观半径概率≤C/(εR)。无逆亏损因子，但不适用于自适应内部 core 顶点或所有递增事件支配。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/source-core-pruning.md#a-fixed-attachment
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/source-core-pruning-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-core-pruning.md#a-fixed-attachment
+  note: 原四荷表示与内部流记录 TV passage。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-core-pruning.md#a-fixed-attachment
+  note: 删去无源分枝后采用四阶亏损耦合比较。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#a-free-graph-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/source-core-pruning.md#critical-branch-estimate
+  note: 式(9)明确采用允许对角 marked pair 的有限自由图 current screen。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

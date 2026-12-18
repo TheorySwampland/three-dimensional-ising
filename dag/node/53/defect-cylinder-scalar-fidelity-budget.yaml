@@ -1,0 +1,22 @@
+id: defect-cylinder-scalar-fidelity-budget
+kind: conclusion
+title: Scalar seam fidelity susceptibility grows at most logarithmically in cylinder area
+claim: Along the actual homogeneous scalar seam path β_c(2t−1), 0≤t≤1, in a compatible finite free cylinder, the normalized physical Perron vector obeys ||∂_tψ_t,W||²=β_c²[C_t,W(0)+4∑_(n≥1)nC_t,W(n)]. With L=⌈2K_IR|W|⌉, its supremum over the full interval, including one-sided endpoint derivatives, is at most β_c²{1+8K_IR²[H_(L−1)+28/9]}. This concerns the scalar energy seam path, not a pure-vector coupling direction. It is width-dependent and does not imply a finite-shift affinity lower bound merely by path length or a width-independent second inverse-gap moment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md#softened-physical-fidelity-susceptibility
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity-review.md
+  note: The independent full-file audit covers the free-cylinder separator, retained inverse-distance prefactor, weighted square sums, actual physical Perron normalization and scalar seam susceptibility.
+relation_list:
+- type: use
+  target_id: defect-free-cylinder-spin-cutoff
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/cylinder-perron-affinity.md#softened-physical-fidelity-susceptibility
+  note: The scalar fidelity identity is bounded with the same positive-cylinder weighted square sum.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

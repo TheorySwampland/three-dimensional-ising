@@ -1,0 +1,24 @@
+id: u332-l-vertex-cardinality-full-amplitude-certificate
+kind: conclusion
+title: Retaining the same component cardinality makes the magnetic integral finite
+claim: Let N be the cardinality of the same complete current component in M1, and c_N=∫₀∞sech(t)^Ndt=√πΓ(N/2)/(2Γ((N+1)/2))≤π/2. The independent-vertex cosh factor gives the actual ratio bound sech(v/√C_R)^(2N). Taking its pointwise minimum with H_ε and integrating yields q_R(s,u)≤u⁻¹[√(π/2)J_R(s)+√C_R ν(c_N exp(−3r²/(4ε)))] (D6–D8). All terms are finite at fixed R,s; for ε=0 take the second term as zero. Thus the bound decays as u⁻¹ at fixed parameters. The scale-dependent joint row of r and N remains unpaid; the vertex cosh factor itself belongs to ZCC, while its minimum with the frozen loss kernel and D8 are the new deductions.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/magnetic-small-loss-and-vertex-envelope.md#2-a-finite-all-amplitude-certificate-retaining-the-old-vertex-factor
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-magnetic-small-loss-and-vertex-envelope.md
+relation_list:
+- type: use
+  target_id: u332-l-monotone-full-loss-magnetic-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/magnetic-small-loss-and-vertex-envelope.md#2-a-finite-all-amplitude-certificate-retaining-the-old-vertex-factor
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/magnetic-small-loss-and-vertex-envelope.md#3-sources-and-useful-limits
+  note: Uses only the credited ZCC3/7 independent-vertex cosh factor; its regional-odd improvement is not newly estimated.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

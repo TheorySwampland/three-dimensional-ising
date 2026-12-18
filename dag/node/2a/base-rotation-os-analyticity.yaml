@@ -1,0 +1,49 @@
+id: base-rotation-os-analyticity
+kind: conclusion
+title: Rotational invariance implies separated OS analyticity
+claim: |-
+  Suppose \(X_{a_k}\Rightarrow X\) in \(\mathcal S'(\mathbb R^3)\), with \(X_a(f)=b_a\sum_x\sigma_xf(ax)\) and the fixed critical free Gibbs state in the problem. The normalization may be the variance normalization or a proposed pure power; no relation between different subsequences is needed here. The compactness note proves all of the following for this very subsequence:
+
+  * Every mixed Schwartz moment converges; its limit defines \(S_n\in\mathcal S'(\mathbb R^{3n})\), with \(S_0=1\).
+  * The distributions are real and invariant under simultaneous translations, permutations, and signed coordinate permutations.
+  * The hierarchy is reflection positive across \(x^0=0\), where \(x^0=x_1\) denotes the chosen Euclidean time coordinate.
+  * There are fixed \(K,N<\infty\) such that
+
+      \[
+      |S_n(f_1\otimes\cdots\otimes f_n)|
+      \le n!K^n\prod_{j=1}^np_N(f_j),\qquad
+      p_N(f)=\sup_x(1+|x|)^N|f(x)|.
+      \tag{1}
+      \]
+
+  Assume additionally that every \(S_n\) is invariant under simultaneous \(SO(3)\) rotations. Distributional invariance is sufficient. Together with the already inherited reflections, this is full Euclidean invariance.
+
+  The conclusion is
+
+  \[
+  S_n|_{\mathcal C_n}=s_n(x_1,\ldots,x_n)\,dx_1\cdots dx_n,
+  \qquad s_n\in C^\omega(\mathcal C_n).
+  \tag{2}
+  \]
+
+  In particular, it is the original moment distribution that has this representative. The argument does not introduce a different hierarchy agreeing with the moments only on some smaller set of separated tensor tests.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md#hypothesis
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md#verification-record
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/compactness-route.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/os-regularity-reduction.md#hypothesis
+  note: 采用矩、正性与统一增长界。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/higher-point-analyticity.md
+  note: 后续更强结论；保留本稿独立来源证明。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

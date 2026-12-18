@@ -1,0 +1,30 @@
+id: defect-even-component-logarithmic-size
+kind: conclusion
+title: Logarithmic size of every even-current component
+claim: |-
+  Use the original four-source critical collision-component law and its internal total current, with arbitrary common amplitude \(b_R>0\). For every vertex \(z\) and integer \(n\ge1\), \(\nu_R(z\in K,|C_{\mathrm{ev}}(z)|\ge n)\le CR^3e^{-n/500}\). Consequently all even-support components have at most \(\lceil10000\log R\rceil\) vertices with probability at least \(1-C/R\). Zero-multiplicity edges are absent, and isolated vertices remain included. Original profiles, independent endpoint weights, and the exact joining normalizer are retained; no continuum fourth-amplitude assumption enters.
+
+  On G_R={max_(z∈K)|C_ev(z)|≤L_R}, L_R=ceil(10000log R), whose original critical probability is at least 1−C/R, contracting the even-support components gives vertices representing at most L_R original sites, diameter≤L_R−1 and degree≤6L_R, with loops counted twice. A simple path with m odd edges has length≤L_R(m+1)−1. These controls leave the odd-edge count, long chains/cycles and source-scale tightness unresolved; they do not bound repeated traversals or total current multiplicities.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md#statement
+- research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md#odd-edge-reduction
+- research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md#verification-and-scope
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/even-current-component-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md
+  note: 采用实际内部total-current record的临界构造。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/fourth-monotone-contact.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md
+  note: occupation corollary采用原thermal contact。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

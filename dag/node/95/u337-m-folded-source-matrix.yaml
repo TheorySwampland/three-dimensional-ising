@@ -1,0 +1,24 @@
+id: u337-m-folded-source-matrix
+kind: conclusion
+title: Signed-source matrix bound for the original plane response
+claim: For a finite vector of arbitrary real upper sources, let K=E Cov(U|B)=2E QQᵀ for the full microscopic plane B. For a plane pair e={i,j}, let g_e=Eσ_iσ_j and B_e=−Cov(Cov(U|B),σ_iσ_j). Then 0≼B_e≼g_eK. The Loewner indices are source indices; no such sign is inferred for arbitrary higher even plane monomials or for a matrix indexed by plane vertices.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md#5-exact-original-response-and-the-two-opposing-terms
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-folded-cluster-source-law.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/plane-response-order.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md#5-exact-original-response-and-the-two-opposing-terms
+  note: FCS26 明确采用 PO 的 signed-source 符号。
+- type: use
+  target_id: u337-m-folded-source-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md#5-exact-original-response-and-the-two-opposing-terms
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

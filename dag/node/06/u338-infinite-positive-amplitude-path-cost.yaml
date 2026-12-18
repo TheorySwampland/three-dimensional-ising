@@ -1,0 +1,26 @@
+id: u338-infinite-positive-amplitude-path-cost
+kind: conclusion
+title: Changing a positive source amplitude has infinite path information
+claim: Fix a nonzero nonnegative f ∈ ℓ¹(Z³), finite T > 0 and nonconstant θ ∈ C²([0,T]) with θ_s ≥ 0. Put h_s = θ_s f and let Q^h be the matching unit-attempt single-site heat bath started from μ_{h_0}. Every law P on the same coordinatewise càdlàg spin-path space whose marginal at each time is μ_{h_s} has H(P|Q^h) = ∞. No Markov or bounded controlled-rate assumption is imposed on P. For every h≥0 in ℓ¹, the actual tilted covariance satisfies Cov_{μ_h}(σ_x,σ_y)≥e^{−2||h||₁}G(x−y) (MP3). The finite ghost-edge comparison passes to the specified infinite free state without an unpaid infinite ghost event. The factor is for a fixed source and is not uniform at growing source mass; arbitrary-sign fields are outside the claim.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-path-obstruction-batch-11.md#3-infinite-path-information-for-changing-one-positive-amplitude
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-path-obstruction-batch-11.md#2-a-finite-graph-covariance-comparison-under-a-summable-positive-field
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-path-obstruction-batch-11.md
+relation_list:
+- type: use
+  target_id: u338-magnetic-path-entropy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-path-obstruction-batch-11.md#3-infinite-path-information-for-changing-one-positive-amplitude
+  note: 采用 PF 已有空间磁化速度熵下界。
+- type: use
+  target_location: https://arxiv.org/html/2404.05700v2
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-path-obstruction-batch-11.md#1-original-model-and-the-exact-primary-input
+  note: 仅采用 Theorem 1.8 的 d=3 临界 bubble 发散，原稿记录精确范围。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,29 @@
+id: base-two-point-uniform-asymptotic
+kind: conclusion
+title: Uniform two-point asymptotic from smeared covariance
+claim: Assume the target second-moment convergence and its specified separated-point kernel at exponent Δ. Then c²a^(−2Δ)G(x)→|ax|₂^(−2Δ) uniformly on every punctured compact set of grid points. Consequently G(x)=c^(−2)|x|₂^(−2Δ)(1+o(1)) uniformly in direction as |x|₂→∞. The isotropy enters through the hypothesized smeared covariance limit; it is not an unconditional conclusion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/two-point-regularity.md#upgrade-from-smeared-covariance
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/two-point-regularity.md#remaining-distinction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/exponent-obstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/two-point-regularity.md#upgrade-from-smeared-covariance
+  note: 由单 bump 方差及 MMS 得全局幂上界。
+- type: use
+  target_id: base-two-point-additive-gradient
+  evidence_location: research/critical-3d-ising-conformal-limit/work/two-point-regularity.md#upgrade-from-smeared-covariance
+  note: 本稿加性梯度界。
+- type: assume
+  target_id: base-two-point-additive-gradient
+  evidence_location: research/critical-3d-ising-conformal-limit/work/two-point-regularity.md#upgrade-from-smeared-covariance
+  note: 题面纯幂二阶矩收敛及规定分离 Riesz 核。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

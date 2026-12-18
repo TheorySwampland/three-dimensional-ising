@@ -1,0 +1,24 @@
+id: u333-p-completed-physical-density
+kind: conclusion
+title: Actual completed selection retains its physical density and future Bayes factor
+claim: The complete-record projection of the allowed answered-completion weight has density $j=\sum_{k<\nu}(L_k-L_{k+1})g_k$, with $0\le j\le\mathbf1_A\xi$. Since $j$ depends on the full recorded data before physical colors or Gaussian noises are appended, its unnormalized physical density is $h_{\mathfrak F}=h_wE_{\rm natural}[j\mid\mathbf s]$; $h_{\mathfrak F}\le Bh_w$ holds when $j\le B$ is actually stipulated (SSG10). At an earlier record the selected physical kernel is the zero-safe Bayes ratio $E_P[j\mathscr C_G(N;d\mathbf s)\mid b_k]/E_P[j\mid b_k]$, and the next-answer law acquires $E_P[j\mid b_k,z]/E_P[j\mid b_k]$. The future selection factor cannot be discarded.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md#4-actual-answered-completion-weights-and-retained-selection
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-physical-spins-and-gaussian-observations.md#0-exact-object-preparation-participation-and-verdict
+relation_list:
+- type: use
+  target_id: u333-p-physical-kernel-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md#4-actual-answered-completion-weights-and-retained-selection
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md#2-one-fixed-natural-joint-and-its-source-prior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md#4-actual-answered-completion-weights-and-retained-selection
+  note: SSG3–4 的真实源自旋密度 h_w。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

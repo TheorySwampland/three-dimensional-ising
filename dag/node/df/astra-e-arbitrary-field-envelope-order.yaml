@@ -1,0 +1,23 @@
+id: astra-e-arbitrary-field-envelope-order
+kind: conclusion
+title: A positive magnetic envelope is a lower covariance bound
+claim: On any finite pair-ferromagnetic graph, if H_i≥|h_i| at every site, the connected covariance matrices obey C_H⪯C_h for every signed linear probe. There is no graph-cycle or support-size restriction. This is not the generally false signed-field upper order C_h⪯C₀, and it does not compare variances of arbitrary nonlinear increasing observables.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#1-two-ghosts-encode-an-arbitrary-magnetic-envelope
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-hessian-and-loewner.md#4-independent-auxiliary-spin-proof-of-a-loewner-comparison
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#6-verification-boundary
+  note: Finite ghost-conditioned laws, all selected pin patterns, regression orthogonality and both PSD slack differences, spin-product and independent phase-sign sums, with exact domain guards.
+relation_list:
+- type: use
+  target_id: u332-e-fourth-cumulant-psd
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-envelope-posterior-slack.md#1-two-ghosts-encode-an-arbitrary-magnetic-envelope
+  note: The source uses the fixed-pair Hessian deduction in a two-ghost encoding.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

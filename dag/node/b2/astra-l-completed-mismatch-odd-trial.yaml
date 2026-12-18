@@ -1,0 +1,23 @@
+id: astra-l-completed-mismatch-odd-trial
+kind: conclusion
+title: Completed mismatch labels define a legal odd terminal trial
+claim: Under the original answered completion, let j_βμ(dβ) be the terminal marginal and map each queried origin deterministically along its queried-edge component to an active vertex z_β(k). Conditional averaging of the actual target/mismatch weights gives a probability p_β on D_β. With m_H(z)=Σ_vw_R(v)G_H(v,z), OT6–8 define a_β(z)=√V p_β(z)/m_H(z), a nonnegative finite odd-spin block on the actual terminal graph. Its overlap is √V, its cost is C_β=VΣ_(z,z′)p_β(z)p_β(z′)G_H(z,z′)/[m_H(z)m_H(z′)], and its capture score is 1/C_β≤q_β≤1. The normalization does not bound the energy.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md#3-one-normalized-odd-positive-block
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md#2-sending-one-queried-endpoint-to-an-actual-active-vertex
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p40-original-trial-and-source-costs.md
+  note: The later P40 review passes bounded OT1–OT16, including the trial and cost; the archived unadopted author stage is not itself a review.
+relation_list:
+- type: use
+  target_id: astra-l-common-prefix-finite-disagreement
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md#1-the-exact-completed-finite-measure
+  note: OT retains the actual answered completion, not its predictable compensator in a terminal score.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

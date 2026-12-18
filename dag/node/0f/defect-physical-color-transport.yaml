@@ -1,0 +1,30 @@
+id: defect-physical-color-transport
+kind: conclusion
+title: Finite physical-spin coupling under ordered rung fields
+claim: |-
+  On a finite graph with two spins σ_a,τ_a per vertex, nonnegative identical intralayer couplings and rung fields h⁰≤h¹ of either sign, write M_i(a,b)=P_i(σ_aτ_b). For any observed folded set D, observing both physical spins at every site, there is a coupling of the full finite laws with E d_H((σ⁰,τ⁰)_D,(σ¹,τ¹)_D)≤½∑a,b∈D[M₁(a,b)−M₀(a,b)]. Every summand is nonnegative. The coupling may depend on D; a common optimal coupling for all observed sets is not claimed.
+
+  Physical finite energy gives J(P₀^D,P₁^D)≤12βΣ_(a,b∈D)[M₁(a,b)−M₀(a,b)], with β=β_c, retaining both physical spins per folded site. At fixed D, symmetric free-box exhaustion passes the coupling and finite observed entropies to the canonical critical laws. The original coupling may depend on D; no common optimal coupling for all observed sets is claimed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md#finite-physical-coupling
+- research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md#physical-entropy-and-canonical-passage
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/homogeneous-physical-color-transport-review.md
+  - research/critical-3d-ising-conformal-limit-defect/msg/homogeneous-physical-color-transport-second-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md
+  note: 采用ordered allocation infinite/finite coupling。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/physical-slice-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md
+  note: 保留并修复physical color information接口。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

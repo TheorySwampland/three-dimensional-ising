@@ -1,0 +1,30 @@
+id: u335-scalar-full-limit-reduction
+kind: conclusion
+title: 非零固定幂全极限的标量结论
+claim: 固定 c₀>0、Δ∈(1/2,1)，假定 Φ_a=c₀a^(3−Δ)∑_zσ_zf(az) 沿全部实 a↓0 在强 S′ 中收敛，且极限 law 非零。在此未证输入 (F) 下，全部 Schwartz 混合矩及完整 Schwinger 分布沿全序列收敛；极限真实 law Euclidean 不变并精确尺度协变；完整核满足 scalar OS 条件且在完整 Conf_n 上实解析。二点核为 A|x−y|^(−2Δ)，A>0，一次固定归一化给单位二点核。非 Gaussian 性和高阶 Möbius 协变没有自动得到。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-limit-reduction.md#1-单一条件与完整结论
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md#1-本批结论与原目标的距离
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-scalar-limit-reduction.md
+relation_list:
+- type: use
+  target_id: u335-rotation-general-normalization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-limit-reduction.md#1-单一条件与完整结论
+  note: 采用 R2 的 Euclidean 与全部仿射平面 RP。
+- type: use
+  target_id: u335-full-separated-analytic-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-limit-reduction.md#1-单一条件与完整结论
+  note: 采用离对角实解析性。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/power-tightness.md#1-一个正探针块方差二点上界与场紧性等价
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-limit-reduction.md#1-单一条件与完整结论
+  note: 采用全尺度幂上界和碰撞控制。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u338-magnetic-path-entropy
+kind: conclusion
+title: Path-entropy cost in a fixed physical scale window
+claim: For any law P whose time marginals equal the actual magnetic tilts of a C² Gaussian amplitude/scale protocol, compare the matching unit-attempt single-site heat-bath path law Q^h. Suppose |θ_s| ≤ A₀ and L_s ∈ [R,bR], b > 1, with R sufficiently large. Put Q = E₀(S_{h_T}−S_{h_0})² and ε_R = sqrt(χ_R/R³). Then H(P|Q^h) ≥ c_{A₀,b} χ_R Q/[T+C_b ε_R sqrt Q], with zero right side at Q = 0. No Markov or bounded controlled-rate assumption is imposed on P. For a path law with the stated true magnetic time marginals and matching unit-attempt heat-bath reference, H(P||Q^h)≥∫[Cov_{h_s}(S_hdot,S_u)−∑_x vbar_x(h_s)sinh²(u_x)]ds for every real absolutely continuous finite-support potential path, extending to AC(ℓ¹) by truncation (PF7). The local generator coefficient and signed response are retained; no Markov or bounded controlled-rate assumption is imposed on P. The linear-potential dual optimizes to H(P||Q^h)≥∫∑_x c_{vbar_x}(Mdot_x)ds, where c_v(d)=½[d asinh(d/v)−√(v²+d²)+v] (PF13–16). It lies between d²/[4(v+|d|)] and d²/(4v). The lower bound may be infinite and is optimal only within deterministic linear spin potentials, not asserted to equal the minimum transport entropy over all paths.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-flow-batch-11.md#6-an-endpoint-estimate-in-a-fixed-physical-scale-window
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-flow-batch-11.md#2-exact-signed-path-duality
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-flow-batch-11.md#3-an-explicit-spatial-magnetization-velocity-cost
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-physical-flow-batch-11.md
+relation_list:
+- type: use
+  target_id: u338-pointwise-dilation-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-flow-batch-11.md#4-the-actual-gaussian-tangent-and-its-microscopic-coefficients
+  note: 采用 SC09 的 Gaussian 源差和真实磁距离。
+- type: refer
+  target_id: u338-contact-heat-bath-information
+  note: 比较既有局域更新保持界，不把时钟等同物理尺度。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

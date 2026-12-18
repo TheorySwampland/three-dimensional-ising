@@ -1,0 +1,25 @@
+id: u332-l-complete-loss-fourth-row
+kind: conclusion
+title: The precise fourth-cumulant row of the complete deletion loss
+claim: Splitting ordered pairs gives Δ_(H,C)(f)=d_(H,C)(f)+T_(H,C)(f), with T_(H,C)=2Σ_(i∈C)f_iF_i−Σ_(i,j∈C)f_if_jG_H(i,j)≥0 (EFNR22). The exact fixed-source identity is G_H(x,y)E_H^(empty,B_xy)Δ_(H,C_x^12)(f)=−κ₄,H(σ_x,σ_y,X_f,X_f)/2 (EFNR23), including x=y without deleting the root. At fixed β,R,y, the full Gaussian passage gives the absolutely convergent row A_(β,R)^Δ=−(1/2)Σ_yκ₄,β(σ₀,σ_y,X_R,X_R), and A^d=A^Δ−Σ_yG_β(0,y)E T_(β,C_0^12)(w_R) (EFNR24). Only C_R is critical; the fields and correlations use the displayed β law. At the original β_R(s), C_R and λ_R, the localized response satisfies q_R(s,u)≤D_R−κ(u)A_R^Δ≤D_R−κ(u)A_R^d. Each such linear upper certificate is at least (1−e^(−1))²D_R. This lower bound is on the certificate, not on q_R or a loss-event probability.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md#6-what-the-full-loss-adds-a-precise-fourth-cumulant-row
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md#7-exact-original-scale-magnetic-coefficient
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-exterior-field-normalizer-loss-and-subcritical-response.md
+relation_list:
+- type: use
+  target_id: u332-l-full-exterior-field-ratio
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md#6-what-the-full-loss-adds-a-precise-fourth-cumulant-row
+- type: use
+  target_id: u332-l-zero-field-complete-component-field-ratio
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md#6-what-the-full-loss-adds-a-precise-fourth-cumulant-row
+  note: 采用既有完整场比/current covariance identity；重复根不删除。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

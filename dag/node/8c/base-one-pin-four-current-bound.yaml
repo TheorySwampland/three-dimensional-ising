@@ -1,0 +1,79 @@
+id: base-one-pin-four-current-bound
+kind: conclusion
+title: One-pin GHS bound and four independent current clusters
+claim: |-
+  Retain the response \(d_z(S)\) from the revelation note, and take distinct \(u,z\) with \(F_z>0\). Put
+
+  \[
+  g=G(u,z),\qquad
+  K_{uz}=\operatorname{Cov}(M^2,\sigma_u\sigma_z),\qquad
+  p_z(u)=\frac{gF_u}{F_z}.
+  \tag{17}
+  \]
+
+  Substitute (18) into the exact one-pin response formula. Since \(d_z(\varnothing)=F_z^4/4\),
+
+  \[
+  \boxed{\quad
+  \frac{d_z(\{u\})}{d_z(\varnothing)}
+  \ge\frac{(1-p_z(u))^3(1+3p_z(u))}{1-g^4}
+  \ge(1-p_z(u))^3(1+3p_z(u)).
+  \quad}
+  \tag{19}
+  \]
+
+  The denominator is positive for distinct vertices and finite couplings. If \(F_z=0\), then \(d_z(\varnothing)=0\) and no ratio is needed. In particular the one-pin loss obeys
+
+  \[
+  0\le d_z(\varnothing)-d_z(\{u\})
+  \le d_z(\varnothing)
+  \left[6p_z(u)^2-8p_z(u)^3+3p_z(u)^4\right]
+  \le\frac32G(u,z)^2F_u^2F_z^2.
+  \tag{20}
+  \]
+
+  Summing the last bound proves the improved initial derivative estimate
+
+  \[
+  \boxed{\quad
+  0\ge R_D'(0)\ge-6\mathcal B_D R_D(0),
+  \qquad
+  \mathcal B_D=\max_{z\in D}\sum_{u\in D}G(z,u)^2.
+  \quad}
+  \tag{21}
+  \]
+
+  This removes the finite-energy denominator in the earlier constant; it still concerns the derivative at zero.
+
+  There is an exact current interpretation of the polynomial in (19). At a fixed root \(z\) with \(F_z>0\), choose an endpoint \(x\) with probability \(w_xG(x,z)/F_z\), omitting zero-weight terms, sample currents with sources \((xz,\varnothing)\), and let \(\mathcal A_z\) be the component of \(z\) in their union. Switching gives
+
+  \[
+  \mathbb P(u\in\mathcal A_z)
+  =\sum_x\frac{w_xG(x,z)}{F_z}
+  \frac{G(x,u)G(z,u)}{G(x,z)}
+  =p_z(u).
+  \tag{22}
+  \]
+
+  Take four independent copies \(\mathcal A_z^1,\ldots,\mathcal A_z^4\). A site belongs to at most one copy with probability
+  \((1-p_z(u))^4+4p_z(u)(1-p_z(u))^3\), exactly the final expression in (19). Thus (19) is a genuine one-pin comparison with avoidance of pairwise current-cluster intersections.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#a-ghs-improvement-and-four-independent-current-clusters
+topic_list:
+- overlap
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-reveal-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md#a-ghs-improvement-and-four-independent-current-clusters
+  note: 采用精确单钉扎响应公式。
+- type: refer
+  target_location: research/critical-3d-ising-conformal-limit/work/overlap-multipin-obstruction.md
+  note: 多点比较(26)的已知反例。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

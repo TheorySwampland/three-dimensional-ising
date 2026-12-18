@@ -1,0 +1,25 @@
+id: u333-fi2-positive-augmented-tree-capacity-ratio
+kind: conclusion
+title: Capacity stays comparable despite the vanishing leaf-mass ratio
+claim: For the full sourced-plus-vacuum componentC on the same tree/source family, limχ_L²E Cap_w(C)=1+7/b+3/b². Hence E Cap_w(T)/E Cap_w(C) tends to the positive ratio[1+3/b+3/b²+(3/b)√(1−1/b)]/[1+7/b+3/b²], equal to(13+3√2)/21 for b=2, while the leaf-mass ratio vanishes. Both normalized capacities vanish at the same rate; this family therefore does not disprove an averaged capacity-transfer comparison.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-tree-full-prediction.md#6-the-same-family-has-a-nonzero-capacity-ratio-despite-its-vanishing-mass-ratio
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-positive-tree-full-prediction.md
+  note: The complete review approves PC v2 only. Its correction changes the old unqualified vanishing-prediction sentence to vanishing normalized prediction E[P(T)/V]; numbered formulas are unchanged.
+relation_list:
+- type: use
+  target_id: u333-fi2-positive-tree-normalized-capacity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-tree-full-prediction.md#6-the-same-family-has-a-nonzero-capacity-ratio-despite-its-vanishing-mass-ratio
+- type: refer
+  target_id: u333-fi2-positive-current-leaf-mass-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/positive-tree-full-prediction.md#6-the-same-family-has-a-nonzero-capacity-ratio-despite-its-vanishing-mass-ratio
+  note: The source explicitly distinguishes comparable capacities from the vanishing chosen leaf-occupation ratio.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

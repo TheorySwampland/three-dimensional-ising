@@ -1,0 +1,26 @@
+id: astra-l-small-plane-hull-information-cost
+kind: conclusion
+title: An original fine-count lower bound from small hulls
+claim: Fix 0<θ<1 and τ_R=(a_Rn_R)^−1. SHM13 gives R(λ)≥θ∫log_+(τ_R/d(h))dν−C_θ,β,L for an original count submeasure λ dominating the specified ν marginal. With the original cutoff and singleton mass Γ_R, SHM17 gives R(μ)≥Γ_Rlog τ_R+θ∫_{M≥2}log_+(τ_R/d(h))dν_R−C′. The singleton retains coefficient one; neither nonnegative original-mass term is proved small. The two logarithmic observables formed with the actual count and with the CPG hull differ by at most log Ξ_β in the stated original-measure expectation. No bound on the actual mass of small hulls is inferred.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/small-plane-hull-mass-and-original-fine-count-cost.md#4-a-lower-bound-for-the-original-fine-count-remainder
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/small-plane-hull-mass-and-original-fine-count-cost.md#3-a-constant-original-allowance-from-hull-to-count
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p79-small-plane-hull-mass-and-original-fine-count-cost.md
+relation_list:
+- type: use
+  target_id: astra-l-cyclic-plane-graft-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/small-plane-hull-mass-and-original-fine-count-cost.md#4-a-lower-bound-for-the-original-fine-count-remainder
+  note: SHM9–12 采用 CPG19 的真实条件 count 均值。
+- type: use
+  target_id: astra-l-singleton-cavity-count-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/small-plane-hull-mass-and-original-fine-count-cost.md#4-a-lower-bound-for-the-original-fine-count-remainder
+  note: SHM17 使用 SCE17 的完整 singleton first-bin log 和绝对误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u335-deletion-paired-square-budget
+kind: conclusion
+title: 实际删边降幅的配对平方预算
+claim: 固定四个非负有限源，沿不同边的同一逐次删除顺序，在每步当前耗尽背景中定义真实降幅 d_kC_ij，则 ∑_k∑_{{ij,kl}}d_kC_ij·d_kC_kl≤Q_initial−Q_final，其中 Q=−κ₄(M₁,M₂,M₃,M₄)。四源相同时 ∑_k(d_kV)²≤(Q_initial−Q_final)/3。删除顶点 L 的邻边时须保留孤立源自旋的 2∑_(x∈L)w_x⁴ 对角项；结论不许可把每步降幅移回原图。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md#4-实际删边降幅的配对平方预算
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-domain-response.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md#4-实际删边降幅的配对平方预算
+  note: 采用精确 clock 删除式并改写为真实删除降幅。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md#4-实际删边降幅的配对平方预算
+  note: 采用规范化四阶比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

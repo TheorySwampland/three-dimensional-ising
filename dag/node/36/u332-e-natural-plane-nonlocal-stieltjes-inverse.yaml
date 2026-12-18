@@ -1,0 +1,22 @@
+id: u332-e-natural-plane-nonlocal-stieltjes-inverse
+kind: conclusion
+title: The plane Stieltjes inverse has a nonzero jump part and no diffusion term
+claim: For the same actual radial spectrum, m(p)=M(|p|²)=π∫ρ(dλ)/√(|p|²+λ) is finite for every p≠0, with M(t)≤M(1)t⁻¹/² for t≤1 and≤M(1) for t≥1. It is Stieltjes, so Ψ_P(t)=1/[(2π)²M(t)] is complete Bernstein. Positive mass on a compact spectral interval gives Ψ_P(t)/t→0, while M(t)→0 makes Ψ_P unbounded. Hence its Brownian diffusion coefficient is zero and its jump part is nonzero; the heat-kernel mixture is nonlocal, including the Coulomb case with inverse proportional to |p|. This is a Markov-potential statement, not spatial locality of a Gaussian field.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/unconditional-plane-dirichlet-compatibility.md#7-plane-stieltjes-structure-is-compatible-with-nonlocality
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-unconditional-plane-dirichlet-compatibility.md
+  note: Complete independent TDC1–TDC24 PASS and final canonical binding; the recorded map-history clarification changes no mathematics or source text, and the lost unpublished draft is not presumed an input.
+relation_list:
+- type: use
+  target_id: u332-e-actual-radial-stieltjes-bulk-form
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/unconditional-plane-dirichlet-compatibility.md#7-plane-stieltjes-structure-is-compatible-with-nonlocality
+  note: TDC23 explicitly integrates the same positive radial spectral measure over normal frequency.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

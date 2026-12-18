@@ -1,0 +1,45 @@
+id: base2-native-boundary-power
+kind: conclusion
+title: Conversion to the physical defect
+claim: |-
+  Thus
+
+  \[
+   \delta_N\ge cN^{-r(p)},\qquad
+   r(p)=\frac{6-2p}{1+(\gamma+\alpha)/2}
+   =\frac{4(3-2p)(3-p)^2}{7p^2-27p+27}.
+   \tag{34}
+  \]
+
+  This proves (1) when \(\delta_N\le\delta_0\). If \(\delta_N>\delta_0\), the same bound follows after reducing \(c\), because \(r(p)>0\) and \(N\ge1\). The theorem therefore assumes no vanishing-defect or Gaussian branch.
+
+  The premise is the two-sided critical power law at one fixed 1<p<3/2 and a fixed nonzero nonnegative compact smooth source. Combining the displayed bound with the inherited GHS bound gives δ_N≥cN^(−min{p,r(p)}). Constants depend on the fixed p; sending p to 3/2 does not supply an endpoint conclusion, and every displayed lower bound still vanishes.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#conversion-to-the-physical-defect
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction-review.md
+relation_list:
+- type: use
+  target_id: base2-native-boundary-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#conversion-to-the-physical-defect
+- type: use
+  target_id: base2-native-potential-quantile
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#critical-input-and-a-positive-source-region
+- type: use
+  target_id: base2-native-capacity-criterion
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#boundary-energy-at-a-defect-dependent-distance
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#critical-input-and-a-positive-source-region
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#critical-input-and-a-positive-source-region
+  note: 两侧幂律与源条件。
+- type: refer
+  target_id: base2-native-augmented-power
+  note: 后续原–增广交会定理改善该指数，保留此较早有效结论的来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

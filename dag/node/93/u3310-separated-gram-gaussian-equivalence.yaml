@@ -1,0 +1,25 @@
+id: u3310-separated-gram-gaussian-equivalence
+kind: conclusion
+title: All separated Gram windows detect the one-probe Gaussian criterion
+claim: Under M0 plus the separate GT10 normalization and pointwise-power premise, the positive-probe fourth deficit tends to zero iff the original-vs-Gaussian pair Gram discrepancy tends to zero in Hilbert–Schmidt norm on every fixed separated coordinate-reflection window, equivalently in operator norm. By LY this is equivalent to same-mesh Gaussian approximation of all fixed Schwartz moments, entire source functions and the stated Hilbert-space field law. The six SCT caps alone are not the converse premise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response.md#equivalent-criteria-and-the-surviving-positive-alternative
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-gaussian-pair-gram-comparison
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response.md#equivalent-criteria-and-the-surviving-positive-alternative
+  note: GG13 gives the forward direction; the converse additionally uses GG21's power premise.
+- type: use
+  target_id: u3310-one-positive-probe-gaussian-field
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-gram-response.md#equivalent-criteria-and-the-surviving-positive-alternative
+  note: The source explicitly reuses LY's whole-field criterion.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u337-e-radial-improved-local-return
+kind: conclusion
+title: An improved t⁻¹ local return at the critical couplings
+claim: For the original-coupling radial family, fixed finite K⊂Λ_R, every H⊃Λ_R+1, and t≥1, ||P_t,H|_K−μ_βc^f|_K||_TV≤C_βc|Λ_R|/t+Σ_x∈K⟨σ_x⟩⁺_Λ_R. The same conclusion holds for the corrected PT path with its actual containing-set-dependent diagonal d_H,x(t)=6β_c+[G_H(x,x)⁻¹−1]t/(1+t).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md#4-a-stronger-return-estimate-at-the-original-critical-couplings
+topic_list:
+- field
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-endpoint-review.md
+relation_list:
+- type: use
+  target_id: u337-e-radial-uniform-effective-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md#4-a-stronger-return-estimate-at-the-original-critical-couplings
+  note: 由局域 log-density 振幅估计。
+- type: use
+  target_id: u337-e-radial-local-hard-endpoint
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md#4-a-stronger-return-estimate-at-the-original-critical-couplings
+  note: 采用原临界单调边界夹逼。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,22 @@
+id: astra-e-component-likelihood-entropy-guard
+kind: conclusion
+title: One queried contact does not bound full-support likelihood entropy
+claim: On a fixed-coupling path of ℓ edges, take bulk sources at opposite endpoints and a single interior query source. Both laws have one queried contact, but the complete-component density has E_{Q_p}[L log L]=2ℓ log coth β and E_{Q_p}L^q=coth(β)^(2(q−1)ℓ) for q>1. Thus no universal graph-independent entropy bound follows; the full-current input laws already have different parity boundaries and infinite relative entropy.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md#2-a-real-finite-graph-rules-out-a-universal-entropy-channel
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-component-likelihood-low-moment-budget.md
+  note: LM1–LM18; finite transfer and the specified straight-support family.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md#2-a-real-finite-graph-rules-out-a-universal-entropy-channel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md#2-a-real-finite-graph-rules-out-a-universal-entropy-channel
+  note: Rules out deriving a graph-independent complete-support likelihood entropy bound solely from a single queried contact, or from a finite input entropy for the mutually singular full-current source laws.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

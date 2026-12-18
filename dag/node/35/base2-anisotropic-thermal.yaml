@@ -1,0 +1,82 @@
+id: base2-anisotropic-thermal
+kind: conclusion
+title: Thermal normalization
+claim: |-
+  The variance theorem also identifies the relation between the three directional energy fields at the normalization used in [native energy independence](native-energy-independence.md#cell-energy-field-and-schwartz-scope). Fix \(1<p<3/2\), set \(\chi_N=N^{3-p}\), and use the same cell coefficient and critical centering:
+  \[
+   Q_{N,x}=x/N+[0,1/N)^3,\qquad
+   \overline g_N(x)=N^3\int_{Q_{N,x}}g(y)\,dy,
+  \]
+  \[
+   \mathcal E_{N,i}(g)=\chi_N^{-1}\sum_x
+   \overline g_N(x)[B_i(x)-E B_i(x)],
+   \qquad g\in\mathcal S(\mathbb R^3).
+   \tag{26}
+  \]
+
+  Jensen on each cell gives \(\sum_x\overline g_N(x)^2\le N^3\|g\|_2^2\). Since the directional bond means agree, (2) gives
+  \[
+   \boxed{
+   E\left|\mathcal E_{N,i}(g)-\mathcal E_{N,j}(g)\right|^2
+   \le C N^{2p-3}\|g\|_2^2\longrightarrow0.
+   }
+   \tag{27}
+  \]
+  This difference estimate needs no Gaussian premise and no additional power-law hypothesis: \(p\) only specifies the normalization in this displayed conclusion. If the upper envelope \(G_c(x)\le C(1+|x|)^{-p}\) assumed in the inherited energy theorem holds, that theorem supplies joint field tightness. Equation (27), applied to a countable determining family, then implies that every joint energy limit has
+  \[
+   \mathcal E_0=\mathcal E_1=\mathcal E_2
+   \quad\hbox{as random tempered distributions, almost surely}.
+   \tag{28}
+  \]
+  The common field need not vanish or be independent of the spin field. The latter was a separate Gaussian-branch conclusion in the inherited theorem.
+
+  There is also a conclusion for an actual trace-free thermal perturbation without a Gaussian premise. Retain the upper envelope just stated, and fix real Schwartz profiles \(g_0,g_1,g_2\) with \(g_0+g_1+g_2=0\) pointwise. Set
+  \[
+   \begin{aligned}
+   Y_N&=\sum_{i=0}^2\mathcal E_{N,i}(g_i)\\
+   &=\big(\mathcal E_{N,1}-\mathcal E_{N,0}\big)(g_1)
+   +\big(\mathcal E_{N,2}-\mathcal E_{N,0}\big)(g_2).
+   \end{aligned}
+   \tag{29}
+  \]
+
+  At each fixed \(N\), the summable-interaction Gibbs identity in [the inherited deformation theorem](native-energy-independence.md#thermal-deformation-without-a-gaussian-premise) identifies \(L_{N,\lambda}\mu_c\) with the actual free-exhaustion state at
+  \[
+   K_{\{x,x+e_i\}}=\beta_c+
+   \lambda\,\overline{g_i}_N(x)/\chi_N.
+   \tag{31}
+  \]
+  These couplings are eventually nonnegative. The total-variation convergence of the full microscopic spin law also has an explicit rate. With total variation normalized as half the \(L^1\) distance of densities, Jensen gives \(E e^{\lambda Y_N}\ge1\), and hence
+  \[
+   \begin{aligned}
+   \|L_{N,\lambda}\mu_c-\mu_c\|_{\rm TV}
+   &\le E|e^{\lambda Y_N}-1|\\
+   &\le |\lambda|\,\|Y_N\|_2
+         \big(E e^{2|\lambda||Y_N|}\big)^{1/2}
+   \le C_{\lambda,\mathbf g}N^{p-3/2}\longrightarrow0.
+   \end{aligned}
+   \tag{32}
+  \]
+  The middle inequality uses \(|e^t-1|\le|t|e^{|t|}\) and Cauchy–Schwarz. This conclusion concerns sufficiently small fixed signed thermal parameters, with the original critical centering; no large-parameter assertion is made. It is stronger than equality of a particular limiting spin marginal and does not use a Gaussian limit or an independence hypothesis.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md#thermal-normalization
+- research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md#dated-supplement-directional-energy-collapse
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md
+relation_list:
+- type: use
+  target_id: base2-anisotropic-variance
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md#thermal-normalization
+  note: 采用方差式 (2)
+- type: use
+  target_id: base2-bare-energy-integrability
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md#thermal-normalization
+  note: 热变形用既有指数矩及 Gibbs 密度识别
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

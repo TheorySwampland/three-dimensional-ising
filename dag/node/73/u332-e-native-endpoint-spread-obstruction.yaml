@@ -1,0 +1,21 @@
+id: u332-e-native-endpoint-spread-obstruction
+kind: conclusion
+title: Native failures of stronger endpoint-order claims
+claim: 'The current meeting likelihood increases from G(x)² at (0,0;x,x) to G(x)²/G(2x) at (0,2x;x,x), although total relative spread increases. The raw connected kernel also has an unbounded violation: K₄(0,0,0,2Le₁)/K₄(0,0,Le₁,Le₁)→∞. For a source on {0,x}, conditioning on meeting increases both extreme endpoint-radius probabilities, so neither stochastic domination holds. These diagnostics do not determine the full Gaussian averaged comparison.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-dilation-sign-diagnostics.md#5-native-failures-of-stronger-endpoint-order-intermediates
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-dilation-and-tails.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-dilation-sign-diagnostics.md#5-native-failures-of-stronger-endpoint-order-intermediates
+  note: §5.2 使用原轴向严格对数增长下界。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

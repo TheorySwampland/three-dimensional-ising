@@ -1,0 +1,25 @@
+id: u332-e-higher-annular-conditional-tv
+kind: conclusion
+title: Conditional integrable inverse-square logarithmic exterior comparison
+claim: Assume the uniform finite-projection remainder premise HI43. With $n\le N^{1/100}$, $m=\lceil N^{1/40}\rceil$, $M=\lfloor N^{1/12}\rfloor$ and the retained admissible critical regular scales, HI44 gives $\|\mu_{xp}|_{\mathcal E_N}-\mu_{x\prime p}|_{\mathcal E_N}\|_{\rm TV}\le C[(\log N)^{-2}+N^{-3/200}+N^{-1/4}]$. The rate is integrable against $dN/N$. This is conditional on HI43 and retains a smaller near-root window; it is not an unconditional improvement of the current exterior modulus.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/higher-annular-insertion.md#7-a-distinct-scale-correction-and-its-exact-remaining-colored-measure
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-higher-annular-insertion-root.md
+relation_list:
+- type: assume
+  target_id: u332-e-higher-annular-variation-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/higher-annular-insertion.md#7-a-distinct-scale-correction-and-its-exact-remaining-colored-measure
+  note: HI44 is explicitly conditional on the uniform HI43 remainder estimate.
+- type: use
+  target_id: u332-e-higher-annular-chain-normalization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/higher-annular-insertion.md#7-a-distinct-scale-correction-and-its-exact-remaining-colored-measure
+  note: The stated consequence compares the four normalized chain laws by HI9.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

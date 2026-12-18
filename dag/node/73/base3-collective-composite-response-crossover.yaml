@@ -1,0 +1,25 @@
+id: base3-collective-composite-response-crossover
+kind: conclusion
+title: An upper bound on the true crossover
+claim: On A_c>0, the actual variance-crossover parameter satisfies θ_N*(b_*)≤C_{f,b_*}(log N/N)^{2/3}, hence θ_N*(b_*)√N→0. The buffered comparison retains the actual critical exterior and bounds b_N(θ) by C_fχ_{β′}/N²+C_fN³exp[−c_fN/ℓ(β′)]. The endpoint input gives χ_{β_c−δ}≤Cδ^{−2} and ℓ(β)≤C(β_c−β)^{−3/2}.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#an-upper-bound-on-the-true-crossover
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md#bubble-estimate-and-integration
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#off-critical-input-at-the-coulomb-endpoint
+  note: 原有限 susceptibility response；本稿补 p=1 endpoint 而非照搬 p>1 corollary。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/current-local-growth.md#sharp-length-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#off-critical-input-at-the-coulomb-endpoint
+  note: 采用三维 sharp-length 推导路线。
+- type: use
+  target_id: base3-classical-field-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md#actual-cooled-law
+  note: Ac>0 时原 source variance N⁵。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

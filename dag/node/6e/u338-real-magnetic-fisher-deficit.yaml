@@ -1,0 +1,28 @@
+id: u338-real-magnetic-fisher-deficit
+kind: conclusion
+title: Finite-strength Fisher deficit from the scalar Lee–Yang product
+claim: For any nonzero nonnegative summable spin source X, set v = E X², δ = −κ₄(X) > 0 and p(θ) = log E exp(θX). The Fisher deficit S(θ) = v−p″(θ) has the positive expansion (PF9) and satisfies δθ²(3+B)/[6(1+B)²] ≤ S(θ) ≤ δθ²/2, where B = θ² sqrt(δ/12), for every real θ. On each fixed magnetic interval the pressure and source-entropy deficits are quantitatively equivalent to δθ⁴. No thermal-derivative sign or positive lower bound on the original fourth defect is established. For |θ|≤A and j=0,1,2,3, |∂_θ^j(p_L−phat_{L,r})(θ)|≤C_Aε_{L,r}|θ|^{4−j}, with fourth derivative error ≤C_Aε (PF17,20). Spin flip and matched variance cancel all lower annealed derivatives. A fixed signed boundary may still have a third cumulant, so this is not a pathwise quartic estimate. Under the comparison magnetic grid law, Ffrak=E D−Var(P−θD) differs from the true Fisher deficit S_L by at most C_Aεθ² (PF21–23). If ε≤c_Aδ_L/(2C_A), then Ffrak≥½c_Aδ_Lθ² and the retained pressure/entropy deficits have the positive θ⁴ bounds PF28. The random D remains in the weight and score. A positive original defect floor pays this relative error on sublinear grids; ε→0 alone does not. For θ≠0, πdef(x,y)=a_L(x)a_L(y)[G−Cov_{θa}](x,y)/S_L(θ) is a positive probability on ordered pairs. With mdef=Eπdef[(|x|²+|y|²)/L²], ∂_{log L}E_L=θ²S_L(mdef−k_L), while (∂_{log L}+k_Lθ∂_θ)E_L=θ²S_Lmdef≥0 (PF31–33). The latter holds at fixed bare coefficient θ/Γ_L and does not imply fixed-strength monotonicity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-source-drift-batch-05.md#2-exact-finite-strength-fisher-bounds-from-the-scalar-lee--yang-product
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-source-drift-batch-05.md#3-an-annealed-fourth-order-improvement-of-the-cell-pressure-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-source-drift-batch-05.md#4-a-finite-strength-bulk-inequality-for-the-full-predictorvariance-pair
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-source-drift-batch-05.md#5-a-positive-original-state-measure-for-the-physical-entropy-drift
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-physical-source-drift-batch-05.md
+relation_list:
+- type: use
+  target_id: u338-positive-defect-scale-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-source-drift-batch-05.md#1-the-original-normalizer-and-three-distinct-laws
+  note: 采用原正亏损与参考包络。
+- type: use
+  target_id: u338-all-real-cell-pressure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/physical-source-drift-batch-05.md#3-an-annealed-fourth-order-improvement-of-the-cell-pressure-error
+  note: 改进既有胞压力三阶余项并保留 spin-flip 消去。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

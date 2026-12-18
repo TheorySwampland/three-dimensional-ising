@@ -1,0 +1,22 @@
+id: defect-line-distribution-limit
+kind: conclusion
+title: 单分量 contact 场的完整 S′ 极限与双分量紧性
+claim: √aΣ_kV_i(k)δ_ak 在指定 Hermite H_{−3} 及强 S′(R) 中全族依律收敛到强度 χ 的 scalar white noise，并有全部固定 Schwartz 混合矩收敛。两分量联合紧且所有有限阶矩统一有界，但本稿仅由 Gaussian 边缘和零互 covariance 不推出独立；后续 joint theorem 另作识别。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-distribution-limit.md#statement
+- research/critical-3d-ising-conformal-limit-defect/msg/vector-joint-limit.md#unconditional-progress
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-average-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-distribution-limit.md#statement
+  note: 使用单分量 Schwartz CLT 识别边缘。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-moment-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-distribution-limit.md#statement
+  note: 使用 folded moment bound 支付 Hilbert 紧性与一致可积。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

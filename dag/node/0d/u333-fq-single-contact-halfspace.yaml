@@ -1,0 +1,26 @@
+id: u333-fq-single-contact-halfspace
+kind: conclusion
+title: 完整正支撑单次平面接触的free半空间界
+claim: 原双current有序跨plane源mixture，保持全部branch/cycle，SH13/17给恰一顶点接触概率≤min{1,tanh²β·Σ_zF_u^+(z)F_v^−(z)/C(u,v)}。有限图先固定source自由耗尽再恢复完整源；两leaf边各贡献一份tanh。只有该半空间budget趋零才得singleton消失，原3D所需boundary输入未证，且singleton消失不等于一般小contact下尾。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-contact-halfspace-bound.md#4-exact-nearest-neighbor-half-space-form
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-contact-halfspace-bound.md#6-the-missing-analytic-estimate-and-what-would-suffice
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-single-contact-halfspace-bound.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-contact-halfspace-bound.md#7-exact-inherited-inputs-and-scope-of-primary-checking
+  note: 仅无条件free-graph screen。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-contact-halfspace-bound.md#7-exact-inherited-inputs-and-scope-of-primary-checking
+  note: 完整support density与fixed-source passage。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

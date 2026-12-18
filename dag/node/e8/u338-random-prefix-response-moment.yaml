@@ -1,0 +1,23 @@
+id: u338-random-prefix-response-moment
+kind: conclusion
+title: Moments of the random actual response sum
+claim: For the actual predictable response T=∑_jq_j and original FK source-square mass S, the conditional future budget gives ‖T‖_p≤p‖S‖_p for every real p>1 (RT5). In particular E(T/V)^n≤nⁿ(2n−1)!! and E T²≤12V² (RT8–9). After the variance cutoff τ_R, the stronger bound E T_Rⁿ≤n!(RV)^{n−1}E T_R retains the actual first moment (RT19). It survives the original history/independent-seed average, and the true Gaussian source at every real N≥4, without a moment of history or scan length.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md#2-a-moment-bound-from-the-conditional-future
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md#4-original-history-mixture-and-the-exact-marked-response-law
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md#8-actual-critical-gaussian-source-and-countable-limits
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-response-weighted-tightness-batch-17.md
+relation_list:
+- type: use
+  target_id: u338-actual-prefix-exponential-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md#1-the-original-probability-and-the-retained-conditional-budget
+  note: RT3 explicitly adopts the complete PT13 conditional-future identity, including the current stage.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

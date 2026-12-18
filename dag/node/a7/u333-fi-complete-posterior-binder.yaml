@@ -1,0 +1,31 @@
+id: u333-fi-complete-posterior-binder
+kind: conclusion
+title: Binder control of complete SQ posterior excess at fixed positive strength
+claim: For the prescribed critical free Ising law, exactly the existing SQ radii and the original Gaussian source, let $P_G,P_E$ be complete Gaussian and matched erasure posterior energies and $q$ the common deterministic linear score. For fixed $m\ge2$ and $0<\alpha\le\alpha_0$, $(P_G-q)/(\alpha^3V)\le C_m\delta^{1/(m+1)}+C\alpha^{-2}(2/3)^{2m}$; the erasure bound has the additional term $C\sqrt{1+\log R}/(\alpha R)$. For each fixed positive allowed $\alpha$, both normalized excesses tend to zero on any Binder-vanishing subsequence of the same SQ list, by first fixing $m$, taking the scale limit, then sending $m\to\infty$.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp1-statement-and-exact-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md#7-晚到-peer-进展改变了观测路线的下一步
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/smooth-common-linear-record-compactness.md#8-precisely-the-bulk-linear-target-consequence-of-mp
+source_label: MP1
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md
+relation_list:
+- type: use
+  target_id: u333-fi-matched-hermite-full-tail
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp8-every-fixed-matched-degree-has-binder-control
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-odd-degree-binder-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp8-every-fixed-matched-degree-has-binder-control
+  note: FO18/22 固定阶 absolute source-fold，保留原正源亏损。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md#mp10-sources-scope-and-remaining-original-problem
+  note: EG/GLM 完整 channel bridge，保持原 erasure mask。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

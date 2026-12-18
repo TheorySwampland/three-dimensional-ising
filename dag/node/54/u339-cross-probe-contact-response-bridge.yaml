@@ -1,0 +1,43 @@
+id: u339-cross-probe-contact-response-bridge
+kind: conclusion
+title: 把真实接触输入传给同尺度正探针磁响应
+claim: |-
+  期望取三维临界自由零场态，固定 \(g(z)=e^{-|z|^2/2}\) 和任意非零、非负、实 Schwartz 函数 \(f\)。各探针使用自身实际方差，\(Y_{f,N}=M_{f,N}/\sqrt{V_{f,N}}\)；\(D_{f,N}=3-EY_{f,N}^4\)，\(p_{f,N}(v)=\log Ee^{vY_{f,N}}\)，\(\rho_{f,N}(v)=1-p'_{f,N}(v)/v\)。采用同一原始实尺度的 \(a_fD_{g,N}\le D_{f,N}\)，结论对全部实数 \(N\ge N_f\) 成立。
+
+  保留完整 Gaussian 源 \(b_x=ug(x/N)/\sqrt{V_{g,N}}\)。\(q_{N,R}(u)\) 是实际响应根律的同一多奇源接触事件，且全部 Palm 鬼点出现次数的重心满足 \(|C|\le RN\)；该重心包含删除后再接回的标记出现，不能换成根位置、单个源点或组件中心。对固定 \(R>\sqrt{\log3}\)，PR8–PR9 给
+  \[
+   D_{f,N}\ge\frac{3a_f}{u^2}\bigl(\sqrt{1+2q_{N,R}(u)}-1\bigr),\qquad
+   \rho_{f,N}(v)\ge\frac{a_fv^2}{2u^2(1+v^2/\sqrt6)}\bigl(\sqrt{1+2q_{N,R}(u)}-1\bigr),\quad u,v>0.
+  \]
+  积分版本保留原 \(du/u\)：记 \(I_{N,R}(U)=\int_0^Uq_{N,R}(u)\,du/u\)，则
+  \[
+   D_{f,N}\ge\frac{6a_f}{U^2}\bigl(e^{I_{N,R}(U)}-1\bigr).\tag{PR10}
+  \]
+  这些式子在同一 \(N\) 上保留 Gaussian 接触源与响应源各自的实际分母，经亏损比较连接两种可观察量，没有偷换两个源的 current 律。现有证明仍没有给 \(q_{N,R}\)、其积分或 \(\rho_{f,N}\) 正下极限，也未控制源点相对重心的分离距离。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/probe-adoption-15.md#3-把真实接触输入传给紧支撑磁响应
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/probe-adoption-15.md#1-保持原模型原分母和全部实尺度
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-probe-adoption-15.md
+  note: Recorded corrected PASS for PR1–PR10 adoption/conversion contract; no new ancestor or proof review performed here.
+relation_list:
+- type: use
+  target_id: u339-gaussian-response-center
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/probe-adoption-15.md#3-把真实接触输入传给紧支撑磁响应
+  note: CTR14–CTR16 supplies the complete-occurrence centroid restriction and multiplicative probability comparison.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/probe-adoption-15.md#1-保持原模型原分母和全部实尺度
+  note: Local wrapper explicitly adopts SD6–SD8 same-scale positive-Schwartz comparison; the peer theorem is not new u339 mathematics.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/aggregation-adoption-14.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/probe-adoption-15.md#3-把真实接触输入传给紧支撑磁响应
+  note: Uses the already adopted original OIA contact-to-fourth-defect contract, with original response-root law and du/u measure.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

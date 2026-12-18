@@ -1,0 +1,64 @@
+id: base2-axial-covariance-equivalence
+kind: conclusion
+title: Axial regular variation determines the covariance
+claim: |-
+  Assume axial regular variation at an exponent \(1<p<2\). For large real \(N\), use \(q_N=q(\lfloor N\rfloor)\), and at lattice mesh points define
+
+  \[
+  H_N(x/N)=\frac{G(x)}{q_N}.
+  \tag{6}
+  \]
+
+  Interpolation errors vanish by the same gradient bound. Radiality hence identifies every subsequential limit as \(H(z)=|z|_2^{-p}\). Compactness and uniqueness imply convergence of the full family, locally uniformly off zero and weakly as tempered covariance measures. Choosing \(N=|x|_2\) yields (2).
+
+  To state the field covariance consequence, set
+
+  \[
+  \Psi_N(f)=\frac{N^{-3}}{\sqrt{q_N}}\sum_x\sigma_xf(x/N).
+  \tag{11}
+  \]
+
+  \[
+  \lim_{N\to\infty}\mathbb E\Psi_N(f)\Psi_N(g)
+  =\iint f(u)g(v)|u-v|^{-p}\,du\,dv
+  \tag{12}
+  \]
+
+  for all real Schwartz \(f,g\). These estimates hold for real \(N\), so the conclusion covers the full mesh \(a\downarrow0\), not just reciprocal integers. Signed tests follow by absolute domination, not a positivity assumption on \(f,g\).
+
+  If (1) holds, \(N^{-3}q_N^{-1/2}\sim A^{-1/2}N^{-3+p/2}\), proving the pure-power covariance implication. Conversely, the separated positive-bump/MMS argument in the pinned exponent-obstruction file gives \(c^2n^pq(n)\to1\) from the required Riesz covariance. This reverse direction needs no pointwise convergence assumption.
+
+  One further quantitative consequence of the same argument is
+
+  \[
+  \chi_N\sim I_p N^3q_N,\qquad
+  I_p=\int_{[-1,1]^3}|u|_2^{-p}\,du.
+  \tag{13}
+  \]
+
+  Its proof is the measure convergence (8), because the cube boundary has zero limiting mass. Regular variation determines this shape constant even when \(N^pq(N)\) fails to converge.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md#axial-regular-variation-determines-the-covariance
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/conformal-audit.md#review-of-the-axial-spectral-route
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md#axial-regular-variation-determines-the-covariance
+  note: 径向性用于识别每个协方差子极限；原审阅未重审其长证明。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/two-point-regularity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md#axial-regular-variation-determines-the-covariance
+  note: 原加性格点梯度界给局部等连续性。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md#result
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md#axial-regular-variation-determines-the-covariance
+  note: 轴向正则变差是未建立的前提；纯幂振幅另须 n^p q(n)→A。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

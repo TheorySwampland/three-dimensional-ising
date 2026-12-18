@@ -1,0 +1,27 @@
+id: u338-actual-prefix-exponential-localization
+kind: conclusion
+title: Exponential localization of actual prefix response
+claim: For fixed finite K, scan outside edges by the actual predictable fair FK rule. With B_j=E_φ[S|F_j], Z_j=B_j/V, the genuine response q_j satisfies E_ψ[∑_{k≥j}q_k|F_j]=Q_j−A_j≤B_j (PT13). For τ_R=inf{j:Z_j>R}, P(sup_jZ_j>R)≤√2e^{−R/4} and 0≤R_K−E_ψ∑_{j<τ_R}q_j≤Vη(R), η(R)=min{1,√2(R+4)e^{−R/4}} (PT16–19). These estimates retain actual prefix probabilities and survive the original Gaussian source/history mixture at every real N≥4 with V_N=1 (PT25), without history-length or scan-length moments.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md#5-exponential-maximal-bound-and-paid-stopping
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md#4-the-conditional-future-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md#7-genuine-critical-source-countable-prefixes-and-history-average
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-prefix-variance-localization-batch-16.md
+relation_list:
+- type: use
+  target_id: u338-original-fk-square-exponential-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md#5-exponential-maximal-bound-and-paid-stopping
+  note: The maximal estimate uses the original-law PT6 exponential moment.
+- type: use
+  target_id: u3310-actual-outside-fk-prefix-kernels
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md#3-exact-adaptive-prefix-kernels
+  note: Adopts MH’s actual upper/lower prefix kernels, with no unseen-edge choice or replacement by a spin posterior.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,15 @@
+id: base-finite-moment-tempered-regularity
+kind: conclusion
+title: Individual moment regularity for random tempered distributions
+claim: |-
+  For any random tempered distribution \(X\) having all finite smeared moments, each map \(f\mapsto X(f)\) from the Schwartz space to \(L^p\), \(1\le p<\infty\), has closed graph. Indeed, if \(f_k\to f\) in Schwartz topology and \(X(f_k)\to Y\) in \(L^p\), a subsequence converges almost surely to \(Y\); continuity of each sampled distribution gives almost-sure convergence of the full sequence to \(X(f)\). Thus \(Y=X(f)\). The closed graph theorem yields continuity. Hölder's inequality then makes every moment a continuous multilinear functional, and the Schwartz kernel theorem yields a tempered \(n\)-point distribution.
+
+  This establishes regularity separately at each order. It supplies no uniform control of seminorms or constants as \(n\to\infty\). A full proof should state and verify a standard sufficient OS reconstruction growth condition instead of silently treating the words “all moments are finite” as its substitute.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/formulation-audit.md#individual-moment-regularity
+topic_list:
+- regularity
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

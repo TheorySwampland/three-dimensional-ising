@@ -1,0 +1,21 @@
+id: u332-e-entropy-contact-covariance
+kind: conclusion
+title: The conditional covariance that cancels the volume contact
+claim: For fixed ε>0, let R_{N,ε}=E Cov(T_N,Z_N|U_{N,ε}). The smoothed entropy flow is ∂_t h_ε=j_{e^t}−k_{e^t}−R_{e^t,ε}+ρ_ε(t), with absolutely integrable error ρ_ε. Its endpoint identity gives ∫_{t₀}^T R_{e^t,ε}dt=−(1/2)logχ_⌊e^T⌋+O_{ε,t₀}(1)→−∞. No pointwise sign of this conditional covariance or entropy derivative is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md#7-the-conditional-covariance-that-cancels-the-volume-contact
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-law-flow-independent.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md#7-the-conditional-covariance-that-cancels-the-volume-contact
+  note: §7采用固定噪声全局条件score逼近及对数尺度可积误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

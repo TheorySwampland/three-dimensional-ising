@@ -1,0 +1,27 @@
+id: bump-bubble-bound
+kind: conclusion
+title: 同一二阶界控制 bubble
+claim: 同一正测试二阶界给出：对每个固定 $K>0$，在充分小的原网格上 $\chi(K/a)\lesssim_K a^3/b_a^2$。结合原模型红外界，若 $a^{5/2}\ll|b_a|$，则 $a\mathcal B(K/a)\to0$。若二阶界对全部充分小网格成立，且 $b_a=ca^{3-\Delta}$、$c>0$、$1/2<\Delta<1$，再用 MMS 得 $G(x)\lesssim(1+|x|)^{-2\Delta}$；稀疏网格不能直接作此加强。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md#6-a-normalization-window-formulation
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md#4-full-mesh-the-sharper-pointwise-spin-bound-follows
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md#3-a-fixed-change-of-radius-needs-no-additional-bump
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/bubble-interface-audit.md#结论
+  note: 纯幂情形有独立接口复核。
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md#1-model-and-external-input
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md#6-a-normalization-window-formulation
+  note: 原稿采用的 IR／MMS 输入。
+- type: refer
+  target_id: spin-moment-transfer
+  note: 共享二阶界；bubble 结论不依赖高阶矩结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

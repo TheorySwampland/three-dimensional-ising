@@ -1,0 +1,30 @@
+id: astra-e-direct-fifth-six-point-budget
+kind: conclusion
+title: The original full mask pays the direct sixth-cumulant response
+claim: For the original critical Gaussian-profile independent Bernoulli mask π_x=(αg_N(x)/λ_N)/(1+αg_N(x)/λ_N) and any deterministic nonnegative summable spin-linear target X, the good-mask direct term obeys E[1_goodΣ_S|t₅(S)|²]≤CV_X[α⁵+α⁴N/λ_N+α³N²/λ_N²+α³log(2+N)/λ_N+α²/λ_N]. Repeated-walk contributions are retained. Dominating max{N/λ_N,λ_N^(−1/3)} by α is a sufficient large-scale O(α⁵V_X) regime, not a necessary threshold.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#5-consequence-for-the-unchanged-full-gaussian-profile-bulk-mask
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md#7-original-critical-gaussian-geometry-and-all-real-scales
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md#3-shared-six-point-contraction-and-exact-path-budget
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-residual-six-point-budget.md#10-final-scope-decision
+  note: FS1–FS24 at frozen SHA256 61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0, matching current bytes; finite normal ordering, signed-source contraction, complete-mask bookkeeping, and direct-term budget.
+relation_list:
+- type: use
+  target_id: astra-e-signed-source-six-point-path-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#5-consequence-for-the-unchanged-full-gaussian-profile-bulk-mask
+- type: use
+  target_id: astra-e-independent-mask-four-walk-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#5-consequence-for-the-unchanged-full-gaussian-profile-bulk-mask
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md#5-consequence-for-the-unchanged-full-gaussian-profile-bulk-mask
+  note: The source adopts the original FC mask, weighted covariance budget, and linear-residual envelope.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

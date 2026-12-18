@@ -1,0 +1,25 @@
+id: u333-b-tree-root-generating-law
+kind: conclusion
+title: The exact tree-root generating-mark law retains the original root atom
+claim: In the original finite free zero-field two-prior experiment with nonnegative source and common $J>0$, if $G[D]$ is a tree with $L=|D|-1$, set $\tau=\tanh J$ and $S_D=\sum_{u,v\in D}w_uw_v\tau^{-\operatorname{dist}_D(u,v)}$. Then $\delta_D=0$, $r_\circ=1$, $P(a,b,x,y\mid K=D)=w_aw_b\tau^{-\operatorname{dist}_D(a,b)}\pi_w(x,y)/S_D$ and $P_K(D)=p_0(D)(\sinh^2J)^LS_D/V$ (BPT16–17). Repeated marks and the original nontrivial factorial counts remain. For an induced path $(v_0,\ldots,v_L)$ with positive endpoint weights and $M_D=\max_Dw$, BPT18 bounds $P(L-\operatorname{dist}_D(a,b)>s\mid K=D)$ by $[M_D^2/(w_{v_0}w_{v_L})]\tau^{s+1}[s+2-(s+1)\tau]/(1-\tau)^2$ for integer $s\ge0$. This is a conditional mark estimate, not a path-event or retained-selector mass lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#6-trees-exact-generating-law-and-a-conditional-path-estimate
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-pool-root-geometry-and-response-localization/bpt/reviewer/complete-independent-review.md#1-verdict-and-exact-object
+relation_list:
+- type: use
+  target_id: u333-b-bridge-connectivity-factorization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#6-trees-exact-generating-law-and-a-conditional-path-estimate
+  note: The tree specialization uses BPT4 and BPT7.
+- type: use
+  target_id: u333-b-original-bridge-conditioned-law
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bridge-conditioning-and-exponential-tails-of-original-path-roots.md#6-trees-exact-generating-law-and-a-conditional-path-estimate
+  note: The full root atom retains the original p_0(D) normalization.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

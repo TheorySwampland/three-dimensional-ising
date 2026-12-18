@@ -1,0 +1,18 @@
+id: base3-angular-posterior-separate
+kind: conclusion
+title: An unavoidable native quadratic component
+claim: For D_{a,w}=Σ_x w(ax)(r_x−1), X=Φ_a(f), and an independent Gaussian observation Z, the exact DLR identity gives E[D_{a,w}(Z²−EZ²)]=−4Cov(Φ_a(wf),Φ_a(f))+4b_a²Σ_x w(ax)f(ax)². The scalar posterior response has a nonzero surviving quadratic projection for a suitable fixed annular source. The total limiting angular score pairs to zero with every quadratic polynomial, so the transport component has the opposite projection; centering removes neither component. Quantitatively, both scalar and transport squared posterior norms have positive lower bounds proportional to L² after first taking the mesh limit, then removing the physical cutoff, then increasing the complete harmonic cutoff. Their quadratic projections are opposite. These individual lower bounds persist even when the complete angular score vanishes, so separate subquadratic bounds cannot prove the combined-score criterion.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#an-unavoidable-native-quadratic-component
+- research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#separate-posterior-bounds-must-grow-with-the-cutoff
+topic_list:
+- obstruction
+relation_list:
+- type: use
+  target_id: base3-angular-response-bridge
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/angular-posterior.md#an-unavoidable-native-quadratic-component
+  note: 采用实际局域得分的 scalar/transport 分解。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

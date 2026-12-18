@@ -1,0 +1,23 @@
+id: u333-fa-pair-fixing-mobius-reduction
+kind: conclusion
+title: Reduction to Möbius maps fixing the opposite pair
+claim: Assume normalized lattice two- and four-point functions converge on separated tuples independently of microscopic rounding, with positive pair factors, limiting covariance S₂(x,y)=|x−y|^{−2Δ}, and similarity-covariant four-point function. For p=−U₄/(2S₂S₂), full four-point conformal covariance is equivalent to scalar Möbius invariance. It suffices to prove p(Mx₁,Mx₂;s,t)=p(x₁,x₂;s,t) for maps fixing s,t individually, equivalently the bounded lattice-response limit (7), with free exhaustion before a↓0. Existence of the separated limits and the vanishing response estimate are not proved here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-domain-conformal-response.md#3-why-it-is-enough-to-fix-the-opposite-pair
+topic_list:
+- conformal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-bounded-domain-response.md
+  - research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md#bounded-response-and-remaining-cancellation
+  note: Checks the bounded common-reference domain representation, pair-fixing Möbius reduction and rare deleted-hole denominator; no signed cancellation or growing-hole mixing follows.
+relation_list:
+- type: use
+  target_id: u333-fa-bounded-domain-response
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-domain-conformal-response.md#3-why-it-is-enough-to-fix-the-opposite-pair
+  note: 式2–4把分离点概率差识别为公共参考删域差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

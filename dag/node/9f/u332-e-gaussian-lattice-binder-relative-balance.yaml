@@ -1,0 +1,22 @@
+id: u332-e-gaussian-lattice-binder-relative-balance
+kind: conclusion
+title: Original Gaussian lattice balance with Binder-relative integrable error
+claim: For the unchanged variance-normalized Gaussian source at every real $N\ge1$, RD32 gives $\partial_\tau H_N(z)=\lambda_ND_N(z)-N^2\mathscr D(|z|f_N)+\epsilon_N(z)$, $\tau=\log N$. The actual centered source remainder satisfies $|\epsilon_N(z)|\le CN^{-2}|z|^4B_N$ for every real z, and its ratio to $|z|^4B_N$ is integrable in logarithmic scale (RD37). For bounded nonzero z, RD41 gives the corresponding logarithmic-deficit equation with error at most $C_ZN^{-2}$ and normalization multiplier $D_N/H_N\in[2,4]$. No positive limiting Binder floor or Binder decay rate is required; the two principal terms remain uncompared.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lattice-deficit-dissipation.md#6-full-original-gaussian-balance-and-binder-relative-integrable-error
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lattice-deficit-dissipation.md#7-relation-to-the-prior-continuous-center-balance-and-remaining-gap
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lattice-deficit-dissipation.md
+relation_list:
+- type: use
+  target_id: u332-e-raw-log-mgf-lattice-dissipation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lattice-deficit-dissipation.md#6-full-original-gaussian-balance-and-binder-relative-integrable-error
+  note: RD32 explicitly applies the raw-functional chain rule RD10 to the original Gaussian source decomposition.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

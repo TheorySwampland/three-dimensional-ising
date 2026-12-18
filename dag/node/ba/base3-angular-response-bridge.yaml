@@ -1,0 +1,22 @@
+id: base3-angular-response-bridge
+kind: conclusion
+title: Compact local response for the spherical insertion
+claim: Keeping the full whitened harmonic signal and fixed Riesz-matched noise, the compact local response A_{a,R} satisfies ‖s_{a,L}(Z_{a,L})−E[A_{a,R}|Z_{a,L}]‖₂≤C_{L,ε}R^(−3+Δ)+C_{L,R,ε}(a^(3−2Δ)+a^(5−3Δ)+a^(2−Δ)). First take the mesh limit at fixed L,R, then R→∞ at fixed L. No uniform bound in L is established.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/angular-response.md#compact-local-response-for-the-complete-spherical-insertion
+- research/critical-3d-ising-conformal-limit-3/work/angular-response.md
+topic_list:
+- ward
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/projected-ward-score.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/angular-response.md#compact-local-response-for-the-complete-spherical-insertion
+  note: 开篇 source correction 明确一般投影桥及强 L² 极限为继承。
+- type: use
+  target_id: base3-conformal-rigidity-information
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/angular-response.md#compact-local-response-for-the-complete-spherical-insertion
+  note: 把已有局域桥接应用于本 unit 的全局信息判据。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

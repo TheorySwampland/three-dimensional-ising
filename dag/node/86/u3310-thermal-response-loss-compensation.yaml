@@ -1,0 +1,21 @@
+id: u3310-thermal-response-loss-compensation
+kind: conclusion
+title: Finite thermal response compensation with coefficient one
+claim: Let H be a finite zero-field ferromagnetic graph, K=H−A, v∈K, and w a fixed nonnegative source; put w^v=w1_(x≠v). Set every existing v-star edge in both graphs to the same s>0, keeping other couplings fixed and nonnegative. For L(s)=V_Hs(w^v)−V_Ks(w^v1_K) and m=deg_H(v)+deg_K(v), −mL(s)≤L′(s)≤m coth(s/2)L(s). At the common physical coupling β, the actual prior full loss ℒ=V_H(w)−V_K(w1_K) pays the source restriction, yielding τ_H,v−m coth(β/2)ℒ≤τ_K,v≤τ_H,v+mℒ. The response coefficient is one, and m≤12 for nearest-neighbor induced subgraphs of Z³. The complete Gaussian may be restricted to the actual finite graph. No response monotonicity or macroscopic budget is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/thermal-response-loss-compensation.md#t0-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/thermal-response-loss-compensation.md#t3-actual-prior-full-loss-pays-the-source-restriction
+source_label: T0
+topic_list:
+- thermal
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/thermal-response-loss-compensation-independent-review.md#1-frozen-object-role-and-result
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/thermal-response-loss-compensation-independent-review.md#8-final-review-boundary
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/thermal-response-loss-compensation-independent-review.md
+  note: The independent review covers T0–T5 and TC1–TC5 of the 110-LF finite compensation object, including degenerate cases; it does not cover a macro repeated-debit bound or the separate isolated-trajectory formation. Current main blob 631304d6110ac97ad4be10e18412ffe6c87188b4 exactly matches the review's entire 110-LF T0–T5 object; historical author-side wording is not a current zero-review verdict.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

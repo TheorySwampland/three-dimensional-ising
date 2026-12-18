@@ -1,0 +1,21 @@
+id: u338-finite-conditional-response-matrix
+kind: conclusion
+title: The finite conditional response matrix has nonnegative entries
+claim: Condition a full FK sample on E∖J. Let Q be the finite graph of H∖J clusters meeting V(J), with whole masses a_i, and let α be the coarser partition induced by E∖J. The actual conditional laws on J are ρ_α and free ρ₀; the source observable counts Q connections before the extra wiring (FU7–9). Exactly B_{K,J,T}=Eφ_E∑_{i,j}a_i a_jD_ij(T), where D_ij is the difference between the ρ_α connection probability and its free heat-bath evolution, 0≤D_ij≤1, D_ij=D_ji and D_ii=0 (FU10–11). Positivity is entrywise, not positive semidefiniteness or a signed-source theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/finite-update-response-kernels-and-locus-budget-batch-48.md#2-an-exact-finite-conditional-response-matrix
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-finite-update-response-kernels-and-locus-budget-batch-48.md
+relation_list:
+- type: use
+  target_id: u338-retained-fk-positive-relaxation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/finite-update-response-kernels-and-locus-budget-batch-48.md#1-source-two-laws-and-the-adopted-actual-dynamics
+  note: FU4–6 adopt HB46’s actual kernels, dynamics and increasing-density response order.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

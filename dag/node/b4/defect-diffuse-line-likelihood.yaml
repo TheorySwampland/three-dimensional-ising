@@ -1,0 +1,64 @@
+id: defect-diffuse-line-likelihood
+kind: conclusion
+title: Gaussian likelihood limit
+claim: |-
+  Consider any sequence of admissible backgrounds \(k^{(N)}\) and increments \(d^{(N)}\in\ell^2\), with common couplings off their respective selected row within each comparison. Suppose
+
+  \[
+  \sup_N\|d^{(N)}\|_2<\infty,
+  \qquad
+  \|d^{(N)}\|_\infty\longrightarrow0,
+  \qquad
+  V_{k^{(N)}}(d^{(N)})\longrightarrow v\in[0,\infty).
+  \tag{24}
+  \]
+
+  The baseline configurations need not be stationary. Let \(X_N\) be their centered scores (17). Uniformly for \(0\le t\le1\), the path \(k^{(N)}+td^{(N)}\) is admissible, and (21) gives
+
+  \[
+  \log\mu_{k^{(N)}}(e^{tX_N})
+  \longrightarrow\frac12t^2v.
+  \tag{25}
+  \]
+
+  This one-sided Laplace interval suffices to prove
+
+  \[
+  X_N\ \Longrightarrow\ \mathcal N(0,v),
+  \qquad
+  \log\frac{d\mu_{k^{(N)}+d^{(N)}}}{d\mu_{k^{(N)}}}
+  \ \Longrightarrow\ \mathcal N(-v/2,v)
+  \quad\text{under the baseline law}.
+  \tag{26}
+  \]
+
+  The likelihoods themselves converge to \(e^{\sqrt v Z-v/2}\). They have mean one, as does the limit, so they are uniformly integrable. Consequently
+
+  \[
+  \boxed{\quad
+  \operatorname{TV}(\mu_{k^{(N)}+d^{(N)}},\mu_{k^{(N)}})
+  \longrightarrow2\Phi(\sqrt v/2)-1,
+  \qquad
+  \mathcal A\longrightarrow e^{-v/8},
+  \quad}
+  \tag{27}
+  \]
+
+  and both relative entropies tend to \(v/2\), directly by (21)–(22). Here \(\Phi\) is the standard normal distribution function. Under the alternative law the log likelihood converges to \(\mathcal N(v/2,v)\), by the same uniform-integrable likelihood weighting. For \(v=0\), use the degenerate Gaussian convention.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/line-response-continuity.md#gaussian-likelihood-limit
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/line-response-continuity-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/line-response-continuity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/line-response-continuity.md#gaussian-likelihood-limit
+  note: 使用本稿已建立的 covariance modulus 与中心化密度二次展开。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

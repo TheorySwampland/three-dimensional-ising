@@ -1,0 +1,29 @@
+id: u333-bgr-boundary-mass-moment
+kind: conclusion
+title: All-real moments and tails for the actual boundary-touching mass
+claim: In the original critical full Gaussian experiment, let $H$ be the total mass of distinct complete exterior augmented components touching the complete raw root, before root attachment, and let $X=W_E/\lambda_R$. For any bounded nonnegative precolor $j\le B$, every integer $n\ge1$, $p=\tanh^2\beta_c$ and $\eta=1-e^{-2\beta_c}$, BGR10 gives $E[jX(H/\sqrt{V_R})^{2n}]\le(2/\eta)^{2n}E[jX\rho^n]\le(2/\eta)^{2n}B\sqrt{2(2n+1)!}/p$, for all real $R\ge1$. For $u>0$, BGR11 gives $E[jX(H^2/V_R)1_{\{H>u\sqrt{V_R}\}}]\le64\sqrt{15}B/(p\eta^4u^2)$. These are same-law upper-tail budgets for the boundary pair and positive-part spread statistics; no independence, lower mass estimate or uniform exponential tail is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#3-new-all-real-boundary-mass-moments-and-tails
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-review/complete-independent-review.md#1-disposition-exact-object-and-independence
+relation_list:
+- type: use
+  target_id: u336-saturated-boundary-port
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#2-credited-boundary-layer-and-original-coalescence
+  note: BGR5 adopts PB’s actual root-color and saturated cut-coin attachment averages.
+- type: use
+  target_id: u336-all-real-original-root-pool-moments
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#3-new-all-real-boundary-mass-moments-and-tails
+  note: BGR8 adopts GRM13’s original pool moments.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/referenced-objects/8db784d19087441bbf6d270010073eaace32a3c7-CMU-main.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-boundary-moments-and-fragment-removal/bgr-author/original-boundary-moments-and-growing-fragment-removal.md#3-new-all-real-boundary-mass-moments-and-tails
+  note: BGR8 uses the actual source-biased full-field factorial moments.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

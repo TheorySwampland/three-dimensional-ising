@@ -1,0 +1,21 @@
+id: defect-capped-shell-certificate-obstruction
+kind: conclusion
+title: The capped-shell variance-allowance certificate becomes zero
+claim: For the unchanged four smooth disjoint sources, the capped staircase gives the endpoint certificate [4log R−log C−CR⁴τ_R²]₊/(a_cτ_R). Its specified cap implies τ_R≥β_c/(2a_cR), so this displayed certificate is zero for all sufficiently large R. This is a limitation of inserting the guaranteed loss and the CR⁴ variance allowance into that staircase; it is not an upper bound on the actual response, the actual loss, or the exact vacuum cost, and does not exclude another weakening scale.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#application-to-the-fixed-shell
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response-review.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#application-to-the-fixed-shell
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/critical-shell-response.md#application-to-the-fixed-shell
+  note: Obtaining a positive critical-endpoint lower certificate by inserting only the guaranteed logarithmic loss and CR⁴τ_R² vacuum allowance into the published capped staircase.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

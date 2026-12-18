@@ -1,0 +1,25 @@
+id: u333-ulb-uncapped-low-load
+kind: conclusion
+title: Uncapped low-boundary-load scores vanish at every real scale
+claim: In the original critical full Gaussian experiment, let $X_R=W_E/\lambda_R$ for the actual ordinary pool and let $0\le j_R\le\xi_R$ be measurable in the complete raw-root record; no fixed cap or target-blindness of $j_R$ is assumed. In the true free hole $H=\mathbb Z^3\setminus K$, retain every cut-edge incidence in $\mathfrak a_R(K)=\lambda_R^{-1}\sum_{e\in\partial_EK}F_H(u_e)$. Put $t_R=1+\log R$ and $\kappa_R=\lambda_R/\sqrt{V_R}$. For every deterministic $\ell\ge0$, ULB7 bounds the original spread score by $A\kappa_R^2\ell^2t_R^2\le A'\ell^2t_R^2/R$ and the original coalescence score by $(\eta^2A/4)\kappa_R^2\ell^2t_R^2\le A''\ell^2t_R^2/R$ on $\{\mathfrak a_R\le\ell\}$. Thus $\ell_R=o(\sqrt R/t_R)$ gives vanishing of both restricted scores over all real radii. No collapse family, positive score or whole-$\mathcal J_R$ bound is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/author/uncapped-original-boundary-load.md#1-result-original-law-and-precise-weight-class
+topic_list:
+- pool
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/review/complete-independent-review.md#1-整篇裁决与准确范围
+relation_list:
+- type: use
+  target_id: u336-same-color-boundary-load
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/author/uncapped-original-boundary-load.md#2-exact-credited-inputs-and-the-all-real-cost
+  note: ULB9 uses OCP’s complete-root same-color contact and cut-incidence bounds before averaging the weight.
+- type: use
+  target_id: u333-spl-first-power-log-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-uncapped-boundary-load/author/uncapped-original-boundary-load.md#2-exact-credited-inputs-and-the-all-real-cost
+  note: ULB10 adopts SPL2 at fixed order (1,0), retaining its logarithmic square loss.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

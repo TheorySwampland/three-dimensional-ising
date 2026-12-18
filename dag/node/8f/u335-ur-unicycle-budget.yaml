@@ -1,0 +1,21 @@
+id: u335-ur-unicycle-budget
+kind: conclusion
+title: An adapted unicycle budget with at most three active cycle roots
+claim: For a finite ferromagnetic unicycle with arbitrary hanging trees, source-adapted nonnegative rates and observations meeting at most three cycle-root components, every deterministic 0≤a≤w satisfies E T_(H,q)(h(Y(u));a)≤(1+6√u)²T_(H,q)(0;w) for all finite u≥0. The constant is uniform in cycle length and couplings. A zero cycle edge makes the law a tree and removes the observation restriction; the original variance and output law are retained.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unicycle-source-reduction.md#1-original-finite-model-and-the-result
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-unicycle-source-reduction.md
+relation_list:
+- type: use
+  target_id: u335-tp-general-tree-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unicycle-source-reduction.md#2-the-precise-tree-input
+  note: UR8明确采用TP5并保留原未归一化张量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

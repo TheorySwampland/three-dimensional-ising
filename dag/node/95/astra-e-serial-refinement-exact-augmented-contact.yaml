@@ -1,0 +1,21 @@
+id: astra-e-serial-refinement-exact-augmented-contact
+kind: conclusion
+title: Serial refinement adds an exact independent internal-contact product
+claim: For two independent original projected clusters S,T and path probabilities q_e,r=tanh²K_e,r with q_e=∏_rq_e,r, the coarse-closed path contact is γ_e=q_e[Σ_r(1−q_e,r)−1+q_e]/(1−q_e)². The refined augmented meeting obeys A_tilde=A_H+E[1_(S∩T=∅)(1−∏_(e∈E(S,T))(1−γ_e))], retaining every loop and simultaneous contact. On the one-edge t=1/4 unit-source example refined to two t_r=1/2 edges, δ stays 7/10 while A grows from 23/32 to 73/100, by 9/800.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/serial-refinement-current-contact.md#3-collision-invisible-to-the-original-vertices
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/serial-refinement-current-contact.md#verification
+  note: Source reports independently computed original-spin/refined-current laws, projection/contact formulas, separate five-state and Bernoulli-prefix enumeration, overlapping-cycle/subdivided-cube products and one-terminal guards. All-size and sharp-supremum statements are written arguments; no independent review.
+relation_list:
+- type: use
+  target_id: astra-e-serial-refinement-exact-spin-cluster-projection
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/serial-refinement-current-contact.md#3-collision-invisible-to-the-original-vertices
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

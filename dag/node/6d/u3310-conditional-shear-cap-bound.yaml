@@ -1,0 +1,27 @@
+id: u3310-conditional-shear-cap-bound
+kind: conclusion
+title: The SSH29 product would control one actual shear cap
+claim: For the selected SF source span, optionally after legitimate CS preprocessing, assume sup_x X_m(V,x)≤CL_m⁻⁶ at L_m≍R/a, uniformly in original meshes, large fixed radii, retained modes and any claimed compact source family. Then the raw Q₁₂ contribution in the specified third-normal cap satisfies ‖P_VθT_(12,a)(H)‖≤C‖H₁₂‖∞. The Gevrey SF mode amplitudes would give a mode-summed bound C_fg|p| for this component with radius exponent zero. Other components, other caps, full CS derivatives and the source-norm/tail hypotheses remain separate; no full SF16 or CS33 claim follows.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#8-a-precise-sufficient-scale-condition-for-this-cap-component
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch21-stress-source-review.md
+  note: Final PASS binds the revised freeze with its complete exterior collar; SSH29 remains an explicit unproved premise.
+relation_list:
+- type: use
+  target_id: u3310-shear-annular-adjoint-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#8-a-precise-sufficient-scale-condition-for-this-cap-component
+- type: assume
+  target_id: u3310-shear-source-transfer-budget-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#8-a-precise-sufficient-scale-condition-for-this-cap-component
+- type: use
+  target_id: u3310-sct-sum-frequency-gevrey-approximation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md#8-a-precise-sufficient-scale-condition-for-this-cap-component
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

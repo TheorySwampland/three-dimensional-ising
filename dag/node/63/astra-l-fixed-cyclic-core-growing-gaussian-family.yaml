@@ -1,0 +1,24 @@
+id: astra-l-fixed-cyclic-core-growing-gaussian-family
+kind: conclusion
+title: A fixed two-square core admits arbitrary growing tree attachments at the original Gaussian rates
+claim: Let Γ_n be the six-vertex, seven-edge two-square ladder at β_c with an n-edge attached path. Keep every Gaussian source coordinate, w_R(x)=exp(−|x|²/(2R²)), and the original infinite critical normalization λ_R=Σ_zw_R(z)G_crit(0,z), q_R=w_R/λ_R. BGL19–20 verify adaptation and give sup_(n≥0,R≥1,t finite)A_t[1+(M_C+M_D)²]≤37exp(28β_c)b⁻¹⁰, b=min(1,β_c,β_c²/2). The triangular integral is likewise uniform at each fixed finite horizon. This genuine growing connected family does not exhaust three-dimensional space and is not a critical-box estimate.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md#6-a-growing-connected-example-with-the-original-gaussian-prescription
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p74-original-gram-likelihood-at-a-finite-cyclic-block-cost.md
+  note: 'BGL19–20: original Gaussian rate/normalizer and fixed-core example, with its explicit geometry and limit boundary.'
+relation_list:
+- type: use
+  target_id: astra-l-cyclic-block-original-gram-moment-transport
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md#6-a-growing-connected-example-with-the-original-gaussian-prescription
+- type: use
+  target_id: astra-l-cyclic-block-moving-deletion-integral
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-gram-likelihood-at-a-finite-cyclic-block-cost.md#6-a-growing-connected-example-with-the-original-gaussian-prescription
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

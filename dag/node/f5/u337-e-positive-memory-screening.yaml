@@ -1,0 +1,22 @@
+id: u337-e-positive-memory-screening
+kind: conclusion
+title: 正交记忆屏蔽严格正比例的裸阻尼
+claim: 原 heat-bath Gaussian 源的精确正交记忆核 k_N(t)≥0，在固定微观区间 [0,T*] 有 ∫k_N≥c*d_N，且 M_N(s)/d_N≥a*²/(2s+C3/ν)。因此相关时间≥1/((1−p*)d_N)，裸时钟相关的 Laplace liminf≥1/(z+1−p*)>1/(z+1)；无子序列能几乎处处趋于单位速率指数。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/effective-memory.md#proposition-em4
+source_label: EM4
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/effective-memory-review.md
+relation_list:
+- type: use
+  target_id: u337-e-microscopic-force-spectrum
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/effective-memory.md#proposition-em4
+  note: 使用 SB 能量谱常数 κ、k*、C3。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

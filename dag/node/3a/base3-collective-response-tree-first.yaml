@@ -1,0 +1,21 @@
+id: base3-collective-response-tree-first
+kind: conclusion
+title: An order concentrating both allocations on cycles
+claim: Restore an internal spanning tree of Q_N, one crossing edge, then every remaining incident edge. The tree and first crossing stage have variance and raw fourth deficit O(N³); all remaining steps are cyclic. On this order, cyclic steps carry [1−O(χ_N^(−1))]V_N of the variance and [1−o(1)]K_N of the fourth deficit. Their connected linear allocation also equals [1−o(1)]K_N. This does not lower-bound the quotient of the allocations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-response.md#one-order-concentrating-both-allocations-on-cycles
+topic_list:
+- current
+relation_list:
+- type: use
+  target_id: base3-collective-response-forest
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-response.md#one-order-concentrating-both-allocations-on-cycles
+  note: 树阶段二、四阶 O(N³)。
+- type: use
+  target_id: base3-collective-boundary
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-response.md#one-order-concentrating-both-allocations-on-cycles
+  note: 使用次序一致平方增量 ceiling 与耗尽结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

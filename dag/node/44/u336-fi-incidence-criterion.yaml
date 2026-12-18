@@ -1,0 +1,26 @@
+id: u336-fi-incidence-criterion
+kind: conclusion
+title: A conditional incidence-matrix criterion
+claim: For fixed FK partitions, let P_KL=1−∏_{x∈I∩K∩L}(1−ε_x). On any partition-measurable event G with ‖P‖op<1, J_d(Y)≤P_{ν_w⊗ν_w}(Gᶜ)+E_{ν_w⊗ν_w}[1_G min{1,[P(I−PᵀP)⁻¹]_KL}] (FI27). Both terms retain the squared source bias. If along the actual critical sources and channels the two terms tend to zero, then the complete odd posterior tends to zero. This note does not prove those source-weighted critical estimates.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-posterior-fk-incidence.md#6-a-conditional-incidence-matrix-criterion
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-posterior-fk-incidence-review.md
+  note: 完整非参与者复核覆盖最终 amended FI0–31，包含 FI31 后 SOA 编号和统一 norm 余量段落修订。
+relation_list:
+- type: use
+  target_id: u336-fi-two-fk-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-posterior-fk-incidence.md
+  note: FI26–27 对 FI16 的连接概率作路径上界。
+- type: refer
+  target_id: u336-source-weighted-fk-incidence-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-posterior-fk-incidence.md#6-a-conditional-incidence-matrix-criterion
+  note: The gap concerns vanishing of the two critical-source costs, not validity of FI27 at a fixed finite experiment.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

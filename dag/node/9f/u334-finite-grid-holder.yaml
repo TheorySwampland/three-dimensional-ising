@@ -1,0 +1,29 @@
+id: u334-finite-grid-holder
+kind: conclusion
+title: 原始格点高点核的一致 Hölder 控制
+claim: 对每个固定偶数 n≥2，原始格点核 u_{n,L}、a=L^{-1} 及无碰撞构型 X,Y 满足 |u_{n,L}(X)−u_{n,L}(Y)|≤C_nρ^{-3n/2}((|X−Y|∞+a)/ρ)^{2/(3n+4)}，允许全部坐标投影重合。沿任意已选实际场规律序列，原始点核在同一序列上局部一致趋于 s_{n,P}；P_j⇒P 也给 s_{n,P_j}→s_{n,P} 于 C⁰_loc(Conf_n)。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lattice-continuity.md#1-结果与同期开源证据的关系
+topic_list:
+- regularity
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-lattice-continuity.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-point-kernel.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lattice-continuity.md#1-结果与同期开源证据的关系
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lattice-continuity.md#1-结果与同期开源证据的关系
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lattice-continuity.md#1-结果与同期开源证据的关系
+  note: 原稿明确采用该来源的相应输入；具体范围见下游所指章节。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

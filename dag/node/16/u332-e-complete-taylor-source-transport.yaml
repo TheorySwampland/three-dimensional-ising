@@ -1,0 +1,25 @@
+id: u332-e-complete-taylor-source-transport
+kind: conclusion
+title: Complete marked exterior Taylor transport
+claim: Fix 0<ζ<1/54, choose 0<r<2/3 and 0<a<1/36 with ζ<ra, and use the permitted buffer exponent b. For |x₀|≤AN and roots u,v∈x₀+Λ_{N^ζ}, CT7 compares the complete records of order, ordered labels, exterior total current and marked partition, with error C_{K,a,r}/log N+2T_Z(K)+C_{A,Z}(N^{2r−4/3}+N^{3r−3}+N^{−4/3}). First N→∞ and then K→∞ gives uniform o(1) transport for 0<z≤Z. These are the full original laws; no quantitative all-order inverse-logarithmic rate is asserted here.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-taylor-source-transport.md#52-the-full-marked-exterior-transport-obtained-from-those-budgets
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-complete-taylor-source-transport.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-taylor-source-transport.md#52-the-full-marked-exterior-transport-obtained-from-those-budgets
+  note: CT7 明确采用固定阶 GO5；未声称阶数一致率。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-source-multiplicity.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-taylor-source-transport.md#52-the-full-marked-exterior-transport-obtained-from-those-budgets
+  note: CT1 使用 PT5 的原 H 正 Taylor 源律。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

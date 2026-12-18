@@ -1,0 +1,24 @@
+id: u334-n6-microscopic-plane-exact-risk-one
+kind: conclusion
+title: The scale-first microscopic plane residual is exactly one
+claim: For either actual natural plane channel, E[E(σ_x|Y)²]≤αb_R(x), so the residual risk is ≥1−αb_R(x). With full Gaussian profile andx=0, at every fixed finite α the soft-versus-hard gap tends to 1 on the SQ list; consequentlylim_(M→∞)lim_(R→∞)Δ_C(R, M; σ₀)=1, whilelim_(R→∞)lim_(α→∞)Δ_C(R, α; σ₀)=0. Bounded local functions satisfyE|E(A|Y)−EA|²≤2‖A‖∞²I. An output tiltL with EL=1 only preserves local-law closeness with the actual factor‖L‖₂√(I/2); itsL² hypothesis is not supplied for arbitrary likelihood escorts. These are microscopic statements, not failure of macroscopic trace recovery.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-local-information-decoupling-batch16.md#6-exact-microscopic-residual-and-what-small-local-posterior-changes-do-not-imply
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-local-information-decoupling-batch16.md
+relation_list:
+- type: use
+  target_id: u334-n6-microscopic-plane-complete-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-local-information-decoupling-batch16.md#6-exact-microscopic-residual-and-what-small-local-posterior-changes-do-not-imply
+- type: supersede
+  target_id: u334-b-microscopic-plane-order-obstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-local-information-decoupling-batch16.md#6-exact-microscopic-residual-and-what-small-local-posterior-changes-do-not-imply
+  note: For the same actual microscopic origin and SQ limit order, MD19 sharpens the previous positive lower bound to exact risk one; other PC conclusions remain unchanged.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: astra-e-fixed-pair-transversal-certificate
+kind: conclusion
+title: A first-exit transversal gives a deterministic fixed-label bound
+claim: On a finite nearest-neighbor subgraph of Z³ with ||a−b||∞≥r≥1 and U=a+Λ_r contained in the graph, suppose G(x,y)≤κ(||x−y||∞), κ nonincreasing and κ(0)=1. Set L_r=1+2Σ_{j≤r}κ(j), u_±=min/max_U G(c,x), v_±=min/max_U G(x,d). If u_−v_−>0, then D₄(a,b,c,d)≥G(a,b)(r+1)u_−²v_−²/(2L_ru_+v_+). The native first-exit path supplies one vertex per signed coordinate level.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#7-verification-boundary
+  note: Independent exact spin/current calculations check fixed endpoint channels, repeated labels, zero couplings, conditional avoidance, two oriented visits and capacity trials; rational spectral-floor tests cover parameter arithmetic, not the infinite spectral input.
+relation_list:
+- type: use
+  target_id: astra-e-fixed-pair-two-leg-capacity
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

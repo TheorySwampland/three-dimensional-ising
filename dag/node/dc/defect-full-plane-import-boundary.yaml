@@ -1,0 +1,21 @@
+id: defect-full-plane-import-boundary
+kind: conclusion
+title: 完整plane Hilbert输入的删除似然与dense源边界
+claim: 在原齐次正临界态，half deletion的plane密度为u_C/a_C，paired deletion为u_C²/b_C；D₂(half||P)=D₁/₂(pair||P)=log(b_C/a_C²)，paired二阶密度与熵另需u_C⁴和u_C²logu_C。原dense row能量的正线性envelope最小总量4βN，归一化固定非零强度exponential仍需指数增长envelope；因此fixed-target Hilbert theorem不提供dense signed endpoint运输。是该导入接口的范围结论，非target定理反例。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/full-plane-hilbert-endpoint-interface.md#dense-positive-envelope-lower-bound
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/full-plane-hilbert-endpoint-interface-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-plane-hilbert-reconstruction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/full-plane-hilbert-endpoint-interface.md
+  note: 采用IHR22–25原正临界plane条件乘积与删除likelihood坐标；不更换为signed twist基线。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

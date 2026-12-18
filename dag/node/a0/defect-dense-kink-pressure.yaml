@@ -1,0 +1,21 @@
+id: defect-dense-kink-pressure
+kind: conclusion
+title: Dense periodic kink pressure
+claim: Take a nonconstant cyclic binary word of period T, with r shifted runs and r unchanged runs, all lengths at least one, and M shifted rows. For the actual critical binary row geometry with a single transverse bond changing from −βc to +βc, its canonical period pressure satisfies cr≤Mp−p_T≤(2βc+p)M. Thus the excess cost per row is at least cr/T, or c/2 times the kink density. In the canonical straight unit-shift case p=0, so this is the uncorrected pressure cost. Plateau factors are retained, and the nonsymmetric period product is treated through its Perron eigenvalue and norm.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md#dense-periodic-pressure
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/dense-kink-pressure-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/strict-junction-contraction.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/dense-kink-pressure.md
+  note: 采用实际 sharp transfer 的严格平均 contraction q<1。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: base3-bulk-posterior-response-all-strength
+kind: conclusion
+title: Complete bulk-record convergence at every fixed strength
+claim: At every fixed finite θ, the complete native record converges relative to the fixed covariance-matched Gaussian Q_θ in some L^r(Q_θ), r>1, and its density converges to q_θ in some common-white L^p, p>1. Both relative entropies tend to zero, uniformly on compact sets of the original finite magnetic parameters. The exact regularized determinant and trace correction remain in q_θ. No optimal exponent or white L² beyond its spectral threshold is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/bulk-posterior-response.md#common-gaussian-reference
+topic_list:
+- prediction
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-3/work/bulk-observation-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/bulk-posterior-response.md#common-gaussian-reference
+  note: 采用完整小强度共同白参照锚点
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/bulk-posterior-response.md#common-gaussian-reference
+  note: 采用准确 Mehler、正 Rényi、Sobolev 与反向 OU 续接
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

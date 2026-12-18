@@ -1,0 +1,28 @@
+id: u334-n-complete-parity-two-sided-cost
+kind: conclusion
+title: The complete-parity prediction cost is comparable to the original fourth defect
+claim: Set C^cp=L^cp=1 on the already joined queried-support branch; otherwise use the actual remaining-domain FH first-hit prediction charges and L^cp=E[C^cp|α,ξ]. Under the original unconditioned same-source pair-pair law, (2/3)δ_f≤E(C^cp)^k≤(k!+2)δ_f/3 and (2/3)δ_f≤E(L^cp)^k≤δ_f for every integer k≥1. In particular (2/3)δ_f≤EC^cp=EL^cp≤δ_f. For 0≤s<1, the exponential cost has the CP18 lower and upper budgets. The reverse bound comes from the already joined branch; it is not a reverse bound on each residual trial and gives no positive critical-scale defect.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md#4-credited-pairing-input-and-the-new-two-sided-cost-estimates
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-parity-native-cost-batch16.md
+relation_list:
+- type: use
+  target_id: u334-n-complete-marked-parity-closure
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md#4-credited-pairing-input-and-the-new-two-sided-cost-estimates
+- type: use
+  target_id: u334-b-first-hit-prediction-cost
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md#3-queried-padding-and-the-new-prediction-cost
+  note: CP11 uses the existing one-success factorial moment lemma.
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pairing-invariant-native-intersection-window.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md#4-credited-pairing-input-and-the-new-two-sided-cost-estimates
+  note: The original same-source pairing average gives Q_f(I)≥(2/3)δ_f.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

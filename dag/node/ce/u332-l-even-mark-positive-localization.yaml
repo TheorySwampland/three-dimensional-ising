@@ -1,0 +1,27 @@
+id: u332-l-even-mark-positive-localization
+kind: conclusion
+title: Finite reflection localization of complete positive even-mark records
+claim: For fixed m, draw the original 2m ordered marks with prior EN1, one original current with their parity source, and an independent vacuum current. Retain every marked positive-union component C_+ and both layers’ internal integer counts, including repeated marks, marked singletons, disjoint marked components and positive even counts (PC1–2). On the reflected finite graph H=A disjoint-union B disjoint-union θA with source supported in A, the hit probability p_m^+(B) satisfies p_m^+(B)≤min{1,A_m C_θ/V}, A_m=2e⁴(2m)! (PC4). For m=1 the direct P331 comparison gives the better constant 2. PC8 gives the exact genuine free-domain complete-record TV=escape identity using squared current partition functions. Compact critical localization, full Schwartz-source tails and the actual higher-coupling free-box TV transfer follow with fixed m. These absolute TV statements do not control unbounded inverse-loss observables.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-positive-current-localization.md#1-actual-record-and-its-finite-reflection-bound
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-positive-current-localization.md#2-the-current-partition-not-the-even-parity-partition
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-positive-current-localization.md#4-full-source-and-local-coupling-scope
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-even-source-component-localization.md
+relation_list:
+- type: use
+  target_id: u332-l-even-mark-native-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-positive-current-localization.md#1-actual-record-and-its-finite-reflection-bound
+  note: 采用 EN 的同一 ghost selected layer 与 mark tail；positive observables 另有整数计数证明。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-even-source-current-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-source-positive-current-localization.md#1-actual-record-and-its-finite-reflection-bound
+  note: 采用 ES k=2 的原完整 integer law 局部耦合 transfer。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

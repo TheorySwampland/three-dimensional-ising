@@ -1,0 +1,21 @@
+id: u337-finite-rung-full-compensation
+kind: conclusion
+title: 有限正插边的全补偿饱和上界
+claim: FRC16–19：自由 Ising/FK 基线图上插入有限条逐边正耦合，非负源支撑于同一确定基线连通分量。全图源平方增量 c≤U_K，其中 U_K 是按全部可行奇偶标签饱和事件条件化的基线连接平方增量。界同时包括借插边新产生的连接；源跨不同基线分量时一般不成立。固定有限插边和 ℓ¹ 源可传到指定无限自由图。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/finite-rung-compensation.md#5-the-full-same-component-increment-not-only-a-marginal-increment
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-finite-rung-compensation.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/finite-rung-compensation.md#5-the-full-same-component-increment-not-only-a-marginal-increment
+  note: §1、§9 明确采用 CWC37 的插入密度、全 FK association 与同分量连接保持方法；本稿保留逐边系数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,17 @@
+id: u333-fq-cubic-normal-equation-input
+kind: question
+title: Same-law normal-equation residual and fixed-score inputs
+claim: The conditional TS passage needs a separately proved same-law residual theorem lim_(j→∞)limsup_(a↓0)limsup_(N→∞)E_B‖F_B−Γ_Bv_j,B‖²=0 (TS24), together with convergence of the averaged fixed-trial scores and their approximation limit. TS does not establish these inputs. Its exceptional-mask and score bounds remove the need for unproved optimizer coefficient moments or a sup-norm-bounded dense core, while leaving the actual residual and kernel limits as separate obligations.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#5-complete-inverse-comparison-with-the-correct-order-of-cutoffs
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md#8-a-usable-inverse-stability-consequence-of-the-finite-schur-lemma
+topic_list:
+- prediction
+relation_list:
+- type: refer
+  target_id: u333-fq-complete-cubic-residual-passage
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md#5-complete-inverse-comparison-with-the-correct-order-of-cutoffs
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

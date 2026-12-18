@@ -1,0 +1,26 @@
+id: astra-l-all-real-third-pool-energy
+kind: conclusion
+title: All-real quadratic energy from the third pool moment
+claim: For fixed 3<q≤∞, finite B_q,R=||j_R||_q, p=6/(1−3/q) and 0<γ<1−3/q, CPE12–13 give E_jR(α_R)≤C_pα_R²B_q,R(K_3°)²Ψ_p(s_R)² and gate difference at most D_pγα_R²B_q,R(K_3°)^(2+γ)L^−γ at every real R≥1. Uniform density norms pay uniform gate removal at the quadratic scale. Energy collapse requires s_R=δ_R+Var_Bρ_R→0 on the specified family. The actual unselected third pool moment is E(W_E/λ_R)³≤14p_D^(−3) at every real R≥1, obtained from the original complete-root third moment through unselected parity padding. A mere attachment L² density bound does not meet the q>3 energy window.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-real-original-pool-energy-from-current-third-moments.md#4-all-real-energy-and-removal-of-the-gate-at-the-quadratic-scale
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-real-original-pool-energy-from-current-third-moments.md#2-conditional-padding-before-selection-pays-the-entire-pool
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p69-all-real-original-pool-energy-from-current-third-moments.md
+relation_list:
+- type: use
+  target_id: astra-l-finite-density-whole-pool-prediction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-real-original-pool-energy-from-current-third-moments.md#4-all-real-energy-and-removal-of-the-gate-at-the-quadratic-scale
+  note: CPE12–13 取 LQE r=3；原 current 三阶矩由 CPE2–3 指明的 QTM/CTP 给出。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-current-third-moment-passage.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-real-original-pool-energy-from-current-third-moments.md#4-all-real-energy-and-removal-of-the-gate-at-the-quadratic-scale
+  note: CPE2–3 明确采用 CTP5、17 的同原 ordered-pair 第三矩及固定源临界传递。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

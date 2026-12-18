@@ -1,0 +1,24 @@
+id: u333-p-fresh-coordinate-response
+kind: conclusion
+title: Fresh coordinate-response and total-variation bound
+claim: Fix a finite free zero-field ferromagnet $H$, finite observation set $B$, nonnegative weights, and one external $V\ge V_H=E_HM_w^2$. With $q_H(B)=E_H[E_H(M_w\mid\sigma_B)^2]/V$, MSB30–31 give $E_H|E_H(M_w^2\mid\sigma_B)-V_H|\le2Vq_H(B)$ and $|\operatorname{Cov}_H(M_w^2,\psi)|/V\le2q_H(B)$ for every $\sigma_B$-measurable $|\psi|\le1$. The square-source-biased coordinate law, completed by cemetery mass $1-V_H/V$, has total variation at most $q_H(B)+1-V_H/V$ from the free coordinate law (MSB33). MSB34 integrates these bounds on the same actual lift. The fixed-graph countable critical extension is stated for finite $B$ and the full summable Gaussian source; the fresh law is not the selected original physical-spin law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimum-lift-source-budget-and-response-denominator.md#7-reconstructed-gaussian-coordinate-response-lemma
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimum-lift-source-budget-and-response-denominator.md
+relation_list:
+- type: use
+  target_id: u333-p-minimum-lift-joint-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimum-lift-source-budget-and-response-denominator.md#7-reconstructed-gaussian-coordinate-response-lemma
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimum-lift-source-budget-and-response-denominator.md#7-reconstructed-gaussian-coordinate-response-lemma
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimum-lift-source-budget-and-response-denominator.md#7-reconstructed-gaussian-coordinate-response-lemma
+  note: 采用原文 DSS Corollary 1.3 的逐项 signed-field covariance 上界，仅对非负源求和。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

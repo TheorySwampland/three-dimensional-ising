@@ -1,0 +1,31 @@
+id: u338-pointwise-dilation-information
+kind: conclusion
+title: Uniform overlap loss for arbitrarily close physical widths
+claim: For all sufficiently large real L,M and any fixed real center c, c₀ min(|log(M/L)|²,1) ≤ 1−ρ_c(L,M) ≤ C₀ min(|log(M/L)|²,1). The estimate includes arbitrarily close widths. For arbitrary real amplitudes θ,η, the original covariance distance of θY_{L,c}−ηY_{M,c} is comparable to (θ−η)²+min(|θ|,|η|)² min(|log(M/L)|²,1), uniformly in the amplitudes. For bounded real amplitudes, all sufficiently large real Gaussian widths and every fixed real center, both directed KL distances and squared Hellinger are comparable to Q=E₀(θY_L−ηY_M)², while TV is comparable to √Q (SC22). The estimate includes arbitrarily small differences; the TV lower bound follows from the exact spin-flip pairing SC27, not reversal of Pinsker. On a fixed ratio window, one parameter-independent polynomial-envelope record with N≥C_{A₀,b}n_*(R) preserves both KL directions and squared Hellinger at order Q and TV at order √Q (SC34). Its loss is proportional to the actual source contrast, so there is no lower cutoff on |log(M/L)|. The same record has profiled Fisher information cθ²≤J^U≤Cθ² and exact zero-source regression correction SC37. This retains geometry, not vanishing-error reconstruction at a fixed count multiple.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-cancellation-batch-09.md#4-the-full-small-ratio-overlap-estimate
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-cancellation-batch-09.md#5-genuine-magnetic-distance-including-its-total-variation-order
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-cancellation-batch-09.md#6-a-fixed-finite-query-record-preserves-arbitrarily-small-separations
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-scale-cancellation-batch-09.md
+relation_list:
+- type: use
+  target_id: u338-profiled-scale-information
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-cancellation-batch-09.md#1-the-original-state-and-the-adopted-input
+  note: 采用 PR6 的真实全倍率界，常数不误作一或微分消去。
+- type: use
+  target_id: u338-two-point-center-scale
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-cancellation-batch-09.md#1-the-original-state-and-the-adopted-input
+  note: 采用 TP 正谱/Poisson 的全 alias 公式。
+- type: use
+  target_id: u338-random-query-field-reconstruction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/scale-cancellation-batch-09.md#6-a-fixed-finite-query-record-preserves-arbitrarily-small-separations
+  note: 固定实际查询记录按源差支付误差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

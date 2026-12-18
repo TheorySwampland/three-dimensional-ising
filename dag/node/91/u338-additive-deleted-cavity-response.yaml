@@ -1,0 +1,22 @@
+id: u338-additive-deleted-cavity-response
+kind: conclusion
+title: An additive deleted-cavity lower bound for actual outside response
+claim: For a finite deleted set K in a free nearest-neighbor cubic subgraph at uniform β>0, keep the target S^K using only E∖K throughout restoration. Let H_{K,u}=E∖(K∪star(u)) and, for e={u,v}∈K with retained {u,z}, T_K(e;u,v,z)=w_u F_{H_{K,u}}(z;w)G_{H_{K,u}}(z,v). Summing the per-edge maximum gives A_K; summing all at-most-ten choices gives B_K. Then R_K≥c_leaf A_K≥(c_leaf/10)B_K, c_leaf=2t²(1−t)(1−p)⁴/(1+t) (AG7). It holds at fixed finite K in the critical infinite free state and averages under the original history without a length moment (AG25); the cavity fields remain truly deleted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/additive-cavity-geometry-batch-25.md#1-exact-objects-and-statement
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/additive-cavity-geometry-batch-25.md#5-critical-limit-and-the-original-history-average
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-additive-cavity-geometry-batch-25.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-one-query-response-floor-batch-23.md#3-four-closed-edges-and-one-independent-leaf-edge
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/additive-cavity-geometry-batch-25.md#7-sources-formation-and-what-remains
+  note: AG explicitly adopts the paid conditional covariance and leaf mechanism CF6–16, now with fixed S^K under successive restoration.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,26 @@
+id: u338-spin-lifted-early-excursion-budget
+kind: conclusion
+title: Spin observations bound early high-variance excursions
+claim: In the original critical free state, put s=sech²(6β_c), n_eff=V/F_max² and D_j=s^{−1}∑_{z∈T_j}F(z)²≤2jF_max²/s, charging each queried endpoint once, including closed edges. For R>1, τ_R=inf{j:B_j>RV} obeys P(τ_R≤m)≤2m/[s(R−1)n_eff], and the entire expected future response after such an early crossing is at most 2RmV/[s(R−1)n_eff] (SL3). Original history and seed averages retain these bounds. For the Gaussian source m_N=o(n_eff,N) suffices; this does not give a linear bound on all first-m response terms.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spin-lifted-prefix-budget-batch-19.md#0-the-new-bound-and-the-object-it-controls
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spin-lifted-prefix-budget-batch-19.md#8-what-remains-unresolved
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-spin-lifted-prefix-budget-batch-19.md
+relation_list:
+- type: use
+  target_id: u338-actual-prefix-exponential-localization
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spin-lifted-prefix-budget-batch-19.md#0-the-new-bound-and-the-object-it-controls
+  note: Uses the actual MH/PT predictable response and original conditional cluster-square process.
+- type: use
+  target_id: u338-pinned-prefix-quadratic-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spin-lifted-prefix-budget-batch-19.md#0-the-new-bound-and-the-object-it-controls
+  note: Retains the original Gaussian n_eff,N≥cN calibration; PB’s statewise quadratic bound remains a distinct result.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u336-ob-original-spin-tv
+kind: conclusion
+title: The existing spin coupling controls finite-block total variation
+claim: For a fixed deterministic finite S and A⊂S, the same-envelope spin coupling gives TV(μ₀|_A,μ^f_{S,β_c}|_A)≤[C_{1_A}−C_{S,1_A}]/4 (OB16). For A=B_m, S=B_{n−1}, n≥4m, this is at most min{1,C_IR(2m+1)⁶/n}. Two independent copies and identical conditional local coin kernels give the corresponding finite-cylinder approximation of the actual two-replica law.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-old-bridge-audit.md#6-the-old-spin-coupling-already-controls-distributional-approximation
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch27-review-old-bridge.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-old-bridge-audit.md
+  note: OB15 引用SF Proposition2.1的同一coupling对所有envelope-dominated probes同时有效。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-spatial-current-domain.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch27-old-bridge-audit.md
+  note: OB17 使用SD6反射kernel difference与IR。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

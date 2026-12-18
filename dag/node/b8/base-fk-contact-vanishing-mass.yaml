@@ -1,0 +1,32 @@
+id: base-fk-contact-vanishing-mass
+kind: conclusion
+title: A cluster of positive limiting mass has no contact
+claim: |-
+  For every fixed \(\epsilon>0\),
+
+  \[
+  \boxed{
+  \lim_{r\downarrow0}\limsup_j
+  \mathbb E\sum_{C:\,a_{j,C}>\epsilon}d_{j,C}(r)=0.
+  }
+  \tag{4}
+  \]
+
+  Since the whole weighted covariance has diagonal part \(D_w\), (4) says that every fixed positive weighted-mass threshold removes zero contact. In particular, The statement holds along every original-field tangent, with a fixed strictly positive Schwartz weight and any fixed positive normalized cluster-mass threshold, in the order first lattice limit and then collision radius to zero. It says all contact comes from clusters of vanishing weighted mass; these clusters may still spread across separated regions and need not contribute only white noise.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md#a-cluster-of-positive-limiting-mass-has-no-contact
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md#remaining-gap-and-review
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md
+  evidence_location: research/critical-3d-ising-conformal-limit/work/fk-gaussian-dust.md#setting-and-weighted-measure
+  note: 使用四阶矩无全重合质量和双接触形式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

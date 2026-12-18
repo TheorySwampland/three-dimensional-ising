@@ -1,0 +1,16 @@
+id: u334-gaussian-polynomial-estimator
+kind: conclusion
+title: An exact polynomial estimator and its risk
+claim: For a finite planted vector with any prior, let Z=S+ξ with independent ξ∼N(0,Q_T); Q_T may be singular. For a polynomial P of degree at most d, define P̂_Q=exp[−Q_T:∇²/2]P. Then E_ξ[P̂_Q(S+ξ)|S]=P(S), and E|P̂_Q(S+ξ)−P(S)|²=Σ_{k=1}^d E⟨D^kP(S),Q_T^{⊗k}D^kP(S)⟩/k!. This same expression bounds the original microscopic observation tail T^r_{P(S)}(T); only a candidate estimator uses the coarser statistic.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/boundary-observation-clock.md#3-an-exact-polynomial-estimator-and-its-risk
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-boundary-observation-clock.md
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

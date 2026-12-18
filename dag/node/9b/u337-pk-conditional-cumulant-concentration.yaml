@@ -1,0 +1,23 @@
+id: u337-pk-conditional-cumulant-concentration
+kind: conclusion
+title: Gaussian 分支的条件 covariance 与高阶 cumulant 集中
+claim: 在原 H2＋G 分支，对任意固定有限实离面紧支光滑源族 U_a，完整微观平面条件 covariance 在每个固定有限 Lᵖ(π) 中趋于 V−C；每个固定三阶或更高的条件联合 cumulant 在同一 Lᵖ 中趋零。条件均值 m_a⇒G∼N(0,C)。这些只描述固定源尺度极限，有限网格条件 law 仍离散。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#6-指数目标参数导数和混合矩
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md#7-a-normalized-original-model-target-for-conditional-fluctuations
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
+  note: 冻结 v1，PK33；每个固定有限 p 和固定 cumulant 阶。
+relation_list:
+- type: use
+  target_id: u337-pk-likelihood-process-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md#6-指数目标参数导数和混合矩
+  note: 条件均值与 cumulant 段使用 PK30–PK31 及条件原始矩的有限多项式表达。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

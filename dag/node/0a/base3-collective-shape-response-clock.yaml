@@ -1,0 +1,26 @@
+id: base3-collective-shape-response-clock
+kind: conclusion
+title: Native thermal scale at the Coulomb endpoint
+claim: On A_c>0, the original source-weighted native component satisfies E|S∩I_N|≤C_{f,L}N²√D_{N,0}. The exact attenuation comparison retains the perturbed variance normalizer and gives 0≤1−b_N(θ)≤C_fθN²√D_{N,0} for 0≤θ<1. Thus for each fixed t>0, native compensation satisfies liminf N²θ_N(t)√D_{N,0}>0, so N²θ_N(t) diverges. The Coulomb endpoint calculation is explicit, rather than a limit of the p>1 corollary’s constants. On A_c>0 every bounded nonnegative cooling profile of size λ/N² in a fixed macroscopic box, with fixed finite λ, preserves the full classical Gaussian field limit and every fixed mixed Schwartz moment. Ordered coupling and the same original envelope pay this field statement; it does not identify a nonzero bare mass operator.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md#native-thermal-scale-at-the-coulomb-endpoint
+- research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md#invisible-bare-cooling
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#square-root-native-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md#native-thermal-scale-at-the-coulomb-endpoint
+  note: 本稿重写 p=1 endpoint finite proof，非直接扩大旧 p>1 corollary。
+- type: use
+  target_id: base2-native-attenuation-tv
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md#native-thermal-scale-at-the-coulomb-endpoint
+  note: actual attenuation normalizer。
+- type: use
+  target_id: base3-classical-field-limit
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md#actual-source-and-classical-alternative
+  note: Ac>0 的 covariance/亏损。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

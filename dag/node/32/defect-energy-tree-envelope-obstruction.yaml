@@ -1,0 +1,22 @@
+id: defect-energy-tree-envelope-obstruction
+kind: conclusion
+title: Energy-tree products cannot control the third energy cumulant
+claim: There is no graph-uniform C such that |cum(E₁,E₂,E₃)|≤C[H₁₂H₂₃+H₁₂H₁₃+H₁₃H₂₃] for all positive free zero-field Ising models, where H_ij is the two-propagator energy covariance envelope. The failure persists at one fixed coupling, with distinct nearest-neighbor probe endpoints on cycles embedded in the cubic lattice and all other couplings zero. The example has the three-propagator Gaussian-triangle scale; its cumulant/triangle ratio tends to ((1−t²)/(1+t²))³ as cycle separation grows, then approaches one as t↓0. This concerns the same-background reference, not the fully coupled homogeneous critical G_c.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/spatial-energy-obstruction.md#candidate-envelope
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/spatial-energy-obstruction.md#review
+  note: The recorded independent review covers the exact cycle formulas, fixed-coupling divergence, triangle sharpness and cubic-reference distinction.
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-defect/msg/spatial-energy-obstruction.md#candidate-envelope
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/spatial-energy-obstruction.md#candidate-envelope
+  note: A graph-uniform third-energy bound by a tree product of two ordinary two-propagator energy-covariance envelopes, including replacement by the smaller true positive energy covariances.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

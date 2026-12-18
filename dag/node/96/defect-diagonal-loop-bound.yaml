@@ -1,0 +1,17 @@
+id: defect-diagonal-loop-bound
+kind: conclusion
+title: Diagonal reflection bound for oblique twist loops
+claim: At β=βc, let a finite index set S⊂ℤ² select the two primal staircase bonds at each (k,z), with A=|S| and index-grid perimeter P=P_k+P_z. The diagonal defect cost obeys F_diag(S)≤2βK_IR[P H_R+P_z/2+2A/(R+1)]. Choosing R=⌊2A/P⌋ for nonempty S gives F_diag(S)≤βK_IR P[5+2log(1+2A/P)]. Since the actual dual boundary length is ℓ=P_k+2P_z, F(γ_S)≤βK_IRℓ[5+2log(1+ℓ/8)]. The empty mask has zero cost.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/diagonal-loop-bound.md#optimization
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/structured-loop-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/diagonal-loop-bound.md
+  note: 采用 index planar isoperimetry A≤P²/16。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

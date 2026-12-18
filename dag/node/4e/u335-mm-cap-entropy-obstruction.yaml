@@ -1,0 +1,22 @@
+id: u335-mm-cap-entropy-obstruction
+kind: conclusion
+title: The actual initial marked cap-log fee diverges in an adapted finite family
+claim: For the full-source Curie–Weiss family with J_xy=(1−N⁻¹/³)/N, w=1 and all rates q=1/χ_N, adaptation is exact and ρ=1. The original ordered initial tensor law has T₀=8N^{2/3}(1+O(N⁻¹/³)) and the specific cap fee E₀=T₀⁻¹Σ_ℓa_ℓ²log(c_ℓ/a_ℓ)=(1/6+o(1))log N. This excludes a uniform payment of that auxiliary fee, not the actual diagonal HS ratio or the original Gaussian spatial profile.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-marked-mixture-cap-entropy.md#43-actual-tensor-energy-and-the-marked-cap-logarithm
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-marked-mixture-cap-entropy.md
+  note: 修正版v2的W1–24完整PASS；v1有一项范围必修且未PASS，整个v1→v2过程只计一张新独审票。
+relation_list:
+- type: rule_out
+  target_id: u335-bsr-diagonal-hs-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-marked-mixture-cap-entropy.md#5-interpretation-and-the-remaining-unpaid-terms
+  note: 只排除以W10统一常数支付帽熵的指定方法，不否定原HS比值。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: base2-likelihood-stability-thin-sector-obstruction
+kind: conclusion
+title: Deleted-likelihood stability does not remove a vanishing-mass crossing sector
+claim: Let E_a={μ_a(S_h)≤ε_a} and ρ_a(α)=E_Q[e^(−αμ_a(g))χ²(P_(a,C)||P_a)]→0 at each fixed strength on the stated Gaussian branch, for fixed nonnegative continuous compact slab test g. Then e^(−α||g||∞ε_a)Q(E_a)≤E_Q[1_(E_a)e^(−αμ_a(g))(1+χ²(P_(a,C)||P_a))]≤Q(E_a)+ρ_a(α). Consequently the established likelihood stability is compatible with a positive-probability vanishing-mass crossing sector; it cannot itself provide screening or growth.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#eleventh-research-batch
+topic_list:
+- obstruction
+verification:
+  status: no_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#eleventh-research-batch
+  note: The source displays this bounded consequence of the exact residual formula; no new proof audit or independent-verdict extension is made.
+relation_list:
+- type: use
+  target_id: base2-actual-observation-current
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#eleventh-research-batch
+  note: Explicitly applies the existing exact posterior residual and its fixed-strength deleted-likelihood error.
+- type: refer
+  target_id: base2-gap-slab-screening
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/research-direction.md#eleventh-research-batch
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

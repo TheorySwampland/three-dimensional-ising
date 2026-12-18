@@ -1,0 +1,25 @@
+id: defect-two-source-exploration-entropy-spatial
+kind: conclusion
+title: Spatial information budgets under actual coexistence
+claim: For the legal radial policy with an observed fair color-order seed, retain both original pair separations and all original marks. Under \(\delta\le\delta_*<1\), for each fixed \(0<\lambda<1/2\), \(\liminf_{R\to\infty}J_{i,\mathrm{out}}(\lfloor R^\lambda\rfloor)/J_i\ge\varkappa_c(1-2\lambda)/12>0\), \(i=A,B\). At radius proportional to \(R\), both unnormalized exterior budgets diverge using only \(m_c(r)\downarrow0\), without a rate or positive normalized macroscopic fraction. These fractions belong to the actual coexistence law and its observed seed, not the original single-source query measure; same-query mutual response still has no lower bound.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md#spatial-budget-under-coexistence
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/two-source-exploration-entropy-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/source-query-spatial-spread.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md#spatial-budget-under-coexistence
+  note: 使用最大内部历史 posterior cap 与完整逐球相位。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/two-source-exploration-entropy.md#spatial-budget-under-coexistence
+  note: 宏观延续使用临界 plus-boundary 磁化趋零。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

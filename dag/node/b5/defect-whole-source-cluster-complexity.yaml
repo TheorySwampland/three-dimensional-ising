@@ -1,0 +1,25 @@
+id: defect-whole-source-cluster-complexity
+kind: conclusion
+title: Whole source-cluster complexity
+claim: For the actual full first plus cluster 𝒞 in the critical source law, let b(S) count vertices of induced degree at least three and c(S)=|E(S)|−(|S|−1). Keep source-support diameter at most C₀R and first-pair ℓ¹ separation at least ρR. With γ=1/4096 and θ=99/100, the low-defect sector 𝒜_γ={b(𝒞)+c(𝒞)≤γ(|𝒞|−1)} has probability at most CR²θ^(ρR), signed contribution at most CR⁴θ^(ρR), and fraction of the actual positive deficit at most CR⁶θ^(ρR). Equivalently, P_c¹²,⁺((b(𝒞)+c(𝒞))/(|𝒞|−1)>1/4096)≥1−CR²θ^(ρR). No positive macroscopic deficit lower bound or uniform convergence rate in growing R is supplied.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md#whole-source-cluster-complexity
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/sparse-defect-cluster-sum.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  note: 采用完整 induced domain 的 sparse-defect 总和。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md#full-root-cluster-total-variation
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+  note: whole-source TV passage 消除边界余量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

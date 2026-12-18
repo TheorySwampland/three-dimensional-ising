@@ -1,0 +1,22 @@
+id: astra-e-absolute-fourth-defect-source-norm
+kind: conclusion
+title: The absolute fourth-defect root is a source norm
+claim: 'For a finite zero-field pair ferromagnet, let Q(u,v,w,z)=−κ₄(M_u,M_v,M_w,M_z) and D(u)=Q(u,u,u,u). The quantity ||v||def=D(|v|)^(1/4) is an absolute norm on finitely supported real sources, with D(|v|)≥2Σ_i|v_i|⁴ and |Q(v₁,v₂,v₃,v₄)|≤∏_j||v_j||def. The absolute value cannot be removed: a one-edge signed source can have D(v)<0. Fixed-support inequalities pass through free-box exhaustion.'
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#1-four-linear-holder-inequality-from-a-fixed-pair-hessian
+topic_list:
+- moment
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#6-verification-and-research-verdict
+  note: Finite four-source PSD slices, Hölder/Minkowski and signed-source guards, lattice-cover counts, dyadic-tail algebra, and selector algebra; no actual critical exponent or limiting posterior is numerically certified.
+relation_list:
+- type: use
+  target_id: u336-fourth-cumulant-holder
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md#1-four-linear-holder-inequality-from-a-fixed-pair-hessian
+  note: The norm follows from the identical positive four-source inequality (3), recorded under the existing finite Hölder ID.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

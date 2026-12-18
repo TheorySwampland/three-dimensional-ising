@@ -1,0 +1,22 @@
+id: u337-e-even-local-two-crossing
+kind: conclusion
+title: 偶局域协方差的双 crossing 界与 N^−1 平均
+claim: 有限或原无限零场铁磁态的互不交偶集合 A,B，Cov(σ_A,σ_B)≤|A||B|(|A|+|B|−3)!!·max G(A,B)²；CA17 另控制偶局域量与任意二自旋（含碰撞）。原临界三维态的固定有界偶局域 B 及 CA20 权重因此有 L² 平均误差 O(N^(−1))；奇分量不在该加强中。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md#lemma-ca1-two-even-local-sets
+source_label: CA1
+topic_list:
+- moment
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/cubic-amplitude-review.md
+relation_list:
+- type: use
+  target_id: u337-e-local-average-rate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md#lemma-ca1-two-even-local-sets
+  note: 空间权卷积采用 LN6；新偶协方差估计改善其速率。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

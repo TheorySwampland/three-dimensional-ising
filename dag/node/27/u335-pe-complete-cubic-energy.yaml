@@ -1,0 +1,26 @@
+id: u335-pe-complete-cubic-energy
+kind: conclusion
+title: Complete Gaussian advantage equals the actual cubic energy
+claim: For the original complete Gaussian channel on the retained SQ radii, 0<α≤a/[3√(1+log R)] gives |𝒜_G/(α³V)−J₃(R)|≤C[α√L·J₃+α²L²]. The same right side bounds E|m−ℓ_lin−𝒞_(R,α)(Y)|²/(α³V), where 𝒞 is the explicit original-source fourth-cumulant cubic PE6. Thus any same-SQ schedule α_R(1+log R)→0 identifies the complete normalized advantage with J₃+o(1), and with K₃+o(1).
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md#1-original-model-complete-experiment-and-conclusions
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-16.md#6-独立审查有限校准与保留的失败边界
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy-review.md
+relation_list:
+- type: use
+  target_id: u335-te-three-pin-square-energy
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md#1-original-model-complete-experiment-and-conclusions
+  note: 保留 TE 的 J3、同 SQ 与 PE3/PE11 范围。
+- type: use
+  target_id: u335-nl-three-pin-deletion-representation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md#7-consequences-source-roles-and-remaining-obstruction
+  note: TE/NL 对同一 J3 的原删除平均平方表示。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

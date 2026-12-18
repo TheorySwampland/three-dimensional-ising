@@ -1,0 +1,25 @@
+id: u336-critical-native-half-ceiling
+kind: conclusion
+title: 实际临界 even native 向量的二分之一矩阵上界
+claim: CN15–18 将任意有限 even monomial 列表的 native covariance PSD 上界 C_native≼C_original/2 和逐项非负 residual 保留到实际临界自由态及固定有限 perturbation。CN28–31 允许固定绝对可和 even-monomial 展开与每个固定实 Gaussian 源恢复，signed 系数只有 PSD 结论；不建立一般 disjoint-pair native 协方差下界或随 R 的统一通过。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-critical-native/critical-native-covariance-and-star-response.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch32-review-critical-native.md
+relation_list:
+- type: use
+  target_id: u336-critical-native-window
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-critical-native/critical-native-covariance-and-star-response.md
+  note: CN15–18 使用实际条件态，CN9–10 另支付有限 covariance matrix 到该对象的通过。
+- type: use
+  target_id: u336-native-half-covariance-ceiling
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch32-critical-native/critical-native-covariance-and-star-response.md
+  note: CN §6 明确采用 NQ replica-average total covariance 论证。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

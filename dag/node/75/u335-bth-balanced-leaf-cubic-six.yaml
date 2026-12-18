@@ -1,0 +1,25 @@
+id: u335-bth-balanced-leaf-cubic-six
+kind: conclusion
+title: All-rate cubic six for balanced leaf-inhomogeneous two-hub graphs
+claim: On exactly K₂,n, n≥2, each leaf's two couplings are equal and strictly positive finite, but may vary arbitrarily between leaves. The full ordered original K(q) is entrywise nonnegative for all nonnegative hub and leaf rates. For each full adapted source qF≤w and every F_k>0, including q_k=0, the retained cubic and its bare mass third moment are at most six. The directed repeated-slot compensation retains all physical coincidences; unequal couplings at a single leaf are outside this statement.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/balanced-leaf-two-hub-cubic-six.md#1-precise-finite-statement-and-original-objects
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-balanced-leaf-two-hub-cubic-six.md
+relation_list:
+- type: use
+  target_id: u335-rsc-repeated-slot-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/balanced-leaf-two-hub-cubic-six.md#2-the-previously-proved-current-interfaces
+  note: BH7明确使用原一般图重复source补偿。
+- type: refer
+  target_id: u335-thc-uniform-two-hub-cubic-six
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/balanced-leaf-two-hub-cubic-six.md#7-fixed-original-root-boundary-and-priority
+  note: 原文明确由THC均匀耦合推进到每叶平衡、叶间不均匀的有向补偿。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u332-l-gaussian-small-loss-filter-indefinite-kernel
+kind: conclusion
+title: An actual Gaussian small-loss event destroys deletion-kernel positivity
+claim: At every fixed 0<β<β_c, full Gaussian width R>0 and z≠0, put g=G_β(0,z)∈(0,1), ℓ₀=Δ_{ {0} }(w_R) and E={Δ_C(w_R)≤ℓ₀+w_R(z)²/2} in the original susceptibility endpoint current row μ₀. E includes the true singleton component and excludes z; m_E=μ₀(E)≥sech²(6β)>0. Therefore its filtered zero-field deletion kernel has block Q_E|_{0,z}=m_E[[1,g],[g,0]], determinant −m_E²g²<0 (WR30). For p=δ_z−gδ₀, Q_E(p,p)=−m_Eg² and S_E(tp) has second derivative 2m_Eg²>0 at zero. Conditioning on E or dividing by χ or a magnetic normalizer does not repair the sign. No critical-scale threshold asymptotic or uniform probability lower bound m_E/χ is asserted.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md#4-a-genuine-full-gaussian-small-loss-event-with-an-indefinite-kernel
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-root-deletion-kernel-obstructions.md
+  note: Final WR author-v4 received a complete new independent review and actual author acceptance. The finite-event extension requires distinct marks in one positive-coupling component and a nonnegative source positive at both marks; the strictly positive full-Gaussian infinite model is unchanged.
+relation_list:
+- type: use
+  target_id: u332-l-weighted-original-root-derivative-calculus
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md#4-a-genuine-full-gaussian-small-loss-event-with-an-indefinite-kernel
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

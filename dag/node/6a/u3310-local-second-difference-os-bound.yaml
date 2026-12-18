@@ -1,0 +1,23 @@
+id: u3310-local-second-difference-os-bound
+kind: conclusion
+title: A bounded local second-difference correction has a small full OS norm
+claim: In the original critical state, form I from finitely many fixed bounded spin-even local records and bounded finite translation stencils with zero zeroth and first moments. For each genuine separated SCT cap with coefficient/first-two-derivative amplitudes A_R,A_R/R,A_R/R², its full OS norm is ≤CA_R under IR alone; ≤CM(a⁵/b_a²)RA_R under sampled M0; or ≤Ca^(2Δ−1)R^(1−2Δ)A_R under the separate pointwise power and b_a=c a^(3−Δ), 1/2<Δ<1. The same bounds hold with four full source derivatives. Supports and stencil constants stay fixed; divided derivatives and growing or nonlocal corrections are outside scope.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#1-original-state-finite-record-and-actual-component-grid
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#4-original-os-norm-under-three-independent-premises
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#5-full-source-sobolev-norm-and-invariance-of-gt27
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response-review.md
+relation_list:
+- type: use
+  target_id: u3310-annulus-two-crossing-source-bound
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-gram-response.md#2-two-crossing-connections-for-any-fixed-even-local-record
+  note: RG6 explicitly adopts AN5–6's two-crossing allocation/pairing bound for the fixed local even records.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

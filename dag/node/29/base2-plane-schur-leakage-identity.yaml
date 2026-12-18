@@ -1,0 +1,74 @@
+id: base2-plane-schur-leakage-identity
+kind: conclusion
+title: Exact Schur leakage identity
+claim: |-
+  Retain the original finite clock experiment, the fixed observing source \(w\ge0\), and the original normalizers \(V>0,a>0\). Put \(v_t=V_w(A_t)/V=1-\ell_t\). The covariance matrix of \(M_{w,A_t}/\sqrt V\) and the plane variables \((\sqrt a\,\sigma_z)_{z\in\Pi}\), with zero extension, is
+  \[
+  \mathcal C_t=
+  \begin{pmatrix}v_t&f_t^{\mathsf T}\\ f_t&K_t\end{pmatrix}\succeq0.
+  \]
+  Thus \(f_t\in\operatorname{Ran}K_t\), and the Schur residual is well defined:
+  \[
+  \boxed{
+  \beta_t=K_t^+f_t,\qquad
+  r_t=v_t-f_t^{\mathsf T}K_t^+f_t,\qquad
+  0\le r_t\le v_t\le1.
+  }
+  \tag{44}
+  \]
+  The Moore--Penrose inverse acts as zero on deleted coordinates. For a finite Ising graph with finite couplings, the covariance restricted to alive plane coordinates is strictly positive definite. Its range is therefore exactly that coordinate subspace. Empty plane covariance has zero inverse.
+
+  For one legal rooted query, use unprimed quantities before deletion and primed quantities afterward, and freeze \(\beta=K^+f\) before the query. In this supplement \(\Delta f=f'-f\), \(\Delta K=K'-K\), and \(\Delta v=v'-v\) are jump increments. Define the compensated innovation
+  \[
+  \zeta=f'-K'\beta=\Delta f-\Delta K\beta.
+  \]
+  It belongs to \(\operatorname{Ran}K'\), since both terms in its first expression do. Completing the square in the new covariance gives the exact identity
+  \[
+  \boxed{
+  r'-r=\Delta v-2\beta^{\mathsf T}\Delta f
+  +\beta^{\mathsf T}\Delta K\beta
+  -\zeta^{\mathsf T}(K')^+\zeta.
+  }
+  \tag{45}
+  \]
+  The inverse in the final term is the covariance **after** the query.
+
+  The variance change is exactly the first three terms in (45). Consequently, for every alive queried root \(z\),
+  \[
+  \boxed{
+  E_{z,A}(r-r')
+  =E_{z,A}\!\left[\zeta^{\mathsf T}(K')^+\zeta\right]\ge0.
+  }
+  \tag{46}
+  \]
+  Skipped arrivals contribute zero. Thus \(r_t\) is a nonnegative supermartingale. Summing its conditional decrements yields, for each finite horizon and then for the complete finite experiment,
+  \[
+  \boxed{
+  \begin{aligned}
+  r_0-E r_T
+  &=E\sum_{0<t\le T}\zeta_t^{\mathsf T}K_t^+\zeta_t,\\
+  E\ell_\infty-q_R(\infty)
+  &=E\sum_{t>0}\zeta_t^{\mathsf T}K_t^+\zeta_t,\qquad
+  q_R(\infty)=f_0^{\mathsf T}K_0^+f_0 .
+  \end{aligned}
+  }
+  \tag{47}
+  \]
+  Here \(\zeta_t=\Delta f_t-\Delta K_t\beta_{t-}\), and \(K_t\) denotes the post-jump matrix. All plane sites are removed by the last first-arrival time, so \(f_\infty=K_\infty=0\), \(r_\infty=v_\infty=1-\ell_\infty\). There are finitely many queries and finitely many possible induced remainders, so these inverse-weighted terms are integrable in the fixed finite graph. Equation (47) is an exact nonnegative leakage formula, not an upper estimate for that leakage.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#schur-residual-and-inverse-metric-jump-2026-10-08
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#schur-residual-supplement-review-2026-10-08
+relation_list:
+- type: use
+  target_id: base2-plane-rooted-profile-identity
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#schur-residual-and-inverse-metric-jump-2026-10-08
+  note: quadratic rooted identity extends bilinearly to signed regression residual。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

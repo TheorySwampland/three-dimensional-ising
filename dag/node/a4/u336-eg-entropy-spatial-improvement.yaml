@@ -1,0 +1,30 @@
+id: u336-eg-entropy-spatial-improvement
+kind: conclusion
+title: 熵界将空间未揭示响应降为 b√log(1/b)
+claim: EG3–6：同一原 Gaussian-source/domain law，用原 source tail 加事件概率的熵加权误差b，normalized missed response≤8b√log(3/(4b²))，并可与旧1/4次界取较小者。EG21–28给对应证书误差；FC grid只需 q²源精度和 q³转移事件精度，max finite certificate/δ_R→1。未给有用空间半径或正亏损。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-entropy-spatial-reveal.md#1-actual-law-inputs-and-quantitative-statement
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch26-review-entropy-reveal.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-gs-gaussian-spatial-reveal
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-entropy-spatial-reveal.md
+  note: EG2–3 明确采用 GS 的完整 conditional-sector、monotone finite-domain 与事件转移。
+- type: use
+  target_id: u336-fc-quadratic-certificate
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-entropy-spatial-reveal.md
+  note: §6 使用已有 FC grid。
+- type: use
+  target_id: u336-mr-relative-binder-growth
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-entropy-spatial-reveal.md
+  note: EG28 使用δ_R/q_R→∞将o(q)绝对误差转为相对恢复。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,25 @@
+id: u336-pv-growing-range-response
+kind: conclusion
+title: 全混合次数 plane witness 的显式增长范围预算
+claim: PV5–13：原 sampled one-bump二阶前提与原critical law，对有限物理plane patch中实际monomial直径≤r的任意系数混合多项式，normalized两分离源响应≤CM²(q_a²/a)Γ_β(r)，Γ的完整e^{O(r²)}费用显式给出。固定纯幂1/2<Δ<1时r_a=o(√log(1/a))足够消失；仅充分range预算，无等号阈值结论。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-range-tracked-plane-projection.md#2-a-range-explicit-normalized-response-bound
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch28-review-plane-projection.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-local-polynomial-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-range-tracked-plane-projection.md
+  note: PV6证明直接使用 PL5 全mixed variance下界、PL19响应与PL22 one-bump attachment。
+- type: assume
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-range-tracked-plane-projection.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-range-tracked-plane-projection.md
+  note: PV2 同sampled mesh的单bump二阶界及PV12归一化/range预算。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

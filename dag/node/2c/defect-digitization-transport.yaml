@@ -1,0 +1,21 @@
+id: defect-digitization-transport
+kind: conclusion
+title: 有序近邻 lattice digitization 的线性额外费用
+claim: 两同步闭合 dual walk允许stay，逐步距离d_i、移动指示u_i,v_i，|F(γx)−F(γy)|≤2βc∑(d_{i+1}u_i+d_iv_i)。若距离≤D则≤2βcD(Nx+Ny)，用带重数的移动步数；同 displacement 的固定 periodic words 替换 N 期只花O(N)。仅 Hausdorff proximity 不保证所需有序耦合。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/digitization-transport.md#a-finite-plaquette-transport
+topic_list:
+- defect
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/nonplanar-loop-bound.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/digitization-transport.md
+  note: 采用三 rectangle 逐 cell filling。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/digitization-transport.md
+  note: 用 disorder reverse triangle 将 filling area 转为 free-energy 差。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

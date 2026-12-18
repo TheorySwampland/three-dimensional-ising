@@ -1,0 +1,24 @@
+id: u333-fi-cross-fourth-kernel-quadrature
+kind: conclusion
+title: Full lattice fourth-kernel quadrature with a common squared-error rate
+claim: The deterministic actions $v_{1,a,N},v_{3,a,N}$ in KQ25 use the original lattice kernel, with their values defined by output cells. The main conclusion KQ31 is $E_B\|\mathsf K_{N,B}t_{a,B}-b_av_{1,a,N}|_B\|_2^2\le Ca^{\eta_4}$ and $E_B\|\mathsf K_{N,B}^T\ell_{a,B}-b_a^3v_{3,a,N}|_{\binom B3}\|_2^2\le Ca^{\eta_4}$ for $0<\eta_4<2-4p/3$. Constants may depend on the fixed data and trial norms, but not on the real mesh, finite free outer box or chosen observed mask; expectation is over the original mask. No continuum kernel is selected by an additional convergence claim. The experiments retain the original probabilities $\pi_{a,z}=1-\exp[-\alpha c^2a^{2-p}\rho(az)]$ and fixed smooth deterministic trials. The input-triple normalization is $1/6$, and the repeated-source terms remain separately accounted for in the full action. Passing to a specified continuous fourth kernel requires strong action convergence on the same actual law sequence; bare weak moment convergence does not supply it.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-cubic-cross-quadrature.md#5-full-lattice-kernel-quadrature-with-a-common-squared-error-rate
+topic_list:
+- information
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-cubic-cross-quadrature.md
+relation_list:
+- type: use
+  target_id: u333-fi-linear-cubic-cross-action
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-cubic-cross-quadrature.md#5-full-lattice-kernel-quadrature-with-a-common-squared-error-rate
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-cubic-cross-quadrature.md#6-volume-order-sources-and-scope
+  note: 共同 cell L2 majorant 与对角小量。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

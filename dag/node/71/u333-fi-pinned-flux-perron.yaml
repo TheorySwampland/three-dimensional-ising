@@ -1,0 +1,28 @@
+id: u333-fi-pinned-flux-perron
+kind: conclusion
+title: Entrywise and Perron comparisons for the pinned flux operator
+claim: With $B=CA-\operatorname{diag}(CA)\ge0$ and $\gamma_\beta=e^{-12\beta-72\beta t^{-4}}$, equation (20) gives $\gamma_\beta B\le\widetilde T\le CA$ entrywise. For a cube of radius $R\ge1$, $\rho(B)\ge3$ and $\rho(CA)\le3\rho(B)$, so $(\gamma_\beta/3)\rho(CA)\le\gamma_\beta\rho(B)\le\rho(\widetilde T)\le\rho(CA)$. Neither $CA$ nor $\widetilde T$ needs to be symmetric; the comparison uses entrywise positivity and Perron monotonicity. At criticality the conclusion is only that both spectral radii lie between $cR$ and $CR^2$, with the fixed-$\beta$ comparison constant independent of radius. Optimizing a fixed positive-weight global norm cannot improve the power by this local-star replacement alone; the complete remainder and a particular initial vector remain available.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#5-entrywise-and-perron-comparisons
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#6-critical-scale-and-the-precise-limitation
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-pin-flux-remainder.md
+relation_list:
+- type: use
+  target_id: u333-fi-positive-field-covariance-lower
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#5-entrywise-and-perron-comparisons
+- type: use
+  target_id: u333-fi-local-star-flux-subtraction
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#5-entrywise-and-perron-comparisons
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-pin-flux-remainder.md#7-inputs-and-review-provenance
+  note: 单点删除 detour/interpolation 所用 arbitrary-coupling 两点输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

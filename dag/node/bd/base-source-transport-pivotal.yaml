@@ -1,0 +1,49 @@
+id: base-source-transport-pivotal
+kind: conclusion
+title: Finite current source-transport identity
+claim: |-
+  Let a finite connected graph carry zero-field ferromagnetic Ising couplings \(J_e>0\). For an even vertex set \(A\), use
+
+  \[
+  w(n)=\prod_e\frac{J_e^{n_e}}{n_e!},\qquad
+  Z_A=\sum_{\partial n=A}w(n),\qquad
+  g_A=\left\langle\prod_{x\in A}\sigma_x\right\rangle
+  =\frac{Z_A}{Z_\varnothing}.
+  \tag{1}
+  \]
+
+  The current law with sources \(A\) is denoted by \(\mathbb P^A\). Connectedness and positive couplings make \(Z_A>0\). For an edge \(e=\{x,y\}\), write \(\partial e=\{x,y\}\) and let \(\mathbf1_e\) be one quantum on that edge. The factorial weight gives
+
+  Consequently, for every bounded current observable \(F\),
+
+  \[
+  \boxed{
+  \mathbb E^A\!\left[n_eF(n-\mathbf1_e)\right]
+  =J_e\frac{Z_{A\triangle\partial e}}{Z_A}
+  \mathbb E^{A\triangle\partial e}F.
+  }
+  \tag{2}
+  \]
+
+  The summand on the left is defined as zero when \(n_e=0\). An additional independent current can be retained inside \(F\); its law is unchanged. In particular,
+
+  \[
+  \boxed{
+  \mathbb E^A n_e
+  =J_e\frac{g_{A\triangle\partial e}}{g_A}.
+  }
+  \tag{3}
+  \] For two independent currents with four distinct paired sources on a finite positive-coupling graph, let p be the cross-pair connection probability. Moving source i across an admissible incident edge e gives p_i^y−p=[Cov(n_e^(α(i)),1_E)−P(Π_i,e)]/m_i,e, m_i,e=J_eG(y,partner)/G(i,partner). Π requires exactly one quantum in the moved current, none in the other, and pivotality for the unchanged anchors. At most one such incident event occurs for each source, so Σ_eP(Π_i,e)≤p. The row identity has positive symmetric conductances but does not prove harmonicity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit/work/current-source-transport.md#finite-current-identity
+- research/critical-3d-ising-conformal-limit/work/current-source-transport.md#connection-response
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit/work/current-source-transport.md#review
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

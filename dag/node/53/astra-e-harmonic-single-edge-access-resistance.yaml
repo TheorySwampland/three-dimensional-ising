@@ -1,0 +1,21 @@
+id: astra-e-harmonic-single-edge-access-resistance
+kind: conclusion
+title: Single-edge cut mass is resistance-normalized and exact on forests
+claim: For an inserted edge e={i,j} between disconnected terminal components S,T, d_{e}=r_e/[R_S(A,i)+r_e+R_T(j,D)]. Consequently E[1_disW₁]=E[1_connected,A≠D Σ_{e∈B_sep}r_e/R_eff]≤θ−θ₀. Separating bridges receive total normalized mass at most one, irrespective of their count. On a forest, or whenever every nonzero terminal voltage drop is on a separating bridge, W₁ alone is exact. Larger cuts supply nonnegative missing mass on general networks.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#4-single-edge-term-effective-resistance-instead-of-bridge-multiplicity
+topic_list:
+- current
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#6-evidence
+  note: Independent connected level-cut and disconnected insertion calculations use rational Dirichlet/access solves and verify each cut cardinality. Checks include forced cycles, parallel edges, hidden components and zero-probability edges; the 4096-support cubic cell is conditional Bernoulli, while a separate physical-source calculation compares direct fourth moments.
+relation_list:
+- type: use
+  target_id: astra-e-harmonic-cut-positive-expansion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/harmonic-cut-expansion.md#4-single-edge-term-effective-resistance-instead-of-bridge-multiplicity
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

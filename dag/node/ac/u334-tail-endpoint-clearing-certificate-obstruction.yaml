@@ -1,0 +1,30 @@
+id: u334-tail-endpoint-clearing-certificate-obstruction
+kind: conclusion
+title: 正附件费用持续时，去 cap 的终端清除充分成本仍发散
+claim: 保留额外的实际 m_F≥m₀>0、同一固定 H 亏损塌缩族及原对数 L_R。RA 的正费用浓缩给真实平方 allocation 成本 κ_f≥c/[δ_R log²(e/δ_R)]；与 TE 的端点付款合用，改进后的去 cap 充分表达式仍满足 κ_f√δ_R log²(e/δ_R)≥cδ_R^(−1/2)→∞（报告式(13)）。旧 TCL 两个充分表达式亦分别有 δ_R^(−θ)/log(e/δ_R) 与 δ_R^(−2/3)log^(−1/3)(e/δ_R) 的发散下界，0<θ<1。仅优化这些整体矩预算，不能在上述前提下同时保留正费用质量并用这些充分表达式支付清除误差；这不证明真实 E[j_FD_S] 大，也不否定其趋零，因为清除量在费用支撑上没有正下界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-allocation-concentration-and-terminal-endpoint-2026-10-13.md#5-两稿合用后哪些充分成本平衡已被排除
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-allocation-concentration-and-terminal-endpoint-2026-10-13.md#审查与实际接收状态
+  note: 限定报告整合核对式(12)、(13)；RA 与 TE 的各自完整独审仍限于各自原稿，不增加新的整稿审票。
+relation_list:
+- type: use
+  target_id: u334-final-positive-fee-allocation-concentration
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-allocation-concentration-and-terminal-endpoint-2026-10-13.md#5-两稿合用后哪些充分成本平衡已被排除
+  note: 报告§5保留实际正质量与同一 H collapse 前提，使用式(9)的真实 κ_f 下界。
+- type: use
+  target_id: u334-final-terminal-clearing-endpoint
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-allocation-concentration-and-terminal-endpoint-2026-10-13.md#5-两稿合用后哪些充分成本平衡已被排除
+  note: 报告式(13)明确检验 TE 改进后的 cap-omitting 充分表达式；TE 上界本身保持有效。
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-allocation-concentration-and-terminal-endpoint-2026-10-13.md#4-原终端清除误差的端点改进
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-allocation-concentration-and-terminal-endpoint-2026-10-13.md#5-两稿合用后哪些充分成本平衡已被排除
+  note: 仅排除在同一 H collapse 族且 m_F≥m₀>0 时以 κ_f√δ log²(e/δ)→0 支付终端清除的整体矩充分路线；不排除真实清除趋零。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

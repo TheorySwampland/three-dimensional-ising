@@ -1,0 +1,27 @@
+id: base3-native-spectral-scaling
+kind: conclusion
+title: Lipschitz mass and pole-weight response
+claim: For the actual subcritical axis measure, let τ_β=2(cosh m_β−1) and Z_β=ν_β{τ_β}>0. On every [β₀,β_c], τ is Lipschitz with zero critical endpoint. Its almost-everywhere derivative satisfies 0≤−τ_β′≤(6+τ_β)Z_β, and 0≤τ_{β₁}−τ_{β₂}≤∫_{β₁}^{β₂}(6+τ_b)Z_b db for β₂≤β_c. The actual moving-pole weight bounds the rate at which the squared mass closes. For the actual axial mass m_β and canonical critical residue L_c=4πA_c, limsup_(β↑β_c)m_β²/(β_c−β)≤6L_c=24πA_c. The zero-amplitude branch therefore has m_β²=o(β_c−β); combining it with the explicitly adopted positive-amplitude homogeneous-window consequence proves the same conclusion without selecting A_c. Equivalently ξ_exp(β)√(β_c−β)→∞. This is a strict amplitude improvement, not existence of a length exponent or a proof that ν>1/2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-spectral-scaling.md#lipschitz-mass-and-pole-weight-response
+- research/critical-3d-ising-conformal-limit-3/work/native-spectral-scaling.md
+- research/critical-3d-ising-conformal-limit-3/work/native-spectral-scaling.md#completion-of-the-positive-amplitude-branch
+topic_list:
+- thermal
+relation_list:
+- type: use
+  target_id: base3-native-momentum-response-covariance
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-scaling.md#critical-residue-and-the-zero-amplitude-branch
+  note: 实际临界轴谱及弱极限。
+- type: use
+  target_id: base3-homogeneous-thermal-window
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-scaling.md#completion-of-the-positive-amplitude-branch
+  note: 仅用于 Ac>0 分支。
+- type: use
+  target_location: https://www.unige.ch/math/folks/velenik/papers/CIV04.pdf
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-spectral-scaling.md#actual-subcritical-pole
+  note: 原稿采用 Theorem 5.1 和 §5 的固定亚临界简单 pole；未输入临界一致 residue 估计。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,47 @@
+id: base2-plane-whole-contact-localization
+kind: conclusion
+title: Whole-plane contact localization
+claim: |-
+  Fix \(R=R_j\), \(x\in A_R^+\), \(y\in A_R^-\), and the original law \(P^{xy,0}\). Retain the entire component \(C_x\) in the positive support of the sourced and vacuum currents, including every attached vacuum path. For an integer \(L\ge8\), put
+  \[
+  \Pi_\infty=\{z:z_1=0\},\qquad
+  M_{R,L}=|C_x\cap\Pi_{LR}|,\qquad
+  M_{R,\infty}=|C_x\cap\Pi_\infty|.
+  \tag{31}
+  \]
+  The normalization remains \(a_R=(R+1)/\chi_R\), independent of \(L\). Finiteness of the last count follows from the proof below.
+
+  The last step is SQ14, with \(R\ge1\). Since both endpoints lie in \(\Lambda_{4R}\), every image separation in (32) has infinity norm at least \(2(LR+1)-8R\ge LR\). MMS and (34) bound each numerator by \(Ch_j/L\), while SQ15 gives \(G(x-y)\ge h_j\). Consequently, with \(\rho_L=\min\{1,C/L\}\),
+  \[
+  \boxed{
+  P^{xy,0}(C_x\not\subset\Lambda_{LR})\le\rho_L,\qquad
+  d_{\rm TV}\!\left(
+  \mathcal L(a_RM_{R,L}),\mathcal L(a_RM_{R,\infty})
+  \right)\le\rho_L.
+  }
+  \tag{35}
+  \]
+  The constant is uniform in \(j,x,y,L\). At fixed \(R,x,y\), sending \(L\) to infinity first proves that \(C_x\) is finite almost surely. Under the original common sample, the two counts agree whenever \(C_x\subset\Lambda_{LR}\), proving the second assertion. Total variation here is \(\sup_E|P(E)-Q(E)|\); it compares these two contact observables, without replacing the current experiment by a new free-box law.
+
+  Thus the patch error is uniform before any strength or threshold limit, and \(L\) may tend to infinity after the source-scale limit. This does not prove that \(a_RM_{R,\infty}\) stays away from zero in probability as \(R=R_j\to\infty\). In particular, decay of the limiting Laplace transform as \(\lambda\to\infty\), or of the small-positive-occupation tail as \(\varepsilon\downarrow0\), remains unproved.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#whole-plane-contact-localization
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md#whole-plane-localization-supplement-2026-10-07
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit/work/white-source-occupation.md#a-free-graph-current-screen
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#whole-plane-contact-localization
+  note: 采用完整 augmented component 的有限 reflected screen (7)–(10)。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md#whole-plane-contact-localization
+  note: 采用 SQ14–SQ15 的 χ_R 与端点协方差尺度比较。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

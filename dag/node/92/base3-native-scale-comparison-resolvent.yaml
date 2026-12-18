@@ -1,0 +1,18 @@
+id: base3-native-scale-comparison-resolvent
+kind: conclusion
+title: Finite-record inverse-covariance theorem
+claim: For finite D in the actual critical free state and a symmetric zero-diagonal matrix B with nonnegative off-diagonal entries, the genuine normalized heating tilt satisfies C_B^{−1}+B⪰C₀^{−1}. If C₀^{−1}−B≻0, then C_B⪯(C₀^{−1}−B)^{−1}. For cooling supported on native nearest-neighbor edges with 0≤B_uv≤β_c, C₀^{−1}+B≻0 and C_{−B}⪰(C₀^{−1}+B)^{−1}. These are matrix inequalities. The exact genuine finite-record flow is C_B^(−1)=C₀^(−1)−B+∫₀¹C_t^(−1)T_{t,D}C_t^(−1)dt, with T_{t,D} the positive principal restriction of the original fourth-matrix response. It does not assume that the marginal on D is itself a pair-Ising model.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md#finite-record-theorem
+- research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md#exact-inverse-response
+topic_list:
+- response
+relation_list:
+- type: use
+  target_id: u332-e-fourth-cumulant-psd
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md#native-inverse-covariance-comparison
+  note: 原稿开头明确采用 DSS 固定标记 pair 的第四累积量矩阵正性。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

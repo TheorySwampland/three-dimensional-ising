@@ -1,0 +1,25 @@
+id: u332-e-native-low-penalty-criterion
+kind: conclusion
+title: The low-block-penalty criterion for a positive native mean
+claim: In the prescribed infinite critical free cubic state with fixed nonzero nonnegative Schwartz f, E[N_R | a,b,K]=X_R and e^{−h}L_{R,h}≤X_R≤L_{R,h}+e^{−h}M_R (AF18). Along any prescribed unbounded sequence of real R, existence of fixed finite h with liminf_R E L_{R,h}/χ_R>0 (AF20) is equivalent to the missing positive native mean. The retained bound E M_R²≤C_fχ_R² then gives a positive native mass quantile (AF19). AF20 is not proved by this note.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affine-native-component-block-penalties.md#5-the-actual-annealed-inequality-which-remains
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-affine-native-component-block-penalties.md
+relation_list:
+- type: use
+  target_id: u332-e-affine-block-kernel
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affine-native-component-block-penalties.md#5-the-actual-annealed-inequality-which-remains
+  note: AF18 使用 AF3–AF8 的实际块连接核。
+- type: assume
+  target_id: u332-gap-native-low-penalty-mass
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affine-native-component-block-penalties.md#5-the-actual-annealed-inequality-which-remains
+  note: AF20 的低罚质量正下极限仍是缺失条件。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

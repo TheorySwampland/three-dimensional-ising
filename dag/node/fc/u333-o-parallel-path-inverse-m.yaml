@@ -1,0 +1,21 @@
+id: u333-o-parallel-path-inverse-m
+kind: conclusion
+title: Finite parallel-path Ising models have inverse-M covariance
+claim: Take finitely many simple x–y paths with nonempty disjoint interiors, no chords or edges between interiors, and an optional direct xy edge. For the finite free zero-field pair ferromagnet with arbitrary finite nonnegative couplings, PP’s certificate gives nonpositive off-diagonal entries of C^{-1}, and the same property for marginal covariances of that model. This includes K_{2,4} and arbitrarily many or longer paths. It does not cover general six-vertex graphs or marginals of arbitrary larger graphs; the cycle/separator mechanism is credited rather than claimed as a new general principle.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/parallel-path-ising-and-six-spin-sign-boundary.md#1-exact-model-and-bounded-conclusion
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-parallel-path-ising-and-six-spin-sign-boundary.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/five-vertex-pairwise-ising-inverse-m.md#3-the-cubic-parts-of-the-two-conditional-means-have-the-same-sign
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/parallel-path-ising-and-six-spin-sign-boundary.md#4-pay-the-complete-central-sum
+  note: PP11 explicitly uses P5.10’s three-sign factorization. This is not identified with the separately registered P5 final inverse-M theorem.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

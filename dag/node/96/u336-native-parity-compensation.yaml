@@ -1,0 +1,21 @@
+id: u336-native-parity-compensation
+kind: conclusion
+title: An exact two-source parity-compensation identity
+claim: For any even sets A,B in a finite free zero-field ferromagnetic graph, including overlapping, equal or empty sets, put m=g_A, n=g_B, k=g_{A△B}, D=k−mn and d=1+m²+n²+k². Then Cov(K_A,K_B)=[(m²+n²)/d]D+(d/4)Cov(K_A,K_B | η_A=η_B=+1) (NG6). The conditional event has probability d/4≥1/4; the identity retains its conditional covariance.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-native-compensation/native-four-site-global-compensation.md
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch34-native-compensation/independent-review.md
+relation_list:
+- type: use
+  target_id: u336-articulation-baseline
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch34-native-compensation/native-four-site-global-compensation.md
+  note: NG §1–2 明确使用 BG12 经条件投影的 elementary character identity；不把该旧恒等式作为新结论。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

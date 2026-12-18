@@ -1,0 +1,21 @@
+id: astra-e-one-edge-collision-pin-contrast-obstruction
+kind: conclusion
+title: A one-edge model defeats coefficient-one collision-to-pin transfer
+claim: For tanh K=1/2 and M=σ₀+σ₁ on one edge, V=3, δ=5/6 and Q({0})=Q({1})=1/4, Q({0,1})=1/2. Two independent Q components collide with probability7/8. Bernoulli-p collision-hit probability is9p/8−p²/4, while actual odd-minus-even pin contrast divided by V² is9p/8−7p²/24; the difference p²/24 is positive for every p>0 (15–17). This rejects coefficient-one lower transfer, not smaller constants, additive error, binary-noise or critical-model-specific comparisons.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#4-a-one-edge-guard-at-every-positive-pin-density
+topic_list:
+- obstruction
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-source-cluster-collision.md
+relation_list:
+- type: rule_out
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#3-the-physical-fourth-defect-is-a-different-event-and-an-exact-deletion-loss
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md#4-a-one-edge-guard-at-every-positive-pin-density
+  note: Excludes coefficient-one identification of augmented collision hit with physical pin contrast.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

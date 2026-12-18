@@ -1,0 +1,20 @@
+id: u333-fa-finite-covariance-row-pruning
+kind: conclusion
+title: Finite covariance-row pruning with exact posterior and record budgets
+claim: For a finite zero-field pair-ferromagnetic law, independent mask B, symmetric nonnegative K≥G with K_ii=1, and T={i∈B:Y_i≤q}, let m=max EY_i<q and v=max Var(Y_i). Every retained marginal has influence rows and columns ≤q and complete one-spin probabilities in [(1−q)/2,(1+q)/2], including further pins within T. For signed linear X, CR11–13 give E|M_B−M_T|²≤vS_X/(q−m)² and S_X≤Var(X_abs)‖Π^{1/2}GΠ^{1/2}‖. CR16 gives E|Σ_{i∈B∖T}a_iσ_i|²≤(1+q)vΣ_iπ_ia_i²/(q−m)² for deterministic a_i. Retained flags need not be independent.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#3-full-posterior-loss-and-its-exact-covariance-budget
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#1-finite-setting-and-a-mask-dependent-retained-set
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#2-actual-marginal-contraction-for-every-mask
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md#4-deleted-linear-records-a-direct-second-moment-estimate
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-covariance-row-pruning.md
+  note: CR1–CR30 v2; CR8 additional pins are restricted to T.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

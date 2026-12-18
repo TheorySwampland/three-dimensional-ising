@@ -1,0 +1,22 @@
+id: u336-conditional-cavity-gaussian-vector
+kind: conclusion
+title: Conditional finite-dimensional Gaussian stability
+claim: CS13 is an implication under a hypothetical collapse family. Take any sequence R_n tending to infinity with delta_Rn tending to zero, finite holes K_n, finite nonnegative T_n, uniformly bounded normalized fields s_n >= 0, nonnegative detector profiles with fixed Gaussian envelope constants, and zero-field covariance matrices Sigma_n tending to Sigma_*. Under the actual normalized spin tilt s_n T_n/sqrt(Q_n), the centered detector vector converges to N(0,Sigma_*), and every polynomial mixed moment converges, including when Sigma_* is singular. Signed profiles require convergence of the enlarged covariance matrix of their positive and negative parts. No S'-tightness, all-Schwartz quantifier, pure-power amplitude or base covariance convergence is supplied; a random covariance mixture cannot be silently replaced by deterministic Sigma_*.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md
+topic_list:
+- response
+verification:
+  status: self_check
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch42-covariance-check.json
+  note: Author proof audit; independent nonauthor review pending. Finite-dimensional logarithmic moment-generating comparisons are separate high-precision diagnostics, not interval certificates.
+relation_list:
+- type: use
+  target_id: u336-positive-cavity-covariance-stability
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md
+  note: CS11对positive-orthant log-MGF积分CS2，配合DSS全实向量subGaussian控制识别极限。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

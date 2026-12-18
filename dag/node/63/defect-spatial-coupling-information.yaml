@@ -1,0 +1,30 @@
+id: defect-spatial-coupling-information
+kind: conclusion
+title: Quadratic information budget for a spatial coupling change
+claim: |-
+  For two deterministic zero-field coupling fields with |κ_e⁰|,|κ_e¹|≤βc, let μ₀,μ₁ be their canonical Gibbs laws and d_e=κ_e¹−κ_e⁰. Define 𝒬(d)=∑e d_e²+2K²∑e≠f |d_e d_f|/[1+dist∞(e,f)]², with the second sum ordered. If d has finite support, D(μ₁‖μ₀),D(μ₀‖μ₁)≤𝒬(d)/2 and the Hellinger affinity satisfies 𝒜(μ₀,μ₁)≥exp[−𝒬(d)/8]. The variance bound Varμκ(∑e a_eσ_e)≤𝒬(a) holds for every finitely supported real coefficient field a and |κ_e|≤βc.
+
+  For the canonical full laws, Q(d)<∞ implies μ₀∼μ₁, while S(d)=Σ_ed_e²=∞ implies μ₀⊥μ₁. In fact each directed entropy is at least c_fe S(d)/162 and affinity is at most exp[−c_fe S(d)/648]. The region S(d)<∞=Q(d) remains undecided by this theorem.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md#coupling-field-and-quadratic-budget
+- research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md#general-finite-energy-separation
+- research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md#infinite-quadratic-budget-change
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/bulk-coupling-information-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md
+  note: 采用 signed energy crossing-product 上界控制二次费用。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/bulk-coupling-information.md
+  note: canonical signed law 存在唯一。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

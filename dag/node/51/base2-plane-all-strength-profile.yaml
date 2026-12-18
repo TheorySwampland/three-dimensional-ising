@@ -1,0 +1,57 @@
+id: base2-plane-all-strength-profile
+kind: conclusion
+title: All-strength profile convergence
+claim: |-
+  Use (10) and (21) in (31), first with fixed \(T\). Taking the defect limit and then \(T\to\infty\) proves the all-strength profile convergence. The bracket admits a quantitative bound: in the ordered finite-box interpretation of the main text, \(E Q_\infty^f\le CT\delta_R^{1/3}+1/T\). Choose the finite \(T=\delta_R^{-1/6}\) at each original radius, before taking its outer-box limit. This gives
+  \[
+  \boxed{
+  E\sup_{t\ge0}\|f_t-\overline f_t\|_2^2\longrightarrow0,\qquad
+  E Q_\infty^f\le C\delta_R^{1/6},\qquad
+  E\sup_{t\ge0}\|N_t\|_2^2\le C\delta_R^{1/6}.
+  }
+  \tag{32}
+  \]
+
+  The same conclusions hold for the plane observing source \(p=\mathbf1_{\Pi_R}\). Denote its normalized profile and martingale by \(f^p,N^p\), its original variance by \(V_p\), and its defect by \(\delta_p\); define \(E_T^p,Q_T^{f^p}\) by replacing \(f\) with \(f^p\) above. Indeed, with \(h=p/\sqrt{aV_p}\),
+  \[
+  f_t^p=K_th,\qquad \overline f_t^p=\overline K_th,\qquad
+  \|h\|_\infty\le C/R.
+  \]
+  Equation (19) supplies its fixed-horizon profile convergence, and (30)--(31) hold unchanged for this source. The plane version of (10) and (12) give
+
+  Optimize at the finite \(T=\delta_p^{-1/6}\). The spatial estimates in this display have the same ordered finite-box meaning as (10). The plane profile converges uniformly over all strengths, and its bracket and martingale have the displayed rates.
+
+  This additionally makes the tested-matrix convergence (19) uniform over all strengths. For any deterministic \(h_R\) with \(\|h_R\|_\infty\le B/R\), entrywise positivity and \(aV_p\le CR^2\) give
+  \[
+  |K_th_R|\le(B/R)K_tp\le C B f_t^p,\qquad
+  \|\overline K_th_R\|_2\le\|h_R\|_2/t\le C B/t.
+  \]
+  Combine these bounds on \(t\ge T\) with the plane version of (30)--(31). The expected squared tail difference is at most \(C_B(E_T^p+T^{-1}+T^{-2})\). Equation (19) handles the fixed head. Therefore
+  \[
+  \boxed{E\sup_{t\ge0}\|(K_t-\overline K_t)h_R\|_2^2\longrightarrow0.}
+  \tag{34}
+  \]
+  This tests a prescribed deterministic vector sequence; it is not operator-norm convergence.
+
+  The all-strength conclusions control unweighted profiles, brackets and martingales only. They do not bound the integral of the profile error over the infinite strength axis and do not identify all-strength loss or posterior convergence.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#all-strength-profile-supplement-2026-10-07
+topic_list:
+- deletion
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow-review.md#supplement-review-2026-10-07
+relation_list:
+- type: use
+  target_id: base2-plane-deterministic-covariance-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#all-strength-profile-supplement-2026-10-07
+  note: fixed-horizon head 与 Schur tail 结合。
+- type: use
+  target_id: base2-plane-full-profile-bracket
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-covariance-flow.md#all-strength-profile-supplement-2026-10-07
+  note: 用线性 T 的 head bracket 优化 T=δ^(−1/6)。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

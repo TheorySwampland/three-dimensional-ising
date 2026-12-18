@@ -1,0 +1,25 @@
+id: u337-membership-unique-cavity-continuity
+kind: conclusion
+title: Continuity at every exterior with unique cavity kernels
+claim: If both cavity zero-field specifications are unique at exterior eta, Gamma_B is continuous there, even along exteriors whose hidden specifications are nonunique. Finite local exponent tilts give bijections of Gibbs-state sets, so finite vertex deletion or insertion preserves the relevant uniqueness. The set G where both full active specifications are unique is Borel, invariant under finite membership changes, and has rho(G)=1. This proves continuity at every exterior arising from G without asserting G is the full space or identifying every discontinuity.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#9-continuity-at-every-exterior-with-unique-cavity-sign-kernels
+topic_list:
+- boundary
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-disagreement-specification.md
+relation_list:
+- type: use
+  target_id: u337-physical-membership-specification
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#9-continuity-at-every-exterior-with-unique-cavity-sign-kernels
+  note: 全外部 canonical free kernels 与有限插入正分母。
+- type: use
+  target_id: u337-agreement-sector-completion
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-specification.md#9-continuity-at-every-exterior-with-unique-cavity-sign-kernels
+  note: 原实际律下两 sector 唯一，供给 G 的全概率。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

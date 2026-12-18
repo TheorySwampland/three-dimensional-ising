@@ -1,0 +1,24 @@
+id: u336-hidden-mark-current-fk-output
+kind: conclusion
+title: 原电流的隐藏标记 FK 输出密度
+claim: 给原 sourced-plus-vacuum 电流着色并按原稿 Bernoulli 核增广，有限图上联合有序标记与 q,Ω 的律为 wi wj 1{i↔j in Ω} B/C。隐藏标记后为 ρB，ρ=C⁻¹ΣD W_D²；固定标记符号为 ρ±B。所有重复标记、孤点和原耦合保留，包含 FK 分量可严格大于原标记电流分量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#3-exact-marked-fk-output
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md
+relation_list:
+- type: use
+  target_id: u336-current-color-source
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#1-finite-physical-measures-and-notation
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#2-the-credited-single-current-augmentation
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md#3-exact-marked-fk-output
+  note: 原稿采用有源电流 Bernoulli/FK 增广的已信用恒等式。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

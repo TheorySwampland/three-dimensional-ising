@@ -1,0 +1,25 @@
+id: u336-whole-pool-fixed-corridor-upper
+kind: conclusion
+title: fixed corridor 上全池 nonlinear prediction 与可见尾门
+claim: JP7–9：固定原 IRM corridor、任意实际 pre-color 0≤j≤ξ、任意有限强度 α，全池最优预测 energy≤C_D,κ α² s^κ[1+log(A/s)]^(2−κ)，0<κ<1/2，s=原四阶 deficit+原 colored-field 方差；所有 bounded pool 测试响应受对应平方根界。可见池质量门 X≤L 给 exact split 和任意固定多项式尾损失。JP20–21：s→0强制归一化响应/energy消失；若 deficit→0而同族有正 scaled signal liminf，则 colored variance 有正 liminf。未供应这些正量。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-joint-pool/fixed-corridor-whole-pool-prediction.md
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch35-joint-pool/independent-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-joint-pool/fixed-corridor-whole-pool-prediction.md
+  note: JP4 采用 CMU7 固定 corridor 的所有固定阶 mixed moment，likelihood exponent严格<2。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/whole-pool-optimal-prediction-at-finite-density-cost.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch35-joint-pool/fixed-corridor-whole-pool-prediction.md
+  note: JP6–7 采用 LQE5 的 finite-density whole-pool prediction 与明确 cutoff 常数。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

@@ -1,0 +1,21 @@
+id: u339-binary-edge-fourth-gain
+kind: conclusion
+title: 单边有限增量的精确四阶增益
+claim: 任意有限铁磁图单边增耦 s≥0，α=tanh s/[1+tanh s E_-(σ_uσ_v)]，ΔD=α∂_J D_-+3(ΔV)²，∂_J D_-≥0。多边路径精确求和保留非负 clock 响应和3Σ(ΔV_k)²；混合四源亦有配对增量乘积下界。每一步均为实际法则，允许同一边复现。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/multi-terminal.md#2-one-physical-edge-at-arbitrary-finite-strength
+topic_list:
+- response
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-multi-terminal.md
+relation_list:
+- type: use
+  target_id: u339-fourth-order-variance-transfer
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/multi-terminal.md#2-one-physical-edge-at-arbitrary-finite-strength
+  note: 原稿明确采用的前项或来源。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

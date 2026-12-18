@@ -1,0 +1,21 @@
+id: u3310-adaptive-protected-pattern-ratio
+kind: conclusion
+title: One event controls every admitted obstacle-adaptive window
+claim: Let Y_J count occupied sites and X_J^B occupied sites whose translated pattern B is vacant, with d_B=γ[cap_g(B∪{0})−cap_g(B)]. For the ordinary obstacle law at u=α/R and a fixed finite protected pattern B with cap_g(B∪{0})−cap_g(B)>0, the maximum of |X_J^B/Y_J−d_B| over all axis-aligned rectangles Q_{δR}⊂J⊂Q_{TR} tends to zero in probability conditional on a hit of the fixed inner cube. Centered cubes and balls have the corresponding common-inner-ball version. Every measurable admissible window choice and fixed finite pattern family inherits the statement; protected counts simultaneously exceed R^r for each r<2.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/adaptive-protected-windows.md#1-actual-law-admissible-windows-and-the-main-theorem
+topic_list:
+- obstruction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch36-adaptive-protected-windows-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/protected-obstacle-patterns.md
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/adaptive-protected-windows.md#2-exact-pop-inputs-and-a-coefficient-variance-bound
+  note: The exact POP35 centered covariance, mean, capacity and positive-small-trace bounds are the direct inputs.
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

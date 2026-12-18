@@ -1,0 +1,29 @@
+id: defect-stopping-loss-occupation
+kind: conclusion
+title: 原停止删除损失的两根占用上界
+claim: 原四个固定分离平滑源的完整查询记录，平均 singleton 删除损失≤2 active skeleton 边概率≤2ν({x,y}⊂K)；查询零边必须在精确保留损失分解中取负贡献。原点占用给远程逆平方界 8K*² min(1,[m_R(1+d)]^-2)，不等于较大 prediction-cost 的逆平方界。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/stopping-loss-occupation.md#original-law-and-singleton-score
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/stopping-loss-occupation-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-loss-occupation.md#original-law-and-singleton-score
+  note: 原记录与 skeleton 耦合和精确得分。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-loss-occupation.md#original-law-and-singleton-score
+  note: 空间 point-occupation 输入。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/queried-edge-cost-refund.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/stopping-loss-occupation.md#original-law-and-singleton-score
+  note: 查询/保留成本精确拆分。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

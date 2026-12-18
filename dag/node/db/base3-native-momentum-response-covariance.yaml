@@ -1,0 +1,25 @@
+id: base3-native-momentum-response-covariance
+kind: conclusion
+title: Native momentum response and Coulomb-scale covariance limit
+claim: For the prescribed critical free nearest-neighbor Ising model, there is A_c∈[0,∞) such that |x|₂G(x)→A_c uniformly in lattice direction. For every real Schwartz pair f,g, the classical covariance N^{−5}∑G(x−y)f(x/N)g(y/N) converges to A_c∬f(u)g(v)/|u−v|₂ du dv. The actual critical momentum axis has a positive Stieltjes extension S_c, with L_c=lim_{λ↓0}λS_c(λ) and A_c=L_c/(4π). The zero value is allowed.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md
+topic_list:
+- moment
+relation_list:
+- type: use
+  target_id: base3-native-scale-comparison-thermal-flow
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md#input-and-distinction-from-prior-work
+  note: 原热逆流支付逐点临界 Fourier 代表。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md#adopted-statement
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md#input-and-distinction-from-prior-work
+  note: 明确采用 susceptibility 归一化 covariance tangent 的径向性；未重新认证。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md#positive-transfer-in-the-actual-state
+  evidence_location: research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md#input-and-distinction-from-prior-work
+  note: 正 site/bond transfer 给轴谱。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

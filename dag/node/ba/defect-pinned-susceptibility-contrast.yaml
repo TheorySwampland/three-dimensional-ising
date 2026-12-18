@@ -1,0 +1,25 @@
+id: defect-pinned-susceptibility-contrast
+kind: conclusion
+title: 有限 physical pinning 的绝对行 covariance contrast
+claim: 任意 critically dominated signed 背景、plane 上 k 个任意固定 physical spins 和任意 pattern，Σ_{i,j}|Cov(X_i,X_j|pattern)−Cov(X_i,X_j)|≤C_k=O(k^{18/5})，并有统一绝对尾趋零。有限 free volume 与 canonical state 都成立；推 homogeneous pattern C² 和 finite-source length 一致的 conditional susceptibility transport。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/work/pinned-susceptibility-contrast.md#statement-and-constant
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/pinned-susceptibility-contrast-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-pattern-line-transfer.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-susceptibility-contrast.md#statement-and-constant
+  note: 使用 ghost-pinning 和 finite observation likelihood estimates。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/signed-spatial-third-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/work/pinned-susceptibility-contrast.md#statement-and-constant
+  note: 使用已建立的 third-response 及 augmented reference comparison。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

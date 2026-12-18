@@ -1,0 +1,25 @@
+id: defect-symmetric-bundle-response-source-improvement
+kind: conclusion
+title: 向量奇对称改善 source 误差和 weak-source 窗口
+claim: 原固定向量的全局半转使所有奇联合累积量为零，故 contact source 的实 log Gaussian 误差改善为 O(a^(2/3)[1+log(1/a)]^(2/3))；raw source t_a 的 contact 减除在 |t_a|^(4/3)log^(2/3)=o(a) 下等于 −Q_a/2+o(1)。每固定幂 t_a=a^p,p>3/4可用；不是第四 cumulant 渐近或任意复 log 速率。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response.md#odd-symmetry-and-the-vector-application
+topic_list:
+- defect
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response-review.md
+relation_list:
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-joint-contact.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response.md#odd-symmetry-and-the-vector-application
+  note: 固定原向量 normalization 与 exact compensated symmetry。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-defect/work/vector-contact-response.md
+  evidence_location: research/critical-3d-ising-conformal-limit-defect/msg/symmetric-bundle-response.md#odd-symmetry-and-the-vector-application
+  note: variance localization 与原 contact defect。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

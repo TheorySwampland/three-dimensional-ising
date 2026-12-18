@@ -1,0 +1,26 @@
+id: u336-ho-critical-hard-grid
+kind: conclusion
+title: 原临界窗口内线性数目硬观察仍只捕获消失比例
+claim: HO31–39：原完整 Gaussian 源在每充分大实 R 上有 N_R≈R 个确定性 lattice 观察点、间距≈R²ᐟ³，满足 HO 几何条件。全部硬观察 J_R=O(R⁻¹)，J_R/δ_R=O(m_R²)→0；后一个相对界适用于所有具有统一 HO 常数的几何与方差保留普通自由域。
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-posterior-off-diagonal.md#8-an-actual-critical-window-with-order-r-hard-sites
+topic_list:
+- prediction
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch16-review-posterior-off-diagonal.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-ho-separated-posterior
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-posterior-off-diagonal.md
+  note: §8 将明确 grid 的 IR 预算代入完整后验定理。
+- type: use
+  target_id: u336-lc-magnetization-modulus
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-posterior-off-diagonal.md
+  note: HO32、HO39 使用原磁化亏损下界比较 J/δ。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

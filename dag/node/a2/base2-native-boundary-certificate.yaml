@@ -1,0 +1,90 @@
+id: base2-native-boundary-certificate
+kind: conclusion
+title: Finite physical experiment and boundary certificate
+claim: |-
+  Let \(H\) be a finite free zero-field ferromagnetic graph, with a common positive coupling \(\beta\) on its edges, and put \(t=\tanh\beta\). Zero-coupling edges may be omitted. Write
+
+  \[
+   Z_U=\sum_{\partial n=\varnothing}w_U(n),
+   \qquad
+   w_U(n)=\prod_{e\in E(U)}\frac{\beta^{n_e}}{n_e!},
+   \qquad
+   G_U(x,y)=\langle\sigma_x\sigma_y\rangle_U.
+  \]
+
+  For fixed nonzero \(w\ge0\), define
+
+  \[
+   M_w=\sum_xw_x\sigma_x,\qquad
+   V=\langle M_w^2\rangle_H,\qquad
+   \delta=\frac{3V^2-\langle M_w^4\rangle_H}{2V^2}.
+   \tag{2}
+  \]
+
+  Choose two ordered endpoint pairs independently, each with probability \(w_aw_bG_H(a,b)/V\), and draw their independent sourced currents \(n^{(1)},n^{(2)}\). Repeated marks cancel in the boundary but remain marked. The standard fourth-Ursell switching identity says that \(\delta\) is the probability that the two marked source pairs meet in the positive support of \(n^{(1)}+n^{(2)}\). This is the physical experiment in [native pairing](native-pairing.md); no extra sourceless current is added to that experiment.
+
+  Condition on a positive-probability complete native record of the first current, whose marked odd-edge component has vertex set \(S\). Set
+
+  \[
+   D=H\setminus S,\qquad
+   V_D=\left\langle\left(\sum_{x\in D}w_x\sigma_x\right)^2\right\rangle_D,
+   \qquad
+   F_D(x)=\sum_{a\in D}w_aG_D(a,x).
+  \]
+
+  Let \(\rho(S)\) be the conditional physical meeting probability. The conditional exterior law depends on \(S\): the first current on \(D\) is sourceless, its crossing counts to \(S\) are independent even Poisson counts, and the second current retains its original \(H\)-source mixture. The fixed native component already connects both first marks. Consequently,
+
+  \[
+   \mathbb E_{Q_w^{\rm native}}\rho(S)=\delta.
+   \tag{3}
+  \]
+
+  Define \(\Gamma_S=\{x\in D:x\sim S\}\), the loss \(\ell(S)=1-V_D/V\), and the nonnegative quadratic boundary quotient
+
+  \[
+   \mathcal C_D(w;\Gamma_S)=
+   \sup_{\substack{c\ge0,\ c\ne0\\
+                    \operatorname{supp}c\subseteq\Gamma_S}}
+   \frac{\left(\sum_xc_xF_D(x)\right)^2}
+        {\sum_{x,y}c_xc_yG_D(x,y)}.
+   \tag{4}
+  \]
+
+  The supremum is zero for an empty boundary. For nonzero nonnegative \(c\), its denominator is positive because \(G_D(x,x)=1\) and all entries are nonnegative. This is an explicitly constrained quadratic quotient; no pointwise-potential capacity or inverse-matrix identification is used. Cauchy–Schwarz in the Ising spin space gives \(\mathcal C_D\le V_D\).
+
+  The finite physical certificate is
+
+  \[
+   \boxed{
+   \rho(S)\ge
+   \ell(S)+\frac{t^2}{2V}\mathcal C_D(w;\Gamma_S).
+   }
+   \tag{5}
+  \]
+
+  If \(V_D=0\), the source has no positive weight in \(D\); the second source marks lie in \(S\), so \(\rho(S)=\ell(S)=1\), and the quotient is zero. The proof below therefore assumes \(V_D>0\).
+
+  The exact nonmeeting source-transfer identity retains the surviving variance factor V_D/V. Averaging the conditional meeting probability still gives the original physical δ; it does not replace that average by a newly normalized deleted-source experiment.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#finite-physical-experiment
+- research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#source-transfer-on-nonmeeting
+- research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#boundary-hitting-in-the-actual-deleted-graph
+topic_list:
+- current
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction-review.md
+relation_list:
+- type: use
+  target_id: base2-decoration-upper
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#complete-component-comparison
+  note: 采用偶配分函数顶点 log-supermodularity；并非采用击中上界的结论。
+- type: use
+  target_location: research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md#native-second-moment
+  evidence_location: research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md#boundary-hitting-in-the-actual-deleted-graph
+  note: 只用其既有同域增广单访/双访输入。
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'

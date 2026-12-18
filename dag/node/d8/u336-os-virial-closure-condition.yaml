@@ -1,0 +1,25 @@
+id: u336-os-virial-closure-condition
+kind: conclusion
+title: The additional OS closure obligation for a virial application
+claim: Let W_a(h) be an independently constructed actual candidate with intended dimension-two normalization and separately justified current/Ward role. Suppose its positive-side star approximants satisfy the uniform source budget OS39 at every fixed cutoff n, and lim_{n→∞}limsup_{a→0}sup_h‖W_a(h)−S_{a,n}(h)‖_{θ_a}=0 in the same reflected norm (OS40). Then sup_h‖W_a(h)‖_{θ_a}→0, and all pairings against lattice OS vectors of norm at most one vanish uniformly. An estimate for the fixed star alone does not show an actual conformal-breaking insertion belongs to that sector.
+source_location_list:
+- research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md#6-the-exact-additional-closure-obligation-for-a-virial-application
+topic_list:
+- ward
+verification:
+  status: independent_review
+  record_location_list:
+  - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch22-review-finite-star-os.md
+  note: 复核覆盖该稿完整正文。
+relation_list:
+- type: use
+  target_id: u336-os-star-null-budget
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md
+  note: Theorem 4 使用 OS17 与三角不等式。
+- type: assume
+  target_id: u336-actual-virial-star-closure-gap
+  evidence_location: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch22-finite-star-os-bridge.md#6-the-exact-additional-closure-obligation-for-a-virial-application
+extraction:
+  method: legacy_import
+  model: gpt-6-astra
+  extracted_at: '2026-10-26T15:10:00+08:00'
