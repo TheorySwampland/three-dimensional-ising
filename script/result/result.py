@@ -34,11 +34,10 @@ Commands:
                       commits; result/COVERAGE.out.md, the coverage of each source and unit; and result/result.json.
                       --dry-run only prints what would change.
     status            Print the counts of the three layers and the time of the index.
-    packet --unit U   Cut the next packet of unit U for semantic extraction: the result sections of the documents its
-                      entry links to, at most the document and item limits of config/result.yaml, leaving out
-                      documents that records already cite or earlier packets covered. Writes result/packet/<name>.md.
-    run <packet>      Run one packet with codex exec, read-only and without subagents, in the account home, model and
-                      effort of config/result.yaml, then ingest its output. One packet at a time.
+    packet --unit U   Cut the next packet, looking at linked sources first and then unlinked Markdown in work/.
+                      Use --whole for one input item per document. Writes result/packet/<name>.md and .json.
+    run <packet>      Run one packet with codex exec, read-only and without subagents, then ingest its output.
+                      Inherit CODEX_HOME and use the model and effort from config/result.yaml. One packet at a time.
     ingest <packet>   Turn the JSON output of a packet into records of result/record/<unit>.yaml, keeping IDs unique,
                       and log the packet with its dispositions and token use in result/packet/ledger.jsonl. When
                       that file names another extractor, the records go to result/record/<unit>-<model>.yaml.
@@ -46,7 +45,6 @@ Commands:
 
 import argparse
 import datetime
-import os
 import time
 import difflib
 import hashlib
@@ -316,6 +314,7 @@ def command_query(argument):
             if all(w in text for w in words):
                 out.append({"layer": "record", "id": record["id"], "flag": label(record), "title": record["title"],
                             "claim": record["claim"], "condition": record.get("condition") or "",
+                            "scope": record.get("scope") or "",
                             "location": record.get("source_location_list") or []})
     narrow = argument.status or argument.topic
     db = connect() if argument.layer != "record" else None
@@ -344,9 +343,12 @@ def command_query(argument):
         flag = " · ".join(str(f) for f in item["flag"] if f)
         print(f"[{item['layer']} · {flag}]" + (f" {item['id']} —" if item["id"] else "") + f" {item['title']}")
         if item["claim"]:
-            print(f"    {item['claim'][:300]}")
+            claim = item["claim"] if item["layer"] == "record" else item["claim"][:300]
+            print(f"    {claim}")
         if item.get("condition"):
-            print(f"    条件：{item['condition'][:200]}")
+            print(f"    条件：{item['condition']}")
+        if item.get("scope"):
+            print(f"    范围：{item['scope']}")
         for location in item["location"][:3]:
             print(f"    {location}")
     total = Counter(item["layer"] for item in out)
@@ -613,7 +615,8 @@ def coverage(records):
     document = {key: (source, unit, b) for key, source, unit, b in
                 db.execute("SELECT key, source, unit, blob FROM document")}
     count = dict(db.execute("SELECT key, count(*) FROM entry GROUP BY key"))
-    cited, stale = defaultdict(set), Counter()
+    cited, stale = defaultdict(set), defaultdict(set)
+    record_file = {record["id"]: name for name, _, record in records}
     for name, head, record in records:
         for location in record.get("source_location_list") or []:
             p = parse(location)
@@ -621,23 +624,25 @@ def coverage(records):
             if key in document:
                 cited[key].add(record["id"])
                 if p["blob"] and not document[key][2].startswith(p["blob"]):
-                    stale[document[key][:2]] += 1
+                    stale[document[key][:2]].add(record["id"])
     out = ["# Coverage", "",
            "<!-- 由 script/result/result.py build 生成，勿直接修改。 -->", "",
-           "按来源与研究单元统计：原文份数、可定位条目数（Markdown 标题、带标签的 TeX 定理、Lean 定理声明）、"
-           "提炼记录数、被记录引用的原文份数、旧版 Finding DAG 处理过的原文份数，以及原文在提炼后改过的记录数。"
-           "未被引用的原文只在原文索引中可查；收录目录不等于覆盖。", ""]
+           "点击“记录”列的数字可读相应分表。记录分散在多份文件时，括号中按文件列出各自的条数。"
+           "每个单元内，同一条记录只计一次。引用多个单元的记录会在各单元分别计入。", "",
+           "“条目”包括原文中的 Markdown 标题、带标签的 TeX 定理和 Lean 定理声明。"
+           "“原文已改”给出提炼后原文有变动的记录数。未被引用的原文仍可按标题查询。", ""]
     for source in CONFIG["source_list"]:
         docs = {k: v for k, v in document.items() if v[0] == source["name"]}
         if not docs:
             continue
         units = sorted({v[1] for v in docs.values()})
         by_unit = {u: [k for k, v in docs.items() if v[1] == u] for u in units}
-        records_of = {u: len({i for k in by_unit[u] for i in cited.get(k, ())}) for u in units}
+        records_of = {u: {i for k in by_unit[u] for i in cited.get(k, ())} for u in units}
+        unique = set().union(*records_of.values())
         legacy_docs = sum(1 for k in docs if k in old)
         out += [f"## {source['title']}", "",
                 f"`{source['repository']}/{source['root']}`：{len(units)} 个单元，{len(docs)} 份原文，"
-                f"{sum(count.get(k, 0) for k in docs)} 个可定位条目，{sum(records_of.values())} 条记录；"
+                f"{sum(count.get(k, 0) for k in docs)} 个可定位条目，{len(unique)} 条记录；"
                 f"{sum(1 for u in units if not records_of[u])} 个单元尚无记录"
                 + (f"；旧版 Finding DAG 处理过其中 {legacy_docs} 份，其余 {len(docs) - legacy_docs} 份只在原文索引中"
                    if legacy_docs else "") + "。", "",
@@ -645,9 +650,13 @@ def coverage(records):
                 "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
         for unit in units:
             keys = by_unit[unit]
-            out.append(f"| `{unit}` | {len(keys)} | {sum(count.get(k, 0) for k in keys)} | {records_of[unit]} | "
+            groups = Counter(record_file[i] for i in records_of[unit])
+            links = [f"[{groups[file]}](record/{file})" for file in sorted(groups)]
+            total = str(len(records_of[unit]))
+            cell = total + "（" + "、".join(links) + "）" if len(links) > 1 else "".join(links) or total
+            out.append(f"| `{unit}` | {len(keys)} | {sum(count.get(k, 0) for k in keys)} | {cell} | "
                        f"{sum(1 for k in keys if cited.get(k))} | {sum(1 for k in keys if k in old)} | "
-                       f"{stale[source['name'], unit]} |")
+                       f"{len(stale[source['name'], unit])} |")
         out.append("")
     kinds = Counter(k for (k,) in db.execute("SELECT kind FROM legacy"))
     out += [f"## {legacy['title']}", "",
@@ -821,6 +830,44 @@ def pending(items, version, handled, place, cited):
     return out
 
 
+def packet_paths(entry):
+    """Linked papers first, followed by the remaining local work, never a different attempt."""
+    root = entry.parent.resolve()
+    order = {}
+    skip = set(CONFIG["exclude"])
+
+    def include(path):
+        path = path.resolve()
+        if not path.is_relative_to(root) or not path.is_file() or path in order:
+            return False
+        rel = path.relative_to(root)
+        if skip.intersection(rel.parts):
+            return False
+        order[path] = rel.as_posix()
+        return True
+
+    def follow(document, depth):
+        for target in re.findall(r"\]\(([^)#\s]+\.md)(?:#[^)]*)?\)", document.read_text(errors="replace")):
+            path = document.parent / target
+            if include(path) and depth and path.name in ("result.md", "INDEX.md", "REFERENCE.md", "README.md"):
+                follow(path, depth - 1)
+
+    follow(entry, 1)
+    for path in sorted((root / "work").rglob("*.md")):
+        include(path)
+    include(entry)
+    return list(order.values())
+
+
+def whole_item(location, text):
+    """Use the document title if it spans the document, or an explicit line range."""
+    heads = entries(Path("paper.md"), text)
+    lines = text.splitlines()
+    h1 = [h for h in heads if lines[h[2] - 1].startswith("# ")]
+    anchor = h1[0][0] if len(h1) == 1 and h1[0][2] == 1 else None
+    return Item(f"{location}#{anchor or ('L1-L' + str(len(lines)))}", text, None)
+
+
 def command_packet(argument):
     repository, root = unit_root(argument.unit)
     base = REPOSITORY[repository]
@@ -828,36 +875,24 @@ def command_packet(argument):
     if entry is None:
         raise SystemExit(f"{argument.unit}: no entry document")
     handled, place, cited = state()
-    order = []
-
-    def follow(document, depth):
-        """Documents of the unit that a document links to; index pages are followed one level further."""
-        for target in re.findall(r"\]\(([^)#\s]+\.md)(?:#[^)]*)?\)", document.read_text(errors="replace")):
-            path = (document.parent / target).resolve()
-            try:
-                relative = path.relative_to((base / root).resolve())
-            except ValueError:
-                continue
-            key = f"{root}/{relative.as_posix()}"
-            if path.is_file() and key not in order:
-                order.append(key)
-                if depth and path.name in ("result.md", "INDEX.md", "REFERENCE.md", "README.md"):
-                    follow(path, depth - 1)
-
-    if argument.document:
-        order = [f"{root}/{d}" for d in argument.document]  # documents chosen by the coordinator, in this order
-    else:
-        follow(entry, 1)
-        order.append(f"{root}/{entry.name}")
+    order = list(dict.fromkeys(argument.document)) if argument.document else packet_paths(entry)
     limit = min(argument.item or EXTRACTION["item"], EXTRACTION["item"])
     items, documents, version = [], [], {}
-    for key in order:
+    for relative in order:
+        key = f"{root}/{relative}"
         file = base / key
+        if not file.resolve().is_relative_to((base / root).resolve()):
+            raise SystemExit(f"document outside unit: {relative}")
         data = file.read_bytes()
         text = data.decode("utf-8", "replace")
-        if navigation(text):
+        if not text.strip() or navigation(text):
             continue
-        todo = pending(items_of(f"{repository}/{key}", file.suffix, text), blob(data), handled, place, cited)
+        location = f"{repository}/{key}"
+        # A whole-document packet also covers a subsequent section scan of the identical text.
+        if Item(location, text, None).hash in handled.get(location, ()):
+            continue
+        candidates = [whole_item(location, text)] if argument.whole else items_of(location, file.suffix, text)
+        todo = pending(candidates, blob(data), handled, place, cited)
         room = limit - len(items)
         if not todo:
             continue
@@ -877,6 +912,8 @@ def command_packet(argument):
     text = (ROOT / "template" / "result-packet.md").read_text().format(
         packet=name, unit=argument.unit, repository_path=Path(base).relative_to(RESEARCH).as_posix(),
         count=len(items), items="\n".join(f"* `{i.location}`" for i in items))
+    if argument.whole:
+        text += "\n本包逐篇提炼，每篇为一项。只记独立的主要结论、反例、勘误或障碍，给出关键式号、假设与未决方向。\n"
     PACKET.mkdir(parents=True, exist_ok=True)
     (PACKET / f"{name}.md").write_text(text)
     (PACKET / f"{name}.json").write_text(json.dumps(
@@ -909,21 +946,26 @@ def command_run(argument):
         raise SystemExit(f"{argument.packet} is already in the ledger")
     out = RUN / argument.packet
     out.mkdir(parents=True, exist_ok=True)
-    command = ["codex", "exec", "-m", EXTRACTION["model"], "-c", f"model_reasoning_effort={EXTRACTION['effort']}",
+    fresh = out / "pending.json"
+    fresh.unlink(missing_ok=True)
+    effort = argument.effort or EXTRACTION["effort"]
+    command = ["codex", "exec", "--ephemeral", "-m", EXTRACTION["model"], "-c", f"model_reasoning_effort={effort}",
                "-s", "read-only", "--disable", "multi_agent_v2", "--disable", "multi_agent", "-C", str(ROOT),
-               "--output-schema", str(ROOT / "config" / "result-packet.schema.json"), "-o", str(out / "output.json"),
+               "--output-schema", str(ROOT / "config" / "result-packet.schema.json"), "-o", str(fresh),
                "--json", packet.read_text()]
-    env = dict(os.environ, CODEX_HOME=str(Path.home() / EXTRACTION["home"]))
     started = time.time()
     with open(out / "events.jsonl", "w") as events:
         try:
-            subprocess.run(command, env=env, stdout=events, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
-                           timeout=60 * (EXTRACTION["minute"] + 5))
+            run = subprocess.run(command, stdout=events, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
+                                 timeout=60 * (EXTRACTION["minute"] + 5))
         except subprocess.TimeoutExpired:
-            print(f"{argument.packet}: timed out")
-    (out / "time.json").write_text(json.dumps({"started": started, "finished": time.time()}))
-    if not (out / "output.json").is_file():
-        raise SystemExit(f"{argument.packet}: no output; see {out / 'events.jsonl'}")
+            raise SystemExit(f"{argument.packet}: timed out; see {out / 'events.jsonl'}")
+    if run.returncode or not fresh.is_file() or not fresh.stat().st_size:
+        raise SystemExit(f"{argument.packet}: no successful output; see {out / 'events.jsonl'}")
+    json.loads(fresh.read_text())
+    fresh.replace(out / "output.json")
+    (out / "time.json").write_text(json.dumps({"started": started, "finished": time.time(),
+                                              "model": EXTRACTION["model"], "effort": effort}))
     argument.output = None
     return command_ingest(argument)
 
@@ -935,6 +977,9 @@ def command_ingest(argument):
     out = RUN / argument.packet
     output = Path(argument.output) if getattr(argument, "output", None) else out / "output.json"
     data = json.loads(output.read_text())
+    clock = json.loads((out / "time.json").read_text()) if (out / "time.json").exists() else {}
+    model = clock.get("model", EXTRACTION["model"])
+    effort = clock.get("effort", EXTRACTION["effort"])
     unit = argument.packet.rsplit("-", 1)[0]
     repository, root = unit_root(unit)
     file = RECORD / f"{unit}.yaml"
@@ -943,13 +988,13 @@ def command_ingest(argument):
     if earlier and not getattr(argument, "replace", False):
         raise SystemExit(f"{argument.packet} is already ingested; use --replace to ingest it again")
     head = yaml.load(file.read_text(), Loader=LOADER) if file.exists() else None
-    if head and (head.get("extraction") or {}).get("model") != EXTRACTION["model"]:
-        file = RECORD / f"{unit}-{EXTRACTION['model']}.yaml"
+    if head and (head.get("extraction") or {}).get("model") != model:
+        file = RECORD / f"{unit}-{model}.yaml"
         head = yaml.load(file.read_text(), Loader=LOADER) if file.exists() else None
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(timespec="seconds")
     if not head:
         head = {"unit": f"{repository}/{root}", "extraction": {"method": "semantic_extraction",
-                                                                 "model": EXTRACTION["model"], "extracted_at": now},
+                                                                 "model": model, "extracted_at": now},
                 "result_list": []}
     gone = {i for row in earlier for i in row.get("result_id") or []}
     head["result_list"] = [r for r in head["result_list"] if r["id"] not in gone]
@@ -966,9 +1011,8 @@ def command_ingest(argument):
     side = PACKET / f"{argument.packet}.json"
     sidecar = json.loads(side.read_text()) if side.exists() else {"item": [], "version": {}}
     by_item = {d["item"].strip("`"): d["action"] for d in data["disposition"]}
-    clock = json.loads((out / "time.json").read_text()) if (out / "time.json").exists() else {}
     action = Counter(d["action"] for d in data["disposition"])
-    row = {"packet": argument.packet, "unit": unit, "model": EXTRACTION["model"], "effort": EXTRACTION["effort"],
+    row = {"packet": argument.packet, "unit": unit, "model": model, "effort": effort,
            "item": [d["item"] for d in data["disposition"]],
            "item_state": [{"location": x["location"], "hash": x["hash"],
                            "action": by_item.get(x["location"], "unresolved")} for x in sidecar["item"]],
@@ -1027,11 +1071,13 @@ def main():
     sub.add_parser("status")
     packet = sub.add_parser("packet")
     packet.add_argument("--unit", required=True)
+    packet.add_argument("--whole", action="store_true", help="use a short paper as one item, preserving its context")
     packet.add_argument("--document", action="append", metavar="PATH",
                         help="cut from these documents of the unit, relative to its root, instead of following its entry")
     packet.add_argument("--item", type=int, help="at most this many items, below the limit of config/result.yaml")
     run = sub.add_parser("run")
     run.add_argument("packet")
+    run.add_argument("--effort", choices=("low", "medium"), help="override the configured effort for this packet")
     ingest = sub.add_parser("ingest")
     ingest.add_argument("packet")
     ingest.add_argument("--output")

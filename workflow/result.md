@@ -68,10 +68,14 @@ result_list:
 
 ## Packet
 
-批量的语义抽取按 ising-dag 任务的旧法切成小包，交给 `config/result.yaml` 的 `extraction` 所指账号与模型，不用 Claude 的子代理：
+当前抽取使用 `gpt-6.3-astra`，从 `low` 开始。先看小包能否准确保留量词、条件、适用范围和出处。若漏掉关键前提、混淆必要与充分方向或反复错引，受影响的包升到 `medium`。没有具体疑点的包不重跑。复用旧记录时保留原提炼者和原始用量。
 
-1. `packet --unit <单元>`：从单元入口及其一级索引页链接的原文中，取写出结果的各节为输入项，每包至多 3 份原文、60 项，分母固定；已被记录引用或已入台账的原文不再切入。包写在 `result/packet/<单元>-<序号>.md`。
-2. `run <包>`：每包单独只读运行一次 `codex exec`，禁用子代理，不续派，按 `config/result-packet.schema.json` 输出 JSON；单路串行。
+选型依据（2026-12-14）见 [OpenAI 的 Work 与 Codex 用量说明](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)。同一 Plus 或 Pro 套餐、Standard 速度下，GPT-6.3 Astra 的内含用量约为 GPT-6.2 Astra 的三倍。这个比例只用于比较这两代 Astra 的套餐额度。Sol、购买的 Credits 和 API 费用各按自己的规则计算。
+
+批量语义抽取按小包串行运行，不用 Claude 的子代理。账号沿用当前环境的 `CODEX_HOME`，模型与默认档位见 `config/result.yaml` 的 `extraction`。
+
+1. `packet --unit <单元>` 先读入口及一级索引链接，再补入同单元 `work/` 中未链接的 Markdown。可重复传入 `--document <相对路径>` 指定本包的原文。长稿按结果段落切分，短稿可加 `--whole`，把每篇作为一项，保留开头的假设和文末的适用边界。每包至多 3 份原文、60 项。输入清单与原文版本保存在 `result/packet/` 下同名的 Markdown 和 JSON 文件中。已处理且未改动的整篇不再拆成段落重读。
+2. `run <包>` 只读运行一次 `codex exec`，禁用子代理，按 `config/result-packet.schema.json` 输出 JSON。单路串行。个别包需要提高档位时用 `run <包> --effort medium`，按实际使用的档位记账。
 3. `ingest`（`run` 结束时自动执行）：合并为 `result/record/<单元>.yaml` 的记录并去重 ID。一份文件只记一位提炼者，该文件已由别的提炼者写过时，改为写入 `result/record/<单元>-<模型>.yaml`。把逐项处置与 token 用量记入 `result/packet/ledger.jsonl`。合并、去重与入库只由工程者做。
 4. 每批开始时记下账号的周余额度；共享账号的降幅不算作抽取实耗，实耗以台账中的 token 为准。批次的上限与停点由协调者给定，停下时保存台账与断点，不续派。
 

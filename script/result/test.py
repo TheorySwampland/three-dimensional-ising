@@ -8,8 +8,12 @@
 A wrong cut shows least in daily runs: the records still look fine while the rest of a long document is never
 extracted. The cases are the ones met so far. Run: uv run script/result/test.py
 """
+import json
 import sys
+import tempfile
 from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).absolute().parent))
@@ -78,6 +82,58 @@ prose = "# 结论\n\n" + "".join(f"由[第 {k} 篇](work/{k}.md)的估计，在�
                                for k in range(1, 30))
 expect("index is navigation", result.navigation(index), True)
 expect("prose is not navigation", result.navigation(prose), False)
+
+# An attempt need not list all its papers in the entry.
+with tempfile.TemporaryDirectory() as folder:
+    unit = Path(folder) / "attempt"
+    work = unit / "work"
+    (work / "nested").mkdir(parents=True)
+    (work / ".cache").mkdir()
+    (work / ".cache/draft.md").write_text("ignore")
+    (unit.parent / "outside.md").write_text("different unit")
+    entry = unit / "ATTEMPT.md"
+    entry.write_text("[main](work/main.md) [also](work/main.md#title) [other](../outside.md)")
+    (work / "main.md").write_text("# 标题\n\n[other](nested/detail.md)")
+    (work / "nested/detail.md").write_text("# 详情")
+    (work / "unlinked.md").write_text("# 补记")
+    expect("discover unlinked work once", result.packet_paths(entry),
+           ["work/main.md", "work/nested/detail.md", "work/unlinked.md", "ATTEMPT.md"])
+
+whole = result.whole_item(LOCATION, text)
+expect("full paper anchor", whole.location, LOCATION + "#笔记")
+expect("full paper independent of section cutoff", whole.hash, result.Item(LOCATION, text, None).hash)
+expect("no unique title", result.whole_item(LOCATION, "# A\n# B\n").location, LOCATION + "#L1-L2")
+expect("revision of whole paper", len(result.pending([whole], V2, {}, {whole.location: V1}, {})), 1)
+
+# A failed retry must not import a previous output as if the new effort produced it.
+with tempfile.TemporaryDirectory() as folder:
+    root = Path(folder)
+    (root / "u-01.md").write_text("Example")
+    out = root / "run" / "u-01"
+    out.mkdir(parents=True)
+    (out / "output.json").write_text('{"old": true}')
+    arg = SimpleNamespace(packet="u-01", effort="medium")
+    with patch.multiple(result, PACKET=root, RUN=root / "run", LEDGER=root / "ledger.jsonl"), \
+            patch.object(result.subprocess, "run") as run, patch.object(result, "command_ingest") as ingest:
+        run.return_value.returncode = 1
+        try:
+            result.command_run(arg)
+        except SystemExit:
+            pass
+        expect("failed run does not ingest", ingest.call_count, 0)
+        expect("failed run preserves earlier data", (out / "output.json").read_text(), '{"old": true}')
+
+        def success(command, **kwargs):
+            Path(command[command.index("-o") + 1]).write_text('{"new": true}')
+            return SimpleNamespace(returncode=0)
+
+        run.side_effect = success
+        result.command_run(arg)
+        expect("inherit the caller's Codex account", run.call_args.kwargs.get("env"), None)
+        expect("ingested a new output", ingest.call_count, 1)
+        expect("run uses new data", (out / "output.json").read_text(), '{"new": true}')
+        clock = json.loads((out / "time.json").read_text())
+        expect("record actual run settings", (clock["model"], clock["effort"]), (result.EXTRACTION["model"], "medium"))
 
 for line in failure:
     print("FAIL", line)
