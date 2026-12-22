@@ -8,7 +8,7 @@
 
 ## #13 的全部同题尝试，含各现任单元
 
-`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：47 个单元，10433 份原文，54153 个可定位条目，1458 条记录；20 个单元尚无记录。
+`research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt`：59 个单元，10980 份原文，57345 个可定位条目，1458 条记录；32 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -49,23 +49,36 @@
 | `20261211-ising-kac-fold` | 328 | 1782 | [7](record/20261211-ising-kac-fold.yaml) | 3 | 0 | 0 |
 | `20261211-scale-information` | 781 | 3986 | 38（[34](record/20261211-scale-information.yaml)、[4](record/uniqueness-real-field.yaml)） | 45 | 0 | 0 |
 | `20261211-scale-rigidity` | 342 | 1845 | [11](record/20261211-scale-rigidity.yaml) | 6 | 0 | 0 |
-| `20261211-tangent-uniqueness` | 803 | 4066 | 120（[118](record/20261211-tangent-uniqueness.yaml)、[1](record/uniqueness-bilayer-selection.yaml)、[1](record/uniqueness-geometry.yaml)） | 104 | 0 | 0 |
+| `20261211-tangent-uniqueness` | 781 | 4008 | 120（[118](record/20261211-tangent-uniqueness.yaml)、[1](record/uniqueness-bilayer-selection.yaml)、[1](record/uniqueness-geometry.yaml)） | 104 | 0 | 0 |
 | `20261212-ising-11-scale-rigidity` | 48 | 316 | [3](record/20261212-ising-11-scale-rigidity.yaml) | 3 | 0 | 0 |
 | `20261212-ising-12-scale-flow` | 104 | 603 | [9](record/20261212-ising-12-scale-flow.yaml) | 2 | 0 | 0 |
 | `20261212-ising-cft-independent` | 460 | 1813 | 42（[18](record/20261212-ising-cft-independent-gpt-6.3-astra.yaml)、[24](record/20261212-ising-cft-independent.yaml)） | 37 | 0 | 0 |
 | `20261212-ising-trace-ward` | 133 | 784 | 31（[11](record/20261212-ising-trace-ward-gpt-6.2-sol.yaml)、[16](record/20261212-ising-trace-ward-gpt-6.3-astra.yaml)、[1](record/20261212-ising-trace-ward.yaml)、[3](record/uniqueness-trace-axis.yaml)） | 18 | 0 | 0 |
 | `20261213-angle-excursions` | 4 | 24 | [10](record/20261213-angle-excursions.yaml) | 4 | 0 | 0 |
-| `20261213-bridge-entropy` | 613 | 3468 | [635](record/20261213-bridge-entropy.yaml) | 433 | 0 | 0 |
+| `20261213-bridge-entropy` | 760 | 4232 | [635](record/20261213-bridge-entropy.yaml) | 433 | 0 | 0 |
 | `20261213-scale-angle-rigidity` | 4 | 17 | [6](record/20261213-scale-angle-rigidity.yaml) | 2 | 0 | 0 |
 | `20261213-single-source-dynamics` | 191 | 1112 | [258](record/20261213-single-source-dynamics.yaml) | 190 | 0 | 0 |
-| `20261214-fixed-point-subtraction` | 41 | 205 | 16（[10](record/20261214-fixed-point-subtraction-gpt-6.3-astra.yaml)、[6](record/20261214-fixed-point-subtraction.yaml)） | 15 | 0 | 0 |
+| `20261214-absolute-magnetization` | 148 | 1094 | 0 | 0 | 0 | 0 |
+| `20261214-fixed-point-subtraction` | 113 | 525 | 16（[10](record/20261214-fixed-point-subtraction-gpt-6.3-astra.yaml)、[6](record/20261214-fixed-point-subtraction.yaml)） | 15 | 0 | 0 |
+| `20261214-ising-i-qft` | 2 | 33 | 0 | 0 | 0 | 0 |
+| `20261214-magnetic-amplitude` | 104 | 460 | 0 | 0 | 0 | 0 |
+| `20261215-stress-under-e` | 3 | 15 | 0 | 0 | 0 | 0 |
+| `20261215-unique-cft` | 59 | 339 | 0 | 0 | 0 | 0 |
+| `20261216-ising-iv-lattice-data` | 5 | 19 | 0 | 0 | 0 | 0 |
+| `20261216-stress-observable` | 8 | 36 | 0 | 0 | 0 | 0 |
+| `20261219-stress-field-extension` | 6 | 30 | 0 | 0 | 0 | 0 |
+| `20261220-intrinsic-stress-uniqueness` | 3 | 29 | 0 | 0 | 0 | 0 |
+| `20261220-stress-local-ope` | 2 | 33 | 0 | 0 | 0 | 0 |
+| `20261220-stress-local-ward` | 3 | 44 | 0 | 0 | 0 | 0 |
+| `20261220-stress-time-slice` | 7 | 34 | 0 | 0 | 0 | 0 |
 
 ## ising-model-cache 的研究单元（可复用的前序结果）
 
-`ising-model-cache/research`：31 个单元，4047 份原文，26108 个可定位条目，0 条记录；31 个单元尚无记录。
+`ising-model-cache/research`：32 个单元，4054 份原文，26174 个可定位条目，0 条记录；32 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `critical-3d-ising-central-charge` | 7 | 66 | 0 | 0 | 0 | 0 |
 | `critical-3d-ising-conformal-current-transport` | 5 | 26 | 0 | 0 | 0 | 0 |
 | `critical-3d-ising-conformal-inversion` | 50 | 220 | 0 | 0 | 0 | 0 |
 | `critical-3d-ising-conformal-limit-phase-2-session-1` | 107 | 1564 | 0 | 0 | 0 | 0 |
@@ -121,24 +134,17 @@
 
 ## #13/#89 的 Lean 工程：文档、论文与定理声明（#89 的正式结果在此）
 
-`three-dimensional-ising--lean/.`：6 个单元，1813 份原文，10856 个可定位条目，23 条记录；5 个单元尚无记录。
+`three-dimensional-ising--lean/.`：7 个单元，14960 份原文，68583 个可定位条目，23 条记录；6 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `doc` | 43 | 289 | 0 | 0 | 0 | 0 |
 | `lean-doc` | 2 | 7 | 0 | 0 | 0 | 0 |
-| `research` | 901 | 5367 | 23（[7](record/lean-atlas-tangent.yaml)、[7](record/lean-nonzero-qft.yaml)、[7](record/lean-positive-fourth.yaml)、[2](record/selection-record-lean.yaml)） | 28 | 0 | 0 |
+| `metaflow` | 7 | 29 | 0 | 0 | 0 | 0 |
+| `research` | 14044 | 63090 | 23（[7](record/lean-atlas-tangent.yaml)、[7](record/lean-nonzero-qft.yaml)、[7](record/lean-positive-fourth.yaml)、[2](record/selection-record-lean.yaml)） | 28 | 0 | 0 |
 | `sidecar` | 861 | 5157 | 0 | 0 | 0 | 0 |
-| `template` | 3 | 21 | 0 | 0 | 0 | 0 |
-| `workflow` | 3 | 15 | 0 | 0 | 0 | 0 |
-
-## Comparator 题面 A、B、C 与核验状态
-
-`constructive-qft-comparator/problem/ising-3d`：1 个单元，6 份原文，30 个可定位条目，0 条记录；1 个单元尚无记录。
-
-| 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `lean-statement` | 6 | 30 | 0 | 0 | 0 | 0 |
+| `template` | 1 | 4 | 0 | 0 | 0 | 0 |
+| `workflow` | 2 | 7 | 0 | 0 | 0 | 0 |
 
 ## 近似重整化等讨论，含勘误
 
@@ -150,14 +156,14 @@
 
 ## 本轮跨端复评、讨论勘误与形式化范围
 
-`research-task/task/research-swarm/ising`：4 个单元，90 份原文，554 个可定位条目，1 条记录；3 个单元尚无记录。
+`research-task/task/research-swarm/ising`：4 个单元，74 份原文，478 个可定位条目，1 条记录；3 个单元尚无记录。
 
 | 单元 | 原文 | 条目 | 记录 | 引用的原文 | 旧版处理的原文 | 原文已改 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | `discussion` | 7 | 34 | 0 | 0 | 0 | 0 |
-| `paper` | 18 | 89 | 0 | 0 | 0 | 0 |
-| `review` | 60 | 392 | [1](record/20261211-ising-c4-07-radial-comparison.yaml) | 1 | 0 | 0 |
-| `swarm-review` | 5 | 39 | 0 | 0 | 0 | 0 |
+| `paper` | 4 | 27 | 0 | 0 | 0 | 0 |
+| `review` | 60 | 392 | [1](record/20261211-ising-c4-07-radial-comparison.yaml) | 1 | 0 | 1 |
+| `swarm-review` | 3 | 25 | 0 | 0 | 0 | 0 |
 
 ## Phase 1 Finding DAG（旧版，未复核）
 
