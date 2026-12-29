@@ -53,7 +53,9 @@ import re
 import sqlite3
 import subprocess
 import sys
+import tempfile
 from collections import Counter, defaultdict
+from functools import cache
 from pathlib import Path
 
 import yaml
@@ -64,6 +66,7 @@ CONFIG = yaml.load((ROOT / "config" / "result.yaml").read_text(), Loader=LOADER)
 RESEARCH = Path.home() / "Project" / "Research"
 REPOSITORY = {r["name"]: RESEARCH / r["path"] for r in CONFIG["repository_list"]}
 URL = {r["name"]: r.get("url") for r in CONFIG["repository_list"]}
+REVISION = {r["name"]: r["revision"] for r in CONFIG["repository_list"] if "revision" in r}
 RECORD = ROOT / CONFIG["record"]
 OUTPUT = ROOT / "result"
 INDEX = OUTPUT / ".cache" / "index.sqlite"
@@ -150,12 +153,44 @@ def unit_of(source, relative):
     return relative.parts[0] if len(relative.parts) > 1 else source["name"]
 
 
+@cache
+def source_root(name):
+    """Keep files from a fixed revision available for indexing, citation checks and later packet reads."""
+    repo = REPOSITORY[name]
+    if name not in REVISION or not repo.exists():
+        return repo
+    rev = REVISION[name]
+    if not re.fullmatch("[0-9a-f]{40}", rev):
+        raise ValueError(f"Expected a full commit for {name}")
+    dest = INDEX.parent / "source" / name / rev
+    for source in CONFIG["source_list"]:
+        if source["repository"] != name:
+            continue
+        root = source["root"]
+        tree = subprocess.check_output(["git", "-C", repo, "ls-tree", "-r", "-z", rev, "--", root])
+        if not tree:
+            raise ValueError(f"Missing {name}/{root} at {rev}")
+        for row in tree.decode().rstrip("\0").split("\0"):
+            meta, path = row.split("\t", 1)
+            mode, kind, oid = meta.split()
+            file = dest / path
+            if kind != "blob" or not mode.startswith("100") or file.suffix not in CONFIG["include"]:
+                continue
+            if file.is_file() and blob(file.read_bytes()) == oid:
+                continue
+            file.parent.mkdir(parents=True, exist_ok=True)
+            with tempfile.NamedTemporaryFile(dir=file.parent, delete=False) as temp:
+                temp.write(subprocess.check_output(["git", "-C", repo, "cat-file", "blob", oid]))
+            Path(temp.name).replace(file)
+    return dest
+
+
 def scan():
     """The documents of every source: {(repository, path): (source, unit, file)}."""
     out = {}
     exclude = set(CONFIG.get("exclude", []))
     for source in CONFIG["source_list"]:
-        base = REPOSITORY[source["repository"]]
+        base = source_root(source["repository"])
         root = (base / source["root"]).resolve() if source["root"] != "." else base.resolve()
         if not root.exists():
             continue
@@ -287,7 +322,7 @@ class Original:
     def __call__(self, repository, path):
         key = (repository, path)
         if key not in self.seen:
-            file = REPOSITORY[repository] / path
+            file = source_root(repository) / path
             if not file.is_file():
                 self.seen[key] = None
             else:
@@ -432,7 +467,7 @@ def moved(location):
     p = parse(base)
     if not p or not re.fullmatch(r"L\d+(-L\d+)?", p["anchor"] or "") or base not in moved.hash:
         return None
-    file = REPOSITORY[p["repository"]] / p["path"]
+    file = source_root(p["repository"]) / p["path"]
     if not file.is_file():
         return None
     for item in items_of(f"{p['repository']}/{p['path']}", file.suffix, file.read_text(errors="replace")):
@@ -523,6 +558,8 @@ class Commit:
         self.dirty, self.seen = {}, {}
 
     def __call__(self, repository, path):
+        if repository in REVISION:
+            return REVISION[repository]
         if repository not in self.dirty:
             run = subprocess.run(["git", "--no-optional-locks", "-C", str(REPOSITORY[repository]), "status",
                                   "--porcelain", "-z", "--untracked-files=all"], capture_output=True)
@@ -547,7 +584,7 @@ def link(location, commit):
     at = commit(p["repository"], p["path"])
     if at and URL.get(p["repository"]):
         return f"[{name}]({URL[p['repository']]}/blob/{at}/{p['path']}{anchor})"
-    target = (REPOSITORY[p["repository"]] / p["path"]).resolve()
+    target = (source_root(p["repository"]) / p["path"]).resolve()
     relative = Path(*[".."] * len(OUTPUT.resolve().relative_to(RESEARCH).parts)) / target.relative_to(RESEARCH)
     return f"[{name}]({relative.as_posix()}{anchor})（本机，未提交）"
 
@@ -723,6 +760,9 @@ def unit_root(unit):
     if not row:
         raise SystemExit(f"{unit}: no documents in the index; run index")
     repository, path = row
+    for source in CONFIG["source_list"]:
+        if source["repository"] == repository and source["unit"] == "." and source["name"] == unit:
+            return repository, source["root"]
     parts = Path(path).parts
     return repository, str(Path(*parts[:parts.index(unit) + 1]))
 
@@ -870,10 +910,10 @@ def whole_item(location, text):
 
 def command_packet(argument):
     repository, root = unit_root(argument.unit)
-    base = REPOSITORY[repository]
+    base = source_root(repository)
     entry = next((base / root / n for n in ("ATTEMPT.md", "ENTRY.md", "README.md") if (base / root / n).is_file()), None)
-    if entry is None:
-        raise SystemExit(f"{argument.unit}: no entry document")
+    if entry is None and not argument.document:
+        raise SystemExit(f"{argument.unit}: no entry document; select files with --document")
     handled, place, cited = state()
     order = list(dict.fromkeys(argument.document)) if argument.document else packet_paths(entry)
     limit = min(argument.item or EXTRACTION["item"], EXTRACTION["item"])

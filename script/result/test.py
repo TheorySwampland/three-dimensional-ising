@@ -3,7 +3,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["pyyaml>=6"]
 # ///
-"""Check how packets are cut, on small synthetic documents.
+"""Check packet boundaries and fixed source citations on small synthetic documents.
 
 A wrong cut shows least in daily runs: the records still look fine while the rest of a long document is never
 extracted. The cases are the ones met so far. Run: uv run script/result/test.py
@@ -134,6 +134,24 @@ with tempfile.TemporaryDirectory() as folder:
         expect("run uses new data", (out / "output.json").read_text(), '{"new": true}')
         clock = json.loads((out / "time.json").read_text())
         expect("record actual run settings", (clock["model"], clock["effort"]), (result.EXTRACTION["model"], "medium"))
+
+# A citation pins the bytes of one file. Its remote link pins the commit containing that file.
+with tempfile.TemporaryDirectory() as folder:
+    root = Path(folder)
+    data = b"# Statement\n"
+    stamp = result.blob(data)
+    revision = "c" * 40
+    name, path = "fixture", "old/statement.md"
+    tree = f"100644 blob {stamp}\t{path}\0".encode()
+    source = {"name": "fixed", "root": "old", "repository": name, "unit": "."}
+    with patch.dict(result.REPOSITORY, {name: root}), patch.dict(result.REVISION, {name: revision}), \
+            patch.dict(result.CONFIG, {"source_list": [source]}), patch.object(result, "INDEX", root / "index"), \
+            patch.object(result.subprocess, "check_output", side_effect=[tree, data]):
+        location = f"{name}/{path}#statement@{stamp}"
+        expect("file digest and anchor", result.check_location(location, result.Original()), ([], []))
+        expect("revision for the remote link", result.Commit()(name, path), revision)
+        expect("packet source", (result.source_root(name) / path).read_bytes(), data)
+    result.source_root.cache_clear()
 
 for line in failure:
     print("FAIL", line)

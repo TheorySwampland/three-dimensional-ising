@@ -7,7 +7,7 @@
 ## Question
 
 * **已经构造了什么场？** [非高斯性研究综述](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/non-gaussianity/independent/README.md)和 [Ising I](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/non-gaussian-qft/v3/en/paper.tex) 讨论同一格距子列上的非零 OS 极限、分离四点见证与正测试窗的严格四阶累积量。
-* **所有格距都收敛吗？** [Comparator 的 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 要求沿全部正格距取得非零极限，任何正归一化下的非零弱极限只差正常数。该问题仍未解决。[Ising II](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/conformal-invariance/v3/en/paper.tex) 区分唯一性给出的伸缩律、共形协变所需的额外估计和单倍率判据。
+* **所有格距都收敛吗？** [Comparator 的 C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 要求沿全部正格距取得非零极限，任何正归一化下的非零弱极限只差正常数。该问题仍未解决。[Ising II](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/conformal-invariance/v3/en/paper.tex) 区分唯一性给出的伸缩律、共形协变所需的额外估计和单倍率判据。
 * **固定点、共形性和纯幂振幅各需什么条件？** 先对照 [Atlas 第 13 题](https://github.com/TheorySwampland/research-atlas-cache/blob/main/problem/0013-three-dimensional-ising-limit/problem.md)和[唯一性综述](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)，再看[应力张量](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex)、[解析 EFT](https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/analytic-eft/v4/en/paper.tex) 与[受控近似重整化](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/README.md)。
 
 ## Current research
@@ -32,6 +32,8 @@
 
 ## Lean
 
+早期的 A、B、C 按题面仓 `e07f0cf` 的[历史题面](https://github.com/ACACIA0047/constructive-qft--comparator/tree/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d)索引。现行声明见 [Ising3D](https://github.com/ACACIA0047/constructive-qft--comparator/tree/main/QFTModel/Ising3D)。
+
 [证明工程](https://github.com/TheorySwampland/three-dimensional-ising--lean/tree/main/research)中的 [nonzero-qft](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/nonzero-qft/output/NONGAUSSIAN.md) 给出非零 OS 子列与非高斯性。[正窗加强](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/positive-fourth-lean/output/README.md)和 [Atlas 适配](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/atlas-tangent-lean/output/README.md)保留同一子列。形式核验的范围以对应 Lean 陈述为准。
 
 ## Query
@@ -40,6 +42,7 @@
 
 ```sh
 uv run script/result/result.py query 应力 二点
+uv run script/result/result.py query 唯一的全极限 --unit lean-statement
 uv run script/result/result.py query 四阶 --layer record --status chain_review
 uv run script/result/result.py query 热坐标 --unit bridge-entropy --layer record --json
 uv run script/result/result.py query 截锥 --unit fixed-point-subtraction --layer source
