@@ -16,7 +16,7 @@
 
 ## Role
 
-Roles and their models: [Role](metaflow/role.md).
+Roles and the capabilities they need: [Role](metaflow/role.md).
 
 ## Task Routing
 

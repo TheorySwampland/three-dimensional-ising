@@ -112,6 +112,9 @@ similarity: 0.82
 # 每包至多 document 份原文、item 个输入项，worker 限 minute 分钟。
 # heading 为写出结果的标题，按正则匹配；一份原文没有这种标题时，以其首个标题为输入项。
 extraction:
+  # 选型依据（2026-12-14）：同一 Plus 或 Pro 套餐、Standard 速度下，GPT-6.3 Astra 的内含用量约为 GPT-6.2 Astra 的三倍，
+  # 见 https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex 。这个比例只用于比较两代 Astra 的套餐额度；
+  # Sol、购买的 Credits 和 API 费用各按自己的规则计算。
   model: gpt-6.3-astra
   effort: low
   minute: 20
