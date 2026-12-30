@@ -4,8 +4,6 @@ Repository for research on the critical three-dimensional Ising model.
 
 ## Workflow
 
-Change `metaflow/` only with human permission.
-
 * Writing or changing any document: [Document Writing](metaflow/seed/document-writing.md).
 
 * Designing or evolving any workflow: [Meta Workflow](metaflow/README.md).
