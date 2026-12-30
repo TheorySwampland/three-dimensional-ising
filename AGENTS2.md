@@ -28,6 +28,4 @@ Roles and the capabilities they need: [Role](metaflow/role.md).
 
 Change these documents only with human permission, and commit only what the human has staged.
 
-* Changes to structure, navigation documents and workflows: [Principle](metaflow/seed/principle.md) and [Workflow Design](metaflow/seed/workflow-design.md).
-* Changes to scripts and configuration: [Script Design](metaflow/seed/script-design.md).
-* Writing or changing any document: [Document Writing](metaflow/seed/document-writing.md).
+* Taking a new requirement, or changing the structure, navigation documents, workflows, templates, scripts or configuration: [Meta Workflow](metaflow/README.md).

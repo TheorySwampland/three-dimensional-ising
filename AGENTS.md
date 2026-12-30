@@ -2,6 +2,10 @@
 
 Repository for research on the critical three-dimensional Ising model.
 
+## Workflow
+
+* Writing or changing any document: [Document Writing](metaflow/seed/document-writing.md).
+
 ## Exploration Task
 
 Each **exploration task** works in one **research unit** `research/<unit>/`.
