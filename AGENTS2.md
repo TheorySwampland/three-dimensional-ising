@@ -12,7 +12,7 @@
 * `script/`: scripts.
 
 * `workflow/`: workflows.
-* `metaflow/`: workflow of workflows; `metaflow/seed/` is distributed from RepositorySeed.
+* `metaflow/`: workflow of workflows.
 
 ## Role
 
