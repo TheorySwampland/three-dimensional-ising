@@ -1,6 +1,6 @@
 # Role
 
-先读 [seed/role.md](seed/role.md)，冲突时以本文为准。本仓库的角色、担任者与职责：
+先读 [seed/role.md](seed/role.md)。本仓库的角色、担任者与职责：
 
 | 角色 | 担任者 | 职责 |
 | --- | --- | --- |
