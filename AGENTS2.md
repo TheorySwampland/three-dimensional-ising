@@ -26,6 +26,6 @@ Roles and the capabilities they need: [Role](metaflow/role.md).
 
 ### Meta
 
-Change these documents only with human permission.
+Change `metaflow/` only with human permission.
 
 * New requirements or changes to the repository: [Meta Workflow](metaflow/README.md).
