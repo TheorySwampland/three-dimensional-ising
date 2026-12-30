@@ -26,6 +26,6 @@ Roles and the capabilities they need: [Role](metaflow/role.md).
 
 ### Meta
 
-Change these documents only with human permission, and commit only what the human has staged.
+Change these documents only with human permission.
 
 * Taking a new requirement, or changing the structure, navigation documents, workflows, templates, scripts or configuration: [Meta Workflow](metaflow/README.md).
