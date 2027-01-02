@@ -93,7 +93,7 @@ Corrections: the binary output maps $x,y,x+y$ give the XOR tensor, equivalent ov
 
 * 范围：只限制指数屏蔽中错配与任意相关信号的情形；单个局部上盖仍可只用逐小盒密度假设。原稿现已把乘积上界列为前提。
 * 更正：`pinned-cell-contraction-report-screening`
-* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#分离输入](https://github.com/TheorySwampland/research-atlas-cache/blob/fde45e975b34df1ee07a10506e357d75c025834c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#分离输入)；[research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction](https://github.com/ACACIA0047/research-task/blob/4554b77ad73872e6d85fb649ed5008826da62a55/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction)
+* 原文：[research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#分离输入](https://github.com/TheorySwampland/research-atlas-cache/blob/fde45e975b34df1ee07a10506e357d75c025834c/problem/0013-three-dimensional-ising-limit/attempt/20261211-ising-c4-07-radial-comparison/channel/path.md#分离输入)；[research-swarm/archive/ising/review/uniqueness/codex4-index.md#correction](https://github.com/ACACIA0047/research-task/blob/4554b77ad73872e6d85fb649ed5008826da62a55/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction)
 * 提炼：semantic_extraction，claude-opus-5-5，2026-12-12T17:35:03+08:00
 
 ### 勘误：相对真空反射型须有一致的倍数，逐表倍数不足以排除外响应
